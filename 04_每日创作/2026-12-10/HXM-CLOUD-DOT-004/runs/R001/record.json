@@ -1,0 +1,17 @@
+{
+  "backend": "built-in ImageGen",
+  "prompt": "Create one quiet no-text vertical 3:4 editorial colored-pencil illustration on ivory textured paper for a Chinese learning comic. This is the canonical scenery plate, no people. Community summer reading event indoors, its compact hydration bay built into a library corridor, no desks or chairs: one waist-high built-in ivory tiled counter with a single blue enamel top; one short cylindrical transparent glass beverage dispenser with brushed steel lid and black downward tap standing on the right half of the counter with stable base; one short nested stack of unprinted ivory paper cups to its left. A deep indigo arched doorway to the right leads into a reading activity room, glimpse only: simple oak wall-mounted book shelving and shadows, no signs. Tall narrow sunlit window on far left throws a diagonal band of sunlight onto terracotta floor. A muted red rectangular corkboard fastened to the plaster on the LEFT side wall near the window, holding two simple cream squares of paper with no visible markings. View from entrance at human eye height, counter front visible. The input character sheet is ONLY a reference for hand-drawn texture and visual style, do not depict a person. No typography, letters, border, labels, split panels, ornaments, electronics, desk, chairs, extra cups or extra containers; broad quiet negative space in the upper quarter for typesetting later. Physical believable proportions and support, wonderful restrained earthy blue/coral palette, graphite edges and warm cream paper. Nothing floating.",
+  "reference_paths": [
+    "02_资产库/01_人物/CHAR-XIAOYAN-YOUNG-V2/reference.png"
+  ],
+  "reference_sha256": [
+    "1364375cdd9fc646b51b48e05d0726728d47313ea0c7afa97ffa01b7c8252931"
+  ],
+  "status": "rejected",
+  "model": null,
+  "seed": null,
+  "task_id": null,
+  "tool_output_filename": "exec-1e455f9a-c01e-4509-a2b8-39f762caf02a.png",
+  "output_sha256": "523df915c86e017c9821a9fb09d9a3512ea4094a38469934a3632e60b659db63",
+  "notes": "原图实际检查：补水罐与杯子接触正确，但额外柠檬薄荷导致同物难锁，两张纸的公告板也太接近前期。保留失败件，移除墙板和罐内配料。"
+}
