@@ -1,0 +1,28 @@
+{
+  "page": 9,
+  "tool": "dot 图像生成",
+  "model": null,
+  "seed": null,
+  "task_id": null,
+  "prompt": "One landscape 3:2 illustration in warm colored pencil with fine warm paper grain from supplied references. Preserve exact main character from character sheet wherever depicted, and actual established objects and architecture from the scene reference. This is an unlettered single image, not an infographic collage. A separate following-week evening establishing view from OUTSIDE the same narrow plain maple doorway. The inward-open door at slight angle, ground and threshold physically continuous. Same young man in full natural grounded standing pose just inside the doorway, looking toward the right outside approach, empty hands down; house interior warm light and dusk blue exterior. On the exterior wall left of jamb there is exactly one small fixed maple wall alcove with one thin muted slate blue paperback resting flat, no other props. Clean colored-pencil human quiet scene, no reading progress wall in this shot, no writing.",
+  "input_refs": [
+    {
+      "path": "02_资产库/01_人物/CHAR-XIAOYAN-YOUNG-V2/reference.png",
+      "sha256": "1364375cdd9fc646b51b48e05d0726728d47313ea0c7afa97ffa01b7c8252931"
+    },
+    {
+      "path": "04_每日创作/2026-12-10/HXM-CLOUD-DOT-003/refs/room-master.png",
+      "sha256": "5559cfaa95e9f4396d78e294be5746bfcd379e9d48b1b7a77008fd8346dfd004"
+    }
+  ],
+  "output_path": "runs/09/R001/image.png",
+  "output_sha256": "092f1f5bc96fd3fff3d9e87044de5c350faa96a065ce55d2aa59b730ce299bca",
+  "time": "2026-12-10T13:56:14.106387+00:00",
+  "attempt": "R001",
+  "adopted": false,
+  "tool_return": {
+    "image_mime": "image/png",
+    "filename": "exec-e646626b-1edd-425e-9d80-66921eae40e1.png"
+  },
+  "observation": "同一窄门与蓝册可参考，但镜头从门外不应看见室内错墙面的轨，重绘删错位。"
+}
