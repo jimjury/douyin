@@ -1,0 +1,23 @@
+{
+  "tool": "dot 图像生成",
+  "model": null,
+  "seed": null,
+  "task_id": null,
+  "prompt": "Single 3:2 landscape unlettered warm editorial graphite and colored-pencil illustration on ivory textured paper. A canonical environment plate, NO people. Modest service counter inside a small community illustration gallery. One BUILT-IN waist-height blue-gray matte wooden service counter, flat narrow blue-gray top, plain rectangular panels below, supported all the way to the floor. One single palm-sized ivory blank rectangular information card lies flat on its near right corner, no other objects. Warm pale plaster with gentle bounced light, a side opening behind the counter screened by a short matte dusty plum fabric partition. Dark tan floor. Camera is slightly oblique from the visitor's side, giving plenty of clear room on both sides for later figures to stand at the counter. No bulletin board, stage, windows, signs, letters, logo, typography, chairs or loose furniture. The supplied human reference is only for colored pencil grain and visual style, do not depict a person. Quiet lived-in gallery, cool slate against warm color, no framing border.",
+  "attempt": "R001",
+  "adopted": false,
+  "input_refs": [
+    {
+      "path": "02_资产库/01_人物/CHAR-XIAOYAN-YOUNG-V2/reference.png",
+      "sha256": "1364375cdd9fc646b51b48e05d0726728d47313ea0c7afa97ffa01b7c8252931"
+    }
+  ],
+  "output_sha256": "3e29d8eefe40ccdda2a0174d4c7f18bf829bac057edbb5c91a257988db2ebfdc",
+  "output_path": "runs/R001/counter.png",
+  "time": "2026-12-10T15:22:34.052344+00:00",
+  "tool_return": {
+    "filename": "exec-44a4bb91-4f31-4cdb-b35b-1a4e97db53c8.png",
+    "image_mime": "image/png"
+  },
+  "observation": "台面与卡支撑正确；墙上意外出现六幅画，做无画墙返修以避免误示展品及同物不一致。"
+}

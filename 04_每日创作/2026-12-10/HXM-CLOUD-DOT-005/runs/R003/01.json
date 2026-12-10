@@ -1,0 +1,28 @@
+{
+  "tool": "dot 图像生成",
+  "model": null,
+  "seed": null,
+  "task_id": null,
+  "prompt": "New 3:2 landscape blank-text warm rough colored-pencil cover drawing. Same oak low stage, plum side curtain left, one wired black microphone with one circular base on stage right from scene reference 2, but NEW dramatically low oblique audience viewpoint from stage right. A single adult woman exhibitor in muted brick-colored long-sleeved shirt, dark trousers, short neat dark straight hair, stands naturally on stage just LEFT of the mic head, SPEAKING into the projecting round end, looking past mic toward the audience; distance 15cm, no contact, no extra person. Her shoulders and stance follow the mic, feet visibly planted on wooden stage, she does not hold anything. Soft stage lighting on one person makes the fact of invitation felt. Clear black mic stand and base, cable trails right toward rear on the floor, never dangling into audience. A dark vignette of audience floor in front, no audiences shown, no text, no stage banners, no podium, no collage, no galleries on wall. Character sheet is texture reference only for this scene: do not show the main man.",
+  "attempt": "R003",
+  "adopted": true,
+  "input_refs": [
+    {
+      "path": "02_资产库/01_人物/CHAR-XIAOYAN-YOUNG-V2/reference.png",
+      "sha256": "1364375cdd9fc646b51b48e05d0726728d47313ea0c7afa97ffa01b7c8252931"
+    },
+    {
+      "path": "04_每日创作/2026-12-10/HXM-CLOUD-DOT-005/refs/stage.png",
+      "sha256": "9893f21da9c1124c9a4c9a21065b8aebba9f04a8f85972021a509c972cd3389f"
+    }
+  ],
+  "output_sha256": "c6ad6a0f477757d30dcca470f249ea01a8e1d4814c8c5200c7caa109b6b67abd",
+  "output_path": "raw/01.png",
+  "time": "2026-12-10T15:24:00.876090+00:00",
+  "tool_return": {
+    "filename": "exec-95fd816d-177b-4679-a721-ed5ffccea484.png",
+    "image_mime": "image/png"
+  },
+  "observation": "发言者两脚稳在一阶木台、下颌面对话筒头而不接触，圆底和线受台面承载，构图不同于前四篇。",
+  "page": 1
+}
