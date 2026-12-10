@@ -1,0 +1,24 @@
+{
+  "prompt": "Single 4:5 colored-pencil Chinese editorial comic; warm paper, paper grain, fine layered pencil hatching. The first attached image is the original character reference, one 24-year-old Chinese man with slim normal adult proportions, friendly youthful face, tousled short black hair with little tuft, green open rolled-sleeve overshirt, cream T-shirt, straight dark indigo jeans and white sneakers with ochre heel. The second attached image is the precise existing corrected outdoor community reading plaza continuity master; use its exact structure, sandy gray paving, brick-red staircase, copper frame on left and slate-blue frame on right, straight metal single posts, rectangular stone footings. Rows are single flat colored rectangles: ochre top, slate teal bottom. Do not add people in shots that don't need people. No typography, real or invented glyph, number, logo, or watermark. New front-facing optical close view of the LEFT copper board ONLY, no human and no fingers. Match master physical panel: same copper rim, ivory board, tiny raised steps out of focus, same central charcoal support below. Show two identical-size very short rectangular color marks near left, aligned: one ochre at top and one teal beneath. Both marks have width exactly about 8.5% of the inner board width, and the same height. No other data or mark. Entire original rim within view, centered. This is not a reference sheet.",
+  "model": null,
+  "seed": null,
+  "task_id": null,
+  "tool": "dot built-in ImageGen",
+  "time": "2026-12-10T13:04:30.520Z",
+  "output_format": "PNG",
+  "input_refs": [
+    {
+      "path": "02_资产库/01_人物/CHAR-XIAOYAN-YOUNG-V2/reference.png",
+      "sha256": "1364375cdd9fc646b51b48e05d0726728d47313ea0c7afa97ffa01b7c8252931"
+    },
+    {
+      "path": "04_每日创作/2026-12-10/HXM-CLOUD-DOT-002/refs/check-in-court.png",
+      "sha256": "5c06ca55c85762e8b7e395c407f23d3893a4a46ffb0e2c353ae96ed5a6090312"
+    }
+  ],
+  "output_path": "runs/P03-R001/output.png",
+  "output_sha256": "fce93617c849bdeea338266738e2ee82e3d985937bb7f1196bfcb063ea445d41",
+  "review_status": "pending_final_selection",
+  "adopted": false,
+  "raw_observation": "铜框正视，两条约75像素长，左端对齐，橙上绿下；一柱一石座，画面无字。"
+}
