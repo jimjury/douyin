@@ -1,46 +1,150 @@
 {
-  "status": "pending",
-  "actual_images_viewed": false,
-  "plan_sha256": null,
-  "pages": [],
-  "transitions": [],
+  "status": "passed",
+  "actual_images_viewed": true,
+  "plan_sha256": "7fec80e252fd9a8a133a0c9a099503090d1bd8835867092fd7983e078107262c",
+  "manifest_sha256": "19667fbcd267b692f809f1f23a15efefb31c517e96dcfd79de79f9888c49fd91",
+  "pages": [
+    {
+      "page": 1,
+      "sha256": "54c6a0458d57bc0c04ef69b8a81ce41373f010cd7ac59d91021e546163c6757a",
+      "observation": "封面两行无挤压；玻璃罐在左近、青年在右望回，开放蓝拱不是闭门公告。",
+      "physical_evidence": "近处罐的短银脚与蓝台反光相接；窗外光方向连续，右侧胸肩和头不扭折。"
+    },
+    {
+      "page": 2,
+      "sha256": "ad98198934ca72f26a1fcac53ae91898d9538754a16b9ef7a867ee8de164607b",
+      "observation": "三行两次记录清楚；特写没有读数或虚构告示。",
+      "physical_evidence": "四短银腿贴蓝搪瓷，左边一叠同款杯，无水流。"
+    },
+    {
+      "page": 3,
+      "sha256": "1493c4d8d0eb4401a611c866e9e256f08c1df94f428ef698e3da27eb46de4c3c",
+      "observation": "开放拱左前，画面深入墙架；伙伴开口，青年闭口听。",
+      "physical_evidence": "两人比例与视线合理，紧双人构图说明台和窗在镜外，书脊落在木搁板。"
+    },
+    {
+      "page": 4,
+      "sha256": "def0570ad81b9992a24a6e3a652d924bb8b25b3611d78bbfb84f93d48c75f98b",
+      "observation": "两次人均为四百毫升，字形与单位清楚；高位台沿与两张平纸可辨。",
+      "physical_evidence": "纸未浮起；左掌按台面，右手搭近沿，前臂都接在同款卷袖上。"
+    },
+    {
+      "page": 5,
+      "sha256": "3fc97e3e7e6324f6bf528f641bcb84b96042e283b3b7039fa67d3afa666ebed9",
+      "observation": "视觉从核算转向留疑；眼下无孤立痣点，拱内书架退焦。",
+      "physical_evidence": "原参考的青绿开襟、米色打底与深发一致，眉眼朝右。"
+    },
+    {
+      "page": 6,
+      "sha256": "fd5b1b2c889bc9d170907fa64d0828c2fe86a93a01cf837aa240484722afbdf3",
+      "observation": "四行排字未触画区；黑龙头下细流落到独立米杯开口。",
+      "physical_evidence": "袖口接手臂，手扶杯体，底接蓝台；细水流进入杯口，罐脚、叠杯在原面。"
+    },
+    {
+      "page": 7,
+      "sha256": "de0dd545c24edfd78c83dd01c1a8e717b108b42d52e61a0d95930d757fafde18",
+      "observation": "四行读顺；低饱和降雨场景与暖光补水区明确区隔。",
+      "physical_evidence": "伞杆与带钩把手连续，右手握紧；鞋底落雨地，雨和滴水方向合理。"
+    },
+    {
+      "page": 8,
+      "sha256": "b8075ec090460ecbc8d9de3046695a67b268717f3573d8f30fec5ea94bc3b3fb",
+      "observation": "三行兑现封面；回到蓝色开拱，同只米杯和背身方向把动作引向阅览室。",
+      "physical_evidence": "右肘弯曲托握一只米杯、杯口朝上，肩胸朝开放拱；远桌椅在阅览侧落地。"
+    }
+  ],
+  "transitions": [
+    {
+      "from": 1,
+      "to": 2,
+      "observation": "右侧拱和近台材质不变，从人物+水站斜视切为罐和杯正近景；观察和因果猜测分开。"
+    },
+    {
+      "from": 2,
+      "to": 3,
+      "observation": "从台前越过右侧开拱进阅览室，窗和台不在反打构图内，书架仍在室内。"
+    },
+    {
+      "from": 3,
+      "to": 4,
+      "observation": "回到相邻补水台左段核两张新出现的小纸，只取左段所以不重复罐和叠杯。"
+    },
+    {
+      "from": 4,
+      "to": 5,
+      "observation": "抬眼看开拱，纸在台面低于胸像视野，青年同发型和服装。"
+    },
+    {
+      "from": 5,
+      "to": 6,
+      "observation": "回到台前取一杯，之前小纸已收，叠杯仍在左，清水罐在右；一杯小用量未造成不合理的水位骤变。"
+    },
+    {
+      "from": 6,
+      "to": 7,
+      "observation": "切到另一个实景类比；石门雨棚不是同一扇拱，无书场杯罐或主角服装。"
+    },
+    {
+      "from": 7,
+      "to": 8,
+      "observation": "从类比回到同日阅览活动走廊，续接第六页的单杯与敞开的拱；窗与台不被说成消失。"
+    }
+  ],
   "criteria": {
     "depth": {
-      "status": "pending",
-      "evidence": ""
+      "status": "passed",
+      "evidence": "两次记录的比值均为 0.4 升/人，对照支持共同条件可能，但没有冒称场次是唯一原因。"
     },
     "hook": {
-      "status": "pending",
-      "evidence": ""
+      "status": "passed",
+      "evidence": "封面两项同增先提出带偏的解释，前两翻页给两次记录及加开一场。"
     },
     "payoff": {
-      "status": "pending",
-      "evidence": ""
+      "status": "passed",
+      "evidence": "答案改写成在同类场次与时段下再比，非放弃供水；雨伞与湿地迁移另查额外滴水。"
     },
     "anatomy": {
-      "status": "pending",
-      "evidence": ""
+      "status": "passed",
+      "evidence": "人物正侧、双人反打、手部有明确来源；已复看清除新增痣点的胸像和最后握杯。"
     },
     "physical": {
-      "status": "pending",
-      "evidence": ""
+      "status": "passed",
+      "evidence": "蓝台承水罐四脚和叠杯，杯底贴台，细流进杯；雨伞与手和鞋地接触明确。"
     },
     "continuity": {
-      "status": "pending",
-      "evidence": ""
+      "status": "passed",
+      "evidence": "横查 1/2/6 的罐及杯、3/5/8 的靛蓝开放拱和书架；6 的单杯续到 8。"
     },
     "typography": {
-      "status": "pending",
-      "evidence": ""
+      "status": "passed",
+      "evidence": "所有八张 1086×1448 图中字在框内，实际可读，两到四行；无内部人名或未许可音乐。"
     },
     "novelty": {
-      "status": "pending",
-      "evidence": ""
+      "status": "passed",
+      "evidence": "近三期封面缩览与本期大图对照，替换站在左窗边的重复机位；以低角清水罐和扶杯动作展开。"
     }
   },
-  "defects": [],
-  "platform_preview": "pending",
-  "music_audition": "pending",
-  "published": false,
-  "manifest_sha256": null
+  "defects": [
+    {
+      "defect": "R001 墙板近似旧期且误加柠檬",
+      "status": "closed",
+      "resolution": "R002 删除墙板、清空罐中配料，仍保留透明罐及两方定位。"
+    },
+    {
+      "defect": "R003 第三页相同窗与书架中丢掉固定台",
+      "status": "closed",
+      "resolution": "R004 内侧书架双人反打，没有窗与补水区构图。"
+    },
+    {
+      "defect": "R003 首尾机位雷同且封面与近期左窗全身像接近",
+      "status": "closed",
+      "resolution": "封面 R006 贴台低位，结尾 R004 从背后进入开拱；复看两张成片。"
+    },
+    {
+      "defect": "第 5 页 R005 新增痣点，R007 仍遗留",
+      "status": "closed",
+      "resolution": "R008 用原人物重出，实际近看干净肤面，脸型、服装与光向保留。"
+    }
+  ],
+  "published": false
 }

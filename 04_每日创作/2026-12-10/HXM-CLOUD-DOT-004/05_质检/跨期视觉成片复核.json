@@ -1,0 +1,11 @@
+{
+  "manifest_sha256": "19667fbcd267b692f809f1f23a15efefb31c517e96dcfd79de79f9888c49fd91",
+  "scope": "本期八张最终大图逐页；对照前 3 期代表封面缩览、公开视觉世界记录与旧档视觉说明。",
+  "comparison": [
+    "HXM-CLOUD-DOT-001",
+    "HXM-CLOUD-DOT-002",
+    "HXM-CLOUD-DOT-003"
+  ],
+  "evidence": "近三期封面缩览与本期大图对照，替换站在左窗边的重复机位；以低角清水罐和扶杯动作展开。",
+  "status": "passed"
+}
