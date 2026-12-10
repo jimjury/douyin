@@ -32,24 +32,24 @@
       "model": null,
       "seed": null,
       "task_id": null,
-      "prompt": "Single original portrait colored-pencil editorial comic illustration, 4:5 ratio, one frame, full canvas, no border or empty banner. The first attached image is the ONLY facial/clothing reference: draw ONE copy of the same 24-year-old Chinese man, identical fluffy black hair and youthful face, slim proportions, muted teal open roll-sleeve overshirt, cream round-neck T-shirt, straight dark indigo jeans and white low-top canvas shoes with ochre heel. No glasses, beard or posing at camera. The SECOND attached image is the exact physical vestibule set: warm apricot stucco, tall brown mullioned windows on the left wall, closed navy solid door left on rear wall with visible three brass hinges on its left jamb, brass lever on right edge, brown walnut rectangular noticeboard to the right with exactly two blank vertical rectangular sheets pinned at top center (flax with ochre solid header on left, mint with teal solid header on right), reddish gray terrazzo strips, light from left. Keep recognizable identity, window/door/noticeboard relationships and colors. Fine pencil outlines, warm-white grain, soft colored pencil hatch, not photo, not CGI. Exactly one physical action, true anatomy, coherent body rotation, fingers of natural length, physically supported objects. Do not create text, digits, pseudo-writing, signature, logo, watermark, captions, panels, or extra props. Retain whole image without frame or crop-guide. Cut to medium-close over-the-LEFT-shoulder shot from BEHIND the same young man toward the blank stretch of warm apricot wall, excluding noticeboard and door from crop naturally. Face seen very slightly in side profile, looking down at screen; left hand holds one graphite phone around chest height in portrait orientation, display facing his own eyes; right index finger is held just below the lower screen, without touching, other fingers loosely flexed. One flat rectangular cream UI block and one ochre accent on blank unlettered display. Both arms naturally anchored to shoulders; no second phone; nothing floating.",
+      "prompt": "Make a tiny targeted edit to the FIRST image only. Keep its entire exact illustrated composition: young man seen from behind and side by the window, same soft colored-pencil medium, same hair, rolled teal sleeves, unchanged wall and floor and both hands and existing fingers, same smartphone position and existing blank cream screen with a plain ochre horizontal bar. The SECOND image simply confirms what this very same phone's model looks like. ADD one small dark gray, outlined, horizontal OVAL recessed HOME KEY, centered on the graphite bottom bezel directly under the glass area of the phone in the first image, like the oval below the display in the second reference. It should have the same proportions and graphite on graphite treatment as the second reference: a tiny gray rounded oval, not a bright white icon. Keep perspective and the phone's upper earpiece. No other changes whatsoever. No screen writing, digits, new symbols or logos. Preserve the first image's crop and hand pose, improve no unrelated pixels.",
       "input_refs": [
         {
-          "path": "02_资产库/01_人物/CHAR-XIAOYAN-YOUNG-V2/reference.png",
-          "sha256": "1364375cdd9fc646b51b48e05d0726728d47313ea0c7afa97ffa01b7c8252931"
+          "path": "04_每日创作/2026-12-10/HXM-CLOUD-DOT-001/runs/P02-R001/output.png",
+          "sha256": "7e339f5bf9200501fa659009b6e7b408e1360554a33f8dea2e606dc42d6492b4"
         },
         {
-          "path": "04_每日创作/2026-12-10/HXM-CLOUD-DOT-001/refs/vestibule.png",
-          "sha256": "8dd6a6323254b0bfdbe8855ad5c71eecd93939fd49225596e8ee3a70fb1e08eb"
+          "path": "04_每日创作/2026-12-10/HXM-CLOUD-DOT-001/runs/P05-R001/output.png",
+          "sha256": "2f3d16d445f0041ab85f15ce86523ff17ab1ab3f3aa6af46650de2d46cd3eafa"
         }
       ],
       "output_path": "raw/02.png",
-      "output_sha256": "7e339f5bf9200501fa659009b6e7b408e1360554a33f8dea2e606dc42d6492b4",
-      "time": "2026-12-10T12:35:56.745Z",
-      "attempt": "R001",
+      "output_sha256": "f7ca27af0073c08b3ee3c75f6ad184cf220404216139db7ab52d4240064fb047",
+      "time": "2026-12-10T12:45:11.838Z",
+      "attempt": "R002",
       "adopted": true,
       "tool_return": "返回PNG；未提供模型、种子、任务ID。",
-      "raw_observation": "左手托住手机，右指停在下框边，屏幕朝本人；卷袖、领型发簇承接首图。"
+      "raw_observation": "修正版加入与P05一致的椭圆按键及上听筒，右指仍停于下缘、左手托握；屏幕和人物姿势保持。"
     },
     {
       "page": 3,
@@ -75,6 +75,110 @@
       "adopted": true,
       "tool_return": "返回PNG；未提供模型、种子、任务ID。",
       "raw_observation": "板上只有两张纸，左赭黄铜销、右薄荷银灰销；版面无文字，两纸和板都有明确接触与投影。"
+    },
+    {
+      "page": 4,
+      "tool": "dot built-in ImageGen",
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "prompt": "Edit the FIRST supplied colored pencil reference by adding ONE person to the vestibule. Keep the first image's camera, walls, geometry, window positions, DOOR and NOTICEBOARD frozen pixel-identically as far as possible. In particular the wooden board stays flat on rear apricot wall right of navy door, wholly before the right corner, same rectangular silhouette, two same pinned cards not added to any wall. The second reference is the character (one 24-year-old Chinese adult with exact youthful face, tufted short black hair, teal open rolled-sleeve overshirt with left chest pocket, ivory tee, straight dark denim, white shoes with ochre heel). The third reference is the same actual graphite phone with two rear lenses. Put the subject in front of the lower half of the door area, slightly closer to the noticeboard than the cover would show, facing RIGHT to read the right mint sheet; show his three-quarter profile expression of quiet realization: chin lifted slightly toward the mint paper, small closed mouth, gaze aligned with the paper, not looking at the viewer or at phone. He already lowered the phone, held with LEFT hand by left hip and phone rear angled toward his own left thigh, making camera hardware not visible through the hand/body occlusion. Right hand relaxed at side. A head to upper-thigh medium shot by drawing him slightly larger and foregrounding him, but leave the window, board and its cards readable as context fully inside image. No movement of any fixed object, no rotation of the board or change to the wall plane, no lettering, digits, logo, watermark or other figures.",
+      "input_refs": [
+        {
+          "path": "04_每日创作/2026-12-10/HXM-CLOUD-DOT-001/refs/vestibule.png",
+          "sha256": "8dd6a6323254b0bfdbe8855ad5c71eecd93939fd49225596e8ee3a70fb1e08eb"
+        },
+        {
+          "path": "02_资产库/01_人物/CHAR-XIAOYAN-YOUNG-V2/reference.png",
+          "sha256": "1364375cdd9fc646b51b48e05d0726728d47313ea0c7afa97ffa01b7c8252931"
+        },
+        {
+          "path": "04_每日创作/2026-12-10/HXM-CLOUD-DOT-001/raw/06.png",
+          "sha256": "9bae7226c3a61110d65858d0b98b575b6912c8decf713b1a73e171556d46dde1"
+        }
+      ],
+      "output_path": "raw/04.png",
+      "output_sha256": "c8ee40302b1388f9ab7bb809731207c4e47c4340b70e38a8ba71d32935fc1a16",
+      "time": "2026-12-10T12:43:54.719Z",
+      "attempt": "R002",
+      "adopted": true,
+      "tool_return": "返回PNG；未提供模型、种子、任务ID。",
+      "raw_observation": "柜板恢复在同一杏墙正面，右墙转角前有净空。青年托同一手机于左髋，画面视线转向两纸中右侧；手机侧面被指遮挡。"
+    },
+    {
+      "page": 5,
+      "tool": "dot built-in ImageGen",
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "prompt": "Single original portrait colored-pencil editorial comic illustration, 4:5 ratio, one frame, full canvas, no border or empty banner. The first attached image is the ONLY facial/clothing reference: draw ONE copy of the same 24-year-old Chinese man, identical fluffy black hair and youthful face, slim proportions, muted teal open roll-sleeve overshirt, cream round-neck T-shirt, straight dark indigo jeans and white low-top canvas shoes with ochre heel. No glasses, beard or posing at camera. The SECOND attached image is the exact physical vestibule set: warm apricot stucco, tall brown mullioned windows on the left wall, closed navy solid door left on rear wall with visible three brass hinges on its left jamb, brass lever on right edge, brown walnut rectangular noticeboard to the right with exactly two blank vertical rectangular sheets pinned at top center (flax with ochre solid header on left, mint with teal solid header on right), reddish gray terrazzo strips, light from left. Keep recognizable identity, window/door/noticeboard relationships and colors. Fine pencil outlines, warm-white grain, soft colored pencil hatch, not photo, not CGI. Exactly one physical action, true anatomy, coherent body rotation, fingers of natural length, physically supported objects. Do not create text, digits, pseudo-writing, signature, logo, watermark, captions, panels, or extra props. Retain whole image without frame or crop-guide. Tight side medium close-up from the right, young man in profile with slightly tilted head, gaze centered on ONE charcoal graphite smartphone held upright by left hand. Phone display faces him, camera sees it only slightly obliquely; right forefinger pad touches a single blank button-sized zone on lower glass, other fingers softly curled with no overlap artifacts; both thumbs anatomically separate. The phone screen shows a minimal blank 3x3 calendar grid and no symbols at all. Along distant right side behind him, familiar walnut board and two sheets softly visible, no added items. No second phone, no floating UI, no rings.",
+      "input_refs": [
+        {
+          "path": "02_资产库/01_人物/CHAR-XIAOYAN-YOUNG-V2/reference.png",
+          "sha256": "1364375cdd9fc646b51b48e05d0726728d47313ea0c7afa97ffa01b7c8252931"
+        },
+        {
+          "path": "04_每日创作/2026-12-10/HXM-CLOUD-DOT-001/refs/vestibule.png",
+          "sha256": "8dd6a6323254b0bfdbe8855ad5c71eecd93939fd49225596e8ee3a70fb1e08eb"
+        }
+      ],
+      "output_path": "raw/05.png",
+      "output_sha256": "2f3d16d445f0041ab85f15ce86523ff17ab1ab3f3aa6af46650de2d46cd3eafa",
+      "time": "2026-12-10T12:35:56.745Z",
+      "attempt": "R001",
+      "adopted": true,
+      "tool_return": "返回PNG；未提供模型、种子、任务ID。",
+      "raw_observation": "早期曾搁置：P02初版没有椭圆键。改用P02修正版统一实体键，复查后采用：本图门和板位置正确，左手托、右食指触屏，后景纸张未动。原图另保留于本轮output.png供P02修图引用。"
+    },
+    {
+      "page": 6,
+      "tool": "dot built-in ImageGen",
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "prompt": "Single original portrait colored-pencil editorial comic illustration, 4:5 ratio, one frame, full canvas, no border or empty banner. The first attached image is the ONLY facial/clothing reference: draw ONE copy of the same 24-year-old Chinese man, identical fluffy black hair and youthful face, slim proportions, muted teal open roll-sleeve overshirt, cream round-neck T-shirt, straight dark indigo jeans and white low-top canvas shoes with ochre heel. No glasses, beard or posing at camera. The SECOND attached image is the exact physical vestibule set: warm apricot stucco, tall brown mullioned windows on the left wall, closed navy solid door left on rear wall with visible three brass hinges on its left jamb, brass lever on right edge, brown walnut rectangular noticeboard to the right with exactly two blank vertical rectangular sheets pinned at top center (flax with ochre solid header on left, mint with teal solid header on right), reddish gray terrazzo strips, light from left. Keep recognizable identity, window/door/noticeboard relationships and colors. Fine pencil outlines, warm-white grain, soft colored pencil hatch, not photo, not CGI. Exactly one physical action, true anatomy, coherent body rotation, fingers of natural length, physically supported objects. Do not create text, digits, pseudo-writing, signature, logo, watermark, captions, panels, or extra props. Retain whole image without frame or crop-guide. The third reference is ONLY the graphite smartphone back and previously established door scene. Draw a medium three-quarter frontal shot from head to upper knees. The young man has started to leave; still in original vestibule, standing oriented toward the camera but gaze angled downward briefly to his own LEFT pocket. His LEFT hand holds one charcoal graphite smartphone by its top edge, lowering its bottom into the mouth of his own left front jeans pocket. Top upper portion of the device is still visible and the bottom is partly inside the real sewn pocket; the grip and pocket fabric exhibit natural contact. Right arm is ordinary and relaxed along his right thigh, entirely empty, not assisting, smile subtle. One phone only, NO purse, no backpack, no implant, no weird garment openings. Keep the walnut board further behind, occupied by its two papers. Do not reuse the cover pose; composition emphasizes putting the phone away, not camera pose.",
+      "input_refs": [
+        {
+          "path": "02_资产库/01_人物/CHAR-XIAOYAN-YOUNG-V2/reference.png",
+          "sha256": "1364375cdd9fc646b51b48e05d0726728d47313ea0c7afa97ffa01b7c8252931"
+        },
+        {
+          "path": "04_每日创作/2026-12-10/HXM-CLOUD-DOT-001/refs/vestibule.png",
+          "sha256": "8dd6a6323254b0bfdbe8855ad5c71eecd93939fd49225596e8ee3a70fb1e08eb"
+        },
+        {
+          "path": "04_每日创作/2026-12-10/HXM-CLOUD-DOT-001/raw/01.png",
+          "sha256": "60315a79fe09b97fded90f631a5ebe713eef6b888dff670e7f9c9f0c74936425"
+        }
+      ],
+      "output_path": "raw/06.png",
+      "output_sha256": "9bae7226c3a61110d65858d0b98b575b6912c8decf713b1a73e171556d46dde1",
+      "time": "2026-12-10T12:40:28.186Z",
+      "attempt": "R001",
+      "adopted": true,
+      "tool_return": "返回PNG；未提供模型、种子、任务ID。",
+      "raw_observation": "左手将双镜头手机贴着左前袋口收起，手机部分已在袋内，右手空垂；板的下沿局部被身体遮挡。"
+    },
+    {
+      "page": 7,
+      "tool": "dot built-in ImageGen",
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "prompt": "Create a single new original 4:5 portrait editorial story illustration colored in lightly hatched colored pencil on subtly warm white paper, same gentle and finely outlined manner as the supplied ORIGINAL character reference. Use one exact copy of that 24-year-old Chinese young man: recognizable youthful round face, black tousled short hair, no glasses/beard, open teal-green rolled-sleeve overshirt over cream T-shirt, dark indigo straight denim, white low-top canvas shoes with tiny ochre heel. Outdoor small shuttle stop on another day, entirely new setting with no community interior motifs: diffuse sky light, soft blue gray simple painted metal canopy, one straight supporting warm-gray post, a muted Beryl blue narrow vertical timetable case fixed flush onto this post; two simple horizontal color strips, entirely free of text or symbols. Two bands provide separate schedules, not dates drawn as faux text. Gray pavement tiles horizontal on the ground; grassy roadside and soft out of focus hedge, no benches, rails, bus, boards, inside walls or door. Side wide close-enough full figure, young man stands naturally beside the fixed case, shoulders and hips point at sign in comfortable profile toward right, both flat shoes clearly grounded. Both hands empty and lowered, read it quietly, visible line of sight from eyes to schedule. Nothing floats. No caption, writing, numerals, logos, watermark, lettering, extra person, or panels.",
+      "input_refs": [
+        {
+          "path": "02_资产库/01_人物/CHAR-XIAOYAN-YOUNG-V2/reference.png",
+          "sha256": "1364375cdd9fc646b51b48e05d0726728d47313ea0c7afa97ffa01b7c8252931"
+        }
+      ],
+      "output_path": "raw/07.png",
+      "output_sha256": "7551c97b37d23842bb08dacb471dafa8275943e9b7f16aa0032abcb4a2485c90",
+      "time": "2026-12-10T12:40:28.186Z",
+      "attempt": "R001",
+      "adopted": true,
+      "tool_return": "返回PNG；未提供模型、种子、任务ID。",
+      "raw_observation": "青年侧身看昨天门廊之外的时刻框，双鞋平踏地砖，站棚立柱立在螺栓底板上，双窗色条无伪字。"
     },
     {
       "page": 8,

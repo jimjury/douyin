@@ -1,0 +1,29 @@
+{
+  "page": 4,
+  "tool": "dot built-in ImageGen",
+  "model": null,
+  "seed": null,
+  "task_id": null,
+  "prompt": "Edit the FIRST supplied colored pencil reference by adding ONE person to the vestibule. Keep the first image's camera, walls, geometry, window positions, DOOR and NOTICEBOARD frozen pixel-identically as far as possible. In particular the wooden board stays flat on rear apricot wall right of navy door, wholly before the right corner, same rectangular silhouette, two same pinned cards not added to any wall. The second reference is the character (one 24-year-old Chinese adult with exact youthful face, tufted short black hair, teal open rolled-sleeve overshirt with left chest pocket, ivory tee, straight dark denim, white shoes with ochre heel). The third reference is the same actual graphite phone with two rear lenses. Put the subject in front of the lower half of the door area, slightly closer to the noticeboard than the cover would show, facing RIGHT to read the right mint sheet; show his three-quarter profile expression of quiet realization: chin lifted slightly toward the mint paper, small closed mouth, gaze aligned with the paper, not looking at the viewer or at phone. He already lowered the phone, held with LEFT hand by left hip and phone rear angled toward his own left thigh, making camera hardware not visible through the hand/body occlusion. Right hand relaxed at side. A head to upper-thigh medium shot by drawing him slightly larger and foregrounding him, but leave the window, board and its cards readable as context fully inside image. No movement of any fixed object, no rotation of the board or change to the wall plane, no lettering, digits, logo, watermark or other figures.",
+  "input_refs": [
+    {
+      "path": "04_每日创作/2026-12-10/HXM-CLOUD-DOT-001/refs/vestibule.png",
+      "sha256": "8dd6a6323254b0bfdbe8855ad5c71eecd93939fd49225596e8ee3a70fb1e08eb"
+    },
+    {
+      "path": "02_资产库/01_人物/CHAR-XIAOYAN-YOUNG-V2/reference.png",
+      "sha256": "1364375cdd9fc646b51b48e05d0726728d47313ea0c7afa97ffa01b7c8252931"
+    },
+    {
+      "path": "04_每日创作/2026-12-10/HXM-CLOUD-DOT-001/raw/06.png",
+      "sha256": "9bae7226c3a61110d65858d0b98b575b6912c8decf713b1a73e171556d46dde1"
+    }
+  ],
+  "output_path": "raw/04.png",
+  "output_sha256": "c8ee40302b1388f9ab7bb809731207c4e47c4340b70e38a8ba71d32935fc1a16",
+  "time": "2026-12-10T12:43:54.719Z",
+  "attempt": "R002",
+  "adopted": true,
+  "tool_return": "返回PNG；未提供模型、种子、任务ID。",
+  "raw_observation": "柜板恢复在同一杏墙正面，右墙转角前有净空。青年托同一手机于左髋，画面视线转向两纸中右侧；手机侧面被指遮挡。"
+}
