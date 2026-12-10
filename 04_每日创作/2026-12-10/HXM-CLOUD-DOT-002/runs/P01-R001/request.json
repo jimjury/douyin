@@ -18,7 +18,9 @@
   ],
   "output_path": "runs/P01-R001/output.png",
   "output_sha256": "06161c43a5c8ef4a171a7d36a21621f99d63a558016907943eee3a8c5a9afb80",
-  "review_status": "pending_final_selection",
-  "adopted": false,
-  "raw_observation": "全身左右脚接触可辨，铜蓝两板同场，两条绿短条视觉等长，角色看向牌；待整套复核。"
+  "review_status": "raw_selected_requires_final_review",
+  "adopted": true,
+  "page": 1,
+  "attempt": "R001",
+  "raw_observation": "全景同框，人物朝两条绿短条所处的两板，空手，双脚与影相接。"
 }

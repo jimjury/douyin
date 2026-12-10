@@ -1,0 +1,13 @@
+{
+  "prompt": "Single original portrait 4:5 warm-white textured colored-pencil editorial comic with softly hatched outlines. First reference is the actual character to match: one clearly 24-year-old Chinese man with youthful face, short tousled dark hair, muted-teal open rolled sleeve overshirt, cream round-neck T-shirt, straight dark-indigo jeans, white canvas shoes with ochre heel. Preserve character, coherent hands, clothing and age. No other people, text, writing marks, numbers, logo, signature, watermark or graphic layout. Side-front waist-up from NEAR LEFT at same outdoor terracotta stepped plaza of second attached reference. We are seeing the blue side of this same session in a closer crop with blue flat rectangular display front on the right. The upper ochre band is 90% inner width; tiny green lower rectangle is 8.5% of inner width and left-aligned with it, stick closely to original board model. Orange board may be left of the viewpoint OUTSIDE frame, no duplicate. Man is at left foreground, lightly lifts left palm to demonstrate both stripes, with open fingers below both bars and not obscuring them, looking toward green band; right hand free relaxed not necessarily in frame. Central single dark post under the blue board, with stone base naturally below frame. Sky and same red brick step recognizable, no words. Camera emphasizes raised hand and change of insight, not standing posed.",
+  "refs": [
+    "02_资产库/01_人物/CHAR-XIAOYAN-YOUNG-V2/reference.png",
+    "04_每日创作/2026-12-10/HXM-CLOUD-DOT-002/refs/check-in-court.png"
+  ],
+  "model": null,
+  "seed": null,
+  "task_id": null,
+  "tool": "dot built-in ImageGen",
+  "time": "2026-12-10T13:09:58.182Z",
+  "output_format": "PNG"
+}

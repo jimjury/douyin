@@ -18,7 +18,9 @@
   ],
   "output_path": "runs/P04-R001/output.png",
   "output_sha256": "a0f31b53502b1e32cefa60b41cd4094b83322d43db1de6b3c31a7f2b5e149168",
-  "review_status": "pending_final_selection",
-  "adopted": false,
-  "raw_observation": "蓝框同尺度宽约928像素，绿短条约73像素，赭长条约784像素，示意约十比一；与铜框短条同量级。"
+  "review_status": "raw_selected_requires_final_review",
+  "adopted": true,
+  "page": 4,
+  "attempt": "R001",
+  "raw_observation": "蓝框长条约784 px、短条约73 px。两框在两页均约928 px宽，比较尺度接近。"
 }

@@ -1,0 +1,209 @@
+{
+  "scope": "当前采用的真底图及原样输入。尝试均在 runs。",
+  "pages": [
+    {
+      "prompt": "Single 4:5 colored-pencil Chinese editorial comic; warm paper, paper grain, fine layered pencil hatching. The first attached image is the original character reference, one 24-year-old Chinese man with slim normal adult proportions, friendly youthful face, tousled short black hair with little tuft, green open rolled-sleeve overshirt, cream T-shirt, straight dark indigo jeans and white sneakers with ochre heel. The second attached image is the precise existing corrected outdoor community reading plaza continuity master; use its exact structure, sandy gray paving, brick-red staircase, copper frame on left and slate-blue frame on right, straight metal single posts, rectangular stone footings. Rows are single flat colored rectangles: ochre top, slate teal bottom. Do not add people in shots that don't need people. No typography, real or invented glyph, number, logo, or watermark. Use the SECOND image as base to preserve fixed object dimensions and chart geometry exactly, including the small lower bars, no changes whatsoever to those bars. Only insert the character in front of the left edge of the copper board without covering its existing tiny bars, full body in side three-quarter profile facing toward both boards. Looking at the green marks, with empty relaxed hands and knees aligned with the fully grounded shoes. Crop nowhere on body. No extra furniture or pose.",
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "tool": "dot built-in ImageGen",
+      "time": "2026-12-10T13:04:30.520Z",
+      "output_format": "PNG",
+      "input_refs": [
+        {
+          "path": "02_资产库/01_人物/CHAR-XIAOYAN-YOUNG-V2/reference.png",
+          "sha256": "1364375cdd9fc646b51b48e05d0726728d47313ea0c7afa97ffa01b7c8252931"
+        },
+        {
+          "path": "04_每日创作/2026-12-10/HXM-CLOUD-DOT-002/refs/check-in-court.png",
+          "sha256": "5c06ca55c85762e8b7e395c407f23d3893a4a46ffb0e2c353ae96ed5a6090312"
+        }
+      ],
+      "output_path": "raw/01.png",
+      "output_sha256": "06161c43a5c8ef4a171a7d36a21621f99d63a558016907943eee3a8c5a9afb80",
+      "review_status": "raw_selected_requires_final_review",
+      "adopted": true,
+      "page": 1,
+      "attempt": "R001",
+      "raw_observation": "全景同框，人物朝两条绿短条所处的两板，空手，双脚与影相接。"
+    },
+    {
+      "prompt": "Single 4:5 colored-pencil Chinese editorial comic; warm paper, paper grain, fine layered pencil hatching. The first attached image is the original character reference, one 24-year-old Chinese man with slim normal adult proportions, friendly youthful face, tousled short black hair with little tuft, green open rolled-sleeve overshirt, cream T-shirt, straight dark indigo jeans and white sneakers with ochre heel. The second attached image is the precise existing corrected outdoor community reading plaza continuity master; use its exact structure, sandy gray paving, brick-red staircase, copper frame on left and slate-blue frame on right, straight metal single posts, rectangular stone footings. Rows are single flat colored rectangles: ochre top, slate teal bottom. Do not add people in shots that don't need people. No typography, real or invented glyph, number, logo, or watermark. Medium over the character's left shoulder at the far left side, he indicates the short ochre row on the copper board with his right index hovering but not touching; only the same chart marks as master, left copper two short equal bars, right red ochre long and tiny teal. Both greens equal unit. No character mirror, heels and feet naturally outside medium crop. Right elbow correctly attached to right arm, aim readable.",
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "tool": "dot built-in ImageGen",
+      "time": "2026-12-10T13:04:30.520Z",
+      "output_format": "PNG",
+      "input_refs": [
+        {
+          "path": "02_资产库/01_人物/CHAR-XIAOYAN-YOUNG-V2/reference.png",
+          "sha256": "1364375cdd9fc646b51b48e05d0726728d47313ea0c7afa97ffa01b7c8252931"
+        },
+        {
+          "path": "04_每日创作/2026-12-10/HXM-CLOUD-DOT-002/refs/check-in-court.png",
+          "sha256": "5c06ca55c85762e8b7e395c407f23d3893a4a46ffb0e2c353ae96ed5a6090312"
+        }
+      ],
+      "output_path": "raw/02.png",
+      "output_sha256": "06a11e2879488c592845443d9dfab8724c1882e7f83823e4646171adc9609263",
+      "review_status": "raw_selected_requires_final_review",
+      "adopted": true,
+      "page": 2,
+      "attempt": "R001",
+      "raw_observation": "左手食指抬起指向铜框上排，右手空垂，脸略转向读者；两条绿短条保持等长。"
+    },
+    {
+      "prompt": "Single 4:5 colored-pencil Chinese editorial comic; warm paper, paper grain, fine layered pencil hatching. The first attached image is the original character reference, one 24-year-old Chinese man with slim normal adult proportions, friendly youthful face, tousled short black hair with little tuft, green open rolled-sleeve overshirt, cream T-shirt, straight dark indigo jeans and white sneakers with ochre heel. The second attached image is the precise existing corrected outdoor community reading plaza continuity master; use its exact structure, sandy gray paving, brick-red staircase, copper frame on left and slate-blue frame on right, straight metal single posts, rectangular stone footings. Rows are single flat colored rectangles: ochre top, slate teal bottom. Do not add people in shots that don't need people. No typography, real or invented glyph, number, logo, or watermark. New front-facing optical close view of the LEFT copper board ONLY, no human and no fingers. Match master physical panel: same copper rim, ivory board, tiny raised steps out of focus, same central charcoal support below. Show two identical-size very short rectangular color marks near left, aligned: one ochre at top and one teal beneath. Both marks have width exactly about 8.5% of the inner board width, and the same height. No other data or mark. Entire original rim within view, centered. This is not a reference sheet.",
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "tool": "dot built-in ImageGen",
+      "time": "2026-12-10T13:04:30.520Z",
+      "output_format": "PNG",
+      "input_refs": [
+        {
+          "path": "02_资产库/01_人物/CHAR-XIAOYAN-YOUNG-V2/reference.png",
+          "sha256": "1364375cdd9fc646b51b48e05d0726728d47313ea0c7afa97ffa01b7c8252931"
+        },
+        {
+          "path": "04_每日创作/2026-12-10/HXM-CLOUD-DOT-002/refs/check-in-court.png",
+          "sha256": "5c06ca55c85762e8b7e395c407f23d3893a4a46ffb0e2c353ae96ed5a6090312"
+        }
+      ],
+      "output_path": "raw/03.png",
+      "output_sha256": "fce93617c849bdeea338266738e2ee82e3d985937bb7f1196bfcb063ea445d41",
+      "review_status": "raw_selected_requires_final_review",
+      "adopted": true,
+      "page": 3,
+      "attempt": "R001",
+      "raw_observation": "铜框两短条宽约75 px、上下等长并左缘对齐，一柱一石座。"
+    },
+    {
+      "prompt": "Single 4:5 colored-pencil Chinese editorial comic; warm paper, paper grain, fine layered pencil hatching. The first attached image is the original character reference, one 24-year-old Chinese man with slim normal adult proportions, friendly youthful face, tousled short black hair with little tuft, green open rolled-sleeve overshirt, cream T-shirt, straight dark indigo jeans and white sneakers with ochre heel. The second attached image is the precise existing corrected outdoor community reading plaza continuity master; use its exact structure, sandy gray paving, brick-red staircase, copper frame on left and slate-blue frame on right, straight metal single posts, rectangular stone footings. Rows are single flat colored rectangles: ochre top, slate teal bottom. Do not add people in shots that don't need people. No typography, real or invented glyph, number, logo, or watermark. New front-facing optical close view of the RIGHT mineral-blue board ONLY, no human and no fingers. Leave the board identical to master, whole blue rectangular rim visible with same central charcoal post below. Two perfectly left-aligned bands: long ochre UPPER band spans 90% inner board width; tiny muted teal LOWER rectangular band spans 8.5-9% inner board width. Match the previous shot same board apparent scale, color width, chart size and thickness. The board occupies about 80% of frame width. Copper board beyond left crop. No other bars or marks.",
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "tool": "dot built-in ImageGen",
+      "time": "2026-12-10T13:04:30.520Z",
+      "output_format": "PNG",
+      "input_refs": [
+        {
+          "path": "02_资产库/01_人物/CHAR-XIAOYAN-YOUNG-V2/reference.png",
+          "sha256": "1364375cdd9fc646b51b48e05d0726728d47313ea0c7afa97ffa01b7c8252931"
+        },
+        {
+          "path": "04_每日创作/2026-12-10/HXM-CLOUD-DOT-002/refs/check-in-court.png",
+          "sha256": "5c06ca55c85762e8b7e395c407f23d3893a4a46ffb0e2c353ae96ed5a6090312"
+        }
+      ],
+      "output_path": "raw/04.png",
+      "output_sha256": "a0f31b53502b1e32cefa60b41cd4094b83322d43db1de6b3c31a7f2b5e149168",
+      "review_status": "raw_selected_requires_final_review",
+      "adopted": true,
+      "page": 4,
+      "attempt": "R001",
+      "raw_observation": "蓝框长条约784 px、短条约73 px。两框在两页均约928 px宽，比较尺度接近。"
+    },
+    {
+      "prompt": "Single original portrait 4:5 warm-white textured colored-pencil editorial comic with softly hatched outlines. First reference is the actual character to match: one clearly 24-year-old Chinese man with youthful face, short tousled dark hair, muted-teal open rolled sleeve overshirt, cream round-neck T-shirt, straight dark-indigo jeans, white canvas shoes with ochre heel. Preserve character, coherent hands, clothing and age. No other people, text, writing marks, numbers, logo, signature, watermark or graphic layout. Side-front waist-up from NEAR LEFT at same outdoor terracotta stepped plaza of second attached reference. We are seeing the blue side of this same session in a closer crop with blue flat rectangular display front on the right. The upper ochre band is 90% inner width; tiny green lower rectangle is 8.5% of inner width and left-aligned with it, stick closely to original board model. Orange board may be left of the viewpoint OUTSIDE frame, no duplicate. Man is at left foreground, lightly lifts left palm to demonstrate both stripes, with open fingers below both bars and not obscuring them, looking toward green band; right hand free relaxed not necessarily in frame. Central single dark post under the blue board, with stone base naturally below frame. Sky and same red brick step recognizable, no words. Camera emphasizes raised hand and change of insight, not standing posed.",
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "tool": "dot built-in ImageGen",
+      "time": "2026-12-10T13:09:58.182Z",
+      "output_format": "PNG",
+      "input_refs": [
+        {
+          "path": "02_资产库/01_人物/CHAR-XIAOYAN-YOUNG-V2/reference.png",
+          "sha256": "1364375cdd9fc646b51b48e05d0726728d47313ea0c7afa97ffa01b7c8252931"
+        },
+        {
+          "path": "04_每日创作/2026-12-10/HXM-CLOUD-DOT-002/refs/check-in-court.png",
+          "sha256": "5c06ca55c85762e8b7e395c407f23d3893a4a46ffb0e2c353ae96ed5a6090312"
+        }
+      ],
+      "output_path": "raw/05.png",
+      "output_sha256": "93d5f4672b3c2a5c658991ad2623f864617c453e24634b253d83534787d06e64",
+      "review_status": "raw_selected_requires_final_review",
+      "adopted": true,
+      "page": 5,
+      "attempt": "R001",
+      "raw_observation": "蓝框近景左掌轻抬不压板不遮色条，短绿在长赭下方，铜框未进入同轴镜头。"
+    },
+    {
+      "prompt": "Single 4:5 colored-pencil Chinese editorial comic; warm paper, paper grain, fine layered pencil hatching. The first attached image is the original character reference, one 24-year-old Chinese man with slim normal adult proportions, friendly youthful face, tousled short black hair with little tuft, green open rolled-sleeve overshirt, cream T-shirt, straight dark indigo jeans and white sneakers with ochre heel. The second attached image is the precise existing corrected outdoor community reading plaza continuity master; use its exact structure, sandy gray paving, brick-red staircase, copper frame on left and slate-blue frame on right, straight metal single posts, rectangular stone footings. Rows are single flat colored rectangles: ochre top, slate teal bottom. Do not add people in shots that don't need people. No typography, real or invented glyph, number, logo, or watermark. Use same atmosphere and terrace steps, change camera to the RIGHT neighboring setup zone with both boards outside the frame left. One fully open moss-green folding chair, one young man full body BESIDE it with his right palm resting lightly on top of its backrest, left hand relaxed, head angled naturally toward seat, both shoes flat. Chair has ordinary X steel braces and four rubber feet planted in perspective, complete chair and human fit in one scene. Do not add more chairs. Soft shadows and no overlap of feet or chair frames.",
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "tool": "dot built-in ImageGen",
+      "time": "2026-12-10T13:04:30.520Z",
+      "output_format": "PNG",
+      "input_refs": [
+        {
+          "path": "02_资产库/01_人物/CHAR-XIAOYAN-YOUNG-V2/reference.png",
+          "sha256": "1364375cdd9fc646b51b48e05d0726728d47313ea0c7afa97ffa01b7c8252931"
+        },
+        {
+          "path": "04_每日创作/2026-12-10/HXM-CLOUD-DOT-002/refs/check-in-court.png",
+          "sha256": "5c06ca55c85762e8b7e395c407f23d3893a4a46ffb0e2c353ae96ed5a6090312"
+        }
+      ],
+      "output_path": "raw/06.png",
+      "output_sha256": "38b2790aeeac1de27a9f07c470ef22c94791b049ad44b47952f4a7e398d7aa94",
+      "review_status": "raw_selected_requires_final_review",
+      "adopted": true,
+      "page": 6,
+      "attempt": "R001",
+      "raw_observation": "一把展开的墨绿折椅，四脚和横撑可见，人物右手贴椅背，双脚分立与椅脚不冲突。"
+    },
+    {
+      "prompt": "Single original portrait 4:5 warm-white textured colored-pencil editorial comic with softly hatched outlines. First reference is the actual character to match: one clearly 24-year-old Chinese man with youthful face, short tousled dark hair, muted-teal open rolled sleeve overshirt, cream round-neck T-shirt, straight dark-indigo jeans, white canvas shoes with ochre heel. Preserve character, coherent hands, clothing and age. No other people, text, writing marks, numbers, logo, signature, watermark or graphic layout. Clearly distinct interior education scene on a later day, no boards, terracotta, garden, armchairs or outdoor area. Warm daylight falls from offscreen left onto plain matte desaturated blue wall. A simple pale sand-colored METAL homework intake tray fixed to the blue wall at young man's waist, horizontal floor lip with one correctly supported blank warm-gray assignment sheet resting in it, no others. Side rear three-quarter view above knee of the original man, eye and head inclined down toward tray, right hand fingertip and thumb lightly touch the top near corner of one supported sheet but do not cover fingers or lift the object. Left arm hangs naturally freely at side; one realistic person in open rolled teal overshirt, cream T, straight denim, natural shoulder and elbow. Do not put text or strokes on paper. Make this unambiguously a wall-mounted hand-in slot, not a mailbox, no window required.",
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "tool": "dot built-in ImageGen",
+      "time": "2026-12-10T13:09:58.184Z",
+      "output_format": "PNG",
+      "input_refs": [
+        {
+          "path": "02_资产库/01_人物/CHAR-XIAOYAN-YOUNG-V2/reference.png",
+          "sha256": "1364375cdd9fc646b51b48e05d0726728d47313ea0c7afa97ffa01b7c8252931"
+        }
+      ],
+      "output_path": "raw/07.png",
+      "output_sha256": "cdf6a185ed28d642eb3b78216e903802f96bece2dd5d14f0d118b222a48d3029",
+      "review_status": "raw_selected_requires_final_review",
+      "adopted": true,
+      "page": 7,
+      "attempt": "R001",
+      "raw_observation": "换到雾蓝墙一纸收件槽，左手捏纸角，右手空垂，纸托在螺栓固定的托盘里。"
+    },
+    {
+      "prompt": "Edit the first displayed comic image only, preserving composition, character, anatomy, outdoor terracotta steps, pens, supports, framing and colors. The second image is the original matched display board reference and shows the correct LONG ochre stripe across the whole top row of the right blue-framed panel. In the first image the visible ochre stripe stops just before the young man's black hair, incorrectly leaving a small gap. Extend that existing top ochre band to the RIGHT until it runs BEHIND his head, visually occluded exactly at the contour of his hair; the bar continues physically behind opaque hair and is NOT drawn over the hair. At the far right it remains hidden by him until the panel ends. Keep its left edge and both other stripe thicknesses exactly as-is. Keep two teal dashes identical, copper top short stripe unchanged, no added text or people, and no new marks other than the extension. Preserve the exact hand, graphite-purple pencil, and pose.",
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "tool": "dot built-in ImageGen",
+      "time": "2026-12-10T13:09:37.876Z",
+      "output_format": "PNG",
+      "input_refs": [
+        {
+          "path": "04_每日创作/2026-12-10/HXM-CLOUD-DOT-002/runs/P08-R001/output.png",
+          "sha256": "0329438e8278ec7d7c44327a782eb4459ff4d118dd74207cafb3884cdaf501bc"
+        },
+        {
+          "path": "04_每日创作/2026-12-10/HXM-CLOUD-DOT-002/refs/check-in-court.png",
+          "sha256": "5c06ca55c85762e8b7e395c407f23d3893a4a46ffb0e2c353ae96ed5a6090312"
+        }
+      ],
+      "output_path": "raw/08.png",
+      "output_sha256": "7ab110459adaea15c6c8b91e9503495ca8ad6e8ee45eb2b5bcc8d4621359a9b9",
+      "review_status": "raw_selected_requires_final_review",
+      "adopted": true,
+      "page": 8,
+      "attempt": "R002",
+      "raw_observation": "右板长条延伸到发缘后方，右框边仍连接清楚，整图两条绿短仍相同。脚分开落地，右手握紫色短铅笔。"
+    }
+  ]
+}

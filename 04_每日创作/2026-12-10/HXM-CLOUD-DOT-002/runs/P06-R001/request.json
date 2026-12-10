@@ -18,7 +18,9 @@
   ],
   "output_path": "runs/P06-R001/output.png",
   "output_sha256": "38b2790aeeac1de27a9f07c470ef22c94791b049ad44b47952f4a7e398d7aa94",
-  "review_status": "pending_final_selection",
-  "adopted": false,
-  "raw_observation": "实际只画一把折椅，四个脚帽有落地，右掌轻按椅背，人物双鞋各自落地。"
+  "review_status": "raw_selected_requires_final_review",
+  "adopted": true,
+  "page": 6,
+  "attempt": "R001",
+  "raw_observation": "一把展开的墨绿折椅，四脚和横撑可见，人物右手贴椅背，双脚分立与椅脚不冲突。"
 }

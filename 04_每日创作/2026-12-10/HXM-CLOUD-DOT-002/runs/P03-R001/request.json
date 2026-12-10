@@ -18,7 +18,9 @@
   ],
   "output_path": "runs/P03-R001/output.png",
   "output_sha256": "fce93617c849bdeea338266738e2ee82e3d985937bb7f1196bfcb063ea445d41",
-  "review_status": "pending_final_selection",
-  "adopted": false,
-  "raw_observation": "铜框正视，两条约75像素长，左端对齐，橙上绿下；一柱一石座，画面无字。"
+  "review_status": "raw_selected_requires_final_review",
+  "adopted": true,
+  "page": 3,
+  "attempt": "R001",
+  "raw_observation": "铜框两短条宽约75 px、上下等长并左缘对齐，一柱一石座。"
 }
