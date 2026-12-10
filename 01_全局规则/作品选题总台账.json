@@ -66,10 +66,10 @@
       "mechanism": "进入视野的样本已经经过结果筛选",
       "boundary": "失败经历也不能自动证明方法无效，要比较条件和资料缺口",
       "difference": "与反例检验不同，专讲成功样本经结果筛选的可见性。",
-      "status": "claimed",
+      "status": "candidate_unpublished",
       "claimed_by": "cloud-dot",
       "source": "04_主题稿/新批50篇主题策划稿.md",
-      "work_id": null
+      "work_id": "HXM-CLOUD-DOT-005"
     },
     {
       "id": "DOT-006",
@@ -759,6 +759,32 @@
           "罐和纸杯静物近景",
           "向龙头稳托单杯",
           "独立雨棚沿水迹"
+        ]
+      }
+    },
+    {
+      "id": "HXM-CLOUD-DOT-005",
+      "topic_id": "DOT-005",
+      "title": "只看上台的人，我差点把路想得太简单",
+      "path": "04_每日创作/2026-12-10/HXM-CLOUD-DOT-005",
+      "status": "candidate_unpublished",
+      "published": false,
+      "visual_world": {
+        "world_key": "PLUM-CURTAIN-GALLERY-MIC",
+        "event_key": "SELECTED_EXHIBITORS_MIC_GATE",
+        "primary_setting": "浅橡木低台、烟梅色丝绒单侧幕、单只黑话筒的社区展览发言区。",
+        "core_props": [
+          "固定单支圆底话筒",
+          "烟梅色侧幕",
+          "青年棕色软皮本",
+          "灰蓝窄服务柜"
+        ],
+        "composition_signatures": [
+          "贴舞台前缘看向发言者",
+          "观众侧记笔记",
+          "面向空台单麦",
+          "柜面实改一句话",
+          "终点跑道示意"
         ]
       }
     }

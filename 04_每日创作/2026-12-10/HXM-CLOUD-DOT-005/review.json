@@ -1,46 +1,145 @@
 {
-  "status": "pending",
-  "actual_images_viewed": false,
-  "plan_sha256": null,
-  "pages": [],
-  "transitions": [],
+  "status": "passed",
+  "actual_images_viewed": true,
+  "plan_sha256": "02665f0eff3bb3e9033d8032034738dba81f618b3b53c25262605ccf0c739913",
+  "manifest_sha256": "f7880adf9d121135a1d321f0a9e07495700e3827ec7f724210f543e77672057e",
+  "pages": [
+    {
+      "page": 1,
+      "sha256": "3fb6fd7561128086bfbdeeee2cbe7f8b6cc2494d509111328d9f147c5e148673",
+      "observation": "封面文字明确三人轮流，镜头只呈现其中一次；一位砖红衣发言者面对单支麦。",
+      "physical_evidence": "两鞋承于一阶木台，身体自然直立；麦头与嘴分开，圆底贴台，线沿台后落。"
+    },
+    {
+      "page": 2,
+      "sha256": "808f28a8ca6056b2488c26b33d68cedd25c186f7976126b4b9a012a1b469f41d",
+      "observation": "小草图方法和亲手入本都兑现；直接回看原人物参考，眉眼及双眼下没有新痣点。",
+      "physical_evidence": "左手从本底稳托，右手以单灰笔接触本人朝向的页；卷袖无断裂。"
+    },
+    {
+      "page": 3,
+      "sha256": "f3f5fa72013d8e05019a821ffb727ea46b078664a3bdc5f6a4137c068c74c283",
+      "observation": "先选再邀的筛选门槛明写；齐肩发工作人员在右侧答，原青年在左侧听。",
+      "physical_evidence": "两人分居灰蓝柜台两面，身体和目光相对；柜面右端的规则卡贴面。"
+    },
+    {
+      "page": 4,
+      "sha256": "3ca4b63e243859bbcf52bda931aec518007e406c5e59cbff2f6acb7efb88f45d",
+      "observation": "空台没有替未获邀请的人做假肖像；单麦位置、声头方向和左帘与首页对应。",
+      "physical_evidence": "低斜机位木纹朝远处收，话筒脚贴台、线垂到台后。"
+    },
+    {
+      "page": 5,
+      "sha256": "0ae8fd32da44c389444a5fbb9b99c10702a991746bc1c9b8e436f315b212ecdb",
+      "observation": "只问公开标准和匿名汇总；图只呈现规则卡，没有一张带姓名的投稿纸。",
+      "physical_evidence": "同一右端奶油薄卡四角在灰蓝台面内，底边投影紧贴。"
+    },
+    {
+      "page": 6,
+      "sha256": "36365860b4a8dc31d99a1bcffd0263c4e52ef8b866df204ce008c75fb78362ef",
+      "observation": "划掉保证的动作真实可读；短乱线既非实名也非生图文字。",
+      "physical_evidence": "从主角本人上方看，右指握笔，左掌压页，灰笔尖与划痕相接、棕本平落。"
+    },
+    {
+      "page": 7,
+      "sha256": "654161f9201717a68391a32d4e3d143bd119f8ac6457e6ee9d5d4ab316033c40",
+      "observation": "只说几个人达标后的经历，没推广给所有跑者；运动场景脱离美术展。",
+      "physical_evidence": "橙横梁双脚接地有底座，跑者前脚贴地后跟抬起，肩髋同向，无成绩数字。"
+    },
+    {
+      "page": 8,
+      "sha256": "f270eb187264a98cdd857498bb91fbf3dd812033c1cdd836c93afa53f1e780f2",
+      "observation": "闭本退回台下，末句给下次听秘诀时能问的问题。",
+      "physical_evidence": "右手牢握闭合棕本，身体未穿进帘或登台。舞台右侧原麦独立落底，线同方向。"
+    }
+  ],
+  "transitions": [
+    {
+      "from": 1,
+      "to": 2,
+      "observation": "由台上发言切台下记录，烟梅幕、亮木台仍可对应；棕本与灰笔首次进镜。"
+    },
+    {
+      "from": 2,
+      "to": 3,
+      "observation": "散场后转到场侧柜台，不误把同色短帘当舞台上的长幕；本子暂收。"
+    },
+    {
+      "from": 3,
+      "to": 4,
+      "observation": "以转场后的空台插镜回应谁没被邀请，支架仍在原处，发言者已下台。"
+    },
+    {
+      "from": 4,
+      "to": 5,
+      "observation": "从空台回到柜面右端，工作人员肩线和短帘退焦，米色卡与第三页是同一张。"
+    },
+    {
+      "from": 5,
+      "to": 6,
+      "observation": "往灰蓝柜台近侧切，本子与灰笔回到本人手边，右端规则卡在镜外。"
+    },
+    {
+      "from": 6,
+      "to": 7,
+      "observation": "舞台故事暂离；跑者、脚下碎石与新色调形成独立类比，没带入本子或规定。"
+    },
+    {
+      "from": 7,
+      "to": 8,
+      "observation": "从独立类比切回同日馆内，烟梅幕与单麦复现，合上的棕本承接第六页。"
+    }
+  ],
   "criteria": {
     "depth": {
-      "status": "pending",
-      "evidence": ""
+      "status": "passed",
+      "evidence": "用明确的“先选后邀”说明按结果筛选，把入选者做法与采用此做法的入选概率分开。未虚构参与分母。"
     },
     "hook": {
-      "status": "pending",
-      "evidence": ""
+      "status": "passed",
+      "evidence": "轮流发言加“照做就能”三行钩子。次页交代草稿操作，三页当场给邀请门槛。"
     },
     "payoff": {
-      "status": "pending",
-      "evidence": ""
+      "status": "passed",
+      "evidence": "P6 实际划掉过度保证；P7 只举几位达标者作为迁移；P8 落到“谁没机会讲”和怎么试。"
     },
     "anatomy": {
-      "status": "pending",
-      "evidence": ""
+      "status": "passed",
+      "evidence": "把 P2 三分之四脸直接对照原图，眼下无新点；检查 P6 双手、P7 步态及 P8 持本。"
     },
     "physical": {
-      "status": "pending",
-      "evidence": ""
+      "status": "passed",
+      "evidence": "圆底麦架、鞋、单卡、棕本、笔尖与橙梁都有对应真实支撑、接触与方向。"
     },
     "continuity": {
-      "status": "pending",
-      "evidence": ""
+      "status": "passed",
+      "evidence": "横查舞台 1/2/4/8、柜台与规则卡 3/5/6、棕本与灰笔 2/6/8；八页逐对查验。"
     },
     "typography": {
-      "status": "pending",
-      "evidence": ""
+      "status": "passed",
+      "evidence": "八页 1086×1448；改过的 1/7 页重新开大图，另六页 SHA 对比未变。所有三行字清楚、细框未与图文相交。"
     },
     "novelty": {
-      "status": "pending",
-      "evidence": ""
+      "status": "passed",
+      "evidence": "对照前四篇封面实图缩览；低台、幕边单麦和发言者替代墙报、户外对照牌、挂轨和补水区。"
     }
   },
-  "defects": [],
-  "platform_preview": "pending",
-  "music_audition": "pending",
-  "published": false,
-  "manifest_sha256": null
+  "defects": [
+    {
+      "defect": "柜台初稿墙上新增六张画",
+      "status": "closed",
+      "resolution": "R002 移除所有墙画，保留同一柜、短帘和薄卡。P3/5 最终无画框、无实名材料。"
+    },
+    {
+      "defect": "P6 第一稿反视角使执笔左右手不延续",
+      "status": "closed",
+      "resolution": "R006 改为本人视角，右手执笔，左手压页；与 P2 横查。"
+    },
+    {
+      "defect": "第一版封面轮次不直观，迁移句易误读为所有达标者",
+      "status": "closed",
+      "resolution": "第二版 P1 明确轮流并与 P6 划掉保证相衔接；P7 明确只是几个人的发言。这两页重新打开大图。"
+    }
+  ],
+  "published": false
 }
