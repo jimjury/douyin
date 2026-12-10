@@ -1,0 +1,326 @@
+{
+  "scope": "初次交付白名单与SHA快照，不是后续作品验收；新作更新需另记录自己的checksums。",
+  "date": "2026-12-10",
+  "files": [
+    {
+      "path": ".gitignore",
+      "bytes": 164,
+      "sha256": "74c98fb5349982953b90a865ea50c6ef7afd4257666a4c1dd735df90bf2bb7c6"
+    },
+    {
+      "path": "01_全局规则/作品选题总台账.json",
+      "bytes": 115809,
+      "sha256": "9b699c38b8b3125f2b7244d2d9d246f026b4b0d0d0abaf42e854419523c0f0de"
+    },
+    {
+      "path": "01_全局规则/公开无人物名与自动质检.md",
+      "bytes": 3649,
+      "sha256": "bee426565e4e8d725d0c7a905a6d521f16fd2556a93994a3ea7c3468982b092b"
+    },
+    {
+      "path": "01_全局规则/叙事分镜与场景统筹.md",
+      "bytes": 4735,
+      "sha256": "f75a42bd24387172ed51b7e019db14aea825be5647449339f1f43fb8027c57fb"
+    },
+    {
+      "path": "01_全局规则/图文丰富度与分格检查.md",
+      "bytes": 2318,
+      "sha256": "cddce5582b158082bd65dd4491c41846496c880b1eb11eb03aadd45ab363c708"
+    },
+    {
+      "path": "01_全局规则/来源与采用.md",
+      "bytes": 1650,
+      "sha256": "7112203a8875725c669d7ab1a9709369cd21196074dbf6cb2ae8cef32c691b2f"
+    },
+    {
+      "path": "01_全局规则/账号定位与选题方向.md",
+      "bytes": 6161,
+      "sha256": "9c91ffb76299b02649a8ddb97421fc92a195c127d47258540bad2dddc201b86f"
+    },
+    {
+      "path": "01_全局规则/跨期视觉新鲜度与去重.md",
+      "bytes": 3256,
+      "sha256": "e4fde4cb23ca0dadac8fc19b61b87609b102e414f1ceb86c941189ef5cb83ab2"
+    },
+    {
+      "path": "01_全局规则/连续性硬约束.md",
+      "bytes": 9247,
+      "sha256": "513da839eaa1d8bb88b79b1c5f11570c6c08da35b4f249b7a7c0502737283a07"
+    },
+    {
+      "path": "01_全局规则/选题去重与总账规则.md",
+      "bytes": 1399,
+      "sha256": "f30b6471d2f820aa810b5d0419e1d892295d4166f53858bb2f62d14e9020db47"
+    },
+    {
+      "path": "01_全局规则/逐页导演检查.md",
+      "bytes": 2113,
+      "sha256": "e2b9f96bfb5b122533bd9212bcc4ba1c95019f8dd51774c7984c5736a9d56bb3"
+    },
+    {
+      "path": "01_全局规则/页数钩子与内容吸引力.md",
+      "bytes": 4958,
+      "sha256": "525da858bf4d2cac6ba22a12b7cb06a287da681350c89eeaa74dce4605159aca"
+    },
+    {
+      "path": "02_参考资料/内容定位调研/20261210_同类作品标签采集.json",
+      "bytes": 3369,
+      "sha256": "6bd09ca73fcd0d829169bcd696420305f658726819abd1b9858533b801f842cf"
+    },
+    {
+      "path": "02_资产库/01_人物/CHAR-XIAOYAN-YOUNG-V2/profile.json",
+      "bytes": 3646,
+      "sha256": "778e8a43c05637d7008dd688a7633ba720c8db34273dfabbe35bab004b5bd0f2"
+    },
+    {
+      "path": "02_资产库/01_人物/CHAR-XIAOYAN-YOUNG-V2/reference.png",
+      "bytes": 2574255,
+      "sha256": "1364375cdd9fc646b51b48e05d0726728d47313ea0c7afa97ffa01b7c8252931"
+    },
+    {
+      "path": "02_资产库/04_字体/FONT-YOZAI-MEDIUM-V1/font.ttf",
+      "bytes": 15238394,
+      "sha256": "05f50f252b45197d0d6148a4abc3e37c7cd4cfdf03c955b57c25d53d924f835f"
+    },
+    {
+      "path": "02_资产库/04_字体/FONT-YOZAI-MEDIUM-V1/OFL.txt",
+      "bytes": 4497,
+      "sha256": "86b3a0b5162848503241d80ea9a309a6459690ba7dc547940758a6a689a53b02"
+    },
+    {
+      "path": "02_资产库/README.md",
+      "bytes": 380,
+      "sha256": "3cc48b0656ac7b6645cfde6be0cb2b7af23d76f9739360a3d21dee159ba4d890"
+    },
+    {
+      "path": "03_参考示例/20261209-03/plan.json",
+      "bytes": 7308,
+      "sha256": "2f9ca7958a0304fb4e06f20e9001f863281caa721a71650127a0339dd2f1f8be"
+    },
+    {
+      "path": "03_参考示例/20261209-03/README.md",
+      "bytes": 399,
+      "sha256": "02ee42d3df889532999543294815b12903b75198d053863c5bdbe7a84b79f9cf"
+    },
+    {
+      "path": "03_参考示例/20261209-03/图片/01.png",
+      "bytes": 2040385,
+      "sha256": "9d7f4dd0930c29e9c67ef9fd132aa2adbae524b894644caf64dfcaaea7b9cd65"
+    },
+    {
+      "path": "03_参考示例/20261209-03/图片/02.png",
+      "bytes": 1806643,
+      "sha256": "7da94a986cc4a6e081f3f83e15c920e91ae23d053881ef884d822ba9c8099254"
+    },
+    {
+      "path": "03_参考示例/20261209-03/图片/03.png",
+      "bytes": 2039219,
+      "sha256": "b49375d8b3075c9339e4ee175038adcfc73f8d23353c09e88d3eadb151094bd7"
+    },
+    {
+      "path": "03_参考示例/20261209-03/图片/04.png",
+      "bytes": 2045983,
+      "sha256": "fb0c110628292935a8c6de4da3bc67dc9928ebcead645f74be516e2a3fcc08ea"
+    },
+    {
+      "path": "03_参考示例/20261209-03/图片/05.png",
+      "bytes": 1976403,
+      "sha256": "91b67fefaf5784d7d4c2d5239187bf2311c5b84d79945835384d13ed9fb41cbb"
+    },
+    {
+      "path": "03_参考示例/20261209-03/图片/06.png",
+      "bytes": 2083660,
+      "sha256": "07669635aa0473493034d9d4efab4ff290adca5ee4cf6bee36d81e3312668167"
+    },
+    {
+      "path": "03_参考示例/20261209-03/图片/07.png",
+      "bytes": 1917653,
+      "sha256": "e287c6e2592221e4d7966ef02e4f127eb0501d3a30658464a54bdf6422b50bd5"
+    },
+    {
+      "path": "03_参考示例/20261209-03/图片/08.png",
+      "bytes": 2022767,
+      "sha256": "74e1d5c88d796fbad996876ffa6cc73b4c8116773f6112c82e6b27b5849cb060"
+    },
+    {
+      "path": "03_参考示例/20261209-04/plan.json",
+      "bytes": 4138,
+      "sha256": "f6d4dc0a3cc551ea72e0361eda025ffc2c9d5eafb2ceb0301e10ee29f532a82f"
+    },
+    {
+      "path": "03_参考示例/20261209-04/README.md",
+      "bytes": 402,
+      "sha256": "a152dcba3f8829741e105c33a2dc30595eeab1c33debd468ca04299acfbec347"
+    },
+    {
+      "path": "03_参考示例/20261209-04/图片/01.png",
+      "bytes": 2013979,
+      "sha256": "1476a95906042558122b112cdeeaa3955f21c183a1ffe396f7c2476495349f1c"
+    },
+    {
+      "path": "03_参考示例/20261209-04/图片/02.png",
+      "bytes": 2028659,
+      "sha256": "996bf90b9db1612b43c5aea68dc7c95308577515a1702709d3c596404532606f"
+    },
+    {
+      "path": "03_参考示例/20261209-04/图片/03.png",
+      "bytes": 1957835,
+      "sha256": "274ccb6988cbe4fc44098f2650b810825256535981ed89caf2d0fb00d95d8aaf"
+    },
+    {
+      "path": "03_参考示例/20261209-04/图片/04.png",
+      "bytes": 1935803,
+      "sha256": "fa2328289cdfa586dc56aa3e4311c05b3371b84cba6b56ea8e59e9b4ba4d4b4e"
+    },
+    {
+      "path": "03_参考示例/20261209-04/图片/05.png",
+      "bytes": 2007100,
+      "sha256": "d2b62db50d1c82d5d4c207379cbd37bef62350c6b22ad13d51d83e7603580853"
+    },
+    {
+      "path": "03_参考示例/20261209-04/图片/06.png",
+      "bytes": 1973578,
+      "sha256": "b5508e3e61bed81953ae38f40c9e83dc4a2ef6a6d31ec53cb5c67763a95a9563"
+    },
+    {
+      "path": "03_参考示例/20261209-04/图片/07.png",
+      "bytes": 2020127,
+      "sha256": "43d13f194195fed9b3b4883e903034a590a49737ae5643d0a56a4bb9c11d431a"
+    },
+    {
+      "path": "03_参考示例/20261209-04/图片/08.png",
+      "bytes": 1770030,
+      "sha256": "16d56676972fa478eb57331dc923df4225f1949c5acbf2a5e0ac56dd74903deb"
+    },
+    {
+      "path": "03_参考示例/20261210-33/plan.json",
+      "bytes": 3923,
+      "sha256": "9648eb8858b0fc7a9c1abd21b12da45cc9b91342d231fed76d1f96b0da8358d5"
+    },
+    {
+      "path": "03_参考示例/20261210-33/README.md",
+      "bytes": 399,
+      "sha256": "97ee55a0ee599bd8f07b9b218deb883c39364450d4e6557efa280e43179c4195"
+    },
+    {
+      "path": "03_参考示例/20261210-33/图片/01.png",
+      "bytes": 1749347,
+      "sha256": "447b05d8f92283cd0681ba4702a6ab5b47c6d84ac3807a40f97c405f3ba632f2"
+    },
+    {
+      "path": "03_参考示例/20261210-33/图片/02.png",
+      "bytes": 1689095,
+      "sha256": "d21fea9be3a8009277b5a2d9337cc19fea6b997e5ffee5f182ec1aa812a39276"
+    },
+    {
+      "path": "03_参考示例/20261210-33/图片/03.png",
+      "bytes": 1832222,
+      "sha256": "63cc2da428ba318af085d3eaf20151353bf406b2ee3a5e4ced236a9ed8697ef3"
+    },
+    {
+      "path": "03_参考示例/20261210-33/图片/04.png",
+      "bytes": 1444432,
+      "sha256": "e92f5edbaed19a9f9034ce5f6e6aaefdbd2a65a1adc2a7d15f1c736dc841f920"
+    },
+    {
+      "path": "03_参考示例/20261210-33/图片/05.png",
+      "bytes": 1702203,
+      "sha256": "2f620287d05dcc26dbd4bef31e5ab7a98f00d1e048de4021431a9aa4ec8b4f15"
+    },
+    {
+      "path": "03_参考示例/20261210-33/图片/06.png",
+      "bytes": 1577141,
+      "sha256": "88f097e83f4952f7d25e3879dc7141abb9594892f0d1eca42fe1950e83aed48f"
+    },
+    {
+      "path": "03_参考示例/20261210-33/图片/07.png",
+      "bytes": 1811505,
+      "sha256": "f812fa5925bff3bb541635fab163c66dd71754b599a0cddeff645e2a1283f7ca"
+    },
+    {
+      "path": "03_参考示例/20261210-33/图片/08.png",
+      "bytes": 1931678,
+      "sha256": "7ef53538ae6b4516390331769cd83b697cf9e72120fb2129f38d1f9c194f2a95"
+    },
+    {
+      "path": "03_参考示例/README.md",
+      "bytes": 485,
+      "sha256": "a61b5bc97124f5b73492ab20b48c5672622df2c41db62ad784a59f1681fffc1b"
+    },
+    {
+      "path": "04_主题稿/新批50篇主题策划稿.md",
+      "bytes": 118794,
+      "sha256": "708ddb547beb946fcbf6097b3b37b890fe6dc124269d5eb244058854c9d9ed73"
+    },
+    {
+      "path": "04_每日创作/README.md",
+      "bytes": 240,
+      "sha256": "045b4eaea11cb0cea89d51f58e4b6982669f0bf7eb623e8bdd5e05e38c15c10b"
+    },
+    {
+      "path": "05_模板/单作品/plan.json",
+      "bytes": 974,
+      "sha256": "b44a9a832d8089e4d1fbbd2cabf46c3dcbdbaf3bf423a88eec9a1c86bb017702"
+    },
+    {
+      "path": "05_模板/单作品/prompts.template.json",
+      "bytes": 475,
+      "sha256": "faac6f8224b63f278144e2292af5a8c84997dfa918910f9a97045f4f952b4492"
+    },
+    {
+      "path": "05_模板/单作品/review.json",
+      "bytes": 845,
+      "sha256": "48af928204dc243f2a65ca23b17dbdb3650c74aa247137552b25e465bb8f1839"
+    },
+    {
+      "path": "05_模板/单作品/发布说明.md",
+      "bytes": 359,
+      "sha256": "f032d78be089b2dad9abf3aee64eb1555621c4610768424b49448af08179e266"
+    },
+    {
+      "path": "07_工具/engine.py",
+      "bytes": 12071,
+      "sha256": "111d8b18b45b461b10512aa57ea68d8bd009b8528db3b6361823a719f7c486a9"
+    },
+    {
+      "path": "07_工具/README.md",
+      "bytes": 1327,
+      "sha256": "5814da49800dc9be00b65aef7038432e65a9a7612607f2cea14b5e7a7fe23e2c"
+    },
+    {
+      "path": "07_工具/test_engine.py",
+      "bytes": 6714,
+      "sha256": "244689d9843574ec4b0ef52d3e9e50e6093317291fdea11cee278bc662d07970"
+    },
+    {
+      "path": "AGENTS.md",
+      "bytes": 3635,
+      "sha256": "6beadc13b40ab936df6e142c5dc5174298c1540f33ed23c359f96549b1048f1d"
+    },
+    {
+      "path": "config.json",
+      "bytes": 560,
+      "sha256": "5071934b7bd388636b9769ebfc22fae7e461bd10c70ad3401069330013651a8d"
+    },
+    {
+      "path": "DOT_START.md",
+      "bytes": 3999,
+      "sha256": "51fa82fbbd56e3e1b57c4e526b9fd2e5367efcbb115c1048bf0c49cf3718ac91"
+    },
+    {
+      "path": "README.md",
+      "bytes": 2413,
+      "sha256": "13bed612889a2d64e23228b3b945089b6499f543964d6d1346320a2d554da59b"
+    },
+    {
+      "path": "requirements.txt",
+      "bytes": 7,
+      "sha256": "5ebc7ddfa10ff584cd21e117fb08802d88430a5e4732a13c47b6b1b18a43c3b6"
+    },
+    {
+      "path": "RIGHTS.md",
+      "bytes": 505,
+      "sha256": "13845d9d3f4851dece9f9bbc1903a4b302ec6950b69eae758432f36de1a8066f"
+    }
+  ]
+}

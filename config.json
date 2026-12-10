@@ -1,0 +1,17 @@
+{
+  "account": "画小漫",
+  "douyin_id": "47900990053",
+  "minimum_pages": 8,
+  "fixed_page_target": null,
+  "width": 1086,
+  "height": 1448,
+  "character": "02_资产库/01_人物/CHAR-XIAOYAN-YOUNG-V2/reference.png",
+  "profile": "02_资产库/01_人物/CHAR-XIAOYAN-YOUNG-V2/profile.json",
+  "font": "02_资产库/04_字体/FONT-YOZAI-MEDIUM-V1/font.ttf",
+  "font_license": "02_资产库/04_字体/FONT-YOZAI-MEDIUM-V1/OFL.txt",
+  "background": "#faf8f1",
+  "ink": "#171916",
+  "accent": "#4f756b",
+  "auto_publish": false,
+  "generation_backend": null
+}

@@ -1,0 +1,37 @@
+{
+  "name": "小砚",
+  "version": "young-v2",
+  "age": 24,
+  "description": "ONE Chinese young man age 24, clearly young adult with smooth round youthful face, soft jawline, dark attentive eyes, NO glasses or facial hair. Short fluffy black hair with uneven bangs and a small upward tuft. Slim casual young-adult proportions, not chibi and not mature manager. Muted teal-green OPEN lightweight overshirt with rolled sleeves over a plain cream T-shirt, dark indigo straight jeans, white low-top canvas sneakers with small ochre heel accents. Same face and clothing in every page. Hand-drawn pencil outlines and colored-pencil grain. No vest, no work boots, no formal side part. Show only one view of this character in a normal scene.",
+  "anchor": "character-young-v2.png",
+  "generator": "built-in image_gen",
+  "prompt": "Use case: illustration-story. Asset type: original reusable character reference sheet for a Chinese educational comic series. Create ONE coherent character model sheet on warm white paper, horizontal landscape layout: a large full-body front three-quarter neutral standing pose on the left, a smaller side view in the middle, and three small bust expressions (thoughtful, mildly frustrated, small confident smile) on the right. Same ONE character repeated as model-sheet views, no other people. Subject: a clearly youthful 24-year-old Chinese young man, slim healthy build, approximately five-head-tall appealing comic proportions, round youthful face, smooth skin, soft jawline, large attentive dark eyes, no glasses, no beard, no wrinkles. Short fluffy black hair with gently uneven bangs and a little upward tuft, NOT a formal office side part. Outfit locked: muted teal-green lightweight open overshirt with rolled sleeves, plain cream T-shirt, straight dark indigo jeans, simple white low-top canvas sneakers with a small ochre heel detail. No vest, no work boots, no suit. Friendly ordinary young adult, approachable rather than a teacher or manager. Medium: distinctly hand-drawn colored pencil comic illustration, fine black pencil outlines, visible hatching and paper grain, understated flat muted colors, gentle editorial comic aesthetic. Clear silhouette and consistent facial identity and clothes across all views, comfortable natural anatomy. Plain white backdrop, no desk, no workshop, no tools, hands relaxed, no props held. No text, no labels, no logo, no watermark. This is a new original character, not a depiction of any real person.",
+  "persona": {
+    "identity": "24岁，刚工作两年的普通年轻上班族",
+    "traits": [
+      "认真、有好奇心、温和直接",
+      "偶尔拖延、担心做不好，会真实犯错",
+      "愿意求助、试一小步、记录反馈"
+    ],
+    "voice": "以第一人称或同伴口吻讲具体经历，不扮导师，不用成功学保证。",
+    "arc": "遇到具体困扰→暴露误区→做小实验→得到反馈→调整行动→留下可复用方法。",
+    "themes": [
+      "拖延与执行力",
+      "学习方法与反馈",
+      "习惯与时间安排",
+      "职场沟通与情绪边界"
+    ],
+    "visual_lock": [
+      "黑色蓬松短发，无眼镜无胡须",
+      "青绿开襟卷袖衬衫、米白T恤、深靛牛仔裤、白帆布鞋",
+      "年轻成年人，年龄不随主题变化；主角不因场景换成导师/大叔"
+    ],
+    "avoid": [
+      "绝对化成效承诺",
+      "编造名人引文和数据",
+      "每页只是站着说教",
+      "照搬来源作者文案或人物"
+    ]
+  },
+  "sha256": "1364375cdd9fc646b51b48e05d0726728d47313ea0c7afa97ffa01b7c8252931"
+}

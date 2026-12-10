@@ -1,0 +1,87 @@
+{
+  "id": "20261209-04",
+  "title": "气头上的决定，可以晚一点再做",
+  "scope": "只读历史本地候选示例，不冒称平台已发布或本次重新视觉验收。不能复制其通过状态、题目或场景用于新作。",
+  "pages": [
+    {
+      "page": 1,
+      "lines": [
+        "只是把碗口捏歪了一点，",
+        "我却气得想：",
+        "干脆全都重来。"
+      ],
+      "scene": "Actual full-body front-three-quarter establishing view: RIGHT fist loosely beside thigh, LEFT hand on supported stone edge, unhappy gaze at one dented gray-taupe unfired bowl on cork. Tool on counter to board right, sink far right, door left. Actual wall has dusty-lilac square tiles (rather than requested rectangular).",
+      "scene_id": "CLAY_WORK"
+    },
+    {
+      "page": 2,
+      "lines": [
+        "越盯着那道歪口，",
+        "手上的力气，",
+        "就越不肯放轻。"
+      ],
+      "scene": "Actual front-side waist-up working view rather than hands-only crop. RIGHT hand supports near/left outside bowl wall; LEFT index presses the near-right soft rim. These safe hand roles differ from initial request and continue with left-tool/right-support on06/07. Bowl supported, no extra tool.",
+      "scene_id": "CLAY_WORK"
+    },
+    {
+      "page": 3,
+      "lines": [
+        "可我现在想毁掉的，",
+        "真的是这只碗，",
+        "还是这一阵不痛快？"
+      ],
+      "scene": "Actual full-body front-side open-palmed pause, not requested medium side. Both empty hands away from bowl at waist, expression questioning rather than clenched anger. Same studio objects supported and unchanged.",
+      "scene_id": "CLAY_WORK"
+    },
+    {
+      "page": 4,
+      "lines": [
+        "我先停下手里的活，",
+        "去洗了洗手。",
+        "不急着给作品判结局。"
+      ],
+      "scene": "Actual full-body SIDE wash scene rather than waist-up crop. At existing right sink, both hands beneath wall faucet single stream into basin, dry tiled floor, bowl/board/tool stay to left. Side legs partly overlap by perspective; not all soles separately visible.",
+      "scene_id": "CLAY_WASH"
+    },
+    {
+      "page": 5,
+      "lines": [
+        "离开一会儿再回来，",
+        "那道歪口还在，",
+        "但我没那么想把它砸掉了。"
+      ],
+      "scene": "Actual edited CLOSE chest-up profile by wooden doorway; calm gaze down-right at same still-dented bowl in background. Hands/legs entirely out of crop; sink outside tight right crop, not moved. Replaced rejected repetitive wide shot.",
+      "scene_id": "CLAY_PASSAGE"
+    },
+    {
+      "page": 6,
+      "lines": [
+        "现在只做一个决定：",
+        "先修这一小段，",
+        "不动其他已经做好的地方。"
+      ],
+      "scene": "Actual edited tight over-right-shoulder downward view: LEFT hand holds one oval wooden rib above dented rim, RIGHT hand supports bowl outer near wall. Head/shoulder at left foreground, bowl/cork supported on stone. Legs out of crop; no extra tool on counter. Replaced rejected wide shot.",
+      "scene_id": "CLAY_WORK"
+    },
+    {
+      "page": 7,
+      "lines": [
+        "手轻一点，慢一点。",
+        "碗口没有一下变完美，",
+        "却也没有非毁掉不可。"
+      ],
+      "scene": "Actual frontal waist-up hand/face action. LEFT hand with same wooden rib contacts outside near-right low rim, RIGHT hand supports opposite outside bowl; mild smile, no hands through clay. One original dent shallower, matte gray-taupe clay and board unchanged.",
+      "scene_id": "CLAY_WORK"
+    },
+    {
+      "page": 8,
+      "lines": [
+        "情绪可以先存在，",
+        "决定可以晚一点。",
+        "等手放轻了，再继续。"
+      ],
+      "scene": "Actual corrected full-body calm closing view: hands empty down, wood rib returned to board RIGHT, SAME matte unfired bowl still on same board, rim much shallower/near-level and naturally handmade. Corrected rejected deep-notch reversion; no glaze, new bowl or relocation.",
+      "scene_id": "CLAY_WORK"
+    }
+  ]
+}
