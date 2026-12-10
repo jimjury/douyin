@@ -1,0 +1,23 @@
+{
+  "tool": "dot 图像生成",
+  "model": null,
+  "seed": null,
+  "task_id": null,
+  "prompt": "Create a single 3:2 horizontal no-text warm editorial COLORED PENCIL drawing with real paper grain, a scene reference for a comic. Camera at floor level in the audience of a small community gallery's amateur illustration exhibition. A LOW rectangular blond oak stage (one shallow raised step or plinth, stage floor wide enough to speak on) framed with one open dusty-plum velvet curtain on the left edge, and a narrow vertical backstage gap behind it. One wired black slender microphone on a single heavy circular black flat base, in the center-right of stage; its microphone head angled a little toward the speaker's standing area. The base and the short clearly grounded cable lie on the oak stage, cable trailing to the back in one direction unobtrusively. A soft puddle of amber theatre light on the stage and matte brown floor in foreground. The far wall is bare pale buff with no painted stripes. Minimal, legible, accessible local arts event, not a concert. No artwork visible from this angle, no chairs, no roped barriers, no huge stage, no bulletin boards, no tables, no windows, no words or markings, no people. Character reference is supplied for colored pencil texture only: do not show a person. The full circular base must be clear and support geometry realistic, no floating stage or furniture. Rich muted plum, light wood, cream paper, soft charcoal. Frame fills usefully, no added border.",
+  "attempt": "R001",
+  "adopted": true,
+  "input_refs": [
+    {
+      "path": "02_资产库/01_人物/CHAR-XIAOYAN-YOUNG-V2/reference.png",
+      "sha256": "1364375cdd9fc646b51b48e05d0726728d47313ea0c7afa97ffa01b7c8252931"
+    }
+  ],
+  "output_sha256": "9893f21da9c1124c9a4c9a21065b8aebba9f04a8f85972021a509c972cd3389f",
+  "output_path": "refs/stage.png",
+  "time": "2026-12-10T15:20:28.793807+00:00",
+  "tool_return": {
+    "filename": "exec-97fef165-0959-4c2e-be59-4403eb5619d6.png",
+    "image_mime": "image/png"
+  },
+  "observation": "实际打开：浅木台高一阶，烟梅幕在左，黑细杆与圆底贴台在右，话筒头朝左，线朝后。用作舞台母版。"
+}
