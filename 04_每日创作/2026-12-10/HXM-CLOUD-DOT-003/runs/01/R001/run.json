@@ -1,0 +1,24 @@
+{
+  "page": 1,
+  "tool": "dot 图像生成",
+  "model": null,
+  "seed": null,
+  "task_id": null,
+  "prompt": "A single wordless landscape 3:2 illustration, warm physical colored pencil and paper grain, same 24 year old East Asian man as actual provided reference, exact dark tousled hair, open washed gray teal rolled-sleeve shirt one chest pocket over off-white tee, charcoal blue jeans, cream lace-up sneakers with ochre heel tab. In a quiet indoor community reading room with muted pale lavender plaster, a single recessed narrow wooden doorway far right and pale maple plank floor, diffuse warm side light from left outside frame. Only one fitted cedar progress organizer, screwed flush to lavender wall at chest height, one continuous horizontal rectangle divided into exactly FIVE adjacent equal open vertical slots with separate bottom ledges for thin cream book-shaped tokens. Within each slot tokens are displayed in a single vertical column facing front, distinct discreet horizontal outlines separated by clear gaps. From left to right show precisely four small cream tokens, three, two, one, then zero (empty fifth slot; keep fifth visible). No writing or numerals, no lettering or branding. No other wall organizer, no bookshelves or tables. Page 1 oblique medium wide landscape composition from room entrance side, man standing at far left near but not occluding the rail, in three-quarter back/profile looking towards the rail with both feet naturally grounded, arms at rest, attentive not performing to camera. The arrangement and room architecture must be legible and this establishes the master used to match later shots. No vignette, borders, text, collages, phones or decorative items.",
+  "input_refs": [
+    {
+      "path": "02_资产库/01_人物/CHAR-XIAOYAN-YOUNG-V2/reference.png",
+      "sha256": "1364375cdd9fc646b51b48e05d0726728d47313ea0c7afa97ffa01b7c8252931"
+    }
+  ],
+  "output_path": "runs/01/R001/image.png",
+  "output_sha256": "5559cfaa95e9f4396d78e294be5746bfcd379e9d48b1b7a77008fd8346dfd004",
+  "time": "2026-12-10T13:53:23.850531+00:00",
+  "attempt": "R001",
+  "adopted": false,
+  "tool_return": {
+    "image_mime": "image/png",
+    "filename": "exec-cc639226-f08c-41fd-b78b-38eda7b23e26.png"
+  },
+  "observation": "计数4/3/2/1/0且承重成立，作为室内母版；站姿靠墙与前两期封面相似，不作为封面。"
+}
