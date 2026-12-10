@@ -1,46 +1,153 @@
 {
-  "status": "pending",
-  "actual_images_viewed": false,
-  "plan_sha256": null,
-  "pages": [],
-  "transitions": [],
+  "status": "passed",
+  "actual_images_viewed": true,
+  "plan_sha256": "43de5a05e8bd65e085c66af3ec98768fbcade4ebda2660eab29347339008bc4d",
+  "manifest_sha256": "d594a787570ea9f82d287721b4e32e68475d0fdcc699cc2e5ad434c7d795b316",
+  "pages": [
+    {
+      "page": 1,
+      "sha256": "e09e407534e8c1b95b27144bfd98228921887d5e0e460114fb576c15d23950f9",
+      "observation": "首屏三行清晰，关门与两纸同框，门未开且叙事视线向门。",
+      "physical_evidence": "头朝右下、肩髋与视线小角度错开；右手空垂、左掌夹住倒垂手机，双腿可见并分别承重，白鞋各有贴地阴影。"
+    },
+    {
+      "page": 2,
+      "sha256": "f1a67fdc53b3bdc8f093876710984145444f5cd0147641c45685d2d896eb18a8",
+      "observation": "旧网页是赭色标题、没有生图标记，配文明确可信出处和漏看年份。",
+      "physical_evidence": "头颈自然低朝屏幕，右臂由近肩上抬、左臂斜托机身，右指在下框下缘，椭圆键未按；腿脚不在近景，画面未声称可见。"
+    },
+    {
+      "page": 3,
+      "sha256": "51ee01d235bc760ddf45f97d41dff35fb3c14b4d2481db1e21cc40c3a8324181",
+      "observation": "告示板全框，赭黄旧纸左、薄荷新纸右，两纸齐高，去年与本期的区分由正文说明。",
+      "physical_evidence": "本页无人。两张纸分别由赭黄和银灰上销固定，板的两上角固定件和右下落影可辨，物面朝门廊，与前后场景同向。"
+    },
+    {
+      "page": 4,
+      "sha256": "4f408c147e1aa5a6429561a0ca4128d0b810a4b74b07e46a8899d289eefee7ba",
+      "observation": "中景反应由盯门改为看右侧临近眼平的告示，手机放低，年批比较可读。",
+      "physical_evidence": "侧转头颈、身躯只轻偏，右手指自然弯曲，左指托住呈窄侧面的原手机，镜头在大腿处结束，鞋和接地不声称可见。"
+    },
+    {
+      "page": 5,
+      "sha256": "ce11b3b4c4ab4d98a44138a65bf91d7357b46d7ab55d40b6df4be57a4583f96f",
+      "observation": "正面日历九格可读为无字符界面，同一门仍关闭，固定木板在背景右侧，两纸未移动。",
+      "physical_evidence": "左掌与指从机背侧托牢，右食指接触玻璃，其他指收曲；画面的头颈—肩肘—前臂连贯；眼睛面对手机，躯干以下不在镜内。"
+    },
+    {
+      "page": 6,
+      "sha256": "04eeb4256b6d7576d879eac3480eea5bce9ac3dbf7844c3799edb2dc056de4af",
+      "observation": "人物低头收手机而非再次点按，身体遮挡旧纸一角，未把纸画没；叙事从核实当前转为归档。",
+      "physical_evidence": "肩肘下弯至左手，双镜头机背贴于左前袋，两指压住上沿，袋口遮住机身下部；右手空垂。没有借画外声称鞋底可见。"
+    },
+    {
+      "page": 7,
+      "sha256": "c7b91785a92bed3ed649dd8bcbc4c4bd1660626955321a0b51b7eb8c88fb6379",
+      "observation": "露天站点明确换景，竖框的蓝绿两区与正文的平日／假日区分互相支持；无真实线路和文字。",
+      "physical_evidence": "头肩髋膝朝右，眼平与时刻框上部相接；双臂放下，白鞋分别着地。柱底螺栓、固定框和棚架支撑关系可见。"
+    },
+    {
+      "page": 8,
+      "sha256": "e09cc20b713ae4978876308e0bde444b0abea24f0434590b53b3a37f3e7d8a8a",
+      "observation": "返场仍是同一窗墙门板和两纸，区别是左铰门已开，人物已经站入门内，直接回收封面。",
+      "physical_evidence": "肩髋向内而头微向右，双手放松，双膝各接独立鞋，双脚在门槛内承重；右脚小幅外开，打开的门有三处左铰支撑。"
+    }
+  ],
+  "transitions": [
+    {
+      "from": 1,
+      "to": 2,
+      "observation": "由全身闭门切侧后手机近景，仍是左手同一部手机，右手由垂下改为指下框；棕窗杏壁承接，门和板在窄机位画外。"
+    },
+    {
+      "from": 2,
+      "to": 3,
+      "observation": "由人物手机近景到固定板物证，同一门廊，没有移板或增纸；左赭黄旧页色块和P02屏幕呼应但纸与手机不是同一个实物。"
+    },
+    {
+      "from": 3,
+      "to": 4,
+      "observation": "从全板正视回到前侧人物中景，仍是相同两纸及两针，板不越右墙转角。人眼抬向告示而左手手机降下。"
+    },
+    {
+      "from": 4,
+      "to": 5,
+      "observation": "从读板到左手抬手机后点按；闭门及板中两纸仍在同位置，交互只改变手和UI。"
+    },
+    {
+      "from": 5,
+      "to": 6,
+      "observation": "由两手点按切一手把机身放入口袋，UI成为画外，双镜头从机背可见；告示左纸部分被右侧画面中的肩遮住，数量不变。"
+    },
+    {
+      "from": 6,
+      "to": 7,
+      "observation": "时间切到后来坐班车前的露天站点，穿着不变，两手空空，没有把门廊的木板和手机无缘由带入画面。"
+    },
+    {
+      "from": 7,
+      "to": 8,
+      "observation": "从迁移插段回到一周后的原门廊，左铰开门是时间变化，窗格、红灰地条、板与左右两纸仍匹配首页。"
+    }
+  ],
   "criteria": {
     "depth": {
-      "status": "pending",
-      "evidence": ""
+      "status": "passed",
+      "evidence": "P02–04用两份真实来源中的时效不同讲清机制；P05–06给核实与旧件留档；P07用平日／假日迁移。情景为虚构。"
     },
     "hook": {
-      "status": "pending",
-      "evidence": ""
+      "status": "passed",
+      "evidence": "P01闭门和有效出处同屏设问，P02立即解释出处，P03立即拿不同批次给出答案。"
     },
     "payoff": {
-      "status": "pending",
-      "evidence": ""
+      "status": "passed",
+      "evidence": "P08回到同一蓝门并站入门，确认当期安排使行动改变，末行给读者一个可用的自问。"
     },
     "anatomy": {
-      "status": "pending",
-      "evidence": ""
+      "status": "passed",
+      "evidence": "观察了每页可见的头肩髋、手脚；P08初版交腿已替换，P01/P07/P08实际全身确认，局部镜头如实记录不可见鞋膝。"
     },
     "physical": {
-      "status": "pending",
-      "evidence": ""
+      "status": "passed",
+      "evidence": "两纸贴板、站牌紧固、手机持握和指屏接触、口袋遮挡和开门固定处均可辨认。"
     },
     "continuity": {
-      "status": "pending",
-      "evidence": ""
+      "status": "passed",
+      "evidence": "核对每对页及P01/03/04/05/06/08告示横查、P01/02/04/05/06手机横查。P04墙面、P02/P05手机按键与P08足部已修。"
     },
     "typography": {
-      "status": "pending",
-      "evidence": ""
+      "status": "passed",
+      "evidence": "八页实看三行居中、末行青绿、无夹字或挤行，主图统一留白和细框、无内部人物名；1086×1448，Yozai 72。"
     },
     "novelty": {
-      "status": "pending",
-      "evidence": ""
+      "status": "passed",
+      "evidence": "近五期未采用杏墙蓝门、双纸与一次闭门后返场的证据组合；站棚另景，无图书桌、折屏或窗边长椅复用。"
     }
   },
-  "defects": [],
+  "defects": [
+    {
+      "id": "P08-anatomy",
+      "status": "closed",
+      "problem": "初版两腿交叠不易识别承重。",
+      "resolution": "P08-R002替换为已过门槛平站，双腿分离、脚跟可见，复看P07至P08。"
+    },
+    {
+      "id": "P04-board",
+      "status": "closed",
+      "problem": "首次斜构图的挂板移至后墙转角。",
+      "resolution": "P04-R002按母版锁同墙位，右边留空，复核P03/P04/P05及全套板面。"
+    },
+    {
+      "id": "P02-P05-bezel",
+      "status": "closed",
+      "problem": "前后两张手机可见前面下边无键／有键不一致。P05两次变更未选。",
+      "resolution": "P02-R002新增同型椭圆实体键，P05采用保留原版并复看屏幕和P01/P06双镜头机背。"
+    }
+  ],
   "platform_preview": "pending",
+  "mobile_preview": "pending",
+  "ai_disclosure": "pending",
   "music_audition": "pending",
-  "published": false,
-  "manifest_sha256": null
+  "music_license": "pending",
+  "published": false
 }

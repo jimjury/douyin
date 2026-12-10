@@ -15,11 +15,11 @@
       "sha256": "8dd6a6323254b0bfdbe8855ad5c71eecd93939fd49225596e8ee3a70fb1e08eb"
     }
   ],
-  "output_path": "runs/P05-R001/output.png",
+  "output_path": "raw/05.png",
   "output_sha256": "2f3d16d445f0041ab85f15ce86523ff17ab1ab3f3aa6af46650de2d46cd3eafa",
   "time": "2026-12-10T12:35:56.745Z",
   "attempt": "R001",
-  "adopted": false,
+  "adopted": true,
   "tool_return": "返回PNG；未提供模型、种子、任务ID。",
-  "raw_observation": "手机支撑与手指关系可读，但底边新增椭圆形实体键，不符合第2页素色下边，待修。"
+  "raw_observation": "早期曾搁置：P02初版没有椭圆键。改用P02修正版统一实体键，复查后采用：本图门和板位置正确，左手托、右食指触屏，后景纸张未动。原图另保留于本轮output.png供P02修图引用。"
 }
