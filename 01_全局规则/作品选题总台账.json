@@ -1253,8 +1253,8 @@
       "mechanism": "相同增加量相对于不同基数意味着不同变化幅度",
       "boundary": "不把相对变化当唯一标准，绝对规模和实际目标仍重要",
       "difference": "不重讲指标泛化，专讲相同增加量对不同起点的解释。",
-      "status": "draft_available",
-      "claimed_by": null,
+      "status": "claimed",
+      "claimed_by": "dot",
       "source": "04_主题稿/新批50篇主题策划稿.md",
       "work_id": null
     },
