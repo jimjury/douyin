@@ -1,0 +1,26 @@
+{
+  "prompt": "Single 4:5 colored-pencil Chinese editorial comic; warm paper, paper grain, fine layered pencil hatching. The first attached image is the original character reference, one 24-year-old Chinese man with slim normal adult proportions, friendly youthful face, tousled short black hair with little tuft, green open rolled-sleeve overshirt, cream T-shirt, straight dark indigo jeans and white sneakers with ochre heel. The second attached image is the precise existing corrected outdoor community reading plaza continuity master; use its exact structure, sandy gray paving, brick-red staircase, copper frame on left and slate-blue frame on right, straight metal single posts, rectangular stone footings. Rows are single flat colored rectangles: ochre top, slate teal bottom. Do not add people in shots that don't need people. No typography, real or invented glyph, number, logo, or watermark. Use same atmosphere and terrace steps, change camera to the RIGHT neighboring setup zone with both boards outside the frame left. One fully open moss-green folding chair, one young man full body BESIDE it with his right palm resting lightly on top of its backrest, left hand relaxed, head angled naturally toward seat, both shoes flat. Chair has ordinary X steel braces and four rubber feet planted in perspective, complete chair and human fit in one scene. Do not add more chairs. Soft shadows and no overlap of feet or chair frames.",
+  "model": null,
+  "seed": null,
+  "task_id": null,
+  "tool": "dot built-in ImageGen",
+  "time": "2026-12-10T13:04:30.520Z",
+  "output_format": "PNG",
+  "input_refs": [
+    {
+      "path": "02_资产库/01_人物/CHAR-XIAOYAN-YOUNG-V2/reference.png",
+      "sha256": "1364375cdd9fc646b51b48e05d0726728d47313ea0c7afa97ffa01b7c8252931"
+    },
+    {
+      "path": "04_每日创作/2026-12-10/HXM-CLOUD-DOT-002/refs/check-in-court.png",
+      "sha256": "5c06ca55c85762e8b7e395c407f23d3893a4a46ffb0e2c353ae96ed5a6090312"
+    }
+  ],
+  "output_path": "runs/P06-R001/output.png",
+  "output_sha256": "38b2790aeeac1de27a9f07c470ef22c94791b049ad44b47952f4a7e398d7aa94",
+  "review_status": "raw_selected_requires_final_review",
+  "adopted": true,
+  "page": 6,
+  "attempt": "R001",
+  "raw_observation": "一把展开的墨绿折椅，四脚和横撑可见，人物右手贴椅背，双脚分立与椅脚不冲突。"
+}

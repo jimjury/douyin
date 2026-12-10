@@ -1,0 +1,60 @@
+{
+  "plan_sha256": "d1bc3d4b811c2dcf533d4c27fad79caf369ccb308dffc545a04d79b618de8f1a",
+  "files": [
+    {
+      "page": 1,
+      "file": "01.png",
+      "sha256": "f7583589a08bf7721ddf7683edfc906018aaddcc6f2f7a444f8279769c2b9270",
+      "raw_sha256": "06161c43a5c8ef4a171a7d36a21621f99d63a558016907943eee3a8c5a9afb80"
+    },
+    {
+      "page": 2,
+      "file": "02.png",
+      "sha256": "0e2e7ac462163275d23caefb2fd467bd2b8a05cc4a8e268079071180e42774ce",
+      "raw_sha256": "06a11e2879488c592845443d9dfab8724c1882e7f83823e4646171adc9609263"
+    },
+    {
+      "page": 3,
+      "file": "03.png",
+      "sha256": "9e5f5c164b689d92588d8d247d6394718d27ceb26eddea2fb031ff9b31f6a49e",
+      "raw_sha256": "fce93617c849bdeea338266738e2ee82e3d985937bb7f1196bfcb063ea445d41"
+    },
+    {
+      "page": 4,
+      "file": "04.png",
+      "sha256": "3e5a5eaab86204d517b7b06fda8b6d73d20660ff2679e31c95e3b7a712d0f0f1",
+      "raw_sha256": "a0f31b53502b1e32cefa60b41cd4094b83322d43db1de6b3c31a7f2b5e149168"
+    },
+    {
+      "page": 5,
+      "file": "05.png",
+      "sha256": "058d6e80ad5905146320555fd86eb740789a30a0983e7be863c92f96a7d5cbdd",
+      "raw_sha256": "93d5f4672b3c2a5c658991ad2623f864617c453e24634b253d83534787d06e64"
+    },
+    {
+      "page": 6,
+      "file": "06.png",
+      "sha256": "6936e1e3d4467eefebe2006b71e012fe2edc0d1fb0ed3b6ede2fba07b9237e68",
+      "raw_sha256": "38b2790aeeac1de27a9f07c470ef22c94791b049ad44b47952f4a7e398d7aa94"
+    },
+    {
+      "page": 7,
+      "file": "07.png",
+      "sha256": "5584fc34003bb8747d55be5e1a87c1cddb972e22c1297567831fcb65e1b43733",
+      "raw_sha256": "cdf6a185ed28d642eb3b78216e903802f96bece2dd5d14f0d118b222a48d3029"
+    },
+    {
+      "page": 8,
+      "file": "08.png",
+      "sha256": "f257aead3e2d222768ee84097f5ac4412c3af353505cfa5d0be55f222ff5ce04",
+      "raw_sha256": "7ab110459adaea15c6c8b91e9503495ca8ad6e8ee45eb2b5bcc8d4621359a9b9"
+    }
+  ],
+  "layout": {
+    "font_size": 72,
+    "line_step": 92,
+    "top": 336,
+    "frame": 12
+  },
+  "scope": "Layout/file records, not actual visual approval"
+}

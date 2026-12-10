@@ -12,6 +12,19 @@ def fail(name,fn):
  except ValueError:ok(name);return
  raise AssertionError('Unexpected acceptance: '+name)
 e.doctor();ok('assets_and_dependency')
+legacy={'ARCHIVE-FIXTURE-A','ARCHIVE-FIXTURE-B'}
+archive={'count':len(legacy),'ids_sha256':e.dedup_ids_sha256(legacy)}
+active={'dedup_baseline':archive,'topics':[{'id':'OWN'},{'id':'OTHER'}],'works':[{'id':'FIRST'},{'id':'W-OWN'},{'id':'LATER'}]}
+own={'id':'W-OWN','source_topic_id':'OWN'}
+ids=['OTHER','FIRST']
+assert e.reviewed_topics(active,{'compared_ids':ids,'archive_review':archive},own)
+assert e.reviewed_topics(active,{'compared_ids':ids+sorted(legacy)},own)
+assert not e.reviewed_topics(active,{'compared_ids':['OTHER'],'archive_review':archive},own)
+assert not e.reviewed_topics(active,{'compared_ids':ids,'archive_review':dict(archive,count=0)},own)
+assert not e.reviewed_topics(active,{'compared_ids':ids+sorted(legacy),'archive_review':archive},own)
+assert not e.reviewed_topics(active,{'compared_ids':ids+['ARCHIVE-FIXTURE-A']},own)
+ok('public_ledger_dedup_and_legacy_review')
+
 base=P/'_test_tmp';base.mkdir(exist_ok=True)
 with tempfile.TemporaryDirectory(prefix='fixture-',dir=base)as t:
  root=Path(t).resolve();assert root.is_relative_to(base.resolve())

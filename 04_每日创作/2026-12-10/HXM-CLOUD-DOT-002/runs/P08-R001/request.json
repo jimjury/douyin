@@ -1,0 +1,24 @@
+{
+  "prompt": "Single 4:5 colored-pencil Chinese editorial comic; warm paper, paper grain, fine layered pencil hatching. The first attached image is the original character reference, one 24-year-old Chinese man with slim normal adult proportions, friendly youthful face, tousled short black hair with little tuft, green open rolled-sleeve overshirt, cream T-shirt, straight dark indigo jeans and white sneakers with ochre heel. The second attached image is the precise existing corrected outdoor community reading plaza continuity master; use its exact structure, sandy gray paving, brick-red staircase, copper frame on left and slate-blue frame on right, straight metal single posts, rectangular stone footings. Rows are single flat colored rectangles: ochre top, slate teal bottom. Do not add people in shots that don't need people. No typography, real or invented glyph, number, logo, or watermark. Return to the exact master scene; freeze original chart marks, their length and position. Add the original man at FRONT RIGHT of the blue panel, oriented slightly back toward both boards, not hiding the colored bars. Looks quietly satisfied. He is holding a single short capped charcoal-purple pen in his lowered right hand, left hand empty. Full body, two feet firmly planted separately. Use only one character. Preserve two foreground bases, all geometry and chart proportions unchanged.",
+  "model": null,
+  "seed": null,
+  "task_id": null,
+  "tool": "dot built-in ImageGen",
+  "time": "2026-12-10T13:04:30.520Z",
+  "output_format": "PNG",
+  "input_refs": [
+    {
+      "path": "02_资产库/01_人物/CHAR-XIAOYAN-YOUNG-V2/reference.png",
+      "sha256": "1364375cdd9fc646b51b48e05d0726728d47313ea0c7afa97ffa01b7c8252931"
+    },
+    {
+      "path": "04_每日创作/2026-12-10/HXM-CLOUD-DOT-002/refs/check-in-court.png",
+      "sha256": "5c06ca55c85762e8b7e395c407f23d3893a4a46ffb0e2c353ae96ed5a6090312"
+    }
+  ],
+  "output_path": "runs/P08-R001/output.png",
+  "output_sha256": "0329438e8278ec7d7c44327a782eb4459ff4d118dd74207cafb3884cdaf501bc",
+  "review_status": "superseded",
+  "adopted": false,
+  "raw_observation": "初版长赭条截在人物前且偏短；已由R002恢复与母版的延伸关系。"
+}
