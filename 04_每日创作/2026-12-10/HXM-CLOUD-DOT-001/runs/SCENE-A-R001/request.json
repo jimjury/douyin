@@ -1,0 +1,19 @@
+{
+  "tool": "dot built-in ImageGen",
+  "model": null,
+  "seed": null,
+  "task_id": null,
+  "prompt": "Create a single portrait 4:5 NEW ORIGINAL warm-white paper colored-pencil editorial comic background, with muted hand-scumbled pencil shade and precise pencil edges matching the attached character reference sheet. This is a CLEAN UNPOPULATED scene continuity master for a small community center entry alcove, not a remake of the reference sheet. Wide oblique eye-level view from inside vestibule toward back wall. Back wall is pale apricot stucco. On its left, one closed dusky navy blue solid single door with brass lever; on its right, one shallow dark walnut wall-mounted rectangle noticeboard without glass holding EXACTLY two rectangular cards side by side: older pale flax card at left with small muted ochre rectangle printed near top; new pale mint card at right with small muted teal rectangle near top. Cards aligned vertically along one top edge and pinned flat with one understated pin apiece, no other marks. The floor is burgundy and warm-gray alternating narrow terrazzo tiles. Soft daytime light enters from offscreen left, casting soft shadow toward right. No other furniture, no decoration, no figures, no character silhouettes, no extra paper or labels. Text will be added separately in typesetting: absolutely no letters, numbers, writing, marks resembling text, signature, logos, or watermark. Show the architectural relationships very clearly with realistic perspective and physically fastened objects; no frame, no graphic layout, one image. Treat the supplied character reference ONLY as the desired visible colored-pencil medium and age-appropriate comic visual world, not as a request to draw a person.",
+  "input_refs": [
+    {
+      "path": "02_资产库/01_人物/CHAR-XIAOYAN-YOUNG-V2/reference.png",
+      "sha256": "1364375cdd9fc646b51b48e05d0726728d47313ea0c7afa97ffa01b7c8252931"
+    }
+  ],
+  "output_path": "04_每日创作/2026-12-10/HXM-CLOUD-DOT-001/refs/vestibule.png",
+  "output_sha256": "8dd6a6323254b0bfdbe8855ad5c71eecd93939fd49225596e8ee3a70fb1e08eb",
+  "time": "2026-12-10T12:36:57.089931+00:00",
+  "adopted": true,
+  "tool_return": "工具返回PNG；模型、种子、任务ID未返回。",
+  "review": "实看完整原图：铜铰链和把手支撑方向明确，板与两张单销纸贴合板壁并有落影，两纸未夹伪字。左窗呈棕色格架，采用为门廊母版。"
+}

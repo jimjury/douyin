@@ -1240,10 +1240,10 @@
       "mechanism": "旧公告当年真实，不能自动为今天的安排背书",
       "boundary": "不因旧就全盘否定；明确已确认与需再问的部分",
       "difference": "与引用出处核验不同，本篇核信息的时效、批次和当前适用性。",
-      "status": "claimed",
+      "status": "in_production",
       "claimed_by": "dot",
       "source": "04_主题稿/新批50篇主题策划稿.md",
-      "work_id": null
+      "work_id": "HXM-CLOUD-DOT-001"
     },
     {
       "id": "DOT-002",
@@ -1883,7 +1883,56 @@
       "work_id": null
     }
   ],
-  "works": [],
+  "works": [
+    {
+      "id": "HXM-CLOUD-DOT-001",
+      "topic_id": "DOT-001",
+      "title": "我找对了公告，却看错了年份",
+      "path": "04_每日创作/2026-12-10/HXM-CLOUD-DOT-001",
+      "status": "storyboard_reviewed",
+      "published": false,
+      "editorial": {
+        "topic_key": "DOT-001",
+        "reader_problem": "核到信息来源就以为内容现在仍有效",
+        "central_claim": "来源可靠与当前适用分开核对，日期和适用范围也是证据",
+        "mechanism": "同一份公告按期约束行动，在发布时真实不等于覆盖后来批次。",
+        "transfer": "同样核对班车时刻表是否适用于节假日，不只是看它是不是车站发布。",
+        "boundary": "把仍有存档价值的旧链接另存；当期官方入口查不到就标未确认，不用最新字样或旧资料代替确认。",
+        "content_positioning": {
+          "primary_pillar": "学习精进与实践",
+          "secondary_pillars": [
+            "个人成长与自我认识"
+          ],
+          "growth_problem": "查证过出处就直接出门。",
+          "reader_change": "能把出处和适用时间、批次分开核对。",
+          "positive_value_evidence": "第5页核实后再行动，第6页保留历史记录，第8页返场兑现。"
+        },
+        "tag_selection": {
+          "#个人成长": "用一次扑空修正查证习惯",
+          "#独立思考": "区分出处真伪和适用范围",
+          "#信息核验": "正文两次核对，覆盖公告和班车表"
+        }
+      },
+      "visual_world": {
+        "world_key": "APR-WALNUT-DOOR-VESTIBULE",
+        "event_key": "CLOSED_DOOR_OLD_NOTICE",
+        "primary_setting": "暖杏墙和窄条水磨石的入口门廊，海军蓝实门与左右双纸暗胡桃告示板",
+        "core_props": [
+          "海军蓝实门",
+          "暗胡桃挂板",
+          "废旧浅亚麻纸与现行薄荷纸",
+          "石墨灰手机",
+          "雾蓝车站时刻框"
+        ],
+        "composition_signatures": [
+          "蓝实门闭合与站定侧身全景",
+          "无人物左右两纸正视对照",
+          "同门外开返场越槛",
+          "另日露天班车时刻框"
+        ]
+      }
+    }
+  ],
   "prior_manuscript_topics": [
     {
       "id": "LOCAL-B01-01",
