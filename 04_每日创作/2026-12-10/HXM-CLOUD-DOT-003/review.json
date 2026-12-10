@@ -1,46 +1,163 @@
 {
-  "status": "pending",
-  "actual_images_viewed": false,
-  "plan_sha256": null,
-  "pages": [],
-  "transitions": [],
+  "status": "passed",
+  "actual_images_viewed": true,
+  "plan_sha256": "8dfae348456c6c2c7c2369ceee388260fa3d8b585a196ffcc9adf71609d86b4d",
+  "manifest_sha256": "b2f47bb04956807d2e1a995c5ff965630ebf788681a8b92d2960888bb4e32d0c",
+  "pages": [
+    {
+      "page": 1,
+      "sha256": "095e8939d7fc9f0e7a823438e38f6c1b1727723a3eb9d27dc96ca30ecda6ab72",
+      "observation": "首屏三行说明误会和空格，右下后肩与斜透视引导视线到最右空槽；不是平视站在牌旁。",
+      "physical_evidence": "从左数4／3／2／1／0，四角螺丝扣在墙面，磁片与饰面接触，窄门在右。"
+    },
+    {
+      "page": 2,
+      "sha256": "e35b1a6d1352ca83b182a84ba4d2dd9d689cca0e8fb08e10423d9a95d46978c6",
+      "observation": "三个文本行清晰，甲至戊用左到右位置编码，零本不是没有这个人。",
+      "physical_evidence": "五槽清楚分隔，四枚、三枚、两枚、一枚、零枚均可独立数；全框、螺丝和暖白片未切边。"
+    },
+    {
+      "page": 3,
+      "sha256": "2c44dd74b63caa3c68c7417814e99385501c815120b2ac646d4da4ba2f68e352",
+      "observation": "侧面角色中景，视线落轨；字幕核算十本除以五人，不声称平均数错。",
+      "physical_evidence": "右手自然垂于裤侧，人物未碰轨；从这一斜角仍可逐格作4/3/2/1/0的横查。"
+    },
+    {
+      "page": 4,
+      "sha256": "01a617bc04074eb03146eb2132b4003d13bd4647cd62c227765603a679b0fa67",
+      "observation": "假如一词和暖白无人在场版把本页与真实墙分开；尾句兑现同均值。",
+      "physical_evidence": "一轨五格，每格恰两枚；加起来十枚；固定四角仍在，只有假想排布变化。"
+    },
+    {
+      "page": 5,
+      "sha256": "6716d09f18c7638941f383c106bf3fe05a8a428e62482430209871838163a4be",
+      "observation": "回到淡紫室内，人物垂眼而非对着别人责备；往下问原因而非给人打分。",
+      "physical_evidence": "眼下未多出新痣，脸侧、开襟领口和内搭延续；这是有意的人像机位，手和轨均在取景外。"
+    },
+    {
+      "page": 6,
+      "sha256": "51c892780725ff954d9deed7f0482e8b9d9e8d71a086686c3be9c0ad51a42a82",
+      "observation": "两人近景对谈，右侧人开口，左侧青年听，字幕写自愿而不是追问零本是谁。",
+      "physical_evidence": "门框和紫墙延续，目光相接；青年未指向任何人、道具或标记。"
+    },
+    {
+      "page": 7,
+      "sha256": "a59572baf2f5aea88e314a1f867503f516cce47b770205833efd400a32d2e5d7",
+      "observation": "文字明确下周晚读与短篇，近镜拍的是放下薄册，不冒称开始或参加的人数。",
+      "physical_evidence": "一册蓝书底面贴托板，与右手指尖留有释手距离；门外壁龛只有上角两颗螺丝。"
+    },
+    {
+      "page": 8,
+      "sha256": "58bea5d618a8949e7069ec0beda42b5d5a482c98bd7b1b95d09bd01800f21de8",
+      "observation": "不是新情节：加班时长例子把总量集中到一人，视觉不替钟图赋具体时间。",
+      "physical_evidence": "五个相同人物轮廓，钟只在第一人下，其他四个下面没有数字、钟或身份。"
+    },
+    {
+      "page": 9,
+      "sha256": "bc0a69775ec2d6c953d7395b02f4eab9bb6c557346becacfa5783a6e5c0419d6",
+      "observation": "转回傍晚的门边，人物空手等待；末尾把平均数再落到如何分布。",
+      "physical_evidence": "同一张蓝薄册仍在外墙木托，门叶内开；青年双脚实际承重，错墙面轨已消失。"
+    }
+  ],
+  "transitions": [
+    {
+      "from": 1,
+      "to": 2,
+      "observation": "P1斜过肩切到P2正面物证，右侧空槽和磁片数未变。"
+    },
+    {
+      "from": 2,
+      "to": 3,
+      "observation": "P2的全轨切到P3人物视角外侧，仍4/3/2/1/0，不增加筹码。"
+    },
+    {
+      "from": 3,
+      "to": 4,
+      "observation": "P3室内实况切到P4暖白假设，只有假设排成十枚等分。"
+    },
+    {
+      "from": 4,
+      "to": 5,
+      "observation": "假设图退出，P5回实际讨论、保持服装和室内墙色；没有真的重排。"
+    },
+    {
+      "from": 5,
+      "to": 6,
+      "observation": "P5由垂眼想清到P6转向门边听对方；围绕自愿分享，不把说话者标为零本。"
+    },
+    {
+      "from": 6,
+      "to": 7,
+      "observation": "P6是散场，P7文字交代次周晚读；不把新引入的册算作原墙筹码。"
+    },
+    {
+      "from": 7,
+      "to": 8,
+      "observation": "P7次周门外到P8纸面另例，不转移书册或把图形当现实器具。"
+    },
+    {
+      "from": 8,
+      "to": 9,
+      "observation": "P8纸面结束回到P9同一晚的门槛，蓝薄册托住、右门仍内开。"
+    }
+  ],
   "criteria": {
     "depth": {
-      "status": "pending",
-      "evidence": ""
+      "status": "passed",
+      "evidence": "P2与P3可数实况，P4等分仍同平均，P5说明原因未知，P8独立验算可迁移。"
     },
     "hook": {
-      "status": "pending",
-      "evidence": ""
+      "status": "passed",
+      "evidence": "P1的右空槽和P2里看得见的零格在前三页兑现。"
     },
     "payoff": {
-      "status": "pending",
-      "evidence": ""
+      "status": "passed",
+      "evidence": "以同一个空格引出看分布，最终没有用读满两本当行动目标。"
     },
     "anatomy": {
-      "status": "pending",
-      "evidence": ""
+      "status": "passed",
+      "evidence": "P1自然肩背、P3下垂手、P6双人目光、P7释手、P9双脚和膝踝逐一核过。"
     },
     "physical": {
-      "status": "pending",
-      "evidence": ""
+      "status": "passed",
+      "evidence": "轨道四点固墙、薄磁片贴面；蓝书托板承重，门框连接稳定。"
     },
     "continuity": {
-      "status": "pending",
-      "evidence": ""
+      "status": "passed",
+      "evidence": "P1/P2/P3数量逐一比对；P4是独立假设；P7/P9同蓝册与外墙托板；时间和场景分别标识。"
     },
     "typography": {
-      "status": "pending",
-      "evidence": ""
+      "status": "passed",
+      "evidence": "实际逐页看1086×1448，统一暖白纸、72字号、细框和青绿尾行；没有缺字或裁字。"
     },
     "novelty": {
-      "status": "pending",
-      "evidence": ""
+      "status": "passed",
+      "evidence": "相对近期平视门公告及户外双立板，P1为高位过肩，P6为门侧私谈，P7以一册落托动作服务正文。"
     }
   },
-  "defects": [],
+  "defects": [
+    {
+      "page": 1,
+      "status": "closed",
+      "resolution": "R002为高位过肩，不复用旧篇站姿；五槽计数复核。"
+    },
+    {
+      "page": 5,
+      "status": "closed",
+      "resolution": "R002去眼下多出的痣，回查P3与P6面部。"
+    },
+    {
+      "page": 7,
+      "status": "closed",
+      "resolution": "R002移除下沿多余螺丝，复核P9两枚上角螺丝和托板支撑。"
+    },
+    {
+      "page": 9,
+      "status": "closed",
+      "resolution": "R002去掉透过门看到错墙位置的进度轨，复查门框及P7。"
+    }
+  ],
   "platform_preview": "pending",
   "music_audition": "pending",
-  "published": false,
-  "manifest_sha256": null
+  "published": false
 }
