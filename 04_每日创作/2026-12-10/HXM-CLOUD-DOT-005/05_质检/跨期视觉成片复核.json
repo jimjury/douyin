@@ -1,0 +1,12 @@
+{
+  "manifest_sha256": "f7880adf9d121135a1d321f0a9e07495700e3827ec7f724210f543e77672057e",
+  "scope": "本期大图逐页和两处重排页复看；前四期封面缩览与公开视觉记录；旧档文字记录私下对照。",
+  "comparison": [
+    "HXM-CLOUD-DOT-001",
+    "HXM-CLOUD-DOT-002",
+    "HXM-CLOUD-DOT-003",
+    "HXM-CLOUD-DOT-004"
+  ],
+  "evidence": "对照前四篇封面实图缩览；低台、幕边单麦和发言者替代墙报、户外对照牌、挂轨和补水区。",
+  "status": "passed"
+}

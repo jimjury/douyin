@@ -1,0 +1,24 @@
+{
+  "tool": "dot 图像生成",
+  "model": null,
+  "seed": null,
+  "task_id": null,
+  "prompt": "A separate life-example illustration for a graphic essay in 3:2 landscape, soft pencil on textured creamy paper. Setting an outdoor recreational running finish area, muted pine-green hill and pale gravel path, one orange freestanding lightweight rectangular finish crossbar structure with both upright feet visibly stably planted to each side of the path, unlettered. An anonymous adult runner wearing a dusty purple sport shirt and charcoal knee-length shorts is at the finish line at a slow jog just easing to walk, body and gaze toward the end of the trail, anatomically natural leg position, leading foot with heel down on pale gravel, trailing toes pushing away. No timing, race name, bib digits, ranks, other characters or microphones. The supplied young man only guides texture; this runner is not that character. Sunlit trees and cool open landscape. Slight dusty footprints and accurate shadow under the heel, simple readable action. No text, logo or border.",
+  "attempt": "R005",
+  "adopted": true,
+  "input_refs": [
+    {
+      "path": "02_资产库/01_人物/CHAR-XIAOYAN-YOUNG-V2/reference.png",
+      "sha256": "1364375cdd9fc646b51b48e05d0726728d47313ea0c7afa97ffa01b7c8252931"
+    }
+  ],
+  "output_sha256": "68aa8a3eb5487fe16ef526d9adce58f3155e12356f31c5768292d1dceb5ec402",
+  "output_path": "raw/07.png",
+  "time": "2026-12-10T15:26:36.049220+00:00",
+  "tool_return": {
+    "filename": "exec-a1ef674b-e2da-4e23-9c7d-98e37c6f6dc7.png",
+    "image_mime": "image/png"
+  },
+  "observation": "终点框双脚落碎石两边，跑者前脚着地、后跟抬起，阴影方向连贯；不对其成绩作任何图示判定。",
+  "page": 7
+}
