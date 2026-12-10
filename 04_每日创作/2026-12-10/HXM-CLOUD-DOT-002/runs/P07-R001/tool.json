@@ -1,0 +1,12 @@
+{
+  "prompt": "Single original portrait 4:5 warm-white textured colored-pencil editorial comic with softly hatched outlines. First reference is the actual character to match: one clearly 24-year-old Chinese man with youthful face, short tousled dark hair, muted-teal open rolled sleeve overshirt, cream round-neck T-shirt, straight dark-indigo jeans, white canvas shoes with ochre heel. Preserve character, coherent hands, clothing and age. No other people, text, writing marks, numbers, logo, signature, watermark or graphic layout. Clearly distinct interior education scene on a later day, no boards, terracotta, garden, armchairs or outdoor area. Warm daylight falls from offscreen left onto plain matte desaturated blue wall. A simple pale sand-colored METAL homework intake tray fixed to the blue wall at young man's waist, horizontal floor lip with one correctly supported blank warm-gray assignment sheet resting in it, no others. Side rear three-quarter view above knee of the original man, eye and head inclined down toward tray, right hand fingertip and thumb lightly touch the top near corner of one supported sheet but do not cover fingers or lift the object. Left arm hangs naturally freely at side; one realistic person in open rolled teal overshirt, cream T, straight denim, natural shoulder and elbow. Do not put text or strokes on paper. Make this unambiguously a wall-mounted hand-in slot, not a mailbox, no window required.",
+  "refs": [
+    "02_资产库/01_人物/CHAR-XIAOYAN-YOUNG-V2/reference.png"
+  ],
+  "model": null,
+  "seed": null,
+  "task_id": null,
+  "tool": "dot built-in ImageGen",
+  "time": "2026-12-10T13:09:58.184Z",
+  "output_format": "PNG"
+}

@@ -18,6 +18,26 @@ def workpath(p):
 def text(v):return isinstance(v,str) and len(v.strip())>=8
 def allrows(d):
  return d.get('history',[])+d.get('prior_manuscript_topics',[])+d.get('topics',[])+d.get('works',[])
+def dedup_ids_sha256(ids):
+ return hashlib.sha256('\n'.join(sorted(set(ids))).encode('utf-8')).hexdigest()
+def reviewed_topics(d,r,p):
+ own=(p['id'],p['source_topic_id'])
+ compared=set(r.get('compared_ids',[]))
+ archive=d.get('dedup_baseline')
+ if not archive:
+  return compared=={x['id']for x in allrows(d)if x['id']not in own}
+ current={x['id']for x in d['topics']if x['id']not in own}
+ works=[x['id']for x in d['works']]
+ prior=set(works[:works.index(p['id'])]) if p['id'] in works else set(works)
+ known=current|set(works)|{p['source_topic_id']}
+ if not (current|prior)<=compared or set(own)&compared:
+  return False
+ evidence=r.get('archive_review')
+ if evidence is not None:
+  return compared<=known and evidence==archive
+ # Legacy reviews already committed before the public ledger was minimized.
+ archived=compared-known
+ return len(archived)==archive['count'] and dedup_ids_sha256(archived)==archive['ids_sha256']
 def topic(d,tid):
  xs=[x for x in d['topics'] if x['id']==tid];must(len(xs)==1,'Unknown topic');return xs[0]
 def update_ledger(d,before):
@@ -47,7 +67,7 @@ def new(tid,worker,date):
  must(t['status']=='claimed' and t['claimed_by']==worker and not t.get('work_id'),'Claim this topic first; do not create duplicate work')
  datetime.date.fromisoformat(date)
  wid='HXM-CLOUD-'+tid
- must(not any(x.get('title')==t['title'] for x in d['history']+d.get('prior_manuscript_topics',[])),'Known title already occupied; review core-topic duplication')
+ must(not any(x.get('title')==t['title'] for x in d.get('history',[])+d.get('prior_manuscript_topics',[])),'Known title already occupied; review core-topic duplication')
  w=workpath(Path('04_每日创作')/date/wid);must(not w.exists(),'Work exists, resume it')
  w.mkdir(parents=True)
  for f in (ROOT/'05_模板/单作品').iterdir():
@@ -59,7 +79,7 @@ def new(tid,worker,date):
  for n in ('raw','runs','final'): (w/n).mkdir()
  (w/'NEXT.md').write_text('状态：草稿。下一步：实际全局语义去重，展开文案、钩子、场景和分镜。未生图、未审图、未发布。\n',encoding='utf-8')
  t.update(status='in_production',work_id=wid)
- d['works'].append({'id':wid,'topic_id':tid,'title':t['title'],'path':w.relative_to(ROOT).as_posix(),'status':'draft','published':False,'editorial':p['editorial'],'visual_world':{}})
+ d['works'].append({'id':wid,'topic_id':tid,'title':t['title'],'path':w.relative_to(ROOT).as_posix(),'status':'draft','published':False,'visual_world':{}})
  update_ledger(d,before);return {'work':w.relative_to(ROOT).as_posix(),'status':'draft'}
 def render(work):
  from PIL import Image,ImageDraw,ImageFont,ImageOps
@@ -102,8 +122,8 @@ def check(work):
  hooks=sr.get('hook_candidates',[]);must(len(hooks)>=3 and len({tuple(h.get('lines',[]))for h in hooks})==len(hooks),'Three distinct written hook candidates required')
  selected=[h for h in hooks if h.get('id')==sr.get('selected_hook_id')];must(len(selected)==1 and selected[0].get('lines')==pages[0]['lines'],'Selected hook must match cover')
  beats=sr.get('beats',[]);must([b.get('page')for b in beats]==list(range(1,n+1)) and all(all(text(b.get(k))for k in ('reader_gain','next_reason','deletion_cost'))for b in beats),'Review every page gain/reason/deletion cost')
- d=read(LEDGER);r=read(w/'topic_review.json');ids={x['id']for x in allrows(d)if x['id']not in (p['id'],p['source_topic_id'])}
- must(r.get('status')=='passed' and r.get('manual_read')is True and set(r.get('compared_ids',[]))==ids and r.get('difference_evidence'),'Actual complete topic comparison required')
+ d=read(LEDGER);r=read(w/'topic_review.json')
+ must(r.get('status')=='passed' and r.get('manual_read')is True and reviewed_topics(d,r,p) and r.get('difference_evidence'),'Actual complete topic comparison required')
  must(any(x.get('id')==p['id']for x in d['works']),'Work not registered')
  mf=w/'final/manifest.json';m=read(mf);must(m['plan_sha256']==sha(w/'plan.json')and len(m['files'])==n,'Stale layout manifest')
  prompts=read(w/'prompts.json');pr=prompts.get('pages',[])
@@ -129,7 +149,7 @@ def check(work):
 def mark(work):
  w=workpath(work);check(w);p=read(w/'plan.json');d=read(LEDGER);before=sha(LEDGER)
  row=next(x for x in d['works']if x['id']==p['id']);row['status']='candidate_unpublished';row['published']=False
- row['editorial']=p['editorial'];row['visual_world']=p.get('visual_world',{})
+ row['visual_world']=p.get('visual_world',{})
  topic(d,p['source_topic_id'])['status']='candidate_unpublished';update_ledger(d,before)
  return {'work':p['id'],'status':'candidate_unpublished','scope':'Not published to Douyin'}
 def main():

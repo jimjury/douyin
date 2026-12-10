@@ -1,0 +1,13 @@
+{
+  "prompt": "Single 4:5 colored-pencil Chinese editorial comic; warm paper, paper grain, fine layered pencil hatching. The first attached image is the original character reference, one 24-year-old Chinese man with slim normal adult proportions, friendly youthful face, tousled short black hair with little tuft, green open rolled-sleeve overshirt, cream T-shirt, straight dark indigo jeans and white sneakers with ochre heel. The second attached image is the precise existing corrected outdoor community reading plaza continuity master; use its exact structure, sandy gray paving, brick-red staircase, copper frame on left and slate-blue frame on right, straight metal single posts, rectangular stone footings. Rows are single flat colored rectangles: ochre top, slate teal bottom. Do not add people in shots that don't need people. No typography, real or invented glyph, number, logo, or watermark. New front-facing optical close view of the RIGHT mineral-blue board ONLY, no human and no fingers. Leave the board identical to master, whole blue rectangular rim visible with same central charcoal post below. Two perfectly left-aligned bands: long ochre UPPER band spans 90% inner board width; tiny muted teal LOWER rectangular band spans 8.5-9% inner board width. Match the previous shot same board apparent scale, color width, chart size and thickness. The board occupies about 80% of frame width. Copper board beyond left crop. No other bars or marks.",
+  "refs": [
+    "02_资产库/01_人物/CHAR-XIAOYAN-YOUNG-V2/reference.png",
+    "04_每日创作/2026-12-10/HXM-CLOUD-DOT-002/refs/check-in-court.png"
+  ],
+  "model": null,
+  "seed": null,
+  "task_id": null,
+  "tool": "dot built-in ImageGen",
+  "time": "2026-12-10T13:04:30.520Z",
+  "output_format": "PNG"
+}

@@ -5,7 +5,7 @@
 不使用用户电脑的端口、GPU、局域网和共享盘；GitHub只存文件，不替代生图工具和Agent调度。
 
 ## 2 领取
-git pull --ff-only后查唯一总账history、prior_manuscript_topics、topics和works。比较全部问题、机制、观点，不只标题；history缺图也不是能重做。claim只防同编号重复领取，不自动判断同义。先运行claim，再提交/push领取状态到main；远端拒绝先拉取检查，别人已领就不再占。不要force。
+git pull --ff-only后查公开总账topics和works，并读取既有只读去重基线。缺少只读基线就先停止领取，不跳过去重。比较全部问题、机制、观点，不只标题；历史缺图也不能重做。claim只防同编号重复领取，不自动判断同义。先运行claim，再提交/push领取状态到main；远端拒绝先拉取检查，别人已领就不再占。不要force。
 长制作可用codex/dot-DOT-001等分支，阶段性push保存；合并时逐条保留别人总账变化。当前本机若还新增稿，首次立项前要核最新历史；切到云端后新作品共同使用这份GitHub总账，不能维护互不知情的两套新账。
 
 ## 3 展开

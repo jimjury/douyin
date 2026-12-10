@@ -1,0 +1,147 @@
+{
+  "status": "passed",
+  "actual_images_viewed": true,
+  "plan_sha256": "a1a1f4e78c00126f943e3808f0943792f2b1e977495ae37c5af30f86a51ada73",
+  "manifest_sha256": "84c895be5721018fed09de1a377cafb9004518ae1c86c1e1e4661636788bf41a",
+  "pages": [
+    {
+      "page": 1,
+      "sha256": "f7583589a08bf7721ddf7683edfc906018aaddcc6f2f7a444f8279769c2b9270",
+      "observation": "封面三行黑青字无挤压；户外人物站两板左外，两短绿条相当，与题意同增量呼应。",
+      "physical_evidence": "视线朝两板，头肩自然，同向的鞋膝接续且鞋底贴砖地；两只空手垂放，两块石底均着地。"
+    },
+    {
+      "page": 2,
+      "sha256": "b795254ab6244012ade5eda11f4402ebc9a2eee80110bb064e6c63f286614c12",
+      "observation": "五与五十、十倍写入正文，人物示意不同起点。左牌在左，蓝牌在右，底柱各自独立。",
+      "physical_evidence": "左肘到左指抬起，指尖停在铜牌短赭条前，右手空着。头部朝读者，胸肩仍朝展示方向；脚不在取景内。"
+    },
+    {
+      "page": 3,
+      "sha256": "9e5f5c164b689d92588d8d247d6394718d27ceb26eddea2fb031ff9b31f6a49e",
+      "observation": "橙框上赭下青，两条等长约75像素，同左缘，底座及红砖阶可见；翻倍由正文与图共同说明。",
+      "physical_evidence": "无人物；板立柱进入石座，石座平放并向右投影，色条贴合板面。"
+    },
+    {
+      "page": 4,
+      "sha256": "3e5a5eaab86204d517b7b06fda8b6d73d20660ff2679e31c95e3b7a712d0f0f1",
+      "observation": "蓝框同样面宽约928像素，绿条约73像素，赭条约784像素；说明是一成的示意，不作精密制图。",
+      "physical_evidence": "无人物；可见一柱一石座与接地，绿色在同一行序，铜框在画外。"
+    },
+    {
+      "page": 5,
+      "sha256": "058d6e80ad5905146320555fd86eb740789a30a0983e7be863c92f96a7d5cbdd",
+      "observation": "同一蓝板的比例不乱，铜框在左边框外。抬掌作解释，与前三页指示或纯物证不同。",
+      "physical_evidence": "左肘自然向外再前伸，拇指与可见指端明晰，掌心不碰板，躯干偏向蓝板；右臂下垂且脚画外。"
+    },
+    {
+      "page": 6,
+      "sha256": "6936e1e3d4467eefebe2006b71e012fe2edc0d1fb0ed3b6ede2fba07b9237e68",
+      "observation": "正文有每人一座前提，只画一把样椅。窗门未加入，砖阶与铺地承接同一室外场。",
+      "physical_evidence": "右手搭在折椅靠背上边，左手空着，人物双脚与椅四脚在同一可读地面，椅脚通过交叉钢撑连接。"
+    },
+    {
+      "page": 7,
+      "sha256": "5584fc34003bb8747d55be5e1a87c1cddb972e22c1297567831fcb65e1b43733",
+      "observation": "题外迁移到作业：一张纸表现收件动作，不拿图中纸数充当总数。字形完整。",
+      "physical_evidence": "头肩略俯，左手捏近纸角，纸底由沙白托槽托住；右手空垂，托槽与雾蓝墙由两螺栓固定，脚画外。"
+    },
+    {
+      "page": 8,
+      "sha256": "975cb8a9678e1dc58c8eecaeb3eb0302935408c5df7f765cf1f0deb939b6ca9e",
+      "observation": "开头的铜蓝两板、石座、砖阶回到同一视野。短绿相当，蓝上长赭延至发缘遮挡，未无故消失。",
+      "physical_evidence": "右手拈短紫铅笔，左手放松，头略朝左而肩胯转幅有限，左右膝对应前后分开的两鞋，各自接地。"
+    }
+  ],
+  "transitions": [
+    {
+      "from": 1,
+      "to": 2,
+      "observation": "同一露天板面和石座，人物从空手站看转为左手指铜板，取景抬到腿部所以鞋画外。"
+    },
+    {
+      "from": 2,
+      "to": 3,
+      "observation": "从两板示意切至同尺度铜框证据，只看两短条，蓝框未移动，仅在右边框外。"
+    },
+    {
+      "from": 3,
+      "to": 4,
+      "observation": "同高比对铜与蓝，对照条近同尺度，绿条约75/73像素，浅赭从与绿等长变为约十倍。"
+    },
+    {
+      "from": 4,
+      "to": 5,
+      "observation": "从蓝框纯物证退回人物解释，同一蓝框颜色、单柱与长短维持；视野左界不含橙框。"
+    },
+    {
+      "from": 5,
+      "to": 6,
+      "observation": "移到场地右侧的加座区，砖阶和地面延续，两牌在左边框外；人物手掌由解释姿势变为右掌按椅背。"
+    },
+    {
+      "from": 6,
+      "to": 7,
+      "observation": "从场地行动切到另一日收作业，色温、墙料、道具变化均因场景迁移，衣着和发型不变。"
+    },
+    {
+      "from": 7,
+      "to": 8,
+      "observation": "作业是迁移插段，结尾返回报到记录；从短笔与复现两板交代实际选择，非纸托直接移动到室外。"
+    }
+  ],
+  "criteria": {
+    "depth": {
+      "status": "passed",
+      "evidence": "P02说明5与50，P03/P04对照同加5带来的两种增幅；P06用相同的两个五处理加座，P07换作业迁移。"
+    },
+    "hook": {
+      "status": "passed",
+      "evidence": "P01给等增量和误判，P02立即给起点，P03阶段性给第一组推导而不是只续悬念。"
+    },
+    "payoff": {
+      "status": "passed",
+      "evidence": "P08在同一场地把两类数字放回用途，先问起点再问目的，回扣起点漏问。"
+    },
+    "anatomy": {
+      "status": "passed",
+      "evidence": "已查看逐页可见的头肩髋和手足；P01/P06/P08全身能见，P02/P05/P07如实只见腰腿或袖臂。"
+    },
+    "physical": {
+      "status": "passed",
+      "evidence": "两展架各一柱一石座，纸托靠墙螺栓，折椅交叉金属件与四脚受力可辨，手物接触清晰。"
+    },
+    "continuity": {
+      "status": "passed",
+      "evidence": "核对两组框色、行序、绿条尺度与石座，保留底图修正，P08延伸到头发遮挡恢复；未画出无因新增道具。"
+    },
+    "typography": {
+      "status": "passed",
+      "evidence": "八页三行实际全图检查：笔画与标点完整，底图零文字，字号边框与尾署一致，无超宽和内部人物名。"
+    },
+    "novelty": {
+      "status": "passed",
+      "evidence": "露天双牌、定尺度对照色条、试一把椅的新组合，未照搬近五期室内暖墙双纸、展龛、绿廊或练习隔断。"
+    }
+  },
+  "defects": [
+    {
+      "id": "scene-bars",
+      "status": "closed",
+      "problem": "第一版母版的青绿条不等长，右赭条相对比例也明显偏小。",
+      "resolution": "R002改三短条等长，P01、P03/P04、P05复核基线与绿条可读。"
+    },
+    {
+      "id": "P08-bar-length",
+      "status": "closed",
+      "problem": "初版长赭条在眼前提前停止。",
+      "resolution": "P08-R002调整画面能见部分到头发边，在遮挡处继续，保留未采用原图，复验返场。"
+    }
+  ],
+  "platform_preview": "pending",
+  "mobile_preview": "pending",
+  "ai_disclosure": "pending",
+  "music_audition": "pending",
+  "music_license": "pending",
+  "published": false
+}

@@ -1,0 +1,26 @@
+{
+  "prompt": "Edit the first displayed comic image only, preserving composition, character, anatomy, outdoor terracotta steps, pens, supports, framing and colors. The second image is the original matched display board reference and shows the correct LONG ochre stripe across the whole top row of the right blue-framed panel. In the first image the visible ochre stripe stops just before the young man's black hair, incorrectly leaving a small gap. Extend that existing top ochre band to the RIGHT until it runs BEHIND his head, visually occluded exactly at the contour of his hair; the bar continues physically behind opaque hair and is NOT drawn over the hair. At the far right it remains hidden by him until the panel ends. Keep its left edge and both other stripe thicknesses exactly as-is. Keep two teal dashes identical, copper top short stripe unchanged, no added text or people, and no new marks other than the extension. Preserve the exact hand, graphite-purple pencil, and pose.",
+  "model": null,
+  "seed": null,
+  "task_id": null,
+  "tool": "dot built-in ImageGen",
+  "time": "2026-12-10T13:09:37.876Z",
+  "output_format": "PNG",
+  "input_refs": [
+    {
+      "path": "04_每日创作/2026-12-10/HXM-CLOUD-DOT-002/runs/P08-R001/output.png",
+      "sha256": "0329438e8278ec7d7c44327a782eb4459ff4d118dd74207cafb3884cdaf501bc"
+    },
+    {
+      "path": "04_每日创作/2026-12-10/HXM-CLOUD-DOT-002/refs/check-in-court.png",
+      "sha256": "5c06ca55c85762e8b7e395c407f23d3893a4a46ffb0e2c353ae96ed5a6090312"
+    }
+  ],
+  "output_path": "runs/P08-R002/output.png",
+  "output_sha256": "7ab110459adaea15c6c8b91e9503495ca8ad6e8ee45eb2b5bcc8d4621359a9b9",
+  "review_status": "raw_selected_requires_final_review",
+  "adopted": true,
+  "page": 8,
+  "attempt": "R002",
+  "raw_observation": "右板长条延伸到发缘后方，右框边仍连接清楚，整图两条绿短仍相同。脚分开落地，右手握紫色短铅笔。"
+}
