@@ -17,12 +17,12 @@
   ],
   "time": "2026-12-10T14:13:08.707384+00:00",
   "attempt": "R003",
-  "adopted": true,
+  "adopted": false,
   "output_path": "runs/R003/01.png",
   "output_sha256": "7e972e360667185a5ac0ccb3e94608fbf504b94e901c942b1489f6cbf85e5ad0",
   "tool_return": {
     "image_mime": "image/png",
     "filename": "exec-611b279c-6df4-424d-a5dc-afb151f8693b.png"
   },
-  "observation": "实际大图：青年两脚贴赭砖、眼朝开放拱，罐和杯叠在固定台右段；无墙板。右前鞋外转与髋相容。可作封面试排。"
+  "observation": "实际大图：青年两脚贴赭砖、眼朝开放拱，罐和杯叠在固定台右段；无墙板。右前鞋外转与髋相容。可作封面试排。 试排前横查近期封面，站在左窗边、右侧见蓝色出入口的全身结构太接近 DOT-001；R006 更换机位。"
 }

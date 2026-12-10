@@ -4,7 +4,7 @@
     {
       "page": 1,
       "tool": "dot 图像生成",
-      "prompt": "One finished raw vertical 1086x1448 (3:4) warm cream colored-pencil / graphite illustration, absolutely no text, numerals, labels, watermark or frame. Leave top 29% quiet light ivory for captions. Reference 1 is the only identity guide: young adult Chinese man 24, natural dark tousled short hair, open muted sage overshirt rolled forearms over cream crewneck, navy trousers, white sneakers with tiny ochre heels. Never draw the character sheet or duplicate him. Reference 2 is exact physical environment and props: no noticeboard, same indigo open arch at right, left window, blue enamel on fixed cream tile counter, only one glass cylindrical dispenser with silver legs and black spigot on the right of the counter, clear water without fruit, only one stack of nested ivory cups immediately left of the tank. Follow geometry and gravity. Colored pencil grain, realistic hand anatomy, no photography. Establishing view angled in from the left side at low waist height. He stands on the terracotta tiles well clear of the counter, in left foreground, shoulders and feet coordinated, looking toward the reading room through the OPEN indigo arch on the right. Both arms relaxed alongside body, no contact. Include the open arch and complete blue counter at right, the dispenser and cup stack both easy to see. No bystanders, no other objects. Different from a noticeboard photo; eye guided to water by the light.",
+      "prompt": "Create a wholly NEW cover shot, LANDSCAPE 3:2 hand-drawn graphite and warm colored pencil on ivory, no lettering and no frame. Exact established hydration corner design from reference A (use the provided character sheet for identity and provided hydration corner for the physical world; do NOT copy its camera). The camera is unusually low and CLOSE at left end of the fixed blue enamel countertop, aimed obliquely right so the blue glazed counter edge sweeps diagonally from the front left corner up into distance. In the dominant left foreground a partial close silhouette of ONE short silver-lidded cylindrical water dispenser with plain clear water and black tap, securely standing on its original metal feet on that counter; one small nested stack can be mostly out of frame left. In the midground at RIGHT, the recognizable 24-year-old young man with dark tousled hair, unbuttoned muted sage rolled sleeve overshirt and ivory shirt is looking from the opened deep indigo arch toward the tank, seen from the waist up in a natural three-quarter glance. His hands are out of view; no added people or props. Show only a small section of arch and wall-mounted books beyond; pale corridor window OUT OF FRAME for this very low tight angle. Composition focuses on the drinking water and character's curious glance while leaving clean legible forms, asymmetrical dramatic foreground perspective, not a full-body character at left beside a wall or door. No text, no posters, no fruit, no duplicated arch, no stray books on the countertop.",
       "model": null,
       "seed": null,
       "task_id": null,
@@ -18,16 +18,16 @@
           "sha256": "31bc4ff72b70b194e5d77400d5bbcbd3a56bc399d3f573a1c0b0b6565399a7b1"
         }
       ],
-      "time": "2026-12-10T14:13:08.707384+00:00",
-      "attempt": "R003",
+      "time": "2026-12-10T14:17:12.772091+00:00",
+      "attempt": "R006",
       "adopted": true,
       "output_path": "raw/01.png",
-      "output_sha256": "7e972e360667185a5ac0ccb3e94608fbf504b94e901c942b1489f6cbf85e5ad0",
+      "output_sha256": "636d8cb0fb565e0d1e1557c393fd56a00b69ab50e0a5a2efa7c35b022e8363fc",
       "tool_return": {
         "image_mime": "image/png",
-        "filename": "exec-611b279c-6df4-424d-a5dc-afb151f8693b.png"
+        "filename": "exec-217e3fb2-47dd-4c38-bb19-ea0e8b18fe97.png"
       },
-      "observation": "实际大图：青年两脚贴赭砖、眼朝开放拱，罐和杯叠在固定台右段；无墙板。右前鞋外转与髋相容。可作封面试排。"
+      "observation": "与近三篇封面实图对照，将青年前景全身改成前景清水罐、近台面视角和右侧三分之四侧望。罐脚与蓝台在同透视平面，侧窗在画外，青年的上臂、肩与头转向自然。"
     },
     {
       "page": 2,
@@ -58,6 +58,66 @@
       "observation": "实际大图：透亮清水线在盖下，四支脚贴搪瓷面，杯口朝上且左置，未照抄两组虚构数到图上。"
     },
     {
+      "page": 3,
+      "tool": "dot 图像生成",
+      "prompt": "Fresh drawing of same two people from third reference, just INSIDE the reading room. Landscape 3:2 unlettered colored pencil illustration on warm ivory: chest-up side two shot at natural eye level, young man left quietly listening to woman with dark ponytail and slate blue top at right as she says something. Preserve original man's face, one open sage rolled-sleeve shirt over cream tee; preserve scale between people and natural sightlines. Rear wall inside reading room is oak bookshelves in warm ambient light. Only a cropped sliver of the dark blue arch upright at FAR LEFT foreground for depth; NO window and no visible hydration corridor wall whatsoever, because the lens points into reading room and the station lies behind the camera. No floor, no cups, no hand gestures, no other people, no lettering. Make the negative space modest, no more than 8% above heads.",
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "input_refs": [
+        {
+          "path": "02_资产库/01_人物/CHAR-XIAOYAN-YOUNG-V2/reference.png",
+          "sha256": "1364375cdd9fc646b51b48e05d0726728d47313ea0c7afa97ffa01b7c8252931"
+        },
+        {
+          "path": "04_每日创作/2026-12-10/HXM-CLOUD-DOT-004/refs/scene-a-master.png",
+          "sha256": "31bc4ff72b70b194e5d77400d5bbcbd3a56bc399d3f573a1c0b0b6565399a7b1"
+        },
+        {
+          "path": "04_每日创作/2026-12-10/HXM-CLOUD-DOT-004/runs/R003/03.png",
+          "sha256": "a2a4a61e987942d07ec9bc319af3ab8f4e799e840419d794235fd102fb9425e2"
+        }
+      ],
+      "time": "2026-12-10T14:15:44.444062+00:00",
+      "attempt": "R004",
+      "adopted": true,
+      "output_path": "raw/03.png",
+      "output_sha256": "46de6e6026a82598bf0c7a95f52ec607b2e843f1aca134dc00dade3fe57ce239",
+      "tool_return": {
+        "image_mime": "image/png",
+        "filename": "exec-19151c3b-a6e5-4239-9237-34ae256a494a.png"
+      },
+      "observation": "室内书架与左前拱边限定为反打，两人目光对上，女角色在说，青年听；补水台所在走廊明确在镜外。"
+    },
+    {
+      "page": 4,
+      "tool": "dot 图像生成",
+      "prompt": "A NEW AND DISTINCT very high oblique overhead detail, landscape 3:2, warm colored pencils and real paper texture, no text. Image shows ONLY the left section of the existing deep blue enamel counter from reference 2 with two small pale paper slips lying flat, side by side, and the main man's two forearms at the near edge as he studies the papers. Exact sage cuffs rolled at forearms from reference 1, one left hand open palm down on the left near a paper, one right hand resting at near edge on right, relaxed and clear, anatomical hands. The papers are truly BLANK without symbols or lines because the numerical findings will be typeset separately. View is a close overhead insert; dispenser, cup stack, window and arch are all OUTSIDE field. Neither sheet floats or is held. Sun highlights enamel at left. No other props, no writing tool, no text, no graphics, no extra people. Focus on the two papers and the visually distinct high-angle geometry.",
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "input_refs": [
+        {
+          "path": "02_资产库/01_人物/CHAR-XIAOYAN-YOUNG-V2/reference.png",
+          "sha256": "1364375cdd9fc646b51b48e05d0726728d47313ea0c7afa97ffa01b7c8252931"
+        },
+        {
+          "path": "04_每日创作/2026-12-10/HXM-CLOUD-DOT-004/refs/scene-a-master.png",
+          "sha256": "31bc4ff72b70b194e5d77400d5bbcbd3a56bc399d3f573a1c0b0b6565399a7b1"
+        }
+      ],
+      "time": "2026-12-10T14:16:56.392815+00:00",
+      "attempt": "R005",
+      "adopted": true,
+      "output_path": "raw/04.png",
+      "output_sha256": "0f895f452d200b20fb6182ffea23d3d69bad911a3eaba391d311c18b378fe2db",
+      "tool_return": {
+        "image_mime": "image/png",
+        "filename": "exec-7424edbc-c09f-4300-a31d-8725703721fd.png"
+      },
+      "observation": "实际大图：两张录入占位小纸平贴蓝台，左右前臂都从本人袖口伸出，左手五指、右手松扣台沿；没复制罐、杯或墙板。"
+    },
+    {
       "page": 6,
       "tool": "dot 图像生成",
       "prompt": "One finished raw vertical 1086x1448 (3:4) warm cream colored-pencil / graphite illustration, absolutely no text, numerals, labels, watermark or frame. Leave top 29% quiet light ivory for captions. Reference 1 is the only identity guide: young adult Chinese man 24, natural dark tousled short hair, open muted sage overshirt rolled forearms over cream crewneck, navy trousers, white sneakers with tiny ochre heels. Never draw the character sheet or duplicate him. Reference 2 is exact physical environment and props: no noticeboard, same indigo open arch at right, left window, blue enamel on fixed cream tile counter, only one glass cylindrical dispenser with silver legs and black spigot on the right of the counter, clear water without fruit, only one stack of nested ivory cups immediately left of the tank. Follow geometry and gravity. Colored pencil grain, realistic hand anatomy, no photography. Side oblique close-up of the real dispenser and a single paper cup being positioned beneath its downward black spigot, with a small vertical gap above the cup rim. Black spigot closed, no water stream. The main young adult's sage rolled-sleeve forearm enters from camera-left; just ONE visible natural hand holding the cup around its side with fingers resting gently on it. No hand on the tap. The stack of remaining nested paper cups stays farther left on the enamel, separate from the hand-held cup. The steel legs remain fully planted in plausible contact with the same blue counter. Clear still water without fruit. No other objects. The object is small enough to grip naturally. Strong readable silhouettes.",
@@ -84,6 +144,62 @@
         "filename": "exec-10206642-8477-4eb3-b360-a3a3fdec26fe.png"
       },
       "observation": "黑龙头下有细水流，落入独立正立纸杯，杯底靠台且手稳定扶住；叠杯在左。记录为取水中而非仅摆杯，罐支脚受力自然。"
+    },
+    {
+      "page": 7,
+      "tool": "dot 图像生成",
+      "prompt": "A DISTINCT transfer example, not the main character and not the source scene. Single unlettered 3:2 horizontal illustration as warm graphite and colored pencil on textured ivory paper (the supplied reference is STYLE ONLY). Rainy gray outdoor small shop entrance with light limestone pavement and stone rain canopy. An anonymous adult in slate coat, seen from behind at right, stands beyond the canopy edge on wet stone, holding exactly one open ochre umbrella with one naturally gripped handle attached to its straight shaft; the ochre canopy has drops falling from its edge. Show rain landing directly on pavement outside the canopy edge and a shallow reflection/puddle at the door, one little drip from either the canopy or umbrella distinguishable. Feet on actual pavement and no floating props. The shop is generic, no signs. Independent scene, cool atmosphere, a single diagonal composition, no blue arch, no counter, no characters from reference, no words or symbols.",
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "input_refs": [
+        {
+          "path": "02_资产库/01_人物/CHAR-XIAOYAN-YOUNG-V2/reference.png",
+          "sha256": "1364375cdd9fc646b51b48e05d0726728d47313ea0c7afa97ffa01b7c8252931"
+        }
+      ],
+      "time": "2026-12-10T14:16:06.863046+00:00",
+      "attempt": "R005",
+      "adopted": true,
+      "output_path": "raw/07.png",
+      "output_sha256": "1cff2106fc22cced200305022c2d03f11bc118b96aa0563741e189dfd3a6d798",
+      "tool_return": {
+        "image_mime": "image/png",
+        "filename": "exec-c4ba8243-4b42-4d8b-9a0e-67d74b8933b6.png"
+      },
+      "observation": "冷色独立雨景，确实看见伞柄与成人右手连接，外部落雨、屋檐水滴和门口湿痕同时出现；没有出现主角的青绿衣或室内补水道具。"
+    },
+    {
+      "page": 8,
+      "tool": "dot 图像生成",
+      "prompt": "New end shot for this page: 3:2 landscape, colored pencil on warm cream and graphite, unlettered. The camera now stands on the terracotta floor directly behind the young volunteer at mid-back height, tracking his PAUSE in front of the open indigo arch. Clearly different from front-side full-body views: only see rear of his dark tousled head, sage rolled open overshirt shoulders and upper torso, and one forearm holding his single ivory paper cup at his right waist, in rear three-quarter angle so grip is visible. No face needed. The arch ahead frames a glimpse of oak wall shelving and unobstructed reading room beyond, warm reflected light. Tight rightward composition; counter, cups stack and window are fully outside the camera's field on the LEFT so do not depict them. He is not stepping and no one else appears. Only one paper cup in his hand. Emphasis on grounded posture and open arch, no text, no chart, no stand.",
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "input_refs": [
+        {
+          "path": "02_资产库/01_人物/CHAR-XIAOYAN-YOUNG-V2/reference.png",
+          "sha256": "1364375cdd9fc646b51b48e05d0726728d47313ea0c7afa97ffa01b7c8252931"
+        },
+        {
+          "path": "04_每日创作/2026-12-10/HXM-CLOUD-DOT-004/refs/scene-a-master.png",
+          "sha256": "31bc4ff72b70b194e5d77400d5bbcbd3a56bc399d3f573a1c0b0b6565399a7b1"
+        },
+        {
+          "path": "04_每日创作/2026-12-10/HXM-CLOUD-DOT-004/runs/R003/08.png",
+          "sha256": "6e149e496bd1a6d3a4341e9ece43d8e0e8e8e746ab80929390692c1efbc33f6e"
+        }
+      ],
+      "time": "2026-12-10T14:15:03.193938+00:00",
+      "attempt": "R004",
+      "adopted": true,
+      "output_path": "raw/08.png",
+      "output_sha256": "41850ba5e1ece53a91d306a2cd1a46af14aab2937361410f63b9e21414993874",
+      "tool_return": {
+        "image_mime": "image/png",
+        "filename": "exec-85f59cec-971c-44fe-ae85-86b03a6e42a6.png"
+      },
+      "observation": "背后收镜的右臂、右手和一只浅米杯接触成立，架与开放靛蓝拱重现；画面深入阅览室一侧，远处桌椅承地，不再复制封面。"
     }
   ]
 }
