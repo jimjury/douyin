@@ -1,0 +1,32 @@
+{
+  "run_id": "R006",
+  "page": 4,
+  "tool": "built-in ImageGen",
+  "model": null,
+  "seed": null,
+  "task_id": null,
+  "prompt": "One continuous 4:5 portrait Chinese editorial illustration, warm colored-pencil graphite paper texture. No lettering (including invented glyphs), numbers, caption or frame. Steep over-the-shoulder view from BEHIND seated canonical young man's sage rolled-sleeve shoulder in original narrow studio. His one graphite pencil in natural right grip is lightly re-marking top of the SAME one ivory practice sheet resting flat on the original oyster control surface. Paper bottom edge nearest actual young man, rows oriented toward him, not audience. Show exactly one clearly shortened main horizontal graphite group near the top roughly two simple non-letter strokes, with CONSPICUOUS blank white space UNDER it for two short lines to be added later. Pencil tip actually contacts a very short mark next to start of top grouping, left hand only steadies lower blank corner. The marks are nothing more than abstract ruled strokes, never letters. Actual upper-left original fixed burgundy mic partially visible if appropriate, physically supported from exact straight wall arm not his hand. Keep room/surface sage and oyster; no additional sheets, books or electronics in this crop.",
+  "input_refs": [
+    {
+      "path": "04_每日创作/2026-12-11/HXM-CLOUD-DOT-019/refs/wall-boom-radio-nook.png",
+      "sha256": "134d10a5c290c002031d2333beb5a85b364b796e90efd4d45f1d5cf6ba573b88"
+    },
+    {
+      "path": "04_每日创作/2026-12-11/HXM-CLOUD-DOT-019/raw/02.png",
+      "sha256": "5b063b44d79e1f9ece3a1dae7a0f569f1dfa11e14d10bc6300c500a086462004"
+    },
+    {
+      "path": "02_资产库/01_人物/CHAR-XIAOYAN-YOUNG-V2/reference.png",
+      "sha256": "1364375cdd9fc646b51b48e05d0726728d47313ea0c7afa97ffa01b7c8252931"
+    }
+  ],
+  "time": "2026-12-11T09:22:17.853281+00:00",
+  "output_path": "runs/R006/04.png",
+  "output_sha256": "f8d4eadc5af36f9119a036e29f3a74ffee99e593adf629cfc531bfa5b13510e0",
+  "tool_return": {
+    "filename": "exec-92f02152-b2ab-4fd9-be97-3f88253f44bc.png",
+    "image_mime": "image/png"
+  },
+  "selected": true,
+  "review": "过肩机位，练稿朝本人；铅笔握在右手、尖接近纸上起笔处，左手按下边。上方只两条灰短线，下面大片空白供条件另起。耳/臂支撑与左墙直麦臂无改变。"
+}

@@ -1,0 +1,32 @@
+{
+  "run_id": "R008",
+  "page": 6,
+  "tool": "built-in ImageGen",
+  "model": null,
+  "seed": null,
+  "task_id": null,
+  "prompt": "One continuous 4:5 portrait Chinese editorial illustration, warm colored-pencil graphite paper texture. No lettering (including invented glyphs), numbers, caption or frame. Exact original left wall mic next to canonical 24-year-old man's face, natural new slightly raised 3/4 side camera. He sits while reading the restructured single cream practice sheet, now taking a very brief semantic pause after speaking, his lips gently closed and relaxed, not holding breath, gaze toward paper. Clean simple both under-eyes and cheeks, no sharp mole/dots. Head and microphone neither occlude each other nor touch. Reference microphone deep burgundy vertical cylindrical with dark graphite domed mesh, exact single straight short charcoal horizontal wall arm with direct right side pivot; do not put any elongated elbow or desk stand. Behind mic, soft sage wall, plausible ratio between actor and close mic, quiet warm lighting. His two forearms rest ordinarily; no headphones worn at this stage. A corner of original cream sheet with three draft line clumps but no actual text. No waveform, no representation of breath or arrows.",
+  "input_refs": [
+    {
+      "path": "04_每日创作/2026-12-11/HXM-CLOUD-DOT-019/refs/wall-boom-radio-nook.png",
+      "sha256": "134d10a5c290c002031d2333beb5a85b364b796e90efd4d45f1d5cf6ba573b88"
+    },
+    {
+      "path": "04_每日创作/2026-12-11/HXM-CLOUD-DOT-019/raw/02.png",
+      "sha256": "5b063b44d79e1f9ece3a1dae7a0f569f1dfa11e14d10bc6300c500a086462004"
+    },
+    {
+      "path": "02_资产库/01_人物/CHAR-XIAOYAN-YOUNG-V2/reference.png",
+      "sha256": "1364375cdd9fc646b51b48e05d0726728d47313ea0c7afa97ffa01b7c8252931"
+    }
+  ],
+  "time": "2026-12-11T09:21:07.329264+00:00",
+  "output_path": "runs/R008/06.png",
+  "output_sha256": "36e6cdea23fcd9a7905c60ec87da0f29a91b365090d7419e2f049e3085debdb3",
+  "tool_return": {
+    "filename": "exec-45d8101e-0212-44c5-9588-663fe4ccc5a4.png",
+    "image_mime": "image/png"
+  },
+  "selected": false,
+  "review": "暂停闭嘴和同一固定麦正常，但稿上出现 3/3/3，与 P05 的 2/1/1 结构物证不匹配，做纸面定点修。"
+}
