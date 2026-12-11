@@ -1,0 +1,28 @@
+{
+  "run_id": "R014",
+  "page": 7,
+  "tool": "built-in ImageGen",
+  "model": null,
+  "seed": null,
+  "task_id": null,
+  "prompt": "LOCAL EDIT to the FIRST image only, keep all original composition, face and clean under-eyes, exact wired headphones fully on ears, wire tracing along desk, recorder, two hands pressing or near recorder and sheet, wall boom, room light and centered pose unchanged. Only change the charcoal marks on the one cream sheet to match the four straight abstract lines in reference two. On slanted paper relative to its top long-to-bottom axis: TOP GROUP TWO parallel medium straight strokes close together; blank gap; MIDDLE GROUP ONE short straight stroke only; blank gap; LAST GROUP ONE longer straight stroke only. 2+1+1, exactly no additional faint strokes or markings. Never supplement with pseudoletters, symbols, underlines, double-lines in last groups. Keep paper physical original amount and perspective tilt, right resting hand at its near edge. The matte charcoal mic arm is still fixed directly to left wall and side of same burgundy microphone. One continuous 4:5 graphite color pencil panel.",
+  "input_refs": [
+    {
+      "path": "04_每日创作/2026-12-11/HXM-CLOUD-DOT-019/runs/R009/07.png",
+      "sha256": "69215b3d5d8e6b185ef73c1146caf55d928143d96966e4949b3a739efbf190f3"
+    },
+    {
+      "path": "04_每日创作/2026-12-11/HXM-CLOUD-DOT-019/raw/05.png",
+      "sha256": "2442be7834679bcecba3e69227c3b03d056d62424247462b28dafb28de0c9544"
+    }
+  ],
+  "time": "2026-12-11T09:25:14.253158+00:00",
+  "output_path": "runs/R014/07.png",
+  "output_sha256": "e151f278b5e68ed3ffd976a7c0229aad73b6c3837babd9cc5d7b347107cdab06",
+  "tool_return": {
+    "filename": "exec-05f7a162-cbbc-4cf4-a3b3-d808a79756cb.png",
+    "image_mime": "image/png"
+  },
+  "selected": true,
+  "review": "闭嘴戴暖灰有线耳机，带压头顶，单线沿桌接左录音器，手在机上及稿侧。同一左直壁臂未变，纸面实数上二中一下一，眼下干净、座凳支撑。"
+}

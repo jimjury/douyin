@@ -1,46 +1,160 @@
 {
-  "status": "pending",
-  "actual_images_viewed": false,
-  "plan_sha256": null,
-  "pages": [],
-  "transitions": [],
+  "status": "passed",
+  "actual_images_viewed": true,
+  "plan_sha256": "a677eaa7ce99d0daa1b888b7c46ddf650b60db89c944483bcbe2ea38a347bcd7",
+  "manifest_sha256": "1c88c50c7c69a9f5568c5ba9ba3ecef4741ac221d34b5bd17a6eee7afa48f1fd",
+  "pages": [
+    {
+      "page": 1,
+      "sha256": "65a4c734dccc62e714a17f997a3c966b59ce508c9e193ff4ddc577e504a0c610",
+      "observation": "开头坐在原位看稿，旁听者只记住了周六，建立纸上顺与现场听的差异。",
+      "physical_evidence": "深栗色筒麦接单直壁臂，暖灰耳机在右托，从台上的单稿、托头、座面对齐原设。青年近侧眼下及面颊对原角色清楚。"
+    },
+    {
+      "page": 2,
+      "sha256": "3db9d92bbdb4febee315dea008794f7d7f21f4d32da4e27dfb99d37acb5366b0",
+      "observation": "切回刚才照稿念的动作，不把没听清先怪语速。",
+      "physical_evidence": "一个软侧脸、两手持起朝自己的纸，纸上密灰线无可辨字，栗麦由固定臂横向支撑、网头指向发声者。"
+    },
+    {
+      "page": 3,
+      "sha256": "2896bdbcd006b884f675971a12f50e95a0b665632a54901b3b9d215669c9d893",
+      "observation": "旁听者空手举指，文案转述她后来问出的领取点疑问。",
+      "physical_evidence": "人位于右侧竖窗之后，衣、发与封面一致；稿只在播音台一侧，她没有一份可回看。左单栗筒、右托耳机照旧。"
+    },
+    {
+      "page": 4,
+      "sha256": "53eb6e7a974ee14f32244702a449025c389265306857724f6ca4ca6e287e6f36",
+      "observation": "先摆出完成领取的主要动作、对象与时间地点，条件留后。",
+      "physical_evidence": "从肩后写单张纸，两条短灰线位于最上方，其下宽白区。右手持铅笔尖在纸附近，左手按边，纸朝向本人。"
+    },
+    {
+      "page": 5,
+      "sha256": "0edfc773f8a3a8c9db9d09fa0b7690d39477c20576c53e97b74393f4034ed602",
+      "observation": "两项号的条件顺着主动作成为独立句，没删或改资格。",
+      "physical_evidence": "纸上一张，直灰线 2／1／1 三组，中后两组之间手指按在空白，不盖线；短铅笔落在纸左侧台面。"
+    },
+    {
+      "page": 6,
+      "sha256": "baeb60a2186487a18c5e86497ce4d7719ae548bbe4cdfe74b621c59dfdf81e28",
+      "observation": "嘴从刚开始念时的微张转为短暂停住，稿行仍是完整语义而不是字级切分。",
+      "physical_evidence": "侧脸与栗筒相隔一段距离；原直臂仍在壁座，手中单稿的三组结构与上一页一致。"
+    },
+    {
+      "page": 7,
+      "sha256": "fea45f9bc89064def205d153f2e7943083f8b29ea2644d8cb751384005aa101d",
+      "observation": "改后重读，再通过回放核先出现的地点与随后才出现的领号条件。",
+      "physical_evidence": "闭嘴戴原暖灰耳机，导线接原左边录音器，另一手在单稿旁。直臂壁麦原位，耳机不再占托。"
+    },
+    {
+      "page": 8,
+      "sha256": "fba1ce43f2f74495d8a80f034e1867eac5d58362e42c55a049ff88a13d683ccb",
+      "observation": "迁到另景语音，先让听的人听见伞在哪，再报取伞时段。",
+      "physical_evidence": "青年手机面朝自己，镜头只见后壳，嘴微张。藤篮落在门旁地上只盛一把伞；脚、墙载重合理。"
+    },
+    {
+      "page": 9,
+      "sha256": "bdbf34c85c394bcd0acf3dcb23ff868e73559c34d9b280f1a0af47431344c9a7",
+      "observation": "无人录音室收尾，主动作和条件分组停在创作的最后状态。",
+      "physical_evidence": "固定单栗麦、壁线、左黑机、同一米白纸与回到右托的暖灰耳机齐，窄烟窗空。台两板和灰凳在地；2／1／1 纸面分组还在。"
+    }
+  ],
+  "transitions": [
+    {
+      "from": 1,
+      "to": 2,
+      "observation": "首屏先给只记住周六的结果，次屏用「刚才」回到第一次照密稿念，麦和纸不会因时间回看而变。"
+    },
+    {
+      "from": 2,
+      "to": 3,
+      "observation": "从口侧切到原右窗，转述她后来问的内容；纸仍在说话人一侧，听者空手。"
+    },
+    {
+      "from": 3,
+      "to": 4,
+      "observation": "回到稿侧，先把主动作、已报名者、时间地点留上方，下面的分组还没写。"
+    },
+    {
+      "from": 4,
+      "to": 5,
+      "observation": "同一页在两块空处补独立条件，主组仍两划，铅笔放下不再遮纸。"
+    },
+    {
+      "from": 5,
+      "to": 6,
+      "observation": "抬稿再次念并在领材料后短停；都是前面那一张新分过组的纸，墙麦不被手持。"
+    },
+    {
+      "from": 6,
+      "to": 7,
+      "observation": "嘴闭合进入回放，灰耳机由托移到头上，录音器用位始终在台左，稿留同台。"
+    },
+    {
+      "from": 7,
+      "to": 8,
+      "observation": "门厅仅挡住实际手机屏，声讯不带出广播室的线材设备，仍按先主要动作再时间的组织。"
+    },
+    {
+      "from": 8,
+      "to": 9,
+      "observation": "从门厅返到空录音间，耳机回右托，单稿与固定麦原位，没新增监听者或设备。"
+    }
+  ],
   "criteria": {
     "depth": {
-      "status": "pending",
-      "evidence": ""
+      "status": "passed",
+      "evidence": "书面可回扫与只听一次的反馈相对照；先说去哪儿做什么，再给号的两条件，分句、重音、暂停和复听各承担不同作用，故事为虚构。"
     },
     "hook": {
-      "status": "pending",
-      "evidence": ""
+      "status": "passed",
+      "evidence": "封面用一张稿和只记住周六的反馈留下地点缺口，后二页实质回应原长句与实际追问。"
     },
     "payoff": {
-      "status": "pending",
-      "evidence": ""
+      "status": "passed",
+      "evidence": "叙事中的回放先核地点再核号，不以上波形或播音腔当证据；家中语音迁移依同一顺序。"
     },
     "anatomy": {
-      "status": "pending",
-      "evidence": ""
+      "status": "passed",
+      "evidence": "同人物原图核面颊与眼下、坐姿支撑、两手持课稿与戴耳机/看手机时的连接方向；旁听者只在窗后一人。"
     },
     "physical": {
-      "status": "pending",
-      "evidence": ""
+      "status": "passed",
+      "evidence": "单墙臂始终在左圆座支撑栗筒，线贴臂和墙；左录音器、右托与固定台稳定，试听时线可追，门篮落地。"
     },
     "continuity": {
-      "status": "pending",
-      "evidence": ""
+      "status": "passed",
+      "evidence": "同一稿从密划变 2／1／1；同一直臂和桌边，耳机由右托至 P07 耳侧再放回。纸、托、录音器与窄窗不换房或复制。"
     },
     "typography": {
-      "status": "pending",
-      "evidence": ""
+      "status": "passed",
+      "evidence": "逐页大图看正文同字号、实际行距、没有遮图或挤版，细框、暖底和末行青绿强调都一致。"
     },
     "novelty": {
-      "status": "pending",
-      "evidence": ""
+      "status": "passed",
+      "evidence": "比近五期首图与 P05，本期由固定直壁臂、侧读、窄窗旁听和耳机回放构图，不是另一块访谈弧翼、木工桌或搬卡展示。"
     }
   },
-  "defects": [],
-  "platform_preview": "pending",
-  "music_audition": "pending",
-  "published": false,
-  "manifest_sha256": null
+  "defects": [
+    {
+      "page": 1,
+      "status": "closed",
+      "resolution": "R002 私增下垂转接臂，R005 改直臂直接侧接，和母版及口侧页一致。"
+    },
+    {
+      "page": 6,
+      "status": "closed",
+      "resolution": "R008 画成三组各三划，R012 只改稿面与 P05 的两／一／一对齐。"
+    },
+    {
+      "page": 7,
+      "status": "closed",
+      "resolution": "R009 回放布线可用但稿面错组，R014 实查同一录音器走线且修改稿面。"
+    },
+    {
+      "page": 9,
+      "status": "closed",
+      "resolution": "R011 返场稿面有交叉和弧线，R013 用单稿 2／1／1 规则修正，没换房。"
+    }
+  ]
 }
