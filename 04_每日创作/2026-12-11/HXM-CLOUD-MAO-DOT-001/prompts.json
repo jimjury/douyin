@@ -1,0 +1,258 @@
+{
+  "format": "adopted_native_imagegen_calls",
+  "pages": [
+    {
+      "page": 1,
+      "attempt": "R002",
+      "tool": "image_gen.imagegen",
+      "prompt": "Create ONE new nearly square, finished wordless Chinese editorial children's-book illustration aligned with the attached existing original character reference. The reference is mandatory: same head shape with hard-to-miss C-shaped forelock on short wavy black hair, same small black oval eyes with a pin highlight, round nose, peach cheeks, same 3–3.5-head-tall short adult cartoon build and exact outfit. Ochre round-neck ribbed crewneck sweater with cream inner neck only (no hood, pocket, buttons, logo, sleeves unrolled), cuffed straight deep teal trousers, off-white low canvas laced shoes with dark teal toe caps. He is a 23-year-old young volunteer depicted as this compact adult cartoon, no other adult or child. Colored-pencil and charcoal strokes on warm white paper, fine visible paper and pencil, lively understated impish expression, hand-drawn edges and friendly clear shapes, warm cream, quiet rust and smoky plum, not glossy 3D, not anime. The illustration is for an original fictional community ceramic-glazing workshop registration case. P1 opening. Establish a small craft-center registration study alcove, burnt coral pegboard wall far behind a pale birch four-leg table, a deep plum accent strip, straw-colored dry floor. Exactly THREE small stable piles of paper on table: a coral poster stack with ceramic bowl silhouette and no typography, a slate blue form stack, an oat cream tally page stack. Keep plenty of space between piles. Wide low three-quarter view of the full protagonist from head to both visible feet, on the near side AT THE LEFT of table and spaced from furniture; feet grounded on flat floor with shadows, torso and knees aligned toward the table, arms naturally at sides with exactly two hands, eyes focused on the paper piles, slightly puzzled eyebrow and closed mouth. The study task still unanswered. Empty pockets, no devices, no extra person, no paper bunched into hands, no text or letters, no printed frames or page numbers. Full silhouette and supporting feet fit well inside framing. Compose the art generous to all four sides so no clipping on the final page. Match exact person proportions and textured pencil, not photo.",
+      "input_refs": [
+        {
+          "path": "09_系列/毛选解读_卡通青年/02_资产/人物/CHAR-XIAOHE-CARTOON-V1/reference.png",
+          "sha256": "ef04419f6c26081269bc72eb954b0fd40f24e4783cbc42e46c7b3e7d9794381f"
+        }
+      ],
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "called_at_utc": "2026-12-11T06:25:25.760Z",
+      "result": "output_received",
+      "output_path": "runs/R002/01-output.png",
+      "output_sha256": "526fd221992353cacbc9b4254d0c3bfd2cd30c65932e5a9db066d4ad6d96ed52",
+      "output_pixel_size": [
+        1254,
+        1254
+      ],
+      "adopted": true,
+      "first_preview_observation": "三摞纸在左至右珊瑚白碗剪影、灰蓝、燕麦表格；人物四分之三朝右，双手离桌、两鞋均接地；全图和390像素排版检查可区分三摞，不裁脚。浅桦木桌四腿、珊瑚孔板和梅紫区作为返场参照。非最终图验收。"
+    },
+    {
+      "page": 2,
+      "attempt": "R003",
+      "tool": "image_gen.imagegen",
+      "prompt": "Create ONE finished, nearly square, wordless editorial cartoon illustration for the specified page, not a collage, UI screenshot, title card, frame, or sequence. Warm white paper (#faf9f3), softly visible colored pencil and dark ink outlines, warm restrained mineral colors; avoid 3-D sheen, stickers, anime, or flat app icons. Keep caption space outside the illustration: no letters, words, digits, captions, page number, or enclosing frame anywhere within the art. Distinct readable silhouettes, comfortable edge margins, softly lit dry surfaces, accurate contact shadows. Scene props have a reason; no incidental duplicates. Treat the supplied files only as references, not content to reproduce.\n\nFor the visible principal young adult, use the attached original character reference for identical compact 3–3.5-head build, C-shaped black forelock, oval black eyes with pin highlight, round nose and peach cheeks; ochre ribbed round-neck sweatshirt with narrow cream inner collar only, no hood, pocket or logo; same deep-teal cuffed straight trousers and ivory low laced canvas shoes with deep teal toe caps. Do not include this character or any human at all if this page is explicitly object-only.\n\nNo human. Supply the current approved series style/character image only to calibrate texture and palette; omit any person from the art. Overhead on a matte smoky-plum desk pad, exactly three matte oat paper nodes moving once left to right: first an opened blank form with two abstract rulings, second a submitted sheet sitting flush in a shallow slate-blue tray, third a thin open ring on oat card suggesting a still-unread confirmation. One spare muted teal pencil line links the physical cards; no fourth marker or words. Strong spacing, all pieces flat; middle more distinct than endpoint, not a victory check. Stable orientations and small contact shadows will recur on P4.\n\nUse the attached character reference only for the established paper-and-pencil style. Do not draw any person. A horizontal row fills most of the square art but keep all three paper objects clearly separated; use an open ring with no letters.",
+      "input_refs": [
+        {
+          "path": "09_系列/毛选解读_卡通青年/02_资产/人物/CHAR-XIAOHE-CARTOON-V1/reference.png",
+          "sha256": "ef04419f6c26081269bc72eb954b0fd40f24e4783cbc42e46c7b3e7d9794381f"
+        }
+      ],
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "called_at_utc": "2026-12-11T06:26:36.259Z",
+      "result": "output_received",
+      "output_path": "runs/R003/02-output.png",
+      "output_sha256": "d6f623795719a0af0612e7cc1122256e5e8830443aeac0e4fd07d7a764ec2ecc",
+      "output_pixel_size": [
+        1254,
+        1254
+      ],
+      "adopted": true,
+      "first_preview_observation": "空镜全图和390像素排版：梅灰同垫上仅开表纸、灰蓝收件盘、空心青绿圈卡三节点，两箭头朝右；无人物、投影贴垫、空心仍未填。"
+    },
+    {
+      "page": 3,
+      "attempt": "R006",
+      "tool": "image_gen.imagegen",
+      "prompt": "Create ONE finished, nearly square, wordless editorial cartoon illustration for the specified page, not a collage, UI screenshot, title card, frame, or sequence. Warm white paper (#faf9f3), softly visible colored pencil and dark ink outlines, warm restrained mineral colors; avoid 3-D sheen, stickers, anime, or flat app icons. Keep caption space outside the illustration: no letters, words, digits, captions, page number, or enclosing frame anywhere within the art. Distinct readable silhouettes, comfortable edge margins, softly lit dry surfaces, accurate contact shadows. Scene props have a reason; no incidental duplicates. Treat the supplied files only as references, not content to reproduce.\n\nFor the visible principal young adult, use the attached original character reference for identical compact 3–3.5-head build, C-shaped black forelock, oval black eyes with pin highlight, round nose and peach cheeks; ochre ribbed round-neck sweatshirt with narrow cream inner collar only, no hood, pocket or logo; same deep-teal cuffed straight trousers and ivory low laced canvas shoes with deep teal toe caps. Do not include this character or any human at all if this page is explicitly object-only.\n\nOBJECT-ONLY P3. Camera is perfectly perpendicular (90 degrees pointing straight down) on a SECTION of the SAME pale birch worktop in image 2. The worktop's grain fills the image edge to edge, with no table edge, legs, apron, room, floor, humans or hands. Exactly THREE distinct aligned small paper piles center frame, all in one row, flat and separated: left original coral poster with original simple ivory ceramic bowl and its original white margins; middle original slate-blue paper with subtle abstract line/box form marks that show up only this near; right oat arrival register with exactly the original fine blank grid. Keep original orientations and colors. Camera framing is new relative to P1; no same-perspective repeated full table. Tiny flat contact shadows under paper, not thick stacks. No labels or text (the page caption supplies the labels). Image 1 is a texture style reference ONLY; omit that person. Image 2 is the established props reference from which ONLY tabletop surface and paper stacks are visible here.",
+      "input_refs": [
+        {
+          "path": "09_系列/毛选解读_卡通青年/02_资产/人物/CHAR-XIAOHE-CARTOON-V1/reference.png",
+          "sha256": "ef04419f6c26081269bc72eb954b0fd40f24e4783cbc42e46c7b3e7d9794381f"
+        },
+        {
+          "path": "04_每日创作/2026-12-11/HXM-CLOUD-MAO-DOT-001/raw/01.png",
+          "sha256": "526fd221992353cacbc9b4254d0c3bfd2cd30c65932e5a9db066d4ad6d96ed52"
+        }
+      ],
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "called_at_utc": "2026-12-11T06:28:43.578Z",
+      "result": "output_received",
+      "output_path": "runs/R006/03-output.png",
+      "output_sha256": "a7b022d75f4d088f3c788f351d8dfbc368d69e5928f727f9742efc1c46566eda",
+      "output_pixel_size": [
+        1254,
+        1254
+      ],
+      "adopted": true,
+      "first_preview_observation": "正俯拍仅露桦木台面、三摞连续的位置与形状；无桌腿手脸或额外纸堆。与P1同序，近景将灰蓝表的细格纹看清。"
+    },
+    {
+      "page": 4,
+      "attempt": "R009",
+      "tool": "image_gen.imagegen",
+      "prompt": "Create ONE finished, nearly square, wordless editorial cartoon illustration for the specified page, not a collage, UI screenshot, title card, frame, or sequence. Warm white paper (#faf9f3), softly visible colored pencil and dark ink outlines, warm restrained mineral colors; avoid 3-D sheen, stickers, anime, or flat app icons. Keep caption space outside the illustration: no letters, words, digits, captions, page number, or enclosing frame anywhere within the art. Distinct readable silhouettes, comfortable edge margins, softly lit dry surfaces, accurate contact shadows. Scene props have a reason; no incidental duplicates. Treat the supplied files only as references, not content to reproduce.\n\nFor the visible principal young adult, use the attached original character reference for identical compact 3–3.5-head build, C-shaped black forelock, oval black eyes with pin highlight, round nose and peach cheeks; ochre ribbed round-neck sweatshirt with narrow cream inner collar only, no hood, pocket or logo; same deep-teal cuffed straight trousers and ivory low laced canvas shoes with deep teal toe caps. Do not include this character or any human at all if this page is explicitly object-only.\n\nNo human. New tight oblique detail of the SAME smoky-plum pad and same papers as approved P2, shot from the near edge; show just the second submitted-sheet slate-blue tray and the third oat card with its unchanged thin open ring. The first paper card is outside the crop; don't replace it with anything. The narrow segment of original teal connector stays between them. Direction still left to right. Focus mainly on the quiet empty center of the last ring; orientation and paper edges consistent. No new mark filling that ring.\n\nImage 1 is used only as pencil texture reference, with no person. Image 2 is the last two physical objects on P2: its blue receiving tray and cream ring card must maintain the same shape, hues, left-to-right direction and connecting single arrow. New shallow oblique close view with visible mat contact; exclude only the first folded form because it is off-frame. Do not add confirmation fact or separate extra paper.",
+      "input_refs": [
+        {
+          "path": "09_系列/毛选解读_卡通青年/02_资产/人物/CHAR-XIAOHE-CARTOON-V1/reference.png",
+          "sha256": "ef04419f6c26081269bc72eb954b0fd40f24e4783cbc42e46c7b3e7d9794381f"
+        },
+        {
+          "path": "04_每日创作/2026-12-11/HXM-CLOUD-MAO-DOT-001/raw/02.png",
+          "sha256": "d6f623795719a0af0612e7cc1122256e5e8830443aeac0e4fd07d7a764ec2ecc"
+        }
+      ],
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "called_at_utc": "2026-12-11T06:30:40.624Z",
+      "result": "output_received",
+      "output_path": "runs/R009/04-output.png",
+      "output_sha256": "a52b09b072f0506ed3ee3fc5cd3ac3111b3f5bc6e0afbdf16901075a5ede8234",
+      "output_pixel_size": [
+        1254,
+        1254
+      ],
+      "adopted": true,
+      "first_preview_observation": "P2对应原接件盘与同一青绿空圈卡，镜头贴近而不增物，箭头仍通向空格；均受垫面承托，第一张开表纸有意出框。"
+    },
+    {
+      "page": 5,
+      "attempt": "R007",
+      "tool": "image_gen.imagegen",
+      "prompt": "Precisely edit image 2, retaining its square frame, colored-pencil warm coral scene, screen graphic, both original compact human proportions, fitted chair and table, followed orientation, grounded shoes and garment hues. Image 1 is the exact protagonist reference; keep the protagonist as he is, not pasting a reference figure. The only error is TWO duplicate gray mice on the desk. REMOVE the extra gray mouse underneath the seated peer's farther hand, immediately to the left of the blue monitor stand. Her farther LEFT hand now lies open skin-down lightly on bare flat cream tabletop there, fingers relaxed and visibly supported on the wood, no device underneath her left hand. The near right hand still rests on the one visible slate-gray mouse at the near front-right of the desk. Exactly ONE computer mouse in the whole image. Keep the peer's other arm, the blue desktop monitor front facing the peer, faint strip and small submission document icon. Do not add a keyboard, second mouse, panel controls, figures, writing, accessory or visual trick to hide a hand. Preserve both existing people head-to-shoes at full length and their floor shadows, stance, one supported seating; do not crop. Both figures look toward single display, nothing else fundamentally changes. Wordless artwork, no text.",
+      "input_refs": [
+        {
+          "path": "09_系列/毛选解读_卡通青年/02_资产/人物/CHAR-XIAOHE-CARTOON-V1/reference.png",
+          "sha256": "ef04419f6c26081269bc72eb954b0fd40f24e4783cbc42e46c7b3e7d9794381f"
+        },
+        {
+          "path": "04_每日创作/2026-12-11/HXM-CLOUD-MAO-DOT-001/runs/R005/05-output.png",
+          "sha256": "1803b419da082dde88faf4da4de46c38e7f1045a9564b497106169c84d489f50"
+        }
+      ],
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "called_at_utc": "2026-12-11T06:28:43.579Z",
+      "result": "output_received",
+      "output_path": "runs/R007/05-output.png",
+      "output_sha256": "ac0e869d4bb2729960dc296c3e5569475af263a18bcfb0ee27491ce1197188df",
+      "output_pixel_size": [
+        1254,
+        1254
+      ],
+      "adopted": true,
+      "first_preview_observation": "同一坐姿完整保留、两足照实接干地且椅面承托；修掉左手下重复设备，左手接平桌、右手唯一鼠标，屏幕面朝同伴。成功图标与淡青条可分别辨认，不把后者当作已看见。"
+    },
+    {
+      "page": 6,
+      "attempt": "R010",
+      "tool": "image_gen.imagegen",
+      "prompt": "Create ONE finished, nearly square, wordless editorial cartoon illustration for the specified page, not a collage, UI screenshot, title card, frame, or sequence. Warm white paper (#faf9f3), softly visible colored pencil and dark ink outlines, warm restrained mineral colors; avoid 3-D sheen, stickers, anime, or flat app icons. Keep caption space outside the illustration: no letters, words, digits, captions, page number, or enclosing frame anywhere within the art. Distinct readable silhouettes, comfortable edge margins, softly lit dry surfaces, accurate contact shadows. Scene props have a reason; no incidental duplicates. Treat the supplied files only as references, not content to reproduce.\n\nFor the visible principal young adult, use the attached original character reference for identical compact 3–3.5-head build, C-shaped black forelock, oval black eyes with pin highlight, round nose and peach cheeks; ochre ribbed round-neck sweatshirt with narrow cream inner collar only, no hood, pocket or logo; same deep-teal cuffed straight trousers and ivory low laced canvas shoes with deep teal toe caps. Do not include this character or any human at all if this page is explicitly object-only.\n\nObject-only, no human body parts. Same identical smoky-blue bezel and off-white table and pale coral room as accepted P5, one screen seen from its seated user's viewing direction. Table contact and upright screen support clear. Show a proposed static layout: the small graphical submitted-sheet indication remains at the top; beneath it a newly persistent, clearly visible flat rectangular oat panel with exactly two simple dark icons (arrow, ceramic studio doorway). These marks symbolize the next step, not a real interface screenshot; no text, digits, check mark of improved outcomes, or new hardware. Composition ends below table edge only if keeping the monitor base visible.\n\nImage 1 is paper style only; DO NOT draw any person. Image 2 is the established blue monitor with deep blue squat neck and foot, small bottom-right three profile buttons, ivory table, peach room and screen graphics. The proposed design retains the paper check only as submitted status (not a new success measurement); replace the faded strip with a clear still ivory outlined panel presenting simple rightward arrow and doorway as next-step indicators. No text, no symbols implying any results for this redesign, no accessory/hands/mouse unless explicitly in the camera crop (prefer excluding the mouse). Composition near frontal from inside the previous participant's view. Draw a clean base visible touching the table and shadow. Keep model and background materially consistent.",
+      "input_refs": [
+        {
+          "path": "09_系列/毛选解读_卡通青年/02_资产/人物/CHAR-XIAOHE-CARTOON-V1/reference.png",
+          "sha256": "ef04419f6c26081269bc72eb954b0fd40f24e4783cbc42e46c7b3e7d9794381f"
+        },
+        {
+          "path": "04_每日创作/2026-12-11/HXM-CLOUD-MAO-DOT-001/raw/05.png",
+          "sha256": "ac0e869d4bb2729960dc296c3e5569475af263a18bcfb0ee27491ce1197188df"
+        }
+      ],
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "called_at_utc": "2026-12-11T06:30:40.624Z",
+      "result": "output_received",
+      "output_path": "runs/R010/06-output.png",
+      "output_sha256": "9bc25bc9a040605d8b8665c8c17e1cfdb9e304e7ef7f89a5437ae01fc9734c89",
+      "output_pixel_size": [
+        1254,
+        1254
+      ],
+      "adopted": true,
+      "first_preview_observation": "同一蓝边屏支柱与三颗边角按钮可对照P5；底座落桌，画面只有提交标识与箭头陶艺门的持续提示示意，不展现实测成效。"
+    },
+    {
+      "page": 7,
+      "attempt": "R011",
+      "tool": "image_gen.imagegen",
+      "prompt": "Create ONE finished, nearly square, wordless editorial cartoon illustration for the specified page, not a collage, UI screenshot, title card, frame, or sequence. Warm white paper (#faf9f3), softly visible colored pencil and dark ink outlines, warm restrained mineral colors; avoid 3-D sheen, stickers, anime, or flat app icons. Keep caption space outside the illustration: no letters, words, digits, captions, page number, or enclosing frame anywhere within the art. Distinct readable silhouettes, comfortable edge margins, softly lit dry surfaces, accurate contact shadows. Scene props have a reason; no incidental duplicates. Treat the supplied files only as references, not content to reproduce.\n\nFor the visible principal young adult, use the attached original character reference for identical compact 3–3.5-head build, C-shaped black forelock, oval black eyes with pin highlight, round nose and peach cheeks; ochre ribbed round-neck sweatshirt with narrow cream inner collar only, no hood, pocket or logo; same deep-teal cuffed straight trousers and ivory low laced canvas shoes with deep teal toe caps. Do not include this character or any human at all if this page is explicitly object-only.\n\nObject-only. Archival flat lay, same quiet smoky-plum matte desk pad visual family as P2, only two separated oat index cards aligned as evidence states. Left card contains a simple thin magnifier over two tiny side-by-side empty observation dots: two small trials were observed. Right card contains an open ring with a deliberately blank center: counts about official participants not collected. Don't use progress bars, percentages, check/trophy, busy graphs, or people. Each card lays flat with delicate pencil edge and slight contact shadow; reserve visible air between them.\n\nImage 1 supplies pencil texture only, no person. Image 2 supplies the same quiet plum desk pad and flat oat paper style. Unlike the workflow cards use only two small evidence cards, widely separated, on the pad. Show only magnifier outline over TWO equally small empty dots on the left, and one thin empty ring on the right. This is no outcome count, percent, fraction, scale, or scoreboard.",
+      "input_refs": [
+        {
+          "path": "09_系列/毛选解读_卡通青年/02_资产/人物/CHAR-XIAOHE-CARTOON-V1/reference.png",
+          "sha256": "ef04419f6c26081269bc72eb954b0fd40f24e4783cbc42e46c7b3e7d9794381f"
+        },
+        {
+          "path": "04_每日创作/2026-12-11/HXM-CLOUD-MAO-DOT-001/raw/02.png",
+          "sha256": "d6f623795719a0af0612e7cc1122256e5e8830443aeac0e4fd07d7a764ec2ecc"
+        }
+      ],
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "called_at_utc": "2026-12-11T06:30:40.624Z",
+      "result": "output_received",
+      "output_path": "runs/R011/07-output.png",
+      "output_sha256": "7481a2bc21fa73a70afeecffee16a5a3ad6c73f488089cf4620116c36ec9e6ec",
+      "output_pixel_size": [
+        1254,
+        1254
+      ],
+      "adopted": true,
+      "first_preview_observation": "梅灰垫上的两张分离档案卡，左侧放大镜与两空点，右侧留环，均贴垫；不暗示比例或正式人群结果。"
+    },
+    {
+      "page": 8,
+      "attempt": "R013",
+      "tool": "image_gen.imagegen",
+      "prompt": "Make a corrected new editorial illustration using image 1 for exact character appearance and image 2 for the established apricot reading nook, clothing, chair, table and general pose. IMPORTANT actual visual defect in image 2 is that the book opens toward the camera, not toward the reader who is at frame left. Draw a new flattering mild OVER-THE-SHOULDER view from slightly behind the character's left and at a slightly raised angle, so head is in right-facing downward three-quarter (some cheek rather than front face), natural lean, and his line of sight clearly meets the sheet. The reader remains left of the low apricot tabletop, seated, both feet flat fully visible, back and pelvis supported by the actual chair. The open notebook lies fully on the tabletop with THE BOTTOM EDGE of its two reading pages facing the seated protagonist at left, and top edge AWAY from him toward the viewer-right/back; rotate it on the actual tabletop approximately a quarter-turn from image 2. Visually the spine should run more left-to-right, left end toward the reader and right end away from him, NOT toward the camera. Book shows only EMPTY creamy paper so no false text, leave clear 2 cm gap between reader's left palm resting on tabletop and the book. His right hand naturally rests on right thigh. One character, one book, one chair, one table. Whole body, two supported feet, paper pencil style and margins like image 2. No clipping, logo, typography or new prop. This is a genuine fixed perspective drawing, not rotate the whole image. Prioritize book orientation and grasp-free posture.",
+      "input_refs": [
+        {
+          "path": "09_系列/毛选解读_卡通青年/02_资产/人物/CHAR-XIAOHE-CARTOON-V1/reference.png",
+          "sha256": "ef04419f6c26081269bc72eb954b0fd40f24e4783cbc42e46c7b3e7d9794381f"
+        },
+        {
+          "path": "04_每日创作/2026-12-11/HXM-CLOUD-MAO-DOT-001/runs/R012/08-output.png",
+          "sha256": "3a6aa7b1b82d8ae55173ca2a35d3eaf95194ccc49ab39eab495e1f8ba6d094b3"
+        }
+      ],
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "called_at_utc": "2026-12-11T06:33:03.031Z",
+      "result": "output_received",
+      "output_path": "runs/R013/08-output.png",
+      "output_sha256": "cbbc82c1486392fe25368ba8fc851e0b63eb5895824523dd7012e9e46ad56dd6",
+      "output_pixel_size": [
+        1254,
+        1254
+      ],
+      "adopted": true,
+      "first_preview_observation": "真正左后上方机位，书脊的近端朝左侧阅读者，眼睛沿低右方到摊开的空白页，双手分别落桌侧和腿上；椅面受重、两足落地且不遮没。"
+    },
+    {
+      "page": 9,
+      "attempt": "R008",
+      "tool": "image_gen.imagegen",
+      "prompt": "Create ONE finished, nearly square, wordless editorial cartoon illustration for the specified page, not a collage, UI screenshot, title card, frame, or sequence. Warm white paper (#faf9f3), softly visible colored pencil and dark ink outlines, warm restrained mineral colors; avoid 3-D sheen, stickers, anime, or flat app icons. Keep caption space outside the illustration: no letters, words, digits, captions, page number, or enclosing frame anywhere within the art. Distinct readable silhouettes, comfortable edge margins, softly lit dry surfaces, accurate contact shadows. Scene props have a reason; no incidental duplicates. Treat the supplied files only as references, not content to reproduce.\n\nFor the visible principal young adult, use the attached original character reference for identical compact 3–3.5-head build, C-shaped black forelock, oval black eyes with pin highlight, round nose and peach cheeks; ochre ribbed round-neck sweatshirt with narrow cream inner collar only, no hood, pocket or logo; same deep-teal cuffed straight trousers and ivory low laced canvas shoes with deep teal toe caps. Do not include this character or any human at all if this page is explicitly object-only.\n\nReturn to the established fictional ceramic enrollment alcove as approved P1: same coral pegboard behind, narrow plum strip, dry straw-colored floor, same birch four-leg table. Exactly the same three small coral/slate-blue/oat-cream paper piles, left to right at original spots and with P1/P3 silhouettes. A thin empty graphite rectangular outline drawn flat on a single table surface mat near the grouped piles is the sole addition: a defined unfilled observation slot, not a fourth pile or a blank sticky note. One protagonist, now on viewer-right at the near edge of table, with both feet on dry floor and hands relaxed at sides, slightly tilted eyebrows with focused realization, hips/thorax/knees naturally oriented toward the tabletop and eyes on the empty mark. Framing from a distinct but readable table-side angle; still show floor contacts, keep three stack identity/ordering and walls. No other adult or props. Shape all knees, arms and elbows realistically for the reference proportion.\n\nImage 1 is the character identity. Image 2 is P1's original physical set: keep its four-leg table and left-to-right coral bowl poster, slate-blue form, oat ledger three piles. Keep parts of the coral pegboard, quiet plum stripe and existing shelf ceramics in the same orientations if visible, not a new room. To leave enough space for the right-side character, the angle is slightly from nearer the table's left side with both complete shoes on ground; don't mirror existing paper order. Leave only a single thin empty rectangular outline on the bare table surface just ahead of the papers nearest the character. Not a fourth sheet, pile or standing frame. The person is now one step to frame right with a thoughtful settled face and eyes actually directed to outline. Camera may sit higher than opener but preserve floor and all limbs; distinctly new composition.",
+      "input_refs": [
+        {
+          "path": "09_系列/毛选解读_卡通青年/02_资产/人物/CHAR-XIAOHE-CARTOON-V1/reference.png",
+          "sha256": "ef04419f6c26081269bc72eb954b0fd40f24e4783cbc42e46c7b3e7d9794381f"
+        },
+        {
+          "path": "04_每日创作/2026-12-11/HXM-CLOUD-MAO-DOT-001/raw/01.png",
+          "sha256": "526fd221992353cacbc9b4254d0c3bfd2cd30c65932e5a9db066d4ad6d96ed52"
+        }
+      ],
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "called_at_utc": "2026-12-11T06:28:43.579Z",
+      "result": "output_received",
+      "output_path": "runs/R008/09-output.png",
+      "output_sha256": "65c3f0358cc0053b86e66e88952e533b608cedf72aa63c45296ee25188fb65a9",
+      "output_pixel_size": [
+        1254,
+        1254
+      ],
+      "adopted": true,
+      "first_preview_observation": "回刊珊瑚孔板、梅紫带、窗/陶器/围裙和原三摞；主角改右侧，两鞋水平着地，视线向空框，空框在台面上且不是第四叠。"
+    }
+  ]
+}

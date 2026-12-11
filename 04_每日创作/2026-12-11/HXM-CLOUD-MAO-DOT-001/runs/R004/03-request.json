@@ -1,0 +1,29 @@
+{
+  "page": 3,
+  "attempt": "R004",
+  "tool": "image_gen.imagegen",
+  "prompt": "Create ONE finished, nearly square, wordless editorial cartoon illustration for the specified page, not a collage, UI screenshot, title card, frame, or sequence. Warm white paper (#faf9f3), softly visible colored pencil and dark ink outlines, warm restrained mineral colors; avoid 3-D sheen, stickers, anime, or flat app icons. Keep caption space outside the illustration: no letters, words, digits, captions, page number, or enclosing frame anywhere within the art. Distinct readable silhouettes, comfortable edge margins, softly lit dry surfaces, accurate contact shadows. Scene props have a reason; no incidental duplicates. Treat the supplied files only as references, not content to reproduce.\n\nFor the visible principal young adult, use the attached original character reference for identical compact 3–3.5-head build, C-shaped black forelock, oval black eyes with pin highlight, round nose and peach cheeks; ochre ribbed round-neck sweatshirt with narrow cream inner collar only, no hood, pocket or logo; same deep-teal cuffed straight trousers and ivory low laced canvas shoes with deep teal toe caps. Do not include this character or any human at all if this page is explicitly object-only.\n\nNo human. New directly overhead image of the same pale birch desk, not a reuse of the P1 image. Exactly THREE piles with flesh-free contiguous tabletop: left coral poster with one dark ceramic bowl silhouette, middle slate-blue accepted-entry form with a few fine ruling marks and blank square boxes, right oat-cream arrival ledger sheets with a plain ruled register. Read order left to right, tops parallel and visible, same order and colours as P1. The repeated forms in each pile are thin aligned paper, not extra boxes. No loose slips, furniture, hands, or exact words; captions identify the three records.\n\nImage 1 is the character sheet for paper/pencil style alone; do not draw the person. Image 2 is the established P1 room and three stacks: preserve the coral poster white bowl silhouette, slate-blue pile and simple oat grid ledger, and their order. Any fine lines on the slate blue top must remain understated; no new objects or labels.",
+  "input_refs": [
+    {
+      "path": "09_系列/毛选解读_卡通青年/02_资产/人物/CHAR-XIAOHE-CARTOON-V1/reference.png",
+      "sha256": "ef04419f6c26081269bc72eb954b0fd40f24e4783cbc42e46c7b3e7d9794381f"
+    },
+    {
+      "path": "04_每日创作/2026-12-11/HXM-CLOUD-MAO-DOT-001/raw/01.png",
+      "sha256": "526fd221992353cacbc9b4254d0c3bfd2cd30c65932e5a9db066d4ad6d96ed52"
+    }
+  ],
+  "model": null,
+  "seed": null,
+  "task_id": null,
+  "called_at_utc": "2026-12-11T06:26:36.259Z",
+  "result": "output_received",
+  "output_path": "runs/R004/03-output.png",
+  "output_sha256": "2f3f1ab2b3f204cb21b68318f9d87cc7ff1662598befec8021de9bddc0c373d8",
+  "output_pixel_size": [
+    1254,
+    1254
+  ],
+  "adopted": false,
+  "first_preview_observation": "390像素排版显示三摞身份清楚，但机位有侧面且露出桌腿，未达到计划的正俯拍、不露家具。待重拍；保留原图。"
+}
