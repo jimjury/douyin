@@ -1,0 +1,26 @@
+{
+  "run_id": "R011",
+  "page": 2,
+  "tool": "built-in ImageGen",
+  "prompt": "A local exact-preservation correction to image 2. Remove ONLY the small yellow writing instrument outside on the gray notebook and its pen clip; replace that area with continuous flat gray notebook cover, because the one gray pen has been put away out of sight inside notebook. He still holds ONE plain small gray notebook closed. Keep hands as they are, all posing, clean face, eyes, feet and the three-column green panel with 2 copper lines, 3 original colored notes and 3 magnets, whole room, proportions, texture and camera exactly as image 2. No new details or marks, no letters/signature. One portrait 4:5 warm colored-pencil illustration.",
+  "references": [
+    "02_资产库/01_人物/CHAR-XIAOYAN-YOUNG-V2/reference.png",
+    "04_每日创作/2026-12-11/HXM-CLOUD-DOT-013/runs/R003/02.png"
+  ],
+  "reference_sha256": {
+    "02_资产库/01_人物/CHAR-XIAOYAN-YOUNG-V2/reference.png": "1364375cdd9fc646b51b48e05d0726728d47313ea0c7afa97ffa01b7c8252931",
+    "04_每日创作/2026-12-11/HXM-CLOUD-DOT-013/runs/R003/02.png": "a939597d8c964d13e30d1158fca152dbe6081f5e8877eaaf62241f7b679213c1"
+  },
+  "model": null,
+  "seed": null,
+  "task_id": null,
+  "time": "2026-12-11T04:01:11.717Z",
+  "request_started": "2026-12-11T04:00:29.504Z",
+  "tool_return": {
+    "filename": "exec-63f1cb00-61a8-4433-a738-138b4d6bdd50.png",
+    "image_mime": "image/png"
+  },
+  "sha256": "26a68097cba261d70c217d038b0e87b28c2006170bcf10e9f9700fd80490a602",
+  "selected": true,
+  "review": "拉出真实三栏划分，只有两道铜分隔；手势指到左栏边缘，按卡色定位三类。 青年双鞋接地、灰本闭合，墨灰笔收起无变色；无手穿板。"
+}

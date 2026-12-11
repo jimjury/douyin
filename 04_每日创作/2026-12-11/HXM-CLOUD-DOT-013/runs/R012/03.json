@@ -1,0 +1,28 @@
+{
+  "run_id": "R012",
+  "page": 3,
+  "tool": "built-in ImageGen",
+  "prompt": "A new corrected true OVER-THE-SHOULDER camera from BEHIND the young man, looking down from his own left shoulder onto the EXACT cream register card depicted in image 3, now readable from HIS position. Absolutely no front-facing head, eye or facial features; only cropped back of dark hair and part of sage shoulder at left. Each arm holding two distinct card edges realistically, fingertips never cover the counts. Show EXACT same ten gray evenly spaced dots as image 3; copy positions two horizontal rows with FIVE dots in each row. No 11th dot, no extra visual marks, no figures or text. Square card held with face inclined up toward him, not tilted upright for viewer. Terrazzo floor from image 2 naturally below; slight out of focus behind doesn't add objects or counts. A single portrait 4:5 finely colored pencil warm paper picture without borders.",
+  "references": [
+    "02_资产库/01_人物/CHAR-XIAOYAN-YOUNG-V2/reference.png",
+    "04_每日创作/2026-12-11/HXM-CLOUD-DOT-013/refs/three-column-master.png",
+    "04_每日创作/2026-12-11/HXM-CLOUD-DOT-013/runs/R004/03.png"
+  ],
+  "reference_sha256": {
+    "02_资产库/01_人物/CHAR-XIAOYAN-YOUNG-V2/reference.png": "1364375cdd9fc646b51b48e05d0726728d47313ea0c7afa97ffa01b7c8252931",
+    "04_每日创作/2026-12-11/HXM-CLOUD-DOT-013/refs/three-column-master.png": "1ec88b4a8f6bf71c31852e05d642030a1c97297b91d4fb03628cd981755719fa",
+    "04_每日创作/2026-12-11/HXM-CLOUD-DOT-013/runs/R004/03.png": "6e95cd2aba03f8e01d17c0cfebe7289a56a5150d921108c736086bf91abe5100"
+  },
+  "model": null,
+  "seed": null,
+  "task_id": null,
+  "time": "2026-12-11T04:01:44.124Z",
+  "request_started": "2026-12-11T04:01:04.074Z",
+  "tool_return": {
+    "filename": "exec-c8d362bf-8a50-48a6-b4ff-ee8031086040.png",
+    "image_mime": "image/png"
+  },
+  "sha256": "2fdb24e6bd24ac1eb036a77e2618fc5fde81c130688a9506ca825ed382b76636",
+  "selected": true,
+  "review": "从肩后看到匿名点数纸，实际数上五、下五合十，没用字幕替出错的图点。 双拇指扶两侧，点不被遮，纸面朝读者本人，不对镜头展示。"
+}
