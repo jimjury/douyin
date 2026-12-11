@@ -1,0 +1,66 @@
+{
+  "plan_sha256": "08629a9e8138666f534c0b01b1ddbb0e501bb632f6afe1782dc8f21e8b90067f",
+  "files": [
+    {
+      "page": 1,
+      "file": "01.png",
+      "sha256": "bb4b67239b2095a133749199f149c1f9f00edf081dace75b9cc2b82d0fdbccc7",
+      "raw_sha256": "1ef5bb2b3392bcf3084086fa056ba85a5e2a29ecee99bce72f950aa7931af3b4"
+    },
+    {
+      "page": 2,
+      "file": "02.png",
+      "sha256": "be6989fa7693bbbf86c09996b53e4e76fb841e3d4748ed3472722ede9c8cf1b1",
+      "raw_sha256": "0752c3d6a3e07813763b406f0380f9d896bd363e2782ddc9165161a1af10fb57"
+    },
+    {
+      "page": 3,
+      "file": "03.png",
+      "sha256": "21a9c700cf0df7efd1bf1084b1e119c29662d3503778e5c21a5de207ad934764",
+      "raw_sha256": "9d25a6a7b544478ee277f2a97cdbe15629429d9dc3bcbe7c1efbfee0b3040f6d"
+    },
+    {
+      "page": 4,
+      "file": "04.png",
+      "sha256": "b53f81f5ece553e754adf60fd34ddac156b48c9c833066227ba7520290a5a4cb",
+      "raw_sha256": "90a4d0351c350aa2dbba9e405bef1847f9fc0ba381f06ae5b2184b95f3f278dc"
+    },
+    {
+      "page": 5,
+      "file": "05.png",
+      "sha256": "4503a0eb1899232fe23c52bd1b71da72e1f18f4210c4f80642a8346044657298",
+      "raw_sha256": "677e6a126a41c6390df401f5ebb2953a21c2a13d4ce6dfcdbbafce5aa31b8eee"
+    },
+    {
+      "page": 6,
+      "file": "06.png",
+      "sha256": "cd27b9b47fc2b6f64dd7be850050ba09244f1b370cd421b21c88275714d33f44",
+      "raw_sha256": "edb39607d7f1825f0db34a29c3d11bbc28608f5c65e3dcb7f6a8ec7060490ea9"
+    },
+    {
+      "page": 7,
+      "file": "07.png",
+      "sha256": "3f93577f883402b7bfbdc0abcc15d930fd1a76e87c2812ed41302b1c9e7afaf0",
+      "raw_sha256": "cd45047e5be1a9b7b99f983282ca70f1974ff96b2d31f16f7e2e9e9b9f287c19"
+    },
+    {
+      "page": 8,
+      "file": "08.png",
+      "sha256": "450166592ff058e1d635812c11d23e18edd5d9a68e839c65233b91f3aa43359d",
+      "raw_sha256": "7913acf283c113df735de86c32af0477ffdf11de51488ae7d568015e6366a6f5"
+    },
+    {
+      "page": 9,
+      "file": "09.png",
+      "sha256": "feaf8478823dcbf776d2a2814174f7db1a8e20f9aa94dbd963d103a4db37f87e",
+      "raw_sha256": "d9b81c924e9ef3c50694af80dffef00df5fee5c9b0bb75af9bffc3afd27a1ee3"
+    }
+  ],
+  "layout": {
+    "font_size": 72,
+    "line_step": 92,
+    "top": 336,
+    "frame": 12
+  },
+  "scope": "Layout/file records, not actual visual approval"
+}
