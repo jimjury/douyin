@@ -1,6 +1,6 @@
 {
-  "status": "planned",
-  "plan_sha256": "71660565674556deba89d21a54ec7a9521119ae18ccc621f1b9ee1b1a7f3f859",
+  "status": "passed",
+  "plan_sha256": "62995404e1081ef2de7195abe7ea203a11fb60fd0177d236266c1182f8ae90cb",
   "cloud_compared_ids": [
     "HXM-CLOUD-DOT-006",
     "HXM-CLOUD-DOT-007",
@@ -14,5 +14,6 @@
     "竖肋透光屏与欢光幕不相同，不出现椅列或开会意象。",
     "纸卡的任务是分离被摘原句和新概括，不做量尺、折页地图、藏书目录或双色页签。",
     "P07 是单门答到，不复用楼层动线、长廊或固定书架。"
-  ]
+  ],
+  "final_manifest_sha256": "1be50d99ef5e58a510e7ea3e54353d43a7682255a84db12a48d590710dd4bf1d"
 }

@@ -1,46 +1,154 @@
 {
-  "status": "pending",
-  "actual_images_viewed": false,
-  "plan_sha256": null,
-  "pages": [],
-  "transitions": [],
+  "status": "passed",
+  "actual_images_viewed": true,
+  "plan_sha256": "bf0c0c50488c2092cc15fa922451096d3ccce13ef738a4f8e610c2765f480266",
+  "manifest_sha256": "1be50d99ef5e58a510e7ea3e54353d43a7682255a84db12a48d590710dd4bf1d",
+  "pages": [
+    {
+      "page": 1,
+      "sha256": "40c17c60972878dd8c1410d754b1aa6dd61f543d0c7ae9d85db51925b68a38ad",
+      "observation": "首屏只持珊瑚旧签，完整折页仍夹台右。两只下眼缘与原角色三分之四对照并放大，无孤立暗点。",
+      "physical_evidence": "站立两脚放地，单手托纸、另一手垂落，脚不与烟紫立板碰撞。"
+    },
+    {
+      "page": 2,
+      "sha256": "91df33457267f86644b4c280c9399c8b612df7898bb4178c865c77ac4b84d4f2",
+      "observation": "从站姿左肩后看整页，由前导和转折确认两种声音。三段规则线、中折和单夹均保留。",
+      "physical_evidence": "食指轻落两组之间的纸边，没有穿透；同一笔仍由深木挡条承托。"
+    },
+    {
+      "page": 3,
+      "sha256": "61fabf2b051361ac69ce26ab84147607b002d99ff4986d2bb40d501b1e0bed13",
+      "observation": "低角并排旧签与全段。窄签只有一条示意线，右页保留三组和中央折痕。",
+      "physical_evidence": "修后无额外凳或紫块，三件物都接触原蓝斜台；单夹抓原页上沿。"
+    },
+    {
+      "page": 4,
+      "sha256": "df5146ad429f7f5f54890ee4d3efbd87461f1d36d9c2ccd70926629ee24fa2b7",
+      "observation": "摘句归属明确后圈条件。纸仍同一折页，现有两个赭线椭圆分别沿中部两条条件示意线。",
+      "physical_evidence": "右手单笔触纸，左手压左下边，已有的灰夹不移；无需推定图中规则线是原文字。"
+    },
+    {
+      "page": 5,
+      "sha256": "c86bfd4c1feab96bddb3e1f880b532b55fcab1bd313099bf5b784de9e50993ad",
+      "observation": "左下加入独立浅青概括卡；左上珊瑚摘签仍一行，右稿双圈仍可见。",
+      "physical_evidence": "右手同一笔画新卡第二条短线，左拇指按纸缘，两张彩纸均贴斜面。"
+    },
+    {
+      "page": 6,
+      "sha256": "6e9ef699588b60782ce8903496653e8e442f540f0bf609e60029fa41c5bb2b38",
+      "observation": "短近保留浅青卡两短线，左上新增“小框”示意概括标签，未写成原话引号。",
+      "physical_evidence": "墨色标签是平面矩形，无多余笔；左手按卡、右手笔尖触框角，珊瑚签仍在上。"
+    },
+    {
+      "page": 7,
+      "sha256": "2eb0bd13f23391b0528b9c052e0cd93e9a7d07a9d4f3e4c7c6ff72481284ed50",
+      "observation": "新场景只确认到场。青年回看举手同伴；修后对照原脸和旧图，眼下杂点已去。",
+      "physical_evidence": "门打开时由所在侧铰链连接，两人手脚各有来源，脚均接地，不挡门。"
+    },
+    {
+      "page": 8,
+      "sha256": "a692816142798ec28621b1a6e09489dbc5ca31e8aef83100972a6bfa42fd2bc3",
+      "observation": "回同一斜台，旧珊瑚一行、新浅青两行和左上矩形、右稿两圈保持，单笔回挡条。",
+      "physical_evidence": "纸片与蓝台接触，右稿单夹与中央折痕保留，烟紫板脚和玻璃框在地面。"
+    }
+  ],
+  "transitions": [
+    {
+      "from": 1,
+      "to": 2,
+      "observation": "旧签由持起改为放回斜台左侧，右原稿没有取下夹子；肩后看到被漏掉的上下文。"
+    },
+    {
+      "from": 2,
+      "to": 3,
+      "observation": "低角转向无人对读，珊瑚签、完整折页、底边铅笔维持原位。"
+    },
+    {
+      "from": 3,
+      "to": 4,
+      "observation": "区分说话人后标范围。只把铅笔取离挡条，右原稿保留单夹和竖折。"
+    },
+    {
+      "from": 4,
+      "to": 5,
+      "observation": "右稿新有两圈；左上旧签不改，左下另加浅青卡，笔仍在右手。"
+    },
+    {
+      "from": 5,
+      "to": 6,
+      "observation": "新卡下两行保留，动作向上移标概括；原稿被取景遮部分不是拆除。"
+    },
+    {
+      "from": 6,
+      "to": 7,
+      "observation": "切到平层门口的独立到场示例，既不持卡也没有斜台道具。"
+    },
+    {
+      "from": 7,
+      "to": 8,
+      "observation": "回原斜台，青卡矩形与双行仍在，右稿双圈不变，笔归原挡条。"
+    }
+  ],
   "criteria": {
     "depth": {
-      "status": "pending",
-      "evidence": ""
+      "status": "passed",
+      "evidence": "转述与作者观点不是同一声音；前置说明、明确转折和新题的限制共同决定读法。原文字段是本篇原创练习。"
     },
     "hook": {
-      "status": "pending",
-      "evidence": ""
+      "status": "passed",
+      "evidence": "开场给出被摘的实际半句。第二页补全前后，第三页指出作者的立场被倒置。"
     },
     "payoff": {
-      "status": "pending",
-      "evidence": ""
+      "status": "passed",
+      "evidence": "四到六页依次保留新题条件、写忠于原段的概括、标明不是原句，七页报到检验不泛化，末页回到旧签。"
     },
     "anatomy": {
-      "status": "pending",
-      "evidence": ""
+      "status": "passed",
+      "evidence": "逐页实看近脸、双手握笔、纸边指尖、真人转头与同伴开放掌。返修前后对照 P07 眼下。"
     },
     "physical": {
-      "status": "pending",
-      "evidence": ""
+      "status": "passed",
+      "evidence": "折页用夹，彩签贴台，铅笔由挡条入手再归位。斜台和竖玻璃面均有支撑，门侧铰连接自然。"
     },
     "continuity": {
-      "status": "pending",
-      "evidence": ""
+      "status": "passed",
+      "evidence": "左珊瑚旧签、右侧单夹折页、两圈、浅青卡两行及矩形按事件先后出现；回场查一支笔。无字示意不当逐字版式。"
     },
     "typography": {
-      "status": "pending",
-      "evidence": ""
+      "status": "passed",
+      "evidence": "八张 1086×1448 大图真实打开，Yozai 72 与青绿尾行无裁字。纸内无识别字。"
     },
     "novelty": {
-      "status": "pending",
-      "evidence": ""
+      "status": "passed",
+      "evidence": "实比前五篇 P01/P05。蓝斜台是站读角，不是幕面、楼层动线、植物目录台或测量垫；窄摘签和右全文是同一段的双证据。"
     }
   },
-  "defects": [],
+  "defects": [
+    {
+      "page": 2,
+      "status": "closed",
+      "resolution": "R013 确认无凳、中心竖折、单夹和三组完整线；与 P01/P03 对照。"
+    },
+    {
+      "page": 3,
+      "status": "closed",
+      "resolution": "R012 去掉前景额外紫支块与人手，保留站读台真正两侧板和笔的支撑。"
+    },
+    {
+      "page": 7,
+      "status": "closed",
+      "resolution": "R010 移除青年脸上孤立暗点，同原角色放大比脸、鞋底与铰接。"
+    },
+    {
+      "page": 8,
+      "status": "closed",
+      "resolution": "R014 浅青卡的无孔矩形对齐 P06，两行和右稿双圈保持不变。"
+    }
+  ],
   "platform_preview": "pending",
   "music_audition": "pending",
-  "published": false,
-  "manifest_sha256": null
+  "music_license": "pending",
+  "ai_disclosure": "pending",
+  "published": false
 }

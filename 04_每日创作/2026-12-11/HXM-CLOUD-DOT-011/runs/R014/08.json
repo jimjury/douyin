@@ -1,0 +1,28 @@
+{
+  "run_id": "R014",
+  "page": 8,
+  "tool": "built-in ImageGen",
+  "prompt": "Local preservation edit of image 2. Change ONLY the small symbol at the upper-left of the pale green summary note. Replace the tag shape with hole by a single small thin empty rectilinear four-corner rectangular outline, with no interior dot, exactly as shown on pale-green note in image 3. Preserve whole image 2 including flat two colored notes, exactly two existing gray lines on the note, large cream folded paper 2 ochre ellipses, one pencil supported by fixed brown rail, all correct colors and paneled feet/glass. NO person, NO text, NO numbers or additional graphics. Single 4:5 vertical colored-pencil comic.",
+  "references": [
+    "02_资产库/01_人物/CHAR-XIAOYAN-YOUNG-V2/reference.png",
+    "04_每日创作/2026-12-11/HXM-CLOUD-DOT-011/runs/R009/08.png",
+    "04_每日创作/2026-12-11/HXM-CLOUD-DOT-011/runs/R007/06.png"
+  ],
+  "reference_sha256": {
+    "02_资产库/01_人物/CHAR-XIAOYAN-YOUNG-V2/reference.png": "1364375cdd9fc646b51b48e05d0726728d47313ea0c7afa97ffa01b7c8252931",
+    "04_每日创作/2026-12-11/HXM-CLOUD-DOT-011/runs/R009/08.png": "6a1efe6b1d08adf819d3465b978878050cfd2d7b3faa528a7fb115f8e721d296",
+    "04_每日创作/2026-12-11/HXM-CLOUD-DOT-011/runs/R007/06.png": "d9fb86d43da6404e0910950048e4d1746e83434a33f56f710056d4f55fba6e5f"
+  },
+  "model": null,
+  "seed": null,
+  "task_id": null,
+  "time": "2026-12-11T03:36:16.705Z",
+  "request_started": "2026-12-11T03:35:40.761Z",
+  "tool_return": {
+    "filename": "exec-929d0b46-4486-4627-83f3-375da0551a8c.png",
+    "image_mime": "image/png"
+  },
+  "sha256": "3a78ac534f248ee2248d97bf7b3a3dece0619539ba47a29257c6c69f9f2518bf",
+  "selected": true,
+  "review": "回同一斜台，旧珊瑚一行、新浅青两行和左上矩形、右稿两圈保持，单笔回挡条。 纸片与蓝台接触，右稿单夹与中央折痕保留，烟紫板脚和玻璃框在地面。"
+}
