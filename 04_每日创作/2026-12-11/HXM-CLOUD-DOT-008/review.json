@@ -1,46 +1,152 @@
 {
-  "status": "pending",
-  "actual_images_viewed": false,
-  "plan_sha256": null,
-  "pages": [],
-  "transitions": [],
+  "status": "passed",
+  "actual_images_viewed": true,
+  "plan_sha256": "f6e832bf2f726e4805c5e5f11d7e610f8076a4c79110b3ae3fcbc09c49af5ac0",
+  "manifest_sha256": "1e4200010fea2aa9115d6ad3d8f55fba80c49c85940311983fce8989807220c3",
+  "pages": [
+    {
+      "page": 1,
+      "sha256": "d62c84811aae4585932cb43c2b9de06eed3a94cb15eaa910cd1edbfce575f496",
+      "observation": "首屏明确 40.31 厘米为最初所填而不是测准。青年首个近脸与原参考正面和四分之三直接核对，眼下两侧无新增杂点。",
+      "physical_evidence": "右手握单支铅笔落在纸边，左手落台面，粉板与青尺无遮挡地躺在帆布垫。"
+    },
+    {
+      "page": 2,
+      "sha256": "b8cdba864403b63c4bb21574a36915654ffc1a575f148680416258319014b68b",
+      "observation": "转俯看同一块右弓板，挡块未贴，青尺身左端近似齐而首长刻线偏内，画面没有冒出第二把尺。",
+      "physical_evidence": "单手轻触尺的下缘，不盖刻痕；脚与台边无穿插，画纸叠放在台面。"
+    },
+    {
+      "page": 3,
+      "sha256": "67c3905c939c2e1a763abb568368fbf84756ad92a7d32352761bda1565f506d7",
+      "observation": "更近看同一板与两块分离挡块，右端弓在板的平面内，首长刻线与左直边有显著错开。",
+      "physical_evidence": "手指指向起点附近但不跨越刻痕，尺身和板都落在帆布垫，未悬空。"
+    },
+    {
+      "page": 4,
+      "sha256": "351ee0ce52e0f37ab9a58b52b46d1acb7bdd5231477ce35d4a7b50d39b31fad4",
+      "observation": "回到 P02 同俯视，板、纸叠和垫位置可对；两挡块内移碰板端。更换为一把可覆盖宽度的石蓝长尺是明示改动。",
+      "physical_evidence": "长尺右部刻线实际越过板右最外缘，左起点先找，P05 以近镜核。手在下沿，没有穿入尺。"
+    },
+    {
+      "page": 5,
+      "sha256": "8439ed72fa0eb627a3a73d674a120baeef64c8433f6e29f571f29aa319f21f73",
+      "observation": "局部实见蓝尺主刻线与板左直边约同列，尺身左端有留边；右半自然出画，尾位估读只由文案表达。",
+      "physical_evidence": "莓红左挡块贴边无交叠，板与尺受垫支撑，手指不挡主刻线。"
+    },
+    {
+      "page": 6,
+      "sha256": "95cac4a13d6f69aa9e463c6ffef306e1894541e023a1dd15be7200382e9f6b56",
+      "observation": "负责人把约四十厘米的用途限于排布草图，裁料需另核。完整的板没有拿去加工。",
+      "physical_evidence": "两人姿态自然、各自手臂分开，指尖触纸旁桌面而非穿纸；旧青尺和放松的两挡块落在垫上。"
+    },
+    {
+      "page": 7,
+      "sha256": "4cb2029c699391ae43407883f8605f76da75ff687d9b18f8001fe265444fa936",
+      "observation": "过肩看另记用途，不把前两次填成一致。表单排版由字幕表达，纸面线为无字示意。",
+      "physical_evidence": "左手压纸上部、右手握笔于下半；椅子支撑坐姿，纸和尺均贴垫。"
+    },
+    {
+      "page": 8,
+      "sha256": "f8ecd9fcfd2bd218d1002efeb6feb5400a866288ea25d1c35e38f74d192f4fd8",
+      "observation": "从展台换家中珠子工作台，用秤的零点条件和可读位数作迁移。",
+      "physical_evidence": "一盘珠子置于一部秤的托面上，秤底平落薄桌垫，双手不接触秤或盘、鞋底接地。"
+    },
+    {
+      "page": 9,
+      "sha256": "ec4efffba28dc5c3acefd4b1dd3fe2ac56abe02d588fa61d6aa325c3e7a793a9",
+      "observation": "无人登记台回收 40.31 的精度问题；只见原板和物件归位，未画已裁或已进展位。",
+      "physical_evidence": "板、收回的旧短尺、同色同形两挡块、笔和纸全部有平面支撑；没有多余手或工具。"
+    }
+  ],
+  "transitions": [
+    {
+      "from": 1,
+      "to": 2,
+      "observation": "从书写数字到同板俯视，板形、莓红双挡和旧青尺相同，纸叠仍在台边。"
+    },
+    {
+      "from": 2,
+      "to": 3,
+      "observation": "尺寸异读进一步落到右端弓形、左起点与刻线的相对位置；道具接触状态保持未贴。"
+    },
+    {
+      "from": 3,
+      "to": 4,
+      "observation": "回 P02 机位，板未被压直，两侧挡块靠近，换足够长的石蓝尺是故事中说明的条件调整。"
+    },
+    {
+      "from": 4,
+      "to": 5,
+      "observation": "从蓝尺设置到左刻线对齐局部；右端挡块因取景省略，不算消失，蓝尺只有一把。"
+    },
+    {
+      "from": 5,
+      "to": 6,
+      "observation": "测量结束转为登记沟通，长尺收起，原青尺回垫上，双挡复退开，粉板与台保持。"
+    },
+    {
+      "from": 6,
+      "to": 7,
+      "observation": "负责人说明用途后，从桌面对谈切过肩留记录，仍用单张米白纸，未把暂估写成下料规格。"
+    },
+    {
+      "from": 7,
+      "to": 8,
+      "observation": "切到不同家中珠工场，仅一套秤和盘，前景没有展示板或长尺。"
+    },
+    {
+      "from": 8,
+      "to": 9,
+      "observation": "回无人展台，形状和配件复现，只有纸笔仍在，不借空镜暗示实际工程通过。"
+    }
+  ],
   "criteria": {
     "depth": {
-      "status": "pending",
-      "evidence": ""
+      "status": "passed",
+      "evidence": "复测不同只暴露条件不稳；界定板宽与左起点，再区分工具可支持的位数、历史读数和用途，未用反差直接构造误差范围。"
     },
     "hook": {
-      "status": "pending",
-      "evidence": ""
+      "status": "passed",
+      "evidence": "三版已比较；40.31 的具体假精确先给矛盾，P02 实质回应不一致，P03 展示右弓与错起点。"
     },
     "payoff": {
-      "status": "pending",
-      "evidence": ""
+      "status": "passed",
+      "evidence": "P06–07 明示草图估数与下料核验分开，P09 把首屏精度问题还给观察能支持的尾位。"
     },
     "anatomy": {
-      "status": "pending",
-      "evidence": ""
+      "status": "passed",
+      "evidence": "首张青年与参考两侧眼下直接确认，P06/P08 同人复核；P02/P03/P04/P05 的手触尺关系、P07 的握笔和纸面均已逐张看。"
     },
     "physical": {
-      "status": "pending",
-      "evidence": ""
+      "status": "passed",
+      "evidence": "P02/P04 确认板不翘，两挡块先离后贴；R005 刻线不够已换。P05 确认起点对齐，P08 秤台、盘和珠分别受力且无人按盘。"
     },
     "continuity": {
-      "status": "pending",
-      "evidence": ""
+      "status": "passed",
+      "evidence": "P01–P05 横检板左缘、右弓和挡块方向；旧青尺与石蓝长尺从未同框，切入换尺、退出收尺；P08独立，P09只回原世界。"
     },
     "typography": {
-      "status": "pending",
-      "evidence": ""
+      "status": "passed",
+      "evidence": "实际打开全部九页，数字 40.31、39.8 和约 40 的字形清楚，最长末句仍在细框内，字色和行距统一。"
     },
     "novelty": {
-      "status": "pending",
-      "evidence": ""
+      "status": "passed",
+      "evidence": "前五期 DOT-003 至 DOT-007 各 P01/P05 缩览实比，无白幕试座、无台口麦、无补水台、无坡口意见箱、无书槽墙；本期用俯视板缘、错开的首刻线和同屏对齐证据。"
     }
   },
-  "defects": [],
+  "defects": [
+    {
+      "status": "closed",
+      "attempt": "R005",
+      "finding": "蓝尺改图之前青尺右部刻线没有跨到板右外缘；另有绘制连线。",
+      "resolution": "R010 换单把石蓝长尺、取消连线、右刻线跨过右弓；R011 左端放大回核有效零点，文案明确换尺和复测。"
+    }
+  ],
   "platform_preview": "pending",
+  "mobile_preview": "pending",
   "music_audition": "pending",
-  "published": false,
-  "manifest_sha256": null
+  "music_license": "pending",
+  "ai_disclosure": "pending",
+  "published": false
 }

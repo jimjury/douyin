@@ -105,7 +105,7 @@
       "mechanism": "显示位数不等于测量可信度，条件波动会限制可声称的精度",
       "boundary": "不提供专业工程误差标准；涉及安全交专业核验",
       "difference": "采用旧池44未立项方向，聚焦测量边界而非能力评价。",
-      "status": "in_production",
+      "status": "candidate_unpublished",
       "claimed_by": "cloud-dot",
       "source": "04_主题稿/新批50篇主题策划稿.md",
       "work_id": "HXM-CLOUD-DOT-008"
@@ -854,9 +854,31 @@
       "topic_id": "DOT-008",
       "title": "这个数字看起来精确，边界却还在晃",
       "path": "04_每日创作/2026-12-11/HXM-CLOUD-DOT-008",
-      "status": "draft",
+      "status": "candidate_unpublished",
       "published": false,
-      "visual_world": {}
+      "visual_world": {
+        "world_key": "ROSE-FOAMBOARD-IVORY-MAT",
+        "event_key": "BOARD_DECIMALS_VS_READABLE_SCALE",
+        "primary_setting": "手工展板尺寸登记台，乳白帆布垫、玫瑰粉平板、两块莓红测量挡块。",
+        "scene_families": [
+          "社区手工展筹备登记台",
+          "板右弧和尺端俯视匹配",
+          "手工珠秤台迁移"
+        ],
+        "core_props": [
+          "右弓玫瑰粉平板",
+          "青灰初量尺与只在重测出现的石蓝长尺",
+          "两块莓红直角挡块",
+          "匿名米白表单"
+        ],
+        "composition_signatures": [
+          "笔尖填表与远处板边",
+          "俯拍尺端露隙",
+          "同物匹配俯视两端参照",
+          "纸边留档",
+          "空台返场"
+        ]
+      }
     }
   ]
 }
