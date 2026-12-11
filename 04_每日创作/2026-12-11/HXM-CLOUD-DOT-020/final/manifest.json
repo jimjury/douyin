@@ -1,0 +1,57 @@
+{
+  "plan_sha256": "be0ad99837a93b2897f930073d328e5b761bb5746a361a7491c2256ee575dba6",
+  "files": [
+    {
+      "page": 1,
+      "file": "01.png",
+      "sha256": "893428ddb946936d5675ae292fff0a6bd71c8c60e6ae4182163e21e7bde820f2"
+    },
+    {
+      "page": 2,
+      "file": "02.png",
+      "sha256": "07eefd24d68756098fabb23b3b9dfd3fe609e0132434ce870b61557f26671191"
+    },
+    {
+      "page": 3,
+      "file": "03.png",
+      "sha256": "ef0649475be5433a245a50eaae82dff9d5d488578b36b1ad955af57132ff47f1"
+    },
+    {
+      "page": 4,
+      "file": "04.png",
+      "sha256": "5a13fed5c8f83d000df194f3aee4a23487126843bca6b751924cd63baea6120a"
+    },
+    {
+      "page": 5,
+      "file": "05.png",
+      "sha256": "139188104c270ee7fce42d6c9c57b7f5d36a1820908ebbac31da6aeb6aa8152c"
+    },
+    {
+      "page": 6,
+      "file": "06.png",
+      "sha256": "6efdfa36c665ccb8c2e5b26e42042e31dce3c263cebd4e67b4b7ed234cd6606f"
+    },
+    {
+      "page": 7,
+      "file": "07.png",
+      "sha256": "791a771f47c92b9fb3ad5098790ae9dc5cf54874f13941d96177f901ebc81c5d"
+    },
+    {
+      "page": 8,
+      "file": "08.png",
+      "sha256": "9c6cc3fcf1c6e5afe5bd4d8905ac3626befdb92c6d5ed487c8a80cd7d328ebcc"
+    },
+    {
+      "page": 9,
+      "file": "09.png",
+      "sha256": "24c00c1e265ac56a8c12a97e50e37deba1330b2eb3d9d4e20c16c37aa6f452e2"
+    }
+  ],
+  "layout": {
+    "font_size": 72,
+    "line_step": 92,
+    "top": 336,
+    "frame": 12
+  },
+  "scope": "公开成品清单，仅列最终 PNG 的完整性哈希；生成过程保留在制作端，不在这里公开。"
+}

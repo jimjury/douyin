@@ -1,46 +1,165 @@
 {
-  "status": "pending",
-  "actual_images_viewed": false,
-  "plan_sha256": null,
-  "pages": [],
-  "transitions": [],
+  "status": "passed",
+  "actual_images_viewed": true,
+  "plan_sha256": "be0ad99837a93b2897f930073d328e5b761bb5746a361a7491c2256ee575dba6",
+  "manifest_sha256": "461153cf92522161de7bf207e165dc918fb4b2ea40e0021affff67fffe296b38",
+  "pages": [
+    {
+      "page": 1,
+      "sha256": "893428ddb946936d5675ae292fff0a6bd71c8c60e6ae4182163e21e7bde820f2",
+      "observation": "两人各执一份同名展讯，从两个日期入题。",
+      "physical_evidence": "实见两张护页空背朝镜头、正面朝各读者，左紫右青绿，健康站姿各落地。柜左夹屏与右合抽屉俱在，青衫首脸两眼下合原稿。"
+    },
+    {
+      "page": 2,
+      "sha256": "07eefd24d68756098fabb23b3b9dfd3fe609e0132434ce870b61557f26671191",
+      "observation": "曾经确认的第1版数据不是抄错；两份都在同一桌面并肩。",
+      "physical_evidence": "相等护页外形，内分别恰五道无字灰划，角签一紫一绿，同朝读者。人手只触旧页上角，单屏有夹座。"
+    },
+    {
+      "page": 3,
+      "sha256": "ef0649475be5433a245a50eaae82dff9d5d488578b36b1ad955af57132ff47f1",
+      "observation": "复核最后一次确认，而非屏幕文件名或时间排序。",
+      "physical_evidence": "夹座固定黑框竖屏朝青年，下确认状态用一青绿圆点示意，上一条灰；台面旧紫新绿仍未存档，面颊孤点已修。"
+    },
+    {
+      "page": 4,
+      "sha256": "5a13fed5c8f83d000df194f3aee4a23487126843bca6b751924cd63baea6120a",
+      "observation": "把旧稿从执行取用区移进历史区，不删稿。",
+      "physical_evidence": "双手平放同一紫签五线稿，单琥珀抽屉两侧导轨与柜体相连，右上绿稿仍平在柜顶。"
+    },
+    {
+      "page": 5,
+      "sha256": "139188104c270ee7fce42d6c9c57b7f5d36a1820908ebbac31da6aeb6aa8152c",
+      "observation": "把现行入口固定到共享页同一处，停止到处转发两个附件。",
+      "physical_evidence": "竖屏一个顶部青绿入口、两条灰色淡痕，不是两个按钮；柜右仅一绿签五线现行稿，单琥珀抽屉已合。"
+    },
+    {
+      "page": 6,
+      "sha256": "6efdfa36c665ccb8c2e5b26e42042e31dce3c263cebd4e67b4b7ed234cd6606f",
+      "observation": "在交接中给出改了什么和什么没有变，不让新版名称替代说明。",
+      "physical_evidence": "两人向同一平纸看，青衣手指轻点、砖红手支撑台边；五灰线与绿角夹同 P05，左屏仍唯一绿入口，抽屉闭。"
+    },
+    {
+      "page": 7,
+      "sha256": "791a771f47c92b9fb3ad5098790ae9dc5cf54874f13941d96177f901ebc81c5d",
+      "observation": "第二个人从同一入口进入真正的文件页，读内容，不只认图标。",
+      "physical_evidence": "砖红侧后视角，两人前后的原黑框竖屏没有转向镜头，屏显示一页绿角和五线，台上对应青绿护页五线。只有一屏，旧稿不在台上。"
+    },
+    {
+      "page": 8,
+      "sha256": "9c6cc3fcf1c6e5afe5bd4d8905ac3626befdb92c6d5ed487c8a80cd7d328ebcc",
+      "observation": "共同备料也用可核的一个当前清单，不拿旧数量继续。",
+      "physical_evidence": "独立窗边备料台，一搪瓷盆、两布袋着实，手机屏由青衣手倾持给两人看，不使用原抽屉或护页。"
+    },
+    {
+      "page": 9,
+      "sha256": "24c00c1e265ac56a8c12a97e50e37deba1330b2eb3d9d4e20c16c37aa6f452e2",
+      "observation": "空柜固定现行入口与归档并存，回应不是靠最终的字面保证。",
+      "physical_evidence": "五灰划单绿稿、夹座单屏、一个绿入口、合着的琥珀抽屉均在；可见柜脚均接地，粉墙光向不变。"
+    }
+  ],
+  "transitions": [
+    {
+      "from": 1,
+      "to": 2,
+      "observation": "两人各持的紫绿护页落台并同向，改用过肩，让图中正面也能朝两人的视线。"
+    },
+    {
+      "from": 2,
+      "to": 3,
+      "observation": "从两份同时在场到打开确认记录，纸仍右侧并排，未先收旧稿。"
+    },
+    {
+      "from": 3,
+      "to": 4,
+      "observation": "根据末次确认分开身份，紫稿由台上到琥珀抽屉，绿稿仍在象牙顶面。"
+    },
+    {
+      "from": 4,
+      "to": 5,
+      "observation": "旧档抽屉合住，右台只有绿稿，左一屏由记录转到唯一入口。"
+    },
+    {
+      "from": 5,
+      "to": 6,
+      "observation": "同一现行入口和绿稿保持，新增的是口头范围，没让旁人再从另一文件处理。"
+    },
+    {
+      "from": 6,
+      "to": 7,
+      "observation": "同伴从左屏进入打开的具体文件时，纸与柜都不变；看到的是核对，不是屏框贴了标签就算对。"
+    },
+    {
+      "from": 7,
+      "to": 8,
+      "observation": "换到厨房备料的单一手机清单，不搬运展讯纸，仍能区分现行数量和历史。"
+    },
+    {
+      "from": 8,
+      "to": 9,
+      "observation": "返原柜保留单现行入口、单绿稿和存住旧稿的抽屉，未变成抽屉空着的删档。"
+    }
+  ],
   "criteria": {
     "depth": {
-      "status": "pending",
-      "evidence": ""
+      "status": "passed",
+      "evidence": "规则能解决多个都正确过的稿件：批准记录确定身份，旧稿冻结，唯一入口与打开核对分开。不是看名字叫不叫最终。"
     },
     "hook": {
-      "status": "pending",
-      "evidence": ""
+      "status": "passed",
+      "evidence": "12 日与 14 日在首屏形成可检验冲突，次页说清旧日期不必是错抄，第三页给可追的确认记录。"
     },
     "payoff": {
-      "status": "pending",
-      "evidence": ""
+      "status": "passed",
+      "evidence": "第七页另一人实际打开查内容，第九页返当期入口与历史并存；不宣称已印、已更正外部公告或真实活动发生。"
     },
     "anatomy": {
-      "status": "pending",
-      "evidence": ""
+      "status": "passed",
+      "evidence": "按原青年参考核首脸两眼下、过肩可见颊和归档侧脸；袖口、持纸、点屏、脚落地和厨房台的两人支撑各自清楚。"
     },
     "physical": {
-      "status": "pending",
-      "evidence": ""
+      "status": "passed",
+      "evidence": "同柜承载单夹屏和稿件；琥珀抽屉拉出时两轨有支撑，放稿没有遮夹；两人手持的稿正面朝各自视线。"
     },
     "continuity": {
-      "status": "pending",
-      "evidence": ""
+      "status": "passed",
+      "evidence": "灰蓝柜、琥珀抽屉、一个固定屏、正确正反方向和左右两种角签均一致；黄昏备料旁页不混进旧稿。"
     },
     "typography": {
-      "status": "pending",
-      "evidence": ""
+      "status": "passed",
+      "evidence": "九张定版全部检查正文三行、原字号、字与图分区、强调色、细框及署名，文字无覆盖插画。"
     },
     "novelty": {
-      "status": "pending",
-      "evidence": ""
+      "status": "passed",
+      "evidence": "实对近五期 P01/P05，主题物证为低档柜的可开合右抽屉、左单夹竖屏和两个不同版角签，不用弧翼、展墩、地毡、木工长台或墙麦。"
     }
   },
-  "defects": [],
-  "platform_preview": "pending",
-  "music_audition": "pending",
-  "published": false,
-  "manifest_sha256": null
+  "defects": [
+    {
+      "page": 1,
+      "status": "closed",
+      "resolution": "制作样图 用能看见稿线的面朝镜头，与读者位置冲突；制作样图 修成带角签的空白背面朝镜头，人物朝真正正面。"
+    },
+    {
+      "page": 3,
+      "status": "closed",
+      "resolution": "制作样图 面颊孤点不可接受；制作样图 只修肤色后重核确认屏、五线档案、人物手。"
+    },
+    {
+      "page": 4,
+      "status": "closed",
+      "resolution": "制作样图 紫档少第五线；制作样图 补一条，复查双轨、手、绿稿。"
+    },
+    {
+      "page": 6,
+      "status": "closed",
+      "resolution": "制作样图 漏了共享页单青绿入口且少纸线；制作样图 延续 P05 的同一屏结构与五条灰划。"
+    },
+    {
+      "page": 7,
+      "status": "closed",
+      "resolution": "制作样图 台上的绿角稿少第五条；制作样图 修台面稿而保持已打开的正确屏及读者姿势。"
+    }
+  ]
 }
