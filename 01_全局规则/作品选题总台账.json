@@ -118,10 +118,10 @@
       "mechanism": "二维图省略部分空间信息，直线近不等于实际路径短",
       "boundary": "不从示意图推断无障碍路线已可用，应向现场入口核实",
       "difference": "采用旧池40未立项方向，聚焦二维标记遗漏空间层级。",
-      "status": "claimed",
+      "status": "in_production",
       "claimed_by": "cloud-dot",
       "source": "04_主题稿/新批50篇主题策划稿.md",
-      "work_id": null
+      "work_id": "HXM-CLOUD-DOT-009"
     },
     {
       "id": "DOT-010",
@@ -1729,6 +1729,15 @@
           "空台返场"
         ]
       }
+    },
+    {
+      "id": "HXM-CLOUD-DOT-009",
+      "topic_id": "DOT-009",
+      "title": "地图上只有一步，现实里却隔着一层楼",
+      "path": "04_每日创作/2026-12-11/HXM-CLOUD-DOT-009",
+      "status": "draft",
+      "published": false,
+      "visual_world": {}
     }
   ],
   "series": {
