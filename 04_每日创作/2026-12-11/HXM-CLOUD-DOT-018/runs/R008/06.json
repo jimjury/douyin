@@ -1,0 +1,36 @@
+{
+  "run_id": "R008",
+  "page": 6,
+  "tool": "built-in ImageGen",
+  "model": null,
+  "seed": null,
+  "task_id": null,
+  "prompt": "4:5 portrait colored-pencil and soft graphite warm paper editorial comic, no words, border, numbers, arrows or logos. ONLY original objects. Medium over-shoulder near-paper side angle in original workshop. Focus on attentive adult East Asian NOVICE with neat short straight dark hair, oatmeal-brown warm sweater and olive trousers, same left participant from cover. He calmly looks toward the joined-positions, lips slightly open as he explains. His hand physically supports an upright pale lilac square card by outer blank edge, centered purple slot visibly opens FROM BOTTOM. Below it on the DARK WALNUT tabletop the upright honey-yellow card with one narrow slot visibly open FROM TOP is supported at a side by the canonical young teacher's sage sleeve hand entering from far side. STILL BEFORE INSERTION, a little air between the slots, faces perpendicular, low lens showing both, two panels ONLY. Follow alignment diagram, don't invent an assembly in hand. Frame simple torso, faces and hands; one person and partial arm, attentive not performance. No extra fingers, pen, letters or objects.",
+  "input_refs": [
+    {
+      "path": "04_每日创作/2026-12-11/HXM-CLOUD-DOT-018/raw/01.png",
+      "sha256": "e0e2a7f88aa04914783c8c0273afb9a062eff1a1d8916e275b331cef14123a02"
+    },
+    {
+      "path": "04_每日创作/2026-12-11/HXM-CLOUD-DOT-018/refs/aligned-slots-diagram.png",
+      "sha256": "e937e3e3a7d81eee7072158221e4bfd71a7ea538339e0dc4c53fddd33bfc715b"
+    },
+    {
+      "path": "04_每日创作/2026-12-11/HXM-CLOUD-DOT-018/refs/slot-orientation-diagram.png",
+      "sha256": "a1ffa45dde7c436535c0440f569c308fa2b4b7cee931fc767d69ce3734a6812b"
+    },
+    {
+      "path": "02_资产库/01_人物/CHAR-XIAOYAN-YOUNG-V2/reference.png",
+      "sha256": "1364375cdd9fc646b51b48e05d0726728d47313ea0c7afa97ffa01b7c8252931"
+    }
+  ],
+  "time": "2026-12-11T08:58:20.250155+00:00",
+  "output_path": "runs/R008/06.png",
+  "output_sha256": "9642e4687ad48a4bed58bbcec4af29f131a4a7f99e1fcb188c77aab89b44a672",
+  "tool_return": {
+    "filename": "exec-701acadf-d15b-4e92-82ed-d05e13ce5657.png",
+    "image_mime": "image/png"
+  },
+  "selected": false,
+  "review": "同一图被生成上下重复两格，纸片被画成同平面。保留退稿；回到 P05 实图参考重做一个单瞬间。"
+}

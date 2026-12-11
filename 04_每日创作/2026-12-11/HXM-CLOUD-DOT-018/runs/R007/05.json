@@ -1,0 +1,36 @@
+{
+  "run_id": "R007",
+  "page": 5,
+  "tool": "built-in ImageGen",
+  "model": null,
+  "seed": null,
+  "task_id": null,
+  "prompt": "4:5 portrait colored-pencil and soft graphite warm paper editorial comic, no words, border, numbers, arrows or logos. ONLY original objects. Faithfully render referenced 3D diagram as actual warm colored-pencil paper craft during demonstration, at oblique three-quarter close view over walnut. EXACT TWO vertical pieces: lower honey-yellow is upright on tabletop and has a narrow central slot opening upward. Upper dusty lilac plate is a little above it, held visibly by one HUMAN novice hand in oatmeal-russet sleeve, exact matching one slot opening DOWN. Their vertical planes are at right angles like an X seen from above, with both slits aligned along SAME vertical line but still separated by a thin finger-width AIR GAP between central openings, not interpenetrating yet. Geometry reference is literal. Instructor's other sage cuff hand stabilizes the yellow card ONLY at its far blank edge, physically touching; do not put fingers between slots. Distinct wrists, no unsupported purple piece. Show both notches as negative space, no outlines pretending to attach, no third panel, no tape/jigs/motion ghost. Same tabletop and soft window light.",
+  "input_refs": [
+    {
+      "path": "04_每日创作/2026-12-11/HXM-CLOUD-DOT-018/refs/aligned-slots-diagram.png",
+      "sha256": "e937e3e3a7d81eee7072158221e4bfd71a7ea538339e0dc4c53fddd33bfc715b"
+    },
+    {
+      "path": "04_每日创作/2026-12-11/HXM-CLOUD-DOT-018/refs/slot-orientation-diagram.png",
+      "sha256": "a1ffa45dde7c436535c0440f569c308fa2b4b7cee931fc767d69ce3734a6812b"
+    },
+    {
+      "path": "04_每日创作/2026-12-11/HXM-CLOUD-DOT-018/raw/01.png",
+      "sha256": "e0e2a7f88aa04914783c8c0273afb9a062eff1a1d8916e275b331cef14123a02"
+    },
+    {
+      "path": "02_资产库/01_人物/CHAR-XIAOYAN-YOUNG-V2/reference.png",
+      "sha256": "1364375cdd9fc646b51b48e05d0726728d47313ea0c7afa97ffa01b7c8252931"
+    }
+  ],
+  "time": "2026-12-11T08:56:44.202202+00:00",
+  "output_path": "runs/R007/05.png",
+  "output_sha256": "2a2c29de818cc891f2ff9bdf4730fcfa945df31c1ddfcfca775820b1d87f3582",
+  "tool_return": {
+    "filename": "exec-b99a9060-5425-4cd7-bb97-5a4b51fc9006.png",
+    "image_mime": "image/png"
+  },
+  "selected": true,
+  "review": "暖棕新人左手区托住紫片左边，青衫手稳黄片右外边；紫槽朝下、黄槽朝上，斜俯两中心开口在同一上下轴仍留可见空隙，两平面方向相异。黄底齐着木台，紫还未接。两眼下无明显孤点。"
+}

@@ -1,0 +1,13 @@
+{
+  "status": "passed",
+  "actual_images_viewed": true,
+  "plan_sha256": "66f412c298196666bc26a8aab8444716a25cb2ab83de07066f58897bdd34edae",
+  "manifest_sha256": "35002a1c3fdfbd037a10019cad28d92d958cbb1bbaa9528a6d94e38b146ad1b7",
+  "archive_scope": "近五期各 P01/P05 作实际视觉参考；本期九张逐页打开。",
+  "observations": [
+    "对照近五期代表图。站立示范长木台、两片真槽正交、按方向交接，均不同于三栏挂板、平稿圆桌、访谈弧翼、体验墩、地毡八卡。",
+    "统一蜜黄、淡紫、胡桃木和双灰绿 A 架；P01–P03 同向，P04 只转紫，P05–P06 开口相对，P07/P09 交插为同一原件。",
+    "挂衣布环独立迁移页不携带纸片或木工台。"
+  ],
+  "reviewed_recent_count": 5
+}
