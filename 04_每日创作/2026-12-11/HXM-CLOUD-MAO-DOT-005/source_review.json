@@ -1,0 +1,15 @@
+{
+  "status": "passed",
+  "manual_read": true,
+  "plan_sha256": "bc0893b548450aa7cc684173374c8e7ab6d315c4de2cf9e30553a6947a5c4722",
+  "primary_source_id": "S08",
+  "source_url": "https://www.marxists.org/chinese/maozedong/marxist.org-chinese-mao-194134.htm",
+  "source_locator": "《毛泽东选集》第三卷第789—790页，1941年3月17日序，开调查会的段落，重读亲自口问手写、留出讨论时间的上下文。",
+  "edition_check_url": "https://ebook.theorychina.org.cn/ebook/upload/storage/files/2022/07/26/96241bf235bd68bad86fed6360e6a8bc32635/files/basic-html/page12.html",
+  "original_context_note": "抗战时期出版农村调查材料，是为了帮助了解中国农村的特定社会关系和阶级实情。题例所在的调查会段落讨论有实际经验的参与者，以及调查纲目、提问、记录和讨论。",
+  "paraphrase_note": "实际调查需认真问、当场记，并让有经验的人展开讨论；不能以自己的概括代替他们的发言。",
+  "modern_application_note": "虚构志愿阅读活动的三层卡和对承诺期限的核对是今天的写作建议；没有说原著提出了这三栏流程。",
+  "limits_note": "核对相关内容须取得当事人配合；不要求公开私人原始访谈，也不自动替别人排班。通过整理材料提出暂行建议，不等于大家已承诺。",
+  "quote_mode": "no_direct_quotes",
+  "direct_quotes": []
+}
