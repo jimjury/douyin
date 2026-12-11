@@ -1,0 +1,95 @@
+{
+  "status": "passed",
+  "manifest_sha256": "af58e7ac6b585dca1205c65f5b69b219827e5f0c5da4f312f8daef626b05548b",
+  "pages": [
+    {
+      "page": 1,
+      "sha256": "0d9881744778d629c256011fb0455ee58885b49ca66c5d3f5823396f9ef84142",
+      "head_neck": "头颈朝右下随目光落蓝笺",
+      "shoulders_arms": "抬起左前臂与肩相接，右手下垂落凳",
+      "torso_pelvis": "坐姿骨盆随躯干微斜，重量落草编坐面",
+      "knees_feet": "膝自然弯，鞋尖前向而不反折",
+      "ground_support": "两只鞋踩地，凳脚、中柱桌和麦都落支承面",
+      "hand_object_contact": "左手夹蓝卡近边，右掌平覆凳边；未与麦相碰",
+      "gaze_object_orientation": "两眼向蓝条，夹卡一手与卡面朝使用者"
+    },
+    {
+      "page": 2,
+      "sha256": "a65d596beee9ce0d6d95fb5df155f788d0b0a8e6d237afe80dd44149d5a70da1",
+      "head_neck": "本页无人物，该项按实际画面不适用",
+      "shoulders_arms": "本页无人物，该项按实际画面不适用",
+      "torso_pelvis": "本页无人物，该项按实际画面不适用",
+      "knees_feet": "本页无人物，该项按实际画面不适用",
+      "ground_support": "条及便签由圆钉和背板承托",
+      "hand_object_contact": "无人，圆钉头压在条面",
+      "gaze_object_orientation": "日出与幕帘符号各自分开"
+    },
+    {
+      "page": 3,
+      "sha256": "bcf0bd4b4ece4018dcaec751e293a8b30aa722eb91d2d936f29d9c9c5dd6ca5f",
+      "head_neck": "本页无人物，该项按实际画面不适用",
+      "shoulders_arms": "本页无人物，该项按实际画面不适用",
+      "torso_pelvis": "本页无人物，该项按实际画面不适用",
+      "knees_feet": "本页无人物，该项按实际画面不适用",
+      "ground_support": "三纸嵌托轨；金属面板下角有螺钉",
+      "hand_object_contact": "无人、短条不互相吞并",
+      "gaze_object_orientation": "上两蓝下砖红，重复印记不当文字"
+    },
+    {
+      "page": 4,
+      "sha256": "22d38199ca1b4456b6b1b22bb40e9ace00d49ce264f5c37e147380be6680ea13",
+      "head_neck": "本页无人物，该项按实际画面不适用",
+      "shoulders_arms": "本页无人物，该项按实际画面不适用",
+      "torso_pelvis": "本页无人物，该项按实际画面不适用",
+      "knees_feet": "本页无人物，该项按实际画面不适用",
+      "ground_support": "每层纸托靠固定银轨",
+      "hand_object_contact": "无人；两蓝有留缝，不和红青相叠",
+      "gaze_object_orientation": "蓝在上、红居中、青在下三层可读"
+    },
+    {
+      "page": 5,
+      "sha256": "ebd14115aceba838e1f00ffb9242d144db0bf1b8a3c3d33575cd192deb7918d6",
+      "head_neck": "两头转向对方，颈自然接肩",
+      "shoulders_arms": "青年左臂伸出托卡，右肩至膝上手臂连贯；同伴两手落自己的膝",
+      "torso_pelvis": "两人的髋都着凳，与胸朝向协调",
+      "knees_feet": "各膝自然折，四鞋完整可见",
+      "ground_support": "四鞋在地，草凳脚落水磨石",
+      "hand_object_contact": "青年左手捏住近边，伙伴没有接；其他三只手均安置",
+      "gaze_object_orientation": "两人互相正视，卡举在两人都看得到的位置"
+    },
+    {
+      "page": 6,
+      "sha256": "a53c41c263765c8890e3f0a5f35ad0bc248f06a2b04e8a24439410b7ae712fac",
+      "head_neck": "本页无人物，该项按实际画面不适用",
+      "shoulders_arms": "本页无人物，该项按实际画面不适用",
+      "torso_pelvis": "本页无人物，该项按实际画面不适用",
+      "knees_feet": "本页无人物，该项按实际画面不适用",
+      "ground_support": "三层条皆贴银轨受撑",
+      "hand_object_contact": "无人；两个砖红短签各有独立留缝",
+      "gaze_object_orientation": "比对P4：顶蓝和底青未改，砖红条变成2条"
+    },
+    {
+      "page": 7,
+      "sha256": "ccb3abdc8154f7af8562b753081425802eea0022dce4b4fd7a319638180762ab",
+      "head_neck": "本页无人物，该项按实际画面不适用",
+      "shoulders_arms": "本页无人物，该项按实际画面不适用",
+      "torso_pelvis": "本页无人物，该项按实际画面不适用",
+      "knees_feet": "本页无人物，该项按实际画面不适用",
+      "ground_support": "打开的薄本由平放硬板托住，板下为玫灰台面",
+      "hand_object_contact": "无人；封面与硬板没有互穿",
+      "gaze_object_orientation": "开页自然左右分展，无假引语"
+    },
+    {
+      "page": 8,
+      "sha256": "d776464870d3638cc5e167ba13ef318c04e7e4ea264bf8bcab49cdb5bbf96721",
+      "head_neck": "本页无人物，该项按实际画面不适用",
+      "shoulders_arms": "本页无人物，该项按实际画面不适用",
+      "torso_pelvis": "本页无人物，该项按实际画面不适用",
+      "knees_feet": "本页无人物，该项按实际画面不适用",
+      "ground_support": "两器和平布独立落木桌",
+      "hand_object_contact": "无人；水碗与陶坯不互贴",
+      "gaze_object_orientation": "碗水面朝上，左窗与投影方向协调"
+    }
+  ],
+  "scope": "实际逐页看最终版；空镜不虚构人体观察。"
+}

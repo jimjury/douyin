@@ -1,0 +1,153 @@
+{
+  "status": "passed",
+  "actual_images_viewed": true,
+  "reviewed_at_utc": "2026-12-11T08:11:58.437061+00:00",
+  "plan_sha256": "bc0893b548450aa7cc684173374c8e7ab6d315c4de2cf9e30553a6947a5c4722",
+  "manifest_sha256": "af58e7ac6b585dca1205c65f5b69b219827e5f0c5da4f312f8daef626b05548b",
+  "pages": [
+    {
+      "page": 1,
+      "sha256": "0d9881744778d629c256011fb0455ee58885b49ca66c5d3f5823396f9ef84142",
+      "observation": "封面三行问出一次试听为何被变成长期值班；人物目光落浅蓝原话条，桌上留一砖红摘要和一短麦，不是对方已经签的承诺。",
+      "physical_evidence": "两坐骨压在草编面，双鞋平贴斑点地面。人物左手夹蓝条、右掌撑矮座；独立中柱桌与麦架都有平底。"
+    },
+    {
+      "page": 2,
+      "sha256": "a65d596beee9ce0d6d95fb5df155f788d0b0a8e6d237afe80dd44149d5a70da1",
+      "observation": "上带日出和空浅蓝便签，下带单个幕帘。两种意向各有位置；换班语义在文字里，画面没有把幕帘当成第二个时间。",
+      "physical_evidence": "无人。圆钉固定两条和浅蓝便签，边缘有挂下的薄阴影、框落托边。"
+    },
+    {
+      "page": 3,
+      "sha256": "bcf0bd4b4ece4018dcaec751e293a8b30aa722eb91d2d936f29d9c9c5dd6ca5f",
+      "observation": "两短湖蓝条仍保留在上，另有一条长砖红记录，下方重复短印只象征时间膨胀；正文具体拆掉条件、改了期限。",
+      "physical_evidence": "无人。三根纸条都在金属槽中，不将斜光当斜置标签；框下角螺钉闭合。"
+    },
+    {
+      "page": 4,
+      "sha256": "22d38199ca1b4456b6b1b22bb40e9ace00d49ce264f5c37e147380be6680ea13",
+      "observation": "两蓝条重排到同一上栏，长砖红居中，新增深青建议另在下栏；建议没进入蓝条，也不是志愿者已答应。",
+      "physical_evidence": "无人。各条贴在独立上下双边轨间，边缘未串栏；见同银边软木面与左下螺钉。"
+    },
+    {
+      "page": 5,
+      "sha256": "ebd14115aceba838e1f00ffb9242d144db0bf1b8a3c3d33575cd192deb7918d6",
+      "observation": "回试听间两人各自坐一把草编矮凳；蓝笺是供对方看两句的备忘，听者手不接卡，没有签字；正文写的是发言者确认，不等同排一次也已确定。",
+      "physical_evidence": "主角左手夹近边、右掌停自己大腿；棕发伙伴两手在自己膝上。隔空对视，两个躯干相向但不交叠，四鞋在同块水磨石干地。"
+    },
+    {
+      "page": 6,
+      "sha256": "a53c41c263765c8890e3f0a5f35ad0bc248f06a2b04e8a24439410b7ae712fac",
+      "observation": "P4 同视角的白银托轨、左下螺钉、上两蓝和下一青不动；中间原长条拆成两张同色各自独立的短条。",
+      "physical_evidence": "无人。两红卡间有真实缝隙、仍夹中层，无悬挂或语义改成两场固定早班。"
+    },
+    {
+      "page": 7,
+      "sha256": "ccb3abdc8154f7af8562b753081425802eea0022dce4b4fd7a319638180762ab",
+      "observation": "正文将1941年的调查序言和今天的排班明确分开；书页空白只具卷边和淡边痕，未把图当扫描件。",
+      "physical_evidence": "无人。软面托板置于玫灰桌面，铰接在板侧，翻页重量由封面与板承受。"
+    },
+    {
+      "page": 8,
+      "sha256": "d776464870d3638cc5e167ba13ef318c04e7e4ea264bf8bcab49cdb5bbf96721",
+      "observation": "陶社新情境的泥坯、浅绿水碗和一张布各自安放；图不是长期课程的承诺，文字兑现“试一次”的边界。",
+      "physical_evidence": "无人。陶坯和碗底压住木桌；水面水平，布平贴后方，同一左窗投光。"
+    }
+  ],
+  "transitions": [
+    {
+      "from": 1,
+      "to": 2,
+      "observation": "由完整听录空间切无人的摘录对读；浅蓝从手持原摘录扩成两种独立意向，蓝色功能不变。"
+    },
+    {
+      "from": 2,
+      "to": 3,
+      "observation": "由真实两种表达进编辑错误层，短湖蓝和精简长红色形成区别，正文揭出明确两处改动。"
+    },
+    {
+      "from": 3,
+      "to": 4,
+      "observation": "从条目单列的错稿过渡至重新分层：原话并到上轨、原错误摘要暂留中间、第三层才是编辑个人的建议。"
+    },
+    {
+      "from": 4,
+      "to": 5,
+      "observation": "离开展示板回波蓝墙与草凳，短蓝原述的颜色相同；桌子不在本次对话镜头，没有声称有人移动过。"
+    },
+    {
+      "from": 5,
+      "to": 6,
+      "observation": "当事人的复核回到新摘要：上层蓝原话与下层青建议都不挪，仅中层长红拆分为两条。"
+    },
+    {
+      "from": 6,
+      "to": 7,
+      "observation": "由现代修复进入古文语境提示：银边背景仍在，书为泛化插画而非原书页。"
+    },
+    {
+      "from": 7,
+      "to": 8,
+      "observation": "由原著背景切入独立陶社，木桌与容器不来自试听间；例子仍考察期限与角色，而非陶艺技能。"
+    }
+  ],
+  "criteria": {
+    "depth": {
+      "status": "passed",
+      "evidence": "P2原话、P3两处误改、P4三层区分、P5当事人核义、P6按条件保留两种意向。"
+    },
+    "hook": {
+      "status": "passed",
+      "evidence": "封面的一次/长期，P2给条件并展后台，P3在第三页明确如何被误写。"
+    },
+    "payoff": {
+      "status": "passed",
+      "evidence": "P6措辞不制造承诺，P8在陶社保留一次尝试与长期角色的距离。"
+    },
+    "anatomy": {
+      "status": "passed",
+      "evidence": "P1/P5的头颈、坐姿、手部、双脚与视线已逐项核；无人物页据实注明。"
+    },
+    "physical": {
+      "status": "passed",
+      "evidence": "草凳、中柱桌和两人有实支撑，固定轨卡未悬挂，陶社水面和投影无反向。"
+    },
+    "continuity": {
+      "status": "passed",
+      "evidence": "试听间的墙与地、草凳相同；P4/P6顶底配对；P3是重排前的同一素材板立场。"
+    },
+    "typography": {
+      "status": "passed",
+      "evidence": "八页各行明晰，空便签和空书页不会冒充原话，无内部角色名，全部最终PNG字节与实看版一致。"
+    },
+    "novelty": {
+      "status": "passed",
+      "evidence": "青蓝试听间与可重排软木三轨，不复用此前榉木登记案、拱廊传言、钴架仓室或阅览室双色桌；陶社独立空镜只作迁移。"
+    }
+  },
+  "defects": [
+    {
+      "status": "closed",
+      "page": 4,
+      "problem": "R004重复封面姿势，条数量失控。",
+      "resolution": "R006改为无人三层明确条。"
+    },
+    {
+      "status": "closed",
+      "page": 6,
+      "problem": "R007上面两蓝不在同轨，不能承接P4。",
+      "resolution": "R010保留上蓝下青，只拆中层红条，P4与P6实际对看。"
+    },
+    {
+      "status": "closed",
+      "page": 8,
+      "problem": "R009出现人物且未输入本系列标准人物。",
+      "resolution": "R011按空镜要求重生，实看无人，两器及布独立支撑。"
+    }
+  ],
+  "douyin_preview": "pending",
+  "phone_feed_check": "pending",
+  "audio_listening_and_license": "pending",
+  "ai_label_check": "pending",
+  "published": false
+}

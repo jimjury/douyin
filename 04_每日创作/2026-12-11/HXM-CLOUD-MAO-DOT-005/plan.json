@@ -1,0 +1,394 @@
+{
+  "id": "HXM-CLOUD-MAO-DOT-005",
+  "title": "把别人说的话整理漂亮，别整理成了自己的意思",
+  "source_topic_id": "MAO-DOT-005",
+  "status": "draft",
+  "editorial": {
+    "topic_key": "MAO-DOT-005",
+    "reader_problem": "汇总访谈时为了整齐删掉关键保留条件",
+    "central_claim": "条件、期限和推断来源要留下；归纳不能替别人同意实际安排。",
+    "mechanism": "删掉前提会把有条件邀约变成无条件同意，替换期限会把试一次变成长期承诺；把原述、摘要和编辑建议分开并核准关键差异，才能让后续排班读到真实边界。",
+    "transfer": "陶社招募中，试做一次与担任固定教学岗位不是同一件事。整理小结时保留范围和次数，核后才列为两类意愿。",
+    "boundary": "核对相关内容须取得当事人配合；不要求公开私人原始访谈，也不自动替别人排班。通过整理材料提出暂行建议，不等于大家已承诺。",
+    "content_positioning": {
+      "primary_pillar": "阅读与经典启发",
+      "secondary_pillars": [
+        "学习精进与实践",
+        "合作责任"
+      ],
+      "growth_problem": "看到简洁汇总却忘了谁说的、何时同意和同意到哪里。",
+      "reader_change": "改稿前后比对条件词和承诺期限，确证重要歧义。",
+      "positive_value_evidence": "P4分三层，P5自愿核准，P6不同意向分别保留。"
+    },
+    "tag_selection": [
+      {
+        "tag": "毛选",
+        "evidence": "P7标明原著及现代应用。"
+      },
+      {
+        "tag": "沟通技巧",
+        "evidence": "P5向本人出示相关说法，尊重确认。"
+      },
+      {
+        "tag": "信息整理",
+        "evidence": "P4和P6区分原话、摘要、提议和不同意愿。"
+      }
+    ]
+  },
+  "scenes": [
+    {
+      "id": "A",
+      "types": "志愿阅读活动试听间",
+      "world": "青蓝隔音软墙、草编矮凳、水磨石地，银白中柱椭圆桌上只有砖红摘要与短银麦，麦仅作试听空间提示。"
+    },
+    {
+      "id": "B",
+      "types": "同一活动的汇总台",
+      "world": "暖灰软木板与银色托轨；湖蓝原话、砖红摘要、深青编辑建议，后两色各有独立位置；符号无伪字。"
+    },
+    {
+      "id": "C",
+      "types": "同伴确认",
+      "world": "同一试听间内两张相向草编矮凳，出示一张容纳两句相关内容的虚构备忘；无转交或签署。"
+    },
+    {
+      "id": "D",
+      "types": "修复成果",
+      "world": "同一暖灰软木板和三层银轨，砖红摘要从一根拆为两块，各自保留有条件的试听与后台意向。"
+    },
+    {
+      "id": "E",
+      "types": "迁移",
+      "world": "独立陶社的木桌、未上釉陶坯、浅绿水碗与平铺布，窗光，空镜。"
+    },
+    {
+      "id": "F",
+      "types": "原著出处页",
+      "world": "同暖灰布景边，薄开本落于带镍铰硬板，只示意田野笔记，没有伪引文。"
+    }
+  ],
+  "props": [
+    {
+      "id": "bench",
+      "identity": "波蓝试听间草编低凳"
+    },
+    {
+      "id": "mic",
+      "identity": "试听桌银柄矮麦架，仅是现场活动布景"
+    },
+    {
+      "id": "original",
+      "identity": "湖蓝留条件的原始摘录"
+    },
+    {
+      "id": "summary",
+      "identity": "砖褐转述摘要"
+    },
+    {
+      "id": "guess",
+      "identity": "煤青编辑试行建议"
+    },
+    {
+      "id": "note",
+      "identity": "确认时一张短圆角备忘"
+    },
+    {
+      "id": "clay",
+      "identity": "迁移陶社的一只短陶坯和单个水盘"
+    }
+  ],
+  "pages": [
+    {
+      "page": 1,
+      "lines": [
+        "原话只说愿意试一次。",
+        "我整理完，",
+        "怎么成了愿意长期值班？"
+      ],
+      "scene_id": "A",
+      "scene": "左侧同一赭黄青年坐草编凳，脚落水磨石地，画右对应的左手举湖蓝条、右手压凳面，视线往下落卡。右边椭圆桌独立受撑，只含红便签和小银麦架。",
+      "reader_gain": "同一句话的承诺被升级成长期安排。",
+      "next_reason": "到底是哪几处条件被略去了？",
+      "deletion_cost": "开头不会显示编辑改变了事实。",
+      "protagonist_visible": true,
+      "props": [
+        "bench",
+        "mic",
+        "original",
+        "summary"
+      ]
+    },
+    {
+      "page": 2,
+      "lines": [
+        "有人说：要是能换班，",
+        "我愿试一回早场。",
+        "另一个人只愿做后台。"
+      ],
+      "scene_id": "B",
+      "scene": "软木板钉住两道蓝色摘录带；上方日出符号和一张浅蓝空便签，下方幕帘符号。图用于区别两种意向，条件由正文给出。",
+      "reader_gain": "两个虚构回答的条件与意向不同，不能合成一句无条件承诺。",
+      "next_reason": "整理稿改掉了哪一层意思？",
+      "deletion_cost": "条件和异议没有可核对的原始内容。",
+      "protagonist_visible": false,
+      "props": [
+        "original"
+      ]
+    },
+    {
+      "page": 3,
+      "lines": [
+        "我删了换班这个条件，",
+        "还把试一回，",
+        "写成了以后都来。"
+      ],
+      "scene_id": "B",
+      "scene": "暖灰软木板斜看，上中两条各有湖蓝短签，底层是代表误写的长砖红签。顶部仍无建议；下一页重排三层来区分来源。",
+      "reader_gain": "三句点清删条件与改承诺期限两种变形。",
+      "next_reason": "怎样把原话、简述、安排建议分开？",
+      "deletion_cost": "会变成抽象的请尊重他人。",
+      "protagonist_visible": false,
+      "props": [
+        "original",
+        "summary"
+      ]
+    },
+    {
+      "page": 4,
+      "lines": [
+        "我把原话和摘要分开。",
+        "“可以先排一场”，",
+        "另写成我的建议。"
+      ],
+      "scene_id": "B",
+      "scene": "P3 同材同固定位置，三道横轨只承托顶两蓝、中一砖红、底一深青。补第三层且不再重复人物。",
+      "reader_gain": "保留来源层、摘要层和个人建议层，读者知道什么不是共识。",
+      "next_reason": "一句话已经足够确定意思吗？",
+      "deletion_cost": "缺少可执行的归类操作。",
+      "protagonist_visible": false,
+      "props": [
+        "original",
+        "summary",
+        "guess"
+      ]
+    },
+    {
+      "page": 5,
+      "lines": [
+        "我把相关两句给本人看。",
+        "对方确认只试一次，",
+        "这不是固定排班。"
+      ],
+      "scene_id": "C",
+      "scene": "两人分坐草编矮凳，青年朝向对侧短棕发伙伴，以左手示意蓝签、另一手落腿；伙伴双手安放，未接卡或签任何承诺。两方双脚着地。",
+      "reader_gain": "由本人自愿确认关键含义，不把作者猜测当同意。",
+      "next_reason": "另一种意向是不是也保留下来了？",
+      "deletion_cost": "未说明到底怎样核对不确定的归纳。",
+      "protagonist_visible": true,
+      "props": [
+        "note"
+      ]
+    },
+    {
+      "page": 6,
+      "lines": [
+        "新摘要里，早场仍待换班，",
+        "后台意向单记。",
+        "两种都没写成承诺。"
+      ],
+      "scene_id": "D",
+      "scene": "返回 P4 同三层、同银边托轨；仅中间砖红层从一张整签拆成两张分立短签。",
+      "reader_gain": "可用输出保留分歧和两条明确条件，提出试排但不替人排。",
+      "next_reason": "原著启发到调查及亲自记录，哪些是现代扩展？",
+      "deletion_cost": "没有可观察的修复结果。",
+      "protagonist_visible": false,
+      "props": [
+        "original",
+        "summary",
+        "guess"
+      ]
+    },
+    {
+      "page": 7,
+      "lines": [
+        "《农村调查》的序言，",
+        "谈到提问、记录和讨论。",
+        "排班，是今天的例子。"
+      ],
+      "scene_id": "F",
+      "scene": "薄开本置金属铰托板上，玫灰布面承物，无人。页上只卷边与浅边迹；不是原书书影。",
+      "reader_gain": "明确《农村调查》的序言讨论实情记录，不把现代三栏工具写成原话。",
+      "next_reason": "换一个邀约怎样检验承诺被保留？",
+      "deletion_cost": "缺出处与现代编辑方法的区分。",
+      "protagonist_visible": false,
+      "props": [
+        "original"
+      ]
+    },
+    {
+      "page": 8,
+      "lines": [
+        "换成陶社招人也一样：",
+        "愿意试做一次，",
+        "还不能写成会长期教。"
+      ],
+      "scene_id": "E",
+      "scene": "独立陶社木桌，一只未上釉短陶坯、一个浅绿水碗与灰白布各自落桌，窗光，空镜。",
+      "reader_gain": "不同语境迁移一次体验和承诺长期角色的区别。",
+      "next_reason": "下次汇总保留条件、标出建议，关键含义再核。",
+      "deletion_cost": "结尾只停在原故事，缺可用转移。",
+      "protagonist_visible": false,
+      "props": [
+        "clay"
+      ]
+    }
+  ],
+  "story_review": {
+    "status": "passed",
+    "manual_read": true,
+    "hook_candidates": [
+      {
+        "id": "A",
+        "lines": [
+          "原话只说愿意试一次。",
+          "我整理完，",
+          "怎么成了愿意长期值班？"
+        ],
+        "why": "一回与长期把承诺变形具体写出。"
+      },
+      {
+        "id": "B",
+        "lines": [
+          "我删了四个字。",
+          "别人就被我写进了",
+          "每周的值班表。"
+        ],
+        "why": "剪除条件的后果强，但删字数量容易成为人为噱头。"
+      },
+      {
+        "id": "C",
+        "lines": [
+          "你说的是愿意试，",
+          "还是愿意一直做？"
+        ],
+        "why": "可用检验问题，但缺主动认领范围与来源。"
+      }
+    ],
+    "selected_hook_id": "A",
+    "beats": [
+      {
+        "page": 1,
+        "reader_gain": "同一句话的承诺被升级成长期安排。",
+        "next_reason": "到底是哪几处条件被略去了？",
+        "deletion_cost": "开头不会显示编辑改变了事实。"
+      },
+      {
+        "page": 2,
+        "reader_gain": "两个虚构回答的条件与意向不同，不能合成一句无条件承诺。",
+        "next_reason": "整理稿改掉了哪一层意思？",
+        "deletion_cost": "条件和异议没有可核对的原始内容。"
+      },
+      {
+        "page": 3,
+        "reader_gain": "三句点清删条件与改承诺期限两种变形。",
+        "next_reason": "怎样把原话、简述、安排建议分开？",
+        "deletion_cost": "会变成抽象的请尊重他人。"
+      },
+      {
+        "page": 4,
+        "reader_gain": "保留来源层、摘要层和个人建议层，读者知道什么不是共识。",
+        "next_reason": "一句话已经足够确定意思吗？",
+        "deletion_cost": "缺少可执行的归类操作。"
+      },
+      {
+        "page": 5,
+        "reader_gain": "由本人自愿确认关键含义，不把作者猜测当同意。",
+        "next_reason": "另一种意向是不是也保留下来了？",
+        "deletion_cost": "未说明到底怎样核对不确定的归纳。"
+      },
+      {
+        "page": 6,
+        "reader_gain": "可用输出保留分歧和两条明确条件，提出试排但不替人排。",
+        "next_reason": "原著启发到调查及亲自记录，哪些是现代扩展？",
+        "deletion_cost": "没有可观察的修复结果。"
+      },
+      {
+        "page": 7,
+        "reader_gain": "明确《农村调查》的序言讨论实情记录，不把现代三栏工具写成原话。",
+        "next_reason": "换一个邀约怎样检验承诺被保留？",
+        "deletion_cost": "缺出处与现代编辑方法的区分。"
+      },
+      {
+        "page": 8,
+        "reader_gain": "不同语境迁移一次体验和承诺长期角色的区别。",
+        "next_reason": "下次汇总保留条件、标出建议，关键含义再核。",
+        "deletion_cost": "结尾只停在原故事，缺可用转移。"
+      }
+    ],
+    "depth_review": {
+      "default_belief": "把话整理得更肯定只是在省字，不影响实际选择。",
+      "mechanism": "删掉前提会把有条件邀约变成无条件同意，替换期限会把试一次变成长期承诺；把原述、摘要和编辑建议分开并核准关键差异，才能让后续排班读到真实边界。",
+      "evidence_chain": [
+        {
+          "pages": [
+            2,
+            3
+          ],
+          "observation": "原答含能换班、试一回；原另有后台意向。初稿写成以后都来。",
+          "inference": "删掉前提又拉长期限，将一次尝试改成重复义务。"
+        },
+        {
+          "pages": [
+            4,
+            5,
+            6
+          ],
+          "observation": "分三层、给本人核对后，摘要保留有条件的早场尝试及单独后台意愿，没擅自排人。",
+          "inference": "新摘要可以使用但不伪造一致同意；提出试排的建议属于编辑。"
+        }
+      ],
+      "transfer_test": {
+        "different_context": "陶社招新人试做或加入长期教学。",
+        "application": "陶社招募中，试做一次与担任固定教学岗位不是同一件事。整理小结时保留范围和次数，核后才列为两类意愿。"
+      },
+      "boundary": "核对相关内容须取得当事人配合；不要求公开私人原始访谈，也不自动替别人排班。通过整理材料提出暂行建议，不等于大家已承诺。"
+    },
+    "page_budget": {
+      "page_count": 8,
+      "why_this_length": "冲突、原答、误改、分层、核对、成果、原著范围和新情境是八个实际信息点。",
+      "merge_check": "两个真实不同的意见同页，不拆作两次简单转述；不把核对动作拆成等待和回复。",
+      "expansion_check": "读者已能执行，去掉重复总结结语和额外投票图。"
+    }
+  },
+  "published": false,
+  "visual_world": {
+    "world_key": "PETROL_SOUND_ROOM_CURVED_RAIL_THREE_LAYERS",
+    "event_key": "CONDITIONAL_TRIAL_NOT_RECURRING_CONSENT",
+    "primary_setting": "波蓝隔音板、草编矮座与银白椭圆试听台，另有暖灰软木墙三层显示。",
+    "core_props": [
+      "草编低凳",
+      "银白矮麦架",
+      "蓝/砖/煤青不同整理层",
+      "边缘一张确认短备忘",
+      "陶坯水盘"
+    ],
+    "composition_signatures": [
+      "取景室椭圆桌与矮凳",
+      "窄轨三层符号",
+      "互相对视的自愿复述",
+      "无人物保留两种意向",
+      "陶社水盘空镜"
+    ]
+  },
+  "series_id": "HXM-MAO-CARTOON-V1",
+  "character_id": "CHAR-XIAOHE-CARTOON-V1",
+  "narrative_mode": "multi_scene_explanatory_visual_metaphors",
+  "primary_source": {
+    "id": "S08",
+    "title": "《农村调查》的序言和跋",
+    "url": "https://www.marxists.org/chinese/maozedong/marxist.org-chinese-mao-194134.htm",
+    "volume": 3,
+    "date": "1941-03/04",
+    "locator": "调查中的讨论与亲自记录"
+  }
+}
