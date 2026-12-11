@@ -1,0 +1,27 @@
+{
+  "run_id": "R014",
+  "page": 7,
+  "tool": "built-in ImageGen",
+  "prompt": "One new unlettered 4:5 editorial colored-pencil comic cutaway, match the warm paper fine graphite of the three refs. Move the camera to LEFT SIDE of the same existing pair of charcoal chairs, in the aisle just left and abeam of the chairs. Draw a SIDE VIEW of BOTH chairs, one nearer then the other with natural overlap but offset enough to identify them. Crucial diagram in words: from this viewpoint SCREEN=right, BOTH BACKRESTS=left edges of their respective seats, BOTH SEAT PANS extend RIGHT from their own backs, BOTH people's direction of view if seated is RIGHT toward screen. Never draw the two chairs opposite-facing, never make the near chair face the camera, do not add a third. The young protagonist exactly ref 1 (24-year-old, stubbly-free clean profile with no stray marks, muted sage overshirt and indigo jeans) sits in the far center chair, facing screen to the right, feet on floor. Ref 3 staff in simple muted burgundy and black cropped hair stands behind AND beside the near chair, with both feet grounded, and bends to set one face-down ivory large-print sample page onto NEAR chair's flat cushioned seat, paper fully supported at contact. Do not merge his fingers with paper. View focuses on human action and chairs, the screen can be beyond the right border. If any is visible it cannot add to the original muted teal orange teal slide; same high window only if naturally visible is already covered by mist-blue roller. No text, borders or decoration.",
+  "references": [
+    "02_资产库/01_人物/CHAR-XIAOYAN-YOUNG-V2/reference.png",
+    "04_每日创作/2026-12-11/HXM-CLOUD-DOT-007/runs/R008/06.png",
+    "04_每日创作/2026-12-11/HXM-CLOUD-DOT-007/raw/02.png"
+  ],
+  "reference_sha256": {
+    "02_资产库/01_人物/CHAR-XIAOYAN-YOUNG-V2/reference.png": "1364375cdd9fc646b51b48e05d0726728d47313ea0c7afa97ffa01b7c8252931",
+    "04_每日创作/2026-12-11/HXM-CLOUD-DOT-007/runs/R008/06.png": "02a8c0a42992989fdf613a47e19bc89b6866fb00e94aeba271cd3ec363a2f013",
+    "04_每日创作/2026-12-11/HXM-CLOUD-DOT-007/raw/02.png": "cfbf1f5de92f12276da512d42041a542e3f61bbe8c0bc499719c4fc17b407d96"
+  },
+  "model": null,
+  "seed": null,
+  "task_id": null,
+  "selected": false,
+  "review": "两椅同面向、握纸合理；但以高窗为参照，贴窗的左椅和离窗较远的中位在该侧镜里出现无法同时成立的前后投影，保留但不选。返修用 P06 同机位复测。",
+  "tool_return": {
+    "filename": "exec-9cd799c4-ebb1-49d5-bb43-02b8d9a4cd04.png",
+    "image_mime": "image/png"
+  },
+  "sha256": "91ae56f52c9627597854e16765f30fd310d710083c21d17bcf74801e1aff1da9",
+  "time": "2026-12-11T02:04:47.419621+00:00"
+}

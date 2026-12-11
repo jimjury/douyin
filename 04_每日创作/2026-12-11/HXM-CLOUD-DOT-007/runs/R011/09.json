@@ -1,0 +1,27 @@
+{
+  "run_id": "R011",
+  "page": 9,
+  "tool": "built-in ImageGen",
+  "prompt": "Single vertical 4:5 unlettered Chinese colored-pencil editorial comic, warm-white paper and soft graphite crosshatch, exact matching reference style. No text, no marks on faces, hands and planar support believable. Character reference is identity and style only, never draw the sheet. EMPTY room, show no people at all. Revisit exact original modest pearl-grey rehearsal hall, slightly low rear viewpoint shifted toward center seat, same two matching original charcoal chairs still on their original single row, backs toward camera, solid floor. Across upper left original high narrow strip window is now covered inside original frame by mist-blue roller shade; regular ceiling lamps still on, no bright sun patch. Single fixed wide 16:9 screen in original position with exactly three equal size large soft circles left to right muted gray teal, orange, muted gray teal, left slightly more subdued. One ivory sheet rests flat on left chair seat only if visible from camera. Never put paper on chair back, floor or wall. No stage, no third chair, nothing decorative.",
+  "references": [
+    "02_资产库/01_人物/CHAR-XIAOYAN-YOUNG-V2/reference.png",
+    "04_每日创作/2026-12-11/HXM-CLOUD-DOT-007/refs/hall-master.png",
+    "04_每日创作/2026-12-11/HXM-CLOUD-DOT-007/raw/03.png"
+  ],
+  "reference_sha256": {
+    "02_资产库/01_人物/CHAR-XIAOYAN-YOUNG-V2/reference.png": "1364375cdd9fc646b51b48e05d0726728d47313ea0c7afa97ffa01b7c8252931",
+    "04_每日创作/2026-12-11/HXM-CLOUD-DOT-007/refs/hall-master.png": "3cd93e02eb20f135df1e31ef0f69d7a76d184c041e43518f91ea4ed9b21149a9",
+    "04_每日创作/2026-12-11/HXM-CLOUD-DOT-007/raw/03.png": "fb3e8c85735832434f06235457e3d31e40c0d61120e2e5b5dfe225efe50cbb28"
+  },
+  "model": null,
+  "seed": null,
+  "task_id": null,
+  "selected": false,
+  "review": "失选：两椅坐面朝向读者，使两把椅子反向；终页三圆也比 P06 明显放大。改为从 P06 原图仅移除人物。",
+  "tool_return": {
+    "filename": "exec-d9f1c8a7-4cf3-44b9-9bb1-119c2ef834dd.png",
+    "image_mime": "image/png"
+  },
+  "sha256": "f868615d92e38acfec1107a11231b930338f0adf4b20d69e60da809570c6186c",
+  "time": "2026-12-11T02:02:37.120908+00:00"
+}

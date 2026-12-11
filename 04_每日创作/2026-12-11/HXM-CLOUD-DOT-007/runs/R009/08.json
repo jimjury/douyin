@@ -1,0 +1,23 @@
+{
+  "run_id": "R009",
+  "page": 8,
+  "tool": "built-in ImageGen",
+  "prompt": "One single unlettered vertical 4:5 Chinese editorial comic plate, full bleed indoor illustration matching the references: warm-white paper, fine graphite and colored-pencil crosshatch, subdued colors. Authentic perspective and physical contact. No text, characters of writing, subtitles, frame, labels, arrows, graphics outside the screen, or watermark. Character sheet is identity only, do not reproduce sheet; exactly the same handsome 24-year-old Chinese man, tousled dark hair, clean unmarked eye skin, open sage rolled-sleeve shirt, cream tee, dark indigo jeans, white sneakers with small ochre heels. Completely different small home recording practice room, warm pale ochre sound-damping wall squares and a plain half-open ordinary window in background, not the rehearsal hall. An over-the-shoulder three-quarter side view of the young man leaning slightly but standing stable with one palm relaxed against the rim of a solid low honey-colored table, listening thoughtfully to a SINGLE charcoal phone that lies face-up and fully supported on the table. Other hand relaxed at his side; no fingers cover speaker, no hand presses screen. On phone only a simple faint playback wave with no writing. A plain glass of water rests undisturbed on the separate deep sill. Warm late afternoon. Not a collage, no projector, chairs or visible sound effect graphics.",
+  "references": [
+    "02_资产库/01_人物/CHAR-XIAOYAN-YOUNG-V2/reference.png"
+  ],
+  "reference_sha256": {
+    "02_资产库/01_人物/CHAR-XIAOYAN-YOUNG-V2/reference.png": "1364375cdd9fc646b51b48e05d0726728d47313ea0c7afa97ffa01b7c8252931"
+  },
+  "model": null,
+  "seed": null,
+  "task_id": null,
+  "selected": true,
+  "review": "录音迁移场景。双足着实，左手掌稳定落桌、未碰正面朝上的单部手机，窗台杯与桌相互独立，眼下未见瑕疵。",
+  "tool_return": {
+    "filename": "exec-7c045e7d-a29f-442c-8a85-054c3e2d9a32.png",
+    "image_mime": "image/png"
+  },
+  "sha256": "5d2fa315ef92c7131df4d0eeec3bd3cbe3cfcf8211726f96e253a1f57f0c5c37",
+  "time": "2026-12-11T02:01:50.683337+00:00"
+}
