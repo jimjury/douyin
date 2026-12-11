@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-11",
+  "checks": {
+    "growth_cards": 50,
+    "mao_cards": 50,
+    "ledger_topics": 200,
+    "unique_topic_ids": 200,
+    "unique_topic_titles": 200,
+    "new_drafts": 100,
+    "old_topics_unchanged": true,
+    "old_works_unchanged": true,
+    "source_ids_known": true,
+    "all_openings_three": true,
+    "all_fields_nonempty": true,
+    "no_prohibited_ledger_clauses": true
+  },
+  "limits": [
+    "结构核验不证明语义全新、画面无错或传播效果；本次是策划级新增，实际作品待生成审阅。",
+    "未运行生图、未发布抖音，未改旧作品状态。"
+  ],
+  "new_id_ranges": [
+    "DOT-051..100",
+    "MAO-DOT-051..100"
+  ]
+}
