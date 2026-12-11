@@ -1,46 +1,155 @@
 {
-  "status": "pending",
-  "actual_images_viewed": false,
-  "plan_sha256": null,
-  "pages": [],
-  "transitions": [],
+  "status": "passed",
+  "actual_images_viewed": true,
+  "plan_sha256": "66f412c298196666bc26a8aab8444716a25cb2ab83de07066f58897bdd34edae",
+  "manifest_sha256": "35002a1c3fdfbd037a10019cad28d92d958cbb1bbaa9528a6d94e38b146ad1b7",
+  "pages": [
+    {
+      "page": 1,
+      "sha256": "62b6a2ed888e0d206168cd03894dea2f9e7e053dc2fed5f6a38cc9c2ca51e453",
+      "observation": "两个都开口朝上，拿着停手，本页没有把新人画成没看纸。",
+      "physical_evidence": "青年青衫手及暖棕新人的对侧手扶纸；紫左黄右，各一槽从顶向下，双片纸底落于胡桃木长台。"
+    },
+    {
+      "page": 2,
+      "sha256": "2093b49825505a67b12430e0f3e72ddc32119f382c8ac737e6236dc226524fc9",
+      "observation": "问题在两个真实开口都朝上，而不是把做慢猜成不认真。",
+      "physical_evidence": "近看两道窄口都通各自上边、深约半片，无手指遮槽，正对台端横撑。"
+    },
+    {
+      "page": 3,
+      "sha256": "e47b53a2cf2a8836859797d33bcb7a49293b72477a130fad01796d565e107393",
+      "observation": "用新人方向的近视角看紫纸交接，旁白讲刚才被自己省掉的半圈。",
+      "physical_evidence": "画面只三只手：暖棕一只扶紫左边，青衫一只接紫右上，另青衫一只稳黄；当下双上口未变。"
+    },
+    {
+      "page": 4,
+      "sha256": "6d19c0bb85e1678211f15fdb8327ff910d7c781b5bfa36026bf7a13fb6d0948a",
+      "observation": "只转紫片，图上用槽口对比清楚什么变了、什么没变。",
+      "physical_evidence": "紫片上缘平整，下口上伸半片；黄片上口、平底。两手从同一青衫身体伸出，只支撑空白外缘。"
+    },
+    {
+      "page": 5,
+      "sha256": "5cb24ae918dc0cb869fdb2e5680762b3d23cab550a3234ef1bec94cd2b398988",
+      "observation": "进一步给出对口的依据，而不是泛说把两片纸押成十字。",
+      "physical_evidence": "斜视仍是两纸：紫槽向下由新人托，黄槽向上落在台面并由青袖扶；纸面方向互相垂直，中央仍有空气。"
+    },
+    {
+      "page": 6,
+      "sha256": "71b4fb80a9d57f1cdd624b8a2a3a518b9df2b4f1440f0657db1836a2ef799ceb",
+      "observation": "让暖棕新人在插前自己说出为什么要改变紫片，不替他回答。",
+      "physical_evidence": "单个瞬间；暖棕袖手持紫外缘、青衣袖手稳黄外缘，开口相向，未混成一个平面或压在手指上。"
+    },
+    {
+      "page": 7,
+      "sha256": "b7ead4038bbb261e784bcf7117987b12b4a0d6c0105a75d211c6351fd6d4c986",
+      "observation": "新人拿开双手，看到一次实际对插的结果。",
+      "physical_evidence": "交点处两色整片保持正交；上缘齐、两底边在同一木台面，有接触阴影，双手张开在外侧。"
+    },
+    {
+      "page": 8,
+      "sha256": "4b84cc074ba92b0a97746fa56ee4b58aa1f0b9d4491ed7d8ebb3c04df5501858",
+      "observation": "换到家里：找挂外套时容易略过的内领布环，补中间观察。",
+      "physical_evidence": "钝圆木钩一个、棕红外套一件，浅灰绳环只缝在领内中央，双手从领口两侧托住重量，尚未扣钩。"
+    },
+    {
+      "page": 9,
+      "sha256": "9e4a9b87961d05eef96fdfdcb7293ef64fb6aca0b542ec6fd623cf10373c768c",
+      "observation": "在空示范台留住可核的完成状态，说明讲过与接上不是一件事。",
+      "physical_evidence": "同窗光、胡桃木窄长台、双灰绿 A 支件着地；两片纸原色和同一个交点，独立靠底边站住。"
+    }
+  ],
+  "transitions": [
+    {
+      "from": 1,
+      "to": 2,
+      "observation": "从两人停手转正面近看，两张纸仍未接且开口均在顶部。"
+    },
+    {
+      "from": 2,
+      "to": 3,
+      "observation": "近看之后接过紫片，黄片保持不转；回想由文案表达，而不是把纸叠出残影。"
+    },
+    {
+      "from": 3,
+      "to": 4,
+      "observation": "紫片转半圈，下开槽；同一黄色板在右，开口朝上的状态未改。"
+    },
+    {
+      "from": 4,
+      "to": 5,
+      "observation": "从把两方向给人看，进到纸面正交、槽口相对但还未插的动作现场。"
+    },
+    {
+      "from": 5,
+      "to": 6,
+      "observation": "新人夹紫边并复述同一方向线索，黄片仍由青袖控制，纸间还留间隔。"
+    },
+    {
+      "from": 6,
+      "to": 7,
+      "observation": "从两纸受手控制到纸交叉直立且手分开，看见底边同高的效果。"
+    },
+    {
+      "from": 7,
+      "to": 8,
+      "observation": "离开纸工台转到单钩外套领，提取的是寻找中间接触线索，而不是复刻装配件。"
+    },
+    {
+      "from": 8,
+      "to": 9,
+      "observation": "脱离挂衣独立场景后回到 P07 完成的原纸十字，未加任何支架或纸。"
+    }
+  ],
   "criteria": {
     "depth": {
-      "status": "pending",
-      "evidence": ""
+      "status": "passed",
+      "evidence": "开场目标已经明确是十字；卡住的是熟手省略的方向判断，新人对两个上口的描述暴露那一拍，非上一期同类概念归类。"
     },
     "hook": {
-      "status": "pending",
-      "evidence": ""
+      "status": "passed",
+      "evidence": "开场停下后印证读者看到的确是两个同向槽，第二屏有实图证据，不靠外围解释说他卡住。"
     },
     "payoff": {
-      "status": "pending",
-      "evidence": ""
+      "status": "passed",
+      "evidence": "由新人看方向、复述、自己插并放手的可见结果，回到同一空台；不声称每个人都会或用时下降。"
     },
     "anatomy": {
-      "status": "pending",
-      "evidence": ""
+      "status": "passed",
+      "evidence": "青衣首脸与原稿双眼下核对；P03 三只手分角色；P04 两腕连同一躯干，P05–P07 交接后分离；挂衣局部手臂连续。"
     },
     "physical": {
-      "status": "pending",
-      "evidence": ""
+      "status": "passed",
+      "evidence": "教具只有两纸，各一单槽到半高，先相反再垂直交插，完成两底边有台面支撑。衣环未到钩时有双手承托。"
     },
     "continuity": {
-      "status": "pending",
-      "evidence": ""
+      "status": "passed",
+      "evidence": "统一蜜黄、淡紫、胡桃木和双灰绿 A 架；P01–P03 同向，P04 只转紫，P05–P06 开口相对，P07/P09 交插为同一原件。"
     },
     "typography": {
-      "status": "pending",
-      "evidence": ""
+      "status": "passed",
+      "evidence": "九张定版的主文案三行均以原字号排，无遮图或压框，蓝绿色强调行、细框及底部署名完整。"
     },
     "novelty": {
-      "status": "pending",
-      "evidence": ""
+      "status": "passed",
+      "evidence": "对照近五期代表图。站立示范长木台、两片真槽正交、按方向交接，均不同于三栏挂板、平稿圆桌、访谈弧翼、体验墩、地毡八卡。"
     }
   },
-  "defects": [],
-  "platform_preview": "pending",
-  "music_audition": "pending",
-  "published": false,
-  "manifest_sha256": null
+  "defects": [
+    {
+      "page": 3,
+      "status": "closed",
+      "resolution": "R004 面颊一处孤点，R005 仍有残点不采用。R012 以独立的新人手部第一视角重新表现交接，三只手和两直立卡互相分开。"
+    },
+    {
+      "page": 4,
+      "status": "closed",
+      "resolution": "R006 双青袖从两侧入画，看不出共同身体；R014 重构肩胸和两臂后，两个纸口仍正确上下相对。"
+    },
+    {
+      "page": 6,
+      "status": "closed",
+      "resolution": "R008 误生双格、纸面平行；R013 重生为一个瞬间，正交的紫下槽与黄上槽实见。"
+    }
+  ]
 }
