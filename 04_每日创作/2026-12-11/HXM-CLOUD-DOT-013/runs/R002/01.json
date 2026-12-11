@@ -1,0 +1,26 @@
+{
+  "run_id": "R002",
+  "page": 1,
+  "tool": "built-in ImageGen",
+  "prompt": "One full-bleed portrait 4:5 editorial comic in finely hatched colored pencil and graphite against warm ivory paper, no legible type, numbers, watermark, frame, or margins. Exact original clearly 24-year-old Chinese young man in image 1, dark tousled short hair, smooth youthful peach face without isolated dots under eyes, rolled open muted sage overshirt over cream tee, dark indigo jeans, white sneakers ochre heel. Image 2 exact physical room reference wherever set in club: dusty clay wall, narrow charcoal strip, pale grid terrazzo, actual freestanding jade enamel three-column panel with TWO fine copper separators, THREE fixed equal rounded memo cards slate left, pale ochre middle, terracotta right, single matching disk fastener each, its two wooden legs into one low shared terrazzo ground plinth. Do not add columns, cards, boards, chairs, or people unless specified. Medium close three-quarter beginner face occupies left foreground, looking down at a single ordinary pale-gray pocket notebook that he holds OPEN towards HIMSELF, not camera, with left hand as right hand writes one short single gray pencil on the supported page. Both cheeks are smooth and clean with no isolated spots. Natural wrist and arms. On right rear, see same slate/ochre/terracotta three cards all present and intact in exact order, partly small. Single standing reader at corner, not sat at a desk.",
+  "references": [
+    "02_资产库/01_人物/CHAR-XIAOYAN-YOUNG-V2/reference.png",
+    "04_每日创作/2026-12-11/HXM-CLOUD-DOT-013/refs/three-column-master.png"
+  ],
+  "reference_sha256": {
+    "02_资产库/01_人物/CHAR-XIAOYAN-YOUNG-V2/reference.png": "1364375cdd9fc646b51b48e05d0726728d47313ea0c7afa97ffa01b7c8252931",
+    "04_每日创作/2026-12-11/HXM-CLOUD-DOT-013/refs/three-column-master.png": "1ec88b4a8f6bf71c31852e05d642030a1c97297b91d4fb03628cd981755719fa"
+  },
+  "model": null,
+  "seed": null,
+  "task_id": null,
+  "time": "2026-12-11T03:58:59.377Z",
+  "request_started": "2026-12-11T03:58:24.716Z",
+  "tool_return": {
+    "filename": "exec-0498b4d8-b8cd-4d35-9ab4-2429aa2ed4c3.png",
+    "image_mime": "image/png"
+  },
+  "sha256": "feeb0cc836db7015fec80ad597e7214a2959d35212ebd2acdfe8a2800558fc06",
+  "selected": true,
+  "review": "青年将发言写进灰本，右后三栏板三色各一，首脸比原青年，未见眼下杂点。 本朝本人，左手托书脊、右手单笔，板两脚有磨石公底。"
+}

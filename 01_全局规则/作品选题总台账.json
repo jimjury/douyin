@@ -170,7 +170,7 @@
       "mechanism": "事实查证、价值取舍和方法试用需要不同判断标准",
       "boundary": "同一句可含多种成分，不能靠贴标签结束讨论",
       "difference": "与追问权威不同，先区分发言中事实、评价和建议的性质。",
-      "status": "in_production",
+      "status": "candidate_unpublished",
       "claimed_by": "cloud-dot",
       "source": "04_主题稿/新批50篇主题策划稿.md",
       "work_id": "HXM-CLOUD-DOT-013"
@@ -1862,9 +1862,31 @@
       "topic_id": "DOT-013",
       "title": "他是在告诉我事实，还是在表达一种看法",
       "path": "04_每日创作/2026-12-11/HXM-CLOUD-DOT-013",
-      "status": "draft",
+      "status": "candidate_unpublished",
       "published": false,
-      "visual_world": {}
+      "visual_world": {
+        "world_key": "JADE-ENAMEL-COPPER-TRIPTYCH",
+        "event_key": "CLAIM_VALUE_AND_SUGGESTION_SPLIT",
+        "primary_setting": "暖土墙、落地灰翡搪瓷三栏板、两根铜色细竖分隔。",
+        "scene_families": [
+          "读书会收场三栏板",
+          "匿名计数单",
+          "家中两页题例迁移"
+        ],
+        "core_props": [
+          "三栏落地板",
+          "蓝灰/赭/砖红三卡",
+          "浅灰笔记本",
+          "匿名计数单"
+        ],
+        "composition_signatures": [
+          "笔记本前景与三栏远景",
+          "按一栏一卡逐分用途",
+          "手核签到而非公开签名",
+          "由多数人画外切小试约束",
+          "无人三栏按色返场"
+        ]
+      }
     }
   ],
   "series": {

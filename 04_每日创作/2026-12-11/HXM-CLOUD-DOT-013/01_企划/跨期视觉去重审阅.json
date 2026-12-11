@@ -1,6 +1,6 @@
 {
-  "status": "planned",
-  "plan_sha256": "167879428a3fc004b7402155519f6fc697de52c5c4eea5540ae5a7a123ccd538",
+  "status": "passed",
+  "plan_sha256": "56e44f1d97526e78920460ae83a790d66f2b44cb4c72a677183b08aa65fc25f6",
   "cloud_compared_ids": [
     "HXM-CLOUD-DOT-008",
     "HXM-CLOUD-DOT-009",
@@ -13,5 +13,6 @@
     "不按蓝斜台读原段，不借透明兜贴源译；三栏板为落地横展，暖土墙与深烟边。",
     "不复用植物架、上下楼、数字量尺；匿名签到只为可核既有数量，建议另查时间。",
     "按实际接触环境切镜不把每页拍成板前摆拍，包括低角物证与独立家中迁移。"
-  ]
+  ],
+  "final_manifest_sha256": "038e4992d2da6b7c7210c3fe63bcf5acaf7780c38a1068c16d5116072fd2e505"
 }
