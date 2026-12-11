@@ -1,46 +1,150 @@
 {
-  "status": "pending",
-  "actual_images_viewed": false,
-  "plan_sha256": null,
-  "pages": [],
-  "transitions": [],
+  "status": "passed",
+  "actual_images_viewed": true,
+  "plan_sha256": "0933462d89ae8cf290af2bba245a6fa5d73794cb649f8635977f390d9356d038",
+  "manifest_sha256": "1780dd6f122fcdc19ec3d30307c5d71f1bbab4a9f95f82facb241dae54fe44a9",
+  "pages": [
+    {
+      "page": 1,
+      "sha256": "a9c4c9462fcef6c758fa70c4af5d6d80adc88c9ab2c031c84d17f156b367c910",
+      "observation": "青年尚未开口，和同伴保持距离；与原人物参考比较两眼下方、发型及完整衣鞋，没有多余痕迹。",
+      "physical_evidence": "两双鞋着磨石地；托架两只托臂、单页与左灰石，弧底压实在地面。"
+    },
+    {
+      "page": 2,
+      "sha256": "d6586815b53bcb197ae79f09003f2d4b24145a527958dc1a575a3deb2111d594",
+      "observation": "从桌边压低机位，看到尚未记答话的单页，没有凭纸面声称原因已知。",
+      "physical_evidence": "左灰石在裸木面，纸平展；支架和螺钉可见。原悬手返修已保留。"
+    },
+    {
+      "page": 3,
+      "sha256": "9f94d043ebe61627ee81cc8b8cd3cac4220c213767e5e767ebbd44dc87331100",
+      "observation": "回想纸编课堂，莓色衣和肩长发与右侧女性一致；半编的纸带仍在软木垫上。",
+      "physical_evidence": "两手靠垫两侧没有抓纸，身后椅背提供坐姿线索，不出现访谈托架。"
+    },
+    {
+      "page": 4,
+      "sha256": "e09e4d4020bd940b78dc32774b8dfd9e4ea83c3ddcb573bd7b2983a659b41bbe",
+      "observation": "回访谈，两人目光相接，青年嘴微张、左掌舒展。问句不再包含嫌难的前提。",
+      "physical_evidence": "两人鞋不踩弧底，另一手入裤袋；同一单页与左侧灰石没有挪动。"
+    },
+    {
+      "page": 5,
+      "sha256": "43e694ac49be4f3e92d99eff64967b928a7d4029d11bafef8c562dbf688e1654",
+      "observation": "女性近景答话，双手上下错开解释穿纸带位置，青年从左侧倾听。",
+      "physical_evidence": "两腕各连一手，手中没有课程物件；蓝毡右弧缘保留。"
+    },
+    {
+      "page": 6,
+      "sha256": "1428111416d20b77051837de4c673854f33d89b696c736009ab5ef1eb21b7995",
+      "observation": "青年独自在原处用一支红棕铅笔写下答语，另一手留住白纸边；未宣布课已调整。",
+      "physical_evidence": "笔尖入纸接触可信，左手压住纸，灰石仍在木面；两只支架和弧底都在。"
+    },
+    {
+      "page": 7,
+      "sha256": "e60464917a0436410b172b19ba1ee288661887c01703f0de9dbc56fabce1362d",
+      "observation": "越肩看仍是一张有浅灰笔痕的纸，事实与猜测的边界靠文案交代。",
+      "physical_evidence": "纸与石各自着台，两个托臂固定，没有刮掉哪条线，也没有添新纸。"
+    },
+    {
+      "page": 8,
+      "sha256": "72fda8f70dedb4b392a1f99c14760fd2ea227a343ef91b0f83bac022bd02e1cc",
+      "observation": "回家看到暖灯亮起，没有画出第三人或推断忘关；青衫人物眼下与原图一致。",
+      "physical_evidence": "壁灯底盘靠墙，光投到墙面与地面，手臂下垂，双鞋接地。"
+    },
+    {
+      "page": 9,
+      "sha256": "8497e0aafd4969ed05ebc2dfcfab066c9e3a911d0567baaf53ec86b607cfded6",
+      "observation": "返回相同的空访谈角，纸有少量记号，保持有回答不代表普遍测过。",
+      "physical_evidence": "厚毡翼、落地弧底、两只托臂和单稿及左灰石均和首景一致。"
+    }
+  ],
+  "transitions": [
+    {
+      "from": 1,
+      "to": 2,
+      "observation": "从两人将要交谈切到单稿石与双托臂，只有观察没有答案，不加手形错误。"
+    },
+    {
+      "from": 2,
+      "to": 3,
+      "observation": "从没有答语的纸转到回想课上确证停手，莓衣与发型连接场景，纸石不跨场。"
+    },
+    {
+      "from": 3,
+      "to": 4,
+      "observation": "从课上停手切回实际问答，吸音翼与单稿回原处，纸带留在课堂。"
+    },
+    {
+      "from": 4,
+      "to": 5,
+      "observation": "青年开掌提出开放问，女方手势自主说明上下穿法，切近不添加纸片。"
+    },
+    {
+      "from": 5,
+      "to": 6,
+      "observation": "口头意外回答回落到单张记录；第一次出现红棕笔，课上纸带不进访谈。"
+    },
+    {
+      "from": 6,
+      "to": 7,
+      "observation": "记下后切过肩看同页的浅笔痕，笔退出画面，纸石和两托臂留置。"
+    },
+    {
+      "from": 7,
+      "to": 8,
+      "observation": "从原记录调到家庭观察，灯亮是事实，为什么以及谁不确定；旧道具不带。"
+    },
+    {
+      "from": 8,
+      "to": 9,
+      "observation": "从壁灯的替代问法回空访谈角，右纸左石和弧底返场，无对外发布或成功效果。"
+    }
+  ],
   "criteria": {
     "depth": {
-      "status": "pending",
-      "evidence": ""
+      "status": "passed",
+      "evidence": "P02–04 拆出停手为事实、嫌难为猜测；允许当事者在 P05 给出选项之外的等待示范解释。"
     },
     "hook": {
-      "status": "pending",
-      "evidence": ""
+      "status": "passed",
+      "evidence": "P01 实写一个带偏的问题，从未说的话切入，前三页说明猜测和原始观察不同。"
     },
     "payoff": {
-      "status": "pending",
-      "evidence": ""
+      "status": "passed",
+      "evidence": "P04 有可直接说的问句，P05 得到一例不同答案，P08 家中迁移、P09 明留不知道也可。"
     },
     "anatomy": {
-      "status": "pending",
-      "evidence": ""
+      "status": "passed",
+      "evidence": "面部实比原始青年参考；各页检查开掌、托纸和笔尖接触，P02 悬手问题以重新生图解决。"
     },
     "physical": {
-      "status": "pending",
-      "evidence": ""
+      "status": "passed",
+      "evidence": "两只托臂固定窄架、弧底落磨石，纸平、左石支撑；课堂软木垫托纸，家中壁灯实靠墙。"
     },
     "continuity": {
-      "status": "pending",
-      "evidence": ""
+      "status": "passed",
+      "evidence": "P01、02、04、06、07、09 横查同一弧翼、双托臂与单稿左石。仅 P06 首次用笔、后有记录；P03、08 独立。"
     },
     "typography": {
-      "status": "pending",
-      "evidence": ""
+      "status": "passed",
+      "evidence": "实开全九张 1086×1448 成图，字体 72、最长约 792 像素，三行无压图，细框和落款一致。"
     },
     "novelty": {
-      "status": "pending",
-      "evidence": ""
+      "status": "passed",
+      "evidence": "实比 DOT-010 到 014 的 P01/P05。弧翼不作信息载体，访谈用站立虚空及单窄托架，避开斜台、双兜、三栏板、植物架及双纸圆台。"
     }
   },
-  "defects": [],
-  "platform_preview": "pending",
-  "music_audition": "pending",
-  "published": false,
-  "manifest_sha256": null
+  "defects": [
+    {
+      "page": 2,
+      "status": "closed",
+      "resolution": "R004 悬手疑似重复指尖，R012 重新生图为低机位静物；两托臂清楚且近似尺度与 P01/P04/P07 复核。"
+    },
+    {
+      "page": 9,
+      "status": "closed",
+      "resolution": "环境 R002 左侧出现叠纸观感，未采用；R001 作为单纸与旁石母版，P09 实看只一纸、两支架及灰石分开。"
+    }
+  ]
 }

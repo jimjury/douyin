@@ -1,0 +1,19 @@
+{
+  "status": "passed",
+  "actual_images_viewed": true,
+  "plan_sha256": "0933462d89ae8cf290af2bba245a6fa5d73794cb649f8635977f390d9356d038",
+  "manifest_sha256": "1780dd6f122fcdc19ec3d30307c5d71f1bbab4a9f95f82facb241dae54fe44a9",
+  "cloud_compared_ids": [
+    "HXM-CLOUD-DOT-010",
+    "HXM-CLOUD-DOT-011",
+    "HXM-CLOUD-DOT-012",
+    "HXM-CLOUD-DOT-013",
+    "HXM-CLOUD-DOT-014"
+  ],
+  "archive_scope": "近五期各 P01/P05 作实际视觉参考；本期九张逐页打开。",
+  "observations": [
+    "实比 DOT-010 到 014 的 P01/P05。弧翼不作信息载体，访谈用站立虚空及单窄托架，避开斜台、双兜、三栏板、植物架及双纸圆台。",
+    "P01、02、04、06、07、09 横查同一弧翼、双托臂与单稿左石。仅 P06 首次用笔、后有记录；P03、08 独立。",
+    "纸编半片和入户壁灯分别只在 P03/P08，不带过访谈空间。"
+  ]
+}
