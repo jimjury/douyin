@@ -668,9 +668,9 @@
       "primary_source_id": "S01",
       "source_locator": "调查的目的与事前纲目",
       "source": "09_系列/毛选解读_卡通青年/04_主题稿/50篇毛选主题策划稿.md",
-      "status": "claimed",
+      "status": "candidate_unpublished",
       "claimed_by": "dot-mao",
-      "work_id": null,
+      "work_id": "HXM-CLOUD-MAO-DOT-001",
       "difference": "按本篇锁定的具体关系与全部既有稿实际对照，不能仅加毛选标签重复原问题和结论；来源/意译/应用分别记录。"
     },
     {
@@ -1856,6 +1856,35 @@
           "无人两兜最终状态"
         ]
       }
+    },
+    {
+      "id": "HXM-CLOUD-MAO-DOT-001",
+      "topic_id": "MAO-DOT-001",
+      "title": "材料收了三大摞，为什么还是答不出原来的问题",
+      "path": "04_每日创作/2026-12-11/HXM-CLOUD-MAO-DOT-001",
+      "status": "candidate_unpublished",
+      "published": false,
+      "visual_world": {
+        "world_key": "ceramic_registration_study_coral_pegboard",
+        "event_key": "evidence_coverage_not_volume",
+        "primary_setting": "春季社区陶艺登记研究角；珊瑚孔板后墙、梅紫窄边、浅桦木四脚桌、麦色连续干地；同色纸摞原位，一次仅一主角。",
+        "core_props": [
+          "珊瑚海报摞",
+          "灰蓝提交记录摞",
+          "燕麦到场簿摞",
+          "仅一个烟蓝试填屏"
+        ],
+        "composition_signatures": [
+          "身左桌右全景三摞",
+          "三色俯视各说明一件事",
+          "灰垫上确认空格",
+          "从操作者肩后试填",
+          "杏色原著边界阅读",
+          "返场三纸一空位"
+        ]
+      },
+      "series_id": "HXM-MAO-CARTOON-V1",
+      "character_id": "CHAR-XIAOHE-CARTOON-V1"
     }
   ],
   "series": {

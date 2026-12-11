@@ -1,0 +1,29 @@
+{
+  "page": 8,
+  "attempt": "R013",
+  "tool": "image_gen.imagegen",
+  "prompt": "Make a corrected new editorial illustration using image 1 for exact character appearance and image 2 for the established apricot reading nook, clothing, chair, table and general pose. IMPORTANT actual visual defect in image 2 is that the book opens toward the camera, not toward the reader who is at frame left. Draw a new flattering mild OVER-THE-SHOULDER view from slightly behind the character's left and at a slightly raised angle, so head is in right-facing downward three-quarter (some cheek rather than front face), natural lean, and his line of sight clearly meets the sheet. The reader remains left of the low apricot tabletop, seated, both feet flat fully visible, back and pelvis supported by the actual chair. The open notebook lies fully on the tabletop with THE BOTTOM EDGE of its two reading pages facing the seated protagonist at left, and top edge AWAY from him toward the viewer-right/back; rotate it on the actual tabletop approximately a quarter-turn from image 2. Visually the spine should run more left-to-right, left end toward the reader and right end away from him, NOT toward the camera. Book shows only EMPTY creamy paper so no false text, leave clear 2 cm gap between reader's left palm resting on tabletop and the book. His right hand naturally rests on right thigh. One character, one book, one chair, one table. Whole body, two supported feet, paper pencil style and margins like image 2. No clipping, logo, typography or new prop. This is a genuine fixed perspective drawing, not rotate the whole image. Prioritize book orientation and grasp-free posture.",
+  "input_refs": [
+    {
+      "path": "09_系列/毛选解读_卡通青年/02_资产/人物/CHAR-XIAOHE-CARTOON-V1/reference.png",
+      "sha256": "ef04419f6c26081269bc72eb954b0fd40f24e4783cbc42e46c7b3e7d9794381f"
+    },
+    {
+      "path": "04_每日创作/2026-12-11/HXM-CLOUD-MAO-DOT-001/runs/R012/08-output.png",
+      "sha256": "3a6aa7b1b82d8ae55173ca2a35d3eaf95194ccc49ab39eab495e1f8ba6d094b3"
+    }
+  ],
+  "model": null,
+  "seed": null,
+  "task_id": null,
+  "called_at_utc": "2026-12-11T06:33:03.031Z",
+  "result": "output_received",
+  "output_path": "runs/R013/08-output.png",
+  "output_sha256": "cbbc82c1486392fe25368ba8fc851e0b63eb5895824523dd7012e9e46ad56dd6",
+  "output_pixel_size": [
+    1254,
+    1254
+  ],
+  "adopted": true,
+  "first_preview_observation": "真正左后上方机位，书脊的近端朝左侧阅读者，眼睛沿低右方到摊开的空白页，双手分别落桌侧和腿上；椅面受重、两足落地且不遮没。"
+}

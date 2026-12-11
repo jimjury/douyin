@@ -1,0 +1,30 @@
+{
+  "page": 8,
+  "attempt": "R012",
+  "tool": "image_gen.imagegen",
+  "prompt": "Create ONE finished, nearly square, wordless editorial cartoon illustration for the specified page, not a collage, UI screenshot, title card, frame, or sequence. Warm white paper (#faf9f3), softly visible colored pencil and dark ink outlines, warm restrained mineral colors; avoid 3-D sheen, stickers, anime, or flat app icons. Keep caption space outside the illustration: no letters, words, digits, captions, page number, or enclosing frame anywhere within the art. Distinct readable silhouettes, comfortable edge margins, softly lit dry surfaces, accurate contact shadows. Scene props have a reason; no incidental duplicates. Treat the supplied files only as references, not content to reproduce.\n\nFor the visible principal young adult, use the attached original character reference for identical compact 3–3.5-head build, C-shaped black forelock, oval black eyes with pin highlight, round nose and peach cheeks; ochre ribbed round-neck sweatshirt with narrow cream inner collar only, no hood, pocket or logo; same deep-teal cuffed straight trousers and ivory low laced canvas shoes with deep teal toe caps. Do not include this character or any human at all if this page is explicitly object-only.\n\nThe principal young adult reads an open plain cream booklet at a small apricot-toned reading table in a separate quiet reading nook. Natural seated near-side three-quarter shoulder view with table at frame right; full body fits including both shoes flat on dry floor, cloth over both knees, weight borne by actual seen chair seat; torso, head and eyes align toward the book. Left palm flat on table lightly next to, not atop, the book; right forearm on thigh, its hand separated and visible. The book is open toward him, spine rests on the table, plain pages visible from behind the shoulder; no false printing, title, quotes, author portrait or historical costumes. Frame this as present-day independent reading, never a historical scene. Calm absorbed expression.\n\nImage 1 is the exact approved youth reference. This quiet study nook is new: slightly apricot flat wall and small simple wood table. Keep distinct from P1 ceramics pegboard and P5 screen desk. Use side three-quarter rather than crop. One full seated body with physically visible contact and plausible orientation of the open booklet to the reader. Book pages genuinely blank, table not floating. Remove any extra plant or decoration. No titles, handwriting or clock numbers.",
+  "input_refs": [
+    {
+      "path": "09_系列/毛选解读_卡通青年/02_资产/人物/CHAR-XIAOHE-CARTOON-V1/reference.png",
+      "sha256": "ef04419f6c26081269bc72eb954b0fd40f24e4783cbc42e46c7b3e7d9794381f"
+    }
+  ],
+  "model": null,
+  "seed": null,
+  "task_id": null,
+  "called_at_utc": null,
+  "called_in_batch_with": [
+    "R009",
+    "R010",
+    "R011"
+  ],
+  "result": "output_received",
+  "output_path": "runs/R012/08-output.png",
+  "output_sha256": "3a6aa7b1b82d8ae55173ca2a35d3eaf95194ccc49ab39eab495e1f8ba6d094b3",
+  "output_pixel_size": [
+    1254,
+    1254
+  ],
+  "adopted": false,
+  "first_preview_observation": "实看大图确认平放的书脊远近端朝画面观察者落位，不朝其左侧阅读者；全图坐姿与双手可用，但本作拒绝镜头与书向不符。保留原图后另版返修。"
+}
