@@ -1,0 +1,16 @@
+{
+  "status": "passed",
+  "manual_read": true,
+  "plan_sha256": "6d97283489f8b00d5645ca4493fa75bc62dbbb5507e870638ffe4a9fefe85518",
+  "primary_source_id": "S06",
+  "source_url": "https://www.marxists.org/chinese/maozedong/marxist.org-chinese-mao-19490313.htm",
+  "edition_check_url": "https://dangshi.people.com.cn/n1/2016/0225/c85037-28150577.html",
+  "source_locator": "《毛泽东选集》第四卷，《党委会的工作方法》第四条及相邻两条；1949-03-13。",
+  "original_context_note": "中共七届二中全会结论的一部分，其中第四条谈党委工作中面对自己不了解的问题，应听取下面干部的经验再作判断。该条也区分了听取意见与不加判断地采纳。",
+  "paraphrase_note": "不了解现场细节，不宜先表态；问熟悉实情的人，但仍需要分析所听内容。",
+  "modern_application_note": "会务两次签收、颜色建议、分步并用虚构名字演练都是本期原创类比，不是历史事实或原著里的检查表。",
+  "limits_note": "新流程只做虚构两张名字的演练，不承诺真实耗时改善，不处理实名；听取有经验者不等于处处采纳，也不把一线建议一概当偏好。",
+  "quote_mode": "no_direct_quotes",
+  "direct_quotes": [],
+  "source_recheck_scope": "复核公开原文载本第 4 条及所附全会注记。画面中出现的两份回执、两个假名字和试行动作为创作设定。"
+}

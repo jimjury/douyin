@@ -1,0 +1,153 @@
+{
+  "status": "passed",
+  "actual_images_viewed": true,
+  "reviewed_at_utc": "2026-12-11T11:45:41.427172+00:00",
+  "plan_sha256": "823dd885ce5289783b08a6504f05aefbb40feec2161cfecd7e4861dfacb963da",
+  "manifest_sha256": "5d9e7bdfdc04a1b8fa27a75cf98b57ab3031ec1a6b6e6610eb8ce080c876f48a",
+  "pages": [
+    {
+      "page": 1,
+      "sha256": "1092bfe5492e8cde9841c39090a9391f50822bf7b51238470dd35b83ff90dd05",
+      "observation": "九点该发牌、盘却真空，两个线索在三行字与入画道具互证；主角没有抓一块不存在的牌。",
+      "physical_evidence": "黄盘露出整块盘底、蓝黑本合着平置；两鞋底贴干地，一人一桌分别承重。"
+    },
+    {
+      "page": 2,
+      "sha256": "4a2bc3f81ed4a4265ee3d327f2c34dd00f516cd2c4f6b99079ea97c61067dcfb",
+      "observation": "短发值班员解释、另一个人停手听，问从第一位讲起；盘和书在原签到台，没出现牌盒。",
+      "physical_evidence": "两个髋各落单独木凳，四脚踩地。值班员近台的一掌展开、另一掌落腿；青年双掌分别停在对应膝上。"
+    },
+    {
+      "page": 3,
+      "sha256": "966068592b0bf9918feab95a5831bfecba9a813121c6f8344140f010192e5993",
+      "observation": "左册右闭盒及两布样分组，时间由正文准确交代；不是正反色卡决定发牌顺序。",
+      "physical_evidence": "移除初版人像，只有物件接触木面，盒盖椭圆孔与下页图形能对应，无漂浮、重影或第三块色样。"
+    },
+    {
+      "page": 4,
+      "sha256": "e03125df9cacf2d743092f28d01dabc026e845c622710fe11f9b7626547f00fa",
+      "observation": "两张图解回执上仅画册、盒，各为一项签收来源；没有伪造签收时点或名字。",
+      "physical_evidence": "蓝和米色票纸各被各自木条压住，桌面与纸边的接触阴影方向一致。"
+    },
+    {
+      "page": 5,
+      "sha256": "af9b6d4bfe27aceb63b1a6d5a92bdffac015ea50c0b561b0c3c0a0ff61f27fd2",
+      "observation": "左名单和右牌盒带两张示意牌，黄盘仍是空。说明先登记后匹配，不需要把送来的一切同步等到。",
+      "physical_evidence": "盒盖在后缘铰接，两片橙牌在盒底平放；黄盘独立贴木面、不顶住牌盒。"
+    },
+    {
+      "page": 6,
+      "sha256": "5cdd9af1511f8bfc3e81f71d90232e8908dcb60cd8ba2ed9b79ea736ddc092d2",
+      "observation": "同一签到台回到两人分工，蓝黑册打开，盒盖闭着但椭圆提孔在正面；演练不是正式签到。",
+      "physical_evidence": "女同伴从盒底两边承重，青年一手落册、一手撑桌。靠后鞋中段被前景桌腿遮住，鞋跟、鞋头、踝方向和踩地接触可辨；另外三鞋全见。"
+    },
+    {
+      "page": 7,
+      "sha256": "b339c53a7fe086617d8f8ae7902618ffc218760d28f928c0a40683f154e72b1e",
+      "observation": "出处页仅名篇和意译，新加的签到卡法没有写成原著逐字。画面书页完整空白、纸夹另放。",
+      "physical_evidence": "书封、书脊受蓝布台面托住，暗纸夹落在台面而非浮在下方；窗影不作历史照片。"
+    },
+    {
+      "page": 8,
+      "sha256": "06d2e31d41b6f20c9dbda55612850cf69d9c63f5a9e71a14c0b12b32ed97a7dd",
+      "observation": "末页新社区阅读角图解：先问收件点，再核当天安排。绿书箱、灰凳与前厅不是同一套。",
+      "physical_evidence": "三册无字书在单一箱内并由箱底和箱侧支撑，灰凳四足的明暗能辨，预约卡平放，地上没有人物残影。"
+    }
+  ],
+  "transitions": [
+    {
+      "from": 1,
+      "to": 2,
+      "observation": "同两条狭蓝窗、木墙板与蓝黑册、空盘，从现场看到谁最清楚值班步骤。"
+    },
+    {
+      "from": 2,
+      "to": 3,
+      "observation": "从人说明切无人物件对照，闭名单颜色与前页一致，右边新出现的蓝盒和布色样是对话里的两种信息，不是同时到了。"
+    },
+    {
+      "from": 3,
+      "to": 4,
+      "observation": "样布退场只留两张记录，纸图仍按册在左、盒在右；正文才下结论颜色未被回执证明。"
+    },
+    {
+      "from": 4,
+      "to": 5,
+      "observation": "票据的类别切回同样册盒实物，开盖进入分步示意，盒的椭圆孔连续。"
+    },
+    {
+      "from": 5,
+      "to": 6,
+      "observation": "方案图过渡到排练：同色和椭圆孔的盒向场景同伴闭着携来，原闭册打开、试登记，黄盘尚未装牌。"
+    },
+    {
+      "from": 6,
+      "to": 7,
+      "observation": "由虚构演练进原著语境；换为无字书、深蓝布，无会场配件，不误认历史图像。"
+    },
+    {
+      "from": 7,
+      "to": 8,
+      "observation": "由原著意译切去社区收书，把方法转移到实际收件安排；不重复前厅，也不虚构效果。"
+    }
+  ],
+  "criteria": {
+    "depth": {
+      "status": "passed",
+      "evidence": "P2找当天值班人，P3-4核先后并区分颜色偏好，P5-6将分开的手续放回两张假名字演练。"
+    },
+    "hook": {
+      "status": "passed",
+      "evidence": "P1指定时刻和空盘冲突，P2-3解释卡点是信息而非盘，没有拖着多页才进入判断。"
+    },
+    "payoff": {
+      "status": "passed",
+      "evidence": "从重新安排签到次序落到替换情境的同一做法；P8明确问实际接收和核当天安排两步。"
+    },
+    "anatomy": {
+      "status": "passed",
+      "evidence": "三页人物成图逐一核手、颈、肩胯腿和鞋；P6鞋局部被桌腿自然挡住，前后支撑可见，不以裁掉坏手脚过关。"
+    },
+    "physical": {
+      "status": "passed",
+      "evidence": "站立踩灰干地、坐时压各自凳面，别针、盒底、票纸压条和箱下支承均逐页核对。"
+    },
+    "continuity": {
+      "status": "passed",
+      "evidence": "P1/P2/P6同赭黄青年、同两蓝窗和黄盘；P3/P5/P6椭圆手提孔和盒壁淡蓝连续；P4是回执示意不当实物。"
+    },
+    "typography": {
+      "status": "passed",
+      "evidence": "1086×1448八个实际最终页面，字号和3行文字层级统一；图中没有姓名、乱码或内部角色名。"
+    },
+    "novelty": {
+      "status": "passed",
+      "evidence": "蔷薇签到台、蓝盒与纸回执为本篇场景证据，区别前五篇的采证资料桌、拱廊传言、钴架仓室、阅览室和青蓝试听间；新结尾独立社区书角。"
+    }
+  },
+  "defects": [
+    {
+      "status": "closed",
+      "page": 3,
+      "problem": "R002误带人物。",
+      "resolution": "R003按静物处理，实看完整移除，保留两组物。"
+    },
+    {
+      "status": "closed",
+      "page": 6,
+      "problem": "R002闭盒正面缺椭圆孔，不易还原同物。",
+      "resolution": "R003补同样孔位；大图核人物与桌腿出现自然透视遮挡，非裁切缺陷。"
+    },
+    {
+      "status": "closed",
+      "page": 8,
+      "problem": "R002出现蹲着放书的人物。",
+      "resolution": "R003保留三册、书箱、灰凳和卡，彻底去掉人物，实看无残影。"
+    }
+  ],
+  "douyin_preview": "pending",
+  "phone_feed_check": "pending",
+  "audio_listening_and_license": "pending",
+  "ai_label_check": "pending",
+  "published": false
+}

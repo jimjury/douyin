@@ -1,0 +1,19 @@
+{
+  "page": 1,
+  "attempt": "R001",
+  "tool": "image_gen.imagegen",
+  "prompt": "Use case: illustration-story. Create ONE square crop full-bleed colored-pencil editorial illustration without lettering (no captions, labels, digits, borders or watermark). Exact character identity from supplied square reference: youthful adult male short 3–3.5-head cartoon, black heavy C curled forelock and round black eyes with peach blush, ochre ribbed crew-neck sweatshirt and fine cream collar, deep teal clean cuffed trousers, ivory low-top laced shoes with deep teal toes; no backpack, hood, logo, jacket or accessories. Keep pencil-grain texture and restrained calm shading, correct anatomy. Scene: a small fictional event check-in hall with a muted dusty rose plaster wall, a low band of warm birch wainscot and EXACTLY two narrow vertical skylike powder-blue windows on the upper right. Pale dry gray speckle concrete floor. In the right half, one waist-low blonde rectangular wood reception table on visible straight stable legs. On the table there are ONLY two objects: one closed slim blue-black roster booklet and one unmistakably EMPTY shallow rectangular honey-yellow tray with a rim and visible bare bottom. No name badges, box, keys, other people or possessions. Left half shows the main character standing whole-body, both ivory shoes clearly planted on dry floor, knees and chest and hips angled gently to the right, head looking down at the empty tray with a slightly puzzled expression, his two unoccupied natural hands relaxed low at his sides. He is not pointing or talking. Mild low-three-quarter viewpoint, floor around the feet and the table edges visible, human not hidden behind furniture, two subjects balanced; tray empty and easily read within the image at phone size. Clean colored-pencil line, warm natural daylight, believable weight and contact, no extra letters, no multiple panels. This is original fictional event artwork.",
+  "input_refs": [
+    {
+      "path": "09_系列/毛选解读_卡通青年/02_资产/人物/CHAR-XIAOHE-CARTOON-V1/reference.png",
+      "sha256": "ef04419f6c26081269bc72eb954b0fd40f24e4783cbc42e46c7b3e7d9794381f"
+    }
+  ],
+  "model": null,
+  "seed": null,
+  "task_id": null,
+  "called_at_utc": "2026-12-11T08:16:07.878Z",
+  "adopted": false,
+  "result": "generation_failed",
+  "error": "image generation failed: http 429 Too Many Requests: Some(\"{\\\"error\\\":{\\\"type\\\":\\\"usage_limit_reached\\\",\\\"message\\\":\\\"The usage limit has been reached\\\",\\\"plan_type\\\":\\\"team\\\",\\\"resets_at\\\":1796988362,\\\"eligible_promo\\\":null,\\\"limit_window_minutes\\\":300,\\\"resets_in_seconds\\\":11393}}\")"
+}
