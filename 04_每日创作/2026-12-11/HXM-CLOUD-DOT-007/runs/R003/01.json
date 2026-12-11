@@ -1,0 +1,25 @@
+{
+  "run_id": "R003",
+  "page": 1,
+  "tool": "built-in ImageGen",
+  "prompt": "Create a single 4:5 portrait, unlettered Chinese colored-pencil editorial comic panel. Reference 1 is the exact 24-year-old Chinese male protagonist; reference 2 is the exact locked acoustically treated rehearsal room. Keep framing and furnishings essentially identical to ref 2 so this can later be used for before/after tests: same right-facing front wall's single thin black-edged 16:9 projection screen, same window high in the left wall with roller blind fully rolled up, same patch of sideways daylight washing out the left third of the screen, two low-backed charcoal chairs seen from BEHIND, aimed at screen, same fixed locations. Add protagonist seated IN THE LEFT CHAIR with his back to viewer and subtle right three-quarter gaze onto screen. Dark short tousled hair, youthful natural face with no marks under either eye if visible, open muted teal rolled sleeves over cream shirt, dark jeans and white shoes. Torso naturally aligned toward screen, his hips actually supported on seat, knees point forward toward screen, feet planted on floor in front of his chair (partially hidden behind chair when natural); no body merged with furniture. The RIGHT chair remains empty. On the screen project exactly THREE deliberately small filled discs in ONE widely spaced flat horizontal row, central across the screen at the height of the bright patch: dusty-teal on left rendered VERY faint from daylight, muted orange center and dusty-teal on right. No other projections, no outlines, no titles, no labels, no text. These are simple slide-image proxies for small type; draw their physical projected edges naturally but keep scene believable. Paper tooth, muted pearl grays, visible graphite strokes with warm fine shading, compatible with the refs. No stage, no podium, no extra people or seats, no border or overlay.",
+  "references": [
+    "02_资产库/01_人物/CHAR-XIAOYAN-YOUNG-V2/reference.png",
+    "04_每日创作/2026-12-11/HXM-CLOUD-DOT-007/refs/hall-master.png"
+  ],
+  "model": null,
+  "seed": null,
+  "task_id": null,
+  "selected": true,
+  "review": "首屏原图实看：主角背向镜头坐左座，前侧鞋底附地，座背与躯干可辨，右座空着。同一幕三小圆左青近白、中橙、右青，亮区在左；对照后页时要保持位置，不让洗白随字号消失。",
+  "tool_return": {
+    "filename": "exec-e6469e03-e3ce-4125-83d5-7294e8fb848f.png",
+    "image_mime": "image/png"
+  },
+  "sha256": "e7fb666979d5b90a2b2a61791dea8d208bab692476aa75482434c5034125ff38",
+  "reference_sha256": {
+    "02_资产库/01_人物/CHAR-XIAOYAN-YOUNG-V2/reference.png": "1364375cdd9fc646b51b48e05d0726728d47313ea0c7afa97ffa01b7c8252931",
+    "04_每日创作/2026-12-11/HXM-CLOUD-DOT-007/refs/hall-master.png": "3cd93e02eb20f135df1e31ef0f69d7a76d184c041e43518f91ea4ed9b21149a9"
+  },
+  "time": "2026-12-11T01:49:01.127210+00:00"
+}

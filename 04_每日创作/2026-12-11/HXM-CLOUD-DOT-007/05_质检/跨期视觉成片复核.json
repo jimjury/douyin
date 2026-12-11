@@ -1,0 +1,13 @@
+{
+  "manifest_sha256": "4adeb8020e923207a249c37092284564587fd93e6e3f6600a94f613a77ae5b6a",
+  "status": "passed",
+  "scope": "本期九张最终大图逐页打开、逐对及同物横查；前五期每期 P01/P05 的可读缩览与公开台账，并非重审历史全页。",
+  "comparison": [
+    "HXM-CLOUD-DOT-002",
+    "HXM-CLOUD-DOT-003",
+    "HXM-CLOUD-DOT-004",
+    "HXM-CLOUD-DOT-005",
+    "HXM-CLOUD-DOT-006"
+  ],
+  "evidence": "实际对照 DOT-002 至 DOT-006 各 P01/P05 缩览，本期是无台排练室内高窗照度的同一画面三次返场，与双架牌、列槽、补水台、发言舞台、意见箱不同。"
+}

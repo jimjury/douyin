@@ -1,0 +1,27 @@
+{
+  "run_id": "R006",
+  "page": 4,
+  "tool": "built-in ImageGen",
+  "prompt": "One single unlettered vertical 4:5 Chinese editorial comic plate, full bleed indoor illustration matching the references: warm-white paper, fine graphite and colored-pencil crosshatch, subdued colors. Authentic perspective and physical contact. No text, characters of writing, subtitles, frame, labels, arrows, graphics outside the screen, or watermark. Character sheet is identity only, do not reproduce sheet; exactly the same handsome 24-year-old Chinese man, tousled dark hair, clean unmarked eye skin, open sage rolled-sleeve shirt, cream tee, dark indigo jeans, white sneakers with small ochre heels. A NEW intimate side-view, photographed from near the empty center seat toward the narrow high LEFT window. The seated man on the SAME charcoal left chair merely turns his head and looks upward to his left; chin lifted, calm curious eyes, hands at his lap, no pointing or standing. Draw his youthful profile in bottom left/center, the same still-open narrow high clerestory and rolled mist-blue shade above him, and an oblique bright patch visibly touching the screen's upper-left area at frame right. Ceiling lights unchanged. The screen can crop naturally at right; if the matching projected row is visible, three equally sized circles in the same horizontal teal–orange–teal order with the first pale in the wash. Natural daylight tone on wall and screen, not a laser beam. No staff yet. Clear relationship of gaze to high window.",
+  "references": [
+    "02_资产库/01_人物/CHAR-XIAOYAN-YOUNG-V2/reference.png",
+    "04_每日创作/2026-12-11/HXM-CLOUD-DOT-007/refs/hall-master.png",
+    "04_每日创作/2026-12-11/HXM-CLOUD-DOT-007/raw/03.png"
+  ],
+  "reference_sha256": {
+    "02_资产库/01_人物/CHAR-XIAOYAN-YOUNG-V2/reference.png": "1364375cdd9fc646b51b48e05d0726728d47313ea0c7afa97ffa01b7c8252931",
+    "04_每日创作/2026-12-11/HXM-CLOUD-DOT-007/refs/hall-master.png": "3cd93e02eb20f135df1e31ef0f69d7a76d184c041e43518f91ea4ed9b21149a9",
+    "04_每日创作/2026-12-11/HXM-CLOUD-DOT-007/raw/03.png": "fb3e8c85735832434f06235457e3d31e40c0d61120e2e5b5dfe225efe50cbb28"
+  },
+  "model": null,
+  "seed": null,
+  "task_id": null,
+  "selected": true,
+  "review": "主角仍在画面左位坐着，手落膝上；侧近机位把视线转向亮处，高窗仍开，亮斑仍压在幕的左端。三个圆同次序且左圈浅。",
+  "tool_return": {
+    "filename": "exec-17ef3c21-1a7b-4f54-b400-6db64a75a414.png",
+    "image_mime": "image/png"
+  },
+  "sha256": "c70888ded893d4d9a512dc8ec071f9868a4bb34092397af2ec5e4e65ccd4c4fd",
+  "time": "2026-12-11T02:03:40.786167+00:00"
+}

@@ -92,10 +92,10 @@
       "mechanism": "单因叙事简洁，却可能遗漏真实叠加的影响",
       "boundary": "不把排查写成无限分析；先处理已确认且重要的可控因素",
       "difference": "不把人定性，也不止改一个错误，聚焦多个实际因素共同作用。",
-      "status": "claimed",
+      "status": "candidate_unpublished",
       "claimed_by": "cloud-dot",
       "source": "04_主题稿/新批50篇主题策划稿.md",
-      "work_id": null
+      "work_id": "HXM-CLOUD-DOT-007"
     },
     {
       "id": "DOT-008",
@@ -815,6 +815,37 @@
           "经过箱不投的坡向侧景",
           "墙边托面与已取卡片",
           "同墙同箱的无人返场"
+        ]
+      }
+    },
+    {
+      "id": "HXM-CLOUD-DOT-007",
+      "topic_id": "DOT-007",
+      "title": "大问题可能不止一个原因，别急着选一个背锅",
+      "path": "04_每日创作/2026-12-11/HXM-CLOUD-DOT-007",
+      "status": "candidate_unpublished",
+      "published": false,
+      "visual_world": {
+        "world_key": "PEARL-ACOUSTIC-ROOM-WINDOW-WASH",
+        "event_key": "TWO_SEPARATE_VISIBILITY_FIXES",
+        "primary_setting": "同地面无台阶排练厅，珍珠灰吸音墙、浅灰固定幕、高窄窗与侧向亮斑；视点来自同排两把炭灰低靠椅。",
+        "scene_families": [
+          "无台地排练厅",
+          "同对照座位的幕面主观",
+          "录音迁移"
+        ],
+        "core_props": [
+          "单幅16:9固定幕",
+          "高条窗及雾蓝卷帘",
+          "同排两把实际试椅",
+          "固定操作台哑黑笔记本"
+        ],
+        "composition_signatures": [
+          "沿侧座背斜看洗白左缘",
+          "同机位同幕的大圆复测",
+          "高窗落光局部",
+          "拉帘并留固定点",
+          "同排视点的末页无人物"
         ]
       }
     }

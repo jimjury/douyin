@@ -1,0 +1,27 @@
+{
+  "run_id": "R010",
+  "page": 7,
+  "tool": "built-in ImageGen",
+  "prompt": "Single vertical 4:5 unlettered Chinese colored-pencil editorial comic, warm-white paper and soft graphite crosshatch, exact matching reference style. No text, no marks on faces, hands and planar support believable. Character reference is identity and style only, never draw the sheet. New rear three-quarter mid-shot from behind and just right of the two chairs in the same pearl-grey rehearsal room. Preserve fixed screen, same two charcoal low-back chairs on the original single row in the original order, one high strip window now covered by its original muted mist-blue blind and normal ceiling lights on without an intense bright patch. Same three equally large teal-orange-teal projected circles at the same heights and spaces. Young 24-year-old man from ref 1 with sage rolled-sleeve shirt over cream tee sits in the formerly empty center chair on right of the pair to look ahead at screen, back view. Staff member in dull burgundy sweater, ref 3, stands balanced next to original left chair and lays ONE plain ivory print sample face down on its horizontal dark seat, paper supported and partly held by a single hand. No third chair. Frame seat enough to see this small practical gesture.",
+  "references": [
+    "02_资产库/01_人物/CHAR-XIAOYAN-YOUNG-V2/reference.png",
+    "04_每日创作/2026-12-11/HXM-CLOUD-DOT-007/raw/03.png",
+    "04_每日创作/2026-12-11/HXM-CLOUD-DOT-007/raw/02.png"
+  ],
+  "reference_sha256": {
+    "02_资产库/01_人物/CHAR-XIAOYAN-YOUNG-V2/reference.png": "1364375cdd9fc646b51b48e05d0726728d47313ea0c7afa97ffa01b7c8252931",
+    "04_每日创作/2026-12-11/HXM-CLOUD-DOT-007/raw/03.png": "fb3e8c85735832434f06235457e3d31e40c0d61120e2e5b5dfe225efe50cbb28",
+    "04_每日创作/2026-12-11/HXM-CLOUD-DOT-007/raw/02.png": "cfbf1f5de92f12276da512d42041a542e3f61bbe8c0bc499719c4fc17b407d96"
+  },
+  "model": null,
+  "seed": null,
+  "task_id": null,
+  "selected": false,
+  "review": "失选：人物和纸接触成立，但放纸的左椅被画成朝向读者，与右椅朝幕相反；换侧位机位重做。",
+  "tool_return": {
+    "filename": "exec-3650c1e2-434c-4e4a-a0be-8387368912bf.png",
+    "image_mime": "image/png"
+  },
+  "sha256": "845241f455e1155040ae9c3c2700d4c493c2f243bfe5a34eaa6d303515f5bfff",
+  "time": "2026-12-11T02:03:17.081640+00:00"
+}

@@ -1,0 +1,25 @@
+{
+  "run_id": "R008",
+  "page": 6,
+  "tool": "built-in ImageGen",
+  "prompt": "One single unlettered vertical 4:5 Chinese editorial comic plate, full bleed indoor illustration matching the references: warm-white paper, fine graphite and colored-pencil crosshatch, subdued colors. Authentic perspective and physical contact. No text, characters of writing, subtitles, frame, labels, arrows, graphics outside the screen, or watermark. Character sheet is identity only, do not reproduce sheet; exactly the same handsome 24-year-old Chinese man, tousled dark hair, clean unmarked eye skin, open sage rolled-sleeve shirt, cream tee, dark indigo jeans, white sneakers with small ochre heels. Precise MATCHED SHOT edit of the second reference (P03). Copy its camera and composition, both same charcoal chair positions, same seated sage-shirt man seen from behind in the left seat, empty center chair, fixed screen boundaries, perspective, depth, wall and ambient ceiling lights. Exact same circular marks' count, vertical alignment, centers and diameters, left-to-right muted teal, muted orange, muted teal: centers approximately x50%,65%,80% of frame, y39%, diameters around 5% of width. Only lighting changes: roll the existing mist-blue material DOWN over the original left high narrow window, within its original frame; remove the localized bright sunwash on left edge of projection, keeping ambient lights on. Leftmost circle now clearly more visible than P03, but subdued muted teal slightly lower-contrast than right, no question-mark graphics or blur filters. No staff, no new objects, no room remodel. The point is only one variable changed.",
+  "references": [
+    "02_资产库/01_人物/CHAR-XIAOYAN-YOUNG-V2/reference.png",
+    "04_每日创作/2026-12-11/HXM-CLOUD-DOT-007/raw/03.png"
+  ],
+  "reference_sha256": {
+    "02_资产库/01_人物/CHAR-XIAOYAN-YOUNG-V2/reference.png": "1364375cdd9fc646b51b48e05d0726728d47313ea0c7afa97ffa01b7c8252931",
+    "04_每日创作/2026-12-11/HXM-CLOUD-DOT-007/raw/03.png": "fb3e8c85735832434f06235457e3d31e40c0d61120e2e5b5dfe225efe50cbb28"
+  },
+  "model": null,
+  "seed": null,
+  "task_id": null,
+  "selected": true,
+  "review": "原参考与底图逐对打开：窗帘本体覆盖原窗、强亮斑去除，两灯、椅位、主角姿态和三圆中心/大小保持；左圆清楚一些但对比略低。",
+  "tool_return": {
+    "filename": "exec-a1d34e1c-74bd-49ff-b080-c88e1cfcf672.png",
+    "image_mime": "image/png"
+  },
+  "sha256": "02a8c0a42992989fdf613a47e19bc89b6866fb00e94aeba271cd3ec363a2f013",
+  "time": "2026-12-11T02:02:16.083944+00:00"
+}
