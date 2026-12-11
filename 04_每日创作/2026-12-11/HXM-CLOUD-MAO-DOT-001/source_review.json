@@ -1,0 +1,20 @@
+{
+  "status": "passed",
+  "manual_read": true,
+  "plan_sha256": "82d5bd3fc880c17eaa708c6ba9c7777fa22382fc988b75fff6c7c92aa902fa32",
+  "primary_source_id": "S01",
+  "source_url": "https://www.marxists.org/chinese/maozedong/marxist.org-chinese-mao-193005.htm",
+  "source_locator": "调查的目的与事前纲目",
+  "original_context_note": "实读公开转录的第二、五、七节。1930年文章面向当时的革命组织工作，反对依据零碎见闻或预成结论作社会经济判断；涉及具体历史与阶级分析语境，本篇不移用该政治任务。",
+  "paraphrase_note": "第二节把形成判断放在了解现实和来由之后；第五节区分有目的的调查与零散见闻，第七节第1、4项谈提出中心问题、事先准备调查纲目。正文第8页是意译，不是转录引句。",
+  "modern_application_note": "报名三种表单、两个同伴试填及常驻确认都是原创虚构的流程案例，按想回答的环节来判断哪份材料有用。",
+  "limits_note": "原著未给出本篇的报名表分类、页面确认方法或样本规则；小试只发现一种可能机制，正式报名群体需要进一步核对。",
+  "quote_mode": "no_direct_quotes",
+  "direct_quotes": [],
+  "checked_sections": [
+    "二：调查与现状、历史",
+    "五：有目的的对象和片段见闻之别",
+    "七（1）、（4）：中心问题与纲目"
+  ],
+  "checked_date": "2026-12-11"
+}
