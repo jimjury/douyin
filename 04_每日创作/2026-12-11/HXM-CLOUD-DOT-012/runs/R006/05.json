@@ -1,0 +1,26 @@
+{
+  "run_id": "R006",
+  "page": 5,
+  "tool": "built-in ImageGen",
+  "prompt": "Single portrait 4:5 unlettered colored-pencil editorial comic, fine graphite and warm ivory paper, no literal lettering, numerals, border or signature. Image 1 exact original character 24-year-old Chinese youth, short tousled dark hair, smooth peach under-eye skin no freckles or spots, open rolled sage over cream shirt, straight indigo jeans white sneakers with ochre heel. Image 2 exact compact dusty rose felt niche, fixed matte silver rail and only two identical side by side square clear acrylic pockets with rolled lips, pale butter-yellow source card in LEFT pocket stays fixed. Do not introduce furniture, separated boards, posters or stairs. Tight near profile shot at torso level of natural left arm holding the ONE pale lavender square card flat against the dusty rose wall on a hard unoccupied flat patch directly below the two transparent pockets, not covering either opening. Young man's LEFT hand grips and steadies the left edge, RIGHT hand uses one short charcoal-purple pencil to mark the last of THREE clear small gray guide-rule lines on card. Exactly one card in hands, right pocket still empty, butter-yellow card stays left inside its clear sleeve atop. Paper faces writer. Strong distinct dynamic angle from left to right; no other papers or pens. Only rolled sage sleeve and shoulders; head may be outside close-up intentionally.",
+  "references": [
+    "02_资产库/01_人物/CHAR-XIAOYAN-YOUNG-V2/reference.png",
+    "04_每日创作/2026-12-11/HXM-CLOUD-DOT-012/refs/acrylic-niche-master.png"
+  ],
+  "reference_sha256": {
+    "02_资产库/01_人物/CHAR-XIAOYAN-YOUNG-V2/reference.png": "1364375cdd9fc646b51b48e05d0726728d47313ea0c7afa97ffa01b7c8252931",
+    "04_每日创作/2026-12-11/HXM-CLOUD-DOT-012/refs/acrylic-niche-master.png": "55b96198a3488b7e2cafd9d6afa28728bce599f1b7cf6b674847258e0d2e3ec5"
+  },
+  "model": null,
+  "seed": null,
+  "task_id": null,
+  "time": "2026-12-11T03:47:29.903Z",
+  "request_started": "2026-12-11T03:44:49.916Z",
+  "tool_return": {
+    "filename": "exec-7003ed48-1aec-469a-b276-85e057bed489.png",
+    "image_mime": "image/png"
+  },
+  "sha256": "1e65cc81f6d81477b596397afed25c26d458858538d23313196c4b1a7cdbbf81",
+  "selected": true,
+  "review": "同一张紫卡在粉龛空处写出三行新译示意；实际中文保留慢练、一些人和可能。 卡片背由墙面与左手共同支持，右手单笔尖触卡，没靠悬空写。"
+}
