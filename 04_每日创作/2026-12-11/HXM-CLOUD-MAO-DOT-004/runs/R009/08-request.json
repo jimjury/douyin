@@ -1,0 +1,22 @@
+{
+  "page": 8,
+  "attempt": "R009",
+  "tool": "image_gen.imagegen",
+  "prompt": " One square wordless colored-pencil editorial still life, real graphite-on-ivory-paper grain, soft pencil shadows and tidy dulled coloration. NO HUMANS, hands, eyes, limbs, hats, animals, lettering, imitation lettering or digits. Fictional objects only. Still life on a plain muted gray-rose library reading cloth and light cream paper. Different from the observation cards. One medium-size softly open book in three-quarter top view with unmarked ivory pages and an understated muted wine edge, authentic folded binding, no paper floating. One pale sharpened natural wood pencil is laid horizontally about a finger-width BELOW the book, on the cloth, not raised, no cup or plants. Leave sheet margins. Chapter source illustration for a historical rural-inquiry text, do not show letters, illustrations of real persons, logos, false historical artifacts or any archival seals. Quiet serious warm light.",
+  "input_refs": [],
+  "model": null,
+  "seed": null,
+  "task_id": null,
+  "called_at_utc": "2026-12-11T07:40:05.060Z",
+  "adopted": false,
+  "result": "output_received",
+  "output_path": "runs/R009/08-output.png",
+  "output_sha256": "fe6cb2813ce79b1df848a2a3e760b06cd5273b5247a261f45040352d31fae58b",
+  "output_pixel_size": [
+    1254,
+    1254
+  ],
+  "first_preview_observation": "单册打开的空白双页与一支笔，书脊和桌面阴影连续，无假引文，无误认历史照片。",
+  "superseded_by": "R010",
+  "review_note": "初张出图无参考输入，未作为最终候选；实际原图保留并作后续真实参考。"
+}

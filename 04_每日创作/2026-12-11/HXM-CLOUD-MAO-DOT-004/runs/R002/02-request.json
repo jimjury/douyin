@@ -1,0 +1,25 @@
+{
+  "page": 2,
+  "attempt": "R002",
+  "tool": "image_gen.imagegen",
+  "prompt": "One square wordless colored-pencil editorial story illustration, clean charcoal pencil lines and visible soft matte pencil grain on warm ivory paper. Consistent Chinese young adult cartoon, exact commissioned reference identity where character appears: 3–3.5 head short build, black wavy C curl, oval dark eyes, ochre mustard rib-knit collar crew sweatshirt, thin ivory inner collar, deep teal straight cuffed trousers, ivory canvas sneakers with dark teal toes and laces. Real balance and contact; no text, signs, digits, glyphs, watermark, border or prose; page text will be typeset independently. Fictional modern library workshop. Separate note-review setting. Quiet 45-degree overhead oblique illustration of same reference young adult sitting on a visible backed chair at left side of a warm-gray felt-covered flat tabletop. Show upper body from in front and enough side to see solid chair back; head looks naturally down at the papers. His right hand lightly pinches the corner of a pale pear-yellow rectangular paper card just above the left side of table, peach knuckles, fingers clean; his left hand rests relaxed well away from the papers on the near left edge. A single muted lavender rectangular paper card remains fully flat to the table to viewer's right; no other paper. The yellow card is blank, purple card has subtle horizontal pencil rules with no letters. Both cards rectangular, uncreased; no text on any part. Crop an intentional half portrait seated, no cup, no inkpen, no extra hands. Expression mild moment of hesitation. Colored graphite grounding and real contact.",
+  "input_refs": [
+    {
+      "path": "09_系列/毛选解读_卡通青年/02_资产/人物/CHAR-XIAOHE-CARTOON-V1/reference.png",
+      "sha256": "ef04419f6c26081269bc72eb954b0fd40f24e4783cbc42e46c7b3e7d9794381f"
+    }
+  ],
+  "model": null,
+  "seed": null,
+  "task_id": null,
+  "called_at_utc": "2026-12-11T07:36:29.942Z",
+  "adopted": true,
+  "result": "output_received",
+  "output_path": "runs/R002/02-output.png",
+  "output_sha256": "3b573a6eeace17849f335aea5d02f0bfed2ffbbaf00424112343d3ea94ffab97",
+  "output_pixel_size": [
+    1254,
+    1254
+  ],
+  "first_preview_observation": "人物坐有靠背，向下看，画右对应人物左手提黄卡，右手掌落毡上；紫卡留在平面。"
+}

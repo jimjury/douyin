@@ -1,6 +1,106 @@
 {
-  "status": "pending",
-  "manifest_sha256": null,
-  "pages": [],
-  "scope": "Actual observations only; not generated from prompts."
+  "status": "passed",
+  "manifest_sha256": "09c23e9a98ece95c7656c6aa5447c5254d27997081be72a8e81391ceb89c9eaf",
+  "pages": [
+    {
+      "page": 1,
+      "sha256": "027b854d152e12cdf13849c70fa4c90b718882856c3c87beb3216fc9c64a252e",
+      "head_neck": "头和皱眉自然朝右下方四箱，卷发轮廓匹配参考。",
+      "shoulders_arms": "两手自赭衣袖端自然垂下，没有手握箱边。",
+      "torso_pelvis": "躯干朝向箱位，肩髋同向，既不歪靠墙也不反转。",
+      "knees_feet": "膝脚同方向取轻外展，短袖口与卷裤腿无交错。",
+      "ground_support": "两只鞋底外缘和柜脚各有接地线影。",
+      "hand_object_contact": "空手和箱各分开，距离足以不发生虚接触。",
+      "gaze_object_orientation": "视线落向浅棕空箱，不在看不存在的箱标。"
+    },
+    {
+      "page": 2,
+      "sha256": "53c57be3bae3993ccc303d45e00a9936e76edf7c51179dc11c2209c80001bfa5",
+      "head_neck": "背架与地面都无人，镜头未包含头部。",
+      "shoulders_arms": "没有人手介入，俯侧空镜只点数。",
+      "torso_pelvis": "上四扁盒不是人体或影子，没有躯干出现。",
+      "knees_feet": "砖面只见箱底及木脚，没有被截断的人脚。",
+      "ground_support": "两柜底箱托在横板，地上另外四箱与砖有影。",
+      "hand_object_contact": "每箱开口为纸板结构，不是悬在手中。",
+      "gaze_object_orientation": "孔提手同朝前，先数两只入架再数四只待收。"
+    },
+    {
+      "page": 3,
+      "sha256": "8c442a6cb850aee936de619b7390ea01bb335773ff63df9c516e467c8a43c53c",
+      "head_neck": "夹板特写里完全没有人物头颈或脸影。",
+      "shoulders_arms": "不画拿单动作，上金属夹支撑单子。",
+      "torso_pelvis": "湖蓝色是记录单，不是人物衣服或躯干。",
+      "knees_feet": "旧档案广角只画纸面，不涉及膝脚。",
+      "ground_support": "记录单底压向板，有极短边缘阴影。",
+      "hand_object_contact": "一页与夹板接触，不远离夹口悬空。",
+      "gaze_object_orientation": "六个棕方印位于正立记录下部，无虚写时刻。"
+    },
+    {
+      "page": 4,
+      "sha256": "ab3be29d782d58d539d01eec6ac9d39777d62af080ea526c905d6703190ebccb",
+      "head_neck": "纸面示意只有前后的柜架图，完全没有头颈。",
+      "shoulders_arms": "采用固定示意图，不涉及肩臂摆放。",
+      "torso_pelvis": "没有人挤在架旁，两版留中间箭头空隙。",
+      "knees_feet": "没有人体腿脚，细线是画出的软木架立柱。",
+      "ground_support": "两卡落平板，内部示意扁盒放在画出的横板。",
+      "hand_object_contact": "箭头为平面绘制，没用手假装移实物。",
+      "gaze_object_orientation": "比较由左空格向右有盒，四个橙缘在同两层。"
+    },
+    {
+      "page": 5,
+      "sha256": "801e2fc8960d09c26e6bba05bb8d6946b75055f7d9ce21b8a65e306fbb49cf5a",
+      "head_neck": "黑卷发青年正向右看，轮值者棕发脸低向台；各自颈锁位置自然。",
+      "shoulders_arms": "两人近台手臂各自弯曲远离对方；四手分别有袖口。",
+      "torso_pelvis": "两侧腰髋与脚位协调，柜台遮中部但无人身体穿木板。",
+      "knees_feet": "两双鞋角度不镜像，左深青右棕鞋分明。",
+      "ground_support": "四足和固定柜台底面各落格砖，有触阴。",
+      "hand_object_contact": "各一掌轻放台边，蓝纸另落在台面，两只空手松垂。",
+      "gaze_object_orientation": "轮值者低头看浅蓝单，青年与之讨论而非读镜像字。"
+    },
+    {
+      "page": 6,
+      "sha256": "a2a3da290f29da64c6abd222ec4cf9d59b0a6fd6ac137010e68a6909613d1159",
+      "head_neck": "房间回访只有柜和纸箱，没有头颈。",
+      "shoulders_arms": "不画手托箱，公开图只展示整理后的状态。",
+      "torso_pelvis": "六格里面只有同款纸箱，没人靠柜隐去身体。",
+      "knees_feet": "干砖前景纯空，不裁隐人脚或残留前四箱。",
+      "ground_support": "柜脚落砖，六箱都贴各层托板露一抓孔。",
+      "hand_object_contact": "无人接触，整理失败时不能靠手补支撑。",
+      "gaze_object_orientation": "同一列黄柱、同一钴柜方向，六箱全部朝前。"
+    },
+    {
+      "page": 7,
+      "sha256": "0d427a93d301e9b8a52401d75ebc265b7700fb3456e8c9fed758d68e76ee6cb8",
+      "head_neck": "未出现人物头部，右环只是待查图样。",
+      "shoulders_arms": "两张卡片无肩手输入，未描绘人指空白。",
+      "torso_pelvis": "板和淡青纸上没有身体投影。",
+      "knees_feet": "不表现运动，空环不是零数量的脚印。",
+      "ground_support": "夹板有贴面的短暗影，卡片在板上并列。",
+      "hand_object_contact": "两卡没有手和额外装置，六方符平印。",
+      "gaze_object_orientation": "左已观测六箱，右空环为未来条件未定。"
+    },
+    {
+      "page": 8,
+      "sha256": "9d300672af1f982872baf1221c8b09f86599a0b437abece161c58a8b12d7981a",
+      "head_neck": "静物窗台没有人，画面不借人物肖像解释出处。",
+      "shoulders_arms": "纸镇与折页不是由屏幕外一只手按住。",
+      "torso_pelvis": "没有躯干或肩影；斜影来自窗框结构。",
+      "knees_feet": "不含腿脚和站姿，画面裁的是台沿。",
+      "ground_support": "米色折页平置宽台，紫色书镇紧贴折页。",
+      "hand_object_contact": "书镇受纸与窗台支持，没有手握或浮置。",
+      "gaze_object_orientation": "视角由窗内一侧看，封面无印字，不冒做原本。"
+    },
+    {
+      "page": 9,
+      "sha256": "2a1774125c1c41dae329c8462f0e95ad1c9ed81ed30b46334ea99efb65c05d17",
+      "head_neck": "设备迁移页无头部、脸和人的屏幕反光。",
+      "shoulders_arms": "桌面没有手臂去操作打印机。",
+      "torso_pelvis": "可见是单台机器和纸卡，非人物截帧。",
+      "knees_feet": "镜头截至桌框，不暗示裁掉人腿。",
+      "ground_support": "机脚支承于浅紫桌，张出后托支承进纸。",
+      "hand_object_contact": "三卡平落，摆近观察区但不碰机器运行口。",
+      "gaze_object_orientation": "由前向后看打印机，卡片对读者展示三段示意。"
+    }
+  ],
+  "scope": "实读最终九张图；变动页复审。没有伪造空镜人体。"
 }

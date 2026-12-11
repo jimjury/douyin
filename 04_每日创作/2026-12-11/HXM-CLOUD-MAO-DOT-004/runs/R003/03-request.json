@@ -1,0 +1,25 @@
+{
+  "page": 3,
+  "attempt": "R003",
+  "tool": "image_gen.imagegen",
+  "prompt": "One square wordless colored-pencil editorial story illustration, clean charcoal pencil lines and visible soft matte pencil grain on warm ivory paper. Consistent Chinese young adult cartoon, exact commissioned reference identity where character appears: 3–3.5 head short build, black wavy C curl, oval dark eyes, ochre mustard rib-knit collar crew sweatshirt, thin ivory inner collar, deep teal straight cuffed trousers, ivory canvas sneakers with dark teal toes and laces. Real balance and contact; no text, signs, digits, glyphs, watermark, border or prose; page text will be typeset independently. Fictional modern library workshop. No human; use attachment for texture only. Editorial overhead photograph-like illustration with a pair of index cards lying flat left-to-right on warm gray felt, made from thick paper. Pale pear-yellow left card contains precisely a simple half-round window pictogram and single little clock outline; muted lavender right card contains three short upright wood-stroke pictogram and single little clock outline. No hands or numbers inside clocks, do not add typography. A single short pencil lies fully flat below cards, isolated; no hands. Main contrast is window vs interior-wall identifier. Simple clean negative space, z-order obvious.",
+  "input_refs": [
+    {
+      "path": "09_系列/毛选解读_卡通青年/02_资产/人物/CHAR-XIAOHE-CARTOON-V1/reference.png",
+      "sha256": "ef04419f6c26081269bc72eb954b0fd40f24e4783cbc42e46c7b3e7d9794381f"
+    }
+  ],
+  "model": null,
+  "seed": null,
+  "task_id": null,
+  "called_at_utc": "2026-12-11T07:36:29.943Z",
+  "adopted": true,
+  "result": "output_received",
+  "output_path": "runs/R003/03-output.png",
+  "output_sha256": "8755d5593c9111d0b49928dc9c0d3ca9f97f3f48c84df9d8addfa502e8973522",
+  "output_pixel_size": [
+    1254,
+    1254
+  ],
+  "first_preview_observation": "梨黄窗符号与雾紫竖木条两张清楚，钟是空轮廓、准确时间由文字给出，铅笔平落。"
+}

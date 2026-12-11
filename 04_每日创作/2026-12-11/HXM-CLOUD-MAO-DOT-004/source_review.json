@@ -1,0 +1,15 @@
+{
+  "status": "passed",
+  "manual_read": true,
+  "plan_sha256": "0be2dd9305069fa8b35ca1f3663acc85d2c8a66ff983b2061c675feba6678b96",
+  "primary_source_id": "S08",
+  "source_url": "https://www.marxists.org/chinese/maozedong/marxist.org-chinese-mao-194134.htm",
+  "source_locator": "第3卷第789—790页，1941年3月17日「序」，先谈农村调查的历史任务，再谈调查会参加者、调查纲目、口问手写与讨论；同篇4月跋区分不同时期的农村政策。",
+  "edition_check_url": "https://ebook.theorychina.org.cn/ebook/upload/storage/files/2022/07/26/96241bf235bd68bad86fed6360e6a8bc32635/files/basic-html/page12.html",
+  "original_context_note": "抗战时期农村政策及统一战线语境下，建议指导工作者向下调查实际社会和各阶级情况，组织有实际经验者的小型调查会，充分讨论，而不是背结论。",
+  "paraphrase_note": "查清具体情况需要问现场的人、记清材料并核对，不能用听来的概括代替调查。没有逐字引语。",
+  "modern_application_note": "阅览室两张观察表、带位置参照物的照片及勘误流程均是虚构的现代应用；不是毛泽东给出的照明或审计流程。",
+  "limits_note": "没有同次照片或等价物证时，把那一行保留为待核；同一时段对比不证明过去的光照值或阅览室达标。不能用条件解释来包住已证错误。",
+  "quote_mode": "no_direct_quotes",
+  "direct_quotes": []
+}

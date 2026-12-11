@@ -1,0 +1,106 @@
+{
+  "status": "passed",
+  "manifest_sha256": "2fe549298e0561eb02abc40f5f608fb7ace9e261b6983c6f98ce7cb0abe54651",
+  "pages": [
+    {
+      "page": 1,
+      "sha256": "e31483f242964a63bc53382780333d3e2352cddc165b39a9cce9adfd4bd7b14c",
+      "head_neck": "头颈微转右，无倒向",
+      "shoulders_arms": "两肩及空手自然低垂",
+      "torso_pelvis": "胸和髋近同一斜轴",
+      "knees_feet": "两腿分立、鞋尖不反折",
+      "ground_support": "两只鞋的底边与浅杏干铺砖接实。",
+      "hand_object_contact": "空手未碰任何道具",
+      "gaze_object_orientation": "视线朝右桌，与方垫同区"
+    },
+    {
+      "page": 2,
+      "sha256": "0fa55319afebcb8fafdee50295689c5e3e144b43ac5a3027e2105974ad90e010",
+      "head_neck": "颈与头下俯向手边",
+      "shoulders_arms": "两前臂分别承接，未交叉",
+      "torso_pelvis": "坐姿上身稍向前，腰髋藏于桌面以下",
+      "knees_feet": "膝脚被家具遮挡，未据图扩称通过全身",
+      "ground_support": "靠背可见，近端前臂受桌面承托",
+      "hand_object_contact": "左手提梨黄角、右手贴毡，紫卡不动",
+      "gaze_object_orientation": "眼睛下看浅黄纸卡"
+    },
+    {
+      "page": 3,
+      "sha256": "88b8dea96c78cf763a0c1ada79bde91b0e882b40555118320726fa04978fed04",
+      "head_neck": "画面为道具空镜；没有拍到头颈。",
+      "shoulders_arms": "画面为道具空镜；没有人物的肩臂。",
+      "torso_pelvis": "画面为道具空镜；没有人物的胸与髋。",
+      "knees_feet": "画面为道具空镜；没有人物的膝和脚。",
+      "ground_support": "纸、笔全受毡面托住",
+      "hand_object_contact": "无人；铅笔不与卡角相嵌",
+      "gaze_object_orientation": "左右呈窗与木墙，时刻只从正文读"
+    },
+    {
+      "page": 4,
+      "sha256": "d4dec0675a6a53ab99b2701748d02e5669dc74f4b846b43d809058a2b74d8bd9",
+      "head_neck": "画面为道具空镜；没有拍到头颈。",
+      "shoulders_arms": "画面为道具空镜；没有人物的肩臂。",
+      "torso_pelvis": "画面为道具空镜；没有人物的胸与髋。",
+      "knees_feet": "画面为道具空镜；没有人物的膝和脚。",
+      "ground_support": "桌脚受地板支承，两垫不悬空",
+      "hand_object_contact": "无人；白卡在左右垫上",
+      "gaze_object_orientation": "窗左、墙右，和 P1 一致"
+    },
+    {
+      "page": 5,
+      "sha256": "4e2beb667ac98e5044705b51238eaa5ccbe9612142dd8f2bd073bf3942b1611d",
+      "head_neck": "画面为道具空镜；没有拍到头颈。",
+      "shoulders_arms": "画面为道具空镜；没有人物的肩臂。",
+      "torso_pelvis": "画面为道具空镜；没有人物的胸与髋。",
+      "knees_feet": "画面为道具空镜；没有人物的膝和脚。",
+      "ground_support": "卡平放；圆纸镇接触卡面上角",
+      "hand_object_contact": "没人移动纸镇，卡边完整",
+      "gaze_object_orientation": "两行窗口形状相同，云是天气提示"
+    },
+    {
+      "page": 6,
+      "sha256": "0847ff26a318fd4949c8c2303b14d76d9a902a57977c1297ca3a1741c3eb3c56",
+      "head_neck": "人物头颈不入镜，不推定",
+      "shoulders_arms": "只见前臂末端，左右赭黄袖口与各自手腕相接",
+      "torso_pelvis": "胸和骨盆在近景画幅之外，不作推测。",
+      "knees_feet": "膝和脚均在近景画幅之外，不作推测。",
+      "ground_support": "纸张受两手夹持，背景灰毡是承放面",
+      "hand_object_contact": "两只拇指压近角的白边，其余手指回收至纸后",
+      "gaze_object_orientation": "主观近景，印片向阅读者；紫方垫仅在照片里"
+    },
+    {
+      "page": 7,
+      "sha256": "740ef677cb982c771779681fef5dc534b1766b7ca95e43166c9c0da8daf6ab9f",
+      "head_neck": "画面为道具空镜；没有拍到头颈。",
+      "shoulders_arms": "画面为道具空镜；没有人物的肩臂。",
+      "torso_pelvis": "画面为道具空镜；没有人物的胸与髋。",
+      "knees_feet": "画面为道具空镜；没有人物的膝和脚。",
+      "ground_support": "三纸在同个灰毡，不离地",
+      "hand_object_contact": "无人；青灰条与紫卡并放、不覆盖",
+      "gaze_object_orientation": "两张原卡分别可识别，勘误另在右下"
+    },
+    {
+      "page": 8,
+      "sha256": "e34d5594e40baed7c59720b8f550005c7a3ae9fbd0d6b848c18f6cae927c7b6b",
+      "head_neck": "画面为道具空镜；没有拍到头颈。",
+      "shoulders_arms": "画面为道具空镜；没有人物的肩臂。",
+      "torso_pelvis": "画面为道具空镜；没有人物的胸与髋。",
+      "knees_feet": "画面为道具空镜；没有人物的膝和脚。",
+      "ground_support": "书封及木笔都接触玫瑰布",
+      "hand_object_contact": "无手；书与铅笔不碰撞",
+      "gaze_object_orientation": "双页自然打开且均无字，是出处引导插图"
+    },
+    {
+      "page": 9,
+      "sha256": "abb0460710b2e41ab0ad868dd69a2d58587c7741443a6563b36fe21e3d13b781",
+      "head_neck": "抬眼偏右而颈不扭",
+      "shoulders_arms": "两臂自然垂落，双手空放在身侧。",
+      "torso_pelvis": "胸、骨盆和腿同方向",
+      "knees_feet": "双脚各完整，膝没有反折",
+      "ground_support": "鞋底和台脚落木地板",
+      "hand_object_contact": "不碰表、门、凳或谱架",
+      "gaze_object_orientation": "头与上方右侧时间提示成合理方向"
+    }
+  ],
+  "scope": "逐页审视最终版；空镜不虚构人体，遮挡不当成可视观察。"
+}

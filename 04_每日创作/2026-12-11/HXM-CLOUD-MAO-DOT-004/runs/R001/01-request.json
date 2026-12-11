@@ -1,0 +1,25 @@
+{
+  "page": 1,
+  "attempt": "R001",
+  "tool": "image_gen.imagegen",
+  "prompt": "One square wordless colored-pencil editorial story illustration, clean charcoal pencil lines and visible soft matte pencil grain on warm ivory paper. Consistent Chinese young adult cartoon, exact commissioned reference identity where character appears: 3–3.5 head short build, black wavy C curl, oval dark eyes, ochre mustard rib-knit collar crew sweatshirt, thin ivory inner collar, deep teal straight cuffed trousers, ivory canvas sneakers with dark teal toes and laces. Real balance and contact; no text, signs, digits, glyphs, watermark, border or prose; page text will be typeset independently. Fictional modern library workshop. COVER, establishing full-body interior, all feet visible. One character stands a little left of center on dry light apricot-peach tiled floor, torso and feet grounded and angled towards right, with head looking right at two reading spots, arms empty at rest, gently puzzled. Clearly ONE room: far left an elegant broad half-round window with a single matte dusky mulberry border, soft bright daylight over a simple blond wood table below it holding exactly one small apricot triangular desk mat; far right a second matching small blond wood table near ivory back-right wall with a short strip of vertical wood slats, holding exactly one deep-purple square desk mat. Visible contrast bright near window vs gentler diffuse shadow against right back wall, never dark to the point of interior illegibility. Both table tops visible no objects else; no reading lamp, no papers, no bookshelves, no rugs, no scenes pasted together. Mid-wide eye-level from slightly elevated front, asymmetrical dark mulberry shape gives visual pull, not flat clip-art. Floor tile lines, contact shadows, plausible space. Cropping never cuts figure or tables. Elegant sparse composition, dusty apricot warm ivory and plum, square art, no lettering.",
+  "input_refs": [
+    {
+      "path": "09_系列/毛选解读_卡通青年/02_资产/人物/CHAR-XIAOHE-CARTOON-V1/reference.png",
+      "sha256": "ef04419f6c26081269bc72eb954b0fd40f24e4783cbc42e46c7b3e7d9794381f"
+    }
+  ],
+  "model": null,
+  "seed": null,
+  "task_id": null,
+  "called_at_utc": "2026-12-11T07:35:34.473Z",
+  "adopted": true,
+  "result": "output_received",
+  "output_path": "runs/R001/01-output.png",
+  "output_sha256": "df923e1d44bcf4047a612f10d839efb270f9ce17e1e8eae5e4f11c9215e226ea",
+  "output_pixel_size": [
+    1254,
+    1254
+  ],
+  "first_preview_observation": "全身脚接杏粉砖地，左窗三角垫，右木板墙方垫，光区与暗区均可辨认。"
+}

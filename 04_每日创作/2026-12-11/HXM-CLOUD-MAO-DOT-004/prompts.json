@@ -1,0 +1,238 @@
+{
+  "format": "adopted_native_imagegen_calls",
+  "pages": [
+    {
+      "page": 1,
+      "attempt": "R001",
+      "tool": "image_gen.imagegen",
+      "prompt": "One square wordless colored-pencil editorial story illustration, clean charcoal pencil lines and visible soft matte pencil grain on warm ivory paper. Consistent Chinese young adult cartoon, exact commissioned reference identity where character appears: 3–3.5 head short build, black wavy C curl, oval dark eyes, ochre mustard rib-knit collar crew sweatshirt, thin ivory inner collar, deep teal straight cuffed trousers, ivory canvas sneakers with dark teal toes and laces. Real balance and contact; no text, signs, digits, glyphs, watermark, border or prose; page text will be typeset independently. Fictional modern library workshop. COVER, establishing full-body interior, all feet visible. One character stands a little left of center on dry light apricot-peach tiled floor, torso and feet grounded and angled towards right, with head looking right at two reading spots, arms empty at rest, gently puzzled. Clearly ONE room: far left an elegant broad half-round window with a single matte dusky mulberry border, soft bright daylight over a simple blond wood table below it holding exactly one small apricot triangular desk mat; far right a second matching small blond wood table near ivory back-right wall with a short strip of vertical wood slats, holding exactly one deep-purple square desk mat. Visible contrast bright near window vs gentler diffuse shadow against right back wall, never dark to the point of interior illegibility. Both table tops visible no objects else; no reading lamp, no papers, no bookshelves, no rugs, no scenes pasted together. Mid-wide eye-level from slightly elevated front, asymmetrical dark mulberry shape gives visual pull, not flat clip-art. Floor tile lines, contact shadows, plausible space. Cropping never cuts figure or tables. Elegant sparse composition, dusty apricot warm ivory and plum, square art, no lettering.",
+      "input_refs": [
+        {
+          "path": "09_系列/毛选解读_卡通青年/02_资产/人物/CHAR-XIAOHE-CARTOON-V1/reference.png",
+          "sha256": "ef04419f6c26081269bc72eb954b0fd40f24e4783cbc42e46c7b3e7d9794381f"
+        }
+      ],
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "called_at_utc": "2026-12-11T07:35:34.473Z",
+      "adopted": true,
+      "result": "output_received",
+      "output_path": "runs/R001/01-output.png",
+      "output_sha256": "df923e1d44bcf4047a612f10d839efb270f9ce17e1e8eae5e4f11c9215e226ea",
+      "output_pixel_size": [
+        1254,
+        1254
+      ],
+      "first_preview_observation": "全身脚接杏粉砖地，左窗三角垫，右木板墙方垫，光区与暗区均可辨认。"
+    },
+    {
+      "page": 2,
+      "attempt": "R002",
+      "tool": "image_gen.imagegen",
+      "prompt": "One square wordless colored-pencil editorial story illustration, clean charcoal pencil lines and visible soft matte pencil grain on warm ivory paper. Consistent Chinese young adult cartoon, exact commissioned reference identity where character appears: 3–3.5 head short build, black wavy C curl, oval dark eyes, ochre mustard rib-knit collar crew sweatshirt, thin ivory inner collar, deep teal straight cuffed trousers, ivory canvas sneakers with dark teal toes and laces. Real balance and contact; no text, signs, digits, glyphs, watermark, border or prose; page text will be typeset independently. Fictional modern library workshop. Separate note-review setting. Quiet 45-degree overhead oblique illustration of same reference young adult sitting on a visible backed chair at left side of a warm-gray felt-covered flat tabletop. Show upper body from in front and enough side to see solid chair back; head looks naturally down at the papers. His right hand lightly pinches the corner of a pale pear-yellow rectangular paper card just above the left side of table, peach knuckles, fingers clean; his left hand rests relaxed well away from the papers on the near left edge. A single muted lavender rectangular paper card remains fully flat to the table to viewer's right; no other paper. The yellow card is blank, purple card has subtle horizontal pencil rules with no letters. Both cards rectangular, uncreased; no text on any part. Crop an intentional half portrait seated, no cup, no inkpen, no extra hands. Expression mild moment of hesitation. Colored graphite grounding and real contact.",
+      "input_refs": [
+        {
+          "path": "09_系列/毛选解读_卡通青年/02_资产/人物/CHAR-XIAOHE-CARTOON-V1/reference.png",
+          "sha256": "ef04419f6c26081269bc72eb954b0fd40f24e4783cbc42e46c7b3e7d9794381f"
+        }
+      ],
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "called_at_utc": "2026-12-11T07:36:29.942Z",
+      "adopted": true,
+      "result": "output_received",
+      "output_path": "runs/R002/02-output.png",
+      "output_sha256": "3b573a6eeace17849f335aea5d02f0bfed2ffbbaf00424112343d3ea94ffab97",
+      "output_pixel_size": [
+        1254,
+        1254
+      ],
+      "first_preview_observation": "人物坐有靠背，向下看，画右对应人物左手提黄卡，右手掌落毡上；紫卡留在平面。"
+    },
+    {
+      "page": 3,
+      "attempt": "R003",
+      "tool": "image_gen.imagegen",
+      "prompt": "One square wordless colored-pencil editorial story illustration, clean charcoal pencil lines and visible soft matte pencil grain on warm ivory paper. Consistent Chinese young adult cartoon, exact commissioned reference identity where character appears: 3–3.5 head short build, black wavy C curl, oval dark eyes, ochre mustard rib-knit collar crew sweatshirt, thin ivory inner collar, deep teal straight cuffed trousers, ivory canvas sneakers with dark teal toes and laces. Real balance and contact; no text, signs, digits, glyphs, watermark, border or prose; page text will be typeset independently. Fictional modern library workshop. No human; use attachment for texture only. Editorial overhead photograph-like illustration with a pair of index cards lying flat left-to-right on warm gray felt, made from thick paper. Pale pear-yellow left card contains precisely a simple half-round window pictogram and single little clock outline; muted lavender right card contains three short upright wood-stroke pictogram and single little clock outline. No hands or numbers inside clocks, do not add typography. A single short pencil lies fully flat below cards, isolated; no hands. Main contrast is window vs interior-wall identifier. Simple clean negative space, z-order obvious.",
+      "input_refs": [
+        {
+          "path": "09_系列/毛选解读_卡通青年/02_资产/人物/CHAR-XIAOHE-CARTOON-V1/reference.png",
+          "sha256": "ef04419f6c26081269bc72eb954b0fd40f24e4783cbc42e46c7b3e7d9794381f"
+        }
+      ],
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "called_at_utc": "2026-12-11T07:36:29.943Z",
+      "adopted": true,
+      "result": "output_received",
+      "output_path": "runs/R003/03-output.png",
+      "output_sha256": "8755d5593c9111d0b49928dc9c0d3ca9f97f3f48c84df9d8addfa502e8973522",
+      "output_pixel_size": [
+        1254,
+        1254
+      ],
+      "first_preview_observation": "梨黄窗符号与雾紫竖木条两张清楚，钟是空轮廓、准确时间由文字给出，铅笔平落。"
+    },
+    {
+      "page": 4,
+      "attempt": "R004",
+      "tool": "image_gen.imagegen",
+      "prompt": "One square wordless colored-pencil editorial story illustration, clean charcoal pencil lines and visible soft matte pencil grain on warm ivory paper. Consistent Chinese young adult cartoon, exact commissioned reference identity where character appears: 3–3.5 head short build, black wavy C curl, oval dark eyes, ochre mustard rib-knit collar crew sweatshirt, thin ivory inner collar, deep teal straight cuffed trousers, ivory canvas sneakers with dark teal toes and laces. Real balance and contact; no text, signs, digits, glyphs, watermark, border or prose; page text will be typeset independently. Fictional modern library workshop. No human. Use second attachment as same specific room reference (plum half-round window left, apricot tile same, blond wood table and triangular apricot mat at left; same blond table and square dark plum mat at right below vertical slats). Remove person entirely. This is a clean illustrative two-position comparison, not a photo or split screen. Slightly tighter horizontally centered view to focus on two tables; above each mat sits one horizontally lying ivory study slip of identical size and position, with only three abstract gray lines, no real characters. The duplicate drawings represent one slip being moved across views, not two separate objects in the story. Left full sun patch casts believable shadow while right is dimmer but not black, no lamps, no extra props, no text. Try a lower horizontal camera so tables feel grounded and their tops still readable.",
+      "input_refs": [
+        {
+          "path": "09_系列/毛选解读_卡通青年/02_资产/人物/CHAR-XIAOHE-CARTOON-V1/reference.png",
+          "sha256": "ef04419f6c26081269bc72eb954b0fd40f24e4783cbc42e46c7b3e7d9794381f"
+        },
+        {
+          "path": "04_每日创作/2026-12-11/HXM-CLOUD-MAO-DOT-004/raw/01.png",
+          "sha256": "df923e1d44bcf4047a612f10d839efb270f9ce17e1e8eae5e4f11c9215e226ea"
+        }
+      ],
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "called_at_utc": "2026-12-11T07:36:29.943Z",
+      "adopted": true,
+      "result": "output_received",
+      "output_path": "runs/R004/04-output.png",
+      "output_sha256": "b23175d112bc9bd42a1fca6a7a5fa6ce3b2c57b5c582b1035aa2b9c35efaf7b9",
+      "output_pixel_size": [
+        1254,
+        1254
+      ],
+      "first_preview_observation": "同地点交叉核对: 暗梅窗、左杏三角、右紫方、木竖条均一致，两白卡是同一试读物的两个状态画法。"
+    },
+    {
+      "page": 5,
+      "attempt": "R007",
+      "tool": "image_gen.imagegen",
+      "prompt": " One square wordless colored-pencil editorial still life, real graphite-on-ivory-paper grain, soft pencil shadows and tidy dulled coloration. NO HUMANS, hands, eyes, limbs, hats, animals, lettering, imitation lettering or digits. Fictional objects only. Readability anomaly as a small archival drill. One simple faded lavender original observation rectangle from the reference, flat on same warm gray felt table. Very close top-down still life. On this single card depict just two horizontal fields using clean thin parallel graphite rule strokes; in both fields a tiny half-moon WINDOW symbol (round top, one bottom line), one clean little cloudy sky pictogram can be placed as the header. Only the bottom field has a small smudge-like reporting mark, no handwritten words and no typographic glyph. Single low gray pebble paperweight at the card's upper far corner, useful not decorative. No other papers, no book, no pencil. One rectangle. Nothing else.",
+      "input_refs": [
+        {
+          "path": "04_每日创作/2026-12-11/HXM-CLOUD-MAO-DOT-004/raw/03.png",
+          "sha256": "8755d5593c9111d0b49928dc9c0d3ca9f97f3f48c84df9d8addfa502e8973522"
+        }
+      ],
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "called_at_utc": "2026-12-11T07:40:05.059Z",
+      "adopted": true,
+      "result": "output_received",
+      "output_path": "runs/R007/05-output.png",
+      "output_sha256": "cc31b83a3cad35b1fb681c7cfc661f9fbf0c8738989d4be23e48cb2cb3a8481b",
+      "output_pixel_size": [
+        1254,
+        1254
+      ],
+      "first_preview_observation": "同一雾紫原表局部，两条窗口标记与上方云提示，纸镇有落点，异常记号在下栏，没有额外人手或误认成两卡。"
+    },
+    {
+      "page": 6,
+      "attempt": "R005",
+      "tool": "image_gen.imagegen",
+      "prompt": "One square wordless colored-pencil editorial story illustration, clean charcoal pencil lines and visible soft matte pencil grain on warm ivory paper. Consistent Chinese young adult cartoon, exact commissioned reference identity where character appears: 3–3.5 head short build, black wavy C curl, oval dark eyes, ochre mustard rib-knit collar crew sweatshirt, thin ivory inner collar, deep teal straight cuffed trousers, ivory canvas sneakers with dark teal toes and laces. Real balance and contact; no text, signs, digits, glyphs, watermark, border or prose; page text will be typeset independently. Fictional modern library workshop. Printable colored pencil spot illustration, near overhead from observer's view. Exactly two reference ochre cuffs and two natural hands of the same character gently holding opposite lower corners of ONE paper snapshot, close to calm warm-gray felt table. Wrist orientation natural and side palms are facing the picture; not two crossed arms, no face. Inside single white-bordered SNAPSHOT in hands: close detail of the RIGHT table of second reference ONLY, blond wooden table corner, its prominent DARK PLUM SQUARE mat, a small white flat study slip with no glyphs at edge of that mat, at most four vertical light wood slats in the upper background. Do NOT include a window, triangle, extra mat, camera or other people; square mat is within printed photograph only. Background table outside snapshot clearly plain felt with no other object. Neat white border marks the print. Make angle as if user examining a printed picture, anchored contact at tips, image face unobscured.",
+      "input_refs": [
+        {
+          "path": "09_系列/毛选解读_卡通青年/02_资产/人物/CHAR-XIAOHE-CARTOON-V1/reference.png",
+          "sha256": "ef04419f6c26081269bc72eb954b0fd40f24e4783cbc42e46c7b3e7d9794381f"
+        },
+        {
+          "path": "04_每日创作/2026-12-11/HXM-CLOUD-MAO-DOT-004/raw/01.png",
+          "sha256": "df923e1d44bcf4047a612f10d839efb270f9ce17e1e8eae5e4f11c9215e226ea"
+        }
+      ],
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "called_at_utc": "2026-12-11T07:36:29.943Z",
+      "adopted": true,
+      "result": "output_received",
+      "output_path": "runs/R005/06-output.png",
+      "output_sha256": "3ad1a7b29409f63b366b1c714d2153d35eb0ee07c031e6b9e14498733b469c5e",
+      "output_pixel_size": [
+        1254,
+        1254
+      ],
+      "first_preview_observation": "左右手各轻夹相片下角，深紫方垫和右墙竖条在白框照片内，外面的灰毡无重复物件。"
+    },
+    {
+      "page": 7,
+      "attempt": "R008",
+      "tool": "image_gen.imagegen",
+      "prompt": " One square wordless colored-pencil editorial still life, real graphite-on-ivory-paper grain, soft pencil shadows and tidy dulled coloration. NO HUMANS, hands, eyes, limbs, hats, animals, lettering, imitation lettering or digits. Fictional objects only. Final archive entry. Use exactly the reference's two cards of same shape/color/flat warm gray felt, one pear-yellow card on the left with the little window symbol, and the original dusty lavender card on the right with either a little wall slat symbol or abstract horizontal rule lines. Now place one narrow slate teal-gray small revision slip visibly NEXT TO its lower right edge, aligned, NOT covering either larger card. Very low oblique 35 degree perspective, contact shadows at the edges, pale gray soft daylight. Three separate paper objects only, no hands, pencil, binder or stones, no text/digits. Leave air between paper shapes, distinguish the narrow corrective slip; keep the two originals whole.",
+      "input_refs": [
+        {
+          "path": "04_每日创作/2026-12-11/HXM-CLOUD-MAO-DOT-004/raw/03.png",
+          "sha256": "8755d5593c9111d0b49928dc9c0d3ca9f97f3f48c84df9d8addfa502e8973522"
+        }
+      ],
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "called_at_utc": "2026-12-11T07:40:05.060Z",
+      "adopted": true,
+      "result": "output_received",
+      "output_path": "runs/R008/07-output.png",
+      "output_sha256": "9bdab33fd2c6594996399d67c076c47011efcbd121b87e392239d7a71a2f2073",
+      "output_pixel_size": [
+        1254,
+        1254
+      ],
+      "first_preview_observation": "梨黄与雾紫原卡仍各自完整，青灰更正条独立摆在紫卡旁，三张边界清楚，纸不悬浮。"
+    },
+    {
+      "page": 8,
+      "attempt": "R010",
+      "tool": "image_gen.imagegen",
+      "prompt": "Create one new square colored-pencil image for the same quiet source-literature page as the attached commissioned still life. Use this image's blank open book, natural-wood pencil, warm mauve fabric and editorial palette as composition and texture reference. Keep one unlabeled open book resting firmly and realistically on table, clean double spread absolutely blank and pale ivory, warm rose cloth, one understated fully in-frame wood pencil laid flat below. Pull back slightly for air; make the cloth extend to all four edges so it looks like a real rose place mat on a desktop or soft continuous material, not an inset dark border. No people, hands, letters, digits, faux printed marks, symbols, flower, other objects, logos or watermark. Physical material grain, grounded objects, no typography.",
+      "input_refs": [
+        {
+          "path": "04_每日创作/2026-12-11/HXM-CLOUD-MAO-DOT-004/runs/R009/08-output.png",
+          "sha256": "fe6cb2813ce79b1df848a2a3e760b06cd5273b5247a261f45040352d31fae58b"
+        }
+      ],
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "called_at_utc": null,
+      "adopted": true,
+      "result": "output_received",
+      "output_path": "runs/R010/08-output.png",
+      "output_sha256": "2c021530f2ba7d81d03628e0c24c778e9ffb993e1df42c0d084211d64bdfbdda",
+      "output_pixel_size": [
+        1254,
+        1254
+      ],
+      "first_preview_observation": "引用上一张实际原图重新生成，保留空白双页和落在玫瑰灰桌布上的铅笔；取消内框，纸页均无伪引文。"
+    },
+    {
+      "page": 9,
+      "attempt": "R006",
+      "tool": "image_gen.imagegen",
+      "prompt": "One square wordless colored-pencil editorial story illustration, clean charcoal pencil lines and visible soft matte pencil grain on warm ivory paper. Consistent Chinese young adult cartoon, exact commissioned reference identity where character appears: 3–3.5 head short build, black wavy C curl, oval dark eyes, ochre mustard rib-knit collar crew sweatshirt, thin ivory inner collar, deep teal straight cuffed trousers, ivory canvas sneakers with dark teal toes and laces. Real balance and contact; no text, signs, digits, glyphs, watermark, border or prose; page text will be typeset independently. Fictional modern library workshop. No human; attachment for grain only. This is an all-new setting, a warm wood and olive-gray rehearsal hall foyer, NOT the library. Small low oak bench in a three-quarter context. On wall above bench simple translucent signage in two separate areas, each shows a circle with short watch hand only, no numbers. Left relates to a real ajar door to adjacent empty room (warm light visible at threshold); right relates to a real single realistic small folded music stand resting on ground against wall: objects are spatially distinct and do not float. A wide quiet gap between door and stand, pencil not digital render; clear and readable on mobile, scene feet/bench stable, no characters, no audience, no logos, no clocks with digits or text.",
+      "input_refs": [
+        {
+          "path": "09_系列/毛选解读_卡通青年/02_资产/人物/CHAR-XIAOHE-CARTOON-V1/reference.png",
+          "sha256": "ef04419f6c26081269bc72eb954b0fd40f24e4783cbc42e46c7b3e7d9794381f"
+        }
+      ],
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "called_at_utc": "2026-12-11T07:36:29.943Z",
+      "adopted": true,
+      "result": "output_received",
+      "output_path": "runs/R006/09-output.png",
+      "output_sha256": "646c4bc3591bad3b54554d74d39be4bf9e35a2b224c0e2d626c75a607ecd49c5",
+      "output_pixel_size": [
+        1254,
+        1254
+      ],
+      "first_preview_observation": "排练厅两个无字计时提示，主角脚踏稳固地板，抬眼，座凳和琴谱架落地，场景与阅览室分开。"
+    }
+  ]
+}
