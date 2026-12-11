@@ -1,0 +1,31 @@
+{
+  "page": 6,
+  "attempt": "R009",
+  "tool": "image_gen.imagegen",
+  "prompt": "Create one square wordless editorial illustration on off-white paper for a Chinese narrative carousel. Hand-drawn broad colored-pencil texture, dark thin contours, restrained desaturated mint blue, mineral indigo and sandy neutrals, quiet warm accents, subtle paper grain. No text, letters, numbers, labels, or borders in the artwork. Compact cartoon young ADULT for a present-day reading series, fixed 3–3.5 head proportions, visual design precisely from attached character reference, never generic or full-size: black short wavy C forelock, black oval eye with pinpoint light, peach cheeks, ochre ribbed round crew sweatshirt with narrow cream collar, no pocket/hood, deep teal cuff straight pants, cream lace shoes with matching deep teal caps. Only show him where specifically requested. Visible bodies must have natural shoulder and knee geometry, plausible contact shadows, no crop of held or support limbs. One coherent scene.\n\nImage 2 supplies the physical established room. NO PERSON. New observing camera slightly lower and nearer entry of the SAME gallery, not a copy-paste; mint-blue arched jamb and its hinged four-pane mint leaf is held open at the RIGHT, same terracotta dry tiled floor, soft warm light and exactly the same three botanical pictures through doorway (small blue stems left, larger sunny yellow in center, small quiet lilac right). Keep door built into frame, jamb connects to floor, right leaf hangs on hinges, no portal or turn-around. Existing slate-blue open record is visible corner of the same honey-colored desk in foreground left or partly near front, sitting on it. Show only an observed open room, not time, alternate opening time, approval, clock, people, visitors or dates. Don't add a second arch or new planters. Plenty of whitespace around recognizably open doorway; square and calm. Image 1 style only and never depict protagonist.",
+  "input_refs": [
+    {
+      "path": "09_系列/毛选解读_卡通青年/02_资产/人物/CHAR-XIAOHE-CARTOON-V1/reference.png",
+      "sha256": "ef04419f6c26081269bc72eb954b0fd40f24e4783cbc42e46c7b3e7d9794381f"
+    },
+    {
+      "path": "04_每日创作/2026-12-11/HXM-CLOUD-MAO-DOT-002/raw/05.png",
+      "sha256": "b75b96713a3f9959affc928fa779571bac167c0d90b84399b55ae2c9900c53ec"
+    }
+  ],
+  "model": null,
+  "seed": null,
+  "task_id": null,
+  "called_at_utc": "2026-12-11T06:51:12.797Z",
+  "result": "output_received",
+  "output_path": "runs/R009/06-output.png",
+  "output_sha256": "3eab5b0043eedca7105daf8de9a3ed1bb80e0c46d604f7ea1bca5d90f7a2a32a",
+  "output_pixel_size": [
+    1254,
+    1254
+  ],
+  "adopted": false,
+  "first_preview_observation": "主厅门页仍向右，玻璃四格、三幅由蓝黄紫的植物画及同一灰蓝书可追接P5。无时钟或早时点标记，值班簿压木台。",
+  "superseded_by": "R013",
+  "reinspection_note": "整套大图审阅发现门把手与铰边同侧；不能放行，旧原件及初排保留。"
+}

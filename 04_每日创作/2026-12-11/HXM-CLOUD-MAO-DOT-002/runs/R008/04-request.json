@@ -1,0 +1,29 @@
+{
+  "page": 4,
+  "attempt": "R008",
+  "tool": "image_gen.imagegen",
+  "prompt": "Create one square wordless editorial illustration on off-white paper for a Chinese narrative carousel. Hand-drawn broad colored-pencil texture, dark thin contours, restrained desaturated mint blue, mineral indigo and sandy neutrals, quiet warm accents, subtle paper grain. No text, letters, numbers, labels, or borders in the artwork. Compact cartoon young ADULT for a present-day reading series, fixed 3–3.5 head proportions, visual design precisely from attached character reference, never generic or full-size: black short wavy C forelock, black oval eye with pinpoint light, peach cheeks, ochre ribbed round crew sweatshirt with narrow cream collar, no pocket/hood, deep teal cuff straight pants, cream lace shoes with matching deep teal caps. Only show him where specifically requested. Visible bodies must have natural shoulder and knee geometry, plausible contact shadows, no crop of held or support limbs. One coherent scene.\n\nObject-only close view of the left icon ONLY from image 2, with plenty of sage fine-paper margin to signal same explainer; do not duplicate the other original icons. One ivory near-square page with thin ochre outer edge and folded top-right corner, one centered muted mint arch and exactly two little flat burnt orange vertical pause bars under it. These are simple no-text pencil signals, no timing, no letters, no closed lock, no extra arrows, not a screenshot from a real organization. Angle at slight three-quarter elevation so page nearly covers the field while not cutting the fold; since this is an illustration of paper, all support is the sage sheet under it, one tight contact shadow at edge only rather than floating. Use image 1 for style only, NO person.",
+  "input_refs": [
+    {
+      "path": "09_系列/毛选解读_卡通青年/02_资产/人物/CHAR-XIAOHE-CARTOON-V1/reference.png",
+      "sha256": "ef04419f6c26081269bc72eb954b0fd40f24e4783cbc42e46c7b3e7d9794381f"
+    },
+    {
+      "path": "04_每日创作/2026-12-11/HXM-CLOUD-MAO-DOT-002/raw/02.png",
+      "sha256": "cc360c7a063c36daf6c34673660312d05affea9de7c9e37734a66484e3dfc19f"
+    }
+  ],
+  "model": null,
+  "seed": null,
+  "task_id": null,
+  "called_at_utc": "2026-12-11T06:51:12.797Z",
+  "result": "output_received",
+  "output_path": "runs/R008/04-output.png",
+  "output_sha256": "d70740aebc4c00c7b0578c4c385cc051526e1bf6c02d2b4686b3cdd49b75f1e1",
+  "output_pixel_size": [
+    1254,
+    1254
+  ],
+  "adopted": false,
+  "first_preview_observation": "单张旧通知身份对，但明显体积边和底部阴影使之像直立在纸板上，违背压在台面/图示纸上。待扁平化，不采用。"
+}
