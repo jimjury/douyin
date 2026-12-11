@@ -1,46 +1,144 @@
 {
-  "status": "pending",
-  "actual_images_viewed": false,
-  "plan_sha256": null,
-  "pages": [],
-  "transitions": [],
+  "status": "passed",
+  "actual_images_viewed": true,
+  "plan_sha256": "2b78cbf8efef8f2f2786ffd67af0c6d181509ed7f04421900cb53f85204effee",
+  "manifest_sha256": "a7e3813068a2c3154e2d1412377f899047b1d629a6492d277f705d55044102f9",
+  "pages": [
+    {
+      "page": 1,
+      "sha256": "a0304069a9f977923c084c1cf5ad9a26a3b4620f6339af8b90369a72c1eed4f7",
+      "observation": "首屏眼睛朝向双格书架的空右格，左边米、灰、米白三册不变。对照原青年三分之四脸，眼下无新增斑点。",
+      "physical_evidence": "双脚踩地，右臂落膝、另一只手垂在自己腿前，没探入架。查阅台由右近身取景遮住。"
+    },
+    {
+      "page": 2,
+      "sha256": "d00908d17ba8ee443376c8c0d592a272f14d9655f0a6f4b81ebca677dd35df6a",
+      "observation": "管理员露正侧脸和灰鬓短发，用空掌指出合着的双色签目录，并提出包括借出书的范围。",
+      "physical_evidence": "掌心悬在目录上侧，没有抓住对方；两人鞋均落地，目录平放固定台。"
+    },
+    {
+      "page": 3,
+      "sha256": "a6aa2a33365d83c4f8a60c98cebeee189a0e8d896620cf77f82cfbc497bafc15",
+      "observation": "转向肩后，左三册、空右格与右侧合上目录同框，两个查验入口均可辨认。",
+      "physical_evidence": "两手收下站定，无越过木架；书架贴墙，查阅台侧板接地。"
+    },
+    {
+      "page": 4,
+      "sha256": "293cbb1571385341a9c0cf3c53745e43487f3c5a266b365117fe657f98350957",
+      "observation": "打开深青灰目录，看到与标题检索对应的浅绿羽状叶；象牙与浅绿页签可辨，未出借不由这格推断。",
+      "physical_evidence": "书脊及封皮贴桦木台，左手扶页，右食指靠近右栏相应行而没遮住标识。"
+    },
+    {
+      "page": 5,
+      "sha256": "9067dfbef5dd322172a593b73a78bc787da299a1e7ac6e7c34c5fb97760157b2",
+      "observation": "换同一册的流通栏，原羽叶在窄列旁重现，橙方格是无字状态示意；借出结果由字幕交代。",
+      "physical_evidence": "左手翻过页的叠层加厚，两手各扶一侧，封皮和纸均有台面承托。"
+    },
+    {
+      "page": 6,
+      "sha256": "3c4f0d646681829c1774796e6f710acbe1dd24b7250bb3816204fe16132a4f64",
+      "observation": "同一管理员听青年把结论改回本馆现有、当下借出、别馆未知，目录已合。",
+      "physical_evidence": "青年单手轻放封面，管理员双手各在身前一侧，不与另一人或目录交叉。"
+    },
+    {
+      "page": 7,
+      "sha256": "472cd8446e8806cc824cfe40b6705838a8418a207732706ee9a573c842648cc8",
+      "observation": "灰蓝收纳盒左格被读者完整看到，右格只在分隔板右侧露窄边，不足以清点。",
+      "physical_evidence": "左手只扶盒外侧的左边框，盖铰与墙体分清，粉紫格垫托住盒底。"
+    },
+    {
+      "page": 8,
+      "sha256": "116300d02b8c80deb438a4d819e5b79164b962e1ede5d2b5e0c6d49ee0f036b2",
+      "observation": "同盒拉远，盖与两个露底隔格都能查；这一只盒内没有黄色纽扣。",
+      "physical_evidence": "一块中央隔板和两处盖铰连续，手的位置与前一镜相同，底壳接垫无漂浮。"
+    },
+    {
+      "page": 9,
+      "sha256": "e49efff8f53568469871a0cf4b2bc2a0a2fdfb144a8b3d390b5274d19150dbe0",
+      "observation": "回无人资料角，左格三册、空右格和台上一本双色签目录仍在；不画目标书归还。",
+      "physical_evidence": "目录平放有支承，书脊均接架底，嵌墙架与桦木落地台结构互不替代。"
+    }
+  ],
+  "transitions": [
+    {
+      "from": 1,
+      "to": 2,
+      "observation": "青年从蹲到站，在同一架前听管理员问范围；首次明露右方查阅台，不把架中三本搬出去。"
+    },
+    {
+      "from": 2,
+      "to": 3,
+      "observation": "交谈后转肩后观察动作，管理员因画幅出框；闭合目录位置与两格内容不变。"
+    },
+    {
+      "from": 3,
+      "to": 4,
+      "observation": "从空架外观进到右边桦台，把同一深青灰册打开；这次检查的是已登记馆藏。"
+    },
+    {
+      "from": 4,
+      "to": 5,
+      "observation": "纸页翻入流通区，前后米与鼠尾草签保持同色；用同一羽叶识别是在查同书。"
+    },
+    {
+      "from": 5,
+      "to": 6,
+      "observation": "从同册的流通栏回到现场对话，书先合上，管理员服饰和站位关系延续。"
+    },
+    {
+      "from": 6,
+      "to": 7,
+      "observation": "切到家里两格盒作为独立场景，保留青年衣着，不带资料角目录。"
+    },
+    {
+      "from": 7,
+      "to": 8,
+      "observation": "同一灰蓝盒、垫子、左手触点接近一致，改取景范围露出完整两格，不给盒添结构。"
+    },
+    {
+      "from": 8,
+      "to": 9,
+      "observation": "两格盒例子结束后回初始资料角的两个核查入口，空格仍为空但解释已改变。"
+    }
+  ],
   "criteria": {
     "depth": {
-      "status": "pending",
-      "evidence": ""
+      "status": "passed",
+      "evidence": "书架空位只能答可见范围，完整馆藏和同册流通记录回答不同问题；封闭两格可核且复查后，限定否定可以成立。"
     },
     "hook": {
-      "status": "pending",
-      "evidence": ""
+      "status": "passed",
+      "evidence": "从差点说馆里没有的具体冲突开始，次页问清范围，第三页落到两个物证。"
     },
     "payoff": {
-      "status": "pending",
-      "evidence": ""
+      "status": "passed",
+      "evidence": "实际改口说明借出与别馆未查，又用左格到整盒兑现可核范围，最后回原架。"
     },
     "anatomy": {
-      "status": "pending",
-      "evidence": ""
+      "status": "passed",
+      "evidence": "近脸与原人物比双眼下缘和发量；蹲姿承重在鞋与屈膝，后续持书或扶盒手均有来处。"
     },
     "physical": {
-      "status": "pending",
-      "evidence": ""
+      "status": "passed",
+      "evidence": "固定架贴墙、封皮见台面承托、两格盒底露在垫上；人物手势相互分开。"
     },
     "continuity": {
-      "status": "pending",
-      "evidence": ""
+      "status": "passed",
+      "evidence": "左三本和右空格跨页复核，双色页签与羽叶保持识别，盒左半局部和全景匹配。"
     },
     "typography": {
-      "status": "pending",
-      "evidence": ""
+      "status": "passed",
+      "evidence": "实看九张 1086×1448，统一 Yozai 72 三行，青绿末行完整，画内图示不代替页文。"
     },
     "novelty": {
-      "status": "pending",
-      "evidence": ""
+      "status": "passed",
+      "evidence": "与最近五篇 P01/P05 实图对比。植物架不是细长意见箱、舞台、幕面、测量板或双层书桌；用双色签和两格收纳代替旧作道具。"
     }
   },
   "defects": [],
   "platform_preview": "pending",
   "music_audition": "pending",
-  "published": false,
-  "manifest_sha256": null
+  "music_license": "pending",
+  "ai_disclosure": "pending",
+  "published": false
 }

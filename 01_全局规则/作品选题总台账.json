@@ -131,7 +131,7 @@
       "mechanism": "有限搜索的空结果不能自动扩成全称否定",
       "boundary": "若范围本来完整可核且方法合适，空结果可以有相应意义",
       "difference": "与查不到引文不同，聚焦否定结论需要怎样的搜索覆盖。",
-      "status": "in_production",
+      "status": "candidate_unpublished",
       "claimed_by": "cloud-dot",
       "source": "04_主题稿/新批50篇主题策划稿.md",
       "work_id": "HXM-CLOUD-DOT-010"
@@ -1767,9 +1767,31 @@
       "topic_id": "DOT-010",
       "title": "没找到反例，不等于已经证明没有",
       "path": "04_每日创作/2026-12-11/HXM-CLOUD-DOT-010",
-      "status": "draft",
+      "status": "candidate_unpublished",
       "published": false,
-      "visual_world": {}
+      "visual_world": {
+        "world_key": "LICHEN-TILE-OLIVE-REFERENCE-ALCOVE",
+        "event_key": "EMPTY_SHELF_VS_LOAN_REGISTER",
+        "primary_setting": "单层社区植物资料角，双色签目录、架下浅苔绿方砖、固定双格深橄榄木架、桦木窄台。",
+        "scene_families": [
+          "植物资料角前沿",
+          "馆藏与流通对应行细部",
+          "缝纫收纳盒范围演示"
+        ],
+        "core_props": [
+          "双格橄榄架",
+          "深青灰馆藏目录双色页签",
+          "桦木固定查阅台",
+          "灰蓝两格缝纫盒（独立迁移）"
+        ],
+        "composition_signatures": [
+          "侧近看空格而主角未碰架",
+          "过肩沿象牙页签找到行",
+          "页签切换到鼠尾草页侧边证据",
+          "匹配近俯看两格盒由局部到完整",
+          "空架和合上目录返场"
+        ]
+      }
     }
   ],
   "series": {
