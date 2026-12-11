@@ -1,0 +1,17 @@
+{
+  "status": "planned",
+  "plan_sha256": "31c2382b491855e4a5c604103f5861a48649b0e5f628efefa4e1e9b6c34eba35",
+  "cloud_compared_ids": [
+    "HXM-CLOUD-DOT-011",
+    "HXM-CLOUD-DOT-012",
+    "HXM-CLOUD-DOT-013",
+    "HXM-CLOUD-DOT-014",
+    "HXM-CLOUD-DOT-015"
+  ],
+  "archive_scope": "实看近五期 DOT-011–015 各 P01/P05 对照；已实际打开 R001/R002 母版。",
+  "differences": [
+    "不使用斜阅读台的纸和笔，没有翻卡、三栏板、圆台双稿、吸音翼窄托架；低鲑红平顶六边墩为厚重触摸展项并有两处承托。",
+    "正面三圆凸纹和短边贴挡，重点是物件支撑接触，不摆放纸卡或倒数。",
+    "R001 斜面轮廓与 DOT-011 相近，拒用；R002 是落地的平顶六边厚墩，主动作是实体复制块的双垫接触和短边贴挡。"
+  ]
+}
