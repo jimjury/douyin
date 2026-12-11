@@ -3,6 +3,8 @@ from pathlib import Path
 import argparse, datetime, hashlib, json, shutil, sys
 ROOT=Path(__file__).resolve().parents[1]
 LEDGER=ROOT/'01_全局规则/作品选题总台账.json'
+DEFAULT_SERIES='HXM-XIAOYAN-V1'
+ACTIVE_SERIES=DEFAULT_SERIES
 def read(p): return json.loads(Path(p).read_text(encoding='utf-8-sig'))
 def save(p,d):
  p=Path(p);p.parent.mkdir(parents=True,exist_ok=True)
@@ -39,7 +41,9 @@ def reviewed_topics(d,r,p):
  archived=compared-known
  return len(archived)==archive['count'] and dedup_ids_sha256(archived)==archive['ids_sha256']
 def topic(d,tid):
- xs=[x for x in d['topics'] if x['id']==tid];must(len(xs)==1,'Unknown topic');return xs[0]
+ xs=[x for x in d['topics'] if x['id']==tid];must(len(xs)==1,'Unknown topic')
+ must((xs[0].get('series_id') or DEFAULT_SERIES)==ACTIVE_SERIES,'Wrong series entry point; use the matching series engine')
+ return xs[0]
 def update_ledger(d,before):
  must(sha(LEDGER)==before,'Ledger changed concurrently; reread before retry')
  save(LEDGER,d)
@@ -49,6 +53,7 @@ def doctor():
  for k in ('character','profile','font','font_license'): must(inside(cfg[k]).is_file(),'Missing asset '+k)
  return {'local_assets':'ok','pillow':PIL.__version__,'generation_backend':'dot native image tool; not verified here','git_write':'requires actual push','visual_review':'requires actual image inspection'}
 def validate_plan(plan):
+ must((plan.get('series_id') or DEFAULT_SERIES)==ACTIVE_SERIES,'Wrong character/series route; use its dedicated engine')
  pages=plan.get('pages',[]);must(isinstance(pages,list) and 8<=len(pages)<=20,'Need 8..20 substantive pages; count follows content')
  must([x.get('page') for x in pages]==list(range(1,len(pages)+1)),'Pages must be ordered')
  for x in pages:
@@ -89,7 +94,8 @@ def render(work):
  for x in pages:
   must(all(probe.textlength(s,font=font)<=990 for s in x['lines']),'Caption exceeds actual font width; edit wording/line break, do not silently shrink')
   must((w/'raw'/f"{x['page']:02}.png").is_file(),'Missing raw image')
- top=36+maxlines*92+24;bottom=H-110;box=(990,bottom-top)
+ line_step=int(cfg.get('line_height',92))
+ top=36+maxlines*line_step+24;bottom=H-110;box=(990,bottom-top)
  must(box[1]>400,'Insufficient illustration area')
  final=w/'final'
  if (final/'manifest.json').exists():
@@ -98,9 +104,9 @@ def render(work):
  final.mkdir(exist_ok=True);records=[]
  for x in pages:
   im=Image.new('RGB',(W,H),cfg['background']);dr=ImageDraw.Draw(im)
-  dr.rectangle((12,12,W-13,H-13),outline='#a6a49b',width=1)
+  dr.rectangle((12,12,W-13,H-13),outline=cfg.get('frame_color','#a6a49b'),width=1)
   for j,line in enumerate(x['lines']):
-   tw=dr.textlength(line,font=font);dr.text(((W-tw)/2,36+j*92),line,font=font,fill=cfg['accent']if j==len(x['lines'])-1 else cfg['ink'],stroke_width=0)
+   tw=dr.textlength(line,font=font);dr.text(((W-tw)/2,36+j*line_step),line,font=font,fill=cfg['accent']if j==len(x['lines'])-1 else cfg['ink'],stroke_width=0)
   raw=w/'raw'/f"{x['page']:02}.png"
   with Image.open(raw)as source: art=ImageOps.contain(source.convert('RGB'),box)
   im.paste(art,((W-art.width)//2,top))
@@ -108,7 +114,7 @@ def render(work):
   dr.text((W/2-dr.textlength('画小漫',font=mark)/2,H-58),'画小漫',font=mark,fill=cfg['accent'])
   out=final/f"{x['page']:02}.png";im.save(out)
   records.append({'page':x['page'],'file':out.name,'sha256':sha(out),'raw_sha256':sha(raw)})
- save(final/'manifest.json',{'plan_sha256':sha(w/'plan.json'),'files':records,'layout':{'font_size':72,'line_step':92,'top':top,'frame':12},'scope':'Layout/file records, not actual visual approval'})
+ save(final/'manifest.json',{'plan_sha256':sha(w/'plan.json'),'files':records,'layout':{'font_size':72,'line_step':line_step,'top':top,'frame':12},'scope':'Layout/file records, not actual visual approval'})
  return {'rendered':len(pages),'status':'needs_actual_review'}
 def check(work):
  from PIL import Image
@@ -155,7 +161,7 @@ def mark(work):
 def main():
  ap=argparse.ArgumentParser();ap.add_argument('action',choices=['doctor','queue','claim','new','render','check','mark-candidate']);ap.add_argument('target',nargs='?');ap.add_argument('--worker',default='dot');ap.add_argument('--date',default=datetime.datetime.now(datetime.timezone(datetime.timedelta(hours=8))).date().isoformat());a=ap.parse_args()
  if a.action=='doctor':out=doctor()
- elif a.action=='queue':out=[{k:t.get(k)for k in ('id','title','status','claimed_by')}for t in read(LEDGER)['topics']]
+ elif a.action=='queue':out=[{k:t.get(k)for k in ('id','title','status','claimed_by')}for t in read(LEDGER)['topics']if (t.get('series_id')or DEFAULT_SERIES)==ACTIVE_SERIES]
  elif a.action=='claim':out=claim(a.target,a.worker)
  elif a.action=='new':out=new(a.target,a.worker,a.date)
  elif a.action=='render':out=render(a.target)

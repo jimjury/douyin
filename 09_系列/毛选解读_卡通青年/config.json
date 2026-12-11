@@ -1,0 +1,22 @@
+{
+  "account": "画小漫",
+  "douyin_id": "47900990053",
+  "series_id": "HXM-MAO-CARTOON-V1",
+  "character_id": "CHAR-XIAOHE-CARTOON-V1",
+  "character": "09_系列/毛选解读_卡通青年/02_资产/人物/CHAR-XIAOHE-CARTOON-V1/reference.png",
+  "profile": "09_系列/毛选解读_卡通青年/00_系列规则/人物设定.json",
+  "font": "02_资产库/04_字体/FONT-YOZAI-MEDIUM-V1/font.ttf",
+  "font_license": "02_资产库/04_字体/FONT-YOZAI-MEDIUM-V1/OFL.txt",
+  "width": 1086,
+  "height": 1448,
+  "minimum_pages": 8,
+  "fixed_page_target": null,
+  "background": "#faf9f3",
+  "ink": "#181815",
+  "accent": "#4f746a",
+  "line_height": 89,
+  "frame_color": "#aaa79d",
+  "auto_publish": false,
+  "generation_backend": "dot_native_image_tool",
+  "ledger": "01_全局规则/作品选题总台账.json"
+}

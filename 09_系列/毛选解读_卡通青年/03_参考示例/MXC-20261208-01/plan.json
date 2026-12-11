@@ -1,0 +1,186 @@
+{
+  "id": "MXC-20261208-01",
+  "title": "别人的方法，为什么到你这里就不灵了",
+  "series_id": "HXM-MAO-CARTOON-V1",
+  "character_id": "CHAR-XIAOHE-CARTOON-V1",
+  "revision": "R002",
+  "narrative_mode": "multi_scene_explanatory_visual_metaphors",
+  "primary_source": {
+    "title": "反对本本主义",
+    "section": "三 反对本本主义；七 调查的技术（讨论、深入、记录）",
+    "original_year": 1930,
+    "volume": 1,
+    "url": "https://www.12371.cn/2012/08/10/ARTI1344592797863461.shtml",
+    "use": "第3页为核心思想意译，其余均为原创现代应用或视觉比喻，无逐字引文。"
+  },
+  "typography": {
+    "brand": "画小漫",
+    "body_size": 72,
+    "line_height": 89,
+    "gap": 24
+  },
+  "pages": [
+    {
+      "page": 1,
+      "lines": [
+        "别人的方法，",
+        "为什么到你这里",
+        "就不灵了？"
+      ],
+      "scene_id": "DOOR",
+      "function": "提出问题",
+      "kind": "cover_visual_metaphor",
+      "visual_proof": "人物持钥匙查看门锁，未插入、不强行转动；示意先检查适配，不能仅凭画面断言具体锁芯不兼容。",
+      "action": "At left the protagonist stands on a fully dry stone doorstep, feet apart and grounded, looking thoughtfully at ONE plain old brass key held horizontally in his RIGHT hand just SHORT OF a large simple keyhole on a closed teal wooden door at right. The key has a rounded bit but keyhole is visibly narrow angular, clearly incompatible. LEFT hand rests at his waist. Do not insert wrong key or bend it. Door complete hinges, handle and solid brick jamb; warm terracotta wall, one small grass tuft at step base. Three-quarter side view, cautious puzzled eyebrows and closed mouth. No lock floating in air.",
+      "objects": "青木门一扇、完整门框与台阶、黄铜钥匙一把。",
+      "relation": "封面以适配而非蛮力破题；不是原著案例。",
+      "action_family": "standing_compare",
+      "camera": "medium",
+      "support_constraint": "两鞋底落在同一台阶，钥匙未插入锁孔。",
+      "novelty": "本页承担提出问题；不设跨景时间线"
+    },
+    {
+      "page": 2,
+      "lines": [
+        "你照搬了做法，",
+        "却没看见它背后的条件。"
+      ],
+      "scene_id": "HILL",
+      "function": "说明被忽略的适用条件",
+      "kind": "independent_visual_metaphor",
+      "visual_proof": "人物在台阶前停下，把地图与眼前条件对照；地图正面朝人物，观众看到纸背。",
+      "action": "On a DRY low hillside walking path, protagonist stands on a broad flat dirt landing safely BEFORE a short flight of broad stone steps climbing toward upper right. Holds ONE unfolded paper map with BOTH hands BELOW face, looking between map and the visible steps. On map only a simple pictorial straight flat path between two trees, NO writing or symbols. Real surroundings have the stairway and low hill rather than a flat road. Full feet grounded with empty dirt gap before first step, not mid-stride or at cliff edge. Three-quarter front view, surprised recognition. Few grasses and distant trees, no extra props. Adopted output: printed map face is inward; camera sees plain folded paper back.",
+      "objects": "地图一张、低坡石阶、宽平落脚地。",
+      "relation": "接封面解释：方法的条件也要看，不是主角从门口走到山上。",
+      "action_family": "standing_map",
+      "camera": "wide",
+      "support_constraint": "两只手各抓地图一侧，脚距台阶有干地。",
+      "novelty": "本页承担说明被忽略的适用条件；不设跨景时间线"
+    },
+    {
+      "page": 3,
+      "lines": [
+        "《反对本本主义》提醒：",
+        "学习书本，",
+        "也要结合实际情况。"
+      ],
+      "scene_id": "READING",
+      "function": "原著观点意译",
+      "kind": "conceptual_application",
+      "visual_proof": "翻开的无字书与窗外真实环境同框，表达读书与看现实。",
+      "action": "In a simple reading alcove protagonist sits upright on ONE sturdy teal four-leg wooden chair at ONE small rectangular oak four-leg table. An open cream book lies FLAT on table in front of him, blank pages with NO marks. LEFT hand rests lightly on left book page, RIGHT hand rests on tabletop, no pointing. Head turns thoughtfully toward a big open window at right showing a real modest town street with roofs and a tree, not a diagram. Feet fully supported on indoor floor. Show the full chair and table construction with legs separated in perspective, no intersection with his legs. Side three-quarter view, attentive not smiling generically. No cups, plants, lamp, phone or second book.",
+      "objects": "橡木四腿桌、青色四腿椅、无字书一本、窗外街景。",
+      "relation": "原著第三节意译；阅读场景是现代原创示意。",
+      "action_family": "seated_read_observe",
+      "camera": "medium_wide",
+      "support_constraint": "书完整放桌面，手平放，椅腿和人腿不得混合。",
+      "novelty": "本页承担原著观点意译；不设跨景时间线"
+    },
+    {
+      "page": 4,
+      "lines": [
+        "先把自己的问题看清。",
+        "缺时间，还是缺方法？",
+        "卡住的环节在哪里？"
+      ],
+      "scene_id": "MEASURE",
+      "function": "先核实现实条件",
+      "kind": "modern_application",
+      "visual_proof": "人物先拿直尺量柜架边缘，示意先了解尺寸条件。箱子未插入柜架，不声称已证明能否放入。",
+      "action": "A simple home corner, full figure. The protagonist KNEELS on dry wood floor immediately LEFT of ONE very low single-compartment oak shelf at right, opening only 30cm wide. Camera three-quarter LEFT/front, complete arms visible. His RIGHT hand holds ONE short straight wooden ruler against the FRONT upper horizontal edge of the opening, measuring width from outside. Ruler is NOT a retractable tape. LEFT hand is clearly visible resting on his OWN LEFT KNEE far from the shelf. Exactly TWO arms and TWO hands belong to him, both visible from shoulder through elbow to wrist; absolutely no hand inside or at far side of shelf. ONE small terracotta storage box closed on floor left foreground. He looks at ruler with focused mildly puzzled brow. Shelf's upper board and two side boards supported on floor, empty square opening, no objects inside. No plant or extra furniture. Shoes and knees resting on floor. Pose easy reachable, no hidden limbs or detached hand.",
+      "objects": "单格矮架一个、木直尺一把、赤陶色闭收纳箱一个。",
+      "relation": "由原著思路转为现代自问；量尺寸为条件调查的比喻。",
+      "action_family": "kneeling_measure",
+      "camera": "low_medium",
+      "support_constraint": "一手持直尺贴柜架前上边，另一手放本人膝盖，只有两手；膝盖和鞋落地。",
+      "novelty": "本页承担先核实现实条件；不设跨景时间线",
+      "original_action_request": "In a clean home storage corner protagonist kneels on a single continuous DRY warm floor beside ONE low oak open shelving unit with a single EMPTY rectangular compartment. His RIGHT hand holds the case of ONE retractable measuring tape at the right inner edge, LEFT hand pins tape end at the left inner edge of same opening. A straight yellow tape spans opening width, no leg crossing or hidden impossible reach; no numerals on tape. One closed terracotta storage box sits fully on floor to LEFT of him, visibly slightly wider than opening, not being pushed in. He looks carefully at tape, concentrated eyebrows. Shelf has physically clear thick sides/top/base, no extra shelves or objects. Full supporting bent knees and shoes visible, eye-level low view."
+    },
+    {
+      "page": 5,
+      "lines": [
+        "别一下押上全部。",
+        "先做一小步，",
+        "看这套办法是否适合。"
+      ],
+      "scene_id": "SAMPLE",
+      "function": "小范围验证",
+      "kind": "modern_application",
+      "visual_proof": "只在样板试一小块颜色，不直接涂满墙。",
+      "action": "In a modest bright room protagonist sits on a low sturdy three-leg wooden stool, all supporting legs and both shoe soles on dry floor. At his right ONE small rectangular pale wooden sample board is tilted on a little sturdy triangular floor easel. He paints ONE small muted teal test swatch in the middle of the board using ONE short brush held in RIGHT hand; LEFT hand rests on his knee. One small OPEN teal paint tin sits flat on floor near the easel but outside foot space. Behind is a large plain cream wall completely unpainted. No bucket in air, no brush crossing fingers, no dripping mess or second tool. Calm exploratory expression looking directly at brush tip and swatch. Whole person and support visible with broad wall for context, no labels.",
+      "objects": "小样板与三角画架、三腿矮凳、画笔一支、小漆罐一个。",
+      "relation": "原创新时代建议，不伪称原著规定先试一小步。",
+      "action_family": "seated_sample",
+      "camera": "wide_low",
+      "support_constraint": "笔尖接样板，漆罐落地，凳子三腿不与人腿重叠。",
+      "novelty": "本页承担小范围验证；不设跨景时间线"
+    },
+    {
+      "page": 6,
+      "lines": [
+        "有了结果，别急着归因。",
+        "条件不同，结果也会变。",
+        "先把差别找出来。"
+      ],
+      "scene_id": "GARDEN",
+      "function": "避免凭单次结果武断归因",
+      "kind": "modern_application",
+      "visual_proof": "两盆同类植物表现不同，主角观察光照与土况，不宣布单一原因。",
+      "action": "In a small DRY garden courtyard protagonist squats on clear stone paving between exactly TWO terracotta plant pots, both same size and same type of small leafy seedling. Left pot is in open sunlight with slightly drooping leaves and visibly drier pale surface soil. Right pot is shaded by the edge of a REAL low wall at right, with upright leaves and darker surface soil. Shade direction physically consistent. Protagonist holds no tools, LEFT hand rests on own left knee, RIGHT open palm hovers clearly above (not inside) left pot soil, examining the difference with a mildly concerned thoughtful face looking at leaves. Both entire feet and knees supported by paving, both pots flat on paving separated from feet. No water, watering can, flowers or magical instant growth. Three-quarter overhead medium view.",
+      "objects": "同款赤陶花盆两个、同类苗两株、矮墙、干石地。",
+      "relation": "结果需要结合条件解释；图仅提示待查差异，不证明光或水为唯一因果。",
+      "action_family": "squatting_inspect",
+      "camera": "high_medium",
+      "support_constraint": "每盆有完整盆底支撑，两鞋都在干石地，不碰盆。",
+      "novelty": "本页承担避免凭单次结果武断归因；不设跨景时间线"
+    },
+    {
+      "page": 7,
+      "lines": [
+        "拿不准，就去问清楚。",
+        "问真正做过的人，",
+        "再和眼前的事实对照。"
+      ],
+      "scene_id": "MARKET",
+      "function": "补足一人经验的盲区",
+      "kind": "modern_application",
+      "visual_proof": "向摊主询问并观察真实蔬菜，不用空想替代调查。",
+      "action": "At a small open-air vegetable stall, protagonist at LEFT faces a friendly older woman vendor at RIGHT behind ONE waist-high simple oak stall table. Vendor has distinct short gray hair, plain muted brick-red blouse and cream apron, NOT same identity as protagonist. Both feet of protagonist visible on flat dry ground, vendor shoes visible below stall without fusing table legs. Exactly TWO shallow wooden produce trays sit fully on tabletop: left tray has three leafy carrots, right tray has three small round cabbages. Protagonist RIGHT palm open at waist gesturing toward carrots without touching, LEFT arm relaxed; attentive listening face and gaze toward vendor. Vendor one open hand over carrots and other hand resting on stall edge, explaining naturally. Realistic distance, no touching hands, no floating products, no extra shoppers, no banners, no money or text.",
+      "objects": "配角女摊主一位（灰发砖红衣米白围裙）；木摊一张、木盘两个，各三份菜。",
+      "relation": "由独自观察扩展到向知情者核实，不把两人聊天冒充原著全部调查技术。",
+      "action_family": "standing_listen",
+      "camera": "medium_two_person",
+      "support_constraint": "人与桌腿分离，两盘完整落在桌面，手不穿菜盘。",
+      "novelty": "本页承担补足一人经验的盲区；不设跨景时间线"
+    },
+    {
+      "page": 8,
+      "lines": [
+        "借鉴别人的路，",
+        "也看清自己的地面。",
+        "把方法用活，别把自己套牢。"
+      ],
+      "scene_id": "PATH",
+      "function": "回收适配主题及边界",
+      "kind": "closing_metaphor",
+      "visual_proof": "站在岔路前同时看图与真实道路，选择仍依条件，未宣称必胜。",
+      "action": "Whole character in coherent front three-quarter stance facing screen right. Head turns only slightly relative to chest; shoulders, torso, pelvis, knees and both shoe toe caps align toward the same rightward diagonal. Both forearms relaxed before waist, each hand holds one map edge; inward map face, blank back toward camera. No raised arm, no mixed rear-facing feet.",
+      "objects": "简图一张、平缓岔路两支、低树和远丘。",
+      "relation": "与封面形成论证呼应；不是连续登山剧情，也不保证选择后成功。",
+      "action_family": "standing_map_decision",
+      "camera": "front_threequarter_medium_wide",
+      "support_constraint": "Upright torso over pelvis and hips over feet; both shoe laces and teal toe caps visible, soles flat on dry soil, toes on same diagonal as chest. Two forearms connect to shoulders; hands hold opposite paper edges.",
+      "novelty": "本页承担回收适配主题及边界；不设跨景时间线",
+      "prior_action": "New independent landscape: protagonist seen from back three-quarter LEFT, face still partly visible, stands safely with BOTH feet flat on a broad DRY foreground dirt landing at a gentle Y-fork path. One path left is wide and curves through low meadow, other right climbs broad steps up a gentle hill, neither dangerous or blocked. LEFT hand holds one unfolded plain pictorial map down at hip, RIGHT hand shades eyes naturally above eyebrow as he thoughtfully surveys the two actual routes. Map only simple tree-and-path drawings, NO text or arrows. Quiet confident but not triumphant expression. Full clothing identical to reference, no bag. Moderate depth from two low trees and soft hills, no signs, compass or extra decoration; a new scene rather than literal return to earlier hill. Final edit: viewer sees plain back of map; pictorial side faces inward to protagonist.",
+      "pose_contract": {
+        "head": "small rightward turn relative to torso",
+        "shoulders_chest": "front three-quarter toward screen right",
+        "pelvis": "same diagonal as chest",
+        "knees": "forward in line with pelvis, no reversal",
+        "feet": "both laces and toe caps visible, toes toward right diagonal, no backward heel/forward torso mix",
+        "arms": "both naturally down and bent before waist, no torso-crossing raised arm",
+        "balance": "spine centered on pelvis, weight inside two grounded shoe supports"
+      }
+    }
+  ]
+}
