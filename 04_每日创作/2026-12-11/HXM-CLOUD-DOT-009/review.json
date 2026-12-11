@@ -1,46 +1,155 @@
 {
-  "status": "pending",
-  "actual_images_viewed": false,
-  "plan_sha256": null,
-  "pages": [],
-  "transitions": [],
+  "status": "passed",
+  "actual_images_viewed": true,
+  "plan_sha256": "08629a9e8138666f534c0b01b1ddbb0e501bb632f6afe1782dc8f21e8b90067f",
+  "manifest_sha256": "1cfad8b901e2ddb8104e038259eaa6b7b4158a1405cf7321004b0f6b5f79715f",
+  "pages": [
+    {
+      "page": 1,
+      "sha256": "bb4b67239b2095a133749199f149c1f9f00edf081dace75b9cc2b82d0fdbccc7",
+      "observation": "蓝柱旁低头读折页，同一层没摆换书桌。近脸与原角色的三分之四表情对照，眼下无新增杂点。",
+      "physical_evidence": "左右手各抓纸一侧，纸的无字背面朝读者，人物没有把手或纸压进柱内。"
+    },
+    {
+      "page": 2,
+      "sha256": "be6989fa7693bbbf86c09996b53e4e76fb841e3d4748ed3472722ede9c8cf1b1",
+      "observation": "从楼下仰视，暗红桌、书叠和单面芥黄旗才一起出现，桌显然在上一层。",
+      "physical_evidence": "白鞋皆落在地面；扶栏、楼板、桌和人物分处各自支撑面。"
+    },
+    {
+      "page": 3,
+      "sha256": "21a9c700cf0df7efd1bf1084b1e119c29662d3503778e5c21a5de207ad934764",
+      "observation": "从肩后看见中央折痕、同层投影般挨着的蓝点和酒红桌标，右边有梯形示意但没画楼层连接。",
+      "physical_evidence": "拇指正面压住纸缘，其余手指在背后；折页朝青年，没有倒给读者看。"
+    },
+    {
+      "page": 4,
+      "sha256": "b53f81f5ece553e754adf60fd34ddac156b48c9c833066227ba7520290a5a4cb",
+      "observation": "改用与末页匹配的全景：青年在固定蓝柱下，暗红桌与旗在近乎正上方，右边才有上楼入口。",
+      "physical_evidence": "人和首级分处两端的同一地面；直梯上的双侧木栏与楼板相接。"
+    },
+    {
+      "page": 5,
+      "sha256": "4503a0eb1899232fe23c52bd1b71da72e1f18f4210c4f80642a8346044657298",
+      "observation": "值班员的掌心指向已核的楼梯，青年转头听；插图不显示也不保证其他路线。",
+      "physical_evidence": "二人在台阶前的公共平地上，各自鞋底落地，手势在扶栏前没有穿过去。"
+    },
+    {
+      "page": 6,
+      "sha256": "cd27b9b47fc2b6f64dd7be850050ba09244f1b370cd421b21c88275714d33f44",
+      "observation": "从右侧梯抵达上廊，与同一张暗红桌平层；蓝柱继续通至上层，桌和旗未迁位。",
+      "physical_evidence": "两只鞋落在顶级之后的平整平台，折页仍在手里，人物没有越栏。"
+    },
+    {
+      "page": 7,
+      "sha256": "3f93577f883402b7bfbdc0abcc15d930fd1a76e87c2812ed41302b1c9e7afaf0",
+      "observation": "把同一折页放到酒红桌布上：蓝圆在桌标左边、右端留梯示意；按画外页文说明补两处信息。",
+      "physical_evidence": "左手从边缘压纸，右手持一支笔；书角和折页均贴着有支撑的台面。"
+    },
+    {
+      "page": 8,
+      "sha256": "450166592ff058e1d635812c11d23e18edd5d9a68e839c65233b91f3aa43359d",
+      "observation": "沿河同框可见桥上桥下两条线，但画内没有声称两者直接相通。",
+      "physical_evidence": "桥墩支承桥面，岸边护栏固定在步道；青年双脚在安全一侧，手不接触护栏。"
+    },
+    {
+      "page": 9,
+      "sha256": "feaf8478823dcbf776d2a2814174f7db1a8e20f9aa94dbd963d103a4db37f87e",
+      "observation": "返回第 4 页的中庭机位，旗帜、桌与四组书叠、左柱和右梯保持，只让人物到达同一层。",
+      "physical_evidence": "人和桌均在上廊连续护栏内侧，折页合在腰前，楼下没有新增桌或第二人。"
+    }
+  ],
+  "transitions": [
+    {
+      "from": 1,
+      "to": 2,
+      "observation": "从低头短近景到抬头；仍是蓝柱旁同一人持同一折页，桌的高度由新机位揭开。"
+    },
+    {
+      "from": 2,
+      "to": 3,
+      "observation": "从上层桌切回读图，图上酒红桌和蓝柱近邻，背景保留楼板真实高度。"
+    },
+    {
+      "from": 3,
+      "to": 4,
+      "observation": "折页收向身侧，镜头拉远到上下两层；右阶不再只是一笔标记，从地板就能看见实际进入点。"
+    },
+    {
+      "from": 4,
+      "to": 5,
+      "observation": "从原柱旁转到能听清询问的两人间距，仍在同层、同一条右梯前。"
+    },
+    {
+      "from": 5,
+      "to": 6,
+      "observation": "值班员留在楼下，青年由右梯转至上廊入口；桌旗和书叠维持相对顺序。"
+    },
+    {
+      "from": 6,
+      "to": 7,
+      "observation": "确认同层后切实写注，折页从手持变为平放；局部只见台面近处，不凭画外安排新物。"
+    },
+    {
+      "from": 7,
+      "to": 8,
+      "observation": "切去独立的河边例子，衣着连续，折页、台布和中庭物件都不带进迁移场景。"
+    },
+    {
+      "from": 8,
+      "to": 9,
+      "observation": "回到与第 4 页匹配的中庭，没有把桥和楼梯并成同一路线；原平面图疑问得到楼层、入口两步回应。"
+    }
+  ],
   "criteria": {
     "depth": {
-      "status": "pending",
-      "evidence": ""
+      "status": "passed",
+      "evidence": "平面近邻无法给出垂直关系和实际通行入口。仰视、读图与值班核查分别提供三件不同证据；另一路线不当然可用。"
     },
     "hook": {
-      "status": "pending",
-      "evidence": ""
+      "status": "passed",
+      "evidence": "三稿比较后用找不到换书桌开场；第 2 页给出高度反差，第 3 页交代折页为何遮住这一层信息。"
     },
     "payoff": {
-      "status": "pending",
-      "evidence": ""
+      "status": "passed",
+      "evidence": "第 7 页把楼层与入口补回折页，第 8 页在桥与岸道迁移，第 9 页回到原柱和原桌给出可重复的顺序。"
     },
     "anatomy": {
-      "status": "pending",
-      "evidence": ""
+      "status": "passed",
+      "evidence": "实际逐页看青年近脸、耳与下眼缘、腿脚、持折页和指路手；非同景河边仍是同样青绿开衫和米衣白鞋。"
     },
     "physical": {
-      "status": "pending",
-      "evidence": ""
+      "status": "passed",
+      "evidence": "中庭同一右梯确实接上下层，表演没有过护栏。写注手、折页、书分别可以找到支撑。"
     },
     "continuity": {
-      "status": "pending",
-      "evidence": ""
+      "status": "passed",
+      "evidence": "同场册页正反、蓝柱、暗红桌、黄色旗和右梯在场时实核；第 4 和第 9 页用匹配机位复看固定物。"
     },
     "typography": {
-      "status": "pending",
-      "evidence": ""
+      "status": "passed",
+      "evidence": "按统一 Yozai 72 排三行，逐张打开 1086×1448；末行青绿与文字均无切边，画内无需辨认文字。"
     },
     "novelty": {
-      "status": "pending",
-      "evidence": ""
+      "status": "passed",
+      "evidence": "查最近五期。双层通行落差、固定蓝柱和楼梯不同于补水拱口、舞台、意见箱坡道、幕面排查与展板测量。"
     }
   },
-  "defects": [],
+  "defects": [
+    {
+      "page": 4,
+      "status": "closed",
+      "resolution": "R011 与终页同机位检查，去掉新增深廊和后门；桌旗、青柱及右梯位置固定。"
+    },
+    {
+      "page": 7,
+      "status": "closed",
+      "resolution": "R012 将过肩镜头改成桌面近俯视，仅见同一折页、小范围桌布与书缘，避免初版重绘错误的栏杆对侧；与 P03 折页标记横查。"
+    }
+  ],
   "platform_preview": "pending",
   "music_audition": "pending",
-  "published": false,
-  "manifest_sha256": null
+  "music_license": "pending",
+  "ai_disclosure": "pending",
+  "published": false
 }

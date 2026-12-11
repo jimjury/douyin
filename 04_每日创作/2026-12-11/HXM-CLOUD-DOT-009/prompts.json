@@ -1,0 +1,301 @@
+{
+  "scope": "实际采用的再生成底图及真实参考。已淘汰的完整记录与恢复草图见 runs；成片核验另见 review。",
+  "pages": [
+    {
+      "page": 1,
+      "tool": "built-in ImageGen",
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "prompt": "Create ONE full-bleed unlettered warm white paper colored pencil editorial comic illustration, roughly 4:5 portrait, fine graphite contours and soft hatching, no margins, frame, readable letters, digits or watermarks. This is a fresh coherent revision; use image 1 as the actual character reference (clearly 24-year-old Chinese man, brief tousled dark hair, clean cheeks and under-eye skin with no dots or beauty marks, muted sage rolled-sleeve open overshirt, cream T-shirt, straight dark indigo jeans, white low-top sneakers), image 2 as the fixed scene reference (two-story terracotta community book-exchange atrium, gray-blue round column left, amber wood rails with single mustard flag, maroon upper table, stairs on the right), image 3 as blocking. Preserve physical relations, paper orientation, realistic hands, architectural supports and secure natural stance. No other figures unless explicitly requested. At ground level by the gray-blue post, he looks down at the cream folded map held with both hands; slightly closer knee-up three-quarter framing so youthful clean face and map silhouette read; no table or flag visible in this angle. Keep the printed face pointed toward him, viewer sees the back.",
+      "attempt": "R002",
+      "adopted": true,
+      "input_refs": [
+        {
+          "path": "02_资产库/01_人物/CHAR-XIAOYAN-YOUNG-V2/reference.png",
+          "sha256": "1364375cdd9fc646b51b48e05d0726728d47313ea0c7afa97ffa01b7c8252931"
+        },
+        {
+          "path": "04_每日创作/2026-12-11/HXM-CLOUD-DOT-009/refs/atrium-master.png",
+          "sha256": "b2fb46aeebf7e929542a3afd3b1f41b33737d90f16faee60435cd042fa1e6405"
+        },
+        {
+          "path": "04_每日创作/2026-12-11/HXM-CLOUD-DOT-009/runs/recovered/01.png",
+          "sha256": "6b16ffaef4a60a81f2bf0b7f8b27679ce05b7159d27b9f2cfbd1229bc21858d0"
+        }
+      ],
+      "output_sha256": "1ef5bb2b3392bcf3084086fa056ba85a5e2a29ecee99bce72f950aa7931af3b4",
+      "output_path": "raw/01.png",
+      "time": "2026-12-11T03:02:19.433Z",
+      "tool_return": {
+        "filename": "exec-335a437e-11f6-4616-a9eb-cdc30af0e336.png",
+        "image_mime": "image/png"
+      },
+      "observation": "蓝柱旁低头读折页，同一层没摆换书桌。近脸与原角色的三分之四表情对照，眼下无新增杂点。"
+    },
+    {
+      "page": 2,
+      "tool": "built-in ImageGen",
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "prompt": "Create ONE full-bleed unlettered warm white paper colored pencil editorial comic illustration, roughly 4:5 portrait, fine graphite contours and soft hatching, no margins, frame, readable letters, digits or watermarks. This is a fresh coherent revision; use image 1 as the actual character reference (clearly 24-year-old Chinese man, brief tousled dark hair, clean cheeks and under-eye skin with no dots or beauty marks, muted sage rolled-sleeve open overshirt, cream T-shirt, straight dark indigo jeans, white low-top sneakers), image 2 as the fixed scene reference (two-story terracotta community book-exchange atrium, gray-blue round column left, amber wood rails with single mustard flag, maroon upper table, stairs on the right), image 3 as blocking. Preserve physical relations, paper orientation, realistic hands, architectural supports and secure natural stance. No other figures unless explicitly requested. Low-angle behind-left of him on the ground level. He is looking up at a real maroon book-swap table just behind the upper amber rail with stacked books and the single ochre short pennant fixed to the rail. Empty lower corridor visible. His cream foldout is lowered and visible but its front faces him. Emphasize two floors, no dramatic distortion.",
+      "attempt": "R003",
+      "adopted": true,
+      "input_refs": [
+        {
+          "path": "02_资产库/01_人物/CHAR-XIAOYAN-YOUNG-V2/reference.png",
+          "sha256": "1364375cdd9fc646b51b48e05d0726728d47313ea0c7afa97ffa01b7c8252931"
+        },
+        {
+          "path": "04_每日创作/2026-12-11/HXM-CLOUD-DOT-009/refs/atrium-master.png",
+          "sha256": "b2fb46aeebf7e929542a3afd3b1f41b33737d90f16faee60435cd042fa1e6405"
+        },
+        {
+          "path": "04_每日创作/2026-12-11/HXM-CLOUD-DOT-009/runs/recovered/03.png",
+          "sha256": "9b5ad5aa89ae1c266976cea0af3d19c7c065fa2d1d41d4d69ab976d88c86017c"
+        }
+      ],
+      "output_sha256": "0752c3d6a3e07813763b406f0380f9d896bd363e2782ddc9165161a1af10fb57",
+      "output_path": "raw/02.png",
+      "time": "2026-12-11T03:03:00.240Z",
+      "tool_return": {
+        "filename": "exec-a74263e5-1640-4011-85a7-42a1eda7a1fd.png",
+        "image_mime": "image/png"
+      },
+      "observation": "从楼下仰视，暗红桌、书叠和单面芥黄旗才一起出现，桌显然在上一层。"
+    },
+    {
+      "page": 3,
+      "tool": "built-in ImageGen",
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "prompt": "Create ONE full-bleed unlettered warm white paper colored pencil editorial comic illustration, roughly 4:5 portrait, fine graphite contours and soft hatching, no margins, frame, readable letters, digits or watermarks. This is a fresh coherent revision; use image 1 as the actual character reference (clearly 24-year-old Chinese man, brief tousled dark hair, clean cheeks and under-eye skin with no dots or beauty marks, muted sage rolled-sleeve open overshirt, cream T-shirt, straight dark indigo jeans, white low-top sneakers), image 2 as the fixed scene reference (two-story terracotta community book-exchange atrium, gray-blue round column left, amber wood rails with single mustard flag, maroon upper table, stairs on the right), image 3 as blocking. Preserve physical relations, paper orientation, realistic hands, architectural supports and secure natural stance. No other figures unless explicitly requested. Over his shoulder, focus on the actual open cream folded map's front so its diagram is seen from the same orientation he sees. Both natural hands hold its outer edges. Keep nearby pale blue small circle and wine-red table icon and the thin outline of the stair on the right, no literal words or numbers. Terracotta floor below and only the back of his short dark hair in silhouette.",
+      "attempt": "R004",
+      "adopted": true,
+      "input_refs": [
+        {
+          "path": "02_资产库/01_人物/CHAR-XIAOYAN-YOUNG-V2/reference.png",
+          "sha256": "1364375cdd9fc646b51b48e05d0726728d47313ea0c7afa97ffa01b7c8252931"
+        },
+        {
+          "path": "04_每日创作/2026-12-11/HXM-CLOUD-DOT-009/refs/atrium-master.png",
+          "sha256": "b2fb46aeebf7e929542a3afd3b1f41b33737d90f16faee60435cd042fa1e6405"
+        },
+        {
+          "path": "04_每日创作/2026-12-11/HXM-CLOUD-DOT-009/runs/recovered/12.png",
+          "sha256": "026b8a8680ba03dd46bbf2da230b4c70c3dcfcc584fb8eb8f487aa37eab95945"
+        }
+      ],
+      "output_sha256": "9d25a6a7b544478ee277f2a97cdbe15629429d9dc3bcbe7c1efbfee0b3040f6d",
+      "output_path": "raw/03.png",
+      "time": "2026-12-11T03:03:39.574Z",
+      "tool_return": {
+        "filename": "exec-44fbf970-b7e9-4e76-b7f4-3311f147a2a6.png",
+        "image_mime": "image/png"
+      },
+      "observation": "从肩后看见中央折痕、同层投影般挨着的蓝点和酒红桌标，右边有梯形示意但没画楼层连接。"
+    },
+    {
+      "page": 4,
+      "tool": "built-in ImageGen",
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "prompt": "One unlettered warm-colored-pencil 4:5 portrait illustration. Emulate image 4 as a near-exact matched reverse-beat composition, preserve its ENTIRE precise geometry, architecture and fixed props: continuous straight two-level windows, blue post on far left, same reddish stone floor, amber rail attached to upper gallery, no passageway extension or distant door added, single dark burgundy table with the SAME FOUR short stacks of books behind the rail, one ochre pennant, one straight ascending stair with bottom on right, same upper landing. Remove the person from the upper balcony. Instead, place just one character from reference 1, the 24-year-old East Asian man, small at ground level where image 3 has him, just to the right of blue post on left side so the bottom stair is across the whole width of this warm open gallery from him. His body and gaze toward the first stair, right hand relaxed on a folded blank warm paper at his side, both real white shoes with ochre heel stand on floor. Follow image 4 EXACTLY for location and numbers of all architecture and book props; use image 3 ONLY for the character's ground position and pose, never its extended architecture/door. No wording, numbers, outer margin or borders, no signage, no second character.",
+      "attempt": "R011",
+      "adopted": true,
+      "input_refs": [
+        {
+          "path": "02_资产库/01_人物/CHAR-XIAOYAN-YOUNG-V2/reference.png",
+          "sha256": "1364375cdd9fc646b51b48e05d0726728d47313ea0c7afa97ffa01b7c8252931"
+        },
+        {
+          "path": "04_每日创作/2026-12-11/HXM-CLOUD-DOT-009/refs/atrium-master.png",
+          "sha256": "b2fb46aeebf7e929542a3afd3b1f41b33737d90f16faee60435cd042fa1e6405"
+        },
+        {
+          "path": "04_每日创作/2026-12-11/HXM-CLOUD-DOT-009/runs/R005/04.png",
+          "sha256": "c8d70b71f278cafe73aab7731f3f74fda8a0c96907a48bb15775adcd7429c46d"
+        },
+        {
+          "path": "04_每日创作/2026-12-11/HXM-CLOUD-DOT-009/runs/R010/09.png",
+          "sha256": "d9b81c924e9ef3c50694af80dffef00df5fee5c9b0bb75af9bffc3afd27a1ee3"
+        }
+      ],
+      "output_sha256": "90a4d0351c350aa2dbba9e405bef1847f9fc0ba381f06ae5b2184b95f3f278dc",
+      "output_path": "raw/04.png",
+      "time": "2026-12-11T03:06:32.874Z",
+      "tool_return": {
+        "filename": "exec-04c25eec-d196-4d02-b5db-51bb271f6f6e.png",
+        "image_mime": "image/png"
+      },
+      "observation": "改用与末页匹配的全景：青年在固定蓝柱下，暗红桌与旗在近乎正上方，右边才有上楼入口。"
+    },
+    {
+      "page": 5,
+      "tool": "built-in ImageGen",
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "prompt": "Create ONE fresh full-bleed unlettered warm white paper colored pencil editorial comic illustration, 4:5 portrait, fine graphite contours and soft hatching, no white margins, frame, words, numerals or watermarks. The actual character reference is image 1: a clearly 24-year-old Chinese man, short tousled dark hair, clean youthful cheeks and under-eyes with no dots or beauty marks, sage rolled-sleeve open overshirt, cream T-shirt, straight dark indigo jeans and white low-top sneakers. Image 2 is the fixed two-level atrium scene reference, image 3 is blocking. Preserve geometry and believable hands and grounded feet. Medium-wide two-person scene by the foot of the stairs. The man in image 1 stands on level ground, with a singly folded cream map down by his body, looking at the base of the flight. An adult East Asian woman attendant in gray-violet cardigan, white shirt, charcoal trousers and plain dark flats stands on the same level to his right, calmly indicating the beginning of the right flight with one open palm; keep hands and fingers natural, arms do not touch rails or other person. Upper table and single flag as background.",
+      "attempt": "R006",
+      "adopted": true,
+      "input_refs": [
+        {
+          "path": "02_资产库/01_人物/CHAR-XIAOYAN-YOUNG-V2/reference.png",
+          "sha256": "1364375cdd9fc646b51b48e05d0726728d47313ea0c7afa97ffa01b7c8252931"
+        },
+        {
+          "path": "04_每日创作/2026-12-11/HXM-CLOUD-DOT-009/refs/atrium-master.png",
+          "sha256": "b2fb46aeebf7e929542a3afd3b1f41b33737d90f16faee60435cd042fa1e6405"
+        },
+        {
+          "path": "04_每日创作/2026-12-11/HXM-CLOUD-DOT-009/runs/recovered/11.png",
+          "sha256": "04821afff3233d3a5577a26cae05b29cdc955249435b8fc432c60b5b678b4506"
+        }
+      ],
+      "output_sha256": "677e6a126a41c6390df401f5ebb2953a21c2a13d4ce6dfcdbbafce5aa31b8eee",
+      "output_path": "raw/05.png",
+      "time": "2026-12-11T03:04:50.021Z",
+      "tool_return": {
+        "filename": "exec-0684f8f9-95dc-48c6-bbaa-47729a459246.png",
+        "image_mime": "image/png"
+      },
+      "observation": "值班员的掌心指向已核的楼梯，青年转头听；插图不显示也不保证其他路线。"
+    },
+    {
+      "page": 6,
+      "tool": "built-in ImageGen",
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "prompt": "Create ONE fresh full-bleed unlettered warm white paper colored pencil editorial comic illustration, 4:5 portrait, fine graphite contours and soft hatching, no white margins, frame, words, numerals or watermarks. The actual character reference is image 1: a clearly 24-year-old Chinese man, short tousled dark hair, clean youthful cheeks and under-eyes with no dots or beauty marks, sage rolled-sleeve open overshirt, cream T-shirt, straight dark indigo jeans and white low-top sneakers. Image 2 is the fixed two-level atrium scene reference, image 3 is blocking. Preserve geometry and believable hands and grounded feet. Look from the bottom towards the landing, slightly elevated, show his stable complete stance on the upper landing flat floor past the top riser, both shoes completely grounded. Body faces left toward and along the continuous upper corridor to the maroon table at left on the same floor, not toward the dropped side. Face back/side visible only, neither hand crosses railing. Book table and mounted ochre flag peeking through same amber rail; gray-blue post on left.",
+      "attempt": "R007",
+      "adopted": true,
+      "input_refs": [
+        {
+          "path": "02_资产库/01_人物/CHAR-XIAOYAN-YOUNG-V2/reference.png",
+          "sha256": "1364375cdd9fc646b51b48e05d0726728d47313ea0c7afa97ffa01b7c8252931"
+        },
+        {
+          "path": "04_每日创作/2026-12-11/HXM-CLOUD-DOT-009/refs/atrium-master.png",
+          "sha256": "b2fb46aeebf7e929542a3afd3b1f41b33737d90f16faee60435cd042fa1e6405"
+        },
+        {
+          "path": "04_每日创作/2026-12-11/HXM-CLOUD-DOT-009/runs/recovered/04.png",
+          "sha256": "e7b88204b9dc43792763877c2f8747ccf15f56a6b1de7d976760428dd5d64c26"
+        }
+      ],
+      "output_sha256": "edb39607d7f1825f0db34a29c3d11bbc28608f5c65e3dcb7f6a8ec7060490ea9",
+      "output_path": "raw/06.png",
+      "time": "2026-12-11T03:03:56.768Z",
+      "tool_return": {
+        "filename": "exec-83b912c3-9c61-4ce0-add1-98f12a4226f7.png",
+        "image_mime": "image/png"
+      },
+      "observation": "从右侧梯抵达上廊，与同一张暗红桌平层；蓝柱继续通至上层，桌和旗未迁位。"
+    },
+    {
+      "page": 7,
+      "tool": "built-in ImageGen",
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "prompt": "One full-bleed unlettered editorial comic illustration on warm paper in colored pencil with fine graphite, portrait 4:5. FIX ONLY THE CAMERA for image 3: genuine tight near-vertical overhead close-up on the tabletop with its burgundy cloth covering the entire background, no atrium architecture, far railing, flag, stair, window, wall, floor, chair or legs in this macro composition. Only the back/left cropped head and sage shirt sleeve of the 24-year-old Chinese man of image 1 at the lower left as he looks down; one naturally posed left hand flattens the upper left edge of the map; one real right hand with a single graphite pencil touches the paper by the small blue circle for the ground-level column. The central open cream foldout map from image 4 must keep the exact same horizontal geometric line pattern, central vertical fold, blue circle just to the left of the muted maroon table icon, two little cream book rectangles on icon, little staircase at right. Same amount of space between blue circle and icon. Show the beginning of a single short pencil annotation under those two symbols as a simple line, no legible text, numbers or marks that look like writing. A corner of only the nearest short stack of books can be partially visible at the top left, with rest naturally outside the tabletop close-up crop. No architectural background of any kind; leave only physically possible tabletop objects with direct support. No border or text.",
+      "attempt": "R012",
+      "adopted": true,
+      "input_refs": [
+        {
+          "path": "02_资产库/01_人物/CHAR-XIAOYAN-YOUNG-V2/reference.png",
+          "sha256": "1364375cdd9fc646b51b48e05d0726728d47313ea0c7afa97ffa01b7c8252931"
+        },
+        {
+          "path": "04_每日创作/2026-12-11/HXM-CLOUD-DOT-009/refs/atrium-master.png",
+          "sha256": "b2fb46aeebf7e929542a3afd3b1f41b33737d90f16faee60435cd042fa1e6405"
+        },
+        {
+          "path": "04_每日创作/2026-12-11/HXM-CLOUD-DOT-009/runs/R008/07.png",
+          "sha256": "dd9baa55276e26bb31bc680dcbee7f9e7516bca67827a423b2f93cade6089f87"
+        },
+        {
+          "path": "04_每日创作/2026-12-11/HXM-CLOUD-DOT-009/runs/R004/03.png",
+          "sha256": "9d25a6a7b544478ee277f2a97cdbe15629429d9dc3bcbe7c1efbfee0b3040f6d"
+        }
+      ],
+      "output_sha256": "cd45047e5be1a9b7b99f983282ca70f1974ff96b2d31f16f7e2e9e9b9f287c19",
+      "output_path": "raw/07.png",
+      "time": "2026-12-11T03:08:46.839Z",
+      "tool_return": {
+        "filename": "exec-543e8a75-064a-4e76-992a-ca44f00ed327.png",
+        "image_mime": "image/png"
+      },
+      "observation": "把同一折页放到酒红桌布上：蓝圆在桌标左边、右端留梯示意；按画外页文说明补两处信息。"
+    },
+    {
+      "page": 8,
+      "tool": "built-in ImageGen",
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "prompt": "Create ONE fresh full-bleed unlettered warm white paper colored pencil editorial comic illustration, 4:5 portrait, fine graphite contours and soft hatching, no white margins, frame, words, numerals or watermarks. The actual character reference is image 1: a clearly 24-year-old Chinese man, short tousled dark hair, clean youthful cheeks and under-eyes with no dots or beauty marks, sage rolled-sleeve open overshirt, cream T-shirt, straight dark indigo jeans and white low-top sneakers. Image 2 is the fixed two-level atrium scene reference, image 3 is blocking. Preserve geometry and believable hands and grounded feet. The only scene NOT in the atrium. Use image 3 for outdoors and image 1 for character. Cool blue river, tame sunny path, natural warm pencil color. Big concrete road bridge with proper pier supported in river, clearly crosses OVER the separated continuous waterfront walking path. Man stands safely on landward side of rail both feet planted on path, looking across and up at upper deck. No jump, no interaction with rail, no ramp or stair invented, no pedestrians nearby, no text.",
+      "attempt": "R009",
+      "adopted": true,
+      "input_refs": [
+        {
+          "path": "02_资产库/01_人物/CHAR-XIAOYAN-YOUNG-V2/reference.png",
+          "sha256": "1364375cdd9fc646b51b48e05d0726728d47313ea0c7afa97ffa01b7c8252931"
+        },
+        {
+          "path": "04_每日创作/2026-12-11/HXM-CLOUD-DOT-009/refs/atrium-master.png",
+          "sha256": "b2fb46aeebf7e929542a3afd3b1f41b33737d90f16faee60435cd042fa1e6405"
+        },
+        {
+          "path": "04_每日创作/2026-12-11/HXM-CLOUD-DOT-009/runs/recovered/10.png",
+          "sha256": "f7b5f05d4053b8287b8a5d12d4b19306b7e89d38c831c4f957bbbc32466c016e"
+        }
+      ],
+      "output_sha256": "7913acf283c113df735de86c32af0477ffdf11de51488ae7d568015e6366a6f5",
+      "output_path": "raw/08.png",
+      "time": "2026-12-11T03:06:06.827Z",
+      "tool_return": {
+        "filename": "exec-8fdb461c-4fdd-40b4-9850-4cbf4e73a712.png",
+        "image_mime": "image/png"
+      },
+      "observation": "沿河同框可见桥上桥下两条线，但画内没有声称两者直接相通。"
+    },
+    {
+      "page": 9,
+      "tool": "built-in ImageGen",
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "prompt": "Create ONE fresh full-bleed unlettered warm white paper colored pencil editorial comic illustration, 4:5 portrait, fine graphite contours and soft hatching, no white margins, frame, words, numerals or watermarks. The actual character reference is image 1: a clearly 24-year-old Chinese man, short tousled dark hair, clean youthful cheeks and under-eyes with no dots or beauty marks, sage rolled-sleeve open overshirt, cream T-shirt, straight dark indigo jeans and white low-top sneakers. Image 2 is the fixed two-level atrium scene reference, image 3 is blocking. Preserve geometry and believable hands and grounded feet. Wide symmetrical but slightly oblique end shot, revisit the entire atrium from a safe elevated side eye level with right flight still visible from ground to upper landing. Gray-blue post left; same amber rail with one ochre pennant; open lower corridor. Man and the same book-swap table, book stack and dark burgundy cloth stand TOGETHER on the upper level, behind rail. He is holding the closed map relaxed at waist, no reaching, no leaning over rail. His feet rest on upper floor and are not shown where physically occluded. Do not put table either on ledge or lower level.",
+      "attempt": "R010",
+      "adopted": true,
+      "input_refs": [
+        {
+          "path": "02_资产库/01_人物/CHAR-XIAOYAN-YOUNG-V2/reference.png",
+          "sha256": "1364375cdd9fc646b51b48e05d0726728d47313ea0c7afa97ffa01b7c8252931"
+        },
+        {
+          "path": "04_每日创作/2026-12-11/HXM-CLOUD-DOT-009/refs/atrium-master.png",
+          "sha256": "b2fb46aeebf7e929542a3afd3b1f41b33737d90f16faee60435cd042fa1e6405"
+        },
+        {
+          "path": "04_每日创作/2026-12-11/HXM-CLOUD-DOT-009/runs/recovered/08.png",
+          "sha256": "f8c7332b6d514801eba2f8582cf6721ddbaa2e0f60e71f94b043bbfe93113fa6"
+        }
+      ],
+      "output_sha256": "d9b81c924e9ef3c50694af80dffef00df5fee5c9b0bb75af9bffc3afd27a1ee3",
+      "output_path": "raw/09.png",
+      "time": "2026-12-11T03:03:00.041Z",
+      "tool_return": {
+        "filename": "exec-fe694962-c3be-49d0-a2fa-c0d4e7678224.png",
+        "image_mime": "image/png"
+      },
+      "observation": "返回第 4 页的中庭机位，旗帜、桌与四组书叠、左柱和右梯保持，只让人物到达同一层。"
+    }
+  ]
+}

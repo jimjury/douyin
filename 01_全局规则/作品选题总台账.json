@@ -118,7 +118,7 @@
       "mechanism": "二维图省略部分空间信息，直线近不等于实际路径短",
       "boundary": "不从示意图推断无障碍路线已可用，应向现场入口核实",
       "difference": "采用旧池40未立项方向，聚焦二维标记遗漏空间层级。",
-      "status": "in_production",
+      "status": "candidate_unpublished",
       "claimed_by": "cloud-dot",
       "source": "04_主题稿/新批50篇主题策划稿.md",
       "work_id": "HXM-CLOUD-DOT-009"
@@ -1735,9 +1735,32 @@
       "topic_id": "DOT-009",
       "title": "地图上只有一步，现实里却隔着一层楼",
       "path": "04_每日创作/2026-12-11/HXM-CLOUD-DOT-009",
-      "status": "draft",
+      "status": "candidate_unpublished",
       "published": false,
-      "visual_world": {}
+      "visual_world": {
+        "world_key": "BLUE-COLUMN-AMBER-TWO-LEVEL-ATRIUM",
+        "event_key": "FLAT_MAP_HIDES_UPPER_BOOK_SWAP",
+        "primary_setting": "双层图书馆中庭的蓝柱、右端梯和上层栏后的旗与换书桌。",
+        "scene_families": [
+          "楼下空廊与楼上换书层",
+          "活动折页俯视",
+          "桥上桥下道路迁移"
+        ],
+        "core_props": [
+          "淡灰蓝圆柱",
+          "琥珀木护栏和右端梯",
+          "一幅芥黄矮旗",
+          "暗红上层换书桌",
+          "奶油色活动折页"
+        ],
+        "composition_signatures": [
+          "楼下柱边找平面点",
+          "仰看只有上层有桌旗",
+          "全景连接楼梯",
+          "同层补记入口",
+          "护栏内返场"
+        ]
+      }
     }
   ],
   "series": {
