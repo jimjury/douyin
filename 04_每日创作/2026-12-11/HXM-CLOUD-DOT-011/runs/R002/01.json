@@ -1,0 +1,26 @@
+{
+  "run_id": "R002",
+  "page": 1,
+  "tool": "built-in ImageGen",
+  "prompt": "Paint ONE portrait 4:5 unlettered warm ivory paper fine color-pencil and graphite editorial comic. No text, no numbers, no watermark, no border. Use actual character reference image 1 for this clearly 24-year-old Chinese man, tousled short dark hair, youthful clean skin, muted soft sage overshirt rolled sleeves open over cream crew T-shirt, indigo jeans, white low sneakers small ochre detail. Image 2 is the fixed room reference for library panels. Use natural supported poses and accurate hands. Knee-up 3/4 side view from near the left side of the standing lectern. Man stands at left frame turning slightly toward camera so BOTH lower eyelids visible and free from any marks/beauty spots, youthful facial structure exact. Gaze down at ONE narrow flat muted coral quotation strip being held upright in one hand, other hand relaxed at his side or supported near actual front edge, no gesture duplicates. Blank back of strip toward viewer, its one short rule facing him or hidden. On the right part of the SAME actual slanted lapis reading plane: one cream uncropped sheet with central vertical crease and one single gray binder clip at upper edge, one ochre pencil along real fixed lower dark wood rail. No coral strip on tabletop because he holds it. Apricot wall and fixed planted vertical ribbed translucent glass in background. No stage, no loose extra parts.",
+  "references": [
+    "02_资产库/01_人物/CHAR-XIAOYAN-YOUNG-V2/reference.png",
+    "04_每日创作/2026-12-11/HXM-CLOUD-DOT-011/refs/lectern-master.png"
+  ],
+  "reference_sha256": {
+    "02_资产库/01_人物/CHAR-XIAOYAN-YOUNG-V2/reference.png": "1364375cdd9fc646b51b48e05d0726728d47313ea0c7afa97ffa01b7c8252931",
+    "04_每日创作/2026-12-11/HXM-CLOUD-DOT-011/refs/lectern-master.png": "84fa8b02c2fee255bece938f7149f66604629c17898a37cc2efe78aa957ab880"
+  },
+  "model": null,
+  "seed": null,
+  "task_id": null,
+  "time": "2026-12-11T03:30:19.314Z",
+  "request_started": "2026-12-11T03:27:50.177Z",
+  "tool_return": {
+    "filename": "exec-c10f7e21-1d4b-4b8e-8307-73a0f4c8b652.png",
+    "image_mime": "image/png"
+  },
+  "sha256": "edc39c7d4a9432595cf3fe349e7d02669ad63f37a152b7e96d5991fdfde6a89e",
+  "selected": true,
+  "review": "首屏只持珊瑚旧签，完整折页仍夹台右。两只下眼缘与原角色三分之四对照并放大，无孤立暗点。 站立两脚放地，单手托纸、另一手垂落，脚不与烟紫立板碰撞。"
+}

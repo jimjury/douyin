@@ -1,0 +1,26 @@
+{
+  "run_id": "R010",
+  "page": 7,
+  "tool": "built-in ImageGen",
+  "prompt": "Tight preservation edit of image 2, single 4:5 unlettered colored-pencil illustration. Change ONLY the young East Asian man's facial skin. Remove the isolated dark speck/mole on his cheek directly below and to the right of his larger visible eye (on the viewer's right just above mid cheek) and any similarly isolated tiny marks under either eye. Make this small skin area continuous warm peach smooth graphite pencil shading like image 1, no moles or freckles anywhere under either eye. Preserve young man's EXACT 24-year-old identity, expression, gaze, hair, chin, anatomy, limbs, white shoes and open sage rolled overshirt. Absolutely preserve whole other person, wave, door and hinges, feet, wall tiles, perspective and cropping. Do not add new objects or text.",
+  "references": [
+    "02_资产库/01_人物/CHAR-XIAOYAN-YOUNG-V2/reference.png",
+    "04_每日创作/2026-12-11/HXM-CLOUD-DOT-011/runs/R008/07.png"
+  ],
+  "reference_sha256": {
+    "02_资产库/01_人物/CHAR-XIAOYAN-YOUNG-V2/reference.png": "1364375cdd9fc646b51b48e05d0726728d47313ea0c7afa97ffa01b7c8252931",
+    "04_每日创作/2026-12-11/HXM-CLOUD-DOT-011/runs/R008/07.png": "de9fc98f9b5433d51dbf8c70e04b35f49bf72ecade2b97907981c3d243619bbf"
+  },
+  "model": null,
+  "seed": null,
+  "task_id": null,
+  "time": "2026-12-11T03:30:29.191Z",
+  "request_started": "2026-12-11T03:29:38.419Z",
+  "tool_return": {
+    "filename": "exec-ed722833-f4fb-43a1-bf87-beb087d6c948.png",
+    "image_mime": "image/png"
+  },
+  "sha256": "866c40259c3592e3a2ecdfc7bfa242bc7e18ba61660bbd380f101346bbaf45a7",
+  "selected": true,
+  "review": "新场景只确认到场。青年回看举手同伴；修后对照原脸和旧图，眼下杂点已去。 门打开时由所在侧铰链连接，两人手脚各有来源，脚均接地，不挡门。"
+}

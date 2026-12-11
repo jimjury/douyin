@@ -1,0 +1,26 @@
+{
+  "run_id": "R008",
+  "page": 7,
+  "tool": "built-in ImageGen",
+  "prompt": "Paint ONE portrait 4:5 unlettered warm ivory paper fine color-pencil and graphite editorial comic. No text, no numbers, no watermark, no border. Use actual character reference image 1 for this clearly 24-year-old Chinese man, tousled short dark hair, youthful clean skin, muted soft sage overshirt rolled sleeves open over cream crew T-shirt, indigo jeans, white low sneakers small ochre detail. Image 2 is the fixed room reference for library panels. Use natural supported poses and accurate hands. INDEPENDENT TRANSFER EXAMPLE, do NOT reuse room in image 2, show a level ordinary community classroom exterior door. Muted blue-gray glazed tiles or enamel wall trim, one simple off-white single door partly open inward with readable hinge and solid threshold at floor level, warm interior light. A middle-aged East Asian peer in simple gray-brown light coat and neutral trousers near left jamb, one open natural hand lifts briefly as greeting. The young man in original sage shirt and white shoes stands on flat outdoor walkway on the right, torso and head naturally half turning toward peer, small relaxed smile as he answers he's arrived. Both feet plausible standing and weight, no sprint, no other people, nobody holding phone/papers. No lectern, manuscript or stage; no printed door labels, signs, or numbers.",
+  "references": [
+    "02_资产库/01_人物/CHAR-XIAOYAN-YOUNG-V2/reference.png",
+    "04_每日创作/2026-12-11/HXM-CLOUD-DOT-011/refs/lectern-master.png"
+  ],
+  "reference_sha256": {
+    "02_资产库/01_人物/CHAR-XIAOYAN-YOUNG-V2/reference.png": "1364375cdd9fc646b51b48e05d0726728d47313ea0c7afa97ffa01b7c8252931",
+    "04_每日创作/2026-12-11/HXM-CLOUD-DOT-011/refs/lectern-master.png": "84fa8b02c2fee255bece938f7149f66604629c17898a37cc2efe78aa957ab880"
+  },
+  "model": null,
+  "seed": null,
+  "task_id": null,
+  "time": "2026-12-11T03:28:17.149Z",
+  "request_started": "2026-12-11T03:27:50.179Z",
+  "tool_return": {
+    "filename": "exec-3d0d2a71-32b7-4ee9-838e-9a072d260be0.png",
+    "image_mime": "image/png"
+  },
+  "sha256": "de9fc98f9b5433d51dbf8c70e04b35f49bf72ecade2b97907981c3d243619bbf",
+  "selected": false,
+  "review": "青年脸颊有孤立黑点，R010 用人物原参考修复；无新增纹理标记。"
+}

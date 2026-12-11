@@ -1,0 +1,249 @@
+{
+  "scope": "实际采用底图、真实参考、输出回执；淘汰样和理由见 runs。",
+  "pages": [
+    {
+      "page": 1,
+      "tool": "built-in ImageGen",
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "prompt": "Paint ONE portrait 4:5 unlettered warm ivory paper fine color-pencil and graphite editorial comic. No text, no numbers, no watermark, no border. Use actual character reference image 1 for this clearly 24-year-old Chinese man, tousled short dark hair, youthful clean skin, muted soft sage overshirt rolled sleeves open over cream crew T-shirt, indigo jeans, white low sneakers small ochre detail. Image 2 is the fixed room reference for library panels. Use natural supported poses and accurate hands. Knee-up 3/4 side view from near the left side of the standing lectern. Man stands at left frame turning slightly toward camera so BOTH lower eyelids visible and free from any marks/beauty spots, youthful facial structure exact. Gaze down at ONE narrow flat muted coral quotation strip being held upright in one hand, other hand relaxed at his side or supported near actual front edge, no gesture duplicates. Blank back of strip toward viewer, its one short rule facing him or hidden. On the right part of the SAME actual slanted lapis reading plane: one cream uncropped sheet with central vertical crease and one single gray binder clip at upper edge, one ochre pencil along real fixed lower dark wood rail. No coral strip on tabletop because he holds it. Apricot wall and fixed planted vertical ribbed translucent glass in background. No stage, no loose extra parts.",
+      "attempt": "R002",
+      "adopted": true,
+      "input_refs": [
+        {
+          "path": "02_资产库/01_人物/CHAR-XIAOYAN-YOUNG-V2/reference.png",
+          "sha256": "1364375cdd9fc646b51b48e05d0726728d47313ea0c7afa97ffa01b7c8252931"
+        },
+        {
+          "path": "04_每日创作/2026-12-11/HXM-CLOUD-DOT-011/refs/lectern-master.png",
+          "sha256": "84fa8b02c2fee255bece938f7149f66604629c17898a37cc2efe78aa957ab880"
+        }
+      ],
+      "output_sha256": "edc39c7d4a9432595cf3fe349e7d02669ad63f37a152b7e96d5991fdfde6a89e",
+      "output_path": "raw/01.png",
+      "time": "2026-12-11T03:30:19.314Z",
+      "tool_return": {
+        "filename": "exec-c10f7e21-1d4b-4b8e-8307-73a0f4c8b652.png",
+        "image_mime": "image/png"
+      },
+      "observation": "首屏只持珊瑚旧签，完整折页仍夹台右。两只下眼缘与原角色三分之四对照并放大，无孤立暗点。"
+    },
+    {
+      "page": 2,
+      "tool": "built-in ImageGen",
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "prompt": "Local preservation edit, exactly keep image 2 with its standing over-the-shoulder framing, correct hands, lapis surface, center fold, coral slip single line, clip, pencil, wall and glass. The ONLY change: make the cream source sheet contain three groups of exactly THREE closely spaced narrow horizontal gray rules per group, than the currently visible pairs. Copy rule count and spacing from image 3. Keep the rest of image 2, including no visible chair and no seats. NO legible characters or digits; portrait 4:5 colored-pencil.",
+      "attempt": "R013",
+      "adopted": true,
+      "input_refs": [
+        {
+          "path": "02_资产库/01_人物/CHAR-XIAOYAN-YOUNG-V2/reference.png",
+          "sha256": "1364375cdd9fc646b51b48e05d0726728d47313ea0c7afa97ffa01b7c8252931"
+        },
+        {
+          "path": "04_每日创作/2026-12-11/HXM-CLOUD-DOT-011/runs/R011/02.png",
+          "sha256": "3179f6dcd8080fbc89ce4fafabaa666dad180a7712926254232ff3cbb6f8b871"
+        },
+        {
+          "path": "04_每日创作/2026-12-11/HXM-CLOUD-DOT-011/runs/R012/03.png",
+          "sha256": "2a3918e70e3043ad19a20d58f460b4765cf1cbfa5b96722e5839cc231fda3754"
+        }
+      ],
+      "output_sha256": "11458e2538ba8ac009abbc7c018e442b579a30bf70944a1768d713cfaafd3545",
+      "output_path": "raw/02.png",
+      "time": "2026-12-11T03:36:45.313Z",
+      "tool_return": {
+        "filename": "exec-ff201af4-fdcc-4174-a929-c9db7b7cce88.png",
+        "image_mime": "image/png"
+      },
+      "observation": "从站姿左肩后看整页，由前导和转折确认两种声音。三段规则线、中折和单夹均保留。"
+    },
+    {
+      "page": 3,
+      "tool": "built-in ImageGen",
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "prompt": "One portrait 4:5 editorial colored-pencil still life without people or text. Preserve the strong low oblique comparison of image 3: one narrow warm coral quote strip on left with one rule, one unfolded cream source sheet with exactly three groups of gray guide rules and a vertical middle crease in right, held by exact single metal binder clip, one warm ochre pencil on lower wood stop. Fix foreground by removing entire person and all visible hand/arm, and removing the separate extraneous purple foreground block, which is not part of the real stand. Restore the SAME lapis standing lectern with only two straight broad plum side panels running down to rubber feet as shown in image 2, do not create other furniture. If they fall outside the tight close shot, just show the real desk surface and dark wood stop. Keep reed glass, apricot surround from the real set, blue angled perspective, both paper pieces fully on actual slant top with subtle contact shadows. No letters or numbers, no margins or border.",
+      "attempt": "R012",
+      "adopted": true,
+      "input_refs": [
+        {
+          "path": "02_资产库/01_人物/CHAR-XIAOYAN-YOUNG-V2/reference.png",
+          "sha256": "1364375cdd9fc646b51b48e05d0726728d47313ea0c7afa97ffa01b7c8252931"
+        },
+        {
+          "path": "04_每日创作/2026-12-11/HXM-CLOUD-DOT-011/refs/lectern-master.png",
+          "sha256": "84fa8b02c2fee255bece938f7149f66604629c17898a37cc2efe78aa957ab880"
+        },
+        {
+          "path": "04_每日创作/2026-12-11/HXM-CLOUD-DOT-011/runs/R004/03.png",
+          "sha256": "72fde6e4c05181459cdf639c91ae20096249d2cddadc3b534c7722114b73c536"
+        }
+      ],
+      "output_sha256": "2a3918e70e3043ad19a20d58f460b4765cf1cbfa5b96722e5839cc231fda3754",
+      "output_path": "raw/03.png",
+      "time": "2026-12-11T03:32:13.907Z",
+      "tool_return": {
+        "filename": "exec-d49521ec-28ae-476c-921d-06518579c2f4.png",
+        "image_mime": "image/png"
+      },
+      "observation": "低角并排旧签与全段。窄签只有一条示意线，右页保留三组和中央折痕。"
+    },
+    {
+      "page": 4,
+      "tool": "built-in ImageGen",
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "prompt": "Paint ONE portrait 4:5 unlettered warm ivory paper fine color-pencil and graphite editorial comic. No text, no numbers, no watermark, no border. Use actual character reference image 1 for this clearly 24-year-old Chinese man, tousled short dark hair, youthful clean skin, muted soft sage overshirt rolled sleeves open over cream crew T-shirt, indigo jeans, white low sneakers small ochre detail. Image 2 is the fixed room reference for library panels. Use natural supported poses and accurate hands. Closest angled near top-down of SAME cream sheet at RIGHT on SAME slanted lapis-blue lectern. Do not increase the sheets, preserve center crease and single small dark gray binder clip at physical top edge, matte plum furniture edge. Coral strip on left not a new color. He crouches slightly forward naturally, one left hand flattens page lower left margin; one right hand grips a SINGLE ochre colored pencil naturally drawing TWO visible neat thin elliptical outline loops around exactly TWO horizontal gray rule fragments of the middle group. No handwriting or text whatsoever; far paper still has exactly three rule groups. Pencil has moved from bottom rail to right hand, don't show a second pencil. Crop can hide face, retain sage sleeves and part of shoulder.",
+      "attempt": "R005",
+      "adopted": true,
+      "input_refs": [
+        {
+          "path": "02_资产库/01_人物/CHAR-XIAOYAN-YOUNG-V2/reference.png",
+          "sha256": "1364375cdd9fc646b51b48e05d0726728d47313ea0c7afa97ffa01b7c8252931"
+        },
+        {
+          "path": "04_每日创作/2026-12-11/HXM-CLOUD-DOT-011/refs/lectern-master.png",
+          "sha256": "84fa8b02c2fee255bece938f7149f66604629c17898a37cc2efe78aa957ab880"
+        }
+      ],
+      "output_sha256": "8b8c91bfbc115198ce4310235e7e1b03f5eb64d01cead49ed38f13a0eb049a0f",
+      "output_path": "raw/04.png",
+      "time": "2026-12-11T03:31:11.190Z",
+      "tool_return": {
+        "filename": "exec-6deb5af6-0e48-4cff-95fb-d3a861dc0429.png",
+        "image_mime": "image/png"
+      },
+      "observation": "摘句归属明确后圈条件。纸仍同一折页，现有两个赭线椭圆分别沿中部两条条件示意线。"
+    },
+    {
+      "page": 5,
+      "tool": "built-in ImageGen",
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "prompt": "One full bleed portrait 4:5 fine colored-pencil graphite editorial illustration on warm paper. Actual character image 1 and physical reading stand image 2. Image 3 is the ACTUAL current state of the one cream folded original page: EXACT two soft ochre outline ellipses around the paired middle ruled lines, one central fold, one top pewter binder clip. One fixed dark wooden stop at bottom. Existing small coral strip with one short gray line stays upper left. Add only one new pastel mint-share card BELOW the coral strip and to its left, same width as coral but about twice its height, rests flat on lapis surface. No legible words, numbers, watermarks, borders, extra props or furniture. Close angled view of the lapis surface like his view, not a general room view. Show the new pale mint rectangular share card below the coral fragment and the full original at right. Young man's natural right hand holds same SINGLE slim ochre pencil touching end of the second of TWO thin short gray content rules on mint card. Left hand steadies only outer corner of that new card. The old coral shall not be touched and kept a visibly separate one-line object. Keep both distinct; no other pen on stop. His hands and rolled sage sleeves natural, no face or seat or legs in this tight crop.",
+      "attempt": "R006",
+      "adopted": true,
+      "input_refs": [
+        {
+          "path": "02_资产库/01_人物/CHAR-XIAOYAN-YOUNG-V2/reference.png",
+          "sha256": "1364375cdd9fc646b51b48e05d0726728d47313ea0c7afa97ffa01b7c8252931"
+        },
+        {
+          "path": "04_每日创作/2026-12-11/HXM-CLOUD-DOT-011/refs/lectern-master.png",
+          "sha256": "84fa8b02c2fee255bece938f7149f66604629c17898a37cc2efe78aa957ab880"
+        },
+        {
+          "path": "04_每日创作/2026-12-11/HXM-CLOUD-DOT-011/runs/R005/04.png",
+          "sha256": "8b8c91bfbc115198ce4310235e7e1b03f5eb64d01cead49ed38f13a0eb049a0f"
+        }
+      ],
+      "output_sha256": "8b05588b0d7e4383008c030ab1c8f40f46ea1a2efb6f8c0fd04ba45a45822583",
+      "output_path": "raw/05.png",
+      "time": "2026-12-11T03:34:05.847Z",
+      "tool_return": {
+        "filename": "exec-10f1dacd-6c96-404e-abc1-792c8641ab02.png",
+        "image_mime": "image/png"
+      },
+      "observation": "左下加入独立浅青概括卡；左上珊瑚摘签仍一行，右稿双圈仍可见。"
+    },
+    {
+      "page": 6,
+      "tool": "built-in ImageGen",
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "prompt": "One full bleed portrait 4:5 fine colored-pencil graphite editorial illustration on warm paper. Actual character image 1 and physical reading stand image 2. Image 3 is the ACTUAL current state of the one cream folded original page: EXACT two soft ochre outline ellipses around the paired middle ruled lines, one central fold, one top pewter binder clip. One fixed dark wooden stop at bottom. Existing small coral strip with one short gray line stays upper left. Add only one new pastel mint-share card BELOW the coral strip and to its left, same width as coral but about twice its height, rests flat on lapis surface. No legible words, numbers, watermarks, borders, extra props or furniture. Extreme close-up from over shoulder while standing, cropping most folded source out rather than moving it. Show the SAME pale mint share card with two short gray guide lines in its lower half. Its top margin has room, and the same ONE ochre pencil in right hand is in contact exactly with a small open simple pale gray outline tag rectangle at upper left of mint card, clearly separate from the two guidance lines. This rectangle indicates a label without any letters; no text inside. Left hand resting at left edge of mint card plausible. Tail of old coral strip with one gray line remains in upper left background, one sliver of the same cream page visible at right. Keep lapis-blue surface and lower dark wood strip. No hands besides his natural two.",
+      "attempt": "R007",
+      "adopted": true,
+      "input_refs": [
+        {
+          "path": "02_资产库/01_人物/CHAR-XIAOYAN-YOUNG-V2/reference.png",
+          "sha256": "1364375cdd9fc646b51b48e05d0726728d47313ea0c7afa97ffa01b7c8252931"
+        },
+        {
+          "path": "04_每日创作/2026-12-11/HXM-CLOUD-DOT-011/refs/lectern-master.png",
+          "sha256": "84fa8b02c2fee255bece938f7149f66604629c17898a37cc2efe78aa957ab880"
+        },
+        {
+          "path": "04_每日创作/2026-12-11/HXM-CLOUD-DOT-011/runs/R005/04.png",
+          "sha256": "8b8c91bfbc115198ce4310235e7e1b03f5eb64d01cead49ed38f13a0eb049a0f"
+        }
+      ],
+      "output_sha256": "d9fb86d43da6404e0910950048e4d1746e83434a33f56f710056d4f55fba6e5f",
+      "output_path": "raw/06.png",
+      "time": "2026-12-11T03:34:55.894Z",
+      "tool_return": {
+        "filename": "exec-299a7336-2c38-494f-a345-ad3c0ca9263c.png",
+        "image_mime": "image/png"
+      },
+      "observation": "短近保留浅青卡两短线，左上新增“小框”示意概括标签，未写成原话引号。"
+    },
+    {
+      "page": 7,
+      "tool": "built-in ImageGen",
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "prompt": "Tight preservation edit of image 2, single 4:5 unlettered colored-pencil illustration. Change ONLY the young East Asian man's facial skin. Remove the isolated dark speck/mole on his cheek directly below and to the right of his larger visible eye (on the viewer's right just above mid cheek) and any similarly isolated tiny marks under either eye. Make this small skin area continuous warm peach smooth graphite pencil shading like image 1, no moles or freckles anywhere under either eye. Preserve young man's EXACT 24-year-old identity, expression, gaze, hair, chin, anatomy, limbs, white shoes and open sage rolled overshirt. Absolutely preserve whole other person, wave, door and hinges, feet, wall tiles, perspective and cropping. Do not add new objects or text.",
+      "attempt": "R010",
+      "adopted": true,
+      "input_refs": [
+        {
+          "path": "02_资产库/01_人物/CHAR-XIAOYAN-YOUNG-V2/reference.png",
+          "sha256": "1364375cdd9fc646b51b48e05d0726728d47313ea0c7afa97ffa01b7c8252931"
+        },
+        {
+          "path": "04_每日创作/2026-12-11/HXM-CLOUD-DOT-011/runs/R008/07.png",
+          "sha256": "de9fc98f9b5433d51dbf8c70e04b35f49bf72ecade2b97907981c3d243619bbf"
+        }
+      ],
+      "output_sha256": "866c40259c3592e3a2ecdfc7bfa242bc7e18ba61660bbd380f101346bbaf45a7",
+      "output_path": "raw/07.png",
+      "time": "2026-12-11T03:30:29.191Z",
+      "tool_return": {
+        "filename": "exec-ed722833-f4fb-43a1-bf87-beb087d6c948.png",
+        "image_mime": "image/png"
+      },
+      "observation": "新场景只确认到场。青年回看举手同伴；修后对照原脸和旧图，眼下杂点已去。"
+    },
+    {
+      "page": 8,
+      "tool": "built-in ImageGen",
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "prompt": "Local preservation edit of image 2. Change ONLY the small symbol at the upper-left of the pale green summary note. Replace the tag shape with hole by a single small thin empty rectilinear four-corner rectangular outline, with no interior dot, exactly as shown on pale-green note in image 3. Preserve whole image 2 including flat two colored notes, exactly two existing gray lines on the note, large cream folded paper 2 ochre ellipses, one pencil supported by fixed brown rail, all correct colors and paneled feet/glass. NO person, NO text, NO numbers or additional graphics. Single 4:5 vertical colored-pencil comic.",
+      "attempt": "R014",
+      "adopted": true,
+      "input_refs": [
+        {
+          "path": "02_资产库/01_人物/CHAR-XIAOYAN-YOUNG-V2/reference.png",
+          "sha256": "1364375cdd9fc646b51b48e05d0726728d47313ea0c7afa97ffa01b7c8252931"
+        },
+        {
+          "path": "04_每日创作/2026-12-11/HXM-CLOUD-DOT-011/runs/R009/08.png",
+          "sha256": "6a1efe6b1d08adf819d3465b978878050cfd2d7b3faa528a7fb115f8e721d296"
+        },
+        {
+          "path": "04_每日创作/2026-12-11/HXM-CLOUD-DOT-011/runs/R007/06.png",
+          "sha256": "d9fb86d43da6404e0910950048e4d1746e83434a33f56f710056d4f55fba6e5f"
+        }
+      ],
+      "output_sha256": "3a78ac534f248ee2248d97bf7b3a3dece0619539ba47a29257c6c69f9f2518bf",
+      "output_path": "raw/08.png",
+      "time": "2026-12-11T03:36:16.705Z",
+      "tool_return": {
+        "filename": "exec-929d0b46-4486-4627-83f3-375da0551a8c.png",
+        "image_mime": "image/png"
+      },
+      "observation": "回同一斜台，旧珊瑚一行、新浅青两行和左上矩形、右稿两圈保持，单笔回挡条。"
+    }
+  ]
+}

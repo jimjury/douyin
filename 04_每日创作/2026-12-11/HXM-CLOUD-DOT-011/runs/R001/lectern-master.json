@@ -1,0 +1,18 @@
+{
+  "run_id": "R001",
+  "tool": "built-in ImageGen",
+  "prompt": "Single portrait 4:5 UNLETTERED warm ivory paper colored-pencil editorial comic set reference. No characters. Reading salon proofreading nook, NOT lecture hall or performance stage. Low-intimacy pale apricot warm plaster room corner with a matte WIDE single lapis-blue freestanding standing-height slanted reading lectern, solid plum side panels and supported down to dark rubber feet, physically credible as a private proofreading stand. A fixed slim horizontal dark wood stop strip across its lower reading edge to support sheets. Immediately BEHIND, one narrow tall textured translucent reeded frosted-glass divider, its matte aluminum frame planted on floor; off to side, pale terrazzo warm gray skirting and floor. No change of floor level, no rail, no table, no other furniture. Three editorial study props precisely: on the LEFT part of the reading surface a single slim, small muted coral rectangular quotation slip, with one unobtrusive neutral gray horizontal short rule only, well supported above lip; on the RIGHT, a single larger cream document unfolded on a vertical central crease, with three groups of faint thin gray horizontal layout rules, zero decorative writing, and clipped top with one small dark pewter binder clip. One muted ochre colored pencil lying just along the bottom stop, not over paper. Show readable shape difference and generous depth, deliberately leave no text, numbers, letters, watermarks, border or frame. Off-angle viewpoint from front-left, soft neutral window light, no bookcase/books, no microphone, no projector, no plants. The clip, slip and paper rest on real surfaces; no floating objects.",
+  "references": [],
+  "reference_sha256": {},
+  "model": null,
+  "seed": null,
+  "task_id": null,
+  "selected": true,
+  "sha256": "84fa8b02c2fee255bece938f7149f66604629c17898a37cc2efe78aa957ab880",
+  "time": "2026-12-11T03:26:54.461Z",
+  "tool_return": {
+    "filename": "exec-2700bd3f-4baa-4d43-8e76-60e651417322.png",
+    "image_mime": "image/png"
+  },
+  "review": "实看钴蓝缓斜台固定烟紫支撑与落地橡胶脚，竖肋玻璃在后，原稿由单夹和底面支撑，珊瑚签平贴，铅笔靠深木挡条。无人物。"
+}
