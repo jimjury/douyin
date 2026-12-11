@@ -1,0 +1,24 @@
+{
+  "run_id": "R001",
+  "page": null,
+  "tool": "built-in ImageGen",
+  "model": null,
+  "seed": null,
+  "task_id": null,
+  "prompt": "Original 4:5 portrait colored-pencil warm white paper with muted tactile graphite hatching, an empty community paper-construction workshop end of a long narrow straight rectangular DARK WALNUT brown workbench, solid tabletop, supported by EXACTLY two separate dark sage-gray inverted V / A-frame trestles on pale tan linoleum. Each trestle naturally bears one end and touches the ground, two legs with one crossbar, no additional stand or shelf. Three quarter close view from one narrow end, lens a little above tabletop so front long edge, upper surface and both trestle supports are readable. Pale warm gray plaster wall in background, indirect narrow side-window daylight with subtle diagonal sunlight patch. The top is entirely EMPTY, no paper objects, no tools, no people, no furniture behind, no words, no borders or logos. This is an environmental architecture master for a separate paper tutorial scene; the attached diagram is to indicate the small pale ochre and lilac cards to be introduced later, do NOT draw them in this image. It should NOT look like a circular table, platform/plinth, auditorium, desk with drawers, exhibition, or panel on a floor mat. Harmonious mellow graphite composition, physically believable bench, quiet environment, plausible standing work height.",
+  "input_refs": [
+    {
+      "path": "04_每日创作/2026-12-11/HXM-CLOUD-DOT-018/refs/slot-orientation-diagram.png",
+      "sha256": "a1ffa45dde7c436535c0440f569c308fa2b4b7cee931fc767d69ce3734a6812b"
+    }
+  ],
+  "time": "2026-12-11T08:50:40.898406+00:00",
+  "output_path": "runs/R001/walnut-trestle-master.png",
+  "output_sha256": "210983090c7b329509fd7f4b8bfb71027195a2a15434f5a50fd60118d7179be7",
+  "tool_return": {
+    "filename": "exec-0c84a1b3-5339-4c5c-8b8b-6b71ad37e2ef.png",
+    "image_mime": "image/png"
+  },
+  "selected": true,
+  "review": "实见单片深胡桃狭长矩形台面与分开的两个暗灰绿 A 支架，每个有一条横撑及两落地脚。淡灰墙和左向窗光，无人物、纸或其他架。"
+}
