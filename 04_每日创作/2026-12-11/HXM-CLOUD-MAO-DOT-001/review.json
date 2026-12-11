@@ -1,0 +1,170 @@
+{
+  "status": "passed",
+  "actual_images_viewed": true,
+  "reviewed_at_utc": "2026-12-11T06:38:52.297Z",
+  "plan_sha256": "82d5bd3fc880c17eaa708c6ba9c7777fa22382fc988b75fff6c7c92aa902fa32",
+  "manifest_sha256": "27e6df5e98bfd83f838b0bb9ca96cd4e360690ada4e4d6b9a32f02777538810e",
+  "pages": [
+    {
+      "page": 1,
+      "sha256": "0ea3705c8852775059faea36d8f8f20f8218eabdde4498ff9524182a7371dbee",
+      "observation": "封面只有三摞材料，把问题成立于物证和困惑，不先宣告解决。",
+      "physical_evidence": "两手放在身体两侧；两只帆布鞋的鞋底连到地面投影，纸摞平落台面，桌四脚可辨。"
+    },
+    {
+      "page": 2,
+      "sha256": "7f1847cac4f84622d46b099e1d5d2050eeef1e66c49c815478b430239cecefc6",
+      "observation": "把问题收窄到提交之后；折页、接件盘、空圈各只代表流程一处。",
+      "physical_evidence": "钢蓝接件盘空边与浅纸相接；三物都压在梅灰垫上，箭头单向，不是独立浮件。"
+    },
+    {
+      "page": 3,
+      "sha256": "7a11ff8d4470d64a678b39d033991ce00d392fbd6f6c7d0e892daf35f47f4efa",
+      "observation": "俯拍同序呈珊瑚陶碗、灰蓝表与燕麦到场网格，正文分别说出可知范围。",
+      "physical_evidence": "三叠分开不重叠，每叠边线和短触影落在桦木纹上；只露台面不上桌腿。"
+    },
+    {
+      "page": 4,
+      "sha256": "7497d9961d1d948f28b4346b063ca5d0eb016895b9c37984e48e1fda1a38594c",
+      "observation": "用熟悉的接件盘及空心青圈刻意留下提交后的问号，没有把缺口画成成功。",
+      "physical_evidence": "接件盘底和浅环卡压在同一垫面，左侧开表纸因近景从画框外退出；箭头方向连续。"
+    },
+    {
+      "page": 5,
+      "sha256": "c6e4c31c613f750fd51d3e560a1586ec5382784484b0088e3676a9cee6a97b4c",
+      "observation": "仅画其中一次匿名试填；文案归纳两次。提交标记和逐渐透明的提示条可区分。",
+      "physical_evidence": "左手贴裸桌、右手贴唯一鼠标，站姿两足及椅后两棕鞋接地，椅面压住衣裤；显示器连桌底座。"
+    },
+    {
+      "page": 6,
+      "sha256": "e7d30506275c5e10f6c131cfad814f9d19a02d235d8eb0bfe000e87a7c93140e",
+      "observation": "同屏保全提交图标，仅用持续下一步替代短淡条；新面板图形表现提案，并非效果测量。",
+      "physical_evidence": "三颗按钮、烟蓝外框和单底座延续P5；底座接桌无缝，近景裁于桌腿中部且完整展示显示器。"
+    },
+    {
+      "page": 7,
+      "sha256": "5984c63a169e602db01aa2b56b180d3677bbe4a6f0281c9c56f736a3a56f780e",
+      "observation": "两空点是试填观察量，另一张卡保留正式人群未知，未画达成百分比。",
+      "physical_evidence": "两卡内图标印在卡面，平贴梅灰垫，中间明确空隙；没有被误当作读数的刻度。"
+    },
+    {
+      "page": 8,
+      "sha256": "2ee14b60953c8a567e66dd726ed64e1d1b906fc4fe53bb40ef6bd39ea685d8f3",
+      "observation": "篇名和意译由排版呈现，空白素册不是原文伪造，阅读空间另立。",
+      "physical_evidence": "明确从左后侧看；臀部落浅软椅面、两鞋见着地底；左掌压桌，右掌落裤腿，书脊近端朝阅读者。"
+    },
+    {
+      "page": 9,
+      "sha256": "1533e672990aa0a40042765a54e2677caaf04840e8480e86d1304b8cbb229b7a",
+      "observation": "回到同一室，同序三摞一张未加；新划出的空框回答先找哪一个证据缺口。",
+      "physical_evidence": "鞋底压干地，双手与桌角分开；矩形线与浅桦木面透视相合，没有厚度或第四叠纸。"
+    }
+  ],
+  "transitions": [
+    {
+      "from": 1,
+      "to": 2,
+      "observation": "开篇三摞材料的困惑转换为提交后的一问；从实物桌进入流程示意，不当作同一桌。"
+    },
+    {
+      "from": 2,
+      "to": 3,
+      "observation": "流程示意提出检视区间，第三页回桦木台检查现有资料范围，三种颜色仍按P1。"
+    },
+    {
+      "from": 3,
+      "to": 4,
+      "observation": "第三页三个已有答案转到P2已建立的末两个流程节点；接盘够确认提交，空圈保留未观察。"
+    },
+    {
+      "from": 4,
+      "to": 5,
+      "observation": "从未记录的一格走到两次虚构试填，P5只是其中一次画面；两个戏中角色不是两个测试结果。"
+    },
+    {
+      "from": 5,
+      "to": 6,
+      "observation": "同一蓝屏外框、设备按钮与底座可对应；提交仍在，唯一有意义的界面改变是短暂提示改持续面板。"
+    },
+    {
+      "from": 6,
+      "to": 7,
+      "observation": "刚提出的改法切到两例和正式人群的证据区分；P7不使用勾号，避免宣称测试已验证新设计。"
+    },
+    {
+      "from": 7,
+      "to": 8,
+      "observation": "由现代试填范围退到独立文献阅读镜头；P8正文标明现代应用而不替引用造字。"
+    },
+    {
+      "from": 8,
+      "to": 9,
+      "observation": "从阅读回到同一孔板桌三摞同序；主人公换侧看清空框，并没有增加一种证据。"
+    }
+  ],
+  "criteria": {
+    "depth": {
+      "status": "passed",
+      "evidence": "P2把问法收窄，P3不是扔掉既有材料，而说明每类材料各覆盖何处；P5举出两个仅限模拟的观察，P6选择验证方向，P7限制外推。"
+    },
+    "hook": {
+      "status": "passed",
+      "evidence": "P1三摞在眼前而无答案，P2立刻明确是哪一问，P3实际逐叠回答哪些别的问题；不以反复悬念占页。"
+    },
+    "payoff": {
+      "status": "passed",
+      "evidence": "P9返回三摞，旁边仅增真实留白框，以先对应每条材料和问题、再观察空格收束。"
+    },
+    "anatomy": {
+      "status": "passed",
+      "evidence": "已打开P1/P5/P8/P9完整成图比对C卷、赭衣青裤、坐站及近远脚，无混主系列人物或角色名。"
+    },
+    "physical": {
+      "status": "passed",
+      "evidence": "P5已去掉第二只鼠标并打开修后全图，在桌面、座面及脚底各找到唯一接触；P8转书并保持掌在桌面和膝上。"
+    },
+    "continuity": {
+      "status": "passed",
+      "evidence": "P1/P3/P9核对白碗珊瑚海报、蓝表和燕麦簿；P2/P4接盘及空圈一致，P5/P6蓝屏底座、三钮和旧提交图标对应。"
+    },
+    "typography": {
+      "status": "passed",
+      "evidence": "九张1086×1448逐张读过，黑文青绿收行、薄框与页脚未裁；关键页实看390像素静态预览，不等同抖音真机测试。"
+    },
+    "novelty": {
+      "status": "passed",
+      "evidence": "处置前的观察缺口借陶艺来稿转为可见性试填；与路线复原、未发现的范围与同源引文问题不重合。"
+    }
+  },
+  "defects": [
+    {
+      "page": 3,
+      "status": "closed",
+      "rejected_attempt": "R004",
+      "adopted_attempt": "R006",
+      "problem": "俯看画面露桌腿，尚非计划的台面正俯。",
+      "resolution": "重新用正俯台面画三摞，P3终图不见桌腿，保留P1同序。"
+    },
+    {
+      "page": 5,
+      "status": "closed",
+      "rejected_attempt": "R005",
+      "adopted_attempt": "R007",
+      "problem": "操作者两手下各错误生成一只鼠标。",
+      "resolution": "P5终图左手贴桌、右手一鼠标，椅、双足及屏幕关系仍可辨。"
+    },
+    {
+      "page": 8,
+      "status": "closed",
+      "rejected_attempt": "R012",
+      "adopted_attempt": "R013",
+      "problem": "素册方向偏向镜头，未能体现阅读者方向。",
+      "resolution": "改左后过肩视角，打开修后终图见书页朝阅读侧、视线向下，手书不重叠。"
+    }
+  ],
+  "douyin_preview": "pending",
+  "phone_feed_check": "pending",
+  "audio_listening_and_license": "pending",
+  "ai_label_check": "pending",
+  "published": false
+}

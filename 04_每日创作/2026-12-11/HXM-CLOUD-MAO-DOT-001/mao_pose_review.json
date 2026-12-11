@@ -1,0 +1,106 @@
+{
+  "status": "passed",
+  "manifest_sha256": "27e6df5e98bfd83f838b0bb9ca96cd4e360690ada4e4d6b9a32f02777538810e",
+  "pages": [
+    {
+      "page": 1,
+      "sha256": "0ea3705c8852775059faea36d8f8f20f8218eabdde4498ff9524182a7371dbee",
+      "head_neck": "头面微转右侧，前额C卷与右转颈口连贯。",
+      "shoulders_arms": "左右肩随身体转右，袖筒完整接两条自然垂臂。",
+      "torso_pelvis": "骨盆在上身正下方，站立未靠桌借力。",
+      "knees_feet": "两裤管分别连鞋，近脚朝前外展、远脚同体向右。",
+      "ground_support": "双鞋底各有浅影连到干地，四腿桌也各自落地。",
+      "hand_object_contact": "两手不拿物，不抓桌，手掌外缘和裤线分离。",
+      "gaze_object_orientation": "脸面及瞳向台侧，采用困惑表情而不声称在读细字。"
+    },
+    {
+      "page": 2,
+      "sha256": "7f1847cac4f84622d46b099e1d5d2050eeef1e66c49c815478b430239cecefc6",
+      "head_neck": "本页为流程物件俯拍，不出现人头和颈部。",
+      "shoulders_arms": "三件道具均无人介入，无肩臂或局部人形。",
+      "torso_pelvis": "梅灰垫上只有纸件与接盘，无人体躯干。",
+      "knees_feet": "俯拍范围不存在腿脚，不以箭头暗示人物动作。",
+      "ground_support": "平垫落在暖白面上，三个节点均有短触影。",
+      "hand_object_contact": "无人手；折纸、接件纸、环卡的重力支撑清楚。",
+      "gaze_object_orientation": "从展开纸到收件盘，再指向仍空的圈，从左向右读。"
+    },
+    {
+      "page": 3,
+      "sha256": "7a11ff8d4470d64a678b39d033991ce00d392fbd6f6c7d0e892daf35f47f4efa",
+      "head_neck": "故意取正俯物证，台面里没有头脸或人影。",
+      "shoulders_arms": "纸摞近景不出现肩袖，三叠均未被拿起。",
+      "torso_pelvis": "只见桦木纹和纸张，没有身体或人形倒影。",
+      "knees_feet": "所有腿脚连同家具框外，没有裁出残肢。",
+      "ground_support": "三叠纸底沿，各与台面有短接触阴影。",
+      "hand_object_contact": "手不入镜，三叠上页不翘落下，不作虚握。",
+      "gaze_object_orientation": "碗海报、蓝表、到场簿同次序，图案朝观察者。"
+    },
+    {
+      "page": 4,
+      "sha256": "7497d9961d1d948f28b4346b063ca5d0eb016895b9c37984e48e1fda1a38594c",
+      "head_neck": "P2流程换近景，本页仍没有人物头颈。",
+      "shoulders_arms": "只有灰蓝盘与圆环卡，外框不出现人体肩臂。",
+      "torso_pelvis": "梅灰垫取低斜视角，场内没有任何躯干。",
+      "knees_feet": "人物没有参与，本页不涉及腿脚或隐蔽站姿。",
+      "ground_support": "接盘外底和卡左下沿分别压在同一梅灰垫。",
+      "hand_object_contact": "没有手持部件，盘纸贴底，卡片不悬空。",
+      "gaze_object_orientation": "原箭头向右指空圈，两纸边随同一镜头走向。"
+    },
+    {
+      "page": 5,
+      "sha256": "c6e4c31c613f750fd51d3e560a1586ec5382784484b0088e3676a9cee6a97b4c",
+      "head_neck": "站、坐的两人都侧向右，坐者发髻后伸不遮颈向。",
+      "shoulders_arms": "赭衣站者垂双臂；坐者双肘各连向可见掌。",
+      "torso_pelvis": "站者躯干自然直立；坐者骨盆实际压在椅座上。",
+      "knees_feet": "坐者两腿屈膝向桌，棕鞋远近分开；站者双鞋可见。",
+      "ground_support": "地面有四鞋落地影，椅与桌支脚未悬。",
+      "hand_object_contact": "操作者左手贴台面，右手接唯一鼠标；站者双手空。",
+      "gaze_object_orientation": "屏幕的有框正面确实对向坐者，旁观者在其左后。"
+    },
+    {
+      "page": 6,
+      "sha256": "e7d30506275c5e10f6c131cfad814f9d19a02d235d8eb0bfe000e87a7c93140e",
+      "head_neck": "屏幕空镜，完整显示器周边无头颈和人影。",
+      "shoulders_arms": "视角从操作者方向看图标，未在边缘留下肩臂。",
+      "torso_pelvis": "图面只含桌、显示器及其单支柱，没有人体。",
+      "knees_feet": "取设备近景非人体裁剪，不出现膝脚。",
+      "ground_support": "蓝色显示器固定支柱连到底托，底托落桌有影。",
+      "hand_object_contact": "没有手/鼠标入镜，操作提示属屏内图形非伸出物。",
+      "gaze_object_orientation": "带三点按钮的屏正面朝读者；门箭头横向读。"
+    },
+    {
+      "page": 7,
+      "sha256": "5984c63a169e602db01aa2b56b180d3677bbe4a6f0281c9c56f736a3a56f780e",
+      "head_neck": "档案式两卡，放大镜内的两点不是人脸。",
+      "shoulders_arms": "两张卡并列，没有手臂或袖口伸入画面。",
+      "torso_pelvis": "镜头专观卡面证据，无人坐、走或靠垫。",
+      "knees_feet": "卡面无脚，深色垫的实边与地面不混淆。",
+      "ground_support": "两张卡四角都落在垫上，后缘有短浅影。",
+      "hand_object_contact": "放大镜是左卡内图形，不是有人扶的悬空道具。",
+      "gaze_object_orientation": "左右卡分开，相机观测的是不同证据状态。"
+    },
+    {
+      "page": 8,
+      "sha256": "2ee14b60953c8a567e66dd726ed64e1d1b906fc4fe53bb40ef6bd39ea685d8f3",
+      "head_neck": "左后方看到耳、侧颊与较低的头朝铺开的册。",
+      "shoulders_arms": "近臂自然弯落膝面，远臂落桌，肩袖没有穿帮。",
+      "torso_pelvis": "上身微前倾但臀和大腿仍坐实在浅色椅垫。",
+      "knees_feet": "两小腿屈下朝右，深青卷边下两鞋方向相配。",
+      "ground_support": "两鞋外缘真实落地，近椅腿与桌腿各有地影。",
+      "hand_object_contact": "左掌实贴台面且与书有间隔，右手贴裤腿。",
+      "gaze_object_orientation": "空白册靠人物一端可读，草图没有正对镜头的伪字。"
+    },
+    {
+      "page": 9,
+      "sha256": "1533e672990aa0a40042765a54e2677caaf04840e8480e86d1304b8cbb229b7a",
+      "head_neck": "C卷与近耳可见，头自右侧自然低向桌前空位。",
+      "shoulders_arms": "左右臂放松垂在身体边，两袖与手不粘桌或衣侧。",
+      "torso_pelvis": "躯干朝左前方，骨盆在两腿上，没有越台借力。",
+      "knees_feet": "两裤管清楚独立，鞋同侧或轻微外展无反折。",
+      "ground_support": "左两色鞋平落干地，四腿桌在各自位置真实支撑。",
+      "hand_object_contact": "双手空且不触桌面，空框是桌面线不是纸件。",
+      "gaze_object_orientation": "视线落向桌内前侧，自身位置改右并不镜像纸堆。"
+    }
+  ],
+  "scope": "逐张打开实际九张终稿后记录。无人物页按空镜观察，不假填身体证据。"
+}
