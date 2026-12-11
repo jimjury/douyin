@@ -1,0 +1,28 @@
+{
+  "run_id": "R013",
+  "page": 2,
+  "tool": "built-in ImageGen",
+  "prompt": "Local preservation edit, exactly keep image 2 with its standing over-the-shoulder framing, correct hands, lapis surface, center fold, coral slip single line, clip, pencil, wall and glass. The ONLY change: make the cream source sheet contain three groups of exactly THREE closely spaced narrow horizontal gray rules per group, than the currently visible pairs. Copy rule count and spacing from image 3. Keep the rest of image 2, including no visible chair and no seats. NO legible characters or digits; portrait 4:5 colored-pencil.",
+  "references": [
+    "02_资产库/01_人物/CHAR-XIAOYAN-YOUNG-V2/reference.png",
+    "04_每日创作/2026-12-11/HXM-CLOUD-DOT-011/runs/R011/02.png",
+    "04_每日创作/2026-12-11/HXM-CLOUD-DOT-011/runs/R012/03.png"
+  ],
+  "reference_sha256": {
+    "02_资产库/01_人物/CHAR-XIAOYAN-YOUNG-V2/reference.png": "1364375cdd9fc646b51b48e05d0726728d47313ea0c7afa97ffa01b7c8252931",
+    "04_每日创作/2026-12-11/HXM-CLOUD-DOT-011/runs/R011/02.png": "3179f6dcd8080fbc89ce4fafabaa666dad180a7712926254232ff3cbb6f8b871",
+    "04_每日创作/2026-12-11/HXM-CLOUD-DOT-011/runs/R012/03.png": "2a3918e70e3043ad19a20d58f460b4765cf1cbfa5b96722e5839cc231fda3754"
+  },
+  "model": null,
+  "seed": null,
+  "task_id": null,
+  "time": "2026-12-11T03:36:45.313Z",
+  "request_started": "2026-12-11T03:35:40.759Z",
+  "tool_return": {
+    "filename": "exec-ff201af4-fdcc-4174-a929-c9db7b7cce88.png",
+    "image_mime": "image/png"
+  },
+  "sha256": "11458e2538ba8ac009abbc7c018e442b579a30bf70944a1768d713cfaafd3545",
+  "selected": true,
+  "review": "从站姿左肩后看整页，由前导和转折确认两种声音。三段规则线、中折和单夹均保留。 食指轻落两组之间的纸边，没有穿透；同一笔仍由深木挡条承托。"
+}
