@@ -1,0 +1,18 @@
+{
+  "run_id": "R001",
+  "tool": "built-in ImageGen",
+  "prompt": "Single unlettered vertical 4:5 editorial comic environment master, finely detailed colored pencil and restrained graphite cross-hatching on warm ivory paper. A tiny single-level community botanical reference alcove, close enclosed space, NOT a stage, an atrium, a long corridor, an arch or a room with stairs. Camera at viewer shoulder level diagonally into corner. Left is one low deep-olive wall-mounted box bookshelf (real sturdy wood at convenient waist height) with exactly two visible rectangular compartments side by side, three anonymous cream and gray reference books upright in its left compartment and entirely empty right compartment. Below shelf: visible matte pale lichen-green small square ceramic tiles, ivory plaster above across full wall. Right of shelf, one flat-top narrow pale birch built-in consult plinth at waist level with integrated support reaching the floor, close to the wall, no separate table or chair. On the top rests a SINGLE thick charcoal teal cloth community collection catalog binder, closed, with exactly one small ivory tab and one sage tab peeking from the fore-edge, front corner rounded, no title marking. Just inside a glass opening off-frame right, soft neutral indirect daylight on beige linoleum floor, no large window shown. Shelf and plinth readable as separate search locations within same compact framed nook. Quiet small-scale municipal interior. No people, no plant ornaments, desks, signs, ladder, doors, mail slot, rails, flags, written text, numbers, stickers, frames or margins. An honest finished environment reference with believable construction. Muted lichen, light birch and charcoal teal palette.",
+  "references": [],
+  "reference_sha256": {},
+  "model": null,
+  "seed": null,
+  "task_id": null,
+  "selected": true,
+  "sha256": "c359df67bc6aa761393fa127c1dba63fe6560721611aa23e09ff0a5f4bfe13df",
+  "time": "2026-12-11T03:16:01.414Z",
+  "tool_return": {
+    "filename": "exec-dcd7cf5a-428e-4b98-8296-1edbf9b69750.png",
+    "image_mime": "image/png"
+  },
+  "review": "实图见深橄榄架左格三册、右格空，目录双色页签平放桦木台，台脚接地，浅苔绿方砖无歧义。无人物，保留为实参场景母版。"
+}

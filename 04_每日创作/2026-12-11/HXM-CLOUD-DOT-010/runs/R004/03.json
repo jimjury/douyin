@@ -1,0 +1,26 @@
+{
+  "run_id": "R004",
+  "page": 3,
+  "tool": "built-in ImageGen",
+  "prompt": "One vertical full-bleed 4:5 warm ivory color-pencil/graphite comic, no text or digits. Draw same fixed shallow two-compartment olive reference bookshelf and supported birch consult plinth in exact same positions and colors as image 2. Camera looking from the young man's rear RIGHT at a slight separate angle, view shelves and top of closed charcoal teal catalog together, cream and sage tabs as reference. Youth of the actual image 1, 24 years old Chinese, sage rolled overshirt cream T-shirt dark jeans white sneakers, seen from behind on LEFT, shoulders and hips turn toward the open empty RIGHT compartment, arms hang naturally at his sides, does not touch shelf or enter desk. Left compartment retains the SAME three upright neutral books in the same order, right compartment empty. No person by the plinth; the librarian is cropped out right. No new shelves, props or chairs. Do not hide the visual distinction between the empty bay and closed finding aid.",
+  "references": [
+    "02_资产库/01_人物/CHAR-XIAOYAN-YOUNG-V2/reference.png",
+    "04_每日创作/2026-12-11/HXM-CLOUD-DOT-010/refs/catalog-alcove-master.png"
+  ],
+  "reference_sha256": {
+    "02_资产库/01_人物/CHAR-XIAOYAN-YOUNG-V2/reference.png": "1364375cdd9fc646b51b48e05d0726728d47313ea0c7afa97ffa01b7c8252931",
+    "04_每日创作/2026-12-11/HXM-CLOUD-DOT-010/refs/catalog-alcove-master.png": "c359df67bc6aa761393fa127c1dba63fe6560721611aa23e09ff0a5f4bfe13df"
+  },
+  "model": null,
+  "seed": null,
+  "task_id": null,
+  "time": "2026-12-11T03:20:30.628Z",
+  "request_started": "2026-12-11T03:19:16.861Z",
+  "tool_return": {
+    "filename": "exec-7ae15849-f3de-41c0-95b5-1faf9b3c2315.png",
+    "image_mime": "image/png"
+  },
+  "sha256": "1911670259197fc58a3e5793b86dbd7ff077e611797448a76088f1ec7a9cdc22",
+  "selected": true,
+  "review": "转向肩后，左三册、空右格与右侧合上目录同框，两个查验入口均可辨认。 两手收下站定，无越过木架；书架贴墙，查阅台侧板接地。"
+}
