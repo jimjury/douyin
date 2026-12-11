@@ -12,11 +12,17 @@
   "task_id": null,
   "selected": true,
   "review": "大图检查：可见拇指捏卡右上角，指节和折回手指自然，灰蓝袖口、暖白单卡、橙箱黑单槽延续 P01；卡仍在槽上而未穿入，手离箱顶。原稿采用，后续与 P03 和其他返场复核。",
-  "output_hint": "Generated images are saved to /workspace/scratch/e3986c1eca28/generated_images as /workspace/scratch/e3986c1eca28/generated_images/exec-c333b37e-62db-486c-b26f-54fecc06db48.png by default.\nIf you need to use a generated image at another path, copy it and leave the original in place unless the user explicitly asks you to delete it.\nThe generated image is already displayed to the user. There is no need to render it in the final response as a Markdown image or file link.",
   "sha256": "beebe4b51a59a474f020813a4b71df9ab69c7a437521fe517174c403f485919b",
   "reference_sha256": {
     "runs/R003/01.png": "acdcfa448e66fc4fc2bbb33340c130523392365ad711bed14b16caf96d69b96a",
     "refs/exit-master.png": "c1a822adb4e854cf592783ad52076be282369a48c65ee5c071488bbb863017e0"
   },
-  "reviewed_at_utc": "2026-12-11T01:20:03.590783+00:00"
+  "reviewed_at_utc": "2026-12-11T01:20:03.590783+00:00",
+  "tool_return": {
+    "image_received": true,
+    "format": "PNG",
+    "model_reported": false,
+    "seed_reported": false,
+    "task_id_reported": false
+  }
 }

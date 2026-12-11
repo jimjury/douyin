@@ -9,7 +9,13 @@
   "task_id": null,
   "selected": false,
   "review": "真实大图复看：单槽、固定箱、三角托板和坡道成立。远端陶器架、斜跨上方的木构件和探入的树叶增加了不需要的物件。保留失败版本；下版保留独特坡道和固定箱，简化远端。",
-  "output_hint": "Generated images are saved to /workspace/scratch/e3986c1eca28/generated_images as /workspace/scratch/e3986c1eca28/generated_images/exec-7a1f56b3-dced-49cf-90fe-46a0d632f148.png by default.\nIf you need to use a generated image at another path, copy it and leave the original in place unless the user explicitly asks you to delete it.\nThe generated image is already displayed to the user. There is no need to render it in the final response as a Markdown image or file link.",
   "sha256": "c9bc87bbb0a3024c4c97fbd9f6f57d3c42fdb1c82b4b59bbedf732c658a3af0b",
-  "reviewed_at_utc": "2026-12-11T01:15:23.748596+00:00"
+  "reviewed_at_utc": "2026-12-11T01:15:23.748596+00:00",
+  "tool_return": {
+    "image_received": true,
+    "format": "PNG",
+    "model_reported": false,
+    "seed_reported": false,
+    "task_id_reported": false
+  }
 }

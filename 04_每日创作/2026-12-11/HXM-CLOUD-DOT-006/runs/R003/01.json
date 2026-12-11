@@ -12,11 +12,17 @@
   "task_id": null,
   "selected": true,
   "review": "首轮原图大图已看。角色年龄、领口和卷袖、已见一侧眼下均无明显偏差；另一侧未见。人物与卡槽分离，卡尚未插入；男主后脚被矮墙自然遮挡，盒顶单槽、灰托原支架可见。本图先留为候选样图；等 P02 同一动作的手、卡走向及编号连续性实核后选入 raw。 P02 已确认同动作与相关物件。暂选入 raw；布局终审尚未做。",
-  "output_hint": "Generated images are saved to /workspace/scratch/e3986c1eca28/generated_images as /workspace/scratch/e3986c1eca28/generated_images/exec-61dbbdd4-2d94-4e66-992e-d0c89de03b7a.png by default.\nIf you need to use a generated image at another path, copy it and leave the original in place unless the user explicitly asks you to delete it.\nThe generated image is already displayed to the user. There is no need to render it in the final response as a Markdown image or file link.",
   "sha256": "acdcfa448e66fc4fc2bbb33340c130523392365ad711bed14b16caf96d69b96a",
   "reference_sha256": {
     "02_资产库/01_人物/CHAR-XIAOYAN-YOUNG-V2/reference.png": "1364375cdd9fc646b51b48e05d0726728d47313ea0c7afa97ffa01b7c8252931",
     "04_每日创作/2026-12-11/HXM-CLOUD-DOT-006/refs/exit-master.png": "c1a822adb4e854cf592783ad52076be282369a48c65ee5c071488bbb863017e0"
   },
-  "reviewed_at_utc": "2026-12-11T01:19:11.389616+00:00"
+  "reviewed_at_utc": "2026-12-11T01:19:11.389616+00:00",
+  "tool_return": {
+    "image_received": true,
+    "format": "PNG",
+    "model_reported": false,
+    "seed_reported": false,
+    "task_id_reported": false
+  }
 }

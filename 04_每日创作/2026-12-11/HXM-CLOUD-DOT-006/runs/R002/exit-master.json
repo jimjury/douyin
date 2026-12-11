@@ -11,10 +11,16 @@
   "task_id": null,
   "selected": true,
   "review": "真实大图复看：远端架、器皿、深色梁与画内叶片已移除。箱与托面仍分离，单槽、右端三角支撑、斜坡侧墙与窗外夕光保留。此母版只验证空景，后续逐页人物动作及接触另审。",
-  "output_hint": "Generated images are saved to /workspace/scratch/e3986c1eca28/generated_images as /workspace/scratch/e3986c1eca28/generated_images/exec-5d9b55eb-4cf4-472f-861a-22187fc2b1d2.png by default.\nIf you need to use a generated image at another path, copy it and leave the original in place unless the user explicitly asks you to delete it.\nThe generated image is already displayed to the user. There is no need to render it in the final response as a Markdown image or file link.",
   "sha256": "c1a822adb4e854cf592783ad52076be282369a48c65ee5c071488bbb863017e0",
   "reference_sha256": {
     "runs/R001/exit-master.png": "c9bc87bbb0a3024c4c97fbd9f6f57d3c42fdb1c82b4b59bbedf732c658a3af0b"
   },
-  "reviewed_at_utc": "2026-12-11T01:16:12.144955+00:00"
+  "reviewed_at_utc": "2026-12-11T01:16:12.144955+00:00",
+  "tool_return": {
+    "image_received": true,
+    "format": "PNG",
+    "model_reported": false,
+    "seed_reported": false,
+    "task_id_reported": false
+  }
 }
