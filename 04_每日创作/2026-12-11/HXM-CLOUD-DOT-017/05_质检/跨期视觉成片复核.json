@@ -1,0 +1,19 @@
+{
+  "status": "passed",
+  "actual_images_viewed": true,
+  "plan_sha256": "9141e7f578d806982e7cd396b6ff53b67a914bd3e76121920820c6fbd0fbc993",
+  "manifest_sha256": "d940900e3a54cc32532720411e338cbb941d489966c4f5d587debfd2c30ad4ef",
+  "cloud_compared_ids": [
+    "HXM-CLOUD-DOT-012",
+    "HXM-CLOUD-DOT-013",
+    "HXM-CLOUD-DOT-014",
+    "HXM-CLOUD-DOT-015",
+    "HXM-CLOUD-DOT-016"
+  ],
+  "archive_scope": "近五期各 P01/P05 作实际视觉参考；本期九张逐页打开。",
+  "observations": [
+    "实际比对近五期首图与 P05：本期八枚扁平米卡位于织毡而非壁袋、立板、圆桌、弧翼或六边厚墩；从端点和边数出发，不复演以前桌旁站聊。",
+    "分辨 D/A/B/C 和 E/F/G/H 固定位置与前后裁景，按右下缺口、平顶、弧边、斜角横查。卡片群未在 P07 画出空毡；P09 回到原八位。",
+    "透明袋独立迁移页不携带社区地毡或几何卡。"
+  ]
+}

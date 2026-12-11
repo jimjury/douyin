@@ -1,46 +1,145 @@
 {
-  "status": "pending",
-  "actual_images_viewed": false,
-  "plan_sha256": null,
-  "pages": [],
-  "transitions": [],
+  "status": "passed",
+  "actual_images_viewed": true,
+  "plan_sha256": "9141e7f578d806982e7cd396b6ff53b67a914bd3e76121920820c6fbd0fbc993",
+  "manifest_sha256": "d940900e3a54cc32532720411e338cbb941d489966c4f5d587debfd2c30ad4ef",
+  "pages": [
+    {
+      "page": 1,
+      "sha256": "d9347a38d3fb2e9218507d1a58f81549e71fcda301227628987bb19cc47f1e14",
+      "observation": "人物蹲在毡边，把手伸向容易误选的左卡，右卡作尺度参照。",
+      "physical_evidence": "左掌压木地支撑前倾，另一手只握米卡纸边；左 D 三笔右下不接、右 A 三角闭合，无覆盖。"
+    },
+    {
+      "page": 2,
+      "sha256": "80d307d89f5fabf0983c1861d901fcd73e385620c087e4542f5ff4474a75d996",
+      "observation": "只放大刚才误选的 D，不借用声音预设答案。",
+      "physical_evidence": "两根手指持炭笔，笔尖离右下的两端各有距离。仍见三条直笔、右下开口和同色织毡。"
+    },
+    {
+      "page": 3,
+      "sha256": "19c78378f96a02db26b5d46c9e31200151840232d267c7657d1351a8d2dbcd0f",
+      "observation": "同尺寸的两张卡直接对照封闭，而不是用颜色标判。",
+      "physical_evidence": "左 D 右下露白，右 A 三个角首尾都接，米卡各自紧贴地毡表面。"
+    },
+    {
+      "page": 4,
+      "sha256": "a61714e64ee51ad7702a84250c5718b064df00f6acb6a2ee2fc996e669b581b7",
+      "observation": "形体宽窄变了，但两张均满足三直边封合。",
+      "physical_evidence": "左 A 沿用匀称三线段，右 B 狭长，细看右尖和两左端均闭合。毡面不动、卡面支撑正常。"
+    },
+    {
+      "page": 5,
+      "sha256": "0593d613c8e1cb2f7fb4a55273e6a0861082aad2e5864213228c9b81afb3bd9f",
+      "observation": "梯形是一张足够相近的非例：它封闭，但不是因为没接上而不算。",
+      "physical_evidence": "米卡上的下边更长，上方短水平边单独成立，连两腰共四条直边。没有笔或手遮上边。"
+    },
+    {
+      "page": 6,
+      "sha256": "8fbed870535539cc72715bed4f2acbb64cd15eafb127ce75ec593df2fa033bf9",
+      "observation": "另一个非例也是闭合的，但第三边是一段弧。",
+      "physical_evidence": "就在一张米卡上见两斜直边和下方连续圆弧；无看错成直线的底边，无手遮二个端点。"
+    },
+    {
+      "page": 7,
+      "sha256": "58d6d4f690f94f959c7057733a9c726e50dd6b94553ee991376c2e975583aa1d",
+      "observation": "人物换看一张斜朝右上的卡，不再靠山形来猜。",
+      "physical_evidence": "闭合的三直边和低处的钝角可见；手从边缘夹持卡，下方其余卡没有被画成撤离。"
+    },
+    {
+      "page": 8,
+      "sha256": "efbe70465bce0f360d08e205ed8b212bedb5733d4a0ad321a875ce663f72fcda",
+      "observation": "两个外表相似的袋子，并不能都按可复封对象处理。",
+      "physical_evidence": "左袋无按压口，右袋有清楚的蓝轨，青年只用两指碰轨端；两个透明袋铺在同一米布而不重叠。"
+    },
+    {
+      "page": 9,
+      "sha256": "8ef037696db15ca8fad2fb8a638cb06b0a987e7338536fb19a01f0122a6016ec",
+      "observation": "回到原地毡与全套分类卡，用结尾把找邻近非例的练法落下。",
+      "physical_evidence": "逐个核上排 D 开／A 合／B 窄／C 斜，下排 E 四边／F 弧／G 方／H 圆，八卡全平、无新增，C 返原位。"
+    }
+  ],
+  "transitions": [
+    {
+      "from": 1,
+      "to": 2,
+      "observation": "从提出误选到局部检查，带入同一 D 卡的右下缺口，笔尖不把原来的空白接上。"
+    },
+    {
+      "from": 2,
+      "to": 3,
+      "observation": "从缺口大图退到同色双卡，把 D 与右边原本就在的 A 对照。"
+    },
+    {
+      "from": 3,
+      "to": 4,
+      "observation": "从左边两张向右一格，A 从画框的右变左，属于取景位变化；B 仍在 A 的右邻位。"
+    },
+    {
+      "from": 4,
+      "to": 5,
+      "observation": "切到下排 E 卡，只看已经封闭的另一种失败，不把 B 拉长成梯形。"
+    },
+    {
+      "from": 5,
+      "to": 6,
+      "observation": "顺下排接到相邻 F，闭合仍然满足，失去的是第三边为直线段。"
+    },
+    {
+      "from": 6,
+      "to": 7,
+      "observation": "举起的是上排 C 而不是刚才的 F；视点从平俯转到持卡侧面，图形以手中证据为主。"
+    },
+    {
+      "from": 7,
+      "to": 8,
+      "observation": "换为家中双袋，不搬运几何卡；仍比较相近外观与决定分类的实物证据。"
+    },
+    {
+      "from": 8,
+      "to": 9,
+      "observation": "返社区地毡，全部原卡按八位回齐，C 回右上原处，未出现装袋或折叠。"
+    }
+  ],
   "criteria": {
     "depth": {
-      "status": "pending",
-      "evidence": ""
+      "status": "passed",
+      "evidence": "照着固定定义查两处：端点闭合、三条边全为直边。三种相近非例各缺一项，窄与斜两个正例用于排除比例或方向干扰。"
     },
     "hook": {
-      "status": "pending",
-      "evidence": ""
+      "status": "passed",
+      "evidence": "封面明确给左开与右合两张同色卡，文案只透露误选，次页解答右下第一次断在哪里。"
     },
     "payoff": {
-      "status": "pending",
-      "evidence": ""
+      "status": "passed",
+      "evidence": "不止能背，还会拿未合、边数和曲线分别核；斜卡能独立验证，迁移对照后的八卡返场把练习留下。"
     },
     "anatomy": {
-      "status": "pending",
-      "evidence": ""
+      "status": "passed",
+      "evidence": "按角色原图核 P01 双眼下、发型与卷袖，核 P02 指握炭笔、P07 掌托卡边、P08 双指接触袋口动作。"
     },
     "physical": {
-      "status": "pending",
-      "evidence": ""
+      "status": "passed",
+      "evidence": "只用平贴地面的织毡托八卡，手撑木地、炭笔悬于缺口外、离开毡的 C 由手托；迁移袋另在棉布上。"
     },
     "continuity": {
-      "status": "pending",
-      "evidence": ""
+      "status": "passed",
+      "evidence": "分辨 D/A/B/C 和 E/F/G/H 固定位置与前后裁景，按右下缺口、平顶、弧边、斜角横查。卡片群未在 P07 画出空毡；P09 回到原八位。"
     },
     "typography": {
-      "status": "pending",
-      "evidence": ""
+      "status": "passed",
+      "evidence": "实际检查九幅画稿的正字号、三行字、行间距、不遮图与不压框，统一 1086×1448、Yozai 及强调色。"
     },
     "novelty": {
-      "status": "pending",
-      "evidence": ""
+      "status": "passed",
+      "evidence": "实际比对近五期首图与 P05：本期八枚扁平米卡位于织毡而非壁袋、立板、圆桌、弧翼或六边厚墩；从端点和边数出发，不复演以前桌旁站聊。"
     }
   },
-  "defects": [],
-  "platform_preview": "pending",
-  "music_audition": "pending",
-  "published": false,
-  "manifest_sha256": null
+  "defects": [
+    {
+      "page": 7,
+      "status": "closed",
+      "resolution": "R008 显露太大一片空毡，易让其他卡读成被拿走；R011 改用侧面举卡，但眼下外侧有一孤点。R012 修掉，卡保留三直边闭合并与母版同倾向。"
+    }
+  ]
 }

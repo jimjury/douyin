@@ -1,0 +1,24 @@
+{
+  "run_id": "R009",
+  "page": 8,
+  "tool": "built-in ImageGen",
+  "model": null,
+  "seed": null,
+  "task_id": null,
+  "prompt": "4:5 portrait colored pencil editorial illustration, same canonical Chinese 24-year-old man, teal open rolled-sleeve overshirt, cream tee, dark indigo jeans if in crop, clean natural face no under-eye mark. Independent home setting on a pale beige cotton-covered narrow work surface. Main emphasis: side-by-side TWO separate empty reusable-looking thin transparent plastic storage pouches laid on beige cloth. One on LEFT is a plain transparent pouch with a cleanly cut horizontal OPEN TOP edge and absolutely NO blue stripe or any built-in fastener. One on RIGHT same size is an empty transparent zip-seal pouch with ONE vivid cobalt-blue interlocking press-to-close track at its mouth; his separated natural thumb and finger indicate or gently press that blue top track near one end. Nothing is poured, nothing inside either bag, two separate clear perimeters with believable highlights and contact shadows. Slight three-quarter close overhead so exact difference readable; cuff, hand and partial clean face may show, no other person's hand. Warm quiet colored-pencil graphite texture, no logos, text, labels, decoration or border. No teal floor mat in this different room.",
+  "input_refs": [
+    {
+      "path": "02_资产库/01_人物/CHAR-XIAOYAN-YOUNG-V2/reference.png",
+      "sha256": "1364375cdd9fc646b51b48e05d0726728d47313ea0c7afa97ffa01b7c8252931"
+    }
+  ],
+  "time": "2026-12-11T08:37:12.922885+00:00",
+  "output_path": "runs/R009/08.png",
+  "output_sha256": "0e8d60efdb35a3f0b0a55fe660baae8b437b32a16a20441124e828fc4e4f7226",
+  "tool_return": {
+    "filename": "exec-b23a822c-b643-4f23-88e8-c8baaf9624dd.png",
+    "image_mime": "image/png"
+  },
+  "selected": true,
+  "review": "两只空透明袋摊在独立米色棉布上，边界无交叠。左袋上沿只有浅色薄膜右袋有清楚的蓝色按压轨，右侧手指只触轨端。青年双眼下干净，袖口与原参考合。"
+}
