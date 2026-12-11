@@ -1,0 +1,25 @@
+{
+  "run_id": "R008",
+  "page": 3,
+  "tool": "built-in ImageGen",
+  "prompt": "Edit reference 1 only in two respects, otherwise preserve the single orange slot box, shelf with triangular bracket, wall angle, windows, low parapet, sloping floor, held white card and quiet natural graphite and colored-pencil look of both refs. Give the participant a distinct straight short black bob at jawline, no bun, contrasting with the earlier participant; retain her dusty-mauve windbreaker. Shift her half a stride right into the open middle of the ramp, and slightly lower in the image, no object collisions, so the viewer sees both of her flat dark shoes and the leading sole firmly planted as she walks toward our left. Feet should be separated in natural stance across floor, front foot planted, rear shoe on ball, no crossed legs. Her left hand brushes by her thigh holding the one blank ivory card by the corner. Head and body slightly aligned with walk, calm neutral expression, not looking at box. Keep both the single box and separate shelf readable in right half, do not add any text, frame, people or decor. One portrait 4:5 illustration.",
+  "references": [
+    "04_每日创作/2026-12-11/HXM-CLOUD-DOT-006/runs/R006/03.png",
+    "04_每日创作/2026-12-11/HXM-CLOUD-DOT-006/refs/exit-master.png"
+  ],
+  "reference_sha256": {
+    "04_每日创作/2026-12-11/HXM-CLOUD-DOT-006/runs/R006/03.png": "77b7fce00b37a5b34b303e3179b48ee1c58dfceed28ac22d214ce438ab11e71e",
+    "04_每日创作/2026-12-11/HXM-CLOUD-DOT-006/refs/exit-master.png": "c1a822adb4e854cf592783ad52076be282369a48c65ee5c071488bbb863017e0"
+  },
+  "model": null,
+  "seed": null,
+  "task_id": null,
+  "selected": false,
+  "review": "已改成短发，但前脚踏在左矮墙顶而不是坡道。不能采用，需换开阔平视机位。",
+  "tool_return": {
+    "filename": "exec-f4aa1e32-8887-4a01-9092-3f8cf542a94c.png",
+    "image_mime": "image/png"
+  },
+  "sha256": "db6939c430d47bf15ceaf091fc42f1881ba33a0a9ba10b00d4035879a1fba7cf",
+  "reviewed_at_utc": "2026-12-11T01:27:16.321968+00:00"
+}

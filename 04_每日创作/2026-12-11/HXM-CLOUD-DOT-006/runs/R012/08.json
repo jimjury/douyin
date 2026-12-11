@@ -1,0 +1,23 @@
+{
+  "run_id": "R012",
+  "page": 8,
+  "tool": "built-in ImageGen",
+  "prompt": "Single 4:5 portrait unlettered colored-pencil editorial comic panel, separate transfer example, a little night market just after dark. A small outdoor cloth-canopy stall, muted golden paper-free light, deep blue late twilight, no signage, stalls do not dominate. The same young Chinese man from the input original reference appears in a near side/over-shoulder view on the RIGHT at chest height, muted teal shirt sleeve rolled up, cream tee, dark tousled short hair; his human face mostly out of frame or lit in clean neutral near profile. Holding one slim plain charcoal phone at chest level in his left hand, tilted to FACE HIM, not us. The screen is only a dim surface from a grazing angle, no text or visible data. No one else close, two background silhouettes at most, warm stalls to the left, negative blue space above. One realistic physically coherent moment, ground and props supported naturally, no captions, no external borders, no letters, no pictograms. Subtle grain, warm-white paper and hand-hatched pencil like the input reference, not a photograph.",
+  "references": [
+    "02_资产库/01_人物/CHAR-XIAOYAN-YOUNG-V2/reference.png"
+  ],
+  "reference_sha256": {
+    "02_资产库/01_人物/CHAR-XIAOYAN-YOUNG-V2/reference.png": "1364375cdd9fc646b51b48e05d0726728d47313ea0c7afa97ffa01b7c8252931"
+  },
+  "model": null,
+  "seed": null,
+  "task_id": null,
+  "selected": true,
+  "review": "负空间、蓝时段与摊棚区分独立迁移；手机屏朝本人，单手托握，无可读界面或假想留言；角色只露侧背，衣服和发型连贯。",
+  "tool_return": {
+    "filename": "exec-b5c7c966-c472-4fd5-90e4-b2cd0aa2a37a.png",
+    "image_mime": "image/png"
+  },
+  "sha256": "7eca918f3b6cb7cd984f3b7ee346736d7478767732f5ef5746f4e0a2d43da931",
+  "reviewed_at_utc": "2026-12-11T01:27:16.409949+00:00"
+}

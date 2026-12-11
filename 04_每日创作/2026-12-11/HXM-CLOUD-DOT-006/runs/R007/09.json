@@ -1,0 +1,26 @@
+{
+  "run_id": "R007",
+  "page": 9,
+  "tool": "built-in ImageGen",
+  "prompt": "A new unlettered portrait 4:5 quiet closing illustration. The exact fixed space and object from input one, viewed from slightly farther downslope and closer to the parapet with a lowered wide-normal camera: sloping gray-green ramp, light concrete parapet left creating strong diagonal leading line, warm ochre cork wall right, single muted tangerine orange rounded rectangular feedback box securely wall-mounted with exactly one black horizontal top slit; gray short ledge to its right at same relative position, with the visible single metal support, surface absolutely empty. At next morning, not sunset: cool pale blue and soft cream daylight through the same far glass; no dramatic beams. No people or cards anywhere, no extra furnishings, signs, shadows of people or decor. Use negative space with the box modest in scale but plainly legible, resolved and grounded; no right-angle distortion. Warm fine paper tooth with softly hatched graphite and realistic muted colored pencil, consistent color and contours with the scene master. No captions, typography, letters, frame or graphic overlay.",
+  "references": [
+    "refs/exit-master.png"
+  ],
+  "model": null,
+  "seed": null,
+  "task_id": null,
+  "selected": true,
+  "review": "大图查看：接回同一单槽箱、托面支架、窗、左扶墙和灰绿坡道，槽口与托面空，晨光和前一晚区分，无人和无新增结果。已选。",
+  "sha256": "722216302f081b971d7edded5578d08c79c0e5cf821af3c0b0bad7e86db9976c",
+  "reference_sha256": {
+    "refs/exit-master.png": "c1a822adb4e854cf592783ad52076be282369a48c65ee5c071488bbb863017e0"
+  },
+  "reviewed_at_utc": "2026-12-11T01:23:21.998314+00:00",
+  "tool_return": {
+    "image_received": true,
+    "format": "PNG",
+    "model_reported": false,
+    "seed_reported": false,
+    "task_id_reported": false
+  }
+}
