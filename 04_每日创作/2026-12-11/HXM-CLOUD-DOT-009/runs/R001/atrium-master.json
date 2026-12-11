@@ -1,0 +1,23 @@
+{
+  "run_id": "R001",
+  "purpose": "scene_master",
+  "tool": "built-in ImageGen",
+  "prompt": "A single unlettered vertical 4:5 hand-drawn colored-pencil editorial-comic environment master; warm white paper texture, fine graphite, refined crosshatching, visual reference only for the series drawing style, NO PEOPLE in the image. A real small public library atrium during a used-book exchange. Spectacular but modest TWO floors and only TWO floors, seen diagonally across the ground-floor terracotta terrazzo. Front LEFT of frame is an unmistakable tall light desaturated blue cylindrical column rising from ground to the upper-gallery slab, fixed (not two separate pillars, room structural). Upper gallery runs left-to-right across middle of picture, absolutely horizontal with solid continuous honey-amber timber balusters guardrail, above ground floor; there is ONE narrow muted burgundy table with several small stacks of books, on UPPER gallery LEFT behind the amber railing with exactly one mustard yellow fabric pennant hanging DOWN slightly over the upper balusters directly above the bottom-of-picture ground-floor area. Ground floor directly below the table is bare open walking space, NO tables or books. On the RIGHT at the far end of the amber railing, a normal broad straight PUBLIC indoor staircase with pale terracotta closed risers and two functional honey-amber rails VISIBLY CONNECTS ground floor and that exact gallery, clearly continuous, no missing steps, no bridges in foreground. It climbs from the right foreground bottom at ground level to the upper-right public opening by the gallery; floor-to-floor plausible about 16–18 steps, complete supporting side structure and room-level drop guarded throughout. Hue contrast between the cool blue column, the honey rail, and muted stone, softly lit in overcast daylight. Cutaway not allowed, no fake arrows or diagram, no doors needed, no chairs or boards on either level and no other pennants. No lettering, signage, symbols, captions, typography, border, or watermark.",
+  "references": [
+    "02_资产库/01_人物/CHAR-XIAOYAN-YOUNG-V2/reference.png"
+  ],
+  "reference_sha256": {
+    "02_资产库/01_人物/CHAR-XIAOYAN-YOUNG-V2/reference.png": "1364375cdd9fc646b51b48e05d0726728d47313ea0c7afa97ffa01b7c8252931"
+  },
+  "model": null,
+  "seed": null,
+  "task_id": null,
+  "selected": true,
+  "review": "实看：只有两层，蓝柱连续，黄旗及暗红桌在上层栏后，右侧台阶和上栏开口连接；下方无桌，栏与梯有支撑。",
+  "tool_return": {
+    "filename": "exec-9087f519-4140-4fe9-bf06-d07ea8bb993f.png",
+    "image_mime": "image/png"
+  },
+  "sha256": "b2fb46aeebf7e929542a3afd3b1f41b33737d90f16faee60435cd042fa1e6405",
+  "time": "2026-12-11T02:41:14.582062+00:00"
+}

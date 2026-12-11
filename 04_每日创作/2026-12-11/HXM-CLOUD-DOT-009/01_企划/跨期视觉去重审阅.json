@@ -1,0 +1,18 @@
+{
+  "plan_sha256": "08629a9e8138666f534c0b01b1ddbb0e501bb632f6afe1782dc8f21e8b90067f",
+  "status": "passed",
+  "cloud_compared_ids": [
+    "HXM-CLOUD-DOT-004",
+    "HXM-CLOUD-DOT-005",
+    "HXM-CLOUD-DOT-006",
+    "HXM-CLOUD-DOT-007",
+    "HXM-CLOUD-DOT-008"
+  ],
+  "archive_scope": "对照前五期每期 P01/P05 实图缩览及台账，不重称全套历史验收。",
+  "differences": [
+    "柱色不是补水蓝拱，青柱垂直线仅用于识别两层同一平面位置。",
+    "芥旗不是烟梅舞台侧幕，无发言台和麦；上楼护栏不是 DOT-006 单层坡栏，无意见箱和投递。",
+    "不反复从同一椅子看幕，也不用图标大小或尺刻度作对照。用仰拍、跨层全景和上层落地后侧视呈现实际动线。"
+  ],
+  "final_manifest_sha256": "1cfad8b901e2ddb8104e038259eaa6b7b4158a1405cf7321004b0f6b5f79715f"
+}

@@ -1,0 +1,174 @@
+{
+  "scope": "这些是中断后从工作区找回并目视辨认的 DOT-009 草图，不是成稿直接采用图。初次调用的确切提示词、参考清单、模型、种子及任务 ID 未能从留档恢复，不补写。使用其中草图作为新版输入时，新版记录另列实际输入文件和哈希。",
+  "files": [
+    {
+      "file": "01.png",
+      "sha256": "6b16ffaef4a60a81f2bf0b7f8b27679ce05b7159d27b9f2cfbd1229bc21858d0",
+      "tool_output_filename": "exec-8c08fd6f-a00d-41a7-8204-a5045124aea8.png",
+      "exact_prompt": null,
+      "original_reference_list": null,
+      "observed_content": "蓝柱旁低头双手持折页",
+      "adopted_as_final": false,
+      "size": [
+        1122,
+        1402
+      ]
+    },
+    {
+      "file": "02.png",
+      "sha256": "050093893b7c2aef04b183b025be5d23d8cedddd8ea499158f86e8e5ae3f1ea8",
+      "tool_output_filename": "exec-f1d413ec-6984-4054-8b83-e24e6962e863.png",
+      "exact_prompt": null,
+      "original_reference_list": null,
+      "observed_content": "地下一端到右侧楼梯的全景",
+      "adopted_as_final": false,
+      "size": [
+        1122,
+        1402
+      ]
+    },
+    {
+      "file": "03.png",
+      "sha256": "9b5ad5aa89ae1c266976cea0af3d19c7c065fa2d1d41d4d69ab976d88c86017c",
+      "tool_output_filename": "exec-beca22ff-6c0a-4d3a-add3-06f2ab0602fa.png",
+      "exact_prompt": null,
+      "original_reference_list": null,
+      "observed_content": "楼下抬头看上廊",
+      "adopted_as_final": false,
+      "size": [
+        1122,
+        1402
+      ]
+    },
+    {
+      "file": "04.png",
+      "sha256": "e7b88204b9dc43792763877c2f8747ccf15f56a6b1de7d976760428dd5d64c26",
+      "tool_output_filename": "exec-1112d14b-4ae7-48b0-86d0-e22ebf3321d9.png",
+      "exact_prompt": null,
+      "original_reference_list": null,
+      "observed_content": "楼梯顶端回望桌旗",
+      "adopted_as_final": false,
+      "size": [
+        1122,
+        1402
+      ]
+    },
+    {
+      "file": "05.png",
+      "sha256": "f0fc4f49314747370b5a428cd2768f7a7b63615e160ac7455c6c5be12f5e11b1",
+      "tool_output_filename": "exec-5c575576-a655-449b-9726-451bdf943cbf.png",
+      "exact_prompt": null,
+      "original_reference_list": null,
+      "observed_content": "近脸，但折页正面朝观众",
+      "adopted_as_final": false,
+      "size": [
+        1122,
+        1402
+      ]
+    },
+    {
+      "file": "06.png",
+      "sha256": "36fea6341d178e525f6eca5607d68a834f00d1f2f3cc0dd79495fdcd1f09f8d5",
+      "tool_output_filename": "exec-ca15bdc2-fb4f-42b6-9dff-5127921fcf2b.png",
+      "exact_prompt": null,
+      "original_reference_list": null,
+      "observed_content": "蓝柱旁低头看折页的变体",
+      "adopted_as_final": false,
+      "size": [
+        1122,
+        1402
+      ]
+    },
+    {
+      "file": "07.png",
+      "sha256": "adbaf4dc4902385d355a9783fe11d2647c8b6e938a11ac0ab92b78d0a6afb79c",
+      "tool_output_filename": "exec-c24d3d0e-b746-4ca2-b877-1975516b0237.png",
+      "exact_prompt": null,
+      "original_reference_list": null,
+      "observed_content": "值班员与楼梯口的构图变体",
+      "adopted_as_final": false,
+      "size": [
+        1122,
+        1402
+      ]
+    },
+    {
+      "file": "08.png",
+      "sha256": "f8c7332b6d514801eba2f8582cf6721ddbaa2e0f60e71f94b043bbfe93113fa6",
+      "tool_output_filename": "exec-1aad89ea-b75a-4578-8603-9acec321b076.png",
+      "exact_prompt": null,
+      "original_reference_list": null,
+      "observed_content": "从中庭看人物已到上廊",
+      "adopted_as_final": false,
+      "size": [
+        1122,
+        1402
+      ]
+    },
+    {
+      "file": "09.png",
+      "sha256": "d10fc448ae93e54a68296df4a5648db93363e1a60f16c19740ba0ec3c2066588",
+      "tool_output_filename": "exec-b405f157-6990-4333-a7c2-d13f7cd6984e.png",
+      "exact_prompt": null,
+      "original_reference_list": null,
+      "observed_content": "俯身在桌面折页上用笔的变体",
+      "adopted_as_final": false,
+      "size": [
+        1199,
+        1312
+      ]
+    },
+    {
+      "file": "10.png",
+      "sha256": "f7b5f05d4053b8287b8a5d12d4b19306b7e89d38c831c4f957bbbc32466c016e",
+      "tool_output_filename": "exec-2bc30c44-e81a-494b-8e9d-423f39262b41.png",
+      "exact_prompt": null,
+      "original_reference_list": null,
+      "observed_content": "桥上桥下与河沿步道",
+      "adopted_as_final": false,
+      "size": [
+        1122,
+        1402
+      ]
+    },
+    {
+      "file": "11.png",
+      "sha256": "04821afff3233d3a5577a26cae05b29cdc955249435b8fc432c60b5b678b4506",
+      "tool_output_filename": "exec-7f1f95da-2c82-4e65-8776-7547fcf16a7d.png",
+      "exact_prompt": null,
+      "original_reference_list": null,
+      "observed_content": "用掌心指向入口的双人构图",
+      "adopted_as_final": false,
+      "size": [
+        1122,
+        1402
+      ]
+    },
+    {
+      "file": "12.png",
+      "sha256": "026b8a8680ba03dd46bbf2da230b4c70c3dcfcc584fb8eb8f487aa37eab95945",
+      "tool_output_filename": "exec-9272b1d6-660c-41b7-a71f-d98d31a85aa7.png",
+      "exact_prompt": null,
+      "original_reference_list": null,
+      "observed_content": "从青年肩后看折页正面",
+      "adopted_as_final": false,
+      "size": [
+        1122,
+        1402
+      ]
+    },
+    {
+      "file": "13.png",
+      "sha256": "efc4d6215fd8f8dc868fe14ea8738fa09aa0e1a60d3f68f8f8f29f55b0117e5a",
+      "tool_output_filename": "exec-d36da56b-6484-449b-9b6b-1812798e9d3c.png",
+      "exact_prompt": null,
+      "original_reference_list": null,
+      "observed_content": "在暗红台面上继续从肩后看折页",
+      "adopted_as_final": false,
+      "size": [
+        1122,
+        1402
+      ]
+    }
+  ]
+}
