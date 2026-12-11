@@ -1,0 +1,18 @@
+{
+  "run_id": "R001",
+  "tool": "built-in ImageGen",
+  "prompt": "Single full-bleed portrait 4:5 unlettered warm ivory paper fine colored-pencil editorial comic environment master, no people. Quiet community workshop print-proof room with a unique low white circular rubber-topped pedestal drafting table, wide perfectly smooth neutral matte cream surface and chamfered rim, supported by one sturdy cylindrical grooved dull sage pedestal meeting terrazzo floor. Top reaches waist height (not stool). Two separate flat ORIGINAL poster proofs on near middle of table, same approximate A4 dimensions, held down with small fixed matching CLIPS; left pale oat/ochre border proof A with clearly only TWO large abstract charcoal rules near its top, spacious blank below; right muted charcoal-indigo edged proof B with several thin rows and exactly three visible pale blocks, visually denser; distinct margins and absolutely no actual letters or digits. One small detachable rectangle tile muted teal in the LOWER RIGHT region on top of proof B, part of visual mockup. A fixed tall off-white frosted corner window on LEFT casts diffused cool light. Back wall a matte light taupe and pale green empty print room, no cards on the wall, no blue lectern, no signboard, no ground partitions, no title. Foreground slight downward side angle to show both proofs genuinely flat and table anchored, retain generous working space around. No books, no apps or electronics, no people, brands, text, symbols, borders or watermark.",
+  "references": [],
+  "reference_sha256": {},
+  "model": null,
+  "seed": null,
+  "task_id": null,
+  "selected": true,
+  "sha256": "a28da6a369ca9b71dd00f1b4556b2f944f9ebb3048952e80c0ba9b54e76e27df",
+  "time": "2026-12-11T07:02:49.973Z",
+  "tool_return": {
+    "filename": "exec-34a2a13d-d938-4aaa-8df4-5ae4bb72fcb4.png",
+    "image_mime": "image/png"
+  },
+  "review": "白圆台有单根直纹灰绿柱脚落地；左浅杏版两粗段、右深靛版较密同大，均一银夹；右版浅青排位片初始位于右下，不画真报名。"
+}
