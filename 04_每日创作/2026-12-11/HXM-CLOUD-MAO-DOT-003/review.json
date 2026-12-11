@@ -1,46 +1,158 @@
 {
-  "status": "pending",
-  "actual_images_viewed": false,
-  "plan_sha256": null,
-  "pages": [],
-  "transitions": [],
+  "status": "passed",
+  "actual_images_viewed": true,
+  "reviewed_at_utc": "2026-12-11T07:26:22.912Z",
+  "plan_sha256": "03229f505512102f33965d43dc7da8ab03055fe31a2f2d08d7b26996db3309b2",
+  "manifest_sha256": "09c23e9a98ece95c7656c6aa5447c5254d27997081be72a8e81391ceb89c9eaf",
+  "pages": [
+    {
+      "page": 1,
+      "sha256": "027b854d152e12cdf13849c70fa4c90b718882856c3c87beb3216fc9c64a252e",
+      "observation": "四只空纸箱占据内交接处，人物看箱而不是先埋怨新来货；背景刚好还有两个新箱已进下格。",
+      "physical_evidence": "人物双鞋与干地短影相接，两空手离开箱边；柜四脚和落地四箱分别接在棋盘砖面。"
+    },
+    {
+      "page": 2,
+      "sha256": "53c57be3bae3993ccc303d45e00a9936e76edf7c51179dc11c2209c80001bfa5",
+      "observation": "无人物近景把今天六只来件分成下格两只和地面四只，另四只扁盒不计入今日来件。",
+      "physical_evidence": "六格为两列三行，空箱开口、椭圆抓孔形状一致，地上四箱分开落底，没有夸张堆栈。"
+    },
+    {
+      "page": 3,
+      "sha256": "8c442a6cb850aee936de619b7390ea01bb335773ff63df9c516e467c8a43c53c",
+      "observation": "旧浅蓝记录单上的六个小方符是上次等量来的示意，不是原始签字内容；正文独立限定门边无箱。",
+      "physical_evidence": "小符在纸上，不是悬浮箱；湖蓝页贴奶油底板，两颗钉固定上夹。"
+    },
+    {
+      "page": 4,
+      "sha256": "ab3be29d782d58d539d01eec6ac9d39777d62af080ea526c905d6703190ebccb",
+      "observation": "记录里同时看见六空格与四个工具盒位，说明空位先减少而架没缩小；箭头只显示先后。",
+      "physical_evidence": "两图卡平放，箭头从左向右；右图顶部两行各两只橙边盒、底两格空，数量连续。"
+    },
+    {
+      "page": 5,
+      "sha256": "801e2fc8960d09c26e6bba05bb8d6946b75055f7d9ce21b8a65e306fbb49cf5a",
+      "observation": "两位轮值核对：青年与对方的视线在对话和湖蓝记录之间，正文用进货未加量与更早空位减少重新找原因。",
+      "physical_evidence": "左侧与右侧各一掌真贴柜台且不重叠；各另一手垂在体侧，四只鞋可数，柜台实木底落地。"
+    },
+    {
+      "page": 6,
+      "sha256": "a2a3da290f29da64c6abd222ec4cf9d59b0a6fd6ac137010e68a6909613d1159",
+      "observation": "钴蓝架已收同批六只，门边图中确实不留箱，正好对照P2里空余格仅二，不夸成机制已充分证实。",
+      "physical_evidence": "每格一只开口箱、提手朝前，箱底置板；家具和雾黄柱方向相合，整段接货地无遮挡。"
+    },
+    {
+      "page": 7,
+      "sha256": "0d427a93d301e9b8a52401d75ebc265b7700fb3456e8c9fed758d68e76ee6cb8",
+      "observation": "把P6结果限为一次配对；左浅蓝卡六方标，右青环留待新货量/时段重核。",
+      "physical_evidence": "两札记贴有天蓝夹的暖板，不画百分比或第二组结论，图案不越卡边。"
+    },
+    {
+      "page": 8,
+      "sha256": "9d300672af1f982872baf1221c8b09f86599a0b437abece161c58a8b12d7981a",
+      "observation": "窗台上无文字折页的镜头只承担原著来源的表达，后半明确现代储物例子。",
+      "physical_evidence": "紫色书镇贴在窗边折页上，折页伏台，窗口斜影和纸的本体关系分得开。"
+    },
+    {
+      "page": 9,
+      "sha256": "2a1774125c1c41dae329c8462f0e95ad1c9ed81ed30b46334ea99efb65c05d17",
+      "observation": "另举打印突然排队，把追开始时段改变而不是归因最后一单作为带走的用法。",
+      "physical_evidence": "墨蓝印机底脚、后纸托、前三浅青时段卡各有所依，没将其画成真的读数或阻塞。"
+    }
+  ],
+  "transitions": [
+    {
+      "from": 1,
+      "to": 2,
+      "observation": "由人看到突发异常切同一空间无人的检查景，六格与四箱位置接近，同类工具盒并未变色。"
+    },
+    {
+      "from": 2,
+      "to": 3,
+      "observation": "今天的数量由实物画得清楚，再翻到上回六方符；单据示意没有冒充实地证件。"
+    },
+    {
+      "from": 3,
+      "to": 4,
+      "observation": "同量旧基线递到两批间扣问位置怎样减少；色相和夹板重复为同一路证据。"
+    },
+    {
+      "from": 4,
+      "to": 5,
+      "observation": "把两张结构图的变化约束交给轮值者核实；先辨架变化才试下一次，不把箭头当因果。"
+    },
+    {
+      "from": 5,
+      "to": 6,
+      "observation": "记录台的结论引向真正的下次六箱，回到钴蓝六格与雾黄柱，没有更换货箱尺寸。"
+    },
+    {
+      "from": 6,
+      "to": 7,
+      "observation": "原来两格与恢复六格可辨；边界页把一次对照留在左卡，不把右卡未知填成已解决。"
+    },
+    {
+      "from": 7,
+      "to": 8,
+      "observation": "从是否可推广退到原著领会，把窗口折纸与流程图分开，正文写明现代演示。"
+    },
+    {
+      "from": 8,
+      "to": 9,
+      "observation": "从过去看现在到打印预约回溯，明确是另一空间和物件，不按仓库规则套打印。"
+    }
+  ],
   "criteria": {
     "depth": {
-      "status": "pending",
-      "evidence": ""
+      "status": "passed",
+      "evidence": "P2、P3控制两次到货六箱；P4、P5给出较早占格的路径；P6做一次同量复试；P7明示只有一次、条件会变。"
     },
     "hook": {
-      "status": "pending",
-      "evidence": ""
+      "status": "passed",
+      "evidence": "P1异常与数量不变同屏，P2明示2+4，P3拿出旧同量基准，没有拖延开场。"
     },
     "payoff": {
-      "status": "pending",
-      "evidence": ""
+      "status": "passed",
+      "evidence": "P9让读者先查开放时段变化，兑现先找积累再辨最后触发，不以责备收束。"
     },
     "anatomy": {
-      "status": "pending",
-      "evidence": ""
+      "status": "passed",
+      "evidence": "全图查P1站姿及P5对谈，卷发赭衫青裤一致，P5两人四手、四鞋合理。"
     },
     "physical": {
-      "status": "pending",
-      "evidence": ""
+      "status": "passed",
+      "evidence": "两列三行承托、四空箱落砖、P5身体与台接触、P8书镇重力、P9进纸托均观察实图。"
     },
     "continuity": {
-      "status": "pending",
-      "evidence": ""
+      "status": "passed",
+      "evidence": "P1/P2同一钴柜和盒数，P4结构两张卡与现象对应；P6架内六只新空箱且地面清空，雾黄柱未换向。"
     },
     "typography": {
-      "status": "pending",
-      "evidence": ""
+      "status": "passed",
+      "evidence": "九个1086×1448终图已读。四张措辞重排后重新打开，其余由清单确认字节不变，390像素关键样页只算静态预览。"
     },
     "novelty": {
-      "status": "pending",
-      "evidence": ""
+      "status": "passed",
+      "evidence": "用同量跨日期与接货可用位解释积累，不重复#001的缺环观测或#002的同源转述；仓储柜与迁移打印为独立物证。"
     }
   },
-  "defects": [],
-  "platform_preview": "pending",
-  "music_audition": "pending",
-  "published": false,
-  "manifest_sha256": null
+  "defects": [
+    {
+      "status": "closed",
+      "page": 2,
+      "problem": "初稿未说明空箱，图文可能被读成装了货。",
+      "resolution": "对照原图将两次来件明确为空收纳纸箱，保存词稿并重验。"
+    },
+    {
+      "status": "closed",
+      "page": 7,
+      "problem": "下结论的初稿未显式说明对照次数。",
+      "resolution": "P7 明写只试过一次；连同P3/P4/P6润色，共四页末版重核。"
+    }
+  ],
+  "douyin_preview": "pending",
+  "phone_feed_check": "pending",
+  "audio_listening_and_license": "pending",
+  "ai_label_check": "pending",
+  "published": false
 }

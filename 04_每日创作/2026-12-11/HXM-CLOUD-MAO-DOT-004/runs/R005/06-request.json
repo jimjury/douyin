@@ -1,0 +1,29 @@
+{
+  "page": 6,
+  "attempt": "R005",
+  "tool": "image_gen.imagegen",
+  "prompt": "One square wordless colored-pencil editorial story illustration, clean charcoal pencil lines and visible soft matte pencil grain on warm ivory paper. Consistent Chinese young adult cartoon, exact commissioned reference identity where character appears: 3–3.5 head short build, black wavy C curl, oval dark eyes, ochre mustard rib-knit collar crew sweatshirt, thin ivory inner collar, deep teal straight cuffed trousers, ivory canvas sneakers with dark teal toes and laces. Real balance and contact; no text, signs, digits, glyphs, watermark, border or prose; page text will be typeset independently. Fictional modern library workshop. Printable colored pencil spot illustration, near overhead from observer's view. Exactly two reference ochre cuffs and two natural hands of the same character gently holding opposite lower corners of ONE paper snapshot, close to calm warm-gray felt table. Wrist orientation natural and side palms are facing the picture; not two crossed arms, no face. Inside single white-bordered SNAPSHOT in hands: close detail of the RIGHT table of second reference ONLY, blond wooden table corner, its prominent DARK PLUM SQUARE mat, a small white flat study slip with no glyphs at edge of that mat, at most four vertical light wood slats in the upper background. Do NOT include a window, triangle, extra mat, camera or other people; square mat is within printed photograph only. Background table outside snapshot clearly plain felt with no other object. Neat white border marks the print. Make angle as if user examining a printed picture, anchored contact at tips, image face unobscured.",
+  "input_refs": [
+    {
+      "path": "09_系列/毛选解读_卡通青年/02_资产/人物/CHAR-XIAOHE-CARTOON-V1/reference.png",
+      "sha256": "ef04419f6c26081269bc72eb954b0fd40f24e4783cbc42e46c7b3e7d9794381f"
+    },
+    {
+      "path": "04_每日创作/2026-12-11/HXM-CLOUD-MAO-DOT-004/raw/01.png",
+      "sha256": "df923e1d44bcf4047a612f10d839efb270f9ce17e1e8eae5e4f11c9215e226ea"
+    }
+  ],
+  "model": null,
+  "seed": null,
+  "task_id": null,
+  "called_at_utc": "2026-12-11T07:36:29.943Z",
+  "adopted": true,
+  "result": "output_received",
+  "output_path": "runs/R005/06-output.png",
+  "output_sha256": "3ad1a7b29409f63b366b1c714d2153d35eb0ee07c031e6b9e14498733b469c5e",
+  "output_pixel_size": [
+    1254,
+    1254
+  ],
+  "first_preview_observation": "左右手各轻夹相片下角，深紫方垫和右墙竖条在白框照片内，外面的灰毡无重复物件。"
+}

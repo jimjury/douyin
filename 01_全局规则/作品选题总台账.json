@@ -702,9 +702,9 @@
       "primary_source_id": "S04",
       "source_locator": "研究现状也研究历史",
       "source": "09_系列/毛选解读_卡通青年/04_主题稿/50篇毛选主题策划稿.md",
-      "status": "claimed",
+      "status": "candidate_unpublished",
       "claimed_by": "dot-mao",
-      "work_id": null,
+      "work_id": "HXM-CLOUD-MAO-DOT-003",
       "difference": "按本篇锁定的具体关系与全部既有稿实际对照，不能仅加毛选标签重复原问题和结论；来源/意译/应用分别记录。"
     },
     {
@@ -719,9 +719,9 @@
       "primary_source_id": "S08",
       "source_locator": "通过讨论了解具体情况",
       "source": "09_系列/毛选解读_卡通青年/04_主题稿/50篇毛选主题策划稿.md",
-      "status": "draft_available",
-      "claimed_by": null,
-      "work_id": null,
+      "status": "candidate_unpublished",
+      "claimed_by": "dot-mao",
+      "work_id": "HXM-CLOUD-MAO-DOT-004",
       "difference": "按本篇锁定的具体关系与全部既有稿实际对照，不能仅加毛选标签重复原问题和结论；来源/意译/应用分别记录。"
     },
     {
@@ -1942,6 +1942,65 @@
           "赭角通知范围特写",
           "前临开放主厅核灰蓝记录",
           "异场书桌迁移"
+        ]
+      },
+      "series_id": "HXM-MAO-CARTOON-V1",
+      "character_id": "CHAR-XIAOHE-CARTOON-V1"
+    },
+    {
+      "id": "HXM-CLOUD-MAO-DOT-003",
+      "topic_id": "MAO-DOT-003",
+      "title": "只看今天的堵，可能看不见它是怎样形成的",
+      "path": "04_每日创作/2026-12-11/HXM-CLOUD-MAO-DOT-003",
+      "status": "candidate_unpublished",
+      "published": false,
+      "visual_world": {
+        "world_key": "COBALT_SIX_CUBBY_INTAKE",
+        "event_key": "SAME_INTAKE_CHANGED_BUFFER_OVER_TIME",
+        "primary_setting": "雾黄柱与浅灰格地上的两列三行深钴蓝储位。",
+        "core_props": [
+          "深钴架",
+          "浅牛皮箱",
+          "四只扁彩盒",
+          "浅湖蓝入库单"
+        ],
+        "composition_signatures": [
+          "低侧门内见四箱",
+          "两个入位四个室内等待",
+          "两格组档案对照",
+          "核对台双人边缘",
+          "架内六箱返场",
+          "异场时段卡打印机"
+        ]
+      },
+      "series_id": "HXM-MAO-CARTOON-V1",
+      "character_id": "CHAR-XIAOHE-CARTOON-V1"
+    },
+    {
+      "id": "HXM-CLOUD-MAO-DOT-004",
+      "topic_id": "MAO-DOT-004",
+      "title": "两份记录冲突时，先别急着抹掉其中一份",
+      "path": "04_每日创作/2026-12-11/HXM-CLOUD-MAO-DOT-004",
+      "status": "candidate_unpublished",
+      "published": false,
+      "visual_world": {
+        "world_key": "MULBERRY_ARCH_APRICOT_AND_VIOLET_PADS",
+        "event_key": "DAYLIGHT_CONDITIONS_PLUS_ONE_LOCATION_ENTRY_ERROR",
+        "primary_setting": "暗梅半圆窗、杏粉砖地、白墙左窗与右墙木条双色桌。",
+        "core_props": [
+          "杏色三角垫",
+          "深紫方垫",
+          "梨黄和雾紫两张原记录",
+          "纸照片",
+          "青灰勘误条"
+        ],
+        "composition_signatures": [
+          "双站位斜向全景",
+          "择卡手势近景",
+          "两处同读卡图解",
+          "照片里只见右墙",
+          "左右保留原卡",
+          "排练厅两种计时"
         ]
       },
       "series_id": "HXM-MAO-CARTOON-V1",
