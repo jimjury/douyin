@@ -1,0 +1,19 @@
+{
+  "status": "passed",
+  "actual_images_viewed": true,
+  "plan_sha256": "9601b40a58697b49b8ba4209690fbff7ebe3e2b5ea4790681fc0e2afe1083e2f",
+  "manifest_sha256": "d8b6ce4eb34a6c5685f57f04adeb9322176532221b95d25916b008ca22422c61",
+  "cloud_compared_ids": [
+    "HXM-CLOUD-DOT-011",
+    "HXM-CLOUD-DOT-012",
+    "HXM-CLOUD-DOT-013",
+    "HXM-CLOUD-DOT-014",
+    "HXM-CLOUD-DOT-015"
+  ],
+  "archive_scope": "近五期各 P01/P05 作实际视觉参考；本期九张逐页打开。",
+  "observations": [
+    "实际对读近五期首图与 P05；改用平顶落地六边触摸墩，避开斜阅读台、双卡壁袋、三栏板、双稿圆桌和烟蓝访谈弧翼。",
+    "对照空垫、示范、重试、松手及返场，稳定使用低鲑红六边墩和左后单封罩。赭木既没有变色，也没有换成青圆样件。",
+    "居家三张彩形干画只在 P08，不带入展示空间。"
+  ]
+}

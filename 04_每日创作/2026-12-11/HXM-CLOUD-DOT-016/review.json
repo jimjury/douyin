@@ -1,46 +1,155 @@
 {
-  "status": "pending",
-  "actual_images_viewed": false,
-  "plan_sha256": null,
-  "pages": [],
-  "transitions": [],
+  "status": "passed",
+  "actual_images_viewed": true,
+  "plan_sha256": "9601b40a58697b49b8ba4209690fbff7ebe3e2b5ea4790681fc0e2afe1083e2f",
+  "manifest_sha256": "d8b6ce4eb34a6c5685f57f04adeb9322176532221b95d25916b008ca22422c61",
+  "pages": [
+    {
+      "page": 1,
+      "sha256": "5fef3aa1d80f1834f4daed4c7012f308e037d61d3567fdf9d3b18bf5ed1df457",
+      "observation": "「别乱放」之后，访客捧着木件还没有做出放下的动作。",
+      "physical_evidence": "双手分托两侧、三凸纹朝上；两块象牙垫和一道深色软挡都空着，左后罩仍封闭。"
+    },
+    {
+      "page": 2,
+      "sha256": "39b27a44ea0da82eff4e1efb04852bde80384e0c7e41080838ef9681bcbfa4fb",
+      "observation": "第二个否定也没有提供落点。访客翻过木块，掌中仍托着，青年只作提醒。",
+      "physical_evidence": "木块的光面朝上、凸面遮在下方，和两块垫之间有空隙；没有伸手进左后罩。"
+    },
+    {
+      "page": 3,
+      "sha256": "b59745c616643362faecb4db656695790c3ccba2dc7c05196e6933f358297cb0",
+      "observation": "画面转为空支撑，具体暴露漏了什么。",
+      "physical_evidence": "两条同样长的浅垫平行分开，前端横着一条深软挡，展墩的水平厚顶和落地基身可见。"
+    },
+    {
+      "page": 4,
+      "sha256": "d38be96260b5ef5b4390750b071f8f1e10c7cf6a15151f43a59a23e502140d28",
+      "observation": "说清哪一面朝上和哪条边该贴挡；不是用画外文字替不明确的摆位辩护。",
+      "physical_evidence": "三条凸纹实见，赭木尾端后方双垫各露一头，短边已靠挡。手指点在挡条边，近脸两眼下方与原稿一致。"
+    },
+    {
+      "page": 5,
+      "sha256": "ea509a27a594e7005a118719928b3205302bbc267dbb727c69703784891272cd",
+      "observation": "允许触摸的是复制件；左后罩的保护边界不取消。",
+      "physical_evidence": "左方玻璃罩扣在独立炭灰实体座上，青圆件隔在里面；青年摊掌远离罩。右方同一三凸纹木块仍短边贴单挡，双垫露尾。"
+    },
+    {
+      "page": 6,
+      "sha256": "ecf8c21f469cc8490ae90a1d506a83c5f1bf58046e754d4f392f2cf9da0de09d",
+      "observation": "访客重新拿起这块复制件，按给出的方向试一次。",
+      "physical_evidence": "凸纹朝上，左右手各托一边；块对准两垫，近端正在向单挡靠拢。"
+    },
+    {
+      "page": 7,
+      "sha256": "baeb6f2bcf987abe7aa8d47dc09dc96db5f2fc4c2b5b433d8b5a4859320a5156",
+      "observation": "画面单看这一回松手后的状态，不许诺换个人也必然做到。",
+      "physical_evidence": "两条浅垫托住木块，三凸纹完整、短边顺贴一条深挡，没有手继续托住。"
+    },
+    {
+      "page": 8,
+      "sha256": "a2030dbd57a9e79d89edda5517e4e5a0cecd8afb5f45b609bd9a23dfb6f634eb",
+      "observation": "另一个家中共同任务也把禁止句变成看得见的位置与姿态。",
+      "physical_evidence": "黄圆、赤叶、蓝三角各一幅，三纸间有间隔平铺在架面；右手只轻理最右纸边。"
+    },
+    {
+      "page": 9,
+      "sha256": "f34afc14233b4e6cbf565814e2d5d13340f08ef42a1ac4a4d1275b665bd2757d",
+      "observation": "无人展角回到同一个空间，两个对象各守自己的规则。",
+      "physical_evidence": "封罩仍闭，落地双座不相接；一块三凸木件平托在双垫，前短边靠单挡。"
+    }
+  ],
+  "transitions": [
+    {
+      "from": 1,
+      "to": 2,
+      "observation": "同一访客双手悬托同一木块，从正面可见变成看见平背；两垫和单挡没移动。"
+    },
+    {
+      "from": 2,
+      "to": 3,
+      "observation": "镜头下切到空垫，木块和人出画，保持始终尚未落下的状态。"
+    },
+    {
+      "from": 3,
+      "to": 4,
+      "observation": "空的两垫变为承托示范，挡条颜色位置不变，木块短边刚好在挡后。"
+    },
+    {
+      "from": 4,
+      "to": 5,
+      "observation": "指点短边切到分开两处展项，三凸件和封罩圆件还在各自支撑上。"
+    },
+    {
+      "from": 5,
+      "to": 6,
+      "observation": "访客自行重新拿起同一可触件；仍用同侧两垫和前沿软挡，未接触另一展项。"
+    },
+    {
+      "from": 6,
+      "to": 7,
+      "observation": "由双手引导到松手近景，两垫端部还可见，短边与软挡不再分开。"
+    },
+    {
+      "from": 7,
+      "to": 8,
+      "observation": "独立纸画整理情境，落点从两条垫改为家中架面；不借用展台或木件。"
+    },
+    {
+      "from": 8,
+      "to": 9,
+      "observation": "从家中架面返同一展角，恢复此前松手后完成的状态，左边罩仍闭。"
+    }
+  ],
   "criteria": {
     "depth": {
-      "status": "pending",
-      "evidence": ""
+      "status": "passed",
+      "evidence": "用两次不行仍没有落点，区分禁止和完成状态；靠挡与支撑在图中可以核对，且保留封罩限制。"
     },
     "hook": {
-      "status": "pending",
-      "evidence": ""
+      "status": "passed",
+      "evidence": "第一页画出一个被空话卡住的即时动作，读者能预期第二次换方向仍会停住。"
     },
     "payoff": {
-      "status": "pending",
-      "evidence": ""
+      "status": "passed",
+      "evidence": "末页两物各在原处，回应封面悬托；第八页迁移到平铺干画，不扩大成展品处理方法。"
     },
     "anatomy": {
-      "status": "pending",
-      "evidence": ""
+      "status": "passed",
+      "evidence": "按原角色发型、衣着和眼下检查 P01/P04、回看 P05/P08；持块两手的主体分离，青年手与访客手不重接。"
     },
     "physical": {
-      "status": "pending",
-      "evidence": ""
+      "status": "passed",
+      "evidence": "双象牙垫承重、单软挡约束短边，挡条不是承重台；封罩是另一独立落地底座。"
     },
     "continuity": {
-      "status": "pending",
-      "evidence": ""
+      "status": "passed",
+      "evidence": "对照空垫、示范、重试、松手及返场，稳定使用低鲑红六边墩和左后单封罩。赭木既没有变色，也没有换成青圆样件。"
     },
     "typography": {
-      "status": "pending",
-      "evidence": ""
+      "status": "passed",
+      "evidence": "检查九幅 1086×1448 成片的三行文案、框线、留白、署名和不覆盖插画；字体为仓库配置的 Yozai。"
     },
     "novelty": {
-      "status": "pending",
-      "evidence": ""
+      "status": "passed",
+      "evidence": "实际对读近五期首图与 P05；改用平顶落地六边触摸墩，避开斜阅读台、双卡壁袋、三栏板、双稿圆桌和烟蓝访谈弧翼。"
     }
   },
-  "defects": [],
-  "platform_preview": "pending",
-  "music_audition": "pending",
-  "published": false,
-  "manifest_sha256": null
+  "defects": [
+    {
+      "page": 3,
+      "status": "closed",
+      "resolution": "R001 斜台易重合近五期 DOT-011，未采用；R002 改水平六边厚墩，终稿实见两垫一挡。"
+    },
+    {
+      "page": 2,
+      "status": "closed",
+      "resolution": "R012 翻面时块侧缘的凸点数不稳，保留拒用。R015 抬机位，只看光面背板和无凸点的光滑边，三凸纹面在下不可见。"
+    },
+    {
+      "page": 5,
+      "status": "closed",
+      "resolution": "中断遗留的 P05 和 P06 样图缺原始提示记录，按文件哈希留档，采用真实提示和输入齐备的复生稿。"
+    }
+  ]
 }
