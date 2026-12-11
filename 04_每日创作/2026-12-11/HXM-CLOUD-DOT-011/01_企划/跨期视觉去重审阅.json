@@ -1,0 +1,18 @@
+{
+  "status": "planned",
+  "plan_sha256": "71660565674556deba89d21a54ec7a9521119ae18ccc621f1b9ee1b1a7f3f859",
+  "cloud_compared_ids": [
+    "HXM-CLOUD-DOT-006",
+    "HXM-CLOUD-DOT-007",
+    "HXM-CLOUD-DOT-008",
+    "HXM-CLOUD-DOT-009",
+    "HXM-CLOUD-DOT-010"
+  ],
+  "archive_scope": "实际看最近五篇 P01/P05 的图像缩览。",
+  "differences": [
+    "不用投递箱、舞台或观众，钴蓝斜台是站立读整页。",
+    "竖肋透光屏与欢光幕不相同，不出现椅列或开会意象。",
+    "纸卡的任务是分离被摘原句和新概括，不做量尺、折页地图、藏书目录或双色页签。",
+    "P07 是单门答到，不复用楼层动线、长廊或固定书架。"
+  ]
+}
