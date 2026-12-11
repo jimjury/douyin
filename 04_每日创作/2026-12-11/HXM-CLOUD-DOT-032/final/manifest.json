@@ -1,0 +1,51 @@
+{
+  "plan_sha256": "2514939d5c604ee52f4eceb79090ffca9d08da1d49c17f29d96464b9bdff9e7c",
+  "files": [
+    {
+      "page": 1,
+      "file": "01.png",
+      "sha256": "aa908b77dd1f84a2ae539a2854e6ef13cbec49f9d4faee2daceacd100bbfb962"
+    },
+    {
+      "page": 2,
+      "file": "02.png",
+      "sha256": "c338625ea81bfdc9096f0e74afc4d9d9e40edc1dcaf823d88d3590b4f9676b20"
+    },
+    {
+      "page": 3,
+      "file": "03.png",
+      "sha256": "9a01eaeee7b09780b0f04e87d089662e9ace9510d8168ca8af765353874094b7"
+    },
+    {
+      "page": 4,
+      "file": "04.png",
+      "sha256": "eee412b6cb46e046b5f10cc016d2684395dfad4ed3a7f4256f85bca90f4b32ea"
+    },
+    {
+      "page": 5,
+      "file": "05.png",
+      "sha256": "3fe1b12fe3614c530884c0da1efd2d35d9605f469852bee7037df9d92233eaf0"
+    },
+    {
+      "page": 6,
+      "file": "06.png",
+      "sha256": "ca4b33ed17eb5ec5f948a39c8dafe313851342ec367c437fff2dda20c1dbaf41"
+    },
+    {
+      "page": 7,
+      "file": "07.png",
+      "sha256": "9661cfe00945384ed33aaefb684fc3b62c74bf9271747dbd0a8d19333fda690f"
+    },
+    {
+      "page": 8,
+      "file": "08.png",
+      "sha256": "74ba26673ce7fc54ecf956b897529580fd43b0906361fe8daa968fbcf5c822b2"
+    },
+    {
+      "page": 9,
+      "file": "09.png",
+      "sha256": "e88a950253baf2b7a45ac7732efdfa4cc9d854ab874610fd2ccc3bf1b07213f1"
+    }
+  ],
+  "scope": "公开成品清单；SHA-256 对应最终 PNG。"
+}
