@@ -1,0 +1,26 @@
+{
+  "run_id": "R002",
+  "page": 1,
+  "tool": "built-in ImageGen",
+  "prompt": "Single portrait 4:5 unlettered colored-pencil editorial comic, fine graphite and warm ivory paper, no literal lettering, numerals, border or signature. Image 1 exact original character 24-year-old Chinese youth, short tousled dark hair, smooth peach under-eye skin no freckles or spots, open rolled sage over cream shirt, straight indigo jeans white sneakers with ochre heel. Image 2 exact compact dusty rose felt niche, fixed matte silver rail and only two identical side by side square clear acrylic pockets with rolled lips, pale butter-yellow source card in LEFT pocket stays fixed. Do not introduce furniture, separated boards, posters or stairs. Standing to the left of niche to reach its chest-height card pair, half body three-quarter frontal angle, face close and clean both under-eyes; gazes toward his held small pale lavender square draft card, right hand pinches lower left edge gently before sliding into the right empty acrylic pocket. Keep card actually OUTSIDE pocket, visibly held in air away from rail with concrete support from his hand; right pocket itself is completely empty. Draft's blank back faces viewer. His other hand lowers relaxed. Keep both left cream-yellow card and empty right pocket clear, no chairs.",
+  "references": [
+    "02_资产库/01_人物/CHAR-XIAOYAN-YOUNG-V2/reference.png",
+    "04_每日创作/2026-12-11/HXM-CLOUD-DOT-012/refs/acrylic-niche-master.png"
+  ],
+  "reference_sha256": {
+    "02_资产库/01_人物/CHAR-XIAOYAN-YOUNG-V2/reference.png": "1364375cdd9fc646b51b48e05d0726728d47313ea0c7afa97ffa01b7c8252931",
+    "04_每日创作/2026-12-11/HXM-CLOUD-DOT-012/refs/acrylic-niche-master.png": "55b96198a3488b7e2cafd9d6afa28728bce599f1b7cf6b674847258e0d2e3ec5"
+  },
+  "model": null,
+  "seed": null,
+  "task_id": null,
+  "time": "2026-12-11T03:48:19.927Z",
+  "request_started": "2026-12-11T03:44:49.914Z",
+  "tool_return": {
+    "filename": "exec-61fd4a76-401e-4bc8-885e-a4016a004ff0.png",
+    "image_mime": "image/png"
+  },
+  "sha256": "c893d339afe9193b7130098d62a03bedee211fa7105455f962aa4b0926251d1e",
+  "selected": true,
+  "review": "青年持浅紫草稿，左兜浅黄、右兜空；首个近脸核原人三分之四，眼下无单独黑斑。 草稿在右手上而非悬浮或夹在透明兜里；左卡有底缘支撑。"
+}

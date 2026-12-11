@@ -1,0 +1,28 @@
+{
+  "run_id": "R009",
+  "page": 8,
+  "tool": "built-in ImageGen",
+  "prompt": "One full bleed portrait 4:5 editorial still illustration with finely colored pencil warm paper, no people. Controlled return to the EXACT initial wall niche in image 2, same dusty rose felt, same horizontal slim pale aluminum rail, exact same TWO small equal postcard square transparent sleeves with rounded rolled lips/bracket and bottom seat, same rounded taupe right edge, red door trim and same-level ground. Emphasize original and translation side by side, faithfully keep pale butter-yellow card in left sleeve with same three centered gray thin rule strokes, and the only addition now is one pale lavender square card seated inside RIGHT sleeve with exactly THREE short quiet gray lines only; it rests at the bottom of the clear holder and remains visibly BEHIND its transparent face. Do not put anything on rail or between pockets, no hands, table, furniture, tilt mechanism, shadow puppets, gears, labels, actual letters, digits, border, frame, title, or decorative patterns. Moderate frontal close-up, retain sliver of trim and floor to echo original opening, not a flat digital card render. Soft actual light shows clear lip and support.",
+  "references": [
+    "02_资产库/01_人物/CHAR-XIAOYAN-YOUNG-V2/reference.png",
+    "04_每日创作/2026-12-11/HXM-CLOUD-DOT-012/refs/acrylic-niche-master.png",
+    "04_每日创作/2026-12-11/HXM-CLOUD-DOT-012/runs/R004/03.png"
+  ],
+  "reference_sha256": {
+    "02_资产库/01_人物/CHAR-XIAOYAN-YOUNG-V2/reference.png": "1364375cdd9fc646b51b48e05d0726728d47313ea0c7afa97ffa01b7c8252931",
+    "04_每日创作/2026-12-11/HXM-CLOUD-DOT-012/refs/acrylic-niche-master.png": "55b96198a3488b7e2cafd9d6afa28728bce599f1b7cf6b674847258e0d2e3ec5",
+    "04_每日创作/2026-12-11/HXM-CLOUD-DOT-012/runs/R004/03.png": "c767f6d3d97aa186ab6f98fa7f19e8bd039722ee0c31468ff7f81d98bf19ac94"
+  },
+  "model": null,
+  "seed": null,
+  "task_id": null,
+  "time": "2026-12-11T03:48:26.421Z",
+  "request_started": "2026-12-11T03:47:27.599Z",
+  "tool_return": {
+    "filename": "exec-0e2bb579-24d6-412e-bfa4-a6232912f997.png",
+    "image_mime": "image/png"
+  },
+  "sha256": "538f3ed46f0cfe1cd070855fe73640882e6ee986f2229453835dcc0caee41dc5",
+  "selected": true,
+  "review": "回同粉龛，左黄原句不动，右兜现有单张浅紫译卡，两者同排。 两兜由原银轨和各自夹片固定，卡后覆透明面、下方有托边，无额外物。"
+}

@@ -1,0 +1,18 @@
+{
+  "run_id": "R001",
+  "tool": "built-in ImageGen",
+  "prompt": "One full-bleed portrait 4:5 warm colored-pencil editorial comic environment reference, NO people. A very specific contemporary bilingual workshop alcove: a shallow wall niche lined in dusty rose-pink vertical matte felt with a slim satin silver mounting rail and exactly TWO small side-by-side clear hanging acrylic document pockets at standing chest level, each square portrait postcard size, both flat with the same rolled top opening and attached bracket points on real rail. LEFT pocket holds ONE pale butter-yellow source card with exactly three understated short gray abstract guide-rule lines; RIGHT pocket remains COMPLETELY empty, ready for an insert, no lettering. Reachable not a poster board, compact central grouping. Right niche edge rounded off by pale taupe concrete, a slice of deep cerise-red door-without-sign trim far right; floor is off-white flecked polished concrete, same level, no furniture or table, no shelves, no display pedestal, no clamp, no podium, no stage, no handrail, no blue column, no giant signs. Soft daylight reflected from the left subtly catches the transparent front lip, no shiny spectacle. Medium-close 3/4 establishing view with empty standing room left of niche. Sketch fine graphite hatching on warm ivory paper; no actual glyphs, letters, numbers, text, watermark, border or frame.",
+  "references": [],
+  "reference_sha256": {},
+  "model": null,
+  "seed": null,
+  "task_id": null,
+  "selected": true,
+  "sha256": "55b96198a3488b7e2cafd9d6afa28728bce599f1b7cf6b674847258e0d2e3ec5",
+  "time": "2026-12-11T03:43:26.560Z",
+  "tool_return": {
+    "filename": "exec-7a36983e-bcc7-4127-98a5-38f0f2d00441.png",
+    "image_mime": "image/png"
+  },
+  "review": "实看粉灰绒龛、一条银轨和两个等形亚克力卡兜；左鹅黄卡已入兜，右兜确实为空，室内无家具和台阶。"
+}

@@ -1,0 +1,26 @@
+{
+  "run_id": "R008",
+  "page": 7,
+  "tool": "built-in ImageGen",
+  "prompt": "Single portrait 4:5 unlettered colored-pencil editorial comic, fine graphite and warm ivory paper, no literal lettering, numerals, border or signature. Image 1 exact original character 24-year-old Chinese youth, short tousled dark hair, smooth peach under-eye skin no freckles or spots, open rolled sage over cream shirt, straight indigo jeans white sneakers with ochre heel. Image 2 exact compact dusty rose felt niche, fixed matte silver rail and only two identical side by side square clear acrylic pockets with rolled lips, pale butter-yellow source card in LEFT pocket stays fixed. Do not introduce furniture, separated boards, posters or stairs. Independent transfer example fully different from niche. One dull olive green knitted cardigan hanging from one horizontal pale rail, held by exactly TWO same small plain clothespins at shoulder parts. Young Chinese man from image 1 stands partly in profile beside it, gently turns attached small warm white manufacturer care tag out from the lower seam to look at it, tag still attached by a tiny seam tether and supported by fingers, garment hangs. His other hand may lightly steady fabric at seam without grasp overlap; no body parts through the sweater. Ordinary bright pale-gray laundry/fabric alcove and single garment dominates, no transparent pockets, no boards or article cards, no actual language or typography on tag, no specks under eyes.",
+  "references": [
+    "02_资产库/01_人物/CHAR-XIAOYAN-YOUNG-V2/reference.png",
+    "04_每日创作/2026-12-11/HXM-CLOUD-DOT-012/refs/acrylic-niche-master.png"
+  ],
+  "reference_sha256": {
+    "02_资产库/01_人物/CHAR-XIAOYAN-YOUNG-V2/reference.png": "1364375cdd9fc646b51b48e05d0726728d47313ea0c7afa97ffa01b7c8252931",
+    "04_每日创作/2026-12-11/HXM-CLOUD-DOT-012/refs/acrylic-niche-master.png": "55b96198a3488b7e2cafd9d6afa28728bce599f1b7cf6b674847258e0d2e3ec5"
+  },
+  "model": null,
+  "seed": null,
+  "task_id": null,
+  "time": "2026-12-11T03:46:07.230Z",
+  "request_started": "2026-12-11T03:44:49.916Z",
+  "tool_return": {
+    "filename": "exec-428457fd-98e6-4c29-b268-9fbe2cf7b5c5.png",
+    "image_mime": "image/png"
+  },
+  "sha256": "9a4036922636f4d731c363c4fcfa1f0568dc73bd51c00a41c3ef21786dc8d961",
+  "selected": true,
+  "review": "独立衣签例子，橄榄针织衣旁读取小奶白签。未断言这件成衣实际掉色。 两夹各压一个肩部受力点，衣物悬在杆下；手分别托签和稳面料，鞋落地。"
+}
