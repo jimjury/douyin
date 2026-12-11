@@ -1,0 +1,17 @@
+{
+  "plan_sha256": "5e00eca196b9b254bcd5c5f0d1bfdb16027c384861b0bb9bb488a996d4ca0e04",
+  "status": "planned",
+  "cloud_compared_ids": [
+    "HXM-CLOUD-DOT-003",
+    "HXM-CLOUD-DOT-004",
+    "HXM-CLOUD-DOT-005",
+    "HXM-CLOUD-DOT-006",
+    "HXM-CLOUD-DOT-007"
+  ],
+  "archive_scope": "前五期每期 P01/P05 缩览及公开场景记录，未声称重新审阅其所有大图。",
+  "differences": [
+    "尺寸登记台是俯视板边和尺端，非 DOT-003 的墙轨槽，也非 DOT-005 交稿柜局部。",
+    "不画水台、补水杯、灰托板与橙意见箱；组合是两块测量挡块、纸板右弓、单尺。",
+    "DOT-007 的幕墙、窗光和坐位复测不用；本期俯拍对照的关键是同一块板和尺端，不是光线状态。"
+  ]
+}

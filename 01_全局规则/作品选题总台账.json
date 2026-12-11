@@ -105,10 +105,10 @@
       "mechanism": "显示位数不等于测量可信度，条件波动会限制可声称的精度",
       "boundary": "不提供专业工程误差标准；涉及安全交专业核验",
       "difference": "采用旧池44未立项方向，聚焦测量边界而非能力评价。",
-      "status": "claimed",
+      "status": "in_production",
       "claimed_by": "cloud-dot",
       "source": "04_主题稿/新批50篇主题策划稿.md",
-      "work_id": null
+      "work_id": "HXM-CLOUD-DOT-008"
     },
     {
       "id": "DOT-009",
@@ -848,6 +848,15 @@
           "同排视点的末页无人物"
         ]
       }
+    },
+    {
+      "id": "HXM-CLOUD-DOT-008",
+      "topic_id": "DOT-008",
+      "title": "这个数字看起来精确，边界却还在晃",
+      "path": "04_每日创作/2026-12-11/HXM-CLOUD-DOT-008",
+      "status": "draft",
+      "published": false,
+      "visual_world": {}
     }
   ]
 }
