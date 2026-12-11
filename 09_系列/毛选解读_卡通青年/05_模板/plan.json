@@ -1,0 +1,59 @@
+{
+  "id": "待立项",
+  "title": "待设计",
+  "source_topic_id": null,
+  "status": "draft",
+  "editorial": {
+    "topic_key": "",
+    "reader_problem": "",
+    "central_claim": "",
+    "mechanism": "",
+    "transfer": "",
+    "boundary": ""
+  },
+  "scenes": [],
+  "props": [],
+  "pages": [],
+  "story_review": {
+    "status": "pending",
+    "manual_read": false,
+    "hook_candidates": [],
+    "selected_hook_id": null,
+    "beats": [],
+    "depth_review": {
+      "default_belief": "",
+      "mechanism": "",
+      "evidence_chain": [],
+      "transfer_test": {
+        "different_context": "",
+        "application": ""
+      },
+      "boundary": ""
+    },
+    "page_budget": {
+      "page_count": null,
+      "why_this_length": "",
+      "merge_check": "",
+      "expansion_check": ""
+    }
+  },
+  "published": false,
+  "visual_world": {
+    "world_key": "",
+    "event_key": "",
+    "primary_setting": "",
+    "core_props": [],
+    "composition_signatures": []
+  },
+  "series_id": "HXM-MAO-CARTOON-V1",
+  "character_id": "CHAR-XIAOHE-CARTOON-V1",
+  "narrative_mode": "multi_scene_explanatory_visual_metaphors",
+  "primary_source": {
+    "id": null,
+    "title": null,
+    "url": null,
+    "volume": null,
+    "date": null,
+    "locator": ""
+  }
+}

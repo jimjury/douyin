@@ -1,0 +1,24 @@
+{
+  "id": "CHAR-XIAOHE-CARTOON-V1",
+  "name": "小禾",
+  "story_age": 23,
+  "visual_age_note": "非写实卡通；约3～3.5头身，不从外观假称可验证具体岁数",
+  "status": "reuse_for_user_requested_cloud_series_20261211",
+  "personality": [
+    "好奇，愿意先弄明白",
+    "会心急和困惑，不是全知导师",
+    "用观察和试验代替空喊坚持"
+  ],
+  "visual_locks": [
+    "大圆头短四肢，黑色波浪短发与C形前额卷",
+    "黑椭圆眼小白高光、圆鼻、桃色脸颊",
+    "赭黄无帽圆领罗纹卫衣，米白内领；无口袋/拉链/图案",
+    "深青直筒长裤，双脚踝单层翻边",
+    "米白低帮系带帆布鞋，深青鞋头、米白底",
+    "无帽、背包、包带、饰品或佩戴设备"
+  ],
+  "reference_file": "09_系列/毛选解读_卡通青年/02_资产/人物/CHAR-XIAOHE-CARTOON-V1/reference.png",
+  "reference_sha256": "ef04419f6c26081269bc72eb954b0fd40f24e4783cbc42e46c7b3e7d9794381f",
+  "does_not_replace": "CHAR-XIAOYAN-YOUNG-V2",
+  "account": "画小漫47900990053"
+}

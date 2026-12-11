@@ -1,0 +1,248 @@
+{
+  "id": "MXC-20261208-02",
+  "title": "别用一个片段，给整件事下结论",
+  "series_id": "HXM-MAO-CARTOON-V1",
+  "character_id": "CHAR-XIAOHE-CARTOON-V1",
+  "revision": "R001",
+  "narrative_mode": "multi_scene_explanatory_visual_metaphors",
+  "primary_source": {
+    "title": "实践论",
+    "original_year": 1937,
+    "volume": 1,
+    "url": "https://news.12371.cn/2017/08/29/ARTI1504001411770206.shtml",
+    "section": "感觉的片面性、联系材料形成理性认识；结合后段反对主观片面表面的论述",
+    "use": "第三页为观点意译；其余为原创现代例子/视觉比喻，无逐字引文。"
+  },
+  "typography": {
+    "brand": "画小漫",
+    "body_size": 72,
+    "line_height": 89,
+    "gap": 24
+  },
+  "pages": [
+    {
+      "page": 1,
+      "lines": [
+        "只看见一角，",
+        "就急着下结论？",
+        "再多看一个角度。"
+      ],
+      "scene_id": "WINDOW",
+      "function": "封面：局部视野不等于全貌",
+      "kind": "cover_visual_metaphor",
+      "visual_proof": "封面：局部视野不等于全貌；具体证据以实际图核对，不凭提示词自动通过。",
+      "action_family": "standing_reveal",
+      "camera": "medium_wide",
+      "action": "The protagonist stands LEFT of an indoor window with one cream curtain covering most of the window; his RIGHT hand gently draws the curtain edge a little to the right, LEFT arm relaxed by own hip. Through a narrow visible opening show only a SLICE of a green hill and sky; the remainder is physically hidden by curtain, not a floating picture. Chest, pelvis and both fully visible lace-up shoes face the SAME front-three-quarter diagonal RIGHT toward window, head slightly right without reverse twist. Both soles flat on dry wood floor, sill safely above waist, no climbing. Thoughtful questioning brows, closed mouth. Solid terracotta window trim, cream room wall, a little outdoor tree branch visible, no furniture/decor.",
+      "objects": "窗一扇、窗帘一幅、干木地板；仅显露山景局部。",
+      "relation": "独立说明性封面，不冒充原著案例。",
+      "novelty": "封面：局部视野不等于全貌",
+      "support_constraint": "逐一追踪鞋/膝支撑、持物接触和肩肘腕；头胸骨盆膝脚统一，不用水边/复杂扭身遮掩结构。",
+      "pose_contract": {
+        "head": "向观察对象自然小幅转头/低头",
+        "shoulders_chest": "与本页主体工作方向一致",
+        "pelvis": "与胸部同侧，无反向扭转",
+        "knees": "与骨盆和脚尖相容",
+        "feet": "鞋底/自然跪姿支撑面清楚，不压水、不反脚",
+        "arms": "两条肩肘腕连接，手部握持/触摸位置按实际图查",
+        "balance": "重心在地面脚/膝/椅座支撑内"
+      }
+    },
+    {
+      "page": 2,
+      "lines": [
+        "一片叶子的样子，",
+        "不能代表整棵树。",
+        "看见了，不等于看全了。"
+      ],
+      "scene_id": "TREE",
+      "function": "单个样本的代表性限制",
+      "kind": "independent_explanatory_metaphor",
+      "visual_proof": "单个样本的代表性限制；具体证据以实际图核对，不凭提示词自动通过。",
+      "action_family": "squatting_compare",
+      "camera": "wide",
+      "action": "In a dry park, protagonist squats on a broad flat dirt patch LEFT of a modest low tree at RIGHT. ONE naturally fallen yellow leaf rests on the dirt near his right shoe but not underneath it. On the tree there are many visibly GREEN leaves and a few yellow leaves, seasonal transition, not contradictory magical colors. His RIGHT index points just above the fallen yellow leaf without touching; LEFT palm rests on own knee. He looks from leaf toward lower tree canopy, only a small upward neck tilt. Torso, pelvis, bent knees and both shoes orient consistently front-three-quarter RIGHT; soles on dirt, no feet in roots or air. Mild surprise at the larger picture, no tools or magnifier, no text.",
+      "objects": "落叶一片、树一棵，树上以绿叶为主；干地。",
+      "relation": "围绕不以局部概括整体的新论点递进，不编成连续旅程。",
+      "novelty": "单个样本的代表性限制",
+      "support_constraint": "逐一追踪鞋/膝支撑、持物接触和肩肘腕；头胸骨盆膝脚统一，不用水边/复杂扭身遮掩结构。",
+      "pose_contract": {
+        "head": "向观察对象自然小幅转头/低头",
+        "shoulders_chest": "与本页主体工作方向一致",
+        "pelvis": "与胸部同侧，无反向扭转",
+        "knees": "与骨盆和脚尖相容",
+        "feet": "鞋底/自然跪姿支撑面清楚，不压水、不反脚",
+        "arms": "两条肩肘腕连接，手部握持/触摸位置按实际图查",
+        "balance": "重心在地面脚/膝/椅座支撑内"
+      }
+    },
+    {
+      "page": 3,
+      "lines": [
+        "《实践论》提醒我们：",
+        "零散的感觉，",
+        "还要经过联系和思考。"
+      ],
+      "scene_id": "LIBRARY",
+      "function": "原著思想意译，原理与现代例子分开",
+      "kind": "independent_explanatory_metaphor",
+      "visual_proof": "原著思想意译，原理与现代例子分开；具体证据以实际图核对，不凭提示词自动通过。",
+      "action_family": "seated_reading",
+      "camera": "side_medium_wide",
+      "action": "A quiet library alcove. Protagonist sits on one simple sturdy oak chair at a small teal reading desk with ONE open cream book lying flat. Both hands lightly rest at different lower page corners, no writing and NO marks on pages. His face/chest/pelvis/knees/shoes all face screen RIGHT in natural side-three-quarter view; head tilts gently DOWN at book, no turn backward. Both feet fully visible resting on dry floor, chair legs and desk legs distinct and grounded, seat clearly supports hips. In the back one low bookshelf contains a few unmarked muted color book spines, physically supported and not floating. Focused thinking face, no smile pose, no cups/plants/extra stationery.",
+      "objects": "青桌一、木椅一、摊开无字书一；背景矮书架。",
+      "relation": "围绕不以局部概括整体的新论点递进，不编成连续旅程。",
+      "novelty": "原著思想意译，原理与现代例子分开",
+      "support_constraint": "逐一追踪鞋/膝支撑、持物接触和肩肘腕；头胸骨盆膝脚统一，不用水边/复杂扭身遮掩结构。",
+      "pose_contract": {
+        "head": "向观察对象自然小幅转头/低头",
+        "shoulders_chest": "与本页主体工作方向一致",
+        "pelvis": "与胸部同侧，无反向扭转",
+        "knees": "与骨盆和脚尖相容",
+        "feet": "鞋底/自然跪姿支撑面清楚，不压水、不反脚",
+        "arms": "两条肩肘腕连接，手部握持/触摸位置按实际图查",
+        "balance": "重心在地面脚/膝/椅座支撑内"
+      }
+    },
+    {
+      "page": 4,
+      "lines": [
+        "一处划痕，",
+        "不代表整件都报废。",
+        "先看看其他部分。"
+      ],
+      "scene_id": "STOOL",
+      "function": "避免由一处缺点否定整体",
+      "kind": "independent_explanatory_metaphor",
+      "visual_proof": "避免由一处缺点否定整体；具体证据以实际图核对，不凭提示词自动通过。",
+      "action_family": "kneeling_inspect",
+      "camera": "low_medium",
+      "action": "In a bright dry workshop corner protagonist kneels on floor to LEFT of one small four-legged oak stool. Stool has ONE shallow dark surface scratch along near seat edge, but ALL FOUR legs and cross joints are intact, physically clear in perspective. Do NOT draw broken legs. His RIGHT palm lightly touches the outer scratched seat edge from ABOVE, LEFT hand rests on his OWN knee; exactly two connected arms/hands, no hand behind stool. Face looks at scratch with curious brow, chest/pelvis/knees/feet consistently angled front-three-quarter RIGHT. Folded lower legs/shoes rest naturally on dry floor. Simple wall, a short rack of unmarked flat wood boards leaning safely in back, no sharp tools or scattered junk.",
+      "objects": "完整四腿木凳一、座边浅划痕一；整件未损坏。",
+      "relation": "围绕不以局部概括整体的新论点递进，不编成连续旅程。",
+      "novelty": "避免由一处缺点否定整体",
+      "support_constraint": "逐一追踪鞋/膝支撑、持物接触和肩肘腕；头胸骨盆膝脚统一，不用水边/复杂扭身遮掩结构。",
+      "pose_contract": {
+        "head": "向观察对象自然小幅转头/低头",
+        "shoulders_chest": "与本页主体工作方向一致",
+        "pelvis": "与胸部同侧，无反向扭转",
+        "knees": "与骨盆和脚尖相容",
+        "feet": "鞋底/自然跪姿支撑面清楚，不压水、不反脚",
+        "arms": "两条肩肘腕连接，手部握持/触摸位置按实际图查",
+        "balance": "重心在地面脚/膝/椅座支撑内"
+      }
+    },
+    {
+      "page": 5,
+      "lines": [
+        "一个顺利的结果，",
+        "也要看看，",
+        "它是在什么条件下发生。"
+      ],
+      "scene_id": "CAMERA",
+      "function": "单次好结果不宜无限外推",
+      "kind": "independent_explanatory_metaphor",
+      "visual_proof": "单次好结果不宜无限外推；具体证据以实际图核对，不凭提示词自动通过。",
+      "action_family": "standing_photograph",
+      "camera": "medium_wide",
+      "action": "In a small daylight courtyard protagonist stands LEFT, front-three-quarter side view toward screen RIGHT, photographing ONE terracotta ceramic cup placed fully supported on a broad low stone ledge at RIGHT. RIGHT hand on shutter grip, LEFT hand supports a simple compact camera underneath, camera held naturally below eye level near chest, both connected forearms visible. Lens points RIGHT at the cup, rear camera face toward protagonist, viewer sees side not a front-facing screen. Head slightly down looking at camera rear then target, chest/hips/knees/both shoes aligned right diagonal, both full soles flat on DRY paving. Sunlight and shade naturally divide the ledge to suggest relevant light conditions; cup is in the light, no fake result photo, no second camera, no tripod, no text. Attentive expression.",
+      "objects": "相机一、杯一、石台一；日光与阴影为条件线索，不展示假成片。",
+      "relation": "围绕不以局部概括整体的新论点递进，不编成连续旅程。",
+      "novelty": "单次好结果不宜无限外推",
+      "support_constraint": "逐一追踪鞋/膝支撑、持物接触和肩肘腕；头胸骨盆膝脚统一，不用水边/复杂扭身遮掩结构。",
+      "pose_contract": {
+        "head": "向观察对象自然小幅转头/低头",
+        "shoulders_chest": "与本页主体工作方向一致",
+        "pelvis": "与胸部同侧，无反向扭转",
+        "knees": "与骨盆和脚尖相容",
+        "feet": "鞋底/自然跪姿支撑面清楚，不压水、不反脚",
+        "arms": "两条肩肘腕连接，手部握持/触摸位置按实际图查",
+        "balance": "重心在地面脚/膝/椅座支撑内"
+      }
+    },
+    {
+      "page": 6,
+      "lines": [
+        "信息不够时，",
+        "先分清自己知道的，",
+        "和自己猜测的。"
+      ],
+      "scene_id": "BOX",
+      "function": "把可见事实与猜测分开",
+      "kind": "independent_explanatory_metaphor",
+      "visual_proof": "把可见事实与猜测分开；具体证据以实际图核对，不凭提示词自动通过。",
+      "action_family": "standing_think",
+      "camera": "front_threequarter",
+      "action": "In a simple home parcel corner, one CLOSED plain cardboard cube box rests completely on one low solid oak cabinet with NO loose table legs. Box is opaque and unmarked, sealed shut, contents NOT visible. Protagonist stands at LEFT facing right in unified front-three-quarter stance, LEFT hand rests naturally on own hip, RIGHT fingertips lightly at own chin, elbows connected, both full lace-up shoes grounded on dry wood floor. He looks thoughtfully at the closed box, no twisted waist. Above box draw ONE clearly outlined soft cartoon THOUGHT BUBBLE linked by small bubble dots to his head; inside bubble show a simple red toy BALL, deliberately a hypothetical guess, not an actual floating ball and not an x-ray through cardboard. No question-mark text or other symbols. Face uncertain, not claiming certainty. No extra props.",
+      "objects": "封闭无字箱一、低木柜一；思考泡内红球仅代表猜测，不代表实物。",
+      "relation": "围绕不以局部概括整体的新论点递进，不编成连续旅程。",
+      "novelty": "把可见事实与猜测分开",
+      "support_constraint": "逐一追踪鞋/膝支撑、持物接触和肩肘腕；头胸骨盆膝脚统一，不用水边/复杂扭身遮掩结构。",
+      "pose_contract": {
+        "head": "向观察对象自然小幅转头/低头",
+        "shoulders_chest": "与本页主体工作方向一致",
+        "pelvis": "与胸部同侧，无反向扭转",
+        "knees": "与骨盆和脚尖相容",
+        "feet": "鞋底/自然跪姿支撑面清楚，不压水、不反脚",
+        "arms": "两条肩肘腕连接，手部握持/触摸位置按实际图查",
+        "balance": "重心在地面脚/膝/椅座支撑内"
+      }
+    },
+    {
+      "page": 7,
+      "lines": [
+        "主动找一条，",
+        "可能改变自己判断的证据。",
+        "别只挑顺耳的信息。"
+      ],
+      "scene_id": "LOG",
+      "function": "主动检查与原判断不一致的信息",
+      "kind": "independent_explanatory_metaphor",
+      "visual_proof": "主动检查与原判断不一致的信息；具体证据以实际图核对，不凭提示词自动通过。",
+      "action_family": "crouching_examine",
+      "camera": "wide_low",
+      "action": "At a dry forest learning trail a short thick FALLEN log lies HORIZONTALLY on earth at RIGHT with its nearer cut end clearly visible: outside bark looks substantial but exposed cut end has ONE visible hollow center with an irregular worn edge. Protagonist crouches LEFT of log, both full shoe soles on dry ground and knees oriented same front-three-quarter RIGHT as chest/pelvis/head. RIGHT hand holds ONE small simple flashlight directed toward the visible hollow opening; LEFT hand rests on own knee. Light is a subtle pale warm patch INSIDE hollow, no giant beam. He looks at the hollow, mildly surprised evidence-seeking face, no reaching into holes, no insects/animals, no water, no labels. Small ferns rooted behind log, sensible setting, log rests on ground with contact shadow.",
+      "objects": "倒木一、显露中空树端、手电一；干地与少量蕨叶。",
+      "relation": "围绕不以局部概括整体的新论点递进，不编成连续旅程。",
+      "novelty": "主动检查与原判断不一致的信息",
+      "support_constraint": "逐一追踪鞋/膝支撑、持物接触和肩肘腕；头胸骨盆膝脚统一，不用水边/复杂扭身遮掩结构。",
+      "pose_contract": {
+        "head": "向观察对象自然小幅转头/低头",
+        "shoulders_chest": "与本页主体工作方向一致",
+        "pelvis": "与胸部同侧，无反向扭转",
+        "knees": "与骨盆和脚尖相容",
+        "feet": "鞋底/自然跪姿支撑面清楚，不压水、不反脚",
+        "arms": "两条肩肘腕连接，手部握持/触摸位置按实际图查",
+        "balance": "重心在地面脚/膝/椅座支撑内"
+      }
+    },
+    {
+      "page": 8,
+      "lines": [
+        "慢一点下结论，",
+        "不是没有判断，",
+        "是让判断有更多依据。"
+      ],
+      "scene_id": "OPEN_VIEW",
+      "function": "收束为审慎判断，不无限拖延",
+      "kind": "independent_explanatory_metaphor",
+      "visual_proof": "收束为审慎判断，不无限拖延；具体证据以实际图核对，不凭提示词自动通过。",
+      "action_family": "standing_observe",
+      "camera": "wide_front_threequarter",
+      "action": "Wide quiet community garden overlook, new independent scene not a literal return to any previous place. Protagonist stands LEFT foreground on a broad level DRY stone terrace, shown FRONT three-quarter facing RIGHT. Head, shoulders, chest, pelvis, knees and both shoe toes align on same gentle rightward diagonal. Both arms relaxed beside body, hands visible, no paper or map. He calmly observes the expansive garden to RIGHT: a few planted beds at different growth stages, one shaded corner, one sunlit corner and a low path connecting them. All plants rooted in real beds, no isolated floating pots, no water or cliff, no secondary people. Low tree silhouettes and rooftops provide depth. Thoughtful slightly warm expression, not victory celebration; frame full body with both laces/toe caps visible and soles grounded.",
+      "objects": "宽干石台、不同生长阶段的地栽花圃、阴影和日照区域；无地图。",
+      "relation": "围绕不以局部概括整体的新论点递进，不编成连续旅程。",
+      "novelty": "收束为审慎判断，不无限拖延",
+      "support_constraint": "逐一追踪鞋/膝支撑、持物接触和肩肘腕；头胸骨盆膝脚统一，不用水边/复杂扭身遮掩结构。",
+      "pose_contract": {
+        "head": "向观察对象自然小幅转头/低头",
+        "shoulders_chest": "与本页主体工作方向一致",
+        "pelvis": "与胸部同侧，无反向扭转",
+        "knees": "与骨盆和脚尖相容",
+        "feet": "鞋底/自然跪姿支撑面清楚，不压水、不反脚",
+        "arms": "两条肩肘腕连接，手部握持/触摸位置按实际图查",
+        "balance": "重心在地面脚/膝/椅座支撑内"
+      }
+    }
+  ]
+}
