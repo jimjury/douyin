@@ -1,0 +1,27 @@
+{
+  "run_id": "R005",
+  "page": 4,
+  "tool": "built-in ImageGen",
+  "prompt": "Make a precise matched-shot EDIT of the second reference. SAME overhead image with objects relative to frame kept, same youth hair/head and sage cuff at bottom, same tabletop and mat, same rose-color panel still flat and in exact position (no scaling or squeezing), single sage straightedge with marks never numbers. Only measurement setup changes: SLIDE the same two magenta low L stops inward, left one meets left edge, right one just contacts the widest point of board's gently bowed right edge. No gap or overlap at contact. KEEP their same orientations as second ref. Shift the whole ruler to the LEFT about 24 pixels so the first long tick starting inside the plastic body (not the physical left end of ruler) is now in a vertical line with the exact straight LEFT edge of the board and inner face of left stop. Keep its length, it remains horizontal and below the board, now parallel to both long edges. The man's single hand lightly rests near the middle of the ruler below the scale. Do not add any writing, numbers, more ruler, hands, aids or diagrams. Preserve camera, pencil texture and shade, unlettered 4:5 portrait editorial plate.",
+  "references": [
+    "02_资产库/01_人物/CHAR-XIAOYAN-YOUNG-V2/reference.png",
+    "04_每日创作/2026-12-11/HXM-CLOUD-DOT-008/runs/R003/02.png",
+    "04_每日创作/2026-12-11/HXM-CLOUD-DOT-008/refs/board-master.png"
+  ],
+  "reference_sha256": {
+    "02_资产库/01_人物/CHAR-XIAOYAN-YOUNG-V2/reference.png": "1364375cdd9fc646b51b48e05d0726728d47313ea0c7afa97ffa01b7c8252931",
+    "04_每日创作/2026-12-11/HXM-CLOUD-DOT-008/runs/R003/02.png": "694ab4c6367687864f66e3a0987ec90cd775218d1ec6d3b6d67ff6e05a3f1ab3",
+    "04_每日创作/2026-12-11/HXM-CLOUD-DOT-008/refs/board-master.png": "4730cc0cccf67e035234b836e96e26538d84939c680e934ebe52fbfc00193591"
+  },
+  "model": null,
+  "seed": null,
+  "task_id": null,
+  "selected": false,
+  "review": "失选：两挡块接住两端，左刻线也对好，但尺最右刻线短于右弓最外缘，无法在同一把尺上读跨度；另有不必要的细连线。需换唯一一把够长的尺并在文案说明。",
+  "tool_return": {
+    "filename": "exec-d5f9d595-3545-4b2f-8059-f64d5460416c.png",
+    "image_mime": "image/png"
+  },
+  "sha256": "5956e2c25881c95f0547f56a8b619e9775bcb68db1c3d17df0cd3c0d2fd5dcf7",
+  "time": "2026-12-11T02:19:37.283989+00:00"
+}

@@ -1,0 +1,23 @@
+{
+  "run_id": "R001",
+  "purpose": "scene_master",
+  "tool": "built-in ImageGen",
+  "prompt": "Brand new single vertical 4:5 unlettered environment master for the same warm-white paper graphite and colored-pencil editorial comic series; reference is only for pencil identity and style, NO HUMAN in this specific master. An intimate community craft fair registration worktop, palette of dusty raspberry, pale wood and sage accents, not a lecture room. Three-quarter overhead view around 45 degrees so all objects have visible contact: one broad pale ivory canvas mat lying level on a plain maple table, a single flat pale-rose 40cm scale foam-board exhibit panel resting on the upper third of the mat. Panel is near-rectangular in plan with long edge horizontal, slightly convex outward at the middle of its RIGHT short edge (gentle gentle outward bow IN THE SHAPE from above, not bending up; rests flat); left short edge flat and straight, all four corners modestly rounded. One dull teal rigid straightedge long enough to span the full short-edge distance, lying parallel and BELOW the panel on the mat, only tiny etched tick marks with no numbers or text. Two identical low magenta L-shaped registration blocks placed FLAT on mat just outboard of the panel ends, one each side, not touching in this shot. At upper right, barely visible cream cardstock stack out of work area, no signs, no desk accessories, no chairs, no window or projector. Soft neutral side light, fine muted colored pencils, warm paper texture. Keep exact object count and make the distinction between board and mat and ruler clear, no grids, no watermark, no text, no frame.",
+  "references": [
+    "02_资产库/01_人物/CHAR-XIAOYAN-YOUNG-V2/reference.png"
+  ],
+  "reference_sha256": {
+    "02_资产库/01_人物/CHAR-XIAOYAN-YOUNG-V2/reference.png": "1364375cdd9fc646b51b48e05d0726728d47313ea0c7afa97ffa01b7c8252931"
+  },
+  "model": null,
+  "seed": null,
+  "task_id": null,
+  "selected": true,
+  "review": "无人物母版已看：浅木实台和帆布垫相接，单块玫瑰板平躺；右缘为平面弧，青尺和两块莓红 L 挡块都落垫，挡块尚未抵边。尺刻痕仅示意，数值由文案负责。",
+  "tool_return": {
+    "filename": "exec-366a653d-c68f-44fc-9baf-6374236f29b5.png",
+    "image_mime": "image/png"
+  },
+  "sha256": "4730cc0cccf67e035234b836e96e26538d84939c680e934ebe52fbfc00193591",
+  "time": "2026-12-11T02:14:45.513204+00:00"
+}

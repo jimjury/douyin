@@ -1,0 +1,13 @@
+{
+  "manifest_sha256": "1e4200010fea2aa9115d6ad3d8f55fba80c49c85940311983fce8989807220c3",
+  "status": "passed",
+  "comparison": [
+    "HXM-CLOUD-DOT-003",
+    "HXM-CLOUD-DOT-004",
+    "HXM-CLOUD-DOT-005",
+    "HXM-CLOUD-DOT-006",
+    "HXM-CLOUD-DOT-007"
+  ],
+  "scope": "本期最终九页全部逐张打开，逐对并按板、尺、挡块复核；比对前五期各 P01/P05 实图缩览，未重新验收旧作。",
+  "evidence": "前五期 DOT-003 至 DOT-007 各 P01/P05 缩览实比，无白幕试座、无台口麦、无补水台、无坡口意见箱、无书槽墙；本期用俯视板缘、错开的首刻线和同屏对齐证据。"
+}

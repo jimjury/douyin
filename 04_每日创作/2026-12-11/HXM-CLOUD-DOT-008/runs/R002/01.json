@@ -1,0 +1,25 @@
+{
+  "run_id": "R002",
+  "page": 1,
+  "tool": "built-in ImageGen",
+  "prompt": "Single unlettered vertical 4:5 fine graphite and colored-pencil editorial comic on warm white paper, no numbers, typography, border or watermark. Keep actual prototype and furniture from image 2: one rose-pink low foam display panel flat on ivory canvas mat on maple worktop, straight left short edge with rounded corners, subtly convex right short edge in the tabletop plane (not curled), one dark sage straightedge and exactly two berry low L stops, no redundant object. Use image 1 as sole character identity instead of drawing reference sheet: exact 24-year-old Chinese man, clean smooth peach lower eyelids without marks, short tousled deep-brown hair, muted teal/sage loose rolled open overshirt over cream crew neck, dark jeans, white sneakers with ochre heel. New oblique medium shot from low near table corner: young man leans forward calmly, seated on an out-of-frame stool or standing naturally with his weight balanced, holds one short graphite pencil in his right hand, tip near the top corner of a single blank warm-white paper form resting on the tabletop. His other hand rests beside the form without obscuring panel. Young natural three-quarter face clean below BOTH eyes, looks at form, not at camera. Rose panel, ruler and two L stops recognizable beyond form and clearly separated, no printed grid or scrawl. Quiet craft fair prep, no projector, window, plank wall or stage. Credible wrists, single pencil, paper facing writer.",
+  "references": [
+    "02_资产库/01_人物/CHAR-XIAOYAN-YOUNG-V2/reference.png",
+    "04_每日创作/2026-12-11/HXM-CLOUD-DOT-008/refs/board-master.png"
+  ],
+  "reference_sha256": {
+    "02_资产库/01_人物/CHAR-XIAOYAN-YOUNG-V2/reference.png": "1364375cdd9fc646b51b48e05d0726728d47313ea0c7afa97ffa01b7c8252931",
+    "04_每日创作/2026-12-11/HXM-CLOUD-DOT-008/refs/board-master.png": "4730cc0cccf67e035234b836e96e26538d84939c680e934ebe52fbfc00193591"
+  },
+  "model": null,
+  "seed": null,
+  "task_id": null,
+  "selected": true,
+  "review": "第一张三分之四近脸与原人物直接比较：两眼下未见花点，茶青开襟卷袖、奶白内搭、发量与年龄一致。手在纸面边书写，另一手扶平桌，板与两挡块、尺均落垫。",
+  "tool_return": {
+    "filename": "exec-3c3ba203-54a9-4f4c-bb79-1a093ce0b7d1.png",
+    "image_mime": "image/png"
+  },
+  "sha256": "c653582349e0eb34fbb388b34d14c235a17bdd40d9b59a6e83daa12c69b943f4",
+  "time": "2026-12-11T02:16:59.156121+00:00"
+}

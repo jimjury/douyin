@@ -1,0 +1,27 @@
+{
+  "run_id": "R009",
+  "page": 9,
+  "tool": "built-in ImageGen",
+  "prompt": "One vertical 4:5 single editorial illustration with the project's warm-white paper fine graphite and muted pencil hatching. No generative numbers, writing, watermark, borders, arrows or readable labels. Image 1 is the young Chinese man exact series identity: 24, short tousled dark hair, open sage overshirt rolled at elbow, cream tee, indigo jeans, white sneakers, unmarked under-eyes. Image 2 locks tabletop, rose flat panel with right bowed edge, cream mat, sage ruler, berry-red L stops. NO humans, empty craft register bench after measurement. New quiet slightly lower macro three-quarters from the original tabletop corner. One rose panel is still flat on cream mat in same orientation, its bowed RIGHT edge clearly visible; nothing cut off the board. On both ends the same TWO small berry L stops sit on mat a short gap away from board, left outward arm points left, right outward arm points right. Sage straightedge lies flat under the board. Add the same ordinary cream paper form with pencil laid flat beside it, all blank, naturally on worktop in lower foreground and not underneath the board. Only form, one pencil and original props. Warm understated return to the first setting, no blue projection screens, no decorations.",
+  "references": [
+    "02_资产库/01_人物/CHAR-XIAOYAN-YOUNG-V2/reference.png",
+    "04_每日创作/2026-12-11/HXM-CLOUD-DOT-008/refs/board-master.png",
+    "04_每日创作/2026-12-11/HXM-CLOUD-DOT-008/raw/01.png"
+  ],
+  "reference_sha256": {
+    "02_资产库/01_人物/CHAR-XIAOYAN-YOUNG-V2/reference.png": "1364375cdd9fc646b51b48e05d0726728d47313ea0c7afa97ffa01b7c8252931",
+    "04_每日创作/2026-12-11/HXM-CLOUD-DOT-008/refs/board-master.png": "4730cc0cccf67e035234b836e96e26538d84939c680e934ebe52fbfc00193591",
+    "04_每日创作/2026-12-11/HXM-CLOUD-DOT-008/raw/01.png": "c653582349e0eb34fbb388b34d14c235a17bdd40d9b59a6e83daa12c69b943f4"
+  },
+  "model": null,
+  "seed": null,
+  "task_id": null,
+  "selected": true,
+  "review": "空台返场，可观察右弓板、本来的旧尺、两块同色挡块、纸和一支笔各落在平面上；不画已经裁板或定稿。",
+  "tool_return": {
+    "filename": "exec-9d186486-8e52-43ff-8d83-5e48da1dad03.png",
+    "image_mime": "image/png"
+  },
+  "sha256": "67d957b18a911745899b6894e22750d20d571b3c970376dbcd5ceb0a0d55c28d",
+  "time": "2026-12-11T02:20:53.389852+00:00"
+}

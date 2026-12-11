@@ -1,0 +1,27 @@
+{
+  "run_id": "R007",
+  "page": 6,
+  "tool": "built-in ImageGen",
+  "prompt": "One vertical 4:5 single editorial illustration with the project's warm-white paper fine graphite and muted pencil hatching. No generative numbers, writing, watermark, borders, arrows or readable labels. Image 1 is the young Chinese man exact series identity: 24, short tousled dark hair, open sage overshirt rolled at elbow, cream tee, indigo jeans, white sneakers, unmarked under-eyes. Image 2 locks tabletop, rose flat panel with right bowed edge, cream mat, sage ruler, berry-red L stops. A different medium two-person view across the same pale maple worktop: a Chinese woman organizer in her late 30s, dark black hair loosely tied back and a simple muted aubergine cardigan, taps a finger beside (not overlapping) a blank cream registration form fully on the tabletop. The young man on the near opposite side listens with open posture, both visible arms separate and not reaching for her hand. No boards or surfaces other than the single rose craft board lying flat partially cut by frame on opposite far lower edge with cream fabric under. Only the berry registration objects if visible near panel side, not new. One grounded gesture, good eyelines, neither hand holds the other or floats. Calm practical exchange about reserving space. No other people.",
+  "references": [
+    "02_资产库/01_人物/CHAR-XIAOYAN-YOUNG-V2/reference.png",
+    "04_每日创作/2026-12-11/HXM-CLOUD-DOT-008/refs/board-master.png",
+    "04_每日创作/2026-12-11/HXM-CLOUD-DOT-008/raw/01.png"
+  ],
+  "reference_sha256": {
+    "02_资产库/01_人物/CHAR-XIAOYAN-YOUNG-V2/reference.png": "1364375cdd9fc646b51b48e05d0726728d47313ea0c7afa97ffa01b7c8252931",
+    "04_每日创作/2026-12-11/HXM-CLOUD-DOT-008/refs/board-master.png": "4730cc0cccf67e035234b836e96e26538d84939c680e934ebe52fbfc00193591",
+    "04_每日创作/2026-12-11/HXM-CLOUD-DOT-008/raw/01.png": "c653582349e0eb34fbb388b34d14c235a17bdd40d9b59a6e83daa12c69b943f4"
+  },
+  "model": null,
+  "seed": null,
+  "task_id": null,
+  "selected": true,
+  "review": "两人对视并围绕登记表沟通，手臂各自有落点，负责人指纸边；重测完毕长尺已收，旧青尺、板子和两块挡块仍落在垫上。",
+  "tool_return": {
+    "filename": "exec-3ddf6eff-4325-42e7-9b62-39926e44c8e2.png",
+    "image_mime": "image/png"
+  },
+  "sha256": "a0795384d748c7cf84a18b006d708e36186719d7a129180523a68d7dc31e55da",
+  "time": "2026-12-11T02:19:30.671845+00:00"
+}

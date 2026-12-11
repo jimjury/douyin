@@ -1,0 +1,27 @@
+{
+  "run_id": "R004",
+  "page": 3,
+  "tool": "built-in ImageGen",
+  "prompt": "Single vertical unlettered editorial drawing, fine warm graphite colored-pencil, actual wooden craft table and cream mat from references. An inset-free close FRONT THREE QUARTER cutaway from slightly above near the ruler, where both panel ends remain visible, preserving the same rose-pink flat foam board, true straight left face and visibly convex right edge only in top plan. Gently show why the start differs: the first long tick near LEFT end of the single dark sage straightedge lies just to the right of the board's flat left side as in ref 2; let the thumb/index of only one sage-sleeved hand point just BESIDE that first tick without hiding it. Keep two matching berry L stops still detached at far left and right (one each). Paper stack off to right may be cropped. Let the precise silhouette be legible; board and ruler each lie flat; no numbers, arrows, labels, hands covering the evidence or dramatic light. Ref 1 controls character garment for visible wrist.",
+  "references": [
+    "02_资产库/01_人物/CHAR-XIAOYAN-YOUNG-V2/reference.png",
+    "04_每日创作/2026-12-11/HXM-CLOUD-DOT-008/runs/R003/02.png",
+    "04_每日创作/2026-12-11/HXM-CLOUD-DOT-008/refs/board-master.png"
+  ],
+  "reference_sha256": {
+    "02_资产库/01_人物/CHAR-XIAOYAN-YOUNG-V2/reference.png": "1364375cdd9fc646b51b48e05d0726728d47313ea0c7afa97ffa01b7c8252931",
+    "04_每日创作/2026-12-11/HXM-CLOUD-DOT-008/runs/R003/02.png": "694ab4c6367687864f66e3a0987ec90cd775218d1ec6d3b6d67ff6e05a3f1ab3",
+    "04_每日创作/2026-12-11/HXM-CLOUD-DOT-008/refs/board-master.png": "4730cc0cccf67e035234b836e96e26538d84939c680e934ebe52fbfc00193591"
+  },
+  "model": null,
+  "seed": null,
+  "task_id": null,
+  "selected": true,
+  "review": "手指触在同款青尺的早段但不盖首长刻线；尺零点与板左直边有偏移，板右缘弓形可见。板、尺和挡块均由垫承托。",
+  "tool_return": {
+    "filename": "exec-44d9130d-e70d-4f1b-a412-5b53b221a392.png",
+    "image_mime": "image/png"
+  },
+  "sha256": "18d543d893dd44c40c3ac6d43b25ff15b1493faeac461c55b9f567c904458a52",
+  "time": "2026-12-11T02:20:06.328688+00:00"
+}
