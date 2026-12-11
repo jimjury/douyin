@@ -1,0 +1,164 @@
+{
+  "status": "passed",
+  "actual_images_viewed": true,
+  "plan_sha256": "c31ddc89202a950db8ef07041a4cb500d4547e9f10d4dc15ebc3f0adbeef7fef",
+  "manifest_sha256": "4adeb8020e923207a249c37092284564587fd93e6e3f6600a94f613a77ae5b6a",
+  "pages": [
+    {
+      "page": 1,
+      "sha256": "32bd3b634cf6a460423499a238caaebeab1caa622783923f629acf5a588b5a9f",
+      "observation": "左试座与空中位定场，单幕三小圆按青、橙、青排列，最左一枚被暖亮斑淡化；首屏直接给出最初归因。",
+      "physical_evidence": "青绿短发青年背身，背靠与落座方向朝幕，脚底与地胶相接；两张椅背、撑脚同型。"
+    },
+    {
+      "page": 2,
+      "sha256": "563cc07fa9843e57a7535514aee612049785899c3e03aa39b6e1c57d96c02ff3",
+      "observation": "枣红工作人员只动电脑字号；屏面三个色圆保持投影的内容结构。与原参考再核青年已见眼下、卷袖与内搭。",
+      "physical_evidence": "一台哑黑电脑底座完整落在灰台；屏面转向操作者，手指落在触控区，青年手不碰机器。"
+    },
+    {
+      "page": 3,
+      "sha256": "bac43603ce9ba5d396dd11c895a4431debd1c38d913eda7a4feb641a563db104",
+      "observation": "回原座同构，三圆放大，但左窗仍开且幕左保持暖亮。橙、右青的原图宽度约由 20–22 像素至 55–56 像素。",
+      "physical_evidence": "脚、椅背、固定幕上下边与 P01 对齐；空椅仍空，没有另加屏。"
+    },
+    {
+      "page": 4,
+      "sha256": "cce742f2ac4529215f92ad944e5505bfd6bc976c7d69059f60b1410edf7a6e93",
+      "observation": "主角在侧位抬头找光；同款高条窗、尚未拉下的蓝滚筒和左部亮斑可在一个近镜头读到。",
+      "physical_evidence": "左椅座承托髋腿、手落膝，白鞋鞋跟藕黄；自然裁掉边缘，不靠裁去支撑缺陷。"
+    },
+    {
+      "page": 5,
+      "sha256": "58dc8efb99fadc19e23514e7429eb8c18712cedd3eb5053033354937773ff50d",
+      "observation": "切到同一高条窗，雾蓝帘几乎遮全，底部只剩细光缝；字幕留在原试位条件，不误写成已经换座。",
+      "physical_evidence": "枣红工作人员双脚落地，手握滚筒端的珠链、不碰帘布；转机位后露出原来难见的窗端，试座和幕在画外。"
+    },
+    {
+      "page": 6,
+      "sha256": "30a3be4cec46f9e0b9ec75a840c7140aca71a00b9c9a89bcd2fbff2add21c4bb",
+      "observation": "回到 P03 原构图，去除幕左的大块窗光；幕上依旧三个大圆、左侧反差稍弱。字幕把角度保留为待查。",
+      "physical_evidence": "同一左椅、同一姿态与双脚、空中位；两顶灯仍亮，橙与右青宽度约 55 像素，没有再次放大。"
+    },
+    {
+      "page": 7,
+      "sha256": "54913082e9f425a15e50fa59ed5fc5b706e5ab21d9bea3ab9821fd4610a120c2",
+      "observation": "同厅复看中位，左椅空出；一份样稿与前一页未解的问题对应，不声称把左位修好。",
+      "physical_evidence": "两椅同向朝幕，主角支撑在中位；工作人员双脚着地，双手托单张纸，纸没有粘在椅背。"
+    },
+    {
+      "page": 8,
+      "sha256": "c495d4bbd19cc30420c574657f6c51e40b6f35bd4bc9707162aa8e479f743729",
+      "observation": "换到独立暖赭录音房，先换试听位、再固定句子和距离另测录音环境，两层问题分开。",
+      "physical_evidence": "桌面托住一部手机，手掌落桌且不遮电话；窗台玻璃杯独立受力，青年的脚和鞋底落地。"
+    },
+    {
+      "page": 9,
+      "sha256": "0398b0b62d95749e0df24e934a473255b48b75c3bd0046afaed71a0307eabb50",
+      "observation": "空厅回到同一蓝帘和三圆，左圈没有变成与右圈同一对比度；最后两行兑现两项实测并保留待查。",
+      "physical_evidence": "两椅靠背同向，坐面由背板遮住，四腿关系与母版一致；幕边、窗帘卷筒固定。"
+    }
+  ],
+  "transitions": [
+    {
+      "from": 1,
+      "to": 2,
+      "observation": "同一组三圆由固定幕切到操作台笔电，保留青橙青顺序；工作人员只调字号，帘与座未变更。"
+    },
+    {
+      "from": 2,
+      "to": 3,
+      "observation": "从操作端切回 P01 左试位，人物和椅仍对同一幕，只有字号扩大，窗光仍在。"
+    },
+    {
+      "from": 3,
+      "to": 4,
+      "observation": "同一次亮斑从坐后全景转成抬头近景，窗帘还卷着、三大圆次序不改。"
+    },
+    {
+      "from": 4,
+      "to": 5,
+      "observation": "顺着同一高窗切到珠链，原先卷起的帘往下覆盖进光段；幕和原座在画外。"
+    },
+    {
+      "from": 5,
+      "to": 6,
+      "observation": "回同机位，帘盖住窄缝。左位主角未挪，P03 的三圆和灯在原处，幕左亮斑退去。"
+    },
+    {
+      "from": 6,
+      "to": 7,
+      "observation": "只在复看环节换人所坐的位，空左座与中位同向；枣红工作人员回场拿单张备用纸。"
+    },
+    {
+      "from": 7,
+      "to": 8,
+      "observation": "换到独立录音例子，使用自己的单部手机，不混用排练厅电脑，也未带走样稿。"
+    },
+    {
+      "from": 8,
+      "to": 9,
+      "observation": "回到排练厅空镜，同屏、同帘、同椅，文案只汇总确认的字号与窗光两条。"
+    }
+  ],
+  "criteria": {
+    "depth": {
+      "status": "passed",
+      "evidence": "P01–03 与 P04–06 两次固定条件的复看分开；P06–07 明说角度待查，P08 把播放位置和录制场景分成两个测试。"
+    },
+    "hook": {
+      "status": "passed",
+      "evidence": "各自通读三版；选择具体座位看不清和最初归因，一页即提出矛盾，前第三页出现剩余问题。"
+    },
+    "payoff": {
+      "status": "passed",
+      "evidence": "P07 提供大字稿备选，P09 只收束两项改动，不宣布全场效果。"
+    },
+    "anatomy": {
+      "status": "passed",
+      "evidence": "实际查看所有最终大图；P02 与原创参考直比青年眉眼和下眼周、P04/P07/P08 复核侧脸，分别看 P05 拉链、P07 双手托纸、P08 掌面着桌。"
+    },
+    "physical": {
+      "status": "passed",
+      "evidence": "核对固定幕边、帘筒、两椅朝向、桌与两部不同场景设备各自支撑；未选的椅向错误均另存。"
+    },
+    "continuity": {
+      "status": "passed",
+      "evidence": "P01/P03/P06/P07/P09 同幕同椅横查；P03/P06 橙、右青同样约 55 像素原图宽；P05 切向卷帘端，P06 窗光衰退。P08 独立跨景。"
+    },
+    "typography": {
+      "status": "passed",
+      "evidence": "逐张大图从头读三行与署名，文字和细框无裁切；P07/P08/P09 长行仍留纸边，字重、青绿强调与行距一致。"
+    },
+    "novelty": {
+      "status": "passed",
+      "evidence": "实际对照 DOT-002 至 DOT-006 各 P01/P05 缩览，本期是无台排练室内高窗照度的同一画面三次返场，与双架牌、列槽、补水台、发言舞台、意见箱不同。"
+    }
+  },
+  "defects": [
+    {
+      "status": "closed",
+      "attempt": "R007",
+      "finding": "P05 两椅相对幕面漂移",
+      "resolution": "R013 改为工作人员珠链操作切镜；P06 保持 P03 复看位。"
+    },
+    {
+      "status": "closed",
+      "attempt": "R010 / R014",
+      "finding": "P07 左椅逆向；另一侧镜与近窗、远窗空间顺序不一致",
+      "resolution": "R015 保留 P06 同机位与双椅同向，用手持纸而不是反椅露座；与 P06/P09 重核。"
+    },
+    {
+      "status": "closed",
+      "attempt": "R011",
+      "finding": "P09 椅面反向且三圆放大",
+      "resolution": "R012 由 P06 移除人物，椅背仍朝观察者、两椅朝幕，三圆保持约 54–55 像素原图宽。"
+    }
+  ],
+  "platform_preview": "pending",
+  "mobile_preview": "pending",
+  "ai_disclosure": "pending",
+  "music_audition": "pending",
+  "music_license": "pending",
+  "published": false
+}

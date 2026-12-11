@@ -1,0 +1,265 @@
+{
+  "scope": "实际采用的生成底图与参考；淘汰尝试见 runs；成片核验另见 review。",
+  "pages": [
+    {
+      "page": 1,
+      "tool": "built-in ImageGen",
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "prompt": "Create a single 4:5 portrait, unlettered Chinese colored-pencil editorial comic panel. Reference 1 is the exact 24-year-old Chinese male protagonist; reference 2 is the exact locked acoustically treated rehearsal room. Keep framing and furnishings essentially identical to ref 2 so this can later be used for before/after tests: same right-facing front wall's single thin black-edged 16:9 projection screen, same window high in the left wall with roller blind fully rolled up, same patch of sideways daylight washing out the left third of the screen, two low-backed charcoal chairs seen from BEHIND, aimed at screen, same fixed locations. Add protagonist seated IN THE LEFT CHAIR with his back to viewer and subtle right three-quarter gaze onto screen. Dark short tousled hair, youthful natural face with no marks under either eye if visible, open muted teal rolled sleeves over cream shirt, dark jeans and white shoes. Torso naturally aligned toward screen, his hips actually supported on seat, knees point forward toward screen, feet planted on floor in front of his chair (partially hidden behind chair when natural); no body merged with furniture. The RIGHT chair remains empty. On the screen project exactly THREE deliberately small filled discs in ONE widely spaced flat horizontal row, central across the screen at the height of the bright patch: dusty-teal on left rendered VERY faint from daylight, muted orange center and dusty-teal on right. No other projections, no outlines, no titles, no labels, no text. These are simple slide-image proxies for small type; draw their physical projected edges naturally but keep scene believable. Paper tooth, muted pearl grays, visible graphite strokes with warm fine shading, compatible with the refs. No stage, no podium, no extra people or seats, no border or overlay.",
+      "attempt": "R003",
+      "adopted": true,
+      "input_refs": [
+        {
+          "path": "02_资产库/01_人物/CHAR-XIAOYAN-YOUNG-V2/reference.png",
+          "sha256": "1364375cdd9fc646b51b48e05d0726728d47313ea0c7afa97ffa01b7c8252931"
+        },
+        {
+          "path": "04_每日创作/2026-12-11/HXM-CLOUD-DOT-007/refs/hall-master.png",
+          "sha256": "3cd93e02eb20f135df1e31ef0f69d7a76d184c041e43518f91ea4ed9b21149a9"
+        }
+      ],
+      "output_sha256": "e7fb666979d5b90a2b2a61791dea8d208bab692476aa75482434c5034125ff38",
+      "output_path": "raw/01.png",
+      "time": "2026-12-11T01:49:01.127210+00:00",
+      "tool_return": {
+        "filename": "exec-e6469e03-e3ce-4125-83d5-7294e8fb848f.png",
+        "image_mime": "image/png"
+      },
+      "observation": "首屏原图实看：主角背向镜头坐左座，前侧鞋底附地，座背与躯干可辨，右座空着。同一幕三小圆左青近白、中橙、右青，亮区在左；对照后页时要保持位置，不让洗白随字号消失。"
+    },
+    {
+      "page": 2,
+      "tool": "built-in ImageGen",
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "prompt": "A new single 4:5 colored-pencil editorial comic image, no letters. Same community rehearsal hall from ref 2, pearl-gray acoustic wall and desaturated steel-blue skirting, no stage; new over-shoulder close medium shot at the right-side fixed simple gray operating bench, far from the high window. On it sits a single matte-black laptop, base completely supported and screen upright facing the operator. A calm Chinese technician in his late 30s, short cropped dark hair, muted maroon solid jumper, is in near foreground from behind-left, his right index finger makes a light click on laptop trackpad, left hand relaxed on adjoining edge, doesn't touch the screen or connectors. Beside him by a step, protagonist from ref 1 with tousled dark hair and muted sage-teal rolled-sleeve shirt open over cream crew neck, clearly young adult, looks at the screen with a natural subtle three-quarter face. Both under-eye areas smooth and clean; clothing and anatomy consistent with ref1. He is clearly only observing, both hands down. Laptop shows a white plain slide with exactly three small colored discs teal-orange-teal, no writing, black trim, smaller screen not projection screen; no other computer or electronics, no cables being handled. Proportions and perspective accurate, laptop farther from viewer than operator's visible wrist. Warm fine paper, careful colored pencil and soft graphite, calm unobtrusive daylight. No UI glyphs, text, or layout border.",
+      "attempt": "R005",
+      "adopted": true,
+      "input_refs": [
+        {
+          "path": "02_资产库/01_人物/CHAR-XIAOYAN-YOUNG-V2/reference.png",
+          "sha256": "1364375cdd9fc646b51b48e05d0726728d47313ea0c7afa97ffa01b7c8252931"
+        },
+        {
+          "path": "04_每日创作/2026-12-11/HXM-CLOUD-DOT-007/refs/hall-master.png",
+          "sha256": "3cd93e02eb20f135df1e31ef0f69d7a76d184c041e43518f91ea4ed9b21149a9"
+        }
+      ],
+      "output_sha256": "cfbf1f5de92f12276da512d42041a542e3f61bbe8c0bc499719c4fc17b407d96",
+      "output_path": "raw/02.png",
+      "time": "2026-12-11T01:50:56.626997+00:00",
+      "tool_return": {
+        "filename": "exec-25f16bc1-9036-426b-9c8c-0990c816657e.png",
+        "image_mime": "image/png"
+      },
+      "observation": "原人物参考与首个近脸实际对照，眼下两侧无异色标记，眉眼、卷袖和衣服仍一致。枣红工作人员在操作位，单台电脑底座落灰台，手指轻触触控板，主角没有操作。"
+    },
+    {
+      "page": 3,
+      "tool": "built-in ImageGen",
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "prompt": "Make an extremely minimal edit to this exact hand-drawn colored-pencil comic image. Preserve EVERY spatial and physical detail: same projection screen, walls, three circles' exact center positions, same light and bright white patch over left of screen, chairs, seated 24-year-old man, posture, viewpoint, texture, windows, curtain open, lighting, crop. Modify ONLY the size of the three colored circles projected onto the screen: enlarge the exact same existing three discs, each to roughly double its former DIAMETER, centered at every original disc location. Don't darken any original color: the left disc must STILL be very pale washed-out teal inside the same bright patch, middle muted orange, right teal. No extra dots or duplicate circles or marks. This is a matched pair showing just one variable changed, circle size. No clipping, borders, text or graphic annotation.",
+      "attempt": "R004",
+      "adopted": true,
+      "input_refs": [
+        {
+          "path": "04_每日创作/2026-12-11/HXM-CLOUD-DOT-007/runs/R003/01.png",
+          "sha256": "e7fb666979d5b90a2b2a61791dea8d208bab692476aa75482434c5034125ff38"
+        }
+      ],
+      "output_sha256": "fb3e8c85735832434f06235457e3d31e40c0d61120e2e5b5dfe225efe50cbb28",
+      "output_path": "raw/03.png",
+      "time": "2026-12-11T01:50:56.596541+00:00",
+      "tool_return": {
+        "filename": "exec-58987042-cdef-4988-8083-bc6f1c453e2b.png",
+        "image_mime": "image/png"
+      },
+      "observation": "三枚圆的中心、顺序和颜色不动，各自直径由约20到55像素，左青仍被亮斑冲淡。座、人物、幕、窗帘和亮区保留匹配。"
+    },
+    {
+      "page": 4,
+      "tool": "built-in ImageGen",
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "prompt": "One single unlettered vertical 4:5 Chinese editorial comic plate, full bleed indoor illustration matching the references: warm-white paper, fine graphite and colored-pencil crosshatch, subdued colors. Authentic perspective and physical contact. No text, characters of writing, subtitles, frame, labels, arrows, graphics outside the screen, or watermark. Character sheet is identity only, do not reproduce sheet; exactly the same handsome 24-year-old Chinese man, tousled dark hair, clean unmarked eye skin, open sage rolled-sleeve shirt, cream tee, dark indigo jeans, white sneakers with small ochre heels. A NEW intimate side-view, photographed from near the empty center seat toward the narrow high LEFT window. The seated man on the SAME charcoal left chair merely turns his head and looks upward to his left; chin lifted, calm curious eyes, hands at his lap, no pointing or standing. Draw his youthful profile in bottom left/center, the same still-open narrow high clerestory and rolled mist-blue shade above him, and an oblique bright patch visibly touching the screen's upper-left area at frame right. Ceiling lights unchanged. The screen can crop naturally at right; if the matching projected row is visible, three equally sized circles in the same horizontal teal–orange–teal order with the first pale in the wash. Natural daylight tone on wall and screen, not a laser beam. No staff yet. Clear relationship of gaze to high window.",
+      "attempt": "R006",
+      "adopted": true,
+      "input_refs": [
+        {
+          "path": "02_资产库/01_人物/CHAR-XIAOYAN-YOUNG-V2/reference.png",
+          "sha256": "1364375cdd9fc646b51b48e05d0726728d47313ea0c7afa97ffa01b7c8252931"
+        },
+        {
+          "path": "04_每日创作/2026-12-11/HXM-CLOUD-DOT-007/refs/hall-master.png",
+          "sha256": "3cd93e02eb20f135df1e31ef0f69d7a76d184c041e43518f91ea4ed9b21149a9"
+        },
+        {
+          "path": "04_每日创作/2026-12-11/HXM-CLOUD-DOT-007/raw/03.png",
+          "sha256": "fb3e8c85735832434f06235457e3d31e40c0d61120e2e5b5dfe225efe50cbb28"
+        }
+      ],
+      "output_sha256": "c70888ded893d4d9a512dc8ec071f9868a4bb34092397af2ec5e4e65ccd4c4fd",
+      "output_path": "raw/04.png",
+      "time": "2026-12-11T02:03:40.786167+00:00",
+      "tool_return": {
+        "filename": "exec-17ef3c21-1a7b-4f54-b400-6db64a75a414.png",
+        "image_mime": "image/png"
+      },
+      "observation": "主角仍在画面左位坐着，手落膝上；侧近机位把视线转向亮处，高窗仍开，亮斑仍压在幕的左端。三个圆同次序且左圈浅。"
+    },
+    {
+      "page": 5,
+      "tool": "built-in ImageGen",
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "prompt": "NEW single-frame vertical 4:5 editorial comic drawn in the exact warm paper fine graphite and colored-pencil style of the references, unlettered. Change camera substantially: medium side view, camera is by the screen facing the same left acoustic wall, looking almost straight at the clerk's action, cropped just after the room corner. The fixed high narrow horizontal window with its existing mist-blue roller blind exactly as in images 1 and 2 is the anchor. A grounded close-cropped adult Chinese technician in the same simple burgundy knit stands on solid grey floor, one elbow below shoulder and visible fingers gently grip the short beaded roller loop along the far inner right jamb, tucked flush behind the jamb and only visible from this new side angle. Top mechanism fixed in the existing end housing. The thin blue material has almost reached its sill, leaving a narrow strip of daylight along bottom. No projector screen or chairs in this tight action shot, they remain unchanged off-camera. No other person. Enough of body and floor to see natural stance; no new fixtures, no text, no graphic effects, no frame, no fake sunlight beams. The staffer is not touching the blind fabric or equipment beyond the loop.",
+      "attempt": "R013",
+      "adopted": true,
+      "input_refs": [
+        {
+          "path": "04_每日创作/2026-12-11/HXM-CLOUD-DOT-007/runs/R007/05.png",
+          "sha256": "32884434f68fd57c4720c1e33314abbfaadb917770ed9ddeb26d02183a3ac227"
+        },
+        {
+          "path": "04_每日创作/2026-12-11/HXM-CLOUD-DOT-007/refs/hall-master.png",
+          "sha256": "3cd93e02eb20f135df1e31ef0f69d7a76d184c041e43518f91ea4ed9b21149a9"
+        },
+        {
+          "path": "02_资产库/01_人物/CHAR-XIAOYAN-YOUNG-V2/reference.png",
+          "sha256": "1364375cdd9fc646b51b48e05d0726728d47313ea0c7afa97ffa01b7c8252931"
+        }
+      ],
+      "output_sha256": "3b7b4d6e5da218deb0e59262cf6c872f3194e7643edf76a05dbab465ef971820",
+      "output_path": "raw/05.png",
+      "time": "2026-12-11T02:03:58.130399+00:00",
+      "tool_return": {
+        "filename": "exec-250fdef8-8117-419c-84ea-f994870e9209.png",
+        "image_mime": "image/png"
+      },
+      "observation": "切向同一高窗，雾蓝帘盖到只余窄细窗缝。枣红工作人员双脚落地，只拉窗右端珠链，手和帘布分离。未重画两把椅子，P06 回到原位实查。"
+    },
+    {
+      "page": 6,
+      "tool": "built-in ImageGen",
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "prompt": "One single unlettered vertical 4:5 Chinese editorial comic plate, full bleed indoor illustration matching the references: warm-white paper, fine graphite and colored-pencil crosshatch, subdued colors. Authentic perspective and physical contact. No text, characters of writing, subtitles, frame, labels, arrows, graphics outside the screen, or watermark. Character sheet is identity only, do not reproduce sheet; exactly the same handsome 24-year-old Chinese man, tousled dark hair, clean unmarked eye skin, open sage rolled-sleeve shirt, cream tee, dark indigo jeans, white sneakers with small ochre heels. Precise MATCHED SHOT edit of the second reference (P03). Copy its camera and composition, both same charcoal chair positions, same seated sage-shirt man seen from behind in the left seat, empty center chair, fixed screen boundaries, perspective, depth, wall and ambient ceiling lights. Exact same circular marks' count, vertical alignment, centers and diameters, left-to-right muted teal, muted orange, muted teal: centers approximately x50%,65%,80% of frame, y39%, diameters around 5% of width. Only lighting changes: roll the existing mist-blue material DOWN over the original left high narrow window, within its original frame; remove the localized bright sunwash on left edge of projection, keeping ambient lights on. Leftmost circle now clearly more visible than P03, but subdued muted teal slightly lower-contrast than right, no question-mark graphics or blur filters. No staff, no new objects, no room remodel. The point is only one variable changed.",
+      "attempt": "R008",
+      "adopted": true,
+      "input_refs": [
+        {
+          "path": "02_资产库/01_人物/CHAR-XIAOYAN-YOUNG-V2/reference.png",
+          "sha256": "1364375cdd9fc646b51b48e05d0726728d47313ea0c7afa97ffa01b7c8252931"
+        },
+        {
+          "path": "04_每日创作/2026-12-11/HXM-CLOUD-DOT-007/raw/03.png",
+          "sha256": "fb3e8c85735832434f06235457e3d31e40c0d61120e2e5b5dfe225efe50cbb28"
+        }
+      ],
+      "output_sha256": "02a8c0a42992989fdf613a47e19bc89b6866fb00e94aeba271cd3ec363a2f013",
+      "output_path": "raw/06.png",
+      "time": "2026-12-11T02:02:16.083944+00:00",
+      "tool_return": {
+        "filename": "exec-a1d34e1c-74bd-49ff-b080-c88e1cfcf672.png",
+        "image_mime": "image/png"
+      },
+      "observation": "原参考与底图逐对打开：窗帘本体覆盖原窗、强亮斑去除，两灯、椅位、主角姿态和三圆中心/大小保持；左圆清楚一些但对比略低。"
+    },
+    {
+      "page": 7,
+      "tool": "built-in ImageGen",
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "prompt": "EDIT the first reference as a precisely matched 4:5 single comic image. Keep all room, floor, original camera, blue shade and three circles pixel-matched. Freeze both chairs completely: exact physical locations, their rear upholstered backs already facing the camera, both seating surfaces still hidden toward screen. Do not change either chair shape or turn it to show a seat. Move the existing protagonist to the existing center chair on the right, still sitting in it with back toward camera, feet planted, watching the fixed screen. Left chair now empty. On the viewer's far left left of that chair, add the adult short-haired technician in muted burgundy sweater from ref 3 standing grounded holding one ordinary rectangular cream sample sheet with both hands near his own waist, angled toward the left seat; paper is separated from chair frame, the technician is just about to offer or place it there, do NOT show touching or put it on the back! Two people exactly. Warm paper colored pencil texture exactly from first ref. No letters or graphics on sheet and no frame, no new objects.",
+      "attempt": "R015",
+      "adopted": true,
+      "input_refs": [
+        {
+          "path": "04_每日创作/2026-12-11/HXM-CLOUD-DOT-007/runs/R008/06.png",
+          "sha256": "02a8c0a42992989fdf613a47e19bc89b6866fb00e94aeba271cd3ec363a2f013"
+        },
+        {
+          "path": "02_资产库/01_人物/CHAR-XIAOYAN-YOUNG-V2/reference.png",
+          "sha256": "1364375cdd9fc646b51b48e05d0726728d47313ea0c7afa97ffa01b7c8252931"
+        },
+        {
+          "path": "04_每日创作/2026-12-11/HXM-CLOUD-DOT-007/raw/02.png",
+          "sha256": "cfbf1f5de92f12276da512d42041a542e3f61bbe8c0bc499719c4fc17b407d96"
+        }
+      ],
+      "output_sha256": "fc80e44230ff4378dab55385d1885a758b3c0f1bbc3c8e53683893cd8f60340b",
+      "output_path": "raw/07.png",
+      "time": "2026-12-11T02:05:34.556616+00:00",
+      "tool_return": {
+        "filename": "exec-e2a28515-015a-46a9-808c-3b84e6396e24.png",
+        "image_mime": "image/png"
+      },
+      "observation": "沿 P06 返到原窗口、屏幕和成对座位。椅背同向，主角换坐先前空着的中位，枣红工作人员双手托一张大字稿在侧位旁待放；未把它画成因果结果。"
+    },
+    {
+      "page": 8,
+      "tool": "built-in ImageGen",
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "prompt": "One single unlettered vertical 4:5 Chinese editorial comic plate, full bleed indoor illustration matching the references: warm-white paper, fine graphite and colored-pencil crosshatch, subdued colors. Authentic perspective and physical contact. No text, characters of writing, subtitles, frame, labels, arrows, graphics outside the screen, or watermark. Character sheet is identity only, do not reproduce sheet; exactly the same handsome 24-year-old Chinese man, tousled dark hair, clean unmarked eye skin, open sage rolled-sleeve shirt, cream tee, dark indigo jeans, white sneakers with small ochre heels. Completely different small home recording practice room, warm pale ochre sound-damping wall squares and a plain half-open ordinary window in background, not the rehearsal hall. An over-the-shoulder three-quarter side view of the young man leaning slightly but standing stable with one palm relaxed against the rim of a solid low honey-colored table, listening thoughtfully to a SINGLE charcoal phone that lies face-up and fully supported on the table. Other hand relaxed at his side; no fingers cover speaker, no hand presses screen. On phone only a simple faint playback wave with no writing. A plain glass of water rests undisturbed on the separate deep sill. Warm late afternoon. Not a collage, no projector, chairs or visible sound effect graphics.",
+      "attempt": "R009",
+      "adopted": true,
+      "input_refs": [
+        {
+          "path": "02_资产库/01_人物/CHAR-XIAOYAN-YOUNG-V2/reference.png",
+          "sha256": "1364375cdd9fc646b51b48e05d0726728d47313ea0c7afa97ffa01b7c8252931"
+        }
+      ],
+      "output_sha256": "5d2fa315ef92c7131df4d0eeec3bd3cbe3cfcf8211726f96e253a1f57f0c5c37",
+      "output_path": "raw/08.png",
+      "time": "2026-12-11T02:01:50.683337+00:00",
+      "tool_return": {
+        "filename": "exec-7c045e7d-a29f-442c-8a85-054c3e2d9a32.png",
+        "image_mime": "image/png"
+      },
+      "observation": "录音迁移场景。双足着实，左手掌稳定落桌、未碰正面朝上的单部手机，窗台杯与桌相互独立，眼下未见瑕疵。"
+    },
+    {
+      "page": 9,
+      "tool": "built-in ImageGen",
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "prompt": "Precise edit of FIRST image only. A single unlettered 4:5 fine colored-pencil and graphite editorial comic plate. Keep camera, original room, shade, both ceiling lights, exact screen rectangle, and all three same large circle centers and diameters PIXEL-MATCHED to the first reference. Preserve the same muted gray teal/orange/teal and same contrast. Keep the two charcoal chairs in the exact same positions and still facing the screen, viewer only sees the BACKS of their broad backrest upholstery hiding the seat pans, as shown in the SECOND image (empty environment reference). Remove the sage-shirt young man from the left chair entirely. Restore what was occluded only, including the left chair's back, arms and legs as visible in the second reference. The empty left chair may hold a sheet but it MUST be fully occluded by the backrest from this camera viewpoint: do not draw a visible sheet. No people, no reversal of chairs, no sitting surfaces facing camera; don't redraw or enlarge the circles; no extra objects or text. Third reference only the series pencil style; no character in output.",
+      "attempt": "R012",
+      "adopted": true,
+      "input_refs": [
+        {
+          "path": "04_每日创作/2026-12-11/HXM-CLOUD-DOT-007/runs/R008/06.png",
+          "sha256": "02a8c0a42992989fdf613a47e19bc89b6866fb00e94aeba271cd3ec363a2f013"
+        },
+        {
+          "path": "04_每日创作/2026-12-11/HXM-CLOUD-DOT-007/refs/hall-master.png",
+          "sha256": "3cd93e02eb20f135df1e31ef0f69d7a76d184c041e43518f91ea4ed9b21149a9"
+        },
+        {
+          "path": "02_资产库/01_人物/CHAR-XIAOYAN-YOUNG-V2/reference.png",
+          "sha256": "1364375cdd9fc646b51b48e05d0726728d47313ea0c7afa97ffa01b7c8252931"
+        }
+      ],
+      "output_sha256": "5790df4adb451dc65e0ec52b4d0a18f7f5811c6f59f0baf5a29483d3e3862cbb",
+      "output_path": "raw/09.png",
+      "time": "2026-12-11T02:03:49.490286+00:00",
+      "tool_return": {
+        "filename": "exec-d4752cef-44cf-4013-9eed-1aa14e891d29.png",
+        "image_mime": "image/png"
+      },
+      "observation": "返场空镜：两把靠背面朝观察者、椅座朝幕且被靠背遮挡；幕、闭帘与三圆保持 P06 的位置和大小，不出现全场已解决的额外证据。"
+    }
+  ]
+}

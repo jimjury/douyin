@@ -1,0 +1,23 @@
+{
+  "run_id": "R002",
+  "asset": "hall-master",
+  "tool": "built-in ImageGen",
+  "prompt": "Make a local edit to this exact unlettered hand-drawn room illustration. Preserve walls, screen, left window, roller cover, ambient ceiling lights, wash on upper-left screen, frame, proportions, paper and graphite and colors. ROTATE BOTH MATCHING CHAIRS IN PLACE 180 degrees, so that a person seated in either chair would face AWAY FROM CAMERA toward the projection screen. Important realistic depth cues: our camera is behind the chairs, looking onto the BACK face of the two dark fabric backrests, with the upholstered seat cushions in front of them extending away from camera toward screen, mostly HIDDEN behind each backrest. No flat upholstered seat should protrude toward the camera. The two front legs are farther away and slightly smaller, two back legs closer to camera; all four grounded. Keep the same two chair positions, one to the left and one right aligned nearer screen center. Exact same style and 4:5 portrait framing, do not add elements, no people, no text, no icon, no border.",
+  "references": [
+    "runs/R001/hall-master.png"
+  ],
+  "model": null,
+  "seed": null,
+  "task_id": null,
+  "selected": true,
+  "review": "大图复看：两把椅子后背面朝镜头，前腿落点靠幕，坐面被靠背自然挡住，椅脚阴影落地；原窗口、左侧亮斑与固定幕不变。锁为无人物母版，后续配角色图逐页另查。",
+  "tool_return": {
+    "filename": "exec-49bd2f31-ecfe-4e0f-8729-6d8cf7a427ee.png",
+    "image_mime": "image/png"
+  },
+  "sha256": "3cd93e02eb20f135df1e31ef0f69d7a76d184c041e43518f91ea4ed9b21149a9",
+  "reference_sha256": {
+    "runs/R001/hall-master.png": "a053460e6a73d31a4b5e1dc0be65e287f416d079ca39f2eaffce6a978aa43d4e"
+  },
+  "time": "2026-12-11T01:47:58.895509+00:00"
+}
