@@ -1,0 +1,26 @@
+{
+  "run_id": "R003",
+  "page": 2,
+  "tool": "built-in ImageGen",
+  "prompt": "Single portrait 4:5 unlettered colored-pencil editorial comic, fine graphite and warm ivory paper, no literal lettering, numerals, border or signature. Image 1 exact original character 24-year-old Chinese youth, short tousled dark hair, smooth peach under-eye skin no freckles or spots, open rolled sage over cream shirt, straight indigo jeans white sneakers with ochre heel. Image 2 exact compact dusty rose felt niche, fixed matte silver rail and only two identical side by side square clear acrylic pockets with rolled lips, pale butter-yellow source card in LEFT pocket stays fixed. Do not introduce furniture, separated boards, posters or stairs. Two smart, quiet adults speak standing at original niche. Young man from image 1 at left side, still holding the ONE pale lavender square card away from empty right pocket (at torso height), face turned toward exact left yellow card. On right, a petite 30-year-old East Asian woman peer with short straight dark bob with soft bangs, warm wheat skin, dark mustard knit cardigan with ivory inner shirt and taupe trousers, casually indicates the left yellow source card with only one extended natural index, the other hand relaxed. She does not cover the other sleeve or contact him. Both flat soles on same level; keep wall edge and silver rail geometry.",
+  "references": [
+    "02_资产库/01_人物/CHAR-XIAOYAN-YOUNG-V2/reference.png",
+    "04_每日创作/2026-12-11/HXM-CLOUD-DOT-012/refs/acrylic-niche-master.png"
+  ],
+  "reference_sha256": {
+    "02_资产库/01_人物/CHAR-XIAOYAN-YOUNG-V2/reference.png": "1364375cdd9fc646b51b48e05d0726728d47313ea0c7afa97ffa01b7c8252931",
+    "04_每日创作/2026-12-11/HXM-CLOUD-DOT-012/refs/acrylic-niche-master.png": "55b96198a3488b7e2cafd9d6afa28728bce599f1b7cf6b674847258e0d2e3ec5"
+  },
+  "model": null,
+  "seed": null,
+  "task_id": null,
+  "time": "2026-12-11T03:46:57.489Z",
+  "request_started": "2026-12-11T03:44:49.916Z",
+  "tool_return": {
+    "filename": "exec-b4aeb243-b7ff-4567-8fc9-a2266cf80795.png",
+    "image_mime": "image/png"
+  },
+  "sha256": "a326af505fc45908ff4cb6a6202d9a8d1a6cb10a7463d72c7e22cfb5d474ff3d",
+  "selected": true,
+  "review": "搭档芥黄开衫指向左兜原句，青年视线回原句，手持同一纸。 指尖停在左兜边外，手不穿卡板；两人各自白鞋稳站。"
+}

@@ -157,7 +157,7 @@
       "mechanism": "语气强化会改变可被论证的命题，而不只是润色",
       "boundary": "不同语言可以自然表达，但不能借通顺添加承诺",
       "difference": "与出处和上下文不同，专讲转述时限定词不能被强化。",
-      "status": "in_production",
+      "status": "candidate_unpublished",
       "claimed_by": "cloud-dot",
       "source": "04_主题稿/新批50篇主题策划稿.md",
       "work_id": "HXM-CLOUD-DOT-012"
@@ -1830,9 +1830,32 @@
       "topic_id": "DOT-012",
       "title": "翻译成好听的话，不能悄悄换掉原意",
       "path": "04_每日创作/2026-12-11/HXM-CLOUD-DOT-012",
-      "status": "draft",
+      "status": "candidate_unpublished",
       "published": false,
-      "visual_world": {}
+      "visual_world": {
+        "world_key": "ROSE-FELT-ACRYLIC-PAIR",
+        "event_key": "MODAL_AND_SCOPE_LOST_IN_TRANSLATION",
+        "primary_setting": "粉灰毡浅龛、银色窄轨和左右两个透明卡兜的双语练习角。",
+        "scene_families": [
+          "站立贴译卡",
+          "透明兜的手边对照",
+          "衣物护理签迁移",
+          "无人双卡返场"
+        ],
+        "core_props": [
+          "左鹅黄原句卡",
+          "右浅紫双面译卡",
+          "两只透明卡兜与同一银轨",
+          "短炭紫笔"
+        ],
+        "composition_signatures": [
+          "手持拟贴卡停在开口前",
+          "侧面搭档用指尖归到原句",
+          "透透明唇看限定词两行",
+          "稿卡翻面留原句不动",
+          "无人两兜最终状态"
+        ]
+      }
     }
   ],
   "series": {

@@ -1,0 +1,28 @@
+{
+  "run_id": "R007",
+  "page": 6,
+  "tool": "built-in ImageGen",
+  "prompt": "One warm-paper colored-pencil editorial illustration in 4:5 portrait. Same exact 24-year-old man with rolled sage shirt original image 1, same East Asian woman with straight short bob, mustard cardigan, oat shirt and taupe trousers from image 3, same light felt niche, single slim silver rail and exact two postcard clear pockets as image 2. Later action, MEDIUM chest-up from side of woman, distinct frame: she listens with both arms relaxed, not pointing. Youth at left holds up ONE small pale lavender square revised card, with THREE thin small gray guide lines facing her, lightly held by lower edge, and glances up to explain one limit has not been established. No extra card, no pen, no phone or devices, no contacting anyone on-screen. As seen past people, unchanged yellow source fixed in left pocket and right acrylic pocket still empty. No words/digits, no extra props, no acne/freckles/beauty dots on cheek, secure natural poses.",
+  "references": [
+    "02_资产库/01_人物/CHAR-XIAOYAN-YOUNG-V2/reference.png",
+    "04_每日创作/2026-12-11/HXM-CLOUD-DOT-012/refs/acrylic-niche-master.png",
+    "04_每日创作/2026-12-11/HXM-CLOUD-DOT-012/runs/R003/02.png"
+  ],
+  "reference_sha256": {
+    "02_资产库/01_人物/CHAR-XIAOYAN-YOUNG-V2/reference.png": "1364375cdd9fc646b51b48e05d0726728d47313ea0c7afa97ffa01b7c8252931",
+    "04_每日创作/2026-12-11/HXM-CLOUD-DOT-012/refs/acrylic-niche-master.png": "55b96198a3488b7e2cafd9d6afa28728bce599f1b7cf6b674847258e0d2e3ec5",
+    "04_每日创作/2026-12-11/HXM-CLOUD-DOT-012/runs/R003/02.png": "a326af505fc45908ff4cb6a6202d9a8d1a6cb10a7463d72c7e22cfb5d474ff3d"
+  },
+  "model": null,
+  "seed": null,
+  "task_id": null,
+  "time": "2026-12-11T03:48:53.757Z",
+  "request_started": "2026-12-11T03:48:07.397Z",
+  "tool_return": {
+    "filename": "exec-52af7a12-b3c5-415b-ba9f-9f8d300fe3d3.png",
+    "image_mime": "image/png"
+  },
+  "sha256": "d7cb236cd25fef8470d0c2d45e776ddb615a1c8e0dbc10f97262932abc93d516",
+  "selected": true,
+  "review": "同搭档听青年说明要核比例才可说大多数。右兜仍空，手中是修后的三行紫卡。 单手托紫卡下缘，另一人双臂分别下垂，无设备或已联系作者的暗示。"
+}

@@ -1,46 +1,139 @@
 {
-  "status": "pending",
-  "actual_images_viewed": false,
-  "plan_sha256": null,
-  "pages": [],
-  "transitions": [],
+  "status": "passed",
+  "actual_images_viewed": true,
+  "plan_sha256": "8e77712c745c60a55d4045ad4fdfef2cafebc723615521294f09d33a9e1e59dd",
+  "manifest_sha256": "fbf84c0d048444acaf2613a7e8f14d0fbab309b48c6f81a14c7822d21642e98a",
+  "pages": [
+    {
+      "page": 1,
+      "sha256": "339122a126b1b7f72c1477b2a00848f9f14492049b88f8988fa2fa2228b0d976",
+      "observation": "青年持浅紫草稿，左兜浅黄、右兜空；首个近脸核原人三分之四，眼下无单独黑斑。",
+      "physical_evidence": "草稿在右手上而非悬浮或夹在透明兜里；左卡有底缘支撑。"
+    },
+    {
+      "page": 2,
+      "sha256": "e98797366ef36dbc746d3944c6556a9d92c6e118803099de0dde51e0d655d38f",
+      "observation": "搭档芥黄开衫指向左兜原句，青年视线回原句，手持同一纸。",
+      "physical_evidence": "指尖停在左兜边外，手不穿卡板；两人各自白鞋稳站。"
+    },
+    {
+      "page": 3,
+      "sha256": "a01ebf7ca0a905789111415de9622cf5cb7b872823fbfab8564e2740785aaabf",
+      "observation": "左卡三条规则线承接三个限定；排字只说 some 为有些，不把它写成排除全部可能。",
+      "physical_evidence": "单指靠透明面、右卡兜只裁到一侧；左卡仍在透明层后，不碰出轨。"
+    },
+    {
+      "page": 4,
+      "sha256": "71bc859f67fc42dbeabc0b189cb1fbd7226c770ddd77d6a51722c75840e0dfa8",
+      "observation": "近景翻同一张紫卡，双兜与左黄卡位置未变；两眼下缘复核，清掉原单点。",
+      "physical_evidence": "两手分捏纸边，空右兜没有额外稿，无笔或手指悬穿。"
+    },
+    {
+      "page": 5,
+      "sha256": "3198cf22afb18bf821a05f2ca6a897fbd21b9f745572eef8268e25b69d3ad780",
+      "observation": "同一张紫卡在粉龛空处写出三行新译示意；实际中文保留慢练、一些人和可能。",
+      "physical_evidence": "卡片背由墙面与左手共同支持，右手单笔尖触卡，没靠悬空写。"
+    },
+    {
+      "page": 6,
+      "sha256": "ff4061977ebdf557a78c09fdc4ec1f87a3d57327969abe64bfb32fa2dcae54b9",
+      "observation": "同搭档听青年说明要核比例才可说大多数。右兜仍空，手中是修后的三行紫卡。",
+      "physical_evidence": "单手托紫卡下缘，另一人双臂分别下垂，无设备或已联系作者的暗示。"
+    },
+    {
+      "page": 7,
+      "sha256": "ed4a9509281e288e0c99544a4ec51f514c5effc26353e4385edd39f9a5c3fd8f",
+      "observation": "独立衣签例子，橄榄针织衣旁读取小奶白签。未断言这件成衣实际掉色。",
+      "physical_evidence": "两夹各压一个肩部受力点，衣物悬在杆下；手分别托签和稳面料，鞋落地。"
+    },
+    {
+      "page": 8,
+      "sha256": "30677ea714a20cae5c45f358497a8f2980b02c6d869a9833203a5084d28ed867",
+      "observation": "回同粉龛，左黄原句不动，右兜现有单张浅紫译卡，两者同排。",
+      "physical_evidence": "两兜由原银轨和各自夹片固定，卡后覆透明面、下方有托边，无额外物。"
+    }
+  ],
+  "transitions": [
+    {
+      "from": 1,
+      "to": 2,
+      "observation": "本来要插的紫卡回身前，对面搭档指左兜；右边保持空。"
+    },
+    {
+      "from": 2,
+      "to": 3,
+      "observation": "由远处指向左兜切到过肩三项核对，银轨、黄卡和透明唇一致。"
+    },
+    {
+      "from": 3,
+      "to": 4,
+      "observation": "读好左原句转向翻手里的紫卡，没撤左黄卡，也没有抢先插入。"
+    },
+    {
+      "from": 4,
+      "to": 5,
+      "observation": "从翻到空白面改为贴墙写，唯一短笔有手握，三句保留三个限定。"
+    },
+    {
+      "from": 5,
+      "to": 6,
+      "observation": "从写到对话，短笔收起，三行紫卡回手持，伙伴与 P02 同发衣。"
+    },
+    {
+      "from": 6,
+      "to": 7,
+      "observation": "单独切到衣签，没有带入译卡或粉龛；只解释语言范围，不做实际衣物评估。"
+    },
+    {
+      "from": 7,
+      "to": 8,
+      "observation": "回原粉龛，紫卡在空位入兜，左原句仍在，未见宣传、转发或保证效果。"
+    }
+  ],
   "criteria": {
     "depth": {
-      "status": "pending",
-      "evidence": ""
+      "status": "passed",
+      "evidence": "原句同时限制可能性、适用对象和慢练情形；译文可自然换语序，不擅自增加保证或比例。晚一页不把 some 具体化成大多数。"
     },
     "hook": {
-      "status": "pending",
-      "evidence": ""
+      "status": "passed",
+      "evidence": "具体错译做开头，P02 查到两个词，P03 交付各自的承诺范围与情景。"
     },
     "payoff": {
-      "status": "pending",
-      "evidence": ""
+      "status": "passed",
+      "evidence": "P05 实写自然的中文且保留所有限定，P07 转到假设衣签，P08 双卡并列回应。"
     },
     "anatomy": {
-      "status": "pending",
-      "evidence": ""
+      "status": "passed",
+      "evidence": "实看近脸、翻签与贴墙书写手势、小衣签扶法与鞋落地；P04 看过修前后小暗点。"
     },
     "physical": {
-      "status": "pending",
-      "evidence": ""
+      "status": "passed",
+      "evidence": "透明兜挂在同一实轨，原卡有底部支撑，改译卡写时靠实墙，衣物两点夹。"
     },
     "continuity": {
-      "status": "pending",
-      "evidence": ""
+      "status": "passed",
+      "evidence": "黄卡左入兜、空右兜至末页、手持同一浅紫卡，做空兜和末页同物核对。搭档形象连续。"
     },
     "typography": {
-      "status": "pending",
-      "evidence": ""
+      "status": "passed",
+      "evidence": "八张 1086×1448 大图逐张查看，中英字体不挤压，真实英语条件由页文而非图内伪字说明。"
     },
     "novelty": {
-      "status": "pending",
-      "evidence": ""
+      "status": "passed",
+      "evidence": "实比最近五期 P01/P05，粉毡壁龛、两只透明兜、换色同尺纸卡没有复用斜台、植物架目录、楼梯、幕面和卷尺。"
     }
   },
-  "defects": [],
+  "defects": [
+    {
+      "page": 4,
+      "status": "closed",
+      "resolution": "R010 修除画面右侧眼下孤立墨点；与首脸和原参考横查，脸形、视线、卡片与墙两兜保持。"
+    }
+  ],
   "platform_preview": "pending",
   "music_audition": "pending",
-  "published": false,
-  "manifest_sha256": null
+  "music_license": "pending",
+  "ai_disclosure": "pending",
+  "published": false
 }

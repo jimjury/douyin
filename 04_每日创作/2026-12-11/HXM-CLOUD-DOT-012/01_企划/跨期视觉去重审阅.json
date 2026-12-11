@@ -1,6 +1,6 @@
 {
-  "status": "planned",
-  "plan_sha256": "b885fbbb97a261789ca26a5e0ee05a043d6cfd6b7efa1031a2046978eb587637",
+  "status": "passed",
+  "plan_sha256": "8e77712c745c60a55d4045ad4fdfef2cafebc723615521294f09d33a9e1e59dd",
   "cloud_compared_ids": [
     "HXM-CLOUD-DOT-007",
     "HXM-CLOUD-DOT-008",
@@ -14,5 +14,6 @@
     "不借蓝柱、楼梯和书架理解场地，画面全部在同一面浅粉毡龛。",
     "不同上一期的折稿、玫瑰条和钴蓝斜台，无桌。真正比较原译两卡的词与条件。",
     "衣签迁移用悬挂衣物和缝边小签，不复用学习角图。"
-  ]
+  ],
+  "final_manifest_sha256": "fbf84c0d048444acaf2613a7e8f14d0fbab309b48c6f81a14c7822d21642e98a"
 }

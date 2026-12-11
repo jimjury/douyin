@@ -1,0 +1,237 @@
+{
+  "scope": "实际采用图的真实提示词、参考及输出回执；拒稿和修订见 runs。",
+  "pages": [
+    {
+      "page": 1,
+      "tool": "built-in ImageGen",
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "prompt": "Single portrait 4:5 unlettered colored-pencil editorial comic, fine graphite and warm ivory paper, no literal lettering, numerals, border or signature. Image 1 exact original character 24-year-old Chinese youth, short tousled dark hair, smooth peach under-eye skin no freckles or spots, open rolled sage over cream shirt, straight indigo jeans white sneakers with ochre heel. Image 2 exact compact dusty rose felt niche, fixed matte silver rail and only two identical side by side square clear acrylic pockets with rolled lips, pale butter-yellow source card in LEFT pocket stays fixed. Do not introduce furniture, separated boards, posters or stairs. Standing to the left of niche to reach its chest-height card pair, half body three-quarter frontal angle, face close and clean both under-eyes; gazes toward his held small pale lavender square draft card, right hand pinches lower left edge gently before sliding into the right empty acrylic pocket. Keep card actually OUTSIDE pocket, visibly held in air away from rail with concrete support from his hand; right pocket itself is completely empty. Draft's blank back faces viewer. His other hand lowers relaxed. Keep both left cream-yellow card and empty right pocket clear, no chairs.",
+      "attempt": "R002",
+      "adopted": true,
+      "input_refs": [
+        {
+          "path": "02_资产库/01_人物/CHAR-XIAOYAN-YOUNG-V2/reference.png",
+          "sha256": "1364375cdd9fc646b51b48e05d0726728d47313ea0c7afa97ffa01b7c8252931"
+        },
+        {
+          "path": "04_每日创作/2026-12-11/HXM-CLOUD-DOT-012/refs/acrylic-niche-master.png",
+          "sha256": "55b96198a3488b7e2cafd9d6afa28728bce599f1b7cf6b674847258e0d2e3ec5"
+        }
+      ],
+      "output_sha256": "c893d339afe9193b7130098d62a03bedee211fa7105455f962aa4b0926251d1e",
+      "output_path": "raw/01.png",
+      "time": "2026-12-11T03:48:19.927Z",
+      "tool_return": {
+        "filename": "exec-61fd4a76-401e-4bc8-885e-a4016a004ff0.png",
+        "image_mime": "image/png"
+      },
+      "observation": "青年持浅紫草稿，左兜浅黄、右兜空；首个近脸核原人三分之四，眼下无单独黑斑。"
+    },
+    {
+      "page": 2,
+      "tool": "built-in ImageGen",
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "prompt": "Single portrait 4:5 unlettered colored-pencil editorial comic, fine graphite and warm ivory paper, no literal lettering, numerals, border or signature. Image 1 exact original character 24-year-old Chinese youth, short tousled dark hair, smooth peach under-eye skin no freckles or spots, open rolled sage over cream shirt, straight indigo jeans white sneakers with ochre heel. Image 2 exact compact dusty rose felt niche, fixed matte silver rail and only two identical side by side square clear acrylic pockets with rolled lips, pale butter-yellow source card in LEFT pocket stays fixed. Do not introduce furniture, separated boards, posters or stairs. Two smart, quiet adults speak standing at original niche. Young man from image 1 at left side, still holding the ONE pale lavender square card away from empty right pocket (at torso height), face turned toward exact left yellow card. On right, a petite 30-year-old East Asian woman peer with short straight dark bob with soft bangs, warm wheat skin, dark mustard knit cardigan with ivory inner shirt and taupe trousers, casually indicates the left yellow source card with only one extended natural index, the other hand relaxed. She does not cover the other sleeve or contact him. Both flat soles on same level; keep wall edge and silver rail geometry.",
+      "attempt": "R003",
+      "adopted": true,
+      "input_refs": [
+        {
+          "path": "02_资产库/01_人物/CHAR-XIAOYAN-YOUNG-V2/reference.png",
+          "sha256": "1364375cdd9fc646b51b48e05d0726728d47313ea0c7afa97ffa01b7c8252931"
+        },
+        {
+          "path": "04_每日创作/2026-12-11/HXM-CLOUD-DOT-012/refs/acrylic-niche-master.png",
+          "sha256": "55b96198a3488b7e2cafd9d6afa28728bce599f1b7cf6b674847258e0d2e3ec5"
+        }
+      ],
+      "output_sha256": "a326af505fc45908ff4cb6a6202d9a8d1a6cb10a7463d72c7e22cfb5d474ff3d",
+      "output_path": "raw/02.png",
+      "time": "2026-12-11T03:46:57.489Z",
+      "tool_return": {
+        "filename": "exec-b4aeb243-b7ff-4567-8fc9-a2266cf80795.png",
+        "image_mime": "image/png"
+      },
+      "observation": "搭档芥黄开衫指向左兜原句，青年视线回原句，手持同一纸。"
+    },
+    {
+      "page": 3,
+      "tool": "built-in ImageGen",
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "prompt": "Single portrait 4:5 unlettered colored-pencil editorial comic, fine graphite and warm ivory paper, no literal lettering, numerals, border or signature. Image 1 exact original character 24-year-old Chinese youth, short tousled dark hair, smooth peach under-eye skin no freckles or spots, open rolled sage over cream shirt, straight indigo jeans white sneakers with ochre heel. Image 2 exact compact dusty rose felt niche, fixed matte silver rail and only two identical side by side square clear acrylic pockets with rolled lips, pale butter-yellow source card in LEFT pocket stays fixed. Do not introduce furniture, separated boards, posters or stairs. Over young man's left shoulder, close view of exact LEFT pocket and very small part of visibly empty right clear pocket, single screw bracket and rolled acrylic lip. The butter-yellow source card shows THREE thin distinct gray guide rules (no writing) and stays behind real translucent acrylic wall. One natural right index points just under lowest thin rule from outside, not through plastic. Sage shoulder and back of head left. He still holds a single pale lavender card in his other hand off-screen; do not draw a new card. Leave background dusty rose vertical felt and anchored silver rail.",
+      "attempt": "R004",
+      "adopted": true,
+      "input_refs": [
+        {
+          "path": "02_资产库/01_人物/CHAR-XIAOYAN-YOUNG-V2/reference.png",
+          "sha256": "1364375cdd9fc646b51b48e05d0726728d47313ea0c7afa97ffa01b7c8252931"
+        },
+        {
+          "path": "04_每日创作/2026-12-11/HXM-CLOUD-DOT-012/refs/acrylic-niche-master.png",
+          "sha256": "55b96198a3488b7e2cafd9d6afa28728bce599f1b7cf6b674847258e0d2e3ec5"
+        }
+      ],
+      "output_sha256": "c767f6d3d97aa186ab6f98fa7f19e8bd039722ee0c31468ff7f81d98bf19ac94",
+      "output_path": "raw/03.png",
+      "time": "2026-12-11T03:45:14.575Z",
+      "tool_return": {
+        "filename": "exec-a95c525e-94de-48bf-8df6-e9862907fa40.png",
+        "image_mime": "image/png"
+      },
+      "observation": "左卡三条规则线承接三个限定；排字只说 some 为有些，不把它写成排除全部可能。"
+    },
+    {
+      "page": 4,
+      "tool": "built-in ImageGen",
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "prompt": "Local preservation edit of image 2, keep exact portrait 4:5 and all objects, genuine hands holding exact one lavender card, two wall sleeves and reflected light. Change ONLY one area of facial skin: remove the tiny isolated black dot below his right eye ON THE VIEWER'S RIGHT near the outer cheek, plus any isolated freckle under either eye. Replace both under-eye/cheek regions with continuous smooth natural warm peach colored-pencil shading with no isolated dark flecks, like original image 1. Do not change eye shapes, gaze, youth, age, expression, face outline, hair, fabric, acrylic holder, source card, wallpaper or framing. No text, signature, border or new marks.",
+      "attempt": "R010",
+      "adopted": true,
+      "input_refs": [
+        {
+          "path": "02_资产库/01_人物/CHAR-XIAOYAN-YOUNG-V2/reference.png",
+          "sha256": "1364375cdd9fc646b51b48e05d0726728d47313ea0c7afa97ffa01b7c8252931"
+        },
+        {
+          "path": "04_每日创作/2026-12-11/HXM-CLOUD-DOT-012/runs/R005/04.png",
+          "sha256": "17bb967d5f17aa7d9035afb310ad4de14ed70153567ff17bfc7a882395d80568"
+        }
+      ],
+      "output_sha256": "633d3f25b898302604a9d88f7fffbbe2d4038174c6f19f2e06b83f1d857eb2e6",
+      "output_path": "raw/04.png",
+      "time": "2026-12-11T03:52:09.212Z",
+      "tool_return": {
+        "filename": "exec-73cd0dee-28d4-4825-8d31-17a688f10bc2.png",
+        "image_mime": "image/png"
+      },
+      "observation": "近景翻同一张紫卡，双兜与左黄卡位置未变；两眼下缘复核，清掉原单点。"
+    },
+    {
+      "page": 5,
+      "tool": "built-in ImageGen",
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "prompt": "Single portrait 4:5 unlettered colored-pencil editorial comic, fine graphite and warm ivory paper, no literal lettering, numerals, border or signature. Image 1 exact original character 24-year-old Chinese youth, short tousled dark hair, smooth peach under-eye skin no freckles or spots, open rolled sage over cream shirt, straight indigo jeans white sneakers with ochre heel. Image 2 exact compact dusty rose felt niche, fixed matte silver rail and only two identical side by side square clear acrylic pockets with rolled lips, pale butter-yellow source card in LEFT pocket stays fixed. Do not introduce furniture, separated boards, posters or stairs. Tight near profile shot at torso level of natural left arm holding the ONE pale lavender square card flat against the dusty rose wall on a hard unoccupied flat patch directly below the two transparent pockets, not covering either opening. Young man's LEFT hand grips and steadies the left edge, RIGHT hand uses one short charcoal-purple pencil to mark the last of THREE clear small gray guide-rule lines on card. Exactly one card in hands, right pocket still empty, butter-yellow card stays left inside its clear sleeve atop. Paper faces writer. Strong distinct dynamic angle from left to right; no other papers or pens. Only rolled sage sleeve and shoulders; head may be outside close-up intentionally.",
+      "attempt": "R006",
+      "adopted": true,
+      "input_refs": [
+        {
+          "path": "02_资产库/01_人物/CHAR-XIAOYAN-YOUNG-V2/reference.png",
+          "sha256": "1364375cdd9fc646b51b48e05d0726728d47313ea0c7afa97ffa01b7c8252931"
+        },
+        {
+          "path": "04_每日创作/2026-12-11/HXM-CLOUD-DOT-012/refs/acrylic-niche-master.png",
+          "sha256": "55b96198a3488b7e2cafd9d6afa28728bce599f1b7cf6b674847258e0d2e3ec5"
+        }
+      ],
+      "output_sha256": "1e65cc81f6d81477b596397afed25c26d458858538d23313196c4b1a7cdbbf81",
+      "output_path": "raw/05.png",
+      "time": "2026-12-11T03:47:29.903Z",
+      "tool_return": {
+        "filename": "exec-7003ed48-1aec-469a-b276-85e057bed489.png",
+        "image_mime": "image/png"
+      },
+      "observation": "同一张紫卡在粉龛空处写出三行新译示意；实际中文保留慢练、一些人和可能。"
+    },
+    {
+      "page": 6,
+      "tool": "built-in ImageGen",
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "prompt": "One warm-paper colored-pencil editorial illustration in 4:5 portrait. Same exact 24-year-old man with rolled sage shirt original image 1, same East Asian woman with straight short bob, mustard cardigan, oat shirt and taupe trousers from image 3, same light felt niche, single slim silver rail and exact two postcard clear pockets as image 2. Later action, MEDIUM chest-up from side of woman, distinct frame: she listens with both arms relaxed, not pointing. Youth at left holds up ONE small pale lavender square revised card, with THREE thin small gray guide lines facing her, lightly held by lower edge, and glances up to explain one limit has not been established. No extra card, no pen, no phone or devices, no contacting anyone on-screen. As seen past people, unchanged yellow source fixed in left pocket and right acrylic pocket still empty. No words/digits, no extra props, no acne/freckles/beauty dots on cheek, secure natural poses.",
+      "attempt": "R007",
+      "adopted": true,
+      "input_refs": [
+        {
+          "path": "02_资产库/01_人物/CHAR-XIAOYAN-YOUNG-V2/reference.png",
+          "sha256": "1364375cdd9fc646b51b48e05d0726728d47313ea0c7afa97ffa01b7c8252931"
+        },
+        {
+          "path": "04_每日创作/2026-12-11/HXM-CLOUD-DOT-012/refs/acrylic-niche-master.png",
+          "sha256": "55b96198a3488b7e2cafd9d6afa28728bce599f1b7cf6b674847258e0d2e3ec5"
+        },
+        {
+          "path": "04_每日创作/2026-12-11/HXM-CLOUD-DOT-012/runs/R003/02.png",
+          "sha256": "a326af505fc45908ff4cb6a6202d9a8d1a6cb10a7463d72c7e22cfb5d474ff3d"
+        }
+      ],
+      "output_sha256": "d7cb236cd25fef8470d0c2d45e776ddb615a1c8e0dbc10f97262932abc93d516",
+      "output_path": "raw/06.png",
+      "time": "2026-12-11T03:48:53.757Z",
+      "tool_return": {
+        "filename": "exec-52af7a12-b3c5-415b-ba9f-9f8d300fe3d3.png",
+        "image_mime": "image/png"
+      },
+      "observation": "同搭档听青年说明要核比例才可说大多数。右兜仍空，手中是修后的三行紫卡。"
+    },
+    {
+      "page": 7,
+      "tool": "built-in ImageGen",
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "prompt": "Single portrait 4:5 unlettered colored-pencil editorial comic, fine graphite and warm ivory paper, no literal lettering, numerals, border or signature. Image 1 exact original character 24-year-old Chinese youth, short tousled dark hair, smooth peach under-eye skin no freckles or spots, open rolled sage over cream shirt, straight indigo jeans white sneakers with ochre heel. Image 2 exact compact dusty rose felt niche, fixed matte silver rail and only two identical side by side square clear acrylic pockets with rolled lips, pale butter-yellow source card in LEFT pocket stays fixed. Do not introduce furniture, separated boards, posters or stairs. Independent transfer example fully different from niche. One dull olive green knitted cardigan hanging from one horizontal pale rail, held by exactly TWO same small plain clothespins at shoulder parts. Young Chinese man from image 1 stands partly in profile beside it, gently turns attached small warm white manufacturer care tag out from the lower seam to look at it, tag still attached by a tiny seam tether and supported by fingers, garment hangs. His other hand may lightly steady fabric at seam without grasp overlap; no body parts through the sweater. Ordinary bright pale-gray laundry/fabric alcove and single garment dominates, no transparent pockets, no boards or article cards, no actual language or typography on tag, no specks under eyes.",
+      "attempt": "R008",
+      "adopted": true,
+      "input_refs": [
+        {
+          "path": "02_资产库/01_人物/CHAR-XIAOYAN-YOUNG-V2/reference.png",
+          "sha256": "1364375cdd9fc646b51b48e05d0726728d47313ea0c7afa97ffa01b7c8252931"
+        },
+        {
+          "path": "04_每日创作/2026-12-11/HXM-CLOUD-DOT-012/refs/acrylic-niche-master.png",
+          "sha256": "55b96198a3488b7e2cafd9d6afa28728bce599f1b7cf6b674847258e0d2e3ec5"
+        }
+      ],
+      "output_sha256": "9a4036922636f4d731c363c4fcfa1f0568dc73bd51c00a41c3ef21786dc8d961",
+      "output_path": "raw/07.png",
+      "time": "2026-12-11T03:46:07.230Z",
+      "tool_return": {
+        "filename": "exec-428457fd-98e6-4c29-b268-9fbe2cf7b5c5.png",
+        "image_mime": "image/png"
+      },
+      "observation": "独立衣签例子，橄榄针织衣旁读取小奶白签。未断言这件成衣实际掉色。"
+    },
+    {
+      "page": 8,
+      "tool": "built-in ImageGen",
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "prompt": "One full bleed portrait 4:5 editorial still illustration with finely colored pencil warm paper, no people. Controlled return to the EXACT initial wall niche in image 2, same dusty rose felt, same horizontal slim pale aluminum rail, exact same TWO small equal postcard square transparent sleeves with rounded rolled lips/bracket and bottom seat, same rounded taupe right edge, red door trim and same-level ground. Emphasize original and translation side by side, faithfully keep pale butter-yellow card in left sleeve with same three centered gray thin rule strokes, and the only addition now is one pale lavender square card seated inside RIGHT sleeve with exactly THREE short quiet gray lines only; it rests at the bottom of the clear holder and remains visibly BEHIND its transparent face. Do not put anything on rail or between pockets, no hands, table, furniture, tilt mechanism, shadow puppets, gears, labels, actual letters, digits, border, frame, title, or decorative patterns. Moderate frontal close-up, retain sliver of trim and floor to echo original opening, not a flat digital card render. Soft actual light shows clear lip and support.",
+      "attempt": "R009",
+      "adopted": true,
+      "input_refs": [
+        {
+          "path": "02_资产库/01_人物/CHAR-XIAOYAN-YOUNG-V2/reference.png",
+          "sha256": "1364375cdd9fc646b51b48e05d0726728d47313ea0c7afa97ffa01b7c8252931"
+        },
+        {
+          "path": "04_每日创作/2026-12-11/HXM-CLOUD-DOT-012/refs/acrylic-niche-master.png",
+          "sha256": "55b96198a3488b7e2cafd9d6afa28728bce599f1b7cf6b674847258e0d2e3ec5"
+        },
+        {
+          "path": "04_每日创作/2026-12-11/HXM-CLOUD-DOT-012/runs/R004/03.png",
+          "sha256": "c767f6d3d97aa186ab6f98fa7f19e8bd039722ee0c31468ff7f81d98bf19ac94"
+        }
+      ],
+      "output_sha256": "538f3ed46f0cfe1cd070855fe73640882e6ee986f2229453835dcc0caee41dc5",
+      "output_path": "raw/08.png",
+      "time": "2026-12-11T03:48:26.421Z",
+      "tool_return": {
+        "filename": "exec-0e2bb579-24d6-412e-bfa4-a6232912f997.png",
+        "image_mime": "image/png"
+      },
+      "observation": "回同粉龛，左黄原句不动，右兜现有单张浅紫译卡，两者同排。"
+    }
+  ]
+}
