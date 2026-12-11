@@ -1,0 +1,24 @@
+{
+  "run_id": "R010",
+  "page": 8,
+  "tool": "built-in ImageGen",
+  "model": null,
+  "seed": null,
+  "task_id": null,
+  "prompt": "Portrait 4:5 full-bleed warm ivory colored-pencil editorial illustration, unlettered. Distinct home art drying/storage nook, cool eggshell blue wall, dark green wooden cabinet with one wide waist-high flat open shelf faced in soft pale ash wood. Exactly THREE small rectangular painted cards (one abstract ochre circle, one faded red leaf, one single soft ultramarine triangle), all resting FLAT side-by-side on ONE open shelf, with clear gaps so no cards overlap or lean. White or warm ivory paper, absolutely no actual text, numbers, signature, border. Returning 24-year-old Chinese man in reference, left side torso and natural eyes no under-eye markings, wearing sage rolled open overshirt, cream T-shirt, indigo. He's gently placing the rightmost single card, index and thumb at its edge, no pressing over the other two. No hexagon, protective glass, patterns, cork, or workshop objects. Warm light against cool blue, hand realistic. Make all three sheets countable and avoid showing any fourth sheet.",
+  "input_refs": [
+    {
+      "path": "02_资产库/01_人物/CHAR-XIAOYAN-YOUNG-V2/reference.png",
+      "sha256": "1364375cdd9fc646b51b48e05d0726728d47313ea0c7afa97ffa01b7c8252931"
+    }
+  ],
+  "time": "2026-12-11T08:15:45.491621+00:00",
+  "output_path": "runs/R010/08.png",
+  "output_sha256": "c49b3b09f8391df7a0dabc021c0957e8083c5e8c77684832283ea62002225ea3",
+  "tool_return": {
+    "filename": "exec-250ce0b8-c5b2-47a6-a126-dd48a7efc8bd.png",
+    "image_mime": "image/png"
+  },
+  "selected": true,
+  "review": "独立家中敞架，数得黄圆、赤叶、蓝三角各一，三页分开放平，青年只触最右纸边，另一手入裤袋。与原角色眼下、卷袖服饰比对，未见生硬变形。"
+}

@@ -1,0 +1,28 @@
+{
+  "run_id": "R003",
+  "page": 1,
+  "tool": "built-in ImageGen",
+  "model": null,
+  "seed": null,
+  "task_id": null,
+  "prompt": "Single 4:5 full-bleed warmly colored pencil and graphite illustration on ivory stock, one single scene unlettered. Match reference exact salmon coral flat horizontal hexagonal solid squat plinth, two short separate parallel ivory pads, one short horizontal dark grey bumper ahead of pads, fixed near ends. Honey ochre back wall, olive gray cork flooring. Sealed glass cube with one forest green textured disc stays on separate square charcoal plinth at back left when in frame. Wood prop for touch is just ONE honey-ochre chunky rectangular wooden replica tile with rounded corners, length about 1.5 times the width and precisely THREE low parallel rounded carved ribs running its LONG direction on the top, smooth underside, blank; its long edges align with pads in final position, and the front short edge contacts the bumper. Never swap the green disc with it. No lettering, signs, decals, extra props, frame or watermark. Near medium-full shot from raised three-quarter angle but show both adult faces, floor when possible. 24-year-old Chinese protagonist exactly from reference: youthful clean under-eye skin, dark tousled short hair, muted sage open rolled overshirt, cream shirt, indigo jeans, if shoes visible white with ochre heels. He stands on right and begins to gesture gently at rail, not accusing. Same young adult Chinese woman around 27 stands left in muted mauve or lavender button jacket over ivory, straight dark brown pants, dark brown hair with a low loose single ponytail, one pale cream sneaker if visible. She holds the only ochre wooden rectangular tile with BOTH hands at its two side edges, tile clearly suspended just above plinth (about a palm's thickness), it is not on pads yet and visibly not duplicated. The three raised ribs face upward. Her expression curious unsure, no distress; he and she remain standing outside the plinth footprint. Pads and stopper visible. Do not shift the case from left rear.",
+  "input_refs": [
+    {
+      "path": "02_资产库/01_人物/CHAR-XIAOYAN-YOUNG-V2/reference.png",
+      "sha256": "1364375cdd9fc646b51b48e05d0726728d47313ea0c7afa97ffa01b7c8252931"
+    },
+    {
+      "path": "04_每日创作/2026-12-11/HXM-CLOUD-DOT-016/refs/hex-tactile-plinth.png",
+      "sha256": "8588886e9b1406ebfa73f9b6354ae37d6c64809a47f92027cc4ce6e3b91b0d6f"
+    }
+  ],
+  "time": "2026-12-11T08:18:06.891594+00:00",
+  "output_path": "runs/R003/01.png",
+  "output_sha256": "0f4d2760be8af2a0061b95f48c7cca21b2460fdab99cdcb48fe3362f39cdd9e1",
+  "tool_return": {
+    "filename": "exec-941280ed-454c-43b4-8d45-8072c9c2048f.png",
+    "image_mime": "image/png"
+  },
+  "selected": true,
+  "review": "核青年两眼下方干净、短乱发与原参考一致。两肤手握住唯一长方块两边，三凸纹朝上但还悬在空垫上。两垫一挡，左后罩封、落地脚清。"
+}

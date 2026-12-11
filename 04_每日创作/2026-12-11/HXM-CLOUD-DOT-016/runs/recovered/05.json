@@ -1,0 +1,11 @@
+{
+  "page": 5,
+  "selected": false,
+  "source": "中断前在云端保存的样图",
+  "source_filename": "exec-738f94ce-5a75-4694-8dae-eb1c4982daf9.png",
+  "original_prompt": null,
+  "input_refs": null,
+  "time": "2026-12-11T08:18:47.587585+00:00",
+  "output_sha256": "4c6d4c166da355b21e284883b18aa5801f5eb8de1a9db00a8b4eeb6d02d0df57",
+  "review": "可辨分开的封罩和双垫，手伸向空隙；中断时未留下原始工具调用。复生有完整可核的参考与提示，所以本样不入成稿。"
+}
