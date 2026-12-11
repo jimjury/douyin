@@ -1,0 +1,17 @@
+{
+  "status": "planned",
+  "plan_sha256": "e58f2d2d09e98904705ee440b7a6b16a1465b68a1edfbd56b16c1e800f612d74",
+  "cloud_compared_ids": [
+    "HXM-CLOUD-DOT-010",
+    "HXM-CLOUD-DOT-011",
+    "HXM-CLOUD-DOT-012",
+    "HXM-CLOUD-DOT-013",
+    "HXM-CLOUD-DOT-014"
+  ],
+  "archive_scope": "设计参照近五期封面和中段代表画面；宽托架与单稿需待母版实看。",
+  "differences": [
+    "半包围的烟蓝声学翼和单页窄托架替代植物架、蓝斜台、透明双兜、三栏活动板和白圆台。",
+    "声学翼不作信息牌；本期原稿三个石墨记号只新增一个，非 012 左右卡对译、014 右版排位移位。",
+    "纸编回想只显示停手，独立玄关以壁灯代线性工作台；两处都不带访谈稿。"
+  ]
+}
