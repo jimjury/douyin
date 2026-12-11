@@ -1,0 +1,23 @@
+{
+  "scope": "空模板不是生成证据。每个当前采用raw页对应一条，失败/多次尝试留runs目录。",
+  "pages": [],
+  "page_schema": {
+    "page": 1,
+    "tool": null,
+    "model": null,
+    "seed": null,
+    "task_id": null,
+    "prompt": "",
+    "input_refs": [
+      {
+        "path": "",
+        "sha256": ""
+      }
+    ],
+    "output_path": "raw/01.png",
+    "output_sha256": null,
+    "time": null,
+    "attempt": "R001",
+    "adopted": true
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "status": "planned",
+  "plan_sha256": "b885fbbb97a261789ca26a5e0ee05a043d6cfd6b7efa1031a2046978eb587637",
+  "cloud_compared_ids": [
+    "HXM-CLOUD-DOT-007",
+    "HXM-CLOUD-DOT-008",
+    "HXM-CLOUD-DOT-009",
+    "HXM-CLOUD-DOT-010",
+    "HXM-CLOUD-DOT-011"
+  ],
+  "archive_scope": "对照最近五篇实际 P01/P05 图像缩览。",
+  "differences": [
+    "不做幕面和窗帘或展板测量；透明卡兜是胸口高度的手边展示，非整面告示大板。",
+    "不借蓝柱、楼梯和书架理解场地，画面全部在同一面浅粉毡龛。",
+    "不同上一期的折稿、玫瑰条和钴蓝斜台，无桌。真正比较原译两卡的词与条件。",
+    "衣签迁移用悬挂衣物和缝边小签，不复用学习角图。"
+  ]
+}
