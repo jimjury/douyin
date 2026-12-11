@@ -1,0 +1,46 @@
+{
+  "status": "pending",
+  "actual_images_viewed": false,
+  "plan_sha256": null,
+  "pages": [],
+  "transitions": [],
+  "criteria": {
+    "depth": {
+      "status": "pending",
+      "evidence": ""
+    },
+    "hook": {
+      "status": "pending",
+      "evidence": ""
+    },
+    "payoff": {
+      "status": "pending",
+      "evidence": ""
+    },
+    "anatomy": {
+      "status": "pending",
+      "evidence": ""
+    },
+    "physical": {
+      "status": "pending",
+      "evidence": ""
+    },
+    "continuity": {
+      "status": "pending",
+      "evidence": ""
+    },
+    "typography": {
+      "status": "pending",
+      "evidence": ""
+    },
+    "novelty": {
+      "status": "pending",
+      "evidence": ""
+    }
+  },
+  "defects": [],
+  "platform_preview": "pending",
+  "music_audition": "pending",
+  "published": false,
+  "manifest_sha256": null
+}
