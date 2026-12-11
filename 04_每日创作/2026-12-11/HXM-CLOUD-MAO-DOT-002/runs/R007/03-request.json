@@ -1,0 +1,29 @@
+{
+  "page": 3,
+  "attempt": "R007",
+  "tool": "image_gen.imagegen",
+  "prompt": "Create one square wordless editorial illustration on off-white paper for a Chinese narrative carousel. Hand-drawn broad colored-pencil texture, dark thin contours, restrained desaturated mint blue, mineral indigo and sandy neutrals, quiet warm accents, subtle paper grain. No text, letters, numbers, labels, or borders in the artwork. Compact cartoon young ADULT for a present-day reading series, fixed 3–3.5 head proportions, visual design precisely from attached character reference, never generic or full-size: black short wavy C forelock, black oval eye with pinpoint light, peach cheeks, ochre ribbed round crew sweatshirt with narrow cream collar, no pocket/hood, deep teal cuff straight pants, cream lace shoes with matching deep teal caps. Only show him where specifically requested. Visible bodies must have natural shoulder and knee geometry, plausible contact shadows, no crop of held or support limbs. One coherent scene.\n\nObject-only, no human. Match graphic fingerprints of the attached sage explainer (Image 2). Exact directed source tree laid out:\nA = a LARGE ochre framed ivory notice with folded upper-right corner and little mint arch plus two amber pause lines, at left-center. This is the only original.\nB = a TINY simple abstract eye printed in upper-middle representing one person directly seeing A. Do not add other eyes or people.\nC = two overlapping ochre thumbnail drawn outlines representing one forwarded screenshot, at lower-middle, their front miniature shows the same mint arch/pause. \nD = a single empty line speech bubble at lower-right, representing someone orally told by C's reader. \nExactly three short, thin muted graphite-green arrows, A -> B, A -> C, C -> D. Nothing points to D directly from A, no arrows connecting B to others, and no arrows pointing backward or duplicate arrows. The same source A is just one marked point with two clear outgoing lines like a fork. Small consistent gaps, no letters A/B/C/D in the art, no extra paper or row titles. All marks are flat printed pencil on one sage sheet with no floating physical pieces or detached shadows. Image 1 only texture not human. Fresh angled layout but clear to read.",
+  "input_refs": [
+    {
+      "path": "09_系列/毛选解读_卡通青年/02_资产/人物/CHAR-XIAOHE-CARTOON-V1/reference.png",
+      "sha256": "ef04419f6c26081269bc72eb954b0fd40f24e4783cbc42e46c7b3e7d9794381f"
+    },
+    {
+      "path": "04_每日创作/2026-12-11/HXM-CLOUD-MAO-DOT-002/raw/02.png",
+      "sha256": "cc360c7a063c36daf6c34673660312d05affea9de7c9e37734a66484e3dfc19f"
+    }
+  ],
+  "model": null,
+  "seed": null,
+  "task_id": null,
+  "called_at_utc": "2026-12-11T06:51:12.796Z",
+  "result": "output_received",
+  "output_path": "runs/R007/03-output.png",
+  "output_sha256": "443fc1f4579c2cd4a65a44a03923f048b43d41c715f567737972bd264c49eda0",
+  "output_pixel_size": [
+    1254,
+    1254
+  ],
+  "adopted": true,
+  "first_preview_observation": "正向图上原折角通知有两条出线，分别接直接阅读和重叠转发卡；唯有转发卡再连口述泡。三箭头辨认清楚，没有向气泡自原通知的第四条线。"
+}

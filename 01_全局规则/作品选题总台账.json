@@ -685,9 +685,9 @@
       "primary_source_id": "S08",
       "source_locator": "了解实际情况时的材料来路",
       "source": "09_系列/毛选解读_卡通青年/04_主题稿/50篇毛选主题策划稿.md",
-      "status": "claimed",
+      "status": "candidate_unpublished",
       "claimed_by": "dot-mao",
-      "work_id": null,
+      "work_id": "HXM-CLOUD-MAO-DOT-002",
       "difference": "按本篇锁定的具体关系与全部既有稿实际对照，不能仅加毛选标签重复原问题和结论；来源/意译/应用分别记录。"
     },
     {
@@ -702,8 +702,8 @@
       "primary_source_id": "S04",
       "source_locator": "研究现状也研究历史",
       "source": "09_系列/毛选解读_卡通青年/04_主题稿/50篇毛选主题策划稿.md",
-      "status": "draft_available",
-      "claimed_by": null,
+      "status": "claimed",
+      "claimed_by": "dot-mao",
       "work_id": null,
       "difference": "按本篇锁定的具体关系与全部既有稿实际对照，不能仅加毛选标签重复原问题和结论；来源/意译/应用分别记录。"
     },
@@ -1916,6 +1916,36 @@
           "无人三栏按色返场"
         ]
       }
+    },
+    {
+      "id": "HXM-CLOUD-MAO-DOT-002",
+      "topic_id": "MAO-DOT-002",
+      "title": "三个人都这样说，可能仍然只有一个消息来源",
+      "path": "04_每日创作/2026-12-11/HXM-CLOUD-MAO-DOT-002",
+      "status": "candidate_unpublished",
+      "published": false,
+      "visual_world": {
+        "world_key": "MINT_ARCH_INDIGO_ART_EXHIBIT",
+        "event_key": "THREE_RETELLINGS_ONE_FOLDED_NOTICE",
+        "primary_setting": "薄荷蓝拱门社区小展廊、靛蓝矮凳、淡砂墙与陶褐干砖地。",
+        "core_props": [
+          "靛蓝矮凳",
+          "赭边折角通知",
+          "同源叠图卡和无字气泡",
+          "灰蓝值班薄册",
+          "迁移青蓝边课程原通知"
+        ],
+        "composition_signatures": [
+          "门廊低侧坐姿",
+          "三张传递符号平放",
+          "单根分枝追源",
+          "赭角通知范围特写",
+          "前临开放主厅核灰蓝记录",
+          "异场书桌迁移"
+        ]
+      },
+      "series_id": "HXM-MAO-CARTOON-V1",
+      "character_id": "CHAR-XIAOHE-CARTOON-V1"
     }
   ],
   "series": {

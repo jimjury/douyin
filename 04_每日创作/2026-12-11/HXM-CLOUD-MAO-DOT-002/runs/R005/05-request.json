@@ -1,0 +1,31 @@
+{
+  "page": 5,
+  "attempt": "R005",
+  "tool": "image_gen.imagegen",
+  "prompt": "Correct image 2, using image 1 for the exact same youth's identity. Same mint arched main gallery door open right, sandstone walls and three botanical silhouettes; same single whole slate-blue cloth-bound register, honey-toned worktop, sage accents, safe flat terracotta floor. Shot obliquely from the youth's rear LEFT shoulder, best from raised and a little behind LEFT at full length with lead foot and far foot BOTH clear and touching continuous tile floor. He remains left-near of desk and looks lower-right into the open cream pages. The only reason for camera change: the open book must not face the viewer. Its reading BOTTOM edge placed on wood BETTER toward the boy at left; center spine axis considerably left-near to right-far, rotate that book on the tabletop toward him. One hand rests on the edge of the worktop separately from the book without grip, other arm naturally hangs clear of table. Full hand, leg and desk anatomy; don't cover feet or cut off top. Aim for sober focused eye and same young adult cartoon silhouette. No writing, real identifying details, additional people, devices, or clock. Keep right door leaf open, keep small planters if visible at same place, not swapped. Only one log and one desk.",
+  "input_refs": [
+    {
+      "path": "09_系列/毛选解读_卡通青年/02_资产/人物/CHAR-XIAOHE-CARTOON-V1/reference.png",
+      "sha256": "ef04419f6c26081269bc72eb954b0fd40f24e4783cbc42e46c7b3e7d9794381f"
+    },
+    {
+      "path": "04_每日创作/2026-12-11/HXM-CLOUD-MAO-DOT-002/runs/R003/05-output.png",
+      "sha256": "f48dae6350ade2d34051301b96231738f3048a7560b45ee517097e77ea815f96"
+    }
+  ],
+  "model": null,
+  "seed": null,
+  "task_id": null,
+  "called_at_utc": "2026-12-11T06:48:12.298Z",
+  "result": "output_received",
+  "output_path": "runs/R005/05-output.png",
+  "output_sha256": "b75b96713a3f9959affc928fa779571bac167c0d90b84399b55ae2c9900c53ec",
+  "output_pixel_size": [
+    1254,
+    1254
+  ],
+  "adopted": false,
+  "first_preview_observation": "实看完整过肩新画：眼睛向平在木台的开册、书脊与读者方向相合；近手掌压桌沿，另一手可见且垂放；双足落砖地，薄荷门朝同一侧开。",
+  "superseded_by": "R012",
+  "reinspection_note": "整套大图审阅发现门把手与铰边同侧；不能放行，旧原件及初排保留。"
+}
