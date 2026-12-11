@@ -668,8 +668,8 @@
       "primary_source_id": "S01",
       "source_locator": "调查的目的与事前纲目",
       "source": "09_系列/毛选解读_卡通青年/04_主题稿/50篇毛选主题策划稿.md",
-      "status": "draft_available",
-      "claimed_by": null,
+      "status": "claimed",
+      "claimed_by": "dot-mao",
       "work_id": null,
       "difference": "按本篇锁定的具体关系与全部既有稿实际对照，不能仅加毛选标签重复原问题和结论；来源/意译/应用分别记录。"
     },
