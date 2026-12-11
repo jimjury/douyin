@@ -131,8 +131,8 @@
       "mechanism": "有限搜索的空结果不能自动扩成全称否定",
       "boundary": "若范围本来完整可核且方法合适，空结果可以有相应意义",
       "difference": "与查不到引文不同，聚焦否定结论需要怎样的搜索覆盖。",
-      "status": "draft_available",
-      "claimed_by": null,
+      "status": "claimed",
+      "claimed_by": "cloud-dot",
       "source": "04_主题稿/新批50篇主题策划稿.md",
       "work_id": null
     },
