@@ -79,10 +79,10 @@
       "mechanism": "愿意和方便回答的人可能与没回答者处境不同",
       "boundary": "不强迫沉默者交代，不凭没回就猜立场",
       "difference": "与匿名反馈入口不同，专讲回应样本覆盖范围与自愿选择。",
-      "status": "claimed",
+      "status": "candidate_unpublished",
       "claimed_by": "cloud-dot",
       "source": "04_主题稿/新批50篇主题策划稿.md",
-      "work_id": null
+      "work_id": "HXM-CLOUD-DOT-006"
     },
     {
       "id": "DOT-007",
@@ -785,6 +785,36 @@
           "面向空台单麦",
           "柜面实改一句话",
           "终点跑道示意"
+        ]
+      }
+    },
+    {
+      "id": "HXM-CLOUD-DOT-006",
+      "topic_id": "DOT-006",
+      "title": "我得到很多回答，却可能没问到沉默的人",
+      "path": "04_每日创作/2026-12-11/HXM-CLOUD-DOT-006",
+      "status": "candidate_unpublished",
+      "published": false,
+      "visual_world": {
+        "world_key": "CORK-RAMP-ORANGE-FEEDBACK-SLOT",
+        "event_key": "VOLUNTARY_EXIT_CARD_COVERAGE",
+        "primary_setting": "陶艺课外斜坡转角的赭软木墙、单只橙色意见箱、顶槽和灰窄托板。",
+        "scene_families": [
+          "室内斜坡收卡口",
+          "陶艺课局部",
+          "夜市场景迁移"
+        ],
+        "core_props": [
+          "哑橙单槽金属箱",
+          "固定灰托面",
+          "同规格暖白卡"
+        ],
+        "composition_signatures": [
+          "沿矮护墙从坡下斜看意见箱",
+          "指尖与单条投递槽侧逆光",
+          "经过箱不投的坡向侧景",
+          "墙边托面与已取卡片",
+          "同墙同箱的无人返场"
         ]
       }
     }

@@ -1,0 +1,21 @@
+{
+  "run_id": "R001",
+  "asset": "exit-master",
+  "tool": "built-in ImageGen",
+  "prompt": "Create one unlettered illustration, portrait 4:5, serving as the empty scene master for a Chinese educational colored-pencil editorial comic. Realistic physical geometry, warm-white fine paper grain, hand-drawn soft colored pencil and graphite, clean outlines and restrained soft hatching, not vector. An evening community pottery studio exit as seen from partway DOWN a gentle accessible ramp looking UP obliquely toward the studio. It is a lived-in but very spare interior, no visible door leaf, signage, tables or chairs. A low light-gray concrete parapet on the LEFT follows the slope. The right-hand ochre-brown cork wall holds exactly ONE small matte tangerine-orange rectangular metal feedback box, rounded corners, plainly wall-attached, with exactly ONE neat long horizontal black deposit slit visible on its top surface. Its plain front has no decoration, slot, stickers, bolts or locks visible from this angle. Adjacent further upslope to its right is one low-profile narrow gray wall-fixed writing ledge at waist height, separate from the box by a modest gap, spatially obvious with tidy solid support. The gray-green nonslip floor slopes gently upward away from camera. Side daylight from behind and left grazes the box and ledge; modest calm dusk atmosphere, no excessive yellow cast. Composition through the diagonal parapet, clear sense of the slope, with the box center-right and far enough below the top edge to read clearly; both entire box and its mounting wall visible. No people, cards, or images of people. No text of any kind, no symbols, no typography, no room markings, no watermark, no border. Single coherent scene, no montage.",
+  "references": [],
+  "model": null,
+  "seed": null,
+  "task_id": null,
+  "selected": false,
+  "review": "真实大图复看：单槽、固定箱、三角托板和坡道成立。远端陶器架、斜跨上方的木构件和探入的树叶增加了不需要的物件。保留失败版本；下版保留独特坡道和固定箱，简化远端。",
+  "sha256": "c9bc87bbb0a3024c4c97fbd9f6f57d3c42fdb1c82b4b59bbedf732c658a3af0b",
+  "reviewed_at_utc": "2026-12-11T01:15:23.748596+00:00",
+  "tool_return": {
+    "image_received": true,
+    "format": "PNG",
+    "model_reported": false,
+    "seed_reported": false,
+    "task_id_reported": false
+  }
+}
