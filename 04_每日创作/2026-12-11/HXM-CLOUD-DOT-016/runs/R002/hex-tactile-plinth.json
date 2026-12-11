@@ -1,0 +1,17 @@
+{
+  "run_id": "R002",
+  "prompt": "Create one full-bleed portrait 4:5 warm-ivory paper hand-drawn colored-pencil editorial comic, no people and no typography. Community tactile exhibit room. Do NOT make a lectern, angled sloping surface, display stand with legs, conventional table or wall mounted hardware. Main piece is a LOW SOLID mushroom-coral or salmon terracotta demonstration pedestal, a single broad squat rounded horizontal HEXAGONAL prism, height 60 cm in real scale, sides may taper slightly inward at floor, a perfectly FLAT and HORIZONTAL top, with a distinct hexagonal perimeter visible from near top view. Two parallel short cream ivory felt rectangular pads (two separate pieces, not lanes) are firmly attached side-by-side near the exact center of this horizontal top, aligned front-to-back. Immediately and directly in front of their ends a SINGLE short dark graphite soft stopper bar, crossing them at right angles, short just a little wider than both pads together, placed securely on top. Nothing on the pads yet. The platform honey coral and substantial velvety edges should make it an identifiable display shape. At back-left, separate smaller squat charcoal plinth with one sealed glass cube and one forest-green round textured disk inside, clear floor space between bases. Old muted golden-ochre wall and olive-grey cork floor, plinth and glass both physically grounded, no other objects, rail, walls panels, ramps, writings, logo or crowd. High angle with the front hexagonal corner closest to viewer, tactile line texture, no letters.",
+  "input_refs": [],
+  "selected": true,
+  "review": "实开母版：平顶六边厚墩、两个独立象牙软垫、一条短暗灰横挡；左后玻璃罩、炭灰底座与右墩之间有地面，不使用旧斜台。",
+  "tool": "built-in ImageGen",
+  "model": null,
+  "seed": null,
+  "task_id": null,
+  "output_sha256": "8588886e9b1406ebfa73f9b6354ae37d6c64809a47f92027cc4ce6e3b91b0d6f",
+  "time": "2026-12-11T08:14:01.387667+00:00",
+  "tool_return": {
+    "filename": "exec-b9b8e05c-9678-479f-98af-4a03ff83fe90.png",
+    "image_mime": "image/png"
+  }
+}
