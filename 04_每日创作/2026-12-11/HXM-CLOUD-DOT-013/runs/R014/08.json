@@ -1,0 +1,26 @@
+{
+  "run_id": "R014",
+  "page": 8,
+  "tool": "built-in ImageGen",
+  "prompt": "Correct image 2 as a precision editorial edit, single 4:5 portrait. Preserve two seated friends, both clean eyes, exactly two white problem papers with the original triangle and quadrilateral, original fingers, pale birch window surface and violet-gray mat EXACTLY. Replace ENTIRE background behind heads so it is a distinctly separate home study area: muted pale cream wall with a simple white-painted sill edged wall, soft window light; smooth pale oak plank floor in any small visible areas, natural light. Completely remove the jade triptych discussion board, ALL three colored cards, stone plinth, copper lines, russet woven item, and clay wall and terrazzo. Nothing takes their place except plain wall/floor and original bright window, no new furniture hung on wall. Hands/chairs remain supported. No visible text, logos, borders or watermark. Warm paper fine colored pencil.",
+  "references": [
+    "02_资产库/01_人物/CHAR-XIAOYAN-YOUNG-V2/reference.png",
+    "04_每日创作/2026-12-11/HXM-CLOUD-DOT-013/runs/R009/08.png"
+  ],
+  "reference_sha256": {
+    "02_资产库/01_人物/CHAR-XIAOYAN-YOUNG-V2/reference.png": "1364375cdd9fc646b51b48e05d0726728d47313ea0c7afa97ffa01b7c8252931",
+    "04_每日创作/2026-12-11/HXM-CLOUD-DOT-013/runs/R009/08.png": "dc4aaba7033e99022a56b915c74051a3291e97fff5326415fdf0219d988fa23a"
+  },
+  "model": null,
+  "seed": null,
+  "task_id": null,
+  "time": "2026-12-11T04:02:45.844Z",
+  "request_started": "2026-12-11T04:01:55.817Z",
+  "tool_return": {
+    "filename": "exec-583d5cb1-eae7-41f5-bb43-3f62e9699fb4.png",
+    "image_mime": "image/png"
+  },
+  "sha256": "4efca9e497e248bd5fd9b4a6fad4b94c1d04479e8bd6d14b0bf3e054708a2be4",
+  "selected": true,
+  "review": "家中下一道题的物证：两张白纸分别见三角和四边形，旧板、签入记录与藤凳均不进镜。 手指靠右方纸边，题纸贴布垫和桦木面，坐姿和接触可信。"
+}

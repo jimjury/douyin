@@ -1,0 +1,277 @@
+{
+  "scope": "实际采用图的完整提示词和真实参考/回执；旧尝试见 runs。",
+  "pages": [
+    {
+      "page": 1,
+      "tool": "built-in ImageGen",
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "prompt": "One full-bleed portrait 4:5 editorial comic in finely hatched colored pencil and graphite against warm ivory paper, no legible type, numbers, watermark, frame, or margins. Exact original clearly 24-year-old Chinese young man in image 1, dark tousled short hair, smooth youthful peach face without isolated dots under eyes, rolled open muted sage overshirt over cream tee, dark indigo jeans, white sneakers ochre heel. Image 2 exact physical room reference wherever set in club: dusty clay wall, narrow charcoal strip, pale grid terrazzo, actual freestanding jade enamel three-column panel with TWO fine copper separators, THREE fixed equal rounded memo cards slate left, pale ochre middle, terracotta right, single matching disk fastener each, its two wooden legs into one low shared terrazzo ground plinth. Do not add columns, cards, boards, chairs, or people unless specified. Medium close three-quarter beginner face occupies left foreground, looking down at a single ordinary pale-gray pocket notebook that he holds OPEN towards HIMSELF, not camera, with left hand as right hand writes one short single gray pencil on the supported page. Both cheeks are smooth and clean with no isolated spots. Natural wrist and arms. On right rear, see same slate/ochre/terracotta three cards all present and intact in exact order, partly small. Single standing reader at corner, not sat at a desk.",
+      "attempt": "R002",
+      "adopted": true,
+      "input_refs": [
+        {
+          "path": "02_资产库/01_人物/CHAR-XIAOYAN-YOUNG-V2/reference.png",
+          "sha256": "1364375cdd9fc646b51b48e05d0726728d47313ea0c7afa97ffa01b7c8252931"
+        },
+        {
+          "path": "04_每日创作/2026-12-11/HXM-CLOUD-DOT-013/refs/three-column-master.png",
+          "sha256": "1ec88b4a8f6bf71c31852e05d642030a1c97297b91d4fb03628cd981755719fa"
+        }
+      ],
+      "output_sha256": "feeb0cc836db7015fec80ad597e7214a2959d35212ebd2acdfe8a2800558fc06",
+      "output_path": "raw/01.png",
+      "time": "2026-12-11T03:58:59.377Z",
+      "tool_return": {
+        "filename": "exec-0498b4d8-b8cd-4d35-9ab4-2429aa2ed4c3.png",
+        "image_mime": "image/png"
+      },
+      "observation": "青年将发言写进灰本，右后三栏板三色各一，首脸比原青年，未见眼下杂点。"
+    },
+    {
+      "page": 2,
+      "tool": "built-in ImageGen",
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "prompt": "A local exact-preservation correction to image 2. Remove ONLY the small yellow writing instrument outside on the gray notebook and its pen clip; replace that area with continuous flat gray notebook cover, because the one gray pen has been put away out of sight inside notebook. He still holds ONE plain small gray notebook closed. Keep hands as they are, all posing, clean face, eyes, feet and the three-column green panel with 2 copper lines, 3 original colored notes and 3 magnets, whole room, proportions, texture and camera exactly as image 2. No new details or marks, no letters/signature. One portrait 4:5 warm colored-pencil illustration.",
+      "attempt": "R011",
+      "adopted": true,
+      "input_refs": [
+        {
+          "path": "02_资产库/01_人物/CHAR-XIAOYAN-YOUNG-V2/reference.png",
+          "sha256": "1364375cdd9fc646b51b48e05d0726728d47313ea0c7afa97ffa01b7c8252931"
+        },
+        {
+          "path": "04_每日创作/2026-12-11/HXM-CLOUD-DOT-013/runs/R003/02.png",
+          "sha256": "a939597d8c964d13e30d1158fca152dbe6081f5e8877eaaf62241f7b679213c1"
+        }
+      ],
+      "output_sha256": "26a68097cba261d70c217d038b0e87b28c2006170bcf10e9f9700fd80490a602",
+      "output_path": "raw/02.png",
+      "time": "2026-12-11T04:01:11.717Z",
+      "tool_return": {
+        "filename": "exec-63f1cb00-61a8-4433-a738-138b4d6bdd50.png",
+        "image_mime": "image/png"
+      },
+      "observation": "拉出真实三栏划分，只有两道铜分隔；手势指到左栏边缘，按卡色定位三类。"
+    },
+    {
+      "page": 3,
+      "tool": "built-in ImageGen",
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "prompt": "A new corrected true OVER-THE-SHOULDER camera from BEHIND the young man, looking down from his own left shoulder onto the EXACT cream register card depicted in image 3, now readable from HIS position. Absolutely no front-facing head, eye or facial features; only cropped back of dark hair and part of sage shoulder at left. Each arm holding two distinct card edges realistically, fingertips never cover the counts. Show EXACT same ten gray evenly spaced dots as image 3; copy positions two horizontal rows with FIVE dots in each row. No 11th dot, no extra visual marks, no figures or text. Square card held with face inclined up toward him, not tilted upright for viewer. Terrazzo floor from image 2 naturally below; slight out of focus behind doesn't add objects or counts. A single portrait 4:5 finely colored pencil warm paper picture without borders.",
+      "attempt": "R012",
+      "adopted": true,
+      "input_refs": [
+        {
+          "path": "02_资产库/01_人物/CHAR-XIAOYAN-YOUNG-V2/reference.png",
+          "sha256": "1364375cdd9fc646b51b48e05d0726728d47313ea0c7afa97ffa01b7c8252931"
+        },
+        {
+          "path": "04_每日创作/2026-12-11/HXM-CLOUD-DOT-013/refs/three-column-master.png",
+          "sha256": "1ec88b4a8f6bf71c31852e05d642030a1c97297b91d4fb03628cd981755719fa"
+        },
+        {
+          "path": "04_每日创作/2026-12-11/HXM-CLOUD-DOT-013/runs/R004/03.png",
+          "sha256": "6e95cd2aba03f8e01d17c0cfebe7289a56a5150d921108c736086bf91abe5100"
+        }
+      ],
+      "output_sha256": "2fdb24e6bd24ac1eb036a77e2618fc5fde81c130688a9506ca825ed382b76636",
+      "output_path": "raw/03.png",
+      "time": "2026-12-11T04:01:44.124Z",
+      "tool_return": {
+        "filename": "exec-c8d362bf-8a50-48a6-b4ff-ee8031086040.png",
+        "image_mime": "image/png"
+      },
+      "observation": "从肩后看到匿名点数纸，实际数上五、下五合十，没用字幕替出错的图点。"
+    },
+    {
+      "page": 4,
+      "tool": "built-in ImageGen",
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "prompt": "Exact local continuity edit to image 2. The only adjustment is to LOWER each of the three rounded memo notes together with its matching circular magnet by the small existing gap, so its bottom edge TOUCHES the same lower jade frame ledge as in image 3. There must be ZERO stripe of bare jade green between card bottoms and inside upper edge of bottom rail, exactly as the actual initial reference. Maintain each card's width, height, round corners and positions by column (slate left, ochre center, brick red right) and continuity of both copper dividing lines, preserve occlusion by people. No new note placed elsewhere. Preserve every other part of image 2: same two people, hair, clean eyes, orientation, hand gestures, wardrobe, space and geometry, any gray notebook, support legs and plinth. One vertical 4:5 unlettered fine color-pencil comic; no border or signature.",
+      "attempt": "R015",
+      "adopted": true,
+      "input_refs": [
+        {
+          "path": "02_资产库/01_人物/CHAR-XIAOYAN-YOUNG-V2/reference.png",
+          "sha256": "1364375cdd9fc646b51b48e05d0726728d47313ea0c7afa97ffa01b7c8252931"
+        },
+        {
+          "path": "04_每日创作/2026-12-11/HXM-CLOUD-DOT-013/runs/R013/04.png",
+          "sha256": "7e3e6d56b69ca11ee1af4a06115338d595977312d31bca5196af76f8af5f2a1f"
+        },
+        {
+          "path": "04_每日创作/2026-12-11/HXM-CLOUD-DOT-013/refs/three-column-master.png",
+          "sha256": "1ec88b4a8f6bf71c31852e05d642030a1c97297b91d4fb03628cd981755719fa"
+        }
+      ],
+      "output_sha256": "88e327c551a7930dab47866b070df92cd8dd73a4900aa64e89ae5c198481d906",
+      "output_path": "raw/04.png",
+      "time": "2026-12-11T04:06:26.219Z",
+      "tool_return": {
+        "filename": "exec-06b76a2a-5d52-4a22-9625-b7fc5ad7766f.png",
+        "image_mime": "image/png"
+      },
+      "observation": "同伴关注发言热烈，贴近中栏强调评价标准；蓝卡与右红卡均未移。"
+    },
+    {
+      "page": 5,
+      "tool": "built-in ImageGen",
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "prompt": "Paint ONE unlettered warm colored-pencil editorial comic vertical 4:5. Very deliberately SIDE close-up of right middle of EXACT same matte jade enamel board from image 2 with bottom rail, only center ochre and right burnt terracotta equal rounded cards in the correct bays. Left slate card is naturally outside close crop, not removed. Keep single same circular anchor magnet per card and thin copper vertical boundary between center and right. Original young East Asian man in sage from image 1, only a right sleeve and one real hand, holds index just beside right terracotta pad, the fingertip is within a finger-width of edge checking a condition, no penetration, no moving the memo or another hand. The tinted board physically stands in same clay wall area, may see side edge and right brown leg if crop permits. Eye-level grazing side angle makes paper depth, poster support and hand clear; no new papers, no letters/numbers, no artifacts/board distortion, no border or watermark.",
+      "attempt": "R006",
+      "adopted": true,
+      "input_refs": [
+        {
+          "path": "02_资产库/01_人物/CHAR-XIAOYAN-YOUNG-V2/reference.png",
+          "sha256": "1364375cdd9fc646b51b48e05d0726728d47313ea0c7afa97ffa01b7c8252931"
+        },
+        {
+          "path": "04_每日创作/2026-12-11/HXM-CLOUD-DOT-013/refs/three-column-master.png",
+          "sha256": "1ec88b4a8f6bf71c31852e05d642030a1c97297b91d4fb03628cd981755719fa"
+        }
+      ],
+      "output_sha256": "d2f31681a1ae8c8d606f16872343f6f12e6e90feccc0c5d1d36b796615bcdbd9",
+      "output_path": "raw/05.png",
+      "time": "2026-12-11T03:59:52.155Z",
+      "tool_return": {
+        "filename": "exec-7c641e65-2b14-41a8-8bcd-0b29af527d59.png",
+        "image_mime": "image/png"
+      },
+      "observation": "近看赭和砖红两个栏位，指缘向建议卡，左蓝卡恰在画幅外。"
+    },
+    {
+      "page": 6,
+      "tool": "built-in ImageGen",
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "prompt": "Single vertical 4:5 frame, warm colored-pencil editorial comic, no text or margins. Exact 24-year-old character image 1. At same clay wall and jade three-column panel with two copper thin partitions and slate/ochre/brick cards as image 2, static near side view of youth comparing two actual existing documents: same one small pale gray cloth notebook with warm pages from image 4 open, cradled in his left palm, and same flat warm cream rectangular anonymous count slip of image 3 held separately in his right hand between fingers. Both right face of slip and open notebook face HIM; camera sees back of slip (no dots on its back, not a new sheet). He looks down toward the records thoughtful. Composition chest-up and keep face clean smooth youngest original; side rear sightline if possible and no fingerprints on face. Hands individually support weak objects, no unsupported pages, no pen (stowed), no extra paper, no person behind. Keep all visible memos in original positions. No typography, numbers or repeated patterns.",
+      "attempt": "R007",
+      "adopted": true,
+      "input_refs": [
+        {
+          "path": "02_资产库/01_人物/CHAR-XIAOYAN-YOUNG-V2/reference.png",
+          "sha256": "1364375cdd9fc646b51b48e05d0726728d47313ea0c7afa97ffa01b7c8252931"
+        },
+        {
+          "path": "04_每日创作/2026-12-11/HXM-CLOUD-DOT-013/refs/three-column-master.png",
+          "sha256": "1ec88b4a8f6bf71c31852e05d642030a1c97297b91d4fb03628cd981755719fa"
+        },
+        {
+          "path": "04_每日创作/2026-12-11/HXM-CLOUD-DOT-013/runs/R004/03.png",
+          "sha256": "6e95cd2aba03f8e01d17c0cfebe7289a56a5150d921108c736086bf91abe5100"
+        },
+        {
+          "path": "04_每日创作/2026-12-11/HXM-CLOUD-DOT-013/runs/R002/01.png",
+          "sha256": "feeb0cc836db7015fec80ad597e7214a2959d35212ebd2acdfe8a2800558fc06"
+        }
+      ],
+      "output_sha256": "08d6be6afc123cae905a92bee592766c2f17c530ff7121ea6d59957c4ea5445a",
+      "output_path": "raw/06.png",
+      "time": "2026-12-11T04:02:11.017Z",
+      "tool_return": {
+        "filename": "exec-c81fa755-7e99-4ff4-8ac3-ab8dc2705afe.png",
+        "image_mime": "image/png"
+      },
+      "observation": "同一计数卡以无字背面临视，灰本仍同一本；来到不等于可以留下。"
+    },
+    {
+      "page": 7,
+      "tool": "built-in ImageGen",
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "prompt": "Exact local continuity edit to image 2. The only adjustment is to LOWER each of the three rounded memo notes together with its matching circular magnet by the small existing gap, so its bottom edge TOUCHES the same lower jade frame ledge as in image 3. There must be ZERO stripe of bare jade green between card bottoms and inside upper edge of bottom rail, exactly as the actual initial reference. Maintain each card's width, height, round corners and positions by column (slate left, ochre center, brick red right) and continuity of both copper dividing lines, preserve occlusion by people. No new note placed elsewhere. Preserve every other part of image 2: same two people, hair, clean eyes, orientation, hand gestures, wardrobe, space and geometry, any gray notebook, support legs and plinth. One vertical 4:5 unlettered fine color-pencil comic; no border or signature.",
+      "attempt": "R016",
+      "adopted": true,
+      "input_refs": [
+        {
+          "path": "02_资产库/01_人物/CHAR-XIAOYAN-YOUNG-V2/reference.png",
+          "sha256": "1364375cdd9fc646b51b48e05d0726728d47313ea0c7afa97ffa01b7c8252931"
+        },
+        {
+          "path": "04_每日创作/2026-12-11/HXM-CLOUD-DOT-013/runs/R008/07.png",
+          "sha256": "555703ead4faa8318a4a12804f5b42c8e6fcc84490f66a96357beb2207311b5a"
+        },
+        {
+          "path": "04_每日创作/2026-12-11/HXM-CLOUD-DOT-013/refs/three-column-master.png",
+          "sha256": "1ec88b4a8f6bf71c31852e05d642030a1c97297b91d4fb03628cd981755719fa"
+        }
+      ],
+      "output_sha256": "0ef169a618bbd699b97b23009608c8736d2de352ede2dc8e3837344c68340471",
+      "output_path": "raw/07.png",
+      "time": "2026-12-11T04:05:56.385Z",
+      "tool_return": {
+        "filename": "exec-9435d206-c32e-4849-842d-0a68d31e44d0.png",
+        "image_mime": "image/png"
+      },
+      "observation": "对着右栏讨论仅一次自愿延时，场地允许条件是故事里已核的二十分钟，没有宣称实测成效。"
+    },
+    {
+      "page": 8,
+      "tool": "built-in ImageGen",
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "prompt": "Correct image 2 as a precision editorial edit, single 4:5 portrait. Preserve two seated friends, both clean eyes, exactly two white problem papers with the original triangle and quadrilateral, original fingers, pale birch window surface and violet-gray mat EXACTLY. Replace ENTIRE background behind heads so it is a distinctly separate home study area: muted pale cream wall with a simple white-painted sill edged wall, soft window light; smooth pale oak plank floor in any small visible areas, natural light. Completely remove the jade triptych discussion board, ALL three colored cards, stone plinth, copper lines, russet woven item, and clay wall and terrazzo. Nothing takes their place except plain wall/floor and original bright window, no new furniture hung on wall. Hands/chairs remain supported. No visible text, logos, borders or watermark. Warm paper fine colored pencil.",
+      "attempt": "R014",
+      "adopted": true,
+      "input_refs": [
+        {
+          "path": "02_资产库/01_人物/CHAR-XIAOYAN-YOUNG-V2/reference.png",
+          "sha256": "1364375cdd9fc646b51b48e05d0726728d47313ea0c7afa97ffa01b7c8252931"
+        },
+        {
+          "path": "04_每日创作/2026-12-11/HXM-CLOUD-DOT-013/runs/R009/08.png",
+          "sha256": "dc4aaba7033e99022a56b915c74051a3291e97fff5326415fdf0219d988fa23a"
+        }
+      ],
+      "output_sha256": "4efca9e497e248bd5fd9b4a6fad4b94c1d04479e8bd6d14b0bf3e054708a2be4",
+      "output_path": "raw/08.png",
+      "time": "2026-12-11T04:02:45.844Z",
+      "tool_return": {
+        "filename": "exec-583d5cb1-eae7-41f5-bb43-3f62e9699fb4.png",
+        "image_mime": "image/png"
+      },
+      "observation": "家中下一道题的物证：两张白纸分别见三角和四边形，旧板、签入记录与藤凳均不进镜。"
+    },
+    {
+      "page": 9,
+      "tool": "built-in ImageGen",
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "prompt": "Quiet closing still-life, NO people, one 4:5 whole-frame finely colored-pencil and graphite editorial comic illustration. Exact actual three-column portable book club board from image 2, matte jade enamel curved-corner panel, two and ONLY two very fine vertical copper separator strokes going almost top to bottom. Each bottom spot has the single SAME rounded card and circle magnet in fixed left slate-blue, middle pale amber, right terracotta positions. Same two brown upright legs resting firmly in same single low rectangular terrazzo plinth, same dusty burnt clay wall and little strip of manganese-panel at far left, same light sand checker terrazzo and sliver of distant russet weaving in far right. Slightly wider and more frontal camera than reference with comfortable negative space, no stage, no new chairs, no additional forms or cards. Do not write anything on cards or board, no symbols/letters/numbers/logos, no text, border or margins. No changes indicating an event has actually succeeded.",
+      "attempt": "R010",
+      "adopted": true,
+      "input_refs": [
+        {
+          "path": "02_资产库/01_人物/CHAR-XIAOYAN-YOUNG-V2/reference.png",
+          "sha256": "1364375cdd9fc646b51b48e05d0726728d47313ea0c7afa97ffa01b7c8252931"
+        },
+        {
+          "path": "04_每日创作/2026-12-11/HXM-CLOUD-DOT-013/refs/three-column-master.png",
+          "sha256": "1ec88b4a8f6bf71c31852e05d642030a1c97297b91d4fb03628cd981755719fa"
+        }
+      ],
+      "output_sha256": "e053802a11de6cd0aea754df968316dd65f2de9ae73ff878746ba47e7acb5fbd",
+      "output_path": "raw/09.png",
+      "time": "2026-12-11T03:59:29.175Z",
+      "tool_return": {
+        "filename": "exec-efe66a14-5087-466b-bd91-0c086024fc09.png",
+        "image_mime": "image/png"
+      },
+      "observation": "无人回到灰翡板，左蓝灰中赭右砖红、两铜线仍在；没有成功通知或新数字。"
+    }
+  ]
+}
