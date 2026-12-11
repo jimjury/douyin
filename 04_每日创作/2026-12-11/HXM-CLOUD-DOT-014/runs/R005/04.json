@@ -1,0 +1,32 @@
+{
+  "run_id": "R005",
+  "page": 4,
+  "tool": "built-in ImageGen",
+  "model": null,
+  "seed": null,
+  "task_id": null,
+  "prompt": "Single portrait 4:5 hand-drawn colored-pencil and graphite editorial comic on warm ivory stock, full bleed, strictly unlettered. Take the original character from input 1, exact set/physical two desk proofs from input 2, and already established people/outfits and proof state from input 3. The youthful 24-year-old Chinese man has tousled dark hair, clean even under-eye skin, teal open rolled sleeve overshirt and cream t-shirt. The colleague has neat side-part hair, light sand sleeveless knit over rolled ivory collared shirt, brown trousers and small analog watch with brown strap on left wrist. Put frosted window on left if visible. Proofs always flat on cream tabletop, one matching silver clip on center of each top edge, same two sheets side by side oriented toward tabletop front as reference, left A pale apricot outline with two bold charcoal bars only; right B indigo outline dense thin rows divided by exactly three light blocks, one small detachable muted-teal tile only. No letters, numbers, logo, UI, speech bubbles, extra props, symbols, watermark. Tight right-side three-quarter tabletop shot, prioritize indigo proof while apricot proof is partly in frame at the left. The colleague in the brown knit vest, rolled ivory cuff, natural right forefinger hovering over the MIDDLE LIGHT BLOCK in the indigo proof, an abstract reserved contact area. His hand does not obscure the lower-right detached teal tile, which is still on the right sheet, or enter/merge into paper. The young man's one teal-cuff hand simply rests on the near rim of round table with knuckles distinct, physically separate. Preserve both visible clips and existing layout as fit to crop. Do not introduce a new separate tile, letters, access icons, text or graphics.",
+  "input_refs": [
+    {
+      "path": "02_资产库/01_人物/CHAR-XIAOYAN-YOUNG-V2/reference.png",
+      "sha256": "1364375cdd9fc646b51b48e05d0726728d47313ea0c7afa97ffa01b7c8252931"
+    },
+    {
+      "path": "04_每日创作/2026-12-11/HXM-CLOUD-DOT-014/refs/round-proof-master.png",
+      "sha256": "a28da6a369ca9b71dd00f1b4556b2f944f9ebb3048952e80c0ba9b54e76e27df"
+    },
+    {
+      "path": "04_每日创作/2026-12-11/HXM-CLOUD-DOT-014/runs/R002/01.png",
+      "sha256": "2b73ad4d973a6a0563d76b2130419c2dadf23ac1ab059b4a52b4640b4c0542dd"
+    }
+  ],
+  "time": "2026-12-11T07:19:03.393610+00:00",
+  "output_path": "runs/R005/04.png",
+  "output_sha256": "0f66ab7efdce6e4a7bc96ff3250d5cd1ab828c2aa91db6135805708077c8af71",
+  "tool_return": {
+    "filename": "exec-689b4a3a-6dd7-40c6-a220-f273b2160098.png",
+    "image_mime": "image/png"
+  },
+  "selected": true,
+  "review": "沙褐背心同伴右食指靠深版中段边，左腕表未迁；左版两粗段可辨，右下单青片无遮挡。"
+}

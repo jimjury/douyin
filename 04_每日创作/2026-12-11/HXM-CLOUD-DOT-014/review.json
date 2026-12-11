@@ -1,46 +1,139 @@
 {
-  "status": "pending",
-  "actual_images_viewed": false,
-  "plan_sha256": null,
-  "pages": [],
-  "transitions": [],
+  "status": "passed",
+  "actual_images_viewed": true,
+  "plan_sha256": "e7c173671e1753c341a3be165a9828b1b24a06fd730580b6c1adce606c57bcc2",
+  "manifest_sha256": "442e8169a6b693649e4679abb0b1a4aab51abf253d400bc04bff3324f66b0d5a",
+  "pages": [
+    {
+      "page": 1,
+      "sha256": "946b7c7c652b91c70d0183d1f93b0472f7c7a314dadf6c1a513b9c37747045bb",
+      "observation": "青年看两份对稿，沙褐背心同伴朝左版留白开掌；首脸两边眼下与人物原图对照，无额外斑点。",
+      "physical_evidence": "两份纸平放各一顶夹；青片在右版右下，双人鞋底与圆台直纹柱均有接地。"
+    },
+    {
+      "page": 2,
+      "sha256": "4877690789c403e0957372006f2f85e4e772965355b0d82e331a1759c8120b58",
+      "observation": "双人从看纸转向看彼此，沙褐背心和左腕表保留，文案明确区分新老使用者。",
+      "physical_evidence": "两只讨论手分处两侧；圆台遮下身仍见直纹柱上端，两版没有触碰或颠倒。"
+    },
+    {
+      "page": 3,
+      "sha256": "7d8c3c82206c118a0d2810cc15e5bfa1d8c36c52ce93a3483772181e85cba830",
+      "observation": "过从青衫青年肩后看到浅杏稿两条粗段，指向在首屏找信息；也看得见右版右下青片。",
+      "physical_evidence": "纸朝青年，食指停在粗段之间；薄片在版面上，银夹与各纸顶边连接。"
+    },
+    {
+      "page": 4,
+      "sha256": "ef9f855dfc6df4c18956698c736ce58eb78bfedbfc7c2531a85443679a6345de",
+      "observation": "沙褐背心同伴靠指深版中部保留区，讲不可删的联络方式但画面没有真实联系人。",
+      "physical_evidence": "右食指落在中段边，腕表仍戴左腕，青年手靠台缘；两段左版与右下片仍可辨。"
+    },
+    {
+      "page": 5,
+      "sha256": "b3871ee890db043f9847f7bb451656523108d85bd7e70ddb62c54faf102301a9",
+      "observation": "上视让两稿顶底齐、宽高近同，光线没有偏一侧；右稿浅色块三段且末段一青片。",
+      "physical_evidence": "两版不相叠且平置，银夹各一，左版两粗条保持，右下片边缘落在同一右稿内。"
+    },
+    {
+      "page": 6,
+      "sha256": "9b3d6b833451975f17037dd0087a0888323c63d49e766273994273c0c4d054cf",
+      "observation": "青年把同一浅青片摆到深版最前段右边，画的是刚推到位置，并未添第二个区块。",
+      "physical_evidence": "青衫侧右手指与片接触，右下只见底行；左版未变、右版三浅段与两页顶夹仍在。"
+    },
+    {
+      "page": 7,
+      "sha256": "5a764dd37fda786cd6913d537983830758fada497fecf8456604fb14aa60f6a6",
+      "observation": "靛灰试读者替代原先的沙褐背心同伴，指到首段青片，并留下截止时间这个未解的新问题。",
+      "physical_evidence": "双人手分别扶台或指纸；人物鞋底与柱脚着地，右下无第二片，银夹均在顶边。"
+    },
+    {
+      "page": 8,
+      "sha256": "4ec2fc51505d8e40a5f2f1619a4905b8dc90630185bc36b656c889250a1b21eb",
+      "observation": "切到另一个有木台与烟蓝椅的借阅角，合书确实进入蓝灰袋开口，赭色第二只袋未动。",
+      "physical_evidence": "右手托书，左手握提带，袋底由木面承托；赭袋贴椅面，未宣称已做承重测试。"
+    },
+    {
+      "page": 9,
+      "sha256": "59e22c7b78d95f9318b1cddd75f820b61d736bec5bf3ed3e2464f5d54443e955",
+      "observation": "无人回到圆台和左窗，唯一浅青片仍在深色版首段右侧，没有出现报名成功或对外发布。",
+      "physical_evidence": "窗、同色墙裙、圆台直纹宽柱、两顶夹和两版上下文一致；两版均平放。"
+    }
+  ],
+  "transitions": [
+    {
+      "from": 1,
+      "to": 2,
+      "observation": "由盯住左版到抬眼说明各自想的读者，桌面及右下青片仍不动。"
+    },
+    {
+      "from": 2,
+      "to": 3,
+      "observation": "从双人侧谈切过肩，区别读者变成找时间和报名任务，两稿保持同向。"
+    },
+    {
+      "from": 3,
+      "to": 4,
+      "observation": "从浅杏版首段移视右稿中段，右下青片始终可辨、不提前动。"
+    },
+    {
+      "from": 4,
+      "to": 5,
+      "observation": "缩去手和人专比同尺两份版样，浅杏两粗条、深靛三浅段和右下青片确认原位置。"
+    },
+    {
+      "from": 5,
+      "to": 6,
+      "observation": "从右稿末段的青片切到青年将它放上首段，末段复现两道细横线。"
+    },
+    {
+      "from": 6,
+      "to": 7,
+      "observation": "青年移完后让不同的首次参与者试读，指的是同一首段青片，未移原银夹。"
+    },
+    {
+      "from": 7,
+      "to": 8,
+      "observation": "从活动指稿切到借书试袋，移的是比较方法，不带入版样、圆台或配角。"
+    },
+    {
+      "from": 8,
+      "to": 9,
+      "observation": "从借书角回原圆台，最后保留的是已试的新位置与未写明截止的草案，不外推成上线。"
+    }
+  ],
   "criteria": {
     "depth": {
-      "status": "pending",
-      "evidence": ""
+      "status": "passed",
+      "evidence": "P03–P05 把新来者的目的变成共同要求，用两套实物的不同内容/位置揭示选择机制；无障碍联络不由美观抵消。"
     },
     "hook": {
-      "status": "pending",
-      "evidence": ""
+      "status": "passed",
+      "evidence": "首图两版和具体的报名查找困难，当页显露两人冲突；P02 和 P03 解释具体原因及新读者任务。"
     },
     "payoff": {
-      "status": "pending",
-      "evidence": ""
+      "status": "passed",
+      "evidence": "P06 用一处排位调整保留硬项，P07 的一次虚构试读留下截止新问题，P08 迁移后用 P09 收束。"
     },
     "anatomy": {
-      "status": "pending",
-      "evidence": ""
+      "status": "passed",
+      "evidence": "P01 直接对照原人物发型和两眼下皮肤，逐页查手腕关节、双鞋支撑、单指和书袋接触。"
     },
     "physical": {
-      "status": "pending",
-      "evidence": ""
+      "status": "passed",
+      "evidence": "所有圆台远镜下确认宽柱承托；两页各一夹，青片平贴，借书情景木面托袋、椅面托另一袋。"
     },
     "continuity": {
-      "status": "pending",
-      "evidence": ""
+      "status": "passed",
+      "evidence": "同版横查，浅杏两粗段不变，深靛三浅段及顶部银夹保持，唯一青片 P01–05 右下，P06–07、09 首段。"
     },
     "typography": {
-      "status": "pending",
-      "evidence": ""
+      "status": "passed",
+      "evidence": "全九张成片各按 1086×1448 打开，Yozai 字号 72、三行固定版式，最长实测 792 像素，正文和框、图、落款不重叠。"
     },
     "novelty": {
-      "status": "pending",
-      "evidence": ""
+      "status": "passed",
+      "evidence": "实看 DOT-009 至 013 的 P01/P05 对照图。白圆台双平纸与平视/正上交替，区别于楼层、植物架、斜钴台、竖壁卡兜和三栏板。"
     }
   },
-  "defects": [],
-  "platform_preview": "pending",
-  "music_audition": "pending",
-  "published": false,
-  "manifest_sha256": null
+  "defects": []
 }
