@@ -1,0 +1,140 @@
+{
+  "status": "passed",
+  "actual_images_viewed": true,
+  "plan_sha256": "5ff2edd1ba7b1b2890c4cfc744b4efcd9a1c356f41104c7b5f7bcf76d0c0e299",
+  "manifest_sha256": "eb70927b5672b0e6b90f4b92ac16fe1c8c0b652e08dba0e28a61ed9bd410c9b2",
+  "pages": [
+    {
+      "page": 1,
+      "sha256": "45e571a660c41d207d6af66f80857d42cd8f53a448b8fed8f0f471cb7d5e67c9",
+      "observation": "小严轻松开口再来一次，围裙同伴注意看着最后一片正式透明片。",
+      "physical_evidence": "浅木盘里唯一完整米白框片，另两片在不同架层，用途及框色不混；核对首脸两眼下。"
+    },
+    {
+      "page": 2,
+      "sha256": "07ef992492b1734a08832425fc803e9067128c5f49853eea446177af515d5f19",
+      "observation": "上一片蓝黄重叠造成了实际的暗团，他们把它架稳看。",
+      "physical_evidence": "旧片橘框可区分，正式米白片仍亮清，取景不把透明样误当无支撑的玻璃。"
+    },
+    {
+      "page": 3,
+      "sha256": "0323ae9838337166076770ea6f67c98c8b190bd9b4b13baa8edffdb836e31933",
+      "observation": "主角的手已从托盘动作中退开，材料拥有者仍自主处理。",
+      "physical_evidence": "原托盘底稳落木台，盘内一片且未动，架上旧片和练习片圆角受托。"
+    },
+    {
+      "page": 4,
+      "sha256": "4ad390c0e461b803dc2e5e849f5da8f181fc27d079e21268b521b4a8fadeac0c",
+      "observation": "同伴只想弄明白两色会不会糊，手势指架上的那一块旧试片。",
+      "physical_evidence": "旧橘片、右侧固定蓝框与桌内米白各只一件，手不伸入架缝。"
+    },
+    {
+      "page": 5,
+      "sha256": "5af46cdf4ae3486033204b6de5d8c9d9497550707cce89e87d586aef7cee4ae5",
+      "observation": "她在被问及意愿后从矮架第二层自己取练习片，正式材料留下。",
+      "physical_evidence": "蓝边练习薄片上下都有实接触，浅米盘不移，未见刀具或冒充碎玻璃。"
+    },
+    {
+      "page": 6,
+      "sha256": "6457e3977d2997658b62ce7e357431735294641a2dd3a7cc598ccf802ca18934",
+      "observation": "把两小色点分开，然后实际举到亮处看，同款练习片只试一角。",
+      "physical_evidence": "两手在外圆边，板软小、位置离脸，两个色点彼此不接触，两件原样实物仍落托盘。"
+    },
+    {
+      "page": 7,
+      "sha256": "cb6275cf861b8325fc102791648ad2bd836ee01aa51991b261b5e58abf53999b",
+      "observation": "练习片放回，今天决定先停，原正式透明片仍无图案。",
+      "physical_evidence": "蓝片落第二槽，旧橘片在上、正式米白在下方木盘，所有独立。"
+    },
+    {
+      "page": 8,
+      "sha256": "f1904026dbe4659dcdfc33ccfc0527b96b0f9bcd7a039547c198c376fa46d15f",
+      "observation": "主人公坐在窗边再询问可采用的新办法和她本人是否还愿意。",
+      "physical_evidence": "反向宽角中是一片白边盘内，后排架上原蓝练习片和旧橘片，全部支撑清楚。"
+    }
+  ],
+  "transitions": [
+    {
+      "from": 1,
+      "to": 2,
+      "observation": "由一句鼓励切到一片实物的失误基础，旧试样暗混与正式片透明分开。"
+    },
+    {
+      "from": 2,
+      "to": 3,
+      "observation": "看见失误后将不该由他支配的正片留在原盘，伸手改为退开。"
+    },
+    {
+      "from": 3,
+      "to": 4,
+      "observation": "从主角的提醒移到当事者只愿意做的小试，旧损失没有被帮忙改变掉。"
+    },
+    {
+      "from": 4,
+      "to": 5,
+      "observation": "由本人选择到借回可擦用料，物件按框色辨认而非靠画内文字。"
+    },
+    {
+      "from": 5,
+      "to": 6,
+      "observation": "蓝边片离开架子仅出现一次，局部测试只含两色分开的点。"
+    },
+    {
+      "from": 6,
+      "to": 7,
+      "observation": "看了新条件后停止，擦片回原架，原正式片依旧在盘里而非已经做成。"
+    },
+    {
+      "from": 7,
+      "to": 8,
+      "observation": "从可停止的安排回到下一次问法，末图换坐姿与侧视，让物主站在自己的决定位置。"
+    }
+  ],
+  "criteria": {
+    "depth": {
+      "status": "passed",
+      "evidence": "把重试条件中的材料成本、可逆性、新观察与承担者本人意愿分开。"
+    },
+    "hook": {
+      "status": "passed",
+      "evidence": "首图的一个伸手邀请与托盘中最后一片实物并置，后页说明此前何处失手。"
+    },
+    "payoff": {
+      "status": "passed",
+      "evidence": "结尾不是又一次做成的庆祝，而是保留了原材料，下一次先确认条件和意愿。"
+    },
+    "anatomy": {
+      "status": "passed",
+      "evidence": "已看首脸双眼下、托举圆边与脚下支撑；不把手绘成穿透板或架。"
+    },
+    "physical": {
+      "status": "passed",
+      "evidence": "三片皆为圆角塑料或教室样品，不是碎玻璃，托盘、存放架及窗托固定。"
+    },
+    "continuity": {
+      "status": "passed",
+      "evidence": "米白唯一正式片、橘边旧片、蓝边练习片三种框色及混色线索都对应情节。"
+    },
+    "typography": {
+      "status": "passed",
+      "evidence": "逐页手机缩样核对三行位置及强调色，对比足，不挡住材质边缘。"
+    },
+    "novelty": {
+      "status": "passed",
+      "evidence": "同伴先问能否承受一次新增尝试；区别于自己在多个样本上探索、单做坚持或把照料变指导。"
+    }
+  },
+  "defects": [
+    {
+      "status": "closed",
+      "resolution": "末页未采用与首图重复且未体现练习片已返架的构图，改用反向广角，三片均各有位置。"
+    }
+  ],
+  "publication_checks": {
+    "platform_preview": "pending",
+    "ai_disclosure": "pending",
+    "music_license": "pending",
+    "music_audition": "pending"
+  },
+  "published": false
+}
