@@ -1,0 +1,141 @@
+{
+  "status": "passed",
+  "actual_images_viewed": true,
+  "reviewed_at_utc": "2026-12-12T08:32:32.368029+00:00",
+  "plan_sha256": "5bf50d708be499ec3b694fd1d7740004cfa077507f774e1e9130e6a0141effc3",
+  "manifest_sha256": "4a6e1843e9a3c29f5f3af68bf554d07a3fd53ed4ce5d8f8ca8f9ed7b4e678d78",
+  "pages": [
+    {
+      "page": 1,
+      "sha256": "0cb1bf67d75c203e3907495d9b526ac27a5ec10b2051fa8edac4893f14b16904",
+      "observation": "窗边浅绿椅坐主角，眼神离开手中打开的浅灰书；原两位在近旁桌边，分别穿蓝和砖红。",
+      "physical_evidence": "前椅四脚中可见部分触地，左盆落托盘；杯子、小盆、两木椅和桌都各有支撑。"
+    },
+    {
+      "page": 2,
+      "sha256": "db99ffc4a49b2c917409647ec8562bdd970ef7133a915450b4256b265b4858dc",
+      "observation": "绿椅侧向、半拢的灰薄册，青年的公共空间注意转向原桌。背景远侧灰凳仍可认。",
+      "physical_evidence": "椅前两鞋有遮叠但都在地面，膝腿坐向合理；短桌承着双杯。"
+    },
+    {
+      "page": 3,
+      "sha256": "ba9a8b03b657f8daedf212751ac52a67428caa1849ebbfb62b51730523d4f4d6",
+      "observation": "人换到右里侧的深灰板凳，读同册；透过空地，原绿椅与同两人近桌仍在那一端。",
+      "physical_evidence": "灰凳底边和长垫坐面支撑主角，两个鞋底稳着地，远木桌和软椅未移。"
+    },
+    {
+      "page": 4,
+      "sha256": "0b9c40711a4d5d50f56cf4f0edd372dcc263ec86aadbbc30c69406effef5d10f",
+      "observation": "空镜从后斜高处回看，靠窗绿椅后紧邻原短桌；远处灰凳距离确实更大。",
+      "physical_evidence": "两只杯子各自落在桌上，绿椅未碰短桌，留窄缝；右墙盆有浅圆托。"
+    },
+    {
+      "page": 5,
+      "sha256": "36f909c506030869242774fdc1bde3025292fb1fabf162ed87ae4d79dddfb36f",
+      "observation": "前景原绿椅空，短桌和两位熟悉衣色落在远右侧，中间大段通道可见。",
+      "physical_evidence": "远组椅脚触地，矮桌的杯和桌面小植完整，前绿椅保持原盆旁。"
+    },
+    {
+      "page": 6,
+      "sha256": "4280dbb2386e1b1bb784629268c38876b758c554f143af0a0bd7bb5078395dd3",
+      "observation": "主角回原绿椅读书，视线向下；远端仍有同样两位，没有请谁离开。",
+      "physical_evidence": "近手真实托开书，脚踩地砖，远短桌与右墙植物不遮中央过道。"
+    },
+    {
+      "page": 7,
+      "sha256": "7b5a881d3978f1b2446d21d3657c3c24e423d680adda7c6ef5ac92cfe9e46704",
+      "observation": "雾蓝方形板上夹真实一张无字透纸，灰点普遍分布、右下局部重纹；已核验方形原图与终版。",
+      "physical_evidence": "金属夹下缘贴纸顶，后板及墙方向一致；二段纹理在同纸上而非两个照片。"
+    },
+    {
+      "page": 8,
+      "sha256": "dd7244703cec22a7884e86bc9f1a85aa8632515e29bc0fd7f7e516339b262cbc",
+      "observation": "合租方桌同时放白陶碗和蓝合册，背后一个无刻度时钟；最终文案只让读者定位重合时段。",
+      "physical_evidence": "勺落碗内沿、蓝册平躺木桌，黄椅半入画但结构正常，无真实门牌。"
+    }
+  ],
+  "transitions": [
+    {
+      "from": 1,
+      "to": 2,
+      "observation": "从窗边开卷到同椅合书，近旁交谈桌、地砖和绿盆不变，只有头向与读书状态变。"
+    },
+    {
+      "from": 2,
+      "to": 3,
+      "observation": "主角移动到远灰凳，画面仍可看见原空绿椅和同伴桌，效果与距离形成对照。"
+    },
+    {
+      "from": 3,
+      "to": 4,
+      "observation": "改用空镜明确近桌与窗椅关系，相同白格窗、浅绿椅与远灰凳串联。"
+    },
+    {
+      "from": 4,
+      "to": 5,
+      "observation": "仅交流区退至远右端，留原绿椅靠窗，桌上仍双杯、两位衣色没换；空间过道更宽。"
+    },
+    {
+      "from": 5,
+      "to": 6,
+      "observation": "主角坐回原椅，在桌挪走后的同一位置试读；远端对话仍在。"
+    },
+    {
+      "from": 6,
+      "to": 7,
+      "observation": "由实际动作结果转向蓝板局部纹理，文字明确原著谈具体，图不装成原版。"
+    },
+    {
+      "from": 7,
+      "to": 8,
+      "observation": "来源抽象图与合租实物分开，用碗和闭蓝本提醒共用桌在某段重合。"
+    }
+  ],
+  "criteria": {
+    "depth": {
+      "status": "passed",
+      "evidence": "把常见和具体影响分开，控制同人同书两处观察，做局部调整再回原位看一页。"
+    },
+    "hook": {
+      "status": "passed",
+      "evidence": "贯穿书页读不下去与同场合理人声，三屏内展示位置证据而不责备两人。"
+    },
+    "payoff": {
+      "status": "passed",
+      "evidence": "原椅和谈话均保留，动作确实回到这个下午的具体位置，不宣称声学普遍性能。"
+    },
+    "anatomy": {
+      "status": "passed",
+      "evidence": "四个主角镜头和走远的伙伴各查方向、手姿、脚底及桌椅物理联系。"
+    },
+    "physical": {
+      "status": "passed",
+      "evidence": "空镜、人与家具、杯盆与桌面地面、图夹与纸的支撑相符。"
+    },
+    "continuity": {
+      "status": "passed",
+      "evidence": "窗、灰凳和盆位锚定，绿椅固定，只有交流桌和对应座位移动。"
+    },
+    "typography": {
+      "status": "passed",
+      "evidence": "通读最终八张三行标题及底签，行长与边界完整。"
+    },
+    "novelty": {
+      "status": "passed",
+      "evidence": "第十二篇固定两目标考工具；本篇将常发生与具体局部干扰分开检验。"
+    }
+  },
+  "defects": [
+    {
+      "page": 7,
+      "status": "closed",
+      "problem": "初版 PNG 为 1199×1312，不符合真方图交付。",
+      "resolution": "用实际初图作参考重排为 1254×1254；终图实看夹、纸及扩散纹理，未静默裁原图。"
+    }
+  ],
+  "douyin_preview": "pending",
+  "phone_feed_check": "pending",
+  "audio_listening_and_license": "pending",
+  "ai_label_check": "pending",
+  "published": false
+}

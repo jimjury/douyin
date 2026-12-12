@@ -1,0 +1,25 @@
+{
+  "page": 1,
+  "attempt": "R001",
+  "tool": "image_gen.imagegen",
+  "prompt": "Original square unlettered editorial colored-pencil cartoon with visibly dry color pencil textures, matte cream paper, thin dark contours, muted cool celadon, foggy blue-grey, pale warm grey terrazzo speckles, and ochre. One calm single coherent sunny community greenhouse sitting room, tall white-mullioned windows on the left, a single muted sage fabric armchair by THAT window. Use the exact adult cartoon character reference with black wavy C curl, ochre ribbed sweater with cream collar, dark teal straight cuffed trousers, two cream teal-toe shoes. The young adult sits upright comfortably in the sage chair, both shoes touching the speckled floor, an unlettered thin creamy-gray open booklet lies on his lap in both relaxed hands, a brief sideways glance away from the page with a quiet distracted but not angry expression. Close JUST behind and off to the right of the sage chair back, inappropriate proximity but not touching, a single low pale rectangular wooden conversation table has two DIFFERENT fictional adults in simple blue and brick-colored tops, one with short dark hair, the other with smoothly tied back dark hair. They are seated on two plain lightwood chairs, naturally face each other and talk calmly, no yelling, no fingers by the main character's face, no other people. One green broad-leaf plant in a cream pot on a floor saucer at the far left and one slim-leaf green plant in a grey pot and saucer across the room by the right wall. At most one gray bench far beyond to mark alternative seating, and enough visible space or tile pattern to read distance. All stools, chairs, paws and legs are sound and anchored, no overlap with human feet. Wide single shot, restrained natural shadows, quiet lived room. No comic bubbles, text, letters, warnings, labels, logos, water, or medicines.",
+  "input_refs": [
+    {
+      "path": "09_系列/毛选解读_卡通青年/02_资产/人物/CHAR-XIAOHE-CARTOON-V1/reference.png",
+      "sha256": "ef04419f6c26081269bc72eb954b0fd40f24e4783cbc42e46c7b3e7d9794381f"
+    }
+  ],
+  "model": null,
+  "seed": null,
+  "task_id": null,
+  "called_at_utc": "2026-12-12T08:20:20.192Z",
+  "adopted": true,
+  "result": "output_received",
+  "output_path": "runs/R001/01-output.png",
+  "output_sha256": "4f5cb96c3017cd4e90f9b522ce0a712d7bad8d3209c953d6a584cf4872a566c9",
+  "output_pixel_size": [
+    1254,
+    1254
+  ],
+  "first_preview_observation": "窗边浅绿椅主角拿开书的视线，蓝衣和砖色同伴在近旁同桌。两件活动同场、各自支撑。"
+}

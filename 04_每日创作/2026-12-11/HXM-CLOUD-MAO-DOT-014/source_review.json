@@ -1,0 +1,14 @@
+{
+  "status": "passed",
+  "manual_read": true,
+  "plan_sha256": "5bf50d708be499ec3b694fd1d7740004cfa077507f774e1e9130e6a0141effc3",
+  "primary_source_id": "S03",
+  "source_url": "https://www.marxists.org/chinese/maozedong/marxist.org-chinese-mao-193708.htm",
+  "source_locator": "《毛泽东选集》第1卷《矛盾论》（1937年8月），第二节开头、第三节关于具体情况与普遍特殊联系的段落。",
+  "original_context_note": "原著第二节讨论矛盾的存在及其过程性，第三节讨论不同事物和阶段的特性及与普遍性的关系。",
+  "paraphrase_note": "从普遍存在不能跳到某个具体矛盾的样子或处理办法；具体分析不能由抽象判断取代。",
+  "modern_application_note": "窗边、里侧、移桌与合租重叠均为原创虚构；不把日常声音当作原著案例。",
+  "limits_note": "只是一次虚构室内观察，不是声学测量或长期承诺；宗旨不是给合理交谈污名，也不承诺所有矛盾都能经局部挪位化解。",
+  "quote_mode": "no_direct_quotes",
+  "direct_quotes": []
+}

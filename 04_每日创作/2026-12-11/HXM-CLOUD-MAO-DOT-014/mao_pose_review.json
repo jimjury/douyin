@@ -1,0 +1,95 @@
+{
+  "status": "passed",
+  "manifest_sha256": "4a6e1843e9a3c29f5f3af68bf554d07a3fd53ed4ce5d8f8ca8f9ed7b4e678d78",
+  "pages": [
+    {
+      "page": 1,
+      "sha256": "0cb1bf67d75c203e3907495d9b526ac27a5ec10b2051fa8edac4893f14b16904",
+      "head_neck": "主角头从衣领略转离书；同伴头颈分别朝对面。",
+      "shoulders_arms": "主角双肩自然下落，手夹书两侧；二同伴屈臂无交穿。",
+      "torso_pelvis": "主角坐稳软垫，二同伴腰以下各向自身椅面。",
+      "knees_feet": "主角两鞋平落砖地，后排可见脚自然置于桌下。",
+      "ground_support": "绿椅和双木椅分立，地砖明暗连续，没有漂浮椅腿。",
+      "hand_object_contact": "书夹在两掌之间；蓝衣手腾在对话间、砖衣一手托腮，没有穿过杯。",
+      "gaze_object_orientation": "主角视线偏向聊天区，另两位彼此面向。"
+    },
+    {
+      "page": 2,
+      "sha256": "db99ffc4a49b2c917409647ec8562bdd970ef7133a915450b4256b265b4858dc",
+      "head_neck": "发卷沿转头方向，颈在肩上无断折；后两人轮廓连贯。",
+      "shoulders_arms": "主角两上臂下垂屈肘，后两人的持手仍各自成形。",
+      "torso_pelvis": "人仍坐同一窗椅，裤膝朝室内，未滑出坐面。",
+      "knees_feet": "绿色裤腿收至原鞋，侧角度下两脚部分相遮。",
+      "ground_support": "前椅腿及鞋底在地砖有近平面阴影。",
+      "hand_object_contact": "主角手在同一薄书上，纸边夹在手间，不飘起。",
+      "gaze_object_orientation": "主角侧目交流桌，后两位面对彼此不看镜头。"
+    },
+    {
+      "page": 3,
+      "sha256": "ba9a8b03b657f8daedf212751ac52a67428caa1849ebbfb62b51730523d4f4d6",
+      "head_neck": "主角头低向纸页，领边到颈线平顺；远端角色仍对谈。",
+      "shoulders_arms": "双肘可见，自然带动两只手稳住书的外缘。",
+      "torso_pelvis": "主角髋确实在灰凳不是扶手，后背略靠凳。",
+      "knees_feet": "裤腿弯向地面同一平面，鞋帽和地砖交清。",
+      "ground_support": "深灰凳、伸向前面的双脚及远木椅都各有支点。",
+      "hand_object_contact": "书打开握住边，手未遮住嘴，远处人未动桌。",
+      "gaze_object_orientation": "主角眼点转向书本；对话仍在后景两人之间。"
+    },
+    {
+      "page": 4,
+      "sha256": "0b9c40711a4d5d50f56cf4f0edd372dcc263ec86aadbbc30c69406effef5d10f",
+      "head_neck": "俯视定位镜头没有头部或颈线。",
+      "shoulders_arms": "俯视定位镜头没有入画肩臂。",
+      "torso_pelvis": "俯视定位镜头没有人体重心。",
+      "knees_feet": "俯视定位镜头不含人物膝足。",
+      "ground_support": "地砖填满真实间隙，凳与桌椅可在同一平面定位。",
+      "hand_object_contact": "桌上双杯放稳，椅子和叶盆没有互相穿入。",
+      "gaze_object_orientation": "绿椅背向斜前，近桌与远灰凳形成两种距离。"
+    },
+    {
+      "page": 5,
+      "sha256": "36f909c506030869242774fdc1bde3025292fb1fabf162ed87ae4d79dddfb36f",
+      "head_neck": "主角不入画，远两位头向对方，头颈缩小但衔接正常。",
+      "shoulders_arms": "蓝衣挥手、砖衣一前臂在桌沿，无相交手势。",
+      "torso_pelvis": "两位相向坐，腿脚布局与远桌口合理，前椅无人。",
+      "knees_feet": "远席膝脚看得见一部分，裤脚沿短腿方向到地砖。",
+      "ground_support": "前后椅脚分层投影，地砖从前景到远墙连续。",
+      "hand_object_contact": "同伴一手手势另一人的可见手近桌沿，杯与盆各落桌。",
+      "gaze_object_orientation": "两位朝对方继续谈话，未挪去看主角或镜头。"
+    },
+    {
+      "page": 6,
+      "sha256": "4280dbb2386e1b1bb784629268c38876b758c554f143af0a0bd7bb5078395dd3",
+      "head_neck": "主角头低而颈在正中衣领，远角色头依旧相向。",
+      "shoulders_arms": "左右屈肘分开并托住书本两侧，远端肢体不穿桌。",
+      "torso_pelvis": "主角髋在坐垫中间，背随椅面有轻靠。",
+      "knees_feet": "两膝前放下垂，鞋各自落同一砖面。",
+      "ground_support": "前景绿椅接地，远处人的坐椅和桌脚亦各支撑。",
+      "hand_object_contact": "主角握纸边不悬腕，远桌杯仍有实体支托。",
+      "gaze_object_orientation": "主角眼朝摊开的薄书；背景两同伴朝各自搭档。"
+    },
+    {
+      "page": 7,
+      "sha256": "7b5a881d3978f1b2446d21d3657c3c24e423d680adda7c6ef5ac92cfe9e46704",
+      "head_neck": "意象出处镜头没有头部或颈线。",
+      "shoulders_arms": "意象出处镜头没有入画肩臂。",
+      "torso_pelvis": "意象出处镜头没有人体重心。",
+      "knees_feet": "意象出处镜头不含人物膝足。",
+      "ground_support": "板由平墙支撑，纸由实夹固定，底边无怪异支点。",
+      "hand_object_contact": "纸顶穿在夹下，透纸保留轻质阴影。",
+      "gaze_object_orientation": "从正面读取全页纹理及一块较密区域。"
+    },
+    {
+      "page": 8,
+      "sha256": "dd7244703cec22a7884e86bc9f1a85aa8632515e29bc0fd7f7e516339b262cbc",
+      "head_neck": "合租台面迁移镜头没有头部或颈线。",
+      "shoulders_arms": "合租台面迁移镜头没有入画肩臂。",
+      "torso_pelvis": "合租台面迁移镜头没有人体重心。",
+      "knees_feet": "合租台面迁移镜头不含人物膝足。",
+      "ground_support": "碗与册同在木桌，右椅座与桌腿分开。",
+      "hand_object_contact": "木勺在碗内有接触，封面无班表或个人资料。",
+      "gaze_object_orientation": "圆钟指针聚于上方，两活动一起指向对时间段的观察。"
+    }
+  ],
+  "scope": "按当前最终PNG实际逐张查验；局部和静物明确标注。"
+}

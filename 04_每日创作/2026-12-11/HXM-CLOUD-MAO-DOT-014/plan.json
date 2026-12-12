@@ -1,0 +1,326 @@
+{
+  "id": "HXM-CLOUD-MAO-DOT-014",
+  "title": "有矛盾很正常，但不能拿正常当作不处理的理由",
+  "source_topic_id": "MAO-DOT-014",
+  "status": "draft",
+  "editorial": {
+    "topic_key": "MAO-DOT-014",
+    "reader_problem": "把反复发生的干扰归为正常，因而不看它具体发生在哪里。",
+    "central_claim": "某类矛盾反复出现，不排除它只在眼下时段和位置造成某种影响；先查具体发生点再决定作用范围。",
+    "mechanism": "窗边读同一页时受交谈打断，里侧同样听到却能读。先保持交谈两人和靠窗座位不变，移走贴椅背的交流桌并回原位重试，观察能读完一页、对话仍在。",
+    "transfer": "合租桌位先把必须同时用桌的具体时间段对出来，在其余时段不另设禁令，若在同段都客观不可移再看是否有另一块台面。",
+    "boundary": "只是一次虚构室内观察，不是声学测量或长期承诺；宗旨不是给合理交谈污名，也不承诺所有矛盾都能经局部挪位化解。",
+    "content_positioning": {
+      "primary_pillar": "阅读与经典启发",
+      "growth_problem": "交谈与休息两件合理活动在某个窗边座临近。",
+      "reader_change": "某类矛盾反复出现，不排除它只在眼下时段和位置造成某种影响；先查具体发生点再决定作用范围。",
+      "positive_value_evidence": "局部试验两项活动并存，不虚报普遍或长久效果。"
+    },
+    "tag_selection": [
+      {
+        "tag": "毛选",
+        "evidence": "第7页说明原著与场景不同。"
+      },
+      {
+        "tag": "做事方法",
+        "evidence": "第3至6页查具体位置并试一个小范围调整。"
+      }
+    ]
+  },
+  "scenes": [
+    {
+      "id": "A",
+      "world": "开敞白梃窗花室、浅色斑点地面、灰绿扶手椅、远侧冷灰凳和一张短白木桌，带托盘的两盆标志性绿植可见，远侧灰凳，纤维纸彩铅。"
+    },
+    {
+      "id": "B",
+      "world": "浅靛紫板和夹住的半透无字示意纸。"
+    },
+    {
+      "id": "C",
+      "world": "独立合租方桌、白陶碗与练习册、无字圆钟。"
+    }
+  ],
+  "props": [
+    {
+      "id": "book",
+      "identity": "同一本无字灰白薄书"
+    },
+    {
+      "id": "chairs",
+      "identity": "白窗下固定的灰绿扶手椅、里侧冷灰凳"
+    },
+    {
+      "id": "table",
+      "identity": "小交流桌改到不贴绿椅背的远墙"
+    },
+    {
+      "id": "plants",
+      "identity": "原位一盆阔绿叶、一盆窄深绿叶，各有托盘"
+    }
+  ],
+  "pages": [
+    {
+      "page": 1,
+      "lines": [
+        "花室里，总有人在聊天。",
+        "可我换到窗边的椅子，",
+        "连眼前这一页也读不下去。"
+      ],
+      "scene": "窗边主角坐绿扶手椅，膝上浅灰一本书；西侧近处桌边两位成年聊天者。高梃白窗和斑点浅石地。",
+      "protagonist_visible": true,
+      "scene_id": "A",
+      "reader_gain": "交谈与休息两件合理活动在某个窗边座临近。",
+      "next_reason": "先核常见是否意味着放任。",
+      "deletion_cost": "没有人能察觉的具体影响。"
+    },
+    {
+      "page": 2,
+      "lines": [
+        "我原先说，这很正常。",
+        "常有聊天声，",
+        "却不是每个座位都坐不住。"
+      ],
+      "scene": "从窗轴侧平视主角合住书，椅面有承重，另侧较远另有一座。",
+      "protagonist_visible": true,
+      "scene_id": "A",
+      "reader_gain": "经常发生只说明重复，不能把所有座位或时间当作一样。",
+      "next_reason": "把花室不同位置实际对照。",
+      "deletion_cost": "缺口从习惯评价到可观察判断。"
+    },
+    {
+      "page": 3,
+      "lines": [
+        "我在里侧也坐了一会儿。",
+        "还能听到说话声，",
+        "但读到那一页时没再停。"
+      ],
+      "scene": "从里面冷灰凳方向反拍原桌，主角坐到离桌较远的凳上，持打开同一薄灰书。",
+      "protagonist_visible": true,
+      "scene_id": "A",
+      "reader_gain": "人、书和交谈没换，位置不同干扰体验不同。",
+      "next_reason": "再找当事活动一开始的相对位置。",
+      "deletion_cost": "没有证据区分常见声音与具体干扰。"
+    },
+    {
+      "page": 4,
+      "lines": [
+        "靠窗那把椅子不难坐。",
+        "难的是午后那张桌，",
+        "桌边的人挨着椅背说话。"
+      ],
+      "scene": "外侧静物俯拍，绿椅背与短木桌隔很小，内部冷灰凳远处，通道侧面保持，光照同。",
+      "protagonist_visible": false,
+      "scene_id": "A",
+      "reader_gain": "可以指到重叠的真实点位和时段，未把整个花室说成不能交谈。",
+      "next_reason": "用局部空间调整，不要求活动停掉。",
+      "deletion_cost": "观察没有落点，容易上升为争执。"
+    },
+    {
+      "page": 5,
+      "lines": [
+        "午休时，我们只挪一张桌。",
+        "椅子留在窗边，",
+        "聊天的人还是原来两位。"
+      ],
+      "scene": "以相反方向观察短桌已离窗到远墙。原两位分坐面对交谈，绿椅在原来白窗前，浅地花盆位置稳定，通道敞。",
+      "protagonist_visible": false,
+      "scene_id": "A",
+      "reader_gain": "只移动相邻桌，休息处和原聊天的人都保留。",
+      "next_reason": "复测窗边这个原先困难的位置。",
+      "deletion_cost": "只说改了而没有说明保留了什么。"
+    },
+    {
+      "page": 6,
+      "lines": [
+        "我回原来的位置读完一页。",
+        "他们也没离场。",
+        "这天下午先这样试。"
+      ],
+      "scene": "主角坐回靠窗绿椅，膝上同一本打开灰书，远处同两位坐桌旁，不加四处隔断或机器。",
+      "protagonist_visible": true,
+      "scene_id": "A",
+      "reader_gain": "局部试验两项活动并存，不虚报普遍或长久效果。",
+      "next_reason": "明确生活观察与哲学来源不是同一层事实。",
+      "deletion_cost": "无可见结果或夸大一次效果。"
+    },
+    {
+      "page": 7,
+      "lines": [
+        "《矛盾论》说要具体分析。",
+        "矛盾常有，不等于",
+        "每次都在同一处起作用。"
+      ],
+      "scene": "独立斜角静物，浅靛紫墙上夹着一张无字双侧留白描图纸，两边短线分布不同，纸真实悬夹。",
+      "protagonist_visible": false,
+      "scene_id": "B",
+      "reader_gain": "原著讲普遍性与具体事物特点；花室只演示不要用常见代替析因。",
+      "next_reason": "把查时段和位置的方法迁移。",
+      "deletion_cost": "将插图误当作论证或原例。"
+    },
+    {
+      "page": 8,
+      "lines": [
+        "合租也常会挤同一张桌。",
+        "别忙着争谁先用过，",
+        "先找两个人重叠的那一段。"
+      ],
+      "scene": "独立暖咖啡色方桌和简洁无字壁钟；并列盛有木勺的白陶碗与合上的浅蓝练习册，示意同个时段既要做饭又要学习，不重复排班卡槽。",
+      "protagonist_visible": false,
+      "scene_id": "C",
+      "reader_gain": "面对共用桌，先定位具体冲突时段，再决是否错开，不直接禁止某方。",
+      "next_reason": "回到开头，常有仍可查具体点。",
+      "deletion_cost": "缺少转场后独立能用的做法。"
+    }
+  ],
+  "story_review": {
+    "status": "passed",
+    "manual_read": true,
+    "hook_candidates": [
+      {
+        "id": "A",
+        "lines": [
+          "花室里，总有人在聊天。",
+          "可我换到窗边的椅子，",
+          "连眼前这一页也读不下去。"
+        ],
+        "why": "交代可辨认的座位和具体后果，不指责交谈的人。"
+      },
+      {
+        "id": "B",
+        "lines": [
+          "靠窗这页怎么读不完？",
+          "花室里有人在聊天。"
+        ],
+        "why": "问得清楚，但缺少反复出现和位置范围。"
+      },
+      {
+        "id": "C",
+        "lines": [
+          "有人说话很正常。",
+          "那我的书怎么读不下去？"
+        ],
+        "why": "语言可读，但缺场景里可以复查的那把椅子。"
+      }
+    ],
+    "selected_hook_id": "A",
+    "beats": [
+      {
+        "page": 1,
+        "reader_gain": "交谈与休息两件合理活动在某个窗边座临近。",
+        "next_reason": "先核常见是否意味着放任。",
+        "deletion_cost": "没有人能察觉的具体影响。"
+      },
+      {
+        "page": 2,
+        "reader_gain": "经常发生只说明重复，不能把所有座位或时间当作一样。",
+        "next_reason": "把花室不同位置实际对照。",
+        "deletion_cost": "缺口从习惯评价到可观察判断。"
+      },
+      {
+        "page": 3,
+        "reader_gain": "人、书和交谈没换，位置不同干扰体验不同。",
+        "next_reason": "再找当事活动一开始的相对位置。",
+        "deletion_cost": "没有证据区分常见声音与具体干扰。"
+      },
+      {
+        "page": 4,
+        "reader_gain": "可以指到重叠的真实点位和时段，未把整个花室说成不能交谈。",
+        "next_reason": "用局部空间调整，不要求活动停掉。",
+        "deletion_cost": "观察没有落点，容易上升为争执。"
+      },
+      {
+        "page": 5,
+        "reader_gain": "只移动相邻桌，休息处和原聊天的人都保留。",
+        "next_reason": "复测窗边这个原先困难的位置。",
+        "deletion_cost": "只说改了而没有说明保留了什么。"
+      },
+      {
+        "page": 6,
+        "reader_gain": "局部试验两项活动并存，不虚报普遍或长久效果。",
+        "next_reason": "明确生活观察与哲学来源不是同一层事实。",
+        "deletion_cost": "无可见结果或夸大一次效果。"
+      },
+      {
+        "page": 7,
+        "reader_gain": "原著讲普遍性与具体事物特点；花室只演示不要用常见代替析因。",
+        "next_reason": "把查时段和位置的方法迁移。",
+        "deletion_cost": "将插图误当作论证或原例。"
+      },
+      {
+        "page": 8,
+        "reader_gain": "面对共用桌，先定位具体冲突时段，再决是否错开，不直接禁止某方。",
+        "next_reason": "回到开头，常有仍可查具体点。",
+        "deletion_cost": "缺少转场后独立能用的做法。"
+      }
+    ],
+    "depth_review": {
+      "default_belief": "发生得多的矛盾一定无处不在，普通人没有调整空间。",
+      "mechanism": "窗边读同一页时受交谈打断，里侧同样听到却能读。先保持交谈两人和靠窗座位不变，移走贴椅背的交流桌并回原位重试，观察能读完一页、对话仍在。",
+      "evidence_chain": [
+        {
+          "pages": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "observation": "同一花室和声音，靠窗近桌与里侧的试读不同；短桌紧贴窗边椅背。",
+          "inference": "不是交谈存在本身导致所有座位无法休息，应局部判断距离和时段。"
+        },
+        {
+          "pages": [
+            5,
+            6
+          ],
+          "observation": "挪交流桌后窗边座位与原两位未变，午后当次能读完一页。",
+          "inference": "这一次局部调整有现场结果，未验证以后都能维持。"
+        }
+      ],
+      "transfer_test": {
+        "different_context": "合租住处的共用桌使用时段",
+        "application": "合租桌位先把必须同时用桌的具体时间段对出来，在其余时段不另设禁令，若在同段都客观不可移再看是否有另一块台面。"
+      },
+      "boundary": "只是一次虚构室内观察，不是声学测量或长期承诺；宗旨不是给合理交谈污名，也不承诺所有矛盾都能经局部挪位化解。"
+    },
+    "page_budget": {
+      "page_count": 8,
+      "why_this_length": "引出症状、常见陷阱、对照点位、定位距离、挪桌、复查、原著和迁移。",
+      "merge_check": "不拆解挪桌劳动动作，直接用两边调整前后证明。",
+      "expansion_check": "不加分贝数、主观健康推断、禁止交流的决定。"
+    }
+  },
+  "published": false,
+  "visual_world": {
+    "world_key": "SUNROOM_QUIET_CHAIR_AND_NEAR_CONVERSATION",
+    "event_key": "COMMON_TENSION_LOCATION_BOUND_INTERFERENCE",
+    "primary_setting": "开敞白梃窗花室、浅色斑点地面、灰绿扶手椅、远侧冷灰凳和一张短白木桌，带托盘的两盆标志性绿植可见，远侧灰凳，纤维纸彩铅。",
+    "core_props": [
+      "同一本无字灰白薄书",
+      "白窗下固定的灰绿扶手椅、里侧冷灰凳",
+      "小交流桌改到不贴绿椅背的远墙",
+      "原位一盆阔绿叶、一盆窄深绿叶，各有托盘"
+    ],
+    "composition_signatures": [
+      "窗边近桌中断",
+      "承认常有",
+      "里侧同声较清",
+      "椅背相距",
+      "同桌挪位",
+      "原处试读",
+      "纸图出处",
+      "合租桌时段"
+    ]
+  },
+  "series_id": "HXM-MAO-CARTOON-V1",
+  "character_id": "CHAR-XIAOHE-CARTOON-V1",
+  "narrative_mode": "multi_scene_explanatory_visual_metaphors",
+  "primary_source": {
+    "id": "S03",
+    "title": "矛盾论",
+    "url": "https://www.marxists.org/chinese/maozedong/marxist.org-chinese-mao-193708.htm",
+    "volume": 1,
+    "date": "1937-08",
+    "locator": "矛盾普遍性与具体分析"
+  }
+}
