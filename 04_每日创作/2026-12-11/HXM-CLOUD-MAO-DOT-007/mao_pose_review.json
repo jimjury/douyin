@@ -1,0 +1,95 @@
+{
+  "status": "passed",
+  "manifest_sha256": "080f153991c171296b1271777da46175d50ed888672ef6b3ded4837b1c69352f",
+  "pages": [
+    {
+      "page": 1,
+      "sha256": "b59d513ce78453998d872c93b95d8efc3a90e676864b9dd527e1f79c927aae9f",
+      "head_neck": "青年头向右下，颈肩接合，无头向后拧。",
+      "shoulders_arms": "左侧小臂抬开示意，另一小臂自然放下。",
+      "torso_pelvis": "肩胸向桥微转，骨盆和腿同向不过度扭曲。",
+      "knees_feet": "两膝伸直略放松，完整两鞋尖一前一侧。",
+      "ground_support": "前掌、鞋跟都接地，两桌腿位置独立。",
+      "hand_object_contact": "左手掌离台、未托纸，两手没有穿进物件。",
+      "gaze_object_orientation": "双眼由原先上仰改为关注前下方纸桥。"
+    },
+    {
+      "page": 2,
+      "sha256": "899fa77bd3d4113dd72eab76a0e6d1b353bcbf314ec78621e8e6a18471c19159",
+      "head_neck": "仅静物，图中没有人体可供观察。",
+      "shoulders_arms": "仅静物，图中没有人体可供观察。",
+      "torso_pelvis": "仅静物，图中没有人体可供观察。",
+      "knees_feet": "仅静物，图中没有人体可供观察。",
+      "ground_support": "两方座与背板都受桌台支撑，四脚有接地影。",
+      "hand_object_contact": "没有手；盘的浅槽承托恰好两片。",
+      "gaze_object_orientation": "直条与薄绿线可区分，而且不相交。"
+    },
+    {
+      "page": 3,
+      "sha256": "b7328fcbf1b9f0961e9e149ce71e965ea76c4649420f154c3a05bd20d0650248",
+      "head_neck": "仅静物，图中没有人体可供观察。",
+      "shoulders_arms": "仅静物，图中没有人体可供观察。",
+      "torso_pelvis": "仅静物，图中没有人体可供观察。",
+      "knees_feet": "仅静物，图中没有人体可供观察。",
+      "ground_support": "两紫块、板的长底沿均可在台上辨认。",
+      "hand_object_contact": "没有手或纸荷载；仅一条无实体的虚线。",
+      "gaze_object_orientation": "预想用虚线；绿带自身水平可辨。"
+    },
+    {
+      "page": 4,
+      "sha256": "36bc4f5ea8c49961b5619b7416a353d4e937457b305814485f89d5992079c5ec",
+      "head_neck": "手部特写，图幅内不含该部位。",
+      "shoulders_arms": "仅左侧赭黄袖和腕掌，不出现错关节。",
+      "torso_pelvis": "手部特写，图幅内不含该部位。",
+      "knees_feet": "手部特写，图幅内不含该部位。",
+      "ground_support": "木面支撑两方座、绿带板底和空盘。",
+      "hand_object_contact": "手指弯曲但不承重，圆片压在纸弧，不夹在指间。",
+      "gaze_object_orientation": "无眼睛；向上俯角主要看圆片位置，不当作读高度。"
+    },
+    {
+      "page": 5,
+      "sha256": "bb8165098f5bea9a1e7c3b88409056f91c064e6a5644358694ba02e654058bc0",
+      "head_neck": "仅静物，图中没有人体可供观察。",
+      "shoulders_arms": "仅静物，图中没有人体可供观察。",
+      "torso_pelvis": "仅静物，图中没有人体可供观察。",
+      "knees_feet": "仅静物，图中没有人体可供观察。",
+      "ground_support": "纸端搭上两块，橙片落弧面，紫座压台。",
+      "hand_object_contact": "没有手；两片分开，各有落在纸上的浅阴影。",
+      "gaze_object_orientation": "靠正面看线与弧，不靠俯角产生错判。"
+    },
+    {
+      "page": 6,
+      "sha256": "02084c5f91e3c8a7caa6ed24f1657da1e62aadcc8bc42ab871cfae0d0200243e",
+      "head_neck": "手部特写，图幅内不含该部位。",
+      "shoulders_arms": "右腕从赭黄袖接近页角，近侧无弯折异常。",
+      "torso_pelvis": "手部特写，图幅内不含该部位。",
+      "knees_feet": "手部特写，图幅内不含该部位。",
+      "ground_support": "开本封套着桌，左卡和铜色夹贴台。",
+      "hand_object_contact": "两指够到角而不是插进页面，其他指在后屈。",
+      "gaze_object_orientation": "近景无眼睛，两个记录物件与折样互相分开。"
+    },
+    {
+      "page": 7,
+      "sha256": "2e497201698947c36fc3cfe7b85e97493d3906651e546c0226311fe59f0da2a0",
+      "head_neck": "仅静物，图中没有人体可供观察。",
+      "shoulders_arms": "仅静物，图中没有人体可供观察。",
+      "torso_pelvis": "仅静物，图中没有人体可供观察。",
+      "knees_feet": "仅静物，图中没有人体可供观察。",
+      "ground_support": "书封、页边、中缝保持实际接触关系。",
+      "hand_object_contact": "没有人物、书页无假字与伪印签。",
+      "gaze_object_orientation": "换成中性开本，不当成前页记录本。"
+    },
+    {
+      "page": 8,
+      "sha256": "97c6dec06cc154ce7c7f4ea18cd6824dc7aa889463f8110a69528ce1684e959e",
+      "head_neck": "仅静物，图中没有人体可供观察。",
+      "shoulders_arms": "仅静物，图中没有人体可供观察。",
+      "torso_pelvis": "仅静物，图中没有人体可供观察。",
+      "knees_feet": "仅静物，图中没有人体可供观察。",
+      "ground_support": "四桌腿和两组封卡、白纸支撑清楚。",
+      "hand_object_contact": "没有人手，不插入与比较无关的桥样。",
+      "gaze_object_orientation": "暖台灯与暮蓝周围区分新情景，卡和纸从左向右互不重叠。"
+    }
+  ],
+  "scope": "按当前最终PNG实际逐张查验；局部和静物明确标注。"
+}

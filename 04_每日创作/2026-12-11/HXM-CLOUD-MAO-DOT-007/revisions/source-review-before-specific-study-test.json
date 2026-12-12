@@ -1,0 +1,15 @@
+{
+  "status": "passed",
+  "manual_read": true,
+  "plan_sha256": "ce81c09a2a23cd3a60babc5e67bb4c8539a0543d24fcf2086a059e602d04701e",
+  "primary_source_id": "S02",
+  "source_url": "https://www.marxists.org/chinese/maozedong/marxist.org-chinese-mao-193707.htm",
+  "edition_check_url": "https://www2.scut.edu.cn/party_org/2012/1229/c3210a67040/page.htm",
+  "source_locator": "《毛泽东选集》第1卷《实践论》（1937年7月），预想结果与失败修正段、论认识返回实践段。",
+  "original_context_note": "在批评当时教条主义与经验主义的历史背景里，从社会活动讨论认识与实践的关系；不是工艺或个人选择指南。",
+  "paraphrase_note": "认识不能靠主观感觉来判定；在实践中对照预期和结果，失败可以促使改正认识。",
+  "modern_application_note": "本作讲事前绿线、小纸桥和下一轮，都是现代原创讨论，不是原著命名的方法。",
+  "limits_note": "纸桥和纸片只为原创虚构的低风险桌面展示，不指导承重，也不由一次生活试验推广为一般结论。",
+  "quote_mode": "no_direct_quotes",
+  "direct_quotes": []
+}
