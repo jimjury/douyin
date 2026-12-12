@@ -1,0 +1,148 @@
+{
+  "status": "passed",
+  "actual_images_viewed": true,
+  "plan_sha256": "f93a424ab9846e33bd85b552bacf3cc45aa03cb1a0976424bfdc6ee8872ff53c",
+  "manifest_sha256": "56249aef810eb8d1d0eaaa6cd8d087c3dfd19421843032d734a61cd08b70e1e8",
+  "pages": [
+    {
+      "page": 1,
+      "sha256": "ba9c7a6a4c2b363dab0de3cddc6f7b52361e458ec5a1ef17d85ca9ef7b00adb2",
+      "observation": "橙色围裙学员讲停顿但装好的模型仍在，蓝泡沫放得住。",
+      "physical_evidence": "固定桦木立柱插在碳灰底，紫撑一根，上下接住；两人都没托模型。深近景实对原人物下眼。"
+    },
+    {
+      "page": 2,
+      "sha256": "a896e1dd66179b6e9860a5e77ca357068e87f9225046a54e6ff0ecbcc6f2e329",
+      "observation": "靛蓝衣学员的上端留缝，和顺畅复述不相等。",
+      "physical_evidence": "一手在斜撑下部，另一手伸开没有碰梁；上端的物理空隙与仍固定的横梁都清楚。"
+    },
+    {
+      "page": 3,
+      "sha256": "7664ac035c079029a697910a3c743791379e7710de15a5b91292aea2308526a7",
+      "observation": "近景把检查对象限定为斜撑的两头实际相接。",
+      "physical_evidence": "下端插在立柱槽，上端顶住赭色横板底；旁边青绿袖没有给板或柱额外承托。"
+    },
+    {
+      "page": 4,
+      "sha256": "3ecbb508481ea61612ae28cef8692e0e18d60fc7dc2b56c6f9428020bf9535b7",
+      "observation": "橙围裙学员指着同一根淡紫棒，示意两端都联结。",
+      "physical_evidence": "同色同尺寸的蓝方块顶在梁中央，台面/底座/双脚均未浮，手只示意。"
+    },
+    {
+      "page": 5,
+      "sha256": "dfa1fcdc834944b8c827026c87def1c3aca9a407a3bcbf5bb9f3d71e48b0f8c9",
+      "observation": "泡沫移向外侧，斜撑上端暂停接触。",
+      "physical_evidence": "一手捏泡沫在梁面，不画悬空落物；梁仍固定在柱，上端明显有一段空气间隔。"
+    },
+    {
+      "page": 6,
+      "sha256": "0cd30cf9992c1eeaaf2616b259afd8495f2cfecf1f25c639855c4b018c4e2b1a",
+      "observation": "两人分别指示和口述较窄的缝，还是同一结论。",
+      "physical_evidence": "橙围裙食指只是指方向，靛蓝人员双脚蹲稳，两个都不托横梁，蓝块仍全由梁面支撑。"
+    },
+    {
+      "page": 7,
+      "sha256": "6cebe04226597ddc45377fc8bce8c1319cf82ffae6e7e35d71a37374871cab8c",
+      "observation": "在口语副场景练真实讲解，未把搭建当所有课程的替身。",
+      "physical_evidence": "两位听众落座、讲者站稳，一张纸在方斜台上，固定圆台留在厅外。"
+    },
+    {
+      "page": 8,
+      "sha256": "ad89aba270a242b7d08f533cf1353a20e910654d926d472f0f1a4f55edbf19a1",
+      "observation": "同一套课的共同核对条件写下来，同时允许两种回应。",
+      "physical_evidence": "手与铅笔尖接纸，平放夹板与黑底座承重；同一件模型恢复斜撑接触，块仍位于外侧。"
+    }
+  ],
+  "transitions": [
+    {
+      "from": 1,
+      "to": 2,
+      "observation": "同样中央放蓝块，橙衣正例切靛衣试装，关键变化是紫棒上端不接。"
+    },
+    {
+      "from": 2,
+      "to": 3,
+      "observation": "放大统一目标，展示接上的两处，不另外添第二斜撑；弧凳仍在馆内。"
+    },
+    {
+      "from": 3,
+      "to": 4,
+      "observation": "恢复近景角色，橙衣手从右侧示意，柱槽及梁下接点同图。"
+    },
+    {
+      "from": 4,
+      "to": 5,
+      "observation": "方块由中间到右侧；杆同一凹槽，下转后上端出现明显宽缝。"
+    },
+    {
+      "from": 5,
+      "to": 6,
+      "observation": "保留外侧蓝块与原固定台，把缝调小但仍不接；两人以不同表现答同一个状态。"
+    },
+    {
+      "from": 6,
+      "to": 7,
+      "observation": "进入邻近的口语练习区，移除误带入的固定展台，讲者与听众方向正常。"
+    },
+    {
+      "from": 7,
+      "to": 8,
+      "observation": "返回明亮展厅，同一橙衣和靛衣在侧；小模型恢复两点接触，主角记录而不另举一次测试。"
+    }
+  ],
+  "criteria": {
+    "depth": {
+      "status": "passed",
+      "evidence": "只检连接是否分担，P02、P03、P04从复述与搭建分离，P05、P06同一问题换条件。P07明确真正练讲解时仍须讲。"
+    },
+    "hook": {
+      "status": "passed",
+      "evidence": "P01缩放仍可见稳定的蓝块和讲话人；P02给反例，P03明示要检查的标准。"
+    },
+    "payoff": {
+      "status": "passed",
+      "evidence": "P08写下同一测试，回扣最初因说不顺差点漏掉的那一种掌握证据，同时不压低标准。"
+    },
+    "anatomy": {
+      "status": "passed",
+      "evidence": "P01与P04主角近远下眼均对照原人物，P08落笔手、P04示意手、P06蹲姿与双鞋接地分别检查。"
+    },
+    "physical": {
+      "status": "passed",
+      "evidence": "台、底、柱支撑链一直存在。两处连接及宽/窄空气缝大图可辨，只有同一轻泡沫示例而非承重工程建议。"
+    },
+    "continuity": {
+      "status": "passed",
+      "evidence": "弧墙、软凳、黑底座、桦木左柱、赭梁、一根紫撑、一块蓝泡沫跨页核对；口语区没有复制固定展台。"
+    },
+    "typography": {
+      "status": "passed",
+      "evidence": "全套大幅与348像素预览均读过，Yozai72与统一细边，手机指示缝清楚，实际抖音端另待预览。"
+    },
+    "novelty": {
+      "status": "passed",
+      "evidence": "对照050–054代表页的桌、廊、琴、窗口与灯影箱；换为弧墙展台小模型及近景观察接点。"
+    }
+  },
+  "defects": [
+    {
+      "status": "closed",
+      "resolution": "试图把P05的大缝改为窄缝的R006使接触难辨，弃用。R005保留大缝，P06明确缩小但仍不接，附同一位置的文字和画面复核。"
+    },
+    {
+      "status": "closed",
+      "resolution": "R008把固定展台重复放进口语副场，R009删去重复硬件与模型，仅保留讲者和听众。"
+    },
+    {
+      "status": "closed",
+      "resolution": "R010让同一靛蓝学员戴陌生眼镜，R011按P02外观修回并移除无关碎屑。"
+    }
+  ],
+  "publication_checks": {
+    "actual_douyin_mobile_preview": "pending",
+    "ai_disclosure": "pending",
+    "music_license": "pending",
+    "music_audition": "pending",
+    "published": false
+  }
+}
