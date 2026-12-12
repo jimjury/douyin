@@ -1,0 +1,95 @@
+{
+  "status": "passed",
+  "manifest_sha256": "484da2a50f80dd830491f417327387e1513233326d16f28fda4af7dfbdab9511",
+  "pages": [
+    {
+      "page": 1,
+      "sha256": "9d72eb9b164659b37cd55c92eff8e33349baa3a60c566345e72c8e93551881a0",
+      "head_neck": "C卷眼脸和颈相连、稍低肩往右前看。",
+      "shoulders_arms": "左近袖手持夹单靠怀，另一臂伸近台不触纸。",
+      "torso_pelvis": "腰胯部分被高桌裁去，上身向三格靠但不穿台。",
+      "knees_feet": "未见完整下腿及脚，不额外推测接地。",
+      "ground_support": "大桌承绿框、浅木抽屉压在后平台；人物下段场外。",
+      "hand_object_contact": "握单只一手，另一只手与稿纸留间隙。",
+      "gaze_object_orientation": "主角眼向齐了的三格，手里保留旧动作物。"
+    },
+    {
+      "page": 2,
+      "sha256": "ee6baf88fe830d03db9f88b6fa70620579120fa4e9f3626e3e2c3db71534da3f",
+      "head_neck": "过去缺稿空镜仅拍物件，无头颈入镜。",
+      "shoulders_arms": "过去缺稿空镜没有肩臂在画面。",
+      "torso_pelvis": "过去缺稿空镜没有人物重心姿态。",
+      "knees_feet": "过去缺稿空镜不具可见膝脚。",
+      "ground_support": "框落在橙色木面，单一实底连续。",
+      "hand_object_contact": "黄红单张各落槽底，中央没有纸或挡花。",
+      "gaze_object_orientation": "正俯视能定位中格与两侧空缺区别。"
+    },
+    {
+      "page": 3,
+      "sha256": "3789b95071f4d861475691a03907dafe01358a1ebcf107649596c50b04426347",
+      "head_neck": "试读者头颈在蓝领上，俯看中格与首段。",
+      "shoulders_arms": "抬蓝页的肘和扶黄色的臂各自进入画面，不交叉。",
+      "torso_pelvis": "借桌外小幅俯身，躯干留在桌外，没被托盘穿过。",
+      "knees_feet": "图只到腕腰附近，膝脚不入画。",
+      "ground_support": "三色稿和框确实各在一个桌面，人物下端在场外。",
+      "hand_object_contact": "手只捏中蓝一角，另一手扶黄边，红不受力。",
+      "gaze_object_orientation": "眼睛与面朝正在回看的黄蓝处，眼镜方向一致。"
+    },
+    {
+      "page": 4,
+      "sha256": "080ddaef6571f0de47c2ec62804a040b3364dc3e1e0dc7854b4d19c6fdfb373d",
+      "head_neck": "核对台俯看仅拍物件，无头颈入镜。",
+      "shoulders_arms": "核对台俯看没有肩臂在画面。",
+      "torso_pelvis": "核对台俯看没有人物重心姿态。",
+      "knees_feet": "核对台俯看不具可见膝脚。",
+      "ground_support": "绿托盘和浅木卡床均压橙桌，阴影可见。",
+      "hand_object_contact": "长签和回翻签独立支撑，角画不扣合为第三张任务。",
+      "gaze_object_orientation": "视线从远处三色到近处的两个不同凭据。"
+    },
+    {
+      "page": 5,
+      "sha256": "7cae5b416749c81581d093cad0d1d92f810859e63519b6627752cc9150e53113",
+      "head_neck": "主角眼偏下右，头发与身侧象牙领连续。",
+      "shoulders_arms": "两肩各驱一前臂按框，一手近第一格，另一在远侧外沿。",
+      "torso_pelvis": "上身轻微前倾，腰以下落画外，未触上纸稿。",
+      "knees_feet": "没有画到脚膝，不假定姿态或支撑。",
+      "ground_support": "托盘平着于桌，人物腿在切画外。",
+      "hand_object_contact": "手不挡住色序，没将青蓝页抓成两张。",
+      "gaze_object_orientation": "脸与双眼朝已重排样册，不是看画外镜头。"
+    },
+    {
+      "page": 6,
+      "sha256": "f5f88f08b7532e5a0948f425c12f360d0b3ea56a9f138503e73143597c1a1c33",
+      "head_neck": "阶段后保留旧检查的静物仅拍物件，无头颈入镜。",
+      "shoulders_arms": "阶段后保留旧检查的静物没有肩臂在画面。",
+      "torso_pelvis": "阶段后保留旧检查的静物没有人物重心姿态。",
+      "knees_feet": "阶段后保留旧检查的静物不具可见膝脚。",
+      "ground_support": "平放的两托均有压在橙木台的视觉底边。",
+      "hand_object_contact": "旧检查在右小槽，三页各在本格，都无浮片。",
+      "gaze_object_orientation": "相同窗影和三页次序稳定，右侧只附保存检查。"
+    },
+    {
+      "page": 7,
+      "sha256": "dd63d27ee06c0e241e50e9aeedfc2e0851e8d8751530a55b80bf9c5d17af78aa",
+      "head_neck": "阶段提法出处静物仅拍物件，无头颈入镜。",
+      "shoulders_arms": "阶段提法出处静物没有肩臂在画面。",
+      "torso_pelvis": "阶段提法出处静物没有人物重心姿态。",
+      "knees_feet": "阶段提法出处静物不具可见膝脚。",
+      "ground_support": "三套架均在灰木板上，无移动悬浮。",
+      "hand_object_contact": "叠纸各接自己底板，无交叠假数量。",
+      "gaze_object_orientation": "侧光同窗向照三处，图没有人为日历或进度数字。"
+    },
+    {
+      "page": 8,
+      "sha256": "10d80b5f89450c59edd6dbd10d7f597a649a840da555da9d7fe820c3bff262d1",
+      "head_neck": "论文衔接迁移的开本仅拍物件，无头颈入镜。",
+      "shoulders_arms": "论文衔接迁移的开本没有肩臂在画面。",
+      "torso_pelvis": "论文衔接迁移的开本没有人物重心姿态。",
+      "knees_feet": "论文衔接迁移的开本不具可见膝脚。",
+      "ground_support": "磨毛台承开本、纸条和远三册。",
+      "hand_object_contact": "两页上单张贴实不跨缝，桌周无原先花具。",
+      "gaze_object_orientation": "视线能看出两个被分开的段，不展示任何可读私稿。"
+    }
+  ],
+  "scope": "按当前最终PNG实际逐张查验；局部和静物明确标注。"
+}

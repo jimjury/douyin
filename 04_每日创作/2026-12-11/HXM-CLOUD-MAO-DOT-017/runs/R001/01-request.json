@@ -1,0 +1,25 @@
+{
+  "page": 1,
+  "attempt": "R001",
+  "tool": "image_gen.imagegen",
+  "prompt": "Square 1:1 unlettered editorial color-pencil scene, muted warm burnt orange and milk wood, matte rich paper texture, gentle morning light. New small sample-book editorial studio, no other room location repeated. One pale orange high flat wood table with ONE elongated deep forest-green wooden sorting tray divided into EXACTLY THREE narrow contiguous equal shallow compartments oriented left-to-right, each compartment wide and deep enough to hold ONE same-sized rectangular single flat sheet fully inside. First from left contains ONE pale custard sheet, center contains ONE distinct cyan-teal bluish sheet, right contains ONE gentle muted rust-red sheet. Show all 3 slots clearly occupied and no fourth slot, stacking or stray smaller scraps in tray. All three sheets each depict, very subtly, one abstract unlettered border shape only, no handwriting. At left beyond tray the same exact cartoon adult from reference C curled black forelock, tiny oval eyes, ochre cream-collared pullover and ink-teal cuffs/lower trousers, cream teal shoes if visible, is just noticing the filled tray and looks down at it. In his other hand close to torso one small pale monochrome reminder card with a plain binder clip, clearly outside the tray, no readable marks; if feet crop, keep full arm grip and no dangling floor. Window light on table and clean wall; a small empty red-outline sample scrap outside far side ok only if not read as a fourth slot; prefer none. One coherent scene, reference exact body, focus both on the three filled slots and old isolated reminder. No printing machine, signage, words, numbers, other people, laptop or calendar. Keep proportions household and believable.",
+  "input_refs": [
+    {
+      "path": "09_系列/毛选解读_卡通青年/02_资产/人物/CHAR-XIAOHE-CARTOON-V1/reference.png",
+      "sha256": "ef04419f6c26081269bc72eb954b0fd40f24e4783cbc42e46c7b3e7d9794381f"
+    }
+  ],
+  "model": null,
+  "seed": null,
+  "task_id": null,
+  "called_at_utc": "2026-12-12T08:42:05.111Z",
+  "adopted": false,
+  "result": "output_received",
+  "output_path": "runs/R001/01-output.png",
+  "output_sha256": "0461ccfae234e69ce6a5052ebb87e5d36f20910f2767ab709ee1d418e4e85b97",
+  "output_pixel_size": [
+    1254,
+    1254
+  ],
+  "first_preview_observation": "托盘结构与角色对，但后景白瓶在木柜前像悬着，也借来了与邻期类似的笔筒花枝，画面边缘不可信；按真实参考重做。"
+}
