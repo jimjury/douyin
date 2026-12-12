@@ -1,0 +1,152 @@
+{
+  "status": "passed",
+  "actual_images_viewed": true,
+  "plan_sha256": "46b14b780a174b2215888d38179c3c170d0695ca15b61d06115435674240f914",
+  "manifest_sha256": "a8fc03aa7f1a4c0bf5f1dd34ce96ef05106de7a554764f76a2c4d9cda097daca",
+  "pages": [
+    {
+      "page": 1,
+      "sha256": "83c49ec4b309adb0313aed7875742cc139eb6352d33a0ebfa6e90b7c6c26c4bb",
+      "observation": "第一勺用意之外，主角为少跑一次加取。",
+      "physical_evidence": "个人小碟已经有紫颜料，另一勺在其上方，公共圆盘另置并支撑。"
+    },
+    {
+      "page": 2,
+      "sha256": "772a91a5b4925055fa81e7c87aa2a4fa2a782972b22b28fc222cd36b63271974",
+      "observation": "私碟额外占用和后到者的短缺同时出现。",
+      "physical_evidence": "左三只六边碟内有各自紫量，红沿公盘空而有余痕，右黄袖新来的小碟空。"
+    },
+    {
+      "page": 3,
+      "sha256": "bb132685f6b2553e742140882df320bb8afa940d356779f201bb28dfac817009",
+      "observation": "怕重新排队是一致的便利判断。",
+      "physical_evidence": "灰台和后方空公盘被有底座布隔断，台前旧小碟留着，棕衣与主角交流。"
+    },
+    {
+      "page": 4,
+      "sha256": "31bea459012337162c5d6cc8d780cd79a4c19d728a902a7f9488f353b72832d8",
+      "observation": "下一场仍用一只公盘，靠工作区的空侧可补。",
+      "physical_evidence": "高斜俯画出直角台面两个可接近边，杏衣老师打开手提示，正中一只盘，两独立空碟。"
+    },
+    {
+      "page": 5,
+      "sha256": "adbb1521d93ddaae5e7552cd83e6e60558c519175a061c644cbaa7860a4ce1ee",
+      "observation": "真的需要不同，不硬派同量。",
+      "physical_evidence": "棕袖学员点压明显较大的空白纸，并望向老师，主角的小纸另放。"
+    },
+    {
+      "page": 6,
+      "sha256": "44636841c28a6c4b3125b4d166d4e61fdf405be5746be59f32519c32e9d7fdb1",
+      "observation": "同样空碟的末位，这一场取着了。",
+      "physical_evidence": "黄袖、六边碟与红边公盘回扣第二页，公盘仍有一块可舀的紫色余量。"
+    },
+    {
+      "page": 7,
+      "sha256": "fec10d56610c518d6c6e73cb34a260164b79b685b280273308d002869379c683",
+      "observation": "迁移到公用工具，只领当前使用件。",
+      "physical_evidence": "短尺在木片上、左手压尺，笔尖延边；长尺仍挂在另一房间的公用钉。"
+    },
+    {
+      "page": 8,
+      "sha256": "6ab3e6fba06d1c862f940d8c3169e3b19c49ca35c6b78739b861a2e455c743a7",
+      "observation": "用完才靠短边补，给后来者留下一张以外的份。",
+      "physical_evidence": "近空个人小碟仍有余痕，木柄勺只一勺，公盘只有较前一页少的紫色余量。"
+    }
+  ],
+  "transitions": [
+    {
+      "from": 1,
+      "to": 2,
+      "observation": "从主动多取到同时看见私碟余和公盘空，给最后到的人留出比较对象。"
+    },
+    {
+      "from": 2,
+      "to": 3,
+      "observation": "同样私碟余量在台旁，切向会让人觉得回来麻烦的隔断和队伍动线。"
+    },
+    {
+      "from": 3,
+      "to": 4,
+      "observation": "把隔开放置改成工作区侧边能靠近，分量同起始批次，不虚构另加一盘。"
+    },
+    {
+      "from": 4,
+      "to": 5,
+      "observation": "说明第一份以手上那张为准，纸面积不同可以取量不同。"
+    },
+    {
+      "from": 5,
+      "to": 6,
+      "observation": "从任务差异回到具体后到人，看见她实际从原公共盘位置取到。"
+    },
+    {
+      "from": 6,
+      "to": 7,
+      "observation": "从消耗颜料改到暂借尺，留给他人的并不一定是可食用或可回倒的东西。"
+    },
+    {
+      "from": 7,
+      "to": 8,
+      "observation": "返回主角动作，只补当前必要一勺，不把工具间混回颜料台。"
+    }
+  ],
+  "criteria": {
+    "depth": {
+      "status": "passed",
+      "evidence": "先取给个人省排队时间，但未使用量不能被后来者用；改补领入口使提前囤货的动机下降，并允许透明解释不同需求。"
+    },
+    "hook": {
+      "status": "passed",
+      "evidence": "第一张一只小碟已经有紫色，另一勺将临未触；一眼能见选择。"
+    },
+    "payoff": {
+      "status": "passed",
+      "evidence": "P02 公盘空与 P06 可以舀同时对应黄袖小碟；P08 主角也实际只补一次。"
+    },
+    "anatomy": {
+      "status": "passed",
+      "evidence": "首图和末页近角度两侧下眼对比参照，P07 清楚正侧近貌同人无明显脏斑；读者左右手接物，不画滴漏、无危险工位。"
+    },
+    "physical": {
+      "status": "passed",
+      "evidence": "圆镶盘有橄榄软环与木台承托，小碟有平底，勺握持或卧平；P05 大纸与小纸都承托。"
+    },
+    "continuity": {
+      "status": "passed",
+      "evidence": "同钴墙、木台、一只米白红沿公盘和一个固定软环，紫颜料，灰杏六边小碟，末位黄袖对应；后续未出现第二公盘。"
+    },
+    "typography": {
+      "status": "passed",
+      "evidence": "最终 PNG 全页排版按三行及边框观看，并以 348 像素接触表串读；没有将图内读数用于论证。"
+    },
+    "novelty": {
+      "status": "passed",
+      "evidence": "开放钴棚、直角补领台、三有一无的色料容器，和最近五篇的展签、温室、修补、裁布不同。"
+    }
+  },
+  "defects": [
+    {
+      "status": "closed",
+      "resolution": "R001 的公共盆像巨大拓染水槽且有纹，R002 修为单色调色浅盘。"
+    },
+    {
+      "status": "closed",
+      "resolution": "R005 重复开篇机位，R010 改从老师背后高斜俯拍，短边可见。"
+    },
+    {
+      "status": "closed",
+      "resolution": "R008 迁移仍在颜料台，R011 改独立用尺场景。"
+    },
+    {
+      "status": "closed",
+      "resolution": "R009 比 P06 颜料更像补满，R012 减为盘底的一小块并关掉额外补料的歧义。"
+    }
+  ],
+  "publication_checks": {
+    "actual_douyin_mobile_preview": "pending",
+    "ai_disclosure": "pending",
+    "music_license": "pending",
+    "music_audition": "pending",
+    "published": false
+  }
+}
