@@ -1,0 +1,95 @@
+{
+  "status": "passed",
+  "manifest_sha256": "156421c1da327df6b77123227c07dda7129ee90045a12c8a661b0d2c95f7ee4f",
+  "pages": [
+    {
+      "page": 1,
+      "sha256": "031196b5ee50f43dbbcbb5566b71f09587f372233e8e416ee3e22e53677c699a",
+      "head_neck": "头沿左颈向下微偏看台面，黑色C卷可认。",
+      "shoulders_arms": "一臂折在身前支另一只靠下巴的手，肩肘逻辑一致。",
+      "torso_pelvis": "身体轻前倾并由本人双脚支撑，无贴穿桌角。",
+      "knees_feet": "两裤腿分开，鞋随着膝朝桌角，后鞋被桌小遮。",
+      "ground_support": "两鞋接木地，桌脚接另一准确方向的地面。",
+      "hand_object_contact": "提起的一手触下颌，不握台上的调查卡、幕或兔。",
+      "gaze_object_orientation": "目光落到桌上各道具，人不面向镜头。"
+    },
+    {
+      "page": 2,
+      "sha256": "c5f1b29350c44751d5351da1713f0397ce7d0202056b5eb62a7872715afd27ce",
+      "head_neck": "主角头向卡，右灰蓝人身颈转向来卡区。",
+      "shoulders_arms": "两人人各伸一臂给/接；主角另一手撑台，蓝衣空手在其侧。",
+      "torso_pelvis": "一个站，一个坐于台后；都没有坐入桌板。",
+      "knees_feet": "主角后脚被台挡，前脚落地；蓝衣双鞋进入桌下空间。",
+      "ground_support": "凳脚落木板，人物与桌端各有支撑。",
+      "hand_object_contact": "主角握近边，蓝袖同伴握远边，无额外手指穿插。",
+      "gaze_object_orientation": "两人视线偏纸卡和手，不偏向镜头。"
+    },
+    {
+      "page": 3,
+      "sha256": "efb5605e0a614a02d5ac13de4ba713b63f4f394d14f2d5ced8bb52abfd6b6f03",
+      "head_neck": "主角头转向幕方，蓝衣同伴头沿领口向左前。",
+      "shoulders_arms": "主角双袖自然屈肘分别够上角和侧沿，不重叠；蓝衣手分放台前。",
+      "torso_pelvis": "上身微靠工作桌，蓝衣躯干稳靠后侧。",
+      "knees_feet": "人物下腿被台裁挡，未额外画悬脚。",
+      "ground_support": "两块框脚着桌，薄纸手扶有明确支撑。",
+      "hand_object_contact": "一只手捏帘上角、另一只手接侧边，没穿框；蓝衣手未误抓器材。",
+      "gaze_object_orientation": "两人都朝正在变更的纸面，不看观众。"
+    },
+    {
+      "page": 4,
+      "sha256": "d47bc1ed62d66d9f0203b602e0156d85edfb90dd58987b2c8aca41dfa2ea3500",
+      "head_neck": "一幕两组的空镜为无人画面，没有头颈检查。",
+      "shoulders_arms": "一幕两组的空镜没有人物肩臂动作。",
+      "torso_pelvis": "一幕两组的空镜没有人体重心。",
+      "knees_feet": "一幕两组的空镜没有人物膝脚。",
+      "ground_support": "桌脚接木地，纸幕脚和盘在桌面。",
+      "hand_object_contact": "盒内是真空木底，不把白纸或另一装置误算一面。",
+      "gaze_object_orientation": "高机位让前两工作位、背景唯一纸幕共同可见。"
+    },
+    {
+      "page": 5,
+      "sha256": "d0926b761528ac7f6c2959dc346456745979a261bc8d67c7b4606c020e1542bd",
+      "head_neck": "故意只摄两袖和手，没有头颈可审。",
+      "shoulders_arms": "灰蓝和淡桃两条前臂各自向上，有各自界线。",
+      "torso_pelvis": "躯干被裁掉，无需补记负重或看向。",
+      "knees_feet": "截手镜头未拍膝脚，不假设二人站坐。",
+      "ground_support": "纸与台实际相接，幕脚可见，人物支撑场外。",
+      "hand_object_contact": "两个食指各指一个安全纸面；各手不抓对方案。",
+      "gaze_object_orientation": "用指尖真实方向交代两种不同结果，面部和注视未入镜。"
+    },
+    {
+      "page": 6,
+      "sha256": "918cf91ebf1d5f5ea9a5dc329c44924227008852876a52128f1df9b7ae6e4289",
+      "head_neck": "主角头按颈口自然俯向手边。",
+      "shoulders_arms": "近一臂压卡、远一臂扶框下，袖子区分清楚。",
+      "torso_pelvis": "髋位在台外，身体略前倾且有独立足底支撑。",
+      "knees_feet": "膝脚有桌挡局部，袜边和鞋帽均朝幕桌。",
+      "ground_support": "双足实在木地，桌腿、兔与框都各有接触。",
+      "hand_object_contact": "按卡的手不遮三符号，另一手不穿框或把幕扯起。",
+      "gaze_object_orientation": "目光随近卡与幕之间，动作不暗示两个条件可互换。"
+    },
+    {
+      "page": 7,
+      "sha256": "9c73113ae2ebd8ee3371b56f71d9e6525e3b76ef77437a375a0424835b6b56ea",
+      "head_neck": "来源象征静物为无人画面，没有头颈检查。",
+      "shoulders_arms": "来源象征静物没有人物肩臂动作。",
+      "torso_pelvis": "来源象征静物没有人体重心。",
+      "knees_feet": "来源象征静物没有人物膝脚。",
+      "ground_support": "四片都落蓝面，台面线透视一致。",
+      "hand_object_contact": "确实四个纸形，不重叠制造第五片假象。",
+      "gaze_object_orientation": "无文字标注和发明的原著图解，四件保持并列。"
+    },
+    {
+      "page": 8,
+      "sha256": "0ec39131a27c21de97df6c2f64609a1d8c9d9698f9eedc4ee60fbb18bb08e1fc",
+      "head_neck": "学习迁移的新桌面为无人画面，没有头颈检查。",
+      "shoulders_arms": "学习迁移的新桌面没有人物肩臂动作。",
+      "torso_pelvis": "学习迁移的新桌面没有人体重心。",
+      "knees_feet": "学习迁移的新桌面没有人物膝脚。",
+      "ground_support": "灯座和茶卡、空盒受同一蓝台支撑。",
+      "hand_object_contact": "折卡两边折痕真实搭地，材料两格确实空。",
+      "gaze_object_orientation": "灰蓝空壁无阶段窗、挂画、帘或身份信息，光锥朝两件事。"
+    }
+  ],
+  "scope": "按当前最终PNG实际逐张查验；局部和静物明确标注。"
+}

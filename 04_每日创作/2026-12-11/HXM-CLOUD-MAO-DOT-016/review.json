@@ -1,0 +1,153 @@
+{
+  "status": "passed",
+  "actual_images_viewed": true,
+  "reviewed_at_utc": "2026-12-12T08:46:21.563285+00:00",
+  "plan_sha256": "fa6de359a852e14717cad703e212f779b11e4f0559f7336af39952c7881fdaae",
+  "manifest_sha256": "156421c1da327df6b77123227c07dda7129ee90045a12c8a661b0d2c95f7ee4f",
+  "pages": [
+    {
+      "page": 1,
+      "sha256": "031196b5ee50f43dbbcbb5566b71f09587f372233e8e416ee3e22e53677c699a",
+      "observation": "青衣裤与黄色上衣的主角在桌左看四处；单幕、纸兔、顺序空夹和结尾二稿分开。",
+      "physical_evidence": "双鞋在木地，桌脚和平纸同向，唯一幕框两块平支脚与桌面接。"
+    },
+    {
+      "page": 2,
+      "sha256": "c5f1b29350c44751d5351da1713f0397ce7d0202056b5eb62a7872715afd27ce",
+      "observation": "新版卡三个填充形状可核，左右恰有两只不同成人的接触手。旧纸与蓝夹在同一台前角。",
+      "physical_evidence": "掌抓纸两端，未跨越或穿透；坐者右手边在桌，屈腿在台下。"
+    },
+    {
+      "page": 3,
+      "sha256": "efb5605e0a614a02d5ac13de4ba713b63f4f394d14f2d5ced8bb52abfd6b6f03",
+      "observation": "主角在幕前演示如何扶纸，蓝衣同伴认真看；终版顺序卡圆、方、半圆与已递卡相同。",
+      "physical_evidence": "同一个木框，上沿捏纸角并由另一手扶侧，双脚座在桌；纸弯曲离开框但仍被手和余段控制。"
+    },
+    {
+      "page": 4,
+      "sha256": "d47bc1ed62d66d9f0203b602e0156d85edfb90dd58987b2c8aca41dfa2ea3500",
+      "observation": "画面明确只有一面白幕、一个空储盘和两块不同色垫，数量限制可数。",
+      "physical_evidence": "两块压脚在紫台，储盘底在桌，纸兔纸脚或纸底展片有自身支点。"
+    },
+    {
+      "page": 5,
+      "sha256": "d0926b761528ac7f6c2959dc346456745979a261bc8d67c7b4606c020e1542bd",
+      "observation": "两个人只露前臂，各指不相同的圆兔稿或开拱稿；两张纸没有叠为同一目标。",
+      "physical_evidence": "屏、兔、蓝夹与两草案各自支撑，两个指势从两侧独立进入且没有交叉。"
+    },
+    {
+      "page": 6,
+      "sha256": "918cf91ebf1d5f5ea9a5dc329c44924227008852876a52128f1df9b7ae6e4289",
+      "observation": "回到主角，把顺序卡和幕作为可同时要查的两件东西；实线圆、方、半圆已和第2、3页同组。",
+      "physical_evidence": "一手压卡边，另一手靠唯一木框脚但不抬起；两张大尾稿单独仍在台面。"
+    },
+    {
+      "page": 7,
+      "sha256": "9c73113ae2ebd8ee3371b56f71d9e6525e3b76ef77437a375a0424835b6b56ea",
+      "observation": "半圆蓝面上四个不同裁边的纸样，无字无影幕，正文明确四例并非原文的四类。",
+      "physical_evidence": "半圆载面底边与灰面相接，四片分开成序，柔影稳定。"
+    },
+    {
+      "page": 8,
+      "sha256": "0ec39131a27c21de97df6c2f64609a1d8c9d9698f9eedc4ee60fbb18bb08e1fc",
+      "observation": "完全另一处冷蓝桌台，一盏球形灯照亮空折卡及两格空材料盒，不再是排练室重新拍。",
+      "physical_evidence": "灯柱底座、折卡两脚和材料盘平着桌，相互不穿插。"
+    }
+  ],
+  "transitions": [
+    {
+      "from": 1,
+      "to": 2,
+      "observation": "开场空顺序夹和同室设备留下，下一页拿到新版卡，站位和雾紫台一致。"
+    },
+    {
+      "from": 2,
+      "to": 3,
+      "observation": "从交付旧缺信息到有卡却不会动作，同卡图形不变，换为另一位观看示范。"
+    },
+    {
+      "from": 3,
+      "to": 4,
+      "observation": "演示的独一幕还在；无人镜头显示空盘和两垫，问题由会不会变为物件不足。"
+    },
+    {
+      "from": 4,
+      "to": 5,
+      "observation": "垫旁移到同桌尾稿，唯一幕及兔不变，但这回分别指不同结尾目的。"
+    },
+    {
+      "from": 5,
+      "to": 6,
+      "observation": "两张结尾稿从焦点退居台侧，主角把顺序和动作重新分开凑成可重叠示例。"
+    },
+    {
+      "from": 6,
+      "to": 7,
+      "observation": "从实作桌与同一角色转四片抽象纸，字幕界定历史来源和虚构类别。"
+    },
+    {
+      "from": 7,
+      "to": 8,
+      "observation": "最后从四样纸过渡到不同房间的一件练习卡和一盘空格，把观察带到个人练习。"
+    }
+  ],
+  "criteria": {
+    "depth": {
+      "status": "passed",
+      "evidence": "四个真正异质的缺口有四个不同应对，并说明一人可同时缺两项。"
+    },
+    "hook": {
+      "status": "passed",
+      "evidence": "先认出同一条万能建议会漏事，第三页前已由发消息过渡到做法示范。"
+    },
+    "payoff": {
+      "status": "passed",
+      "evidence": "可落地的是辨缺口，不把努力多少当统一处方；迁移到练习中的下一步与条件。"
+    },
+    "anatomy": {
+      "status": "passed",
+      "evidence": "逐页核头、肩、臂、手与物支撑。两人交接手不互穿，局部镜头不捏造下肢。"
+    },
+    "physical": {
+      "status": "passed",
+      "evidence": "同一纸幕两垫一空盘，动作不许框飞起，影稿/卡均在实物台上。"
+    },
+    "continuity": {
+      "status": "passed",
+      "evidence": "同一雾紫台、纸兔、木架和顺序符号延续；迁移才改变整处空间。"
+    },
+    "typography": {
+      "status": "passed",
+      "evidence": "最终八张三行与签名均看过，P6修订后实际复看，余页哈希一致。"
+    },
+    "novelty": {
+      "status": "passed",
+      "evidence": "与前篇分工交接不同，本篇核心是同类表象下多种性质和可能叠加的缺口。"
+    }
+  },
+  "defects": [
+    {
+      "page": 3,
+      "status": "closed",
+      "problem": "首稿顺序卡一格变空，交付卡的符号失去连续性。",
+      "resolution": "以首稿、P2卡和人物图实做修订，三符号恢复同顺序，手与纸相接成立。"
+    },
+    {
+      "page": 6,
+      "status": "closed",
+      "problem": "导入版第三符号是空拱，和P2/P3半圆不符。",
+      "resolution": "R002让小顺序卡半圆填实，保留大结尾稿的开拱符号，实看终图。"
+    },
+    {
+      "page": 8,
+      "status": "closed",
+      "problem": "原稿复用幕室的窗和书架，迁移不明确。",
+      "resolution": "改为全新深蓝练习桌和无装饰灰蓝墙，保持三物支撑。"
+    }
+  ],
+  "douyin_preview": "pending",
+  "phone_feed_check": "pending",
+  "audio_listening_and_license": "pending",
+  "ai_label_check": "pending",
+  "published": false
+}
