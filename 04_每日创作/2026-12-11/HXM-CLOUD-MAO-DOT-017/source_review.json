@@ -1,0 +1,14 @@
+{
+  "status": "passed",
+  "manual_read": true,
+  "plan_sha256": "c195d69ebaa48b657d664ed2d6013a05a5036a54ce87915e82c5fde6cbd842a4",
+  "primary_source_id": "S03",
+  "source_url": "https://www.marxists.org/chinese/maozedong/marxist.org-chinese-mao-193708.htm",
+  "source_locator": "《毛泽东选集》第1卷《矛盾论》第三节，讨论不同阶段的情形与特点。",
+  "original_context_note": "哲学原著区别发展全程和阶段，阶段内矛盾在彼此关系、各方和变化上有具体特点。",
+  "paraphrase_note": "发展过程内部会因一些矛盾缓和、出现等而有阶段不同；不能只依日期或不看实情。",
+  "modern_application_note": "缺页与试读样册原创虚构；日常阶段重判不穷尽原著的社会历史论证，不改编历史场景。",
+  "limits_note": "原创样册只是提醒不要将过程阶段当作日历。读者的一次回翻不是统计结论，不能用任何单一现象普推所有工作。",
+  "quote_mode": "no_direct_quotes",
+  "direct_quotes": []
+}
