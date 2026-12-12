@@ -1,0 +1,148 @@
+{
+  "status": "passed",
+  "actual_images_viewed": true,
+  "plan_sha256": "4547414c2bba3701a8365f255029f87e3c5f7f8255a7fecd00aa4e111057b0e1",
+  "manifest_sha256": "8c725c99e7dddcc060eca828d4e3fb676157fe898b789ed16a3234858a13f79b",
+  "pages": [
+    {
+      "page": 1,
+      "sha256": "fdd194d84bed9f0b613922c5bd3a8f60e403fc82cd0fe3b01ea04a2b1c879ce5",
+      "observation": "具体反差开篇：灰板空着而篓里正好有三团。",
+      "physical_evidence": "两鞋着地，手自然垂下；笔搁在实边；网篓有地面接触。"
+    },
+    {
+      "page": 2,
+      "sha256": "537d616364b90b554d1a16a99f7323e3088b07f901ae32b690927692ff737a25",
+      "observation": "左侧炭笔拱门未画完，右侧空纸边正被抓皱。",
+      "physical_evidence": "左手压石台上的纸，右手抓一个已起褶的角，一支笔平放。"
+    },
+    {
+      "page": 3,
+      "sha256": "68073a5bd06e2b3398785e870cf1825ea3d96995752bcd43cb7b7d81dc0aeaca",
+      "observation": "三张稿有明确次序；原网篓仍保持三团。",
+      "physical_evidence": "三夹支持三纸；主角朝向图板，双脚和板台都不浮。"
+    },
+    {
+      "page": 4,
+      "sha256": "f6b4152d47fa3c07d7c476ded733aedc39aa737cc2e7c3bd236b0e74243c0369",
+      "observation": "中间色块抢眼但箭头对比偏低，右稿的空处足够辨出深箭头。",
+      "physical_evidence": "同厚度的横纸和三稿中的两只黑夹；左稿边缘出画不是丢失。"
+    },
+    {
+      "page": 5,
+      "sha256": "9ce389ae28df760f4e23cc4e04a95fdd0848aab7849ca4e4ef00576d4cd4e3de",
+      "observation": "在廊口远看仍在同一面板，能更快看见右稿中较深的箭头。",
+      "physical_evidence": "视线越过近景柱，三张纸次序、箭头方向、笔和网篓方位都保留。"
+    },
+    {
+      "page": 6,
+      "sha256": "72c7715107fefe6260395ba58a131e690a008d9bcc34f45f4b9ac168134ce693",
+      "observation": "单独取下第三稿，箭头原位增深，没有把拱门改成别的图。",
+      "physical_evidence": "左手五指自然按纸，右手握一支笔，单笔尖触及箭杆，纸由石面承托。"
+    },
+    {
+      "page": 7,
+      "sha256": "a181a4093a371990631408afa5728241303df5a7852b91a6c5fb4a6735546e58",
+      "observation": "写作迁移：三张示意提词卡给出先列选项再选的动作。",
+      "physical_evidence": "两张平放，一张由右手轻捏；另一只手撑着下巴，正侧面仅近眼可见且下眼干净。"
+    },
+    {
+      "page": 8,
+      "sha256": "82188934e0ffa1561302d7cdaa7e7dbeda16f77f4cf13f886c00485c961124d5",
+      "observation": "只留下第三稿，回扣首图空板但不把候选说成发布成品。",
+      "physical_evidence": "黑夹、两脚拱门和实心右箭头一致；三纸团无增减，双脚有支撑；近远两眼下方与原人物参考对照，无孤立标记。"
+    }
+  ],
+  "transitions": [
+    {
+      "from": 1,
+      "to": 2,
+      "observation": "现时的三团纸切到此前的第一张门稿；大面积空纸与手的揉角解释反差。"
+    },
+    {
+      "from": 2,
+      "to": 3,
+      "observation": "回到现在，保留三张新稿并列，而原来揉坏的三团仍在篓中。"
+    },
+    {
+      "from": 3,
+      "to": 4,
+      "observation": "向前挪镜头看中、右两稿；左稿只见其纸边，中心色块和各自箭头方向保留。"
+    },
+    {
+      "from": 4,
+      "to": 5,
+      "observation": "从图板旁退到廊口，确认亮色不是远处辨识方向的标准。三稿、笔、篓未换位。"
+    },
+    {
+      "from": 5,
+      "to": 6,
+      "observation": "从远看选择转到平台精修：只取下右稿，持笔加深原箭头。"
+    },
+    {
+      "from": 6,
+      "to": 7,
+      "observation": "家中软木桌是写作迁移；三张窄卡仅为独立例子，不是把墙上画稿搬到桌上。"
+    },
+    {
+      "from": 7,
+      "to": 8,
+      "observation": "回到原廊，右稿移至板上中间，黑夹与构图保留，另外两稿不在板上；篓中仍是原三团。"
+    }
+  ],
+  "criteria": {
+    "depth": {
+      "status": "passed",
+      "evidence": "两步起草与评判分别由P02–P03及P04–P06表现，P07迁移到开场白而不承诺一定成功。"
+    },
+    "hook": {
+      "status": "passed",
+      "evidence": "P01手机尺度能同时见空板和三团纸，P02解释动作，P03给出三个保留候选。"
+    },
+    "payoff": {
+      "status": "passed",
+      "evidence": "P08实拍原板剩一份相同构图的图稿，P06说明仍要做正式审稿。"
+    },
+    "anatomy": {
+      "status": "passed",
+      "evidence": "P01/P03/P08全身衣着和落地双脚，P02/P06分别查双手用力与接触，P07检查侧脸。P08两眼下方直接对照角色参考。"
+    },
+    "physical": {
+      "status": "passed",
+      "evidence": "网篮、搭墙靠板及底边放笔有承托，三草稿有夹；写作卡片两张平放、一张手持。"
+    },
+    "continuity": {
+      "status": "passed",
+      "evidence": "P03修补原网篓，P03–P06和P08核对第三稿脚座和箭头方向；出入镜以距离和视角解释。"
+    },
+    "typography": {
+      "status": "passed",
+      "evidence": "最终1086×1448、Yozai 72字号、暖白、青绿强调、细框；逐页大图并另看348像素等比预览，第三稿箭头在远景仍可区分。未做抖音真机预览。"
+    },
+    "novelty": {
+      "status": "passed",
+      "evidence": "代表页对照DOT-046到050各P01/P05。参见策划核对；图板空/满的可辨变化和远近图形验证为本篇独立视觉组合。"
+    }
+  },
+  "defects": [
+    {
+      "status": "closed",
+      "resolution": "P03初稿缺篮，采用R004在原位补三团，复核P01、P03、P05、P08。"
+    },
+    {
+      "status": "closed",
+      "resolution": "P08初稿换夹、拱脚和箭头变化，R010按三稿母图返修，检查P03–P06和P08。"
+    },
+    {
+      "status": "closed",
+      "resolution": "初排的底部留白偏重，最终版按标题+图组做整组留白平衡，画面仍保全。"
+    }
+  ],
+  "publication_checks": {
+    "actual_douyin_mobile_preview": "pending",
+    "ai_disclosure": "pending",
+    "music_license": "pending",
+    "music_audition": "pending",
+    "published": false
+  }
+}
