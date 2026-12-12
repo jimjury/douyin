@@ -1,0 +1,148 @@
+{
+  "status": "passed",
+  "actual_images_viewed": true,
+  "plan_sha256": "3d447aeff432206b615e62da21da47e60f06242e52577ebc6173d5e683799f66",
+  "manifest_sha256": "655091b211fba642a85a0151360e08e428fb5c91e33618cbb1798d1f05086d6d",
+  "pages": [
+    {
+      "page": 1,
+      "sha256": "cc34372f39dd5f300e6501ad9cbe56113afb5fe40e3bfe4c511bf733d3be91d7",
+      "observation": "只完成很短一次，朋友给了长期称号。",
+      "physical_evidence": "三张单紫云纸各有一夹，朱红栅架和桌承托，友人着橙衣倾身夸。"
+    },
+    {
+      "page": 2,
+      "sha256": "9d54bf27674e476493508736d8459e8685f4fb10e37b0b1b5c8a372d7f230627",
+      "observation": "试别项一度像改口，不是别人禁他。",
+      "physical_evidence": "握浅紫卡、指尖碰暖橙卡，蓝灰编织区有小样，不重复摆一张假版画。"
+    },
+    {
+      "page": 3,
+      "sha256": "93b4f38c52b231e6cd3a8258e754736cb2ba67ec8e51814a1c51eccb39ee1fc7",
+      "observation": "自己声明有期限的一试。",
+      "physical_evidence": "两成人坐在暖工作台，淡紫和杏橙空卡分开，主角手落仍可比。"
+    },
+    {
+      "page": 4,
+      "sha256": "f25496e8f968a0ef3ffc637db07d44734a93c0832afb8fbeaa2bb42505def6e2",
+      "observation": "辨认印版过程哪一刻本身吸引他。",
+      "physical_evidence": "没有开始第四张，新视点回想到从三张里掀起一角看原形紫云，软垫垫好。"
+    },
+    {
+      "page": 5,
+      "sha256": "c23063c542287322fa03993b741835130867e79d770b590c1452e22392b0c4f1",
+      "observation": "另一个体验有真实想接着看的东西。",
+      "physical_evidence": "两小束橙白线在台上，衣袖手指橙白行间而不假装会做，安静青灰房间。"
+    },
+    {
+      "page": 6,
+      "sha256": "f905652253754b30319058c4acaca45a3023c1e44960cca09ddfc76a03a80f46",
+      "observation": "保留对同伴的交接承诺而不是中断不管。",
+      "physical_evidence": "三个原纸边交错全数归入浅盘，灰袖扶盘，原架正好三只空夹。"
+    },
+    {
+      "page": 7,
+      "sha256": "8ceab0ba3b428f672df0818d99a7c64cd6c3f0e0b324384322ff7bd24ad2925b",
+      "observation": "另一场景用一次试做代替长期身份。",
+      "physical_evidence": "带镜盖相机在静止桌面，指一口作短约，场所和说话人不同于原工艺。"
+    },
+    {
+      "page": 8,
+      "sha256": "4e8c2ca9e878b0f5ee0ef15189f0b174ace9be7297a8ede75a39ccaca4e5f1c3",
+      "observation": "后续也只选择再试一次，不否定原体验。",
+      "physical_evidence": "织角拿一张橙卡，原架在后仍三夹空，橙衣朋友站旁而非又贴标签。"
+    }
+  ],
+  "transitions": [
+    {
+      "from": 1,
+      "to": 2,
+      "observation": "从三张小试被叫出长期名字，到面对另一项实际停手，反应来自身份压力。"
+    },
+    {
+      "from": 2,
+      "to": 3,
+      "observation": "给‘试这场，到结束再看’的时间边界，没否认朋友赞美。"
+    },
+    {
+      "from": 3,
+      "to": 4,
+      "observation": "回想原三次的同一揭纸动作，具体喜欢比自命职业更可回答。"
+    },
+    {
+      "from": 4,
+      "to": 5,
+      "observation": "从印材的手感换到想知道下一条线的颜色，短试可比较不同动作。"
+    },
+    {
+      "from": 5,
+      "to": 6,
+      "observation": "试新不取消先答应交回的三张，画面把原夹和托盘数对应起来。"
+    },
+    {
+      "from": 6,
+      "to": 7,
+      "observation": "另一个带设备场合先谈一次摄影、再决定可持续，不是说拍完就永远会接。"
+    },
+    {
+      "from": 7,
+      "to": 8,
+      "observation": "回来握橙试卡但空三夹保留旧作的真实去向，既不冒领新身份也不否定过去。"
+    }
+  ],
+  "criteria": {
+    "depth": {
+      "status": "passed",
+      "evidence": "区分暂时观察、长期身份与已对他人作出的可执行承诺；把兴趣判断落具体下个动作。"
+    },
+    "hook": {
+      "status": "passed",
+      "evidence": "起手三张云印带‘未来版画家’，强反差不靠先指责。"
+    },
+    "payoff": {
+      "status": "passed",
+      "evidence": "三个手作完整归还而下一次可试编织，不为转向贬低原版画。"
+    },
+    "anatomy": {
+      "status": "passed",
+      "evidence": "首近两眼下与原角色对照，P02近脸、P05正面、P06稍侧检查；抬纸与托台手真实接触。"
+    },
+    "physical": {
+      "status": "passed",
+      "evidence": "三夹由横绳和赭红支架固定，每张纸藏入托盘后架为空，织样无机器，相机闭镜盖。"
+    },
+    "continuity": {
+      "status": "passed",
+      "evidence": "统一云印形、固定三夹、青衣和橙衣；P02旧架不入画，P06/08 保持空；试卡两色与后续橙选择一致。"
+    },
+    "typography": {
+      "status": "passed",
+      "evidence": "已看八张最终版和348像素接触图，P04明确为原三张的回想，读者不必读画内字。"
+    },
+    "novelty": {
+      "status": "passed",
+      "evidence": "葡萄红短架、三张紫云与青灰织材，非 DOT-059 的整批试印、非 DOT-060 颜料样本对撞。"
+    }
+  },
+  "defects": [
+    {
+      "status": "closed",
+      "resolution": "R002 出现只剩一张的仿原架，R010 移出这台架，数量不重复。"
+    },
+    {
+      "status": "closed",
+      "resolution": "R004 云印有螺旋与尖角，R009 改成三圆峰软紫云相符。"
+    },
+    {
+      "status": "closed",
+      "resolution": "R006 盘内和架上重复三原作，R011 只去后架上的三纸留夹，明确已全接手。"
+    }
+  ],
+  "publication_checks": {
+    "actual_douyin_mobile_preview": "pending",
+    "ai_disclosure": "pending",
+    "music_license": "pending",
+    "music_audition": "pending",
+    "published": false
+  }
+}
