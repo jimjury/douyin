@@ -1,0 +1,148 @@
+{
+  "status": "passed",
+  "actual_images_viewed": true,
+  "plan_sha256": "a30d7a968d46de52331503d11e5b8eb7b2c05cc876042f4131d28757084f040e",
+  "manifest_sha256": "4b4fd0d0085c66ed6d265a0c80c1e71c41a5f10ba3a38c943aa73f9ea8cdf621",
+  "pages": [
+    {
+      "page": 1,
+      "sha256": "83274179c33473dff122117d6f1ffda82e5a5b3bf7c41d71480d9de6f2275ac2",
+      "observation": "小严以不尊重人开始，围裙同伴摊手回应，夹子还没有真正说到。",
+      "physical_evidence": "空朱棕盘、纸堆与木台落稳，照片式全景不过分表演，首脸两侧眼下干净。"
+    },
+    {
+      "page": 2,
+      "sha256": "764e20974f97f1c85520fda627f349e5b8bd2becc25c824606ebaac4ec514bc1",
+      "observation": "另角直接查看待装订纸堆与空盘，证明夹子不在归位处。",
+      "physical_evidence": "厚纸实际贴台，托盘无物，修图移除了错误生成的两夹。"
+    },
+    {
+      "page": 3,
+      "sha256": "58e200b9a900d9338d5fd4071c65c41becc55f988c0ded76cec6e0257f43b86d",
+      "observation": "小严独自在褐色箱旁找过，那张准备一起装订的椅子已经空了。",
+      "physical_evidence": "压条与箱各在固定台上，空椅落地；后面仍是同一纸堆和空盘，无夹或多余人物。"
+    },
+    {
+      "page": 4,
+      "sha256": "934bc7aecdd897bd59319ae977782f0ee8d946ed59b0b9ddb17a481eb4af7f5e",
+      "observation": "他重新说周三借夹和收台没找到，对方才俯身确认自己指什么。",
+      "physical_evidence": "两位成人站稳，一手公开指向托盘，离对方脸及手还有余地。"
+    },
+    {
+      "page": 5,
+      "sha256": "83c275df1b53000708910f0c772428dc6ef0dc7dc5a833cbbe86ac400204f6c7",
+      "observation": "忘记归还的另一人把夹按原位置还回去，问题可协商。",
+      "physical_evidence": "两只小黑线柄夹各自实落朱棕盒底，角色的手不压夹口，其他物品不重复。"
+    },
+    {
+      "page": 6,
+      "sha256": "09725a63572b8591eab93f22c637fe4d1ae3f094bb33c5c764e3a4c170ea4f54",
+      "observation": "下一次临时借前问人、留一句话、用完放原托盘，一次讲清。",
+      "physical_evidence": "俯看的两只夹同型号，旁边有一张空白便签，两个不同袖口中的手各有正常关节。"
+    },
+    {
+      "page": 7,
+      "sha256": "e24f9a809fec04fa6005f58346890a7d93d61bf5c0719bfe0bc5f134eb249e89",
+      "observation": "若有持续伤害可以选择离开或找帮助，不把前段沟通变成义务。",
+      "physical_evidence": "画面是单独的蓝色建筑外干路，人物自然步行，帆布包由肩和手承载。"
+    },
+    {
+      "page": 8,
+      "sha256": "183a6c3b1eeb463ccd4a97ff53a7aa18831dedb681b2e2183da7d33544abbb71",
+      "observation": "后续要借那次，围裙同伴先问，见夹在工作中，达成做完再借。",
+      "physical_evidence": "两只同样线柄夹实际夹着这一摞纸，朱棕盘此刻空着，双方稳站、不挤夹口。"
+    }
+  ],
+  "transitions": [
+    {
+      "from": 1,
+      "to": 2,
+      "observation": "从给人定性切为近看空托盘与未装订实物，保留同台和暖灯。"
+    },
+    {
+      "from": 2,
+      "to": 3,
+      "observation": "从空托盘给出具体后果：回忆独自查箱、旁椅已空、纸还未能完成。"
+    },
+    {
+      "from": 3,
+      "to": 4,
+      "observation": "回到当前说明明确时间、观察和后果，对方来到空盘附近听清物件。"
+    },
+    {
+      "from": 4,
+      "to": 5,
+      "observation": "认清是哪件事后，第一次真的把一对夹放回原托盘，同一暗色线柄。"
+    },
+    {
+      "from": 5,
+      "to": 6,
+      "observation": "从还回物品的动作改为讨论下回做法，原两夹留盘，新增一张留言纸而非新增其他夹。"
+    },
+    {
+      "from": 6,
+      "to": 7,
+      "observation": "约定适用范围之后切到可离开的门廊边界，单幅不重演任何伤害。"
+    },
+    {
+      "from": 7,
+      "to": 8,
+      "observation": "从边界回到共享装订室的事实核验，原盘空而纸被同一对夹压住，先问再借。"
+    }
+  ],
+  "criteria": {
+    "depth": {
+      "status": "passed",
+      "evidence": "把抽象动机辩护换成具体时、物、行为及后果，后续协商只处理所见事件。"
+    },
+    "hook": {
+      "status": "passed",
+      "evidence": "人物对话已变成辩护，首张空托盘提示还有没说出的真正原因。"
+    },
+    "payoff": {
+      "status": "passed",
+      "evidence": "另一人下一次在实际夹子正在用时先开口咨询，等对方用完。"
+    },
+    "anatomy": {
+      "status": "passed",
+      "evidence": "逐页手、眼下和承重检查；小严半蹲两腿有支撑，夹口不压人手。"
+    },
+    "physical": {
+      "status": "passed",
+      "evidence": "纸、椅、托盘、箱和夹各有自然落点，单一物件型号贯穿，安全离开场不画冲突。"
+    },
+    "continuity": {
+      "status": "passed",
+      "evidence": "钴蓝壁、暖灯、朱棕盘固定；夹子在早页缺失、正式归位时出现、末页移到纸堆。"
+    },
+    "typography": {
+      "status": "passed",
+      "evidence": "实际手机尺寸逐页观看，三行居中与强调行清楚，署名不压图。"
+    },
+    "novelty": {
+      "status": "passed",
+      "evidence": "不做归位标签设计或关于失约后怎么恢复信任的故事，重点是可操作的具体陈述和当场归还。"
+    }
+  },
+  "defects": [
+    {
+      "status": "closed",
+      "resolution": "P02 和 P03 移除误生夹件，P03 同时移走多余同伴，保证实际错拿状态。"
+    },
+    {
+      "status": "closed",
+      "resolution": "P05 改为与末页一致的两只线柄夹。P06 改俯视桌面，能数两夹和一纸。"
+    },
+    {
+      "status": "closed",
+      "resolution": "P07 拒绝多镜头版，改用真实单幅走离工坊。"
+    }
+  ],
+  "publication_checks": {
+    "platform_preview": "pending",
+    "ai_disclosure": "pending",
+    "music_license": "pending",
+    "music_audition": "pending"
+  },
+  "published": false
+}
