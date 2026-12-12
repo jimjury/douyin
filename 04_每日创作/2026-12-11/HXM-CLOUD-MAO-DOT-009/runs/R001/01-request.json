@@ -1,0 +1,25 @@
+{
+  "page": 1,
+  "attempt": "R001",
+  "tool": "image_gen.imagegen",
+  "prompt": "One new square 1:1 warm colored-pencil picture for an illustrated growth essay, full bleed, tactile paper matte, no writing. Exact protagonist identity from the attached sheet, 23-year-old stylized adult about 3.3 heads tall, black C curl, ochre long sweatshirt worn over cream collar, teal rolled trousers, cream/teal low canvas sneakers. Protagonist sits supported on ONE low matte aubergine stool at left of a light fog-gray rounded waist-high hobby table in independent small muted-lavender classroom craft display alcove, looking worried at a tiny single ivory folded cardstock museum name-sign mockup that has flopped onto its light-grey foam-board base. This is a harmless miniature paper model, no signage or letters. One small oxblood RED binder clip lies loose, visibly flat on the right of foam base, not attached. BOTH hands on his own knees, complete shoes visible flat on the light gray floor, table and stool have honest contact. Burgundy single clip exact one, no additional sheets; in background a faint rounded pale lilac opening, new clean scene, no clock or rows of colored files, no other people or body parts. No numbers, labels, logo, borders.",
+  "input_refs": [
+    {
+      "path": "09_系列/毛选解读_卡通青年/02_资产/人物/CHAR-XIAOHE-CARTOON-V1/reference.png",
+      "sha256": "ef04419f6c26081269bc72eb954b0fd40f24e4783cbc42e46c7b3e7d9794381f"
+    }
+  ],
+  "model": null,
+  "seed": null,
+  "task_id": null,
+  "called_at_utc": "2026-12-12T03:11:28.251Z",
+  "adopted": false,
+  "result": "output_received",
+  "output_path": "runs/R001/01-output.png",
+  "output_sha256": "5346d9cd1208f39e0045ee6a69377932b9b9438d5f3e54bd21be93e09eb1370f",
+  "output_pixel_size": [
+    1254,
+    1254
+  ],
+  "first_preview_observation": "初版未失败，纸还呈三角；夹亦不在灰板。"
+}
