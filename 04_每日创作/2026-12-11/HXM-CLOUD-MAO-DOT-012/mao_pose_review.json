@@ -1,0 +1,95 @@
+{
+  "status": "passed",
+  "manifest_sha256": "9ea947e870ecebb898bee26360de6fdb4fb0a58d37be2d39a1ed938042678604",
+  "pages": [
+    {
+      "page": 1,
+      "sha256": "94010675fbddd07e8dccda3d0ab25e34b1b97db2219ed612f10639d41eec7c12",
+      "head_neck": "本页为单一纸稿的俯镜，无人物头颈入画。",
+      "shoulders_arms": "本页为单一纸稿的俯镜，无肩臂伸握动作。",
+      "torso_pelvis": "本页为单一纸稿的俯镜，无身体重心承担。",
+      "knees_feet": "本页为单一纸稿的俯镜，没有膝脚落点。",
+      "ground_support": "平桌承载纸稿与笔，木纹连续。",
+      "hand_object_contact": "纸沿在台面，笔未进入画面中的叶片。",
+      "gaze_object_orientation": "画稿正上端向右弯，深色笔在其右下侧。"
+    },
+    {
+      "page": 2,
+      "sha256": "01184719a3fd6a799dbfe50d32387fdec95a8df26ef20f851f7b5d27cd876cda",
+      "head_neck": "黑卷发头部随探看的姿势微低，颈与衣领相连。",
+      "shoulders_arms": "两肩随上身下倾，一前臂屈向台缘，另臂自然下垂。",
+      "torso_pelvis": "躯干从髋部稍前倾，裤腰明确，未趴在桌上。",
+      "knees_feet": "浅鞋足底两侧都着地，膝部分开，没有交叉穿透。",
+      "ground_support": "地毯在两脚同一平面，足底与桌脚均稳。",
+      "hand_object_contact": "前手指到桌缘但没压叶稿，下垂手没有抓握物。",
+      "gaze_object_orientation": "两眼及面部朝斜下方的叶稿，头不朝镜头。"
+    },
+    {
+      "page": 3,
+      "sha256": "9fb690b254bedd7aacdbed902cf50722e156a51c103efbb673c5a86b2f270942",
+      "head_neck": "本页为门口看墙上的远镜，无人物头颈入画。",
+      "shoulders_arms": "本页为门口看墙上的远镜，无肩臂伸握动作。",
+      "torso_pelvis": "本页为门口看墙上的远镜，无身体重心承担。",
+      "knees_feet": "本页为门口看墙上的远镜，没有膝脚落点。",
+      "ground_support": "墙板固定在墙面，地板纹理衔接门槛。",
+      "hand_object_contact": "唯一夹子覆盖象牙纸上沿，纸并无悬空边。",
+      "gaze_object_orientation": "从左门沿朝中间墙板，右弯叶形方向延续。"
+    },
+    {
+      "page": 4,
+      "sha256": "323c4a2a924cfd034e8106db34320293530187339528a59b7c3d73b25188b4fe",
+      "head_neck": "本页为同一壁挂稿的局部，无人物头颈入画。",
+      "shoulders_arms": "本页为同一壁挂稿的局部，无肩臂伸握动作。",
+      "torso_pelvis": "本页为同一壁挂稿的局部，无身体重心承担。",
+      "knees_feet": "本页为同一壁挂稿的局部，没有膝脚落点。",
+      "ground_support": "软木背景托住纸面，画稿没有无来源漂浮。",
+      "hand_object_contact": "两处墨痕贴纸；没有手、夹或工具干扰观察。",
+      "gaze_object_orientation": "保留向右指的叶边与斜干，一眼定位原部位。"
+    },
+    {
+      "page": 5,
+      "sha256": "557b035a5832785d383243a1ad2358f717a1269a3ac60d257249e71b0d3e8637",
+      "head_neck": "头从露出的颈口前倾，黑发C卷与人物稿一致。",
+      "shoulders_arms": "一肩和屈肘沿笔杆，一肩及另一条前臂伸至纸角。",
+      "torso_pelvis": "腰以下被桌面取景裁去，上身从侧后向纸稿倾。",
+      "knees_feet": "本页有意为桌面半身，没有声称脚或膝入画。",
+      "ground_support": "台面承载纸、前臂、帽与粗笔，腿支撑不在镜内。",
+      "hand_object_contact": "右手围住细笔，笔尖落近斜叶脉；左手压在空白角不遮两脉。",
+      "gaze_object_orientation": "眼和面部斜向笔端，笔杆指向纸上而非抬离。"
+    },
+    {
+      "page": 6,
+      "sha256": "b4cf698f5b72d9da618192a90e5f22b605099d4bb26b4decd6a0a29aee50a682",
+      "head_neck": "本页为同一修订稿的远近两种视角，无人物头颈入画。",
+      "shoulders_arms": "本页为同一修订稿的远近两种视角，无肩臂伸握动作。",
+      "torso_pelvis": "本页为同一修订稿的远近两种视角，无身体重心承担。",
+      "knees_feet": "本页为同一修订稿的远近两种视角，没有膝脚落点。",
+      "ground_support": "左墙板和纸夹承纸，右软木边承纸。",
+      "hand_object_contact": "左纸夹位于稿顶；右叶脉线贴纸，未作悬浮符号。",
+      "gaze_object_orientation": "先看左门框，右近镜保留相同左干右叶的方向。"
+    },
+    {
+      "page": 7,
+      "sha256": "bc6ae51365f6734fb19885c0c824b3ba912a4cd885fee74b2c85351b25aa2f5a",
+      "head_neck": "本页为原著类比说明的静物，无人物头颈入画。",
+      "shoulders_arms": "本页为原著类比说明的静物，无肩臂伸握动作。",
+      "torso_pelvis": "本页为原著类比说明的静物，无身体重心承担。",
+      "knees_feet": "本页为原著类比说明的静物，没有膝脚落点。",
+      "ground_support": "薄册与陶挡落在同一台面，左侧卡片的底边在台面。",
+      "hand_object_contact": "赤陶竖边与书面接触，台面支持各物。",
+      "gaze_object_orientation": "侧光在白片右后留下自然阴影，不是第二种颜色的书。"
+    },
+    {
+      "page": 8,
+      "sha256": "c537d584ba349699181b1515266e4a1aed62f1ddf72653bd459f9c368bcb73e1",
+      "head_neck": "本页为会议模拟的台面构图，无人物头颈入画。",
+      "shoulders_arms": "本页为会议模拟的台面构图，无肩臂伸握动作。",
+      "torso_pelvis": "本页为会议模拟的台面构图，无身体重心承担。",
+      "knees_feet": "本页为会议模拟的台面构图，没有膝脚落点。",
+      "ground_support": "圆木桌承担两张纸，椅面和腿都在桌沿以外。",
+      "hand_object_contact": "两张平纸与桌面相接，没有重复笔和挂板。",
+      "gaze_object_orientation": "两条线由两选项收至一个图形，横向视角清楚。"
+    }
+  ],
+  "scope": "按当前最终PNG实际逐张查验；局部和静物明确标注。"
+}

@@ -1,0 +1,57 @@
+{
+  "status": "file_and_record_checks_passed",
+  "scope": "Evidence structure and hashes only; not automatic semantic/visual proof, platform or music approval",
+  "plan_sha256": "e7c0b1f93bc636a6fa023248a291e2d26d44bf27dc75bb868c16fca7f3a3bd23",
+  "manifest_sha256": "9ea947e870ecebb898bee26360de6fdb4fb0a58d37be2d39a1ed938042678604",
+  "pages": [
+    {
+      "page": 1,
+      "file": "01.png",
+      "sha256": "94010675fbddd07e8dccda3d0ab25e34b1b97db2219ed612f10639d41eec7c12",
+      "raw_sha256": "40ccf2f09d9f86342cad624135dae2d0639b86d9ed7641897f21c21d50483a1d"
+    },
+    {
+      "page": 2,
+      "file": "02.png",
+      "sha256": "01184719a3fd6a799dbfe50d32387fdec95a8df26ef20f851f7b5d27cd876cda",
+      "raw_sha256": "91de655dad9efc3caf56f508c5b57a54e680dcacdb01d7ee860fade895ee0431"
+    },
+    {
+      "page": 3,
+      "file": "03.png",
+      "sha256": "9fb690b254bedd7aacdbed902cf50722e156a51c103efbb673c5a86b2f270942",
+      "raw_sha256": "8ff480fca80f8b6eaff9bb57c768621c7a3cf0c91e57dea9cbd93b26b84f24d1"
+    },
+    {
+      "page": 4,
+      "file": "04.png",
+      "sha256": "323c4a2a924cfd034e8106db34320293530187339528a59b7c3d73b25188b4fe",
+      "raw_sha256": "8d82f5ab23929e276e5ed369bfab7407796390f32b9dcf326d71ddece4ba9e89"
+    },
+    {
+      "page": 5,
+      "file": "05.png",
+      "sha256": "557b035a5832785d383243a1ad2358f717a1269a3ac60d257249e71b0d3e8637",
+      "raw_sha256": "d522d6bf39b0afe846088b1a86ff3d410134fa1d81be18b17338b5f95c12c6a4"
+    },
+    {
+      "page": 6,
+      "file": "06.png",
+      "sha256": "b4cf698f5b72d9da618192a90e5f22b605099d4bb26b4decd6a0a29aee50a682",
+      "raw_sha256": "2f451956e7fb190fd29b922c8a52daba08c53e3d1db67f124aa9c6b6748fa558"
+    },
+    {
+      "page": 7,
+      "file": "07.png",
+      "sha256": "bc6ae51365f6734fb19885c0c824b3ba912a4cd885fee74b2c85351b25aa2f5a",
+      "raw_sha256": "fed615deb2916cf22dbdd3e3cc7ab8b34d8963ccfed942fb0be4a5698e45a1bf"
+    },
+    {
+      "page": 8,
+      "file": "08.png",
+      "sha256": "c537d584ba349699181b1515266e4a1aed62f1ddf72653bd459f9c368bcb73e1",
+      "raw_sha256": "dd3d8cdee1e80d68814866089e3b706caf1730583add168197dc16e3a98adcfa"
+    }
+  ],
+  "published": false
+}

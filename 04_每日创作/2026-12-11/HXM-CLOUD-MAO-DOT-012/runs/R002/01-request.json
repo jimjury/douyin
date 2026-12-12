@@ -1,0 +1,20 @@
+{
+  "page": 1,
+  "attempt": "R002",
+  "tool": "image_gen.imagegen",
+  "prompt": "Brand-new square 1:1 unlettered illustration on warm off-white paper, richly textured broad colored-pencil strokes and thin dark contour, softly muted sand and mineral indigo, no glossy gradients. Overhead view on a plain light sand wooden drawing desk. ONE slightly upright portrait ivory drawing sheet is the main subject. On it, draw ONE stylized fern leaf with a tip curved distinctly to the right, alternating small pointy leaflets, single flat dark navy outline, and a few short dark navy inside veins. The dark navy outer silhouette is consistently bold and legible. In one identifiable small zone just right of center, two short nearly parallel interior veins have separate stems and visible separate tips, but their very thick navy midsegments touch so the thin strip of ivory between them is exactly what disappears there. This localized deliberate line-width problem must be visible without a zoom inset. Leave the rest of the sheet naturally uncluttered. A single thick navy unbranded felt-tip marker lies off the paper to its lower right, casting a soft, convincing shadow. No second pen, no second page/leaf, no real plant, no people or hands, no writing, symbols, branding or borders. Single close overhead view, no collage or arrow. Consistent cozy handmade editorial illustration, full bleed.",
+  "input_refs": [],
+  "model": null,
+  "seed": null,
+  "task_id": null,
+  "called_at_utc": "2026-12-12T08:12:08.443Z",
+  "adopted": false,
+  "result": "output_received",
+  "output_path": "runs/R002/01-output.png",
+  "output_sha256": "93282bc98e70a29c3cc3a1cfda7dd276e2825d3bc1789a7f02fbdcbd0ceadca9",
+  "output_pixel_size": [
+    1254,
+    1254
+  ],
+  "first_preview_observation": "最早的母图有效，但这次不做最终成片原图；用其作真实输入，生成保留叶轮廓与右中墨桥的R003。"
+}
