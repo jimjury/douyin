@@ -1,0 +1,95 @@
+{
+  "status": "passed",
+  "manifest_sha256": "438acc981096c99149b217e457c8f9d753095ecae1b6837ab0f271aadff7da63",
+  "pages": [
+    {
+      "page": 1,
+      "sha256": "de22f23d7cd5f2bb4f2b557ffea376c82659874653840682d0f1c7cc714bec7f",
+      "head_neck": "主角黑C新领口露颈，头低向两纸不朝镜头。",
+      "shoulders_arms": "两臂分别把手放观察区边，肩宽自然。",
+      "torso_pelvis": "腰线到台外，上身适量俯，不倚灯。",
+      "knees_feet": "本近景没有拍出膝足，均在裁幅下。",
+      "ground_support": "两纸、灯脚和前掌有各自承台；人物足底不入画。",
+      "hand_object_contact": "两手分开扶桌，均未压灰纸或灯杆。",
+      "gaze_object_orientation": "主角双眼向样纸，脸与暖灯不重叠。"
+    },
+    {
+      "page": 2,
+      "sha256": "48b7a5a9e19712c5bfba1063f54059684334bcd72ec7491307153056beb12a41",
+      "head_neck": "核四张旧记录的台面画面是无人道具，无头颈入画。",
+      "shoulders_arms": "核四张旧记录的台面画面无人物或肩臂。",
+      "torso_pelvis": "核四张旧记录的台面画面不涉及人物重心。",
+      "knees_feet": "核四张旧记录的台面画面没有可见膝足。",
+      "ground_support": "一盏台灯立于海盐色平面，四参考卡平放。",
+      "hand_object_contact": "四张各有独立边，不冒出第五张或另一盏。",
+      "gaze_object_orientation": "浅灰晕线方向一致，更强调同一个照角。"
+    },
+    {
+      "page": 3,
+      "sha256": "97118f22d4ea036bfa57f58d851b67720a348f4ad59b4a93c0ef2392d9e35715",
+      "head_neck": "两光范围的俯景是无人道具，无头颈入画。",
+      "shoulders_arms": "两光范围的俯景无人物或肩臂。",
+      "torso_pelvis": "两光范围的俯景不涉及人物重心。",
+      "knees_feet": "两光范围的俯景没有可见膝足。",
+      "ground_support": "两小盘平靠海盐蓝桌，实际可看盘内侧。",
+      "hand_object_contact": "只左一叠，右整块露底；不复画第四个光源。",
+      "gaze_object_orientation": "冷光左和暖光右明显，两个同盘是条件不同。"
+    },
+    {
+      "page": 4,
+      "sha256": "bd9eff68faae52e2d99923b519b7743e1840e879a81fd0c2b9a6d68aad073dc8",
+      "head_neck": "保持四次的双光对照是无人道具，无头颈入画。",
+      "shoulders_arms": "保持四次的双光对照无人物或肩臂。",
+      "torso_pelvis": "保持四次的双光对照不涉及人物重心。",
+      "knees_feet": "保持四次的双光对照没有可见膝足。",
+      "ground_support": "两边各自显示同台面上的纸，不扮成浮层。",
+      "hand_object_contact": "上两灰样辨边型，下面两浅小卡为观察记录。",
+      "gaze_object_orientation": "缺角/圆角在两个镜头左/右方位相同，避免光变与换纸混淆。"
+    },
+    {
+      "page": 5,
+      "sha256": "3a13b01131e7638cfd2d70bbea68cd124c52902778f7c1c54f40dff11079b993",
+      "head_neck": "头随眼看托，黑发与原盖领一致。",
+      "shoulders_arms": "两肩向台前两位置伸臂，左近袖右远袖各有肘。",
+      "torso_pelvis": "躯干左挺右侧倾些，腰以下在画幅外。",
+      "knees_feet": "没有膝脚画入，不虚构下肢状态。",
+      "ground_support": "现有两纸及新盘、灯脚均由实台支撑。",
+      "hand_object_contact": "左前掌停在原对上沿之外，右手只捏新托边。",
+      "gaze_object_orientation": "双眼朝新对，未按旧缺口认它。"
+    },
+    {
+      "page": 6,
+      "sha256": "f442e49fec3a9b4bbf7d201c29d1d62a0aece0c67cc4ad014c5a2e3c8de50d32",
+      "head_neck": "保留混淆情况的摆样是无人道具，无头颈入画。",
+      "shoulders_arms": "保留混淆情况的摆样无人物或肩臂。",
+      "torso_pelvis": "保留混淆情况的摆样不涉及人物重心。",
+      "knees_feet": "保留混淆情况的摆样没有可见膝足。",
+      "ground_support": "灯圆底与两托独立贴于同一桌面。",
+      "hand_object_contact": "纹样无尺寸夸大或装饰性合并，原小夹夹白纸。",
+      "gaze_object_orientation": "暖池聚左新对；原灰色对在右留作对照。"
+    },
+    {
+      "page": 7,
+      "sha256": "bbb4e5ea8ad7aeb764fbda7c0739b41a4916ded8e08f9162199d641a49d141db",
+      "head_neck": "出处的深色墙框是无人道具，无头颈入画。",
+      "shoulders_arms": "出处的深色墙框无人物或肩臂。",
+      "torso_pelvis": "出处的深色墙框不涉及人物重心。",
+      "knees_feet": "出处的深色墙框没有可见膝足。",
+      "ground_support": "透明框挂在墙，内纸底贴浅木架条。",
+      "hand_object_contact": "单张夹框，玻璃反光不遮实际纸面。",
+      "gaze_object_orientation": "窗光从左照略暖，面框没有可读书名。"
+    },
+    {
+      "page": 8,
+      "sha256": "01d7fe3d85d39e3824ea31a76d98a70dc55430ded0263ab1ad7c1456b0c44a73",
+      "head_neck": "听力小迁移是无人道具，无头颈入画。",
+      "shoulders_arms": "听力小迁移无人物或肩臂。",
+      "torso_pelvis": "听力小迁移不涉及人物重心。",
+      "knees_feet": "听力小迁移没有可见膝足。",
+      "ground_support": "耳罩能靠重力在实桌落稳，两个条各有阴影。",
+      "hand_object_contact": "两条并存无文字数据，不是个人声音或真实波形。",
+      "gaze_object_orientation": "已换深案与耳机，旧灯与灰片没有复用。"
+    }
+  ],
+  "scope": "按当前最终PNG实际逐张查验；局部和静物明确标注。"
+}
