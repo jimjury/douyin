@@ -1,0 +1,15 @@
+{
+  "status": "passed",
+  "manual_read": true,
+  "plan_sha256": "a710146e2f99b0da08bb8bde823b6a100c2545fe624f86299778314c09b5e442",
+  "primary_source_id": "S02",
+  "source_url": "https://www.marxists.org/chinese/maozedong/marxist.org-chinese-mao-193707.htm",
+  "edition_check_url": "https://www2.scut.edu.cn/party_org/2012/1229/c3210a67040/page.htm",
+  "source_locator": "《毛泽东选集》第1卷《实践论》（1937年7月），认识返回实践、思想和方案在过程中受限制而修正两段。",
+  "original_context_note": "在当时的社会与组织实践讨论中，文章分辨了有一个认识或方案，和实际把认识放回有关过程进行检验这两件事。",
+  "paraphrase_note": "形成方案后需要实际应用并看预期结果；条件和结果不合时，认识可能继续修正。",
+  "modern_application_note": "查虚构照片、只补折边上的纸夹、保留两轮记录和检查发材料条件是本篇现代应用，不代言原著，也不是历史细节。",
+  "limits_note": "本篇是微型纸样虚构，不涉及真实结构安全，也不证明补一步能普遍成功。完整执行而相近条件下仍失败，应重新评估方案，不能无限怪执行。",
+  "quote_mode": "no_direct_quotes",
+  "direct_quotes": []
+}
