@@ -1,0 +1,140 @@
+{
+  "status": "passed",
+  "actual_images_viewed": true,
+  "plan_sha256": "5b44930a9e0be69a9bbca6a8b32070517bf73758c2a8bffbea68f52f835bc4b5",
+  "manifest_sha256": "b5aece0e7eca7c7a04aecdaa7f0d7b16a0f90d7636a30c45c6a8e67573943553",
+  "pages": [
+    {
+      "page": 1,
+      "sha256": "ccc05a11e3521591ff18d71285909d5e6f5c6e597619212e40bf6ca38e1dcf11",
+      "observation": "小严坐在灰凳左边已道了第三次歉，穿棕红外套的朋友只是向下看手机。",
+      "physical_evidence": "正面两下眼可见范围干净，独立白纸袋、酒红包、折角卡各在实际凳面，两人脚落在平地。"
+    },
+    {
+      "page": 2,
+      "sha256": "f5a410ce8a687ac5fe97a745dcdaeb1c9857662519e4c0c0335b342c104e0320",
+      "observation": "从侧角能看出朋友在留意自己的灰手机，并未和主人公发生冲突。",
+      "physical_evidence": "凳、青蓝窗框、红报刊窗位置相合，主人公双手只在自己身前。"
+    },
+    {
+      "page": 3,
+      "sha256": "b5b9bed9b5f3695706795e41a6da908425829f433f890070ef8c1003175c4a24",
+      "observation": "小严把手里的黄卡放低，改问在等什么，原来低着头的朋友抬起看他。",
+      "physical_evidence": "单张卡由手握着，手机由她持，白袋在两人之间的石凳。"
+    },
+    {
+      "page": 4,
+      "sha256": "e98efeb79e0db92407b2bd13804d7815bfcbc60c2087e63738df2343e4f2d590",
+      "observation": "朋友解释她在等家里回复，主人公的视线落到他拿着的时刻卡。",
+      "physical_evidence": "红色帆布袋由肩臂承载，只有一只灰手机，后景固定蓝亭和折纸袋。"
+    },
+    {
+      "page": 5,
+      "sha256": "8e0171d20c96a2dee7ca8e58b40cd60caf4c95d4f15cc8e5284267269a568f8b",
+      "observation": "两人在报窗旁面对真实的路线纸，说明哪一件是小严未经允许做的。",
+      "physical_evidence": "修改后木台有一米白折纸、一张 ochre 黄卡；背景凳上只有白纸袋，未重复黄卡。"
+    },
+    {
+      "page": 6,
+      "sha256": "f3392b93ae63c63804565cf14a99ab2eeff7ac8a633af5679b508807189a8cac",
+      "observation": "她选择在蓝亭等直达车，两人停在同一站外并未改线。",
+      "physical_evidence": "原候车座和白袋仍在，手握小黄卡，脚在干铺地，没有进入临水区域。"
+    },
+    {
+      "page": 7,
+      "sha256": "6e411ac5392f4e5e09877510d5ec15468bd4b0ed8561c9400164c75f0a60ab20",
+      "observation": "回到长凳，朋友重新安静，主人公这次问要不要陪等。",
+      "physical_evidence": "棕红衣友把手机放低，小严一手轻开，够不到对方，把同几件物品落到有支撑的凳面。"
+    },
+    {
+      "page": 8,
+      "sha256": "ebb281bb5b2c8002363c373681f1669b86491c6899aa7b47ebf465e742b5f97b",
+      "observation": "最后两人安静并坐，不需要第四次道歉，肩背朝远处。",
+      "physical_evidence": "同一低石凳、纸袋、深红提袋和黄卡各只一件，视线所向隔亭框、过宽路再到远处水面。"
+    }
+  ],
+  "transitions": [
+    {
+      "from": 1,
+      "to": 2,
+      "observation": "开场以反复道歉的旁白配两人异向视线，下一页让无人接话的手机观察更清楚。"
+    },
+    {
+      "from": 2,
+      "to": 3,
+      "observation": "主角从猜测转为询问，不从朋友手里夺手机，仍保留原候车亭和各自手势。"
+    },
+    {
+      "from": 3,
+      "to": 4,
+      "observation": "开放询问接到当事人的实际回答，黄卡开始把情绪和另一个行为区分开。"
+    },
+    {
+      "from": 4,
+      "to": 5,
+      "observation": "由等回复的解释前进到替人选线的确认，补救不是为没做的事情道歉。"
+    },
+    {
+      "from": 5,
+      "to": 6,
+      "observation": "从纸上的选项回到安全候车区域，原站亭仍在，两人停在她选的路线点附近。"
+    },
+    {
+      "from": 6,
+      "to": 7,
+      "observation": "从站亭外的明确线路选择转为实际同坐，面对再度沉默采用询问陪伴。"
+    },
+    {
+      "from": 7,
+      "to": 8,
+      "observation": "原有沉默不被新台词打断，换成背向广景，白纸袋同两人都留在凳上。"
+    }
+  ],
+  "criteria": {
+    "depth": {
+      "status": "passed",
+      "evidence": "区分朋友独立等待家中回复和主人公确实没问就替她选线，前者不认领，后者还回决定。"
+    },
+    "hook": {
+      "status": "passed",
+      "evidence": "首图对方还在看手机，第三次道歉的旁白立刻展示猜测多于观察。"
+    },
+    "payoff": {
+      "status": "passed",
+      "evidence": "在候车亭原凳重新安静坐下，没有第四次道歉也没有强求对方说不介意。"
+    },
+    "anatomy": {
+      "status": "passed",
+      "evidence": "检查首个脸部的可见眼下、灰手机接触、双脚站稳，以及结尾背面腿脚与凳面的关系。"
+    },
+    "physical": {
+      "status": "passed",
+      "evidence": "人物均在宽且无积水的干地，远处有隔开河边的栏，所有纸袋、纸卡和手提包有落点。"
+    },
+    "continuity": {
+      "status": "passed",
+      "evidence": "蓝框黄顶、灰石凳、候车袋、酒红布包和同一张折角黄卡贯穿，衣着与视线保持。"
+    },
+    "typography": {
+      "status": "passed",
+      "evidence": "检查实际 8 页手机缩图，三行文字都易分辨，短片不遮人脸、手或物证。"
+    },
+    "novelty": {
+      "status": "passed",
+      "evidence": "把情绪原因与自己可确认的行为分开，需要给回路线决定，区别于只练开放询问或道歉不索取安慰。"
+    }
+  },
+  "defects": [
+    {
+      "status": "closed",
+      "resolution": "P05 原图有两处近似黄卡，保留窗台唯一的黄卡并移除凳上重复物，原纸袋不动。"
+    }
+  ],
+  "publication_checks": {
+    "platform_preview": "pending",
+    "ai_disclosure": "pending",
+    "music_license": "pending",
+    "music_audition": "pending"
+  },
+  "published": false
+}
