@@ -1,0 +1,147 @@
+{
+  "status": "passed",
+  "actual_images_viewed": true,
+  "reviewed_at_utc": "2026-12-12T10:44:05.725027+00:00",
+  "plan_sha256": "5cae914d3d0bb4a7e38209973afae48279ac001f887fe4b7089525ef574b83d4",
+  "manifest_sha256": "53ac0d0bb2007cc4174d0a7d25cad97c18f0a3087441f72e4badf8d9a0427865",
+  "pages": [
+    {
+      "page": 1,
+      "sha256": "42ff823e67129ebb5b1389c7ec0661aa90fa681027d67e5b9f99ef006a8c622e",
+      "observation": "烟蓝壁和紫灯下主角托一空说明板，右试读者开掌问；两浅木托各有近色书签。",
+      "physical_evidence": "板底在木槽，两人手分别贴板边及本子，原纸外缘无字。"
+    },
+    {
+      "page": 2,
+      "sha256": "311d70ce3ba97adf3bb358e654bb35dee6ee6ac9c427ae385ff858bc4c2edbc5",
+      "observation": "两木托只是相近颜色的叠纸，近端一只暗紫袖手未取任何书签。",
+      "physical_evidence": "托槽内纸叠坐实，悬臂手靠桌近侧上方，没有穿纸。"
+    },
+    {
+      "page": 3,
+      "sha256": "ade726215ffd69f74f896e6fc6c671caafc894108bb47932a062ea945089680d",
+      "observation": "左前样有穿孔及橙绳，右前样干净无孔；同一外观邻托保留，单手从左边取。",
+      "physical_evidence": "两个立槽撑住纸样，手确实捏着左叠的一片露边，前样未被拿走。"
+    },
+    {
+      "page": 4,
+      "sha256": "4eb853dfca032f8f68fa96546c7f2be8f370da88f4efc046b25c60c1ab15afd2",
+      "observation": "实照式近景左样顶孔穿橙线，右样顶头完整，旁边一长方淡色说明纸。",
+      "physical_evidence": "两书签各有木底槽；橙线在孔内收拢再出，说明纸与绒布贴合。"
+    },
+    {
+      "page": 5,
+      "sha256": "c1835843b814b418096e465d7df1262153643847656abb959edbba297683c0dd",
+      "observation": "灰蓝小计时器黑屏、书签退后，没有人排队。文字说没有计时，没有问所有人。",
+      "physical_evidence": "计时器坐于独立垫上，无操作光和可读数值；空说明纸与槽有判断界线。"
+    },
+    {
+      "page": 6,
+      "sha256": "359445c8785b325e1b10d89418b8ce245cdb9ede18cb762ca3f29bc376fba18c",
+      "observation": "黄色主角把紫标题片真实抬起，奶白底稿尚在、蓝紫书签样件和橙绳留在近托。",
+      "physical_evidence": "引入的新纸片手持生影，另一掌轻按底稿一边；台面不穿手。"
+    },
+    {
+      "page": 7,
+      "sha256": "d5d3df31cf20047cc7d79a21410ce5f8cd10c0ab19a43704b78358ad1c7c8084",
+      "observation": "档案木盒不是立架，一张米白页在暗绿衬面内。正文明确非越短越好。",
+      "physical_evidence": "有限侧光，盒盖由后铰挂住，盒底落绿毡、纸不浮。"
+    },
+    {
+      "page": 8,
+      "sha256": "1bc8dac6c239256a8f1efe750479373104c2e5fa0cb05435f1a88ad647a0c4f7",
+      "observation": "独立苔蓝练习桌，两方框一缺边一闭合，三卷浅纹纸和小玻璃压片。",
+      "physical_evidence": "草图和卷纸落台，压片在纸角，不见壁灯、人物或书签工作位。"
+    }
+  ],
+  "transitions": [
+    {
+      "from": 1,
+      "to": 2,
+      "observation": "同台两叠，从写法被问转到实际没法辨穿绳孔；两木托及紫墙灯衔接。"
+    },
+    {
+      "from": 2,
+      "to": 3,
+      "observation": "新增两个立样而保留原托，手从一旁停住到左叠实际挑选；不是将书签颜色改了。"
+    },
+    {
+      "from": 3,
+      "to": 4,
+      "observation": "推近同一穿孔与无孔样，进入具体报告句而非把实样移走了。"
+    },
+    {
+      "from": 4,
+      "to": 5,
+      "observation": "离开新改动的句子到没测时间，关屏支持不臆报排队速度，背景样仍在。"
+    },
+    {
+      "from": 5,
+      "to": 6,
+      "observation": "标题卡抬起，保留底稿与样件，词可删而事实没有消失。"
+    },
+    {
+      "from": 6,
+      "to": 7,
+      "observation": "从现代台面切到档案盒出处的无字环境，不称原作者在发书签。"
+    },
+    {
+      "from": 7,
+      "to": 8,
+      "observation": "到独立练习工作台，具体形状差别提醒什么变化可验证，不把这个当测分。"
+    }
+  ],
+  "criteria": {
+    "depth": {
+      "status": "passed",
+      "evidence": "被试读问具体一步；还原原状与改变，写可核事实并加未测限制。"
+    },
+    "hook": {
+      "status": "passed",
+      "evidence": "体验升级的写作习惯引出明确反问，前三屏具体到是否能穿线。"
+    },
+    "payoff": {
+      "status": "passed",
+      "evidence": "移走大词，读者仍知道两叠立样、孔能预先辨认。"
+    },
+    "anatomy": {
+      "status": "passed",
+      "evidence": "两半身与两个局部手实际检查方向、边缘和接触，画外未瞎填。"
+    },
+    "physical": {
+      "status": "passed",
+      "evidence": "木立槽、纸绳、托卡、屏计时器和档案盒均有真实相对接触。"
+    },
+    "continuity": {
+      "status": "passed",
+      "evidence": "两托同位及相似色；穿线/完整端贯穿后半实样，最后确实换场。"
+    },
+    "typography": {
+      "status": "passed",
+      "evidence": "八张成片逐读，无文字裁截，底签与主体不争。"
+    },
+    "novelty": {
+      "status": "passed",
+      "evidence": "和前作好意成效、说明具体证据均区别在报告写法与词义校验。"
+    }
+  },
+  "defects": [
+    {
+      "page": 7,
+      "status": "closed",
+      "problem": "初稿出处物与邻篇演示架重合。",
+      "resolution": "实际保留原稿用为纸纹参考，改作低横木盒，终图无立架。"
+    },
+    {
+      "page": 8,
+      "status": "closed",
+      "problem": "首图把原来两人和壁灯带入迁移场。",
+      "resolution": "真实用图再画只保留练习纸、三卷、压片。新桌独立，无人和同台道具。"
+    }
+  ],
+  "douyin_preview": "pending",
+  "phone_feed_check": "pending",
+  "audio_listening_and_license": "pending",
+  "ai_label_check": "pending",
+  "published": false
+}
