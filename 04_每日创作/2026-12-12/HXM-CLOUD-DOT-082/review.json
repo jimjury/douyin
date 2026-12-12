@@ -1,0 +1,144 @@
+{
+  "status": "passed",
+  "actual_images_viewed": true,
+  "plan_sha256": "7c3bd8498c8cbe7741087a0f46d84e6ade33b8990752ca0e7bb3b006d5a66d7c",
+  "manifest_sha256": "7a3a1bed16523b15a7228394df5f764a375c20f4a22511fdda9e4b515f226d39",
+  "pages": [
+    {
+      "page": 1,
+      "sha256": "6abd69cbee315782d790da38e1a41e9eb88115a2f667146d23756395f67ce8d6",
+      "observation": "丝绳平槽中可看到一长一短，读者的疑问和精确对照同时出现。",
+      "physical_evidence": "两绳同原点，图标长度原 100 与 50+25=75，脸眼下干净。"
+    },
+    {
+      "page": 2,
+      "sha256": "4820f1972bdb5a8abe6ed7bb71d9b4e968e44367346a3ef8494075c1f24fddc9",
+      "observation": "原来的一百厘米由独立标尺给出，原绳统一纯靛蓝，不把视觉段误认成拼接。",
+      "physical_evidence": "长绳全落槽，镜头裁去远端，减掉的一半在下方的校准图标为 50。"
+    },
+    {
+      "page": 3,
+      "sha256": "a10b3055c5047f9ac4be9c1b0ea54673b9d76351aa360d4b3be6731b6e080b7d",
+      "observation": "减去后桌上只剩原长的一半，下一步基线换成五十。",
+      "physical_evidence": "单段钝头绳平落凹槽，图中同时保留原长 100 和现长 50。"
+    },
+    {
+      "page": 4,
+      "sha256": "1cc23c29130d99f3ba8cea17ceb1d587e8bbf0220b32311353316b0f414e13ae",
+      "observation": "将现有蓝段和将加的橙色短段分开放到同端，表示取当时的一半得到 25。",
+      "physical_evidence": "俯拍无人无文字，同起点有解释性；精确 50 橙增 25 由标尺下图而不是仿真纹理给出。"
+    },
+    {
+      "page": 5,
+      "sha256": "2b8dd4f0922a6f5a0f10ef924b2bf1bfead142704e88a1ca5cbbc9dadbef5c3a",
+      "observation": "两段前绳接上，仍比后方原绳短，100 和 75 的缺口可查。",
+      "physical_evidence": "前合绳蓝段、橙段接触原槽，独立等比例图给出其差为 25 cm。"
+    },
+    {
+      "page": 6,
+      "sha256": "509f6fc3fc3435abe0ff52caa34416f27928bcf1cc417154047fd2b9e1bed774",
+      "observation": "要还原，叠加的量必须和现在的一段同长，对齐一对现有及替代绳。",
+      "physical_evidence": "两段木槽内端头相近、自然手不拉扯，排版分成原有 50 和补 50。"
+    },
+    {
+      "page": 7,
+      "sha256": "f69a1796b12bb8691950dcba8df95019a62656011eb5e9457e087fef95527c4a",
+      "observation": "先记录每次百分比从哪个量起算，不用一看见同数就相抵。",
+      "physical_evidence": "手上的短札和笔实有托支，下方标尺先从 100 再从 50。"
+    },
+    {
+      "page": 8,
+      "sha256": "bc07e715209c6d06896e8b0d41f812f427bb88cba3339ad7e78c48c41d3026d8",
+      "observation": "末页单幅复盘蓝长和橙短；大小关系清楚，回指各是一半但基数不同。",
+      "physical_evidence": "接近二比一的实物在同槽从同端放置，独立图给出准确 50 与 25。"
+    }
+  ],
+  "transitions": [
+    {
+      "from": 1,
+      "to": 2,
+      "observation": "从未够到终点的疑问回到完整的一百这一初始量。"
+    },
+    {
+      "from": 2,
+      "to": 3,
+      "observation": "先减的是原来长度的一半，由原始整体到短一段，画面不能把它误作原长。"
+    },
+    {
+      "from": 3,
+      "to": 4,
+      "observation": "现有长度是 50，下一步的一半只在这 50 之内取，纸下示意固定单位。"
+    },
+    {
+      "from": 4,
+      "to": 5,
+      "observation": "由单独的 25 子段接到当前 50，出现总长 75，保持同一零点。"
+    },
+    {
+      "from": 5,
+      "to": 6,
+      "observation": "图示差 25 是相对原始 100；要从减完的 50 回到 100 则需加 50。"
+    },
+    {
+      "from": 6,
+      "to": 7,
+      "observation": "说明两种不同问题后，下一次先确认每步目前的起点。"
+    },
+    {
+      "from": 7,
+      "to": 8,
+      "observation": "记录起点回到两种一半的直接复照，蓝橙两短段明确不一样。"
+    }
+  ],
+  "criteria": {
+    "depth": {
+      "status": "passed",
+      "evidence": "两次所谓一半是 100 和 50 的一半，不能当作相同量；恢复差值从当前值另算。"
+    },
+    "hook": {
+      "status": "passed",
+      "evidence": "开场实际看到绳子不等长，同时有同端点规范图，打开故事需要回答的问题。"
+    },
+    "payoff": {
+      "status": "passed",
+      "evidence": "不只是不能抵消，还给从 50 真回 100 需要加现长一整份。"
+    },
+    "anatomy": {
+      "status": "passed",
+      "evidence": "核对首脸与手接槽、脚站位，未出现剪刀或悬空承重。"
+    },
+    "physical": {
+      "status": "passed",
+      "evidence": "全是钝预裁绳，平槽与支托充分，分离段和接段可辨。"
+    },
+    "continuity": {
+      "status": "passed",
+      "evidence": "靛蓝作当前基段或原绳，橙作为另加的一段，计量由统一零点、统一像素长度保证。"
+    },
+    "typography": {
+      "status": "passed",
+      "evidence": "完成整套手机缩图检查，三行可读，下图标签与标尺不重叠，各线长度精确。"
+    },
+    "novelty": {
+      "status": "passed",
+      "evidence": "不是同绝对增量比例差的组间比较，而是同对象连续变化时基数会换，额外比较恢复所需。"
+    }
+  },
+  "defects": [
+    {
+      "status": "closed",
+      "resolution": "第一和第五页从悬起和过短的候选改为约四分之三的平槽双绳，绝对尺寸由独立绘制。"
+    },
+    {
+      "status": "closed",
+      "resolution": "第二页统一长蓝原绳；第四页移除误生英语标注；第六与末页减少非对照样品，保留数量隐喻准确。"
+    }
+  ],
+  "publication_checks": {
+    "platform_preview": "pending",
+    "ai_disclosure": "pending",
+    "music_license": "pending",
+    "music_audition": "pending"
+  },
+  "published": false
+}
