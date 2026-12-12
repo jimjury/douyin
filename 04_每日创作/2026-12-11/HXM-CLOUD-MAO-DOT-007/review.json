@@ -1,0 +1,153 @@
+{
+  "status": "passed",
+  "actual_images_viewed": true,
+  "reviewed_at_utc": "2026-12-12T03:03:42.090943+00:00",
+  "plan_sha256": "b1c62b60c0eec9b1cf6bcd70b93db2a58eedd2dec47afab70ff5f939cf7b8f1e",
+  "manifest_sha256": "080f153991c171296b1271777da46175d50ed888672ef6b3ded4837b1c69352f",
+  "pages": [
+    {
+      "page": 1,
+      "sha256": "b59d513ce78453998d872c93b95d8efc3a90e676864b9dd527e1f79c927aae9f",
+      "observation": "首屏两套说法打架，弯桥就在视线内；不是画结果很好而文字说有疑问。",
+      "physical_evidence": "两个薄橙圆片靠在纸弧底，两座压住木面，青年双脚独立承重。"
+    },
+    {
+      "page": 2,
+      "sha256": "899fa77bd3d4113dd72eab76a0e6d1b353bcbf314ec78621e8e6a18471c19159",
+      "observation": "试前同一方桌上空载，两薄片在盘内等待；横条在绿线以上。",
+      "physical_evidence": "两端纸条接座顶，浅棕托盘落木面不遮右方座。"
+    },
+    {
+      "page": 3,
+      "sha256": "b7328fcbf1b9f0961e9e149ce71e965ea76c4649420f154c3a05bd20d0650248",
+      "observation": "同景演绎如果下落越线会怎样：以虚线图而非实物证据代入。",
+      "physical_evidence": "桌面与前页对应；两紫块都各有完整的底边与阴影。"
+    },
+    {
+      "page": 4,
+      "sha256": "36bc4f5ea8c49961b5619b7416a353d4e937457b305814485f89d5992079c5ec",
+      "observation": "斜俯视两片放进单条纸中部，同一绿带和右边空盘，紧贴试的过程。",
+      "physical_evidence": "松开后手和纸有可见空隙；纸贴方块，圆片贴纸。"
+    },
+    {
+      "page": 5,
+      "sha256": "bb8165098f5bea9a1e7c3b88409056f91c064e6a5644358694ba02e654058bc0",
+      "observation": "回第3页的机位，纸弧已替代虚线，清楚比绿线低，两个圆片都在。",
+      "physical_evidence": "与第2、3页一样的两紫座、背板、安稳桌脚；杆和圆片没被另一个道具撑起。"
+    },
+    {
+      "page": 6,
+      "sha256": "02084c5f91e3c8a7caa6ed24f1657da1e62aadcc8bc42ab871cfae0d0200243e",
+      "observation": "一边独立保留黄边卡，另一边翻开新本；折样在后，留给另一次小试。",
+      "physical_evidence": "右手拇指与指背捏住新页，旧卡不被盖，折纸下沿靠台。"
+    },
+    {
+      "page": 7,
+      "sha256": "2e497201698947c36fc3cfe7b85e97493d3906651e546c0226311fe59f0da2a0",
+      "observation": "独立空白布面开本供出处页，正文清楚区分原著与自创画线。",
+      "physical_evidence": "中缝串线连页，书封落布产生自然阴影，不是历史影像。"
+    },
+    {
+      "page": 8,
+      "sha256": "97c6dec06cc154ce7c7f4ea18cd6824dc7aa889463f8110a69528ce1684e959e",
+      "observation": "具体迁移到复习：同类新题错更多才换回；两沓题卡与一张试前记纸对应。",
+      "physical_evidence": "蓝窗灰架，四灰腿接地，书与纸影都落同木平面。"
+    }
+  ],
+  "transitions": [
+    {
+      "from": 1,
+      "to": 2,
+      "observation": "从封面的冲突切回试前；同一个紫座、绿带、橙片，橙片先平放到侧盘。"
+    },
+    {
+      "from": 2,
+      "to": 3,
+      "observation": "保持同机位的两座和板，实物直条暂换虚线，不误当已经得出结论。"
+    },
+    {
+      "from": 3,
+      "to": 4,
+      "observation": "抽象虚线切回斜角放片，米白板、紫座、橙片着地的角色连续。"
+    },
+    {
+      "from": 4,
+      "to": 5,
+      "observation": "从放件到侧向判定，两片仍在同一纸凹上，不需要人物再托住。"
+    },
+    {
+      "from": 5,
+      "to": 6,
+      "observation": "结果不重写成有弹性；用上一张黄边旧卡和准备另一张新页表现不同试次。"
+    },
+    {
+      "from": 6,
+      "to": 7,
+      "observation": "室内工艺桌换独立灰布书源；文字标明自造判据。"
+    },
+    {
+      "from": 7,
+      "to": 8,
+      "observation": "从原著意译走到比较复习法，用同类新题讲出具体的改判条件。"
+    }
+  ],
+  "criteria": {
+    "depth": {
+      "status": "passed",
+      "evidence": "前3页把两套有利说法限制为可见标准；第4页保留条件，第5页保留反例，第6页另起新纸。"
+    },
+    "hook": {
+      "status": "passed",
+      "evidence": "首屏用弯或不弯都道成功提出一个可被具体回答的问题。"
+    },
+    "payoff": {
+      "status": "passed",
+      "evidence": "末页直接举迁移准则，同类新题错更多就换回，不以内心变熟告诉自己成功。"
+    },
+    "anatomy": {
+      "status": "passed",
+      "evidence": "全身与两页手部均逐帧查眼、颈、肩胯、腕指及姿势，局部照分别记录。"
+    },
+    "physical": {
+      "status": "passed",
+      "evidence": "纸两端和紫座、载荷和纸、夹与卡、灰桌四腿彼此有支撑。"
+    },
+    "continuity": {
+      "status": "passed",
+      "evidence": "第2/3/5页明确同一机位的无载、虚线、纸弧；第4页高视角把注意放到真实道具量。"
+    },
+    "typography": {
+      "status": "passed",
+      "evidence": "1086×1448八页逐看Yozai 72字号，同三行、边距一致、青绿收尾，没有溢框或假字。"
+    },
+    "novelty": {
+      "status": "passed",
+      "evidence": "紫座、纸桥、绿线和橘木工艺台不复用近五篇的红窗、回执和阅览台。"
+    }
+  },
+  "defects": [
+    {
+      "page": 1,
+      "status": "closed",
+      "problem": "初版眼睛向上，绿线高过桥座。",
+      "resolution": "R002视线压回纸桥，绿带下移并留出同纸弧的距离。"
+    },
+    {
+      "page": 2,
+      "status": "closed",
+      "problem": "初版空纸条已经在绿线下。",
+      "resolution": "R002参照第3页保留同机位，让横纸条高过绿线，两片仍在盘中。"
+    },
+    {
+      "page": 5,
+      "status": "closed",
+      "problem": "初版线高，和同机位不对应。",
+      "resolution": "R002保留第3页的同一背板及位置，把虚线换成载两个橙片的真实纸弧。"
+    }
+  ],
+  "douyin_preview": "pending",
+  "phone_feed_check": "pending",
+  "audio_listening_and_license": "pending",
+  "ai_label_check": "pending",
+  "published": false
+}
