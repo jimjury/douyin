@@ -1,0 +1,140 @@
+{
+  "status": "passed",
+  "actual_images_viewed": true,
+  "plan_sha256": "0458cd5a3c480381b113e7296e63053e0e8fd45a0a62a02b72046e47285034a3",
+  "manifest_sha256": "7e5487b8da0456bd282c42810a0419068c89ed3fe60c27fe35c6572519e87be0",
+  "pages": [
+    {
+      "page": 1,
+      "sha256": "8f0bd73eee17795cea23d6a2b181a70c794086b2f88ee8e7d9990bed6be904eb",
+      "observation": "挪一处却仍不能交作正确。",
+      "physical_evidence": "灰绿软线只由橙门接圆钮再上屋，蓝门槽口只有浅色底印而未接。"
+    },
+    {
+      "page": 2,
+      "sha256": "7eb81116ac9698074eaf4fa11706f76b09d724ec8474220e2e16562fc9cfb5ec",
+      "observation": "错对象的路线内部确实是通的。",
+      "physical_evidence": "俯拍可追一条完整的绳从左入口绕到圆钮再向上，不越路径、不增加第二条绳。"
+    },
+    {
+      "page": 3,
+      "sha256": "a9be8aec4484891d63062ee0ce6fbcf6988408179ad8b5bbd23786691324658d",
+      "observation": "同伴问起点，主角才发现自己只查过过程。",
+      "physical_evidence": "杏褐背心手势到右蓝门，青衣人手中只有橙门抄记，板上线仍接橙。"
+    },
+    {
+      "page": 4,
+      "sha256": "562f569aa4de908682e5500a699e40b65066c399a8ad066e062638e9ab651863",
+      "observation": "核真实题的入口，而不是重抄出错内容。",
+      "physical_evidence": "眼睛读原蜜墙平卡，钴蓝方门与同一灰绿图标由金夹托在卡上；本页的第3题是定稿配文。"
+    },
+    {
+      "page": 5,
+      "sha256": "3f24813b34280154d5ad79b9bd5bb479f275ca974a477dabee0037d2ac85bf0e",
+      "observation": "两张输入的不同是起点。",
+      "physical_evidence": "左侧原题横米卡、金夹、方蓝门和灰绿小屋同上页，右牛皮抄记孤立橙圆形，未把另一题写进图内。"
+    },
+    {
+      "page": 6,
+      "sha256": "8c32015849c8c138cedc021261e822e8a0c87ed92dce37b98b96bb449db3e8c0",
+      "observation": "设对蓝门后仍逐段复核。",
+      "physical_evidence": "橙门没人动只留浅路痕，右蓝门真正连上圆钮，上半依旧一根连续绳到原屋。"
+    },
+    {
+      "page": 7,
+      "sha256": "8de577284507521e4a31d6c37b5e5adce33efba90bd49e49981652cd611baa53",
+      "observation": "换框尺寸前先点对稿件。",
+      "physical_evidence": "两个待选稿件都在台上，左窄叶画和右宽灰屋画，空框未更改，指尖在左稿。"
+    },
+    {
+      "page": 8,
+      "sha256": "586c16ba91240ec2b80b826246d22b43d4d3c96cbda7d3f627f66b8af1b6b276",
+      "observation": "回到同一上方小屋，完成复核。",
+      "physical_evidence": "在右侧蓝门通全段的新配置，主角手移到最终小屋，验了连通，两人看同一板。"
+    }
+  ],
+  "transitions": [
+    {
+      "from": 1,
+      "to": 2,
+      "observation": "低斜镜头的返工到高俯检查，橙门的路线真实能经过圆点到小屋。"
+    },
+    {
+      "from": 2,
+      "to": 3,
+      "observation": "从自己查到了经过点转入同伴对右入口的提示，仍保留错误原线。"
+    },
+    {
+      "from": 3,
+      "to": 4,
+      "observation": "线没直接被换，先到源任务挂板重新确认蓝起点，区别于同伴指点代替原文。"
+    },
+    {
+      "from": 4,
+      "to": 5,
+      "observation": "原版横卡能按上图复认，抄记以橙色圆门明确不同输入。"
+    },
+    {
+      "from": 5,
+      "to": 6,
+      "observation": "完成源输入核对后再独立调整蓝前段，并保有要复核的公共段。"
+    },
+    {
+      "from": 6,
+      "to": 7,
+      "observation": "迁移到另一类原件不符，先确认选的是窄幅，再核尺寸。"
+    },
+    {
+      "from": 7,
+      "to": 8,
+      "observation": "从迁移回到原图舞台，将正确入口和顺通终点同时验证。"
+    }
+  ],
+  "criteria": {
+    "depth": {
+      "status": "passed",
+      "evidence": "错误起点下过程可能对，不能以结果形式顺或细节完成判定原题已经答对；先核任务，再核推理。"
+    },
+    "hook": {
+      "status": "passed",
+      "evidence": "首图返工手、走得通的路径和不匹配的提问并列，不只讲粗心。"
+    },
+    "payoff": {
+      "status": "passed",
+      "evidence": "橙走得通、蓝才是本题、蓝也实际通到原小屋三件都画清，末页回到第一块板。"
+    },
+    "anatomy": {
+      "status": "passed",
+      "evidence": "首近脸两侧眼下按角色原图复看，无额外痕点；手指悬于圆点和屋沿，转到工作台的手指与原左图相对。"
+    },
+    "physical": {
+      "status": "passed",
+      "evidence": "浅方板压在台面，两门同各自浅槽，一个路绳不过圆点外杜撰节点，卡扣在纸沿，只有薄线代表未铺分支。"
+    },
+    "continuity": {
+      "status": "passed",
+      "evidence": "同一橙圆/蓝方门、固定圆钮和屋顶物，左口到右口换起点，后半原路形连续；油印卡号由文字提供不在插图渲染。"
+    },
+    "typography": {
+      "status": "passed",
+      "evidence": "最终8页检查、348px排版连读，P02摆路、P07简句改文重审，数字3/8在清晰定稿字层，而非画内假字。"
+    },
+    "novelty": {
+      "status": "passed",
+      "evidence": "蜜色多孔板、深紫台和绳地图，双入口合流小屋的题物映射与近期的门检、配色、斜撑、纸偶和乐器不同。"
+    }
+  },
+  "defects": [
+    {
+      "status": "closed",
+      "resolution": "R005 的源卡竖版且方门成实色块，与挂板不同；R009 保留紫台并复现源卡横姿、双符号和上夹，右为独立橙抄记。"
+    }
+  ],
+  "publication_checks": {
+    "actual_douyin_mobile_preview": "pending",
+    "ai_disclosure": "pending",
+    "music_license": "pending",
+    "music_audition": "pending",
+    "published": false
+  }
+}
