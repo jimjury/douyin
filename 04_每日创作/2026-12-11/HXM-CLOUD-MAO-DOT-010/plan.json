@@ -1,0 +1,342 @@
+{
+  "id": "HXM-CLOUD-MAO-DOT-010",
+  "title": "知道得更多以后，行动为什么还停在旧版本",
+  "source_topic_id": "MAO-DOT-010",
+  "status": "draft",
+  "editorial": {
+    "topic_key": "MAO-DOT-010",
+    "reader_problem": "新信息自己已经知道，继续沿用原来会发出错误指引的默认来源。",
+    "central_claim": "新安排核实以后，改掉下一次默认发出旧结果的入口，再看实际交付。",
+    "mechanism": "知道消息的人可以解释新入口，但其他人从默认源领纸和打印，还是会发出旧内容。试用新版只修部分传递，旧版本仍从默认渠道出来，需改变真正发放处。",
+    "transfer": "答疑发现旧快速回复有错，改掉实际调用的那条模板，留历史版本但不把旧版留在默认位置；下一条发出后核对。",
+    "boundary": "两个走练、入口及纸上图符都是原创虚构或无字示意；真实路线先核场地许可，观察结果不推广为所有人都会找对，也不提供实际门禁或安全指引。",
+    "content_positioning": {
+      "primary_pillar": "阅读与经典启发",
+      "growth_problem": "人知道最新安排，打印出的纸却还是旧版。",
+      "reader_change": "新安排核实以后，改掉下一次默认发出旧结果的入口，再看实际交付。",
+      "positive_value_evidence": "实际发放架只留新版，找得到旧稿但不是随手拿到。"
+    },
+    "tag_selection": [
+      {
+        "tag": "毛选",
+        "evidence": "第7页交代出自实践与认识关系的讨论。"
+      },
+      {
+        "tag": "做事方法",
+        "evidence": "第5、6页查默认发放，保留历史并切换现用入口。"
+      }
+    ]
+  },
+  "scenes": [
+    {
+      "id": "A",
+      "world": "邮黄白后勤室，单窄窗、黄地砖、象牙打印机、同一浅绿领用筐。"
+    },
+    {
+      "id": "B",
+      "world": "虚构图书活动场地，双门水平对列，左正门蓝灰架，右侧门走廊亮。"
+    },
+    {
+      "id": "C",
+      "world": "米布与浅窗光单独书源。"
+    },
+    {
+      "id": "D",
+      "world": "湖蓝工位独立静物，不复用折页或两门。"
+    }
+  ],
+  "props": [
+    {
+      "id": "old",
+      "identity": "旧版象牙折页，正向靛蓝标记"
+    },
+    {
+      "id": "new",
+      "identity": "新版浅杏绿标记折页，方向侧转"
+    },
+    {
+      "id": "tray",
+      "identity": "一只橄榄绿领用筐"
+    },
+    {
+      "id": "printer",
+      "identity": "杏白打样机，纸受托槽支撑"
+    },
+    {
+      "id": "archive",
+      "identity": "单独灰纸档案匣"
+    },
+    {
+      "id": "book",
+      "identity": "无史料文字的浅米开本"
+    },
+    {
+      "id": "keyboard",
+      "identity": "湖蓝键盘无品牌与一份不带文字的消息模板"
+    }
+  ],
+  "pages": [
+    {
+      "page": 1,
+      "lines": [
+        "我能讲清楚换了入口。",
+        "可按下打印时，",
+        "出来的还是旧版本。"
+      ],
+      "scene_id": "A",
+      "scene": "A 平视打样台：角色双脚踩浅黄地砖，右掌从出纸页的近边接一张，左掌扶台；半身到鞋，纸仍由托槽支撑，墙上不能两扇相冲突的通道图。",
+      "protagonist_visible": true,
+      "reader_gain": "人知道最新安排，打印出的纸却还是旧版。",
+      "next_reason": "核实际入口，不根据口头印象更换。",
+      "deletion_cost": "不能看见信息与默认产出分开。"
+    },
+    {
+      "page": 2,
+      "lines": [
+        "我核过当天的安排。",
+        "临时开放的是侧门，",
+        "正门的指引已经不适用。"
+      ],
+      "scene_id": "B",
+      "scene": "B 空大厅远景：临时、正门两个横向靠同墙的开口各自可辨，正门处仅一只蓝灰活动牌侧放，侧门走廊亮，安全出口不被堵，不画危险行为。",
+      "protagonist_visible": false,
+      "reader_gain": "当天临时侧门在用，新的安排已核。",
+      "next_reason": "找到旧内容从哪个位置拿走。",
+      "deletion_cost": "随便改路线，缺当天支持。"
+    },
+    {
+      "page": 3,
+      "lines": [
+        "我口头总说走侧门。",
+        "可新来的同事，",
+        "还是从旧模板打印。"
+      ],
+      "scene_id": "A",
+      "scene": "A 俯视手边：同一白色纸夹内，两种封面的缩略卡一前一后，旧版本置在默认拿起处，旁边新狭条没有改变它的顺序。无名单无乱码。",
+      "protagonist_visible": false,
+      "reader_gain": "大家口头知道，纸夹默认仍旧。",
+      "next_reason": "先改两份试印并让别人自己看。",
+      "deletion_cost": "不知道下一次的错误在哪里自动重现。"
+    },
+    {
+      "page": 4,
+      "lines": [
+        "先给两张测试稿换一处：",
+        "首页就说走侧门。",
+        "我不在旁边补解释。"
+      ],
+      "scene_id": "A",
+      "scene": "A 布置：新折页放在橄榄绿浅筐，正面仅清楚的右转符号，不把示意当实际现场引导。青年右手摆放、左手压筐边，台面承重，脚底可见。",
+      "protagonist_visible": true,
+      "reader_gain": "两份样稿的第一眼指侧门，没人在旁指。",
+      "next_reason": "看读旧新两份的人分别到哪里。",
+      "deletion_cost": "无法判断换纸后的实际反应。"
+    },
+    {
+      "page": 5,
+      "lines": [
+        "看新版的人找对了。",
+        "另一个拿的是旧版，",
+        "还是走回了正门。"
+      ],
+      "scene_id": "B",
+      "scene": "B 独立并列：同大厅两次虚构低风险走练，纸张封面形状和两个出入口各一致；两人都不用真名或拍脸；不把两次演练说成因果试验。",
+      "protagonist_visible": false,
+      "reader_gain": "旧入口继续发旧稿，仍然有人走回前厅。",
+      "next_reason": "换掉发放入口，旧稿单独归档。",
+      "deletion_cost": "容易把一次试用改善当作问题已经消失。"
+    },
+    {
+      "page": 6,
+      "lines": [
+        "我换的是发放入口。",
+        "旧稿移进档案，",
+        "这一版从同一个地方领。"
+      ],
+      "scene_id": "A",
+      "scene": "A 侧向清楚对照：橄榄绿浅筐只留新版，旧封套放在分离的封闭档案盒，标记颜色不同；不能把旧稿盖上新页又留在筐里。开本与盒都在台上，有正常落影。",
+      "protagonist_visible": false,
+      "reader_gain": "实际发放架只留新版，找得到旧稿但不是随手拿到。",
+      "next_reason": "拿产物和原著观点分开。",
+      "deletion_cost": "只改文档内容，没改重复生成旧结果的入口。"
+    },
+    {
+      "page": 7,
+      "lines": [
+        "《实践论》谈实践检验。",
+        "对我来说，",
+        "得把发出的那张纸改掉。"
+      ],
+      "scene_id": "C",
+      "scene": "C 远离工作台：中性米布开本，浅窗光；不画原著引号，不重用 #009 灰板、红夹。",
+      "protagonist_visible": false,
+      "reader_gain": "原著谈实践检验，本情境看默认发出去的是哪张纸。",
+      "next_reason": "迁移到工作里复用的快捷回复。",
+      "deletion_cost": "把原著错读成管理模板教程。"
+    },
+    {
+      "page": 8,
+      "lines": [
+        "换成答疑也是一样。",
+        "如果错答案仍在快捷键里，",
+        "知道改法，还得真换那条。"
+      ],
+      "scene_id": "D",
+      "scene": "D 独立迁移：湖蓝工作位键盘和一个简短无字消息模板轮廓，一个空笔架；不复用公告折页和两扇门图。",
+      "protagonist_visible": false,
+      "reader_gain": "回去真改回复缓存，不只知道正解。",
+      "next_reason": "兑现首屏从懂到实际发出的变化。",
+      "deletion_cost": "少第二场景的操作转移。"
+    }
+  ],
+  "story_review": {
+    "status": "passed",
+    "manual_read": true,
+    "hook_candidates": [
+      {
+        "id": "A",
+        "lines": [
+          "我能讲清楚换了入口。",
+          "可按下打印时，",
+          "出来的还是旧版本。"
+        ],
+        "why": "一张打印出的旧稿直接显示知道新安排与真正输出不同。"
+      },
+      {
+        "id": "B",
+        "lines": [
+          "又有一个人转错门。",
+          "问题不在忘了消息，",
+          "而在发给他的那张纸。"
+        ],
+        "why": "事件清楚，但第一眼缺为什么没换的物证。"
+      },
+      {
+        "id": "C",
+        "lines": [
+          "下一次我不在场，",
+          "新做法还会出现吗？"
+        ],
+        "why": "迁移强但太抽象，没见发出的纸。"
+      }
+    ],
+    "selected_hook_id": "A",
+    "beats": [
+      {
+        "page": 1,
+        "reader_gain": "人知道最新安排，打印出的纸却还是旧版。",
+        "next_reason": "核实际入口，不根据口头印象更换。",
+        "deletion_cost": "不能看见信息与默认产出分开。"
+      },
+      {
+        "page": 2,
+        "reader_gain": "当天临时侧门在用，新的安排已核。",
+        "next_reason": "找到旧内容从哪个位置拿走。",
+        "deletion_cost": "随便改路线，缺当天支持。"
+      },
+      {
+        "page": 3,
+        "reader_gain": "大家口头知道，纸夹默认仍旧。",
+        "next_reason": "先改两份试印并让别人自己看。",
+        "deletion_cost": "不知道下一次的错误在哪里自动重现。"
+      },
+      {
+        "page": 4,
+        "reader_gain": "两份样稿的第一眼指侧门，没人在旁指。",
+        "next_reason": "看读旧新两份的人分别到哪里。",
+        "deletion_cost": "无法判断换纸后的实际反应。"
+      },
+      {
+        "page": 5,
+        "reader_gain": "旧入口继续发旧稿，仍然有人走回前厅。",
+        "next_reason": "换掉发放入口，旧稿单独归档。",
+        "deletion_cost": "容易把一次试用改善当作问题已经消失。"
+      },
+      {
+        "page": 6,
+        "reader_gain": "实际发放架只留新版，找得到旧稿但不是随手拿到。",
+        "next_reason": "拿产物和原著观点分开。",
+        "deletion_cost": "只改文档内容，没改重复生成旧结果的入口。"
+      },
+      {
+        "page": 7,
+        "reader_gain": "原著谈实践检验，本情境看默认发出去的是哪张纸。",
+        "next_reason": "迁移到工作里复用的快捷回复。",
+        "deletion_cost": "把原著错读成管理模板教程。"
+      },
+      {
+        "page": 8,
+        "reader_gain": "回去真改回复缓存，不只知道正解。",
+        "next_reason": "兑现首屏从懂到实际发出的变化。",
+        "deletion_cost": "少第二场景的操作转移。"
+      }
+    ],
+    "depth_review": {
+      "default_belief": "口头讲清新路线，接下来给人的自然是新版本。",
+      "mechanism": "知道消息的人可以解释新入口，但其他人从默认源领纸和打印，还是会发出旧内容。试用新版只修部分传递，旧版本仍从默认渠道出来，需改变真正发放处。",
+      "evidence_chain": [
+        {
+          "pages": [
+            2,
+            3,
+            4
+          ],
+          "observation": "实际侧门与口头新安排已核，工作人员还能从默认拿到旧印版，准备两张新稿。",
+          "inference": "纸张正确性取决于实际取用入口而非人的记忆。"
+        },
+        {
+          "pages": [
+            5,
+            6
+          ],
+          "observation": "分别拿旧、新的人入口表现不同，旧从台面撤走归档，领用处只留新版。",
+          "inference": "试印不自动置换旧默认；要调真正发出的版本。"
+        }
+      ],
+      "transfer_test": {
+        "different_context": "库内问答的快捷模板",
+        "application": "答疑发现旧快速回复有错，改掉实际调用的那条模板，留历史版本但不把旧版留在默认位置；下一条发出后核对。"
+      },
+      "boundary": "两个走练、入口及纸上图符都是原创虚构或无字示意；真实路线先核场地许可，观察结果不推广为所有人都会找对，也不提供实际门禁或安全指引。"
+    },
+    "page_budget": {
+      "page_count": 8,
+      "why_this_length": "矛盾、核实、旧输入、局部试、旧问题仍在、改默认、出处、迁移共八个不同阅读单元。",
+      "merge_check": "同页并放新发放处和旧归档，不给每张纸单独画一页。",
+      "expansion_check": "不加普及打印业务和真实活动线路，不把两个案例变商业结论。"
+    }
+  },
+  "published": false,
+  "visual_world": {
+    "world_key": "POSTAL_YELLOW_LIBRARY_FLYER_ENTRY",
+    "event_key": "NEW_KNOWLEDGE_OLD_DEFAULT_OUTPUT",
+    "primary_setting": "邮黄白后勤室，单窄窗、黄地砖、象牙打印机、同一浅绿领用筐。",
+    "core_props": [
+      "旧版象牙折页，正向靛蓝标记",
+      "新版浅杏绿标记折页，方向侧转",
+      "一只橄榄绿领用筐",
+      "杏白打样机，纸受托槽支撑"
+    ],
+    "composition_signatures": [
+      "A 平视打样台",
+      "B 空大厅远景",
+      "A 俯视手边",
+      "A 布置",
+      "B 独立并列",
+      "A 侧向清楚对照",
+      "C 远离工作台",
+      "D 独立迁移"
+    ]
+  },
+  "series_id": "HXM-MAO-CARTOON-V1",
+  "character_id": "CHAR-XIAOHE-CARTOON-V1",
+  "narrative_mode": "multi_scene_explanatory_visual_metaphors",
+  "primary_source": {
+    "id": "S02",
+    "title": "实践论",
+    "url": "https://www.marxists.org/chinese/maozedong/marxist.org-chinese-mao-193707.htm",
+    "volume": 1,
+    "date": "1937-07",
+    "locator": "认识返回实践并继续发展"
+  }
+}

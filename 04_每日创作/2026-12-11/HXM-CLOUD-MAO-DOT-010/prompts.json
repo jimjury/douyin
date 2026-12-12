@@ -1,0 +1,213 @@
+{
+  "format": "adopted_native_imagegen_calls",
+  "pages": [
+    {
+      "page": 1,
+      "attempt": "R002",
+      "tool": "image_gen.imagegen",
+      "prompt": "SQUARE 1:1 editorial colored-pencil picture with grain and realistic weight/support, completely unlettered and full bleed. Minimal edit of second image, keep paper, dark-blue upwards arrow, printer, table, green pickup basket, all hands, legs, feet and cropped room EXACTLY. Only correct the youth's head and eyes so he looks down and to his right at the paper emerging from printer, not upward into distance, with mild puzzlement. Maintain the attached identity sheet's face, hairstyle, round eyes and adult proportions. NO new object or text.",
+      "input_refs": [
+        {
+          "path": "09_系列/毛选解读_卡通青年/02_资产/人物/CHAR-XIAOHE-CARTOON-V1/reference.png",
+          "sha256": "ef04419f6c26081269bc72eb954b0fd40f24e4783cbc42e46c7b3e7d9794381f"
+        },
+        {
+          "path": "04_每日创作/2026-12-11/HXM-CLOUD-MAO-DOT-010/runs/R001/01-output.png",
+          "sha256": "23a6b8f18cd259d6b9d0bf0cf68d80ccfb35bc95f7298f9b81740283e19adcfc"
+        }
+      ],
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "called_at_utc": "2026-12-12T03:23:51.186Z",
+      "adopted": true,
+      "result": "output_received",
+      "output_path": "runs/R002/01-output.png",
+      "output_sha256": "ea82bd36768a7da09575f4a64a2b04ae906768f5502d094a27223e5395833094",
+      "output_pixel_size": [
+        1254,
+        1254
+      ],
+      "first_preview_observation": "眼光调整到旧稿蓝直箭头，伸手未侵入托槽，双鞋和桌脚接地；空筐在后。"
+    },
+    {
+      "page": 2,
+      "attempt": "R001",
+      "tool": "image_gen.imagegen",
+      "prompt": "SQUARE 1:1 editorial colored-pencil picture with grain and realistic weight/support, completely unlettered and full bleed. New unpeopled eye-level square long view into a small not-real community library lobby. Eggshell walls, soft dusty apricot floor; in the same far wall exactly TWO clear doorway openings deliberately separated by a plain offwhite column: main on LEFT, wide main double-door framed in gray-blue with a small plain gray-blue display stand off to its far left, entrance closed and quiet, nobody blocking egress. Secondary on RIGHT, open narrower single doorway with warm russet timber frame and brightly lit hallway visible behind. Clearly both isolated, no fake EXIT label, no real detailed map, no words, people, books or signs. Use reference for pencil grain only, this is not the print room.",
+      "input_refs": [
+        {
+          "path": "04_每日创作/2026-12-11/HXM-CLOUD-MAO-DOT-010/runs/R001/01-output.png",
+          "sha256": "23a6b8f18cd259d6b9d0bf0cf68d80ccfb35bc95f7298f9b81740283e19adcfc"
+        }
+      ],
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "called_at_utc": "2026-12-12T03:23:51.187Z",
+      "adopted": true,
+      "result": "output_received",
+      "output_path": "runs/R001/02-output.png",
+      "output_sha256": "9fde19cdc3fe269e0323a5d8741bbfdf071630cfc49da5c6ec4496c962461d11",
+      "output_pixel_size": [
+        1254,
+        1254
+      ],
+      "first_preview_observation": "虚构大厅左蓝灰双门闭合，右单门和暖亮侧廊可辨，不画实际位置或真标识。"
+    },
+    {
+      "page": 3,
+      "attempt": "R001",
+      "tool": "image_gen.imagegen",
+      "prompt": "Square 1:1 full-bleed reading-page design, warm colored-pencil editorial grain, no labels, logo or text. New oblique overhead desk scene, same post-yellow prep room warm wood counter, no person or hands. One white card FILE HOLDER/vertical organizer shows two folded ivory thumbnail templates definitely separated front/to back: upfront dominant fully visible old flyer with exactly one simple SLATE BLUE arrow pointing straight up; behind, side peek of one smaller cream-and-pale-green flyer with a clearly MOSS GREEN bent-right route arrow. The two print templates visibly belong to different positions: old in default front slot, new in rear. A glimpse of the same almond printer and wood edge in background without text. Don't overlay the green flyer onto blue or make a closed file. No written designations or logos.",
+      "input_refs": [
+        {
+          "path": "04_每日创作/2026-12-11/HXM-CLOUD-MAO-DOT-010/runs/R001/01-output.png",
+          "sha256": "23a6b8f18cd259d6b9d0bf0cf68d80ccfb35bc95f7298f9b81740283e19adcfc"
+        }
+      ],
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "called_at_utc": "2026-12-12T03:25:27.290Z",
+      "adopted": true,
+      "result": "output_received",
+      "output_path": "runs/R001/03-output.png",
+      "output_sha256": "bd568aec22ee9d15cbcdceb9201b02f25a4516c1d7b5e010bc85fc7d29df6a01",
+      "output_pixel_size": [
+        1254,
+        1254
+      ],
+      "first_preview_observation": "无字蓝直箭头旧稿位于模板盒前；右转绿模板后置，和P1对应。"
+    },
+    {
+      "page": 4,
+      "attempt": "R001",
+      "tool": "image_gen.imagegen",
+      "prompt": "SQUARE 1:1 editorial colored-pencil picture with grain and realistic weight/support, completely unlettered and full bleed. New square reading panel returning to actual ochre workshop with tiny almond printer and same empty appearing olive pickup shallow tray now positioned at front of counter. Exactly same reference youth faces slightly right with shoes fully visible and on pale yellow ground, looking down at the tray; right hand places two small matching trial-print ivory folded flyers (neat stack two with two visible edges, top displays one plain dark MOSS GREEN right-turn bent arrow symbol, no words, NOT straight blue). His left hand touches and stabilizes the front left lip of the olive tray, without crossing arms. Tray and print proofs physically grounded on the ochre tabletop. Round wrists anatomically plausible; high slim white window cues continuity; no other objects, logos, lettering or people.",
+      "input_refs": [
+        {
+          "path": "09_系列/毛选解读_卡通青年/02_资产/人物/CHAR-XIAOHE-CARTOON-V1/reference.png",
+          "sha256": "ef04419f6c26081269bc72eb954b0fd40f24e4783cbc42e46c7b3e7d9794381f"
+        },
+        {
+          "path": "04_每日创作/2026-12-11/HXM-CLOUD-MAO-DOT-010/runs/R001/01-output.png",
+          "sha256": "23a6b8f18cd259d6b9d0bf0cf68d80ccfb35bc95f7298f9b81740283e19adcfc"
+        }
+      ],
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "called_at_utc": "2026-12-12T03:23:51.187Z",
+      "adopted": true,
+      "result": "output_received",
+      "output_path": "runs/R001/04-output.png",
+      "output_sha256": "f856ffce3363255f3c2e3f69706d116bc359af8a99345e2c739d11ef88ef47d7",
+      "output_pixel_size": [
+        1254,
+        1254
+      ],
+      "first_preview_observation": "黄衣青年两脚踩地，右指摆两张绿转箭头试纸，左掌在同一橄榄浅筐边。"
+    },
+    {
+      "page": 5,
+      "attempt": "R001",
+      "tool": "image_gen.imagegen",
+      "prompt": "Square 1:1 full-bleed reading-page design, warm colored-pencil editorial grain, no labels, logo or text. One square with exactly TWO totally separate stacked horizontal observation vignettes, thin cream divider. The SAME two-door lobby in each: hand used fictional location only, on left a blue-grey closed glass double main door, on right a russet trimmed single open side hallway, same central column and bare orange-gray floor. Upper scene: singular visitor seen entirely from behind (pale oatmeal coat, charcoal pants, completed shoe silhouette) holding one small white flyer in one hand, top of flyer has moss-green bent-right right-turn arrow pointing right. They face and move toward the OPEN RIGHT side passage, ahead of threshold. Lower scene: different singular anonymous visitor seen from behind (light brown sweater and blue slacks, complete shoes), holds one old flyer with slate blue straight-up arrow, goes toward the CLOSED BLUE LEFT glass double doors, stops on floor in front, no forced entry or actual directions. Each scene exactly one person and two doors, tile shadows and shoes correctly interact, no names, signs, body in wrong direction, crossed arms, or readable text. Keep sufficient background for doors to remain recognizable in both photos.",
+      "input_refs": [
+        {
+          "path": "04_每日创作/2026-12-11/HXM-CLOUD-MAO-DOT-010/runs/R001/02-output.png",
+          "sha256": "9fde19cdc3fe269e0323a5d8741bbfdf071630cfc49da5c6ec4496c962461d11"
+        }
+      ],
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "called_at_utc": "2026-12-12T03:25:27.291Z",
+      "adopted": true,
+      "result": "output_received",
+      "output_path": "runs/R001/05-output.png",
+      "output_sha256": "2ee17a8414c197f56b4bd932107348b740a60e5f111527b080a1f2b12db74d62",
+      "output_pixel_size": [
+        1254,
+        1254
+      ],
+      "first_preview_observation": "双格相同书厅，背影上米衣向亮侧门，绿转箭头手中；下灰褐衣拿旧蓝直箭头，停在同左蓝门。"
+    },
+    {
+      "page": 6,
+      "attempt": "R001",
+      "tool": "image_gen.imagegen",
+      "prompt": "Square 1:1 full-bleed reading-page design, warm colored-pencil editorial grain, no labels, logo or text. New slightly high view of SAME ochre wooden workshop counter. LEFT on the counter sits one shallow olive-green pickup tray identical to illustration; inside the tray just two identical ivory folded current flyers, top page has prominent plain moss-green rightward elbow arrow and just one paper edge from second copy. On the RIGHT entirely separate small slate gray archive box with fitted partly-open lid presents the edge of an older ivory flyer bearing a single slate-blue upward straight path arrow. Archive box clearly not in green tray, old/new physically separated, all rest on tabletop. No people, hands, text, labels, documents hanging or additional props. Actual old flyer stored, not removed publicly or discarded.",
+      "input_refs": [
+        {
+          "path": "04_每日创作/2026-12-11/HXM-CLOUD-MAO-DOT-010/runs/R001/01-output.png",
+          "sha256": "23a6b8f18cd259d6b9d0bf0cf68d80ccfb35bc95f7298f9b81740283e19adcfc"
+        }
+      ],
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "called_at_utc": "2026-12-12T03:25:27.291Z",
+      "adopted": true,
+      "result": "output_received",
+      "output_path": "runs/R001/06-output.png",
+      "output_sha256": "a8caebc985d1599d4db7dff429d566afe12f98df2c0b0574b08f5061bf9d62c7",
+      "output_pixel_size": [
+        1254,
+        1254
+      ],
+      "first_preview_observation": "新版放前左浅筐，旧版在独立灰盒内；灰盖沿后缘斜开，样稿分开不遮主要提示。"
+    },
+    {
+      "page": 7,
+      "attempt": "R001",
+      "tool": "image_gen.imagegen",
+      "prompt": "SQUARE 1:1 editorial colored-pencil picture with grain and realistic weight/support, completely unlettered and full bleed. Independent soft daylight still life on linen: one small blank stitched booklet open face up, two cream pages without any reading material, back covers rest on light oatmeal cloth with a natural shadow, a small luminous tan windowsill at upper left. No printer, colored arrow or any of the reference objects; just warm colored-pencil paper grain and balanced negative space. Not a reproduction of an archival page. No people or text.",
+      "input_refs": [
+        {
+          "path": "04_每日创作/2026-12-11/HXM-CLOUD-MAO-DOT-010/runs/R001/01-output.png",
+          "sha256": "23a6b8f18cd259d6b9d0bf0cf68d80ccfb35bc95f7298f9b81740283e19adcfc"
+        }
+      ],
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "called_at_utc": "2026-12-12T03:23:51.187Z",
+      "adopted": true,
+      "result": "output_received",
+      "output_path": "runs/R001/07-output.png",
+      "output_sha256": "dc22daeb69396450e3581893701e4bf12265605a1f1d10267bb977375e6276b0",
+      "output_pixel_size": [
+        1254,
+        1254
+      ],
+      "first_preview_observation": "无字浅册平展在独立浅布，真实支撑；不当真实古书扫描。"
+    },
+    {
+      "page": 8,
+      "attempt": "R001",
+      "tool": "image_gen.imagegen",
+      "prompt": "SQUARE 1:1 editorial colored-pencil picture with grain and realistic weight/support, completely unlettered and full bleed. Fresh powder-blue desk for an anonymous helpdesk reply template, nobody in sight. Grounded small slate-blue keyboard on cool blue-green desk from a side perspective; ABSOLUTELY NO legends or legible letters on keys, only keys visible. Behind it sits an understated open ultrathin flat dark monitor facing working position, display has one single unlettered pale outline chat bubble, no text, emojis, pinned notes, date, or name. An isolated empty pencil holder. Side daylight, soft graphite, gray and blue colored-pencil, purposeful no clutter, no arrows, brochures or printers from the reference.",
+      "input_refs": [
+        {
+          "path": "04_每日创作/2026-12-11/HXM-CLOUD-MAO-DOT-010/runs/R001/01-output.png",
+          "sha256": "23a6b8f18cd259d6b9d0bf0cf68d80ccfb35bc95f7298f9b81740283e19adcfc"
+        }
+      ],
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "called_at_utc": "2026-12-12T03:23:51.187Z",
+      "adopted": true,
+      "result": "output_received",
+      "output_path": "runs/R001/08-output.png",
+      "output_sha256": "0e08f03e5b02bbe57ed11fc8278ec1a80fcb68f505ae1e657c7fd96fc226b295",
+      "output_pixel_size": [
+        1254,
+        1254
+      ],
+      "first_preview_observation": "湖蓝无字键盘和屏幕一枚回复轮廓，显示器底座接桌，无界面名字或账户。"
+    }
+  ]
+}

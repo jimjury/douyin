@@ -1,0 +1,25 @@
+{
+  "page": 1,
+  "attempt": "R001",
+  "tool": "image_gen.imagegen",
+  "prompt": "A brand-new square 1:1 full bleed reading-essay illustration in warm matte colored pencil with thin contours, no readable type, no brand. Match this exact attached stylized 23-year-old adult youth identity: strong dark C front curl, round eyes, about 3.5 heads tall, ochre sweater with cream crew inner collar, dark teal cuffed trousers, cream-and-teal low sneakers. Pose standing on the left of a counter in a muted post-yellow library print preparation room with a high slim white window. Feet fully visible and soles flat on pale warm yellow floor, hips and head turn to the right only modestly, gaze toward newly exiting flat folded flyer. Small compact matte cream printer on low wooden worktop, no visible brand or buttons, an ivory flyer partly resting in the emerging output tray and supported by it. The young adult's right hand just reaches under the near edge of the supported paper, palm and fingers open safely outside; left hand on the front table lip, no overlapping of wrists. Paper shows just one flat slate BLUE very simple FRONT-facing straight upward path-symbol for the unchanged old version, not words or letters. His expression restrained puzzled. A small empty shallow olive green pickup tray rests on far counter, physically separate without floating. Quiet uncluttered back room; absolutely no headset, logos, instructions or signs.",
+  "input_refs": [
+    {
+      "path": "09_系列/毛选解读_卡通青年/02_资产/人物/CHAR-XIAOHE-CARTOON-V1/reference.png",
+      "sha256": "ef04419f6c26081269bc72eb954b0fd40f24e4783cbc42e46c7b3e7d9794381f"
+    }
+  ],
+  "model": null,
+  "seed": null,
+  "task_id": null,
+  "called_at_utc": "2026-12-12T03:22:32.724Z",
+  "adopted": false,
+  "result": "output_received",
+  "output_path": "runs/R001/01-output.png",
+  "output_sha256": "23a6b8f18cd259d6b9d0bf0cf68d80ccfb35bc95f7298f9b81740283e19adcfc",
+  "output_pixel_size": [
+    1254,
+    1254
+  ],
+  "first_preview_observation": "原版目光上仰，没有关注右下纸的错误版。"
+}

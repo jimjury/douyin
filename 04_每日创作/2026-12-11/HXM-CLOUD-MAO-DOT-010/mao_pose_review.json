@@ -1,0 +1,95 @@
+{
+  "status": "passed",
+  "manifest_sha256": "27107a2ba04c3a75084c7ecfa15cafdf7796851b7a1e11fdc7116c77854371a1",
+  "pages": [
+    {
+      "page": 1,
+      "sha256": "f91ccaeae25e1b64023999f265d6205b742385f73e15ab6eedd272b5a4ee540e",
+      "head_neck": "目光校正为往下看蓝箭头，肩和头朝操作处。",
+      "shoulders_arms": "一臂沿台口放松，另一臂接近纸的近角。",
+      "torso_pelvis": "上身保持和髋同右向，没有扭离腿。",
+      "knees_feet": "两裤腿裤脚完整，鞋尖落黄地正常。",
+      "ground_support": "两脚与桌腿有落影，打印机底座落桌。",
+      "hand_object_contact": "托盘承纸，近掌不上打印口；另一掌碰台边。",
+      "gaze_object_orientation": "头眼朝纸，不看窗外或屏幕。"
+    },
+    {
+      "page": 2,
+      "sha256": "e0303c7f35e90452e8896e98b1484b56569983cbe6da663a44419f2272b8ff70",
+      "head_neck": "静物画面未出现人体，该项不适用。",
+      "shoulders_arms": "静物画面未出现人体，该项不适用。",
+      "torso_pelvis": "静物画面未出现人体，该项不适用。",
+      "knees_feet": "静物画面未出现人体，该项不适用。",
+      "ground_support": "蓝台架落地，门框和墙柱连接清楚。",
+      "hand_object_contact": "无人手、不画锁钥或推开封门。",
+      "gaze_object_orientation": "双入口形状和开闭不同，不会把亮廊读为蓝门。"
+    },
+    {
+      "page": 3,
+      "sha256": "e1bd347ae6beee8bffc341b851a873fdaf29c924a507edf37798d8335be25cfe",
+      "head_neck": "静物画面未出现人体，该项不适用。",
+      "shoulders_arms": "静物画面未出现人体，该项不适用。",
+      "torso_pelvis": "静物画面未出现人体，该项不适用。",
+      "knees_feet": "静物画面未出现人体，该项不适用。",
+      "ground_support": "竖档靠盒后斜壁和槽底，不是悬浮立牌。",
+      "hand_object_contact": "无人，蓝直稿不遮掉绿右转图。",
+      "gaze_object_orientation": "两种箭头处在不同槽位，前后顺序明显。"
+    },
+    {
+      "page": 4,
+      "sha256": "1ece91f515ce559f5d3fd27497236dc1f019ba9a9a434a57fab552c6bf614dd0",
+      "head_neck": "同额发和脸型，头转向前右的托盘。",
+      "shoulders_arms": "两肩向工作台，手臂弯曲不过度交叠。",
+      "torso_pelvis": "胸和腰相随偏向托盘，能自然伸到物件。",
+      "knees_feet": "后脚一部分靠桌腿但两鞋都完整辨认，膝盖同向。",
+      "ground_support": "两脚接地，筐底平落，手不承担筐自身。",
+      "hand_object_contact": "右指碰新稿近边，左手轻抵筐壁，不穿箱。",
+      "gaze_object_orientation": "眼睛朝案前，绿色折向是唯一新稿标识。"
+    },
+    {
+      "page": 5,
+      "sha256": "962b86f5a6a9c2d5859c87a2d81ba1c7a1ec53170a9742e48cefb120796b0330",
+      "head_neck": "两人都背向，头颈方向分别追向所到的门。",
+      "shoulders_arms": "上右臂抬纸、左臂在身侧；下右手拿纸自然放低。",
+      "torso_pelvis": "两人各自朝前，胯并未和肩反向。",
+      "knees_feet": "上格一脚后去抬跟，另一承地；下格两鞋前后相近均落地。",
+      "ground_support": "两人均在相同厅地面，有方向明确的落影。",
+      "hand_object_contact": "各自一份，纸受手支撑、不与门连接。",
+      "gaze_object_orientation": "上格人和手中绿箭头相符，下格蓝旧稿显示曾走向蓝门。"
+    },
+    {
+      "page": 6,
+      "sha256": "7e5925a504c6c13e6c9c0e7d3c8c477ac26e2062a0522bcbbd0a1438a425159f",
+      "head_neck": "静物画面未出现人体，该项不适用。",
+      "shoulders_arms": "静物画面未出现人体，该项不适用。",
+      "torso_pelvis": "静物画面未出现人体，该项不适用。",
+      "knees_feet": "静物画面未出现人体，该项不适用。",
+      "ground_support": "绿色浅筐和灰档盒各自落木台，档盖搭后沿。",
+      "hand_object_contact": "没有人拿取或依靠画外手撑档盖。",
+      "gaze_object_orientation": "两个箭头不在同一入口发放。"
+    },
+    {
+      "page": 7,
+      "sha256": "7a0a172925d90bbc5d40ea100ac8f5056c4cc6e70e58f1ea3bcf9d100eafc749",
+      "head_neck": "静物画面未出现人体，该项不适用。",
+      "shoulders_arms": "静物画面未出现人体，该项不适用。",
+      "torso_pelvis": "静物画面未出现人体，该项不适用。",
+      "knees_feet": "静物画面未出现人体，该项不适用。",
+      "ground_support": "封面平落有影，书页与中缝接合。",
+      "hand_object_contact": "无人如实，不出现假印文或历史书影。",
+      "gaze_object_orientation": "空本仅说明出处，不是突然另一份领用稿。"
+    },
+    {
+      "page": 8,
+      "sha256": "71256aab300e9610738264e8598a4eb72022dc98fd31c85d01678e08060d1b1a",
+      "head_neck": "静物画面未出现人体，该项不适用。",
+      "shoulders_arms": "静物画面未出现人体，该项不适用。",
+      "torso_pelvis": "静物画面未出现人体，该项不适用。",
+      "knees_feet": "静物画面未出现人体，该项不适用。",
+      "ground_support": "显示器底座及其他二物均接蓝工作台。",
+      "hand_object_contact": "没有手和明文屏幕，键帽上无可读标志。",
+      "gaze_object_orientation": "一枚对话轮廓承接场景，不冒充实际换过的结果。"
+    }
+  ],
+  "scope": "按当前最终PNG实际逐张查验；局部和静物明确标注。"
+}

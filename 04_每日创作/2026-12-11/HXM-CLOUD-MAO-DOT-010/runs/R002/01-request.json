@@ -1,0 +1,29 @@
+{
+  "page": 1,
+  "attempt": "R002",
+  "tool": "image_gen.imagegen",
+  "prompt": "SQUARE 1:1 editorial colored-pencil picture with grain and realistic weight/support, completely unlettered and full bleed. Minimal edit of second image, keep paper, dark-blue upwards arrow, printer, table, green pickup basket, all hands, legs, feet and cropped room EXACTLY. Only correct the youth's head and eyes so he looks down and to his right at the paper emerging from printer, not upward into distance, with mild puzzlement. Maintain the attached identity sheet's face, hairstyle, round eyes and adult proportions. NO new object or text.",
+  "input_refs": [
+    {
+      "path": "09_系列/毛选解读_卡通青年/02_资产/人物/CHAR-XIAOHE-CARTOON-V1/reference.png",
+      "sha256": "ef04419f6c26081269bc72eb954b0fd40f24e4783cbc42e46c7b3e7d9794381f"
+    },
+    {
+      "path": "04_每日创作/2026-12-11/HXM-CLOUD-MAO-DOT-010/runs/R001/01-output.png",
+      "sha256": "23a6b8f18cd259d6b9d0bf0cf68d80ccfb35bc95f7298f9b81740283e19adcfc"
+    }
+  ],
+  "model": null,
+  "seed": null,
+  "task_id": null,
+  "called_at_utc": "2026-12-12T03:23:51.186Z",
+  "adopted": true,
+  "result": "output_received",
+  "output_path": "runs/R002/01-output.png",
+  "output_sha256": "ea82bd36768a7da09575f4a64a2b04ae906768f5502d094a27223e5395833094",
+  "output_pixel_size": [
+    1254,
+    1254
+  ],
+  "first_preview_observation": "眼光调整到旧稿蓝直箭头，伸手未侵入托槽，双鞋和桌脚接地；空筐在后。"
+}
