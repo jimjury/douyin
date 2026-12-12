@@ -1,0 +1,147 @@
+{
+  "status": "passed",
+  "actual_images_viewed": true,
+  "reviewed_at_utc": "2026-12-12T10:20:49.429375+00:00",
+  "plan_sha256": "8816a0923bbe3ff0b23984d74a7214867e084e5e686a8c9de4944f8d598167f6",
+  "manifest_sha256": "cb1dd2f8d4ce74bc80bfbd226525f3df8ed690e743fff34f46a3c265cbc64ae0",
+  "pages": [
+    {
+      "page": 1,
+      "sha256": "1747210d4e57c7eb6877a3d5bad8ae0cadeba856050d20007cf6427941ac90cb",
+      "observation": "暖白展间右绿袖人看靠布边，左黄色主角观察；厚布几乎遮住正方青板只露窄前沿。",
+      "physical_evidence": "布落在板上，板落台，访客裸手轻贴顶布，非触下方原件。"
+    },
+    {
+      "page": 2,
+      "sha256": "b81affbd91982c0399bee72ab3f1b0afa23fe8d9cec7c5b3c052c2ce23119d6a",
+      "observation": "单一绿袖右掌落在蓝灰厚布上，手可辨五端；看不到凸线，只见窄边蓝青。",
+      "physical_evidence": "布具有铺贴褶影与明缝，手触在棉绒而非悬浮纸面；木底和布波纹分开。"
+    },
+    {
+      "page": 3,
+      "sha256": "9b2973385810634f6146bedb47fbadbe7b878ffb60eeff72e54f22a5159c1b79",
+      "observation": "两次时点在两格内分开，绿袖和砖袖各只有一手触同布，图不需要旗号识别参与者。",
+      "physical_evidence": "两个视角都显示蓝灰罩布遮青板，缝边在同桌，指尖未碰米脊。"
+    },
+    {
+      "page": 4,
+      "sha256": "524e175e838086777a33bf716152bc41c35160c88ab2aa4ae5677052353abc1d",
+      "observation": "老师一掌示意独一青板，主角不触柜，前角唯一布折好，原板底不多一层。",
+      "physical_evidence": "青板直接落木，棉垫独立在左，展柜门都关、没有描真实展品标。"
+    },
+    {
+      "page": 5,
+      "sha256": "8783c4bfb3ff5ca1b30e32760518f2ddb0215d30ef2b1ba5dcbfcd3c3cf04ab6",
+      "observation": "深青圆角复制板上的同一条米色Z形凸脊露全；蓝灰棉只在板下露折边。",
+      "physical_evidence": "上有架实米带下有暗影，板底压布，布压橙台，不漂浮。"
+    },
+    {
+      "page": 6,
+      "sha256": "c06fcd985a87dcf3813e78c4f2031a2e1a90469397422f6ddbc963b86fa4e985",
+      "observation": "两次回到原动作，绿袖指到第一折角，砖袖到第二折角；图上不是同一时刻。",
+      "physical_evidence": "右砖手指腹近米脊第二弯，绿手触第一弯，均为一袖一手，可看到各自布底和橙台。"
+    },
+    {
+      "page": 7,
+      "sha256": "d065716577169b8ac06c9061139983e3afe971fd0215bad1b29392d371930b08",
+      "observation": "冷灰凹间有一册缝线棕封书与浅灰窄垫，偏侧软光，未仿原著封面。",
+      "physical_evidence": "闭合册平靠垫，布和桌层各有细边与软影，无本期样件。"
+    },
+    {
+      "page": 8,
+      "sha256": "ed839414f286496d9193be7f0175e43275eaa22960a6cfd9d1bb4cee946f4322",
+      "observation": "另一个练讲案，前方仅一张平提示卡，木架托住两空色块板，无人且无箭头圈框。",
+      "physical_evidence": "两前脚搭住绿台，提示卡平置，后浅盒和椅背分开支撑。"
+    }
+  ],
+  "transitions": [
+    {
+      "from": 1,
+      "to": 2,
+      "observation": "同一体验台的绿袖手由有全身环境变为局部，蓝灰布同纹同边，仍不见实际凸线。"
+    },
+    {
+      "from": 2,
+      "to": 3,
+      "observation": "一次真实尝试局部过到两种袖口的两次记录，同板布面一致。"
+    },
+    {
+      "from": 3,
+      "to": 4,
+      "observation": "后看过两手发现挡住，向老师查授权，只让复制板上台；关柜与原主角连续。"
+    },
+    {
+      "from": 4,
+      "to": 5,
+      "observation": "老师展示一块青板、折布在左，后布移到底部而不保留第二块。米色脊同向。"
+    },
+    {
+      "from": 5,
+      "to": 6,
+      "observation": "复检两时点同样的板底和脊形，不换戏法，两个曝露转角都触到。"
+    },
+    {
+      "from": 6,
+      "to": 7,
+      "observation": "场景从触摸事实切跨到原著来源，图面不声称原著讨论现代展台。"
+    },
+    {
+      "from": 7,
+      "to": 8,
+      "observation": "来源与另处展示练讲台分开，换物件但保留先查实际使用和自己期待的差别。"
+    }
+  ],
+  "criteria": {
+    "depth": {
+      "status": "passed",
+      "evidence": "好意、实际用户目的与效果分开。先问许可，用复制件改罩法，并仅验证两次实际触摸。"
+    },
+    "hook": {
+      "status": "passed",
+      "evidence": "厚布好意反挡凸线，三屏内清楚知道来者要找转弯。"
+    },
+    "payoff": {
+      "status": "passed",
+      "evidence": "同样触摸动作经过四五页修后两次达到；不推展品或通用可及性。"
+    },
+    "anatomy": {
+      "status": "passed",
+      "evidence": "检查两个全场半身、两页手局部和两袖独立时点，逐项衣袖指手和触点。"
+    },
+    "physical": {
+      "status": "passed",
+      "evidence": "一布、同青板、凸线和展柜为实体联系，数布和持架显得可靠。"
+    },
+    "continuity": {
+      "status": "passed",
+      "evidence": "绿/砖袖两次前后复用，同米脊两转、棉垫从盖到下至复试均一致。"
+    },
+    "typography": {
+      "status": "passed",
+      "evidence": "八张尾部签与三文行实看无裁切，手与线没有被文字遮。"
+    },
+    "novelty": {
+      "status": "passed",
+      "evidence": "不同于入口改发放、检索和缺角交接，主题是好意改变后先查实际动作和许可。"
+    }
+  },
+  "defects": [
+    {
+      "page": 4,
+      "status": "closed",
+      "problem": "第一版把灰蓝布既折着放桌又画在板下，单一道具位置矛盾。",
+      "resolution": "实际参考图和角色重画，许可页只有台边的折布；下一页才垫底。"
+    },
+    {
+      "page": 8,
+      "status": "closed",
+      "problem": "首个迁移图复用两名原场人物；下一版虽去人物却产生白覆盖箭头和重复提示卡。",
+      "resolution": "保留两次实图回执；R003去人物及多余覆盖和卡，终图只剩练讲板、实托与一张提示卡。"
+    }
+  ],
+  "douyin_preview": "pending",
+  "phone_feed_check": "pending",
+  "audio_listening_and_license": "pending",
+  "ai_label_check": "pending",
+  "published": false
+}
