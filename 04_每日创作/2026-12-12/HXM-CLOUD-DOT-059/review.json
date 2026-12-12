@@ -1,0 +1,171 @@
+{
+  "status": "passed",
+  "actual_images_viewed": true,
+  "plan_sha256": "bde0b9be90b7deee4e7ebcec8b619593b16d43ab8ae0b80c2d9c0e839c5991da",
+  "manifest_sha256": "0f15dc6ceeadbcdb4c1a028b6c4671695fe3787d0a63528f462ba2f970fcd6b4",
+  "pages": [
+    {
+      "page": 1,
+      "sha256": "55aa35293c531d674e32e9bcf93741d37b924cf2cdd441ae0161e60566bbeaa2",
+      "observation": "旧展撤场才听到一行字小。",
+      "physical_evidence": "主角双手托离最后一张，中央单夹和纸分开，女士抬手开口。"
+    },
+    {
+      "page": 2,
+      "sha256": "8e2271e2ae9a1fade86a3a777c65bfc25a95325693fc8a3762a38f8bf4cec33a",
+      "observation": "旧观众已经不在，整批也已印。",
+      "physical_evidence": "箱中是多张旧签，墙上只有空的单夹，后方入口无人。"
+    },
+    {
+      "page": 3,
+      "sha256": "6e327abae6368a0e325521caf696e14bbb18268c7ce332c28593bb6e2a67a6ef",
+      "observation": "下一次仍有调整余地。",
+      "physical_evidence": "变到砖墙工坊，只有一张米色试样，一手扶底、一手碰固定夹，机器静止。"
+    },
+    {
+      "page": 4,
+      "sha256": "5b1f17e5cec23f3d0d3ed18b85de59c2a321f99b28e4804f2504712bdf5c14f7",
+      "observation": "让她在可重现的起点找方向行。",
+      "physical_evidence": "两人足部落在蓝框内，不指牌，视线到达同一张细中行试样。"
+    },
+    {
+      "page": 5,
+      "sha256": "6e39513cba90b71d4c2ebb661c7eb859f672aaa30ae46100a86f0b489678548a",
+      "observation": "反馈指出上行可见，中行需改。",
+      "physical_evidence": "女士靠近，食指停在中行一侧略下未遮盖，头底行和中行可辨。"
+    },
+    {
+      "page": 6,
+      "sha256": "57976dc184ae991c9aa264c8875ea4a8a3240cd65ab97c9a8bbef17a2ff50f4e",
+      "observation": "整批未付印，只比较两张。",
+      "physical_evidence": "正上方案面只有两张等宽同样纸，四个页首形和两条底线在位，左细、右粗；中行五形顺序对照完整。"
+    },
+    {
+      "page": 7,
+      "sha256": "4aebaff840887156f9a04a914e5382073f16ed6082720606da3f8fa4070f73ea",
+      "observation": "复读以后才付印。",
+      "physical_evidence": "站位标、轨夹、纸尺寸与首次可比，女士抬手认出中行，主角没有提示；形大而深。"
+    },
+    {
+      "page": 8,
+      "sha256": "74e606048b4a158f6aec4497c51a7157bb93a36bcf1ac09e557b9aa3cfa2ecac",
+      "observation": "安全例外不等回合。",
+      "physical_evidence": "低视点水斑与干处双脚分开，手掌示意先停。"
+    },
+    {
+      "page": 9,
+      "sha256": "d6f989de86b7a96d8c790f52fb171d4054460db5c1ee0fd7a242df1ce4343d64",
+      "observation": "下一场正式牌保留改过的中行。",
+      "physical_evidence": "已定稿的同序五形在新展位，纸夹固定、珊瑚衬托，工作台可用。"
+    }
+  ],
+  "transitions": [
+    {
+      "from": 1,
+      "to": 2,
+      "observation": "纸从已松的夹移到箱里，固定夹无纸，铜橘门框留到次页锚定旧展。"
+    },
+    {
+      "from": 2,
+      "to": 3,
+      "observation": "旧展结束后才切去砖墙的新批次试样，避免把一张新纸当对旧展补救。"
+    },
+    {
+      "from": 3,
+      "to": 4,
+      "observation": "从近处固定到蓝框处试读，操作结束后才验证，不同时改两件事。"
+    },
+    {
+      "from": 4,
+      "to": 5,
+      "observation": "读者到近处只指中行，交代反馈来源，不用画里形状代替文字。"
+    },
+    {
+      "from": 5,
+      "to": 6,
+      "observation": "台桌并列两稿，去掉人物和墙纸以清楚看到唯一行变化。"
+    },
+    {
+      "from": 6,
+      "to": 7,
+      "observation": "回蓝框只换该试样，读者可以完成相同查找，不推成普遍结论。"
+    },
+    {
+      "from": 7,
+      "to": 8,
+      "observation": "低机位示范安全例外，人物在干地暂止，不等下一次评审。"
+    },
+    {
+      "from": 8,
+      "to": 9,
+      "observation": "回到正式使用的放大行及单夹，收在‘哪里还能改’。"
+    }
+  ],
+  "criteria": {
+    "depth": {
+      "status": "passed",
+      "evidence": "真假和有用时点不是一回事；撤场反馈能留给以后，未批印的复验实际改变下一次。"
+    },
+    "hook": {
+      "status": "passed",
+      "evidence": "P01 最后一张和这句迟到的话同场，不把冲突拖过首三页。"
+    },
+    "payoff": {
+      "status": "passed",
+      "evidence": "空夹、单份试样、蓝框同位以及正式牌形成一条可见兑现线。"
+    },
+    "anatomy": {
+      "status": "passed",
+      "evidence": "首处 P01 露出眼下区域无斑，P02 首个近三分之四双侧眼下比参考复核；P03 和 P05 为侧脸，P08 的手从画外进、两人各两只脚，各有支撑。"
+    },
+    "physical": {
+      "status": "passed",
+      "evidence": "单夹和固定轨有连接、手接触纸和夹、纸平置桌，湿斑不越到脚下，墨迹全程无湿晕。"
+    },
+    "continuity": {
+      "status": "passed",
+      "evidence": "同一女读者、蓝框、墙轨、四头形、两底线延续。细行的极远形象不作可读字符，特写与两稿清楚；正式牌与改稿同序几何。"
+    },
+    "typography": {
+      "status": "passed",
+      "evidence": "实际 PNG 的最终组成与 348px 接触表逐页复核。P09 超宽句已缩为‘先问：现在还有哪里能改？’；图内均无可读文字。"
+    },
+    "novelty": {
+      "status": "passed",
+      "evidence": "木活字工坊、砖墙、刷稿与固定蓝框对照；前五没有试印版面这个操作。"
+    }
+  },
+  "defects": [
+    {
+      "status": "closed",
+      "resolution": "R002 旧展壁仍挂纸，R013 移除保留原空夹。"
+    },
+    {
+      "status": "closed",
+      "resolution": "R005 中行次序对不上，R012 只修微形。"
+    },
+    {
+      "status": "closed",
+      "resolution": "R006 多了第三稿且读取混杂，R010 正上方只留两张对比。"
+    },
+    {
+      "status": "closed",
+      "resolution": "R008 水斑太弱且重新引入错形，R014 改地面局部。"
+    },
+    {
+      "status": "closed",
+      "resolution": "R009 正式签形状不等于已试读的新稿，R011 仅修正式牌中行匹配图形。"
+    },
+    {
+      "status": "closed",
+      "resolution": "P09 原最后句超过 990px 阈值，改短后重排通过。"
+    }
+  ],
+  "publication_checks": {
+    "actual_douyin_mobile_preview": "pending",
+    "ai_disclosure": "pending",
+    "music_license": "pending",
+    "music_audition": "pending",
+    "published": false
+  }
+}
