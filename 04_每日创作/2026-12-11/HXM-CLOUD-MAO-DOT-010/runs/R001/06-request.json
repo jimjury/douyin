@@ -1,0 +1,25 @@
+{
+  "page": 6,
+  "attempt": "R001",
+  "tool": "image_gen.imagegen",
+  "prompt": "Square 1:1 full-bleed reading-page design, warm colored-pencil editorial grain, no labels, logo or text. New slightly high view of SAME ochre wooden workshop counter. LEFT on the counter sits one shallow olive-green pickup tray identical to illustration; inside the tray just two identical ivory folded current flyers, top page has prominent plain moss-green rightward elbow arrow and just one paper edge from second copy. On the RIGHT entirely separate small slate gray archive box with fitted partly-open lid presents the edge of an older ivory flyer bearing a single slate-blue upward straight path arrow. Archive box clearly not in green tray, old/new physically separated, all rest on tabletop. No people, hands, text, labels, documents hanging or additional props. Actual old flyer stored, not removed publicly or discarded.",
+  "input_refs": [
+    {
+      "path": "04_每日创作/2026-12-11/HXM-CLOUD-MAO-DOT-010/runs/R001/01-output.png",
+      "sha256": "23a6b8f18cd259d6b9d0bf0cf68d80ccfb35bc95f7298f9b81740283e19adcfc"
+    }
+  ],
+  "model": null,
+  "seed": null,
+  "task_id": null,
+  "called_at_utc": "2026-12-12T03:25:27.291Z",
+  "adopted": true,
+  "result": "output_received",
+  "output_path": "runs/R001/06-output.png",
+  "output_sha256": "a8caebc985d1599d4db7dff429d566afe12f98df2c0b0574b08f5061bf9d62c7",
+  "output_pixel_size": [
+    1254,
+    1254
+  ],
+  "first_preview_observation": "新版放前左浅筐，旧版在独立灰盒内；灰盖沿后缘斜开，样稿分开不遮主要提示。"
+}
