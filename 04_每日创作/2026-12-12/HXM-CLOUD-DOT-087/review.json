@@ -1,0 +1,144 @@
+{
+  "status": "passed",
+  "actual_images_viewed": true,
+  "plan_sha256": "3f74aabfcb4c0a4fea9de0a8fd7c09ef2db38d861ebe7811c62b4d66189b129f",
+  "manifest_sha256": "9f313037bf4a9866beae3b7aba358a1ee2d4b00675bd2d987d7aeec4f9f35d4b",
+  "pages": [
+    {
+      "page": 1,
+      "sha256": "07e8335cf998266c49fe374422c1dbcd1e74bfd4c07f3d0018051644e2febd53",
+      "observation": "怕浪费练习纸的少年让新笔停在唯一正稿旁上方，尚未落下。",
+      "physical_evidence": "桌面无已试成果，原画透板稳定在木架，首脸两眼下干净。"
+    },
+    {
+      "page": 2,
+      "sha256": "ef1b3df795d8afbd9632702f85e8bc2e0997b0bc3f9b7cd5f091d31ae9be1083",
+      "observation": "同批裁余只是三片未写的小纸，和大张不是竞争的替代品。",
+      "physical_evidence": "三张同色空片在紫托，赤陶笔托及竹柄有实在木面，手近一而不阻挡。"
+    },
+    {
+      "page": 3,
+      "sha256": "253aea2cf939b39f3c99b4ad80010739ffe5f9004e0b5bc37c992fee6ad1bc86",
+      "observation": "先确定要细而连续不晕，再把正式画与未试三片隔开。",
+      "physical_evidence": "正式纸由手和保护台边支持；三纸不混摆且都还没显笔迹。"
+    },
+    {
+      "page": 4,
+      "sha256": "960739eda4acd44a3c644f97e2bc7ab523458e87997e57840f0cf1bb0cd12605",
+      "observation": "三种力度的同材比较实际可看：一条弱断、一条细连、一条宽晕。",
+      "physical_evidence": "三片形态与材色相似且平伏，三种墨痕只一种颜色，笔静放底托。"
+    },
+    {
+      "page": 5,
+      "sha256": "1529b0e4daf22a0f8cb8dbd6367f8135f34f714b7a2c43ff5f71e1affa07987e",
+      "observation": "选中间细线作参照，笔尖沿它核对走向，不去成品上试其它两套。",
+      "physical_evidence": "中纸近处两手承稳、琴木笔与同根细线相遇，画内仍只有三张小样。"
+    },
+    {
+      "page": 6,
+      "sha256": "e9fa312f22ad44913dd8ccd7b59a492b58dfdacca9cefa9ae17180f10290fa6d",
+      "observation": "回到原画后才在草篱边落一小段。",
+      "physical_evidence": "架关键承重可见，透明层不挡笔，同画留在稳定木框里，三小片不重复。"
+    },
+    {
+      "page": 7,
+      "sha256": "bdc539610eea00d82debb6783e7fb00b879bae4ad9ae65da1b82f4c939fc8287",
+      "observation": "继续和成人指导者对看样片，便宜材料不是危险技能的替代保障。",
+      "physical_evidence": "笔在赤陶托，右侧正稿受支撑；不出现刀和正式修复情节。"
+    },
+    {
+      "page": 8,
+      "sha256": "ae0f11b30d01b6a923726d93cf0d04a73d64cd14215c0165e9034944e39a6062",
+      "observation": "最后先小样再正稿的顺序能由桌上与保护架的两部分重认。",
+      "physical_evidence": "三纸中间细线仍清楚，成品仍是同一排树篱的唯一版本。"
+    }
+  ],
+  "transitions": [
+    {
+      "from": 1,
+      "to": 2,
+      "observation": "主角拿新笔却犹豫，下一页找到从同材批次留下的低成本空片。"
+    },
+    {
+      "from": 2,
+      "to": 3,
+      "observation": "从桌上找三张纸到说清希望看到的线，原画先从探索中移开。"
+    },
+    {
+      "from": 3,
+      "to": 4,
+      "observation": "准备状态变到实测结果，薄、稳、晕的区别可从同材看到。"
+    },
+    {
+      "from": 4,
+      "to": 5,
+      "observation": "观察后只选一张去核对线，未拿不知道合不合适的结果到正式画。"
+    },
+    {
+      "from": 5,
+      "to": 6,
+      "observation": "小片结果成为自己在同一成品下一笔的参考，确有实际动笔但不保证整次完成。"
+    },
+    {
+      "from": 6,
+      "to": 7,
+      "observation": "回看可牺牲纸带来的试错价值，并说明安全要求不减。"
+    },
+    {
+      "from": 7,
+      "to": 8,
+      "observation": "原画保护架和小桌分别归位，动作回扣初始不肯用小纸的犹豫。"
+    }
+  ],
+  "criteria": {
+    "depth": {
+      "status": "passed",
+      "evidence": "让同批物理样本分担探索，再选择合适的手法；这不降低成品标准。"
+    },
+    "hook": {
+      "status": "passed",
+      "evidence": "正面对唯一稿却没试下笔，开头材料风险确实可见。"
+    },
+    "payoff": {
+      "status": "passed",
+      "evidence": "三种力度的差异让小严选线并实落树篱旁，末尾确定新的操作顺序。"
+    },
+    "anatomy": {
+      "status": "passed",
+      "evidence": "首个近景眼下清楚，正常持笔、持纸及贴桌手势，姿势稳定。"
+    },
+    "physical": {
+      "status": "passed",
+      "evidence": "试样纸、笔托、原画、浅木画架都有实支撑；纯绘画而非真正文物处理。"
+    },
+    "continuity": {
+      "status": "passed",
+      "evidence": "一张紫花树篱图、同三片、淡紫盒、赤陶笔托稳定，先空白再有测试；未走到正稿前没有试笔迹。"
+    },
+    "typography": {
+      "status": "passed",
+      "evidence": "8 页实际手机版逐页核对三行、边距、强化色及相同的物证。"
+    },
+    "novelty": {
+      "status": "passed",
+      "evidence": "自己选出多个可比方案，不是因为别人劝重来而准备一次撤回材料。"
+    }
+  },
+  "defects": [
+    {
+      "status": "closed",
+      "resolution": "首图去掉生成时过早显示的三条试作笔痕，先在同材纸上真的从空白做。"
+    },
+    {
+      "status": "closed",
+      "resolution": "第五页改成核对同一细线的走向，避免一处另加而之后不见的笔迹；结尾也不误说用了新的一片。"
+    }
+  ],
+  "publication_checks": {
+    "platform_preview": "pending",
+    "ai_disclosure": "pending",
+    "music_license": "pending",
+    "music_audition": "pending"
+  },
+  "published": false
+}
