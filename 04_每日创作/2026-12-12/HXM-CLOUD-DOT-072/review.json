@@ -1,0 +1,144 @@
+{
+  "status": "passed",
+  "actual_images_viewed": true,
+  "plan_sha256": "a73fccff1a20274ec176a7a65e844dea2e835cf05b8809278ab5a85f850cc7fa",
+  "manifest_sha256": "fe99ab2049d1cd2efffdf3b9b06669436329061285092226002c1be19968f077",
+  "pages": [
+    {
+      "page": 1,
+      "sha256": "283ed7d7cb7273784b27bc97e0ab9af8043b75867075338deb6fa4e8cdb40618",
+      "observation": "小严只举起一张有谢幕掌声的纸质照片，灰紫朋友面对他。",
+      "physical_evidence": "同一个松绿幕、浅色台缘，照片由双手托稳，眼下没有色点。"
+    },
+    {
+      "page": 2,
+      "sha256": "67ec9e7d348001cd3bc6a1ea90bbf44fb37fe5ab96bedfb17877eaa6102dc342",
+      "observation": "报名后同一位围裙负责人指出一组三张排班卡。",
+      "physical_evidence": "三张浅奶油卡分别落在浅木台面，背后的原剧场入口保持不变。"
+    },
+    {
+      "page": 3,
+      "sha256": "f62695a423c5d00516b62ee5e8e3876dc42f8425cc368b69dce6e4b0baa463c7",
+      "observation": "观众离开后有擦桌与归还纸道具两种可见工作。",
+      "physical_evidence": "前景灰座空着、小桌四脚落地，围裙负责人双手扶着轻纸灯。"
+    },
+    {
+      "page": 4,
+      "sha256": "3f5a636f796a38161896675c1fa75a93c643006e91958f430e2432e8382a32d5",
+      "observation": "用柜子一角说明本来就有的短收尾，不呈现增加新任务。",
+      "physical_evidence": "两个球形灯在不同隔层，绕好的线置于独立浅槽，手扶低层柜面。"
+    },
+    {
+      "page": 5,
+      "sha256": "538edd988e4ca36905379dff229a351583438aa1738bb78c7c8b6cb299c521b0",
+      "observation": "朋友看到与第一张并排的另一张同场空座实物照片。",
+      "physical_evidence": "左照片有谢幕观众，右照片近侧灰座空着；两张纸印片平放未悬空。"
+    },
+    {
+      "page": 6,
+      "sha256": "88d910d904f37cc8616c271a9f2cca9d1720f36f1abe4745c5205e53ff7fed13",
+      "observation": "朋友向围裙负责人自己选只需一晚的另一场。",
+      "physical_evidence": "三张浅色卡错位重叠，杏色替代单卡完整分开，她自己的手指向它。"
+    },
+    {
+      "page": 7,
+      "sha256": "5f9a162745bc939be1a69e36209092afcf10a5ed286451289be66a7c14feb50a",
+      "observation": "另一位棕衣成人也听了两面情况，仍可安排参与。",
+      "physical_evidence": "人物脚下是连续的平地、实际站在候场区；成年人没有被拖拽或施压。"
+    },
+    {
+      "page": 8,
+      "sha256": "fa3e957a3252e9cb6bf98276c7d43704c96768eae0e3876afd5a4960cfc9be84",
+      "observation": "米黄衣成人一开始就同时看到谢幕与空场收尾。",
+      "physical_evidence": "两照片保留同一松绿帘，右图小桌旁真人在做收尾，先前右图误似准备舞台的摆件已移除。"
+    }
+  ],
+  "transitions": [
+    {
+      "from": 1,
+      "to": 2,
+      "observation": "单张高光到了同场报名台，三张实体排班卡让漏说的不是抽象不便。"
+    },
+    {
+      "from": 2,
+      "to": 3,
+      "observation": "从排班信息切到同一原剧场内的实际擦台和轻道具归架，保留固定幕色。"
+    },
+    {
+      "from": 3,
+      "to": 4,
+      "observation": "由全景收尾切到近看隔层，空座、帘、围裙和柜子贴合前页。"
+    },
+    {
+      "from": 4,
+      "to": 5,
+      "observation": "柜内局部转到同场补说，两印片分别承接谢幕和空座，避免把难处当新事件。"
+    },
+    {
+      "from": 5,
+      "to": 6,
+      "observation": "朋友从知道两面情形到主动指出单独一晚，原三晚一组仍在旁边。"
+    },
+    {
+      "from": 6,
+      "to": 7,
+      "observation": "已改选的朋友和另一位来客不混同，以棕针织和站姿区分同信息的不同选择。"
+    },
+    {
+      "from": 7,
+      "to": 8,
+      "observation": "从另一人的选择转为下一次介绍行为，最后同摆两张印片回扣第一张。"
+    }
+  ],
+  "criteria": {
+    "depth": {
+      "status": "passed",
+      "evidence": "区分照片真实与推荐完整，也说明三晚本来就有，容许不同选择。"
+    },
+    "hook": {
+      "status": "passed",
+      "evidence": "第一眼就是有掌声的那一张实体照片，第二页三张实体卡落实不是形容词。"
+    },
+    "payoff": {
+      "status": "passed",
+      "evidence": "结尾不删掌声，在新来者面前同时展示收尾并明说原有代价。"
+    },
+    "anatomy": {
+      "status": "passed",
+      "evidence": "逐页看手接触、下肢站稳及视线，首个人物两下眼区域保持干净。"
+    },
+    "physical": {
+      "status": "passed",
+      "evidence": "照片贴桌，球灯分隔收稳，线已在浅盘内，小桌和人的站位有实支撑。"
+    },
+    "continuity": {
+      "status": "passed",
+      "evidence": "海松幕、灰座、浅台面、灰紫朋友与围裙负责人一致，三卡与替代单卡不混。"
+    },
+    "typography": {
+      "status": "passed",
+      "evidence": "逐页检查手机缩略三行，正文与强调行均在框内，不压画、不误指路人性别。"
+    },
+    "novelty": {
+      "status": "passed",
+      "evidence": "用真实高光与既有未披露的反复成本，不是事后增加职责、分配收尾或检验个人热爱。"
+    }
+  },
+  "defects": [
+    {
+      "status": "closed",
+      "resolution": "末页早版右照片像舞台布置；采用原场景参考生成的改版，右图清楚看到清整的角色。"
+    },
+    {
+      "status": "closed",
+      "resolution": "朋友和末页新来客不是同一个人，第三人称已改为对方，不误读画面。"
+    }
+  ],
+  "publication_checks": {
+    "platform_preview": "pending",
+    "ai_disclosure": "pending",
+    "music_license": "pending",
+    "music_audition": "pending"
+  },
+  "published": false
+}
