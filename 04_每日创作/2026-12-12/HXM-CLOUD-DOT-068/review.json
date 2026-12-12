@@ -1,0 +1,140 @@
+{
+  "status": "passed",
+  "actual_images_viewed": true,
+  "plan_sha256": "b1ea3acb1d507fb785d17e24acb0fc19f7bdc9138d8b5b3f808363ca6cfbd685",
+  "manifest_sha256": "c1126ed902aac1a9c122bb4c175d475ffefcceeb4a2566cc15e280f7c22cac4c",
+  "pages": [
+    {
+      "page": 1,
+      "sha256": "e2ffe5987714e742bf6135023ca9a7eef982eaee80e456bffca4a5fa0ae55a66",
+      "observation": "一对一的告知，范围只到自己。",
+      "physical_evidence": "赤褐隔间明确只有青灰围巾的本人、青衣主角，芦苇半隔板和独青座有支撑。"
+    },
+    {
+      "page": 2,
+      "sha256": "6be959073341cb012041698b4233da44086a9082a19c4fc63ac1360adbe987f6",
+      "observation": "主角又找了另一个信任的人，但没获许可。",
+      "physical_evidence": "麦玻璃角仅卷发杏衣人和主角，没有围巾人或任何通讯器。"
+    },
+    {
+      "page": 3,
+      "sha256": "cca9e168a2660098262f1f67cc54783c4e96d5776802c42b711f9c0f01cf1282",
+      "observation": "第二个人又告诉第三，不是大群也走远。",
+      "physical_evidence": "杏衣卷发和深紫肩带者坐谈，主角在布屏外另一通道行过，有物理空间分隔。"
+    },
+    {
+      "page": 4,
+      "sha256": "dd3af6ffb7396ecbba75268c27b75a235c8b719af76e17ae6ffa3ee2ddfc871f",
+      "observation": "主角回原位置告知本人已转述。",
+      "physical_evidence": "青灰围巾表情严肃，主角保持距离并说明，两人无设备。不画被安慰或原谅。"
+    },
+    {
+      "page": 5,
+      "sha256": "ce0be1bf5e56006a1b077aa8b3b8a13f206288a69c5d0b4083d15d9fadbf32bb",
+      "observation": "请求已经听过的人不要再传。",
+      "physical_evidence": "原麦玻璃两人构图改变，手势放低说明，到这里为止，没有再展示秘密。"
+    },
+    {
+      "page": 6,
+      "sha256": "c4a927f4faf7eeb585796a4bcb39d2195927b0f27e5cc4b0b61d489bc789220d",
+      "observation": "仅允许对指定排班者转达一件事。",
+      "physical_evidence": "原本人主动手指桌上浅卡的小点，主角听、双手空，内容和对象用精确配文。"
+    },
+    {
+      "page": 7,
+      "sha256": "19fce1ba818a7dc197f8e3469694a901b0d8002d41d1b14c3fe4197d7547dfaa",
+      "observation": "真正眼前危险时，向必要的帮助者求助。",
+      "physical_evidence": "另一个浅蓝厅有需要帮助的成人、同行和灰背心工作人员，空间安全，无具体处置。"
+    },
+    {
+      "page": 8,
+      "sha256": "f6e7608ab6339466dfa7e579ca96a051861461b05789f61fb837da4f62063904",
+      "observation": "实际只让排班人员知道最低信息。",
+      "physical_evidence": "在奶白空网格的排班台，两人单独，浅卡反面无名字、群聊或具体原因。"
+    }
+  ],
+  "transitions": [
+    {
+      "from": 1,
+      "to": 2,
+      "observation": "从原先“一对一”变成另一处两个朋友，原本人不在对话可辨。"
+    },
+    {
+      "from": 2,
+      "to": 3,
+      "observation": "杏衣出现于第二次传播同新的紫带听者，没有把主角和原人画成围观群。"
+    },
+    {
+      "from": 3,
+      "to": 4,
+      "observation": "主角察觉已走远，回同一赤廊告诉源头而非为动机辩解。"
+    },
+    {
+      "from": 4,
+      "to": 5,
+      "observation": "已告知不等于收回，另外请求厅里原听者别再往下传，未重新讲原话。"
+    },
+    {
+      "from": 5,
+      "to": 6,
+      "observation": "从停止当前传播到未来只给特定对象有限授权，明确出自围巾当事人。"
+    },
+    {
+      "from": 6,
+      "to": 7,
+      "observation": "安全例外另地另人，仅为必要救助说明最低限度，不把日常转述套成紧急。"
+    },
+    {
+      "from": 7,
+      "to": 8,
+      "observation": "在原社团具体排班台落实约定，未把为什么不排写成新的密友谈资。"
+    }
+  ],
+  "criteria": {
+    "depth": {
+      "status": "passed",
+      "evidence": "被信任获知不是继受传播权限，传播责任与动机区分；修复不能保证撤回，后续仅本人授权的内容对象用途。"
+    },
+    "hook": {
+      "status": "passed",
+      "evidence": "门廊空间与主动邀请、只有两个成年人才匹配首句，原事不公开。"
+    },
+    "payoff": {
+      "status": "passed",
+      "evidence": "排班员之外不扩散，周六不排与原因的差异在末帧真实说，不暗示和好。"
+    },
+    "anatomy": {
+      "status": "passed",
+      "evidence": "首人物露出的下眼区域检查，P02、P05、P06 两次对照角色。没有靠耳边过密暗示或不自然的多臂。"
+    },
+    "physical": {
+      "status": "passed",
+      "evidence": "三处屏、凳、台都有支点，原卡始终在支承面，不把图当真实私信；救助画面不是医学动作。"
+    },
+    "continuity": {
+      "status": "passed",
+      "evidence": "首源A青灰围巾、B杏针织卷发、C深紫肩带，排班另一成人，室内指认空间不同。P08 卡反面不再见点，无读取信息。"
+    },
+    "typography": {
+      "status": "passed",
+      "evidence": "八页最终排版、348缩小串图检查；没有真实姓名、账号、截图、聊天或可读角色私信。"
+    },
+    "novelty": {
+      "status": "passed",
+      "evidence": "芦苇私谈赤廊、麦光玻璃与灰粉布屏做传播链空间，而非上批建议、咨询训练、拼图或艺术交付的用法。"
+    }
+  },
+  "defects": [
+    {
+      "status": "closed",
+      "resolution": "没有必要重生图。P04/P05长句压缩，并把 P06 的保密范围写成本人没有同意再讲原因而非事后保证二人之外无人知道。"
+    }
+  ],
+  "publication_checks": {
+    "actual_douyin_mobile_preview": "pending",
+    "ai_disclosure": "pending",
+    "music_license": "pending",
+    "music_audition": "pending",
+    "published": false
+  }
+}
