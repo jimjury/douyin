@@ -1,0 +1,217 @@
+{
+  "format": "adopted_native_imagegen_calls",
+  "pages": [
+    {
+      "page": 1,
+      "attempt": "R001",
+      "tool": "image_gen.imagegen",
+      "prompt": "Original square 1:1 high-quality warm colored-pencil editorial illustration, full bleed. Keep genuine exact attached adult short-body boyish male character, age 23, black C-shaped forelock, ochre crew sweatshirt no hood, cream collar, dark teal cuffed pants and cream teal-toe shoes. A completely NEW powder-blue window alcove with pale birch short window bench, soft glass natural light. One open hinged window visibly ajar, no people outside. At left-middle on the bench EXACTLY TWO small paper windmills: green LEFT one spins freely indicated by a few unobtrusive tiny curved motion lines; apricot RIGHT one is still with sharp paper blades. Each has own narrow paper stem and solid low light-gray weighted paper base fully resting on bench. At far RIGHT, youth stands with complete soles visible grounded on gray maple floor, bends and looks down and left at the two toys, hands comfortably lowered in front or at sides without touching bench or toys, legs aligned. Same fan size and simple blade design, don't duplicate stems or toys. Simple light tactile composition, no readable writing, glyph, number, watermark, or border.",
+      "input_refs": [
+        {
+          "path": "09_系列/毛选解读_卡通青年/02_资产/人物/CHAR-XIAOHE-CARTOON-V1/reference.png",
+          "sha256": "ef04419f6c26081269bc72eb954b0fd40f24e4783cbc42e46c7b3e7d9794381f"
+        }
+      ],
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "called_at_utc": "2026-12-12T03:29:28.000Z",
+      "adopted": true,
+      "result": "output_received",
+      "output_path": "runs/R001/01-output.png",
+      "output_sha256": "a6d5d6624b150f72c4548336df3a6410c0e8c89488e2f40be41e457e66f890c2",
+      "output_pixel_size": [
+        1254,
+        1254
+      ],
+      "first_preview_observation": "两色玩具并列，绿左有两组弧线、杏右无；人物双足落地，双手靠腿，不在推玩具。"
+    },
+    {
+      "page": 2,
+      "attempt": "R001",
+      "tool": "image_gen.imagegen",
+      "prompt": "One new 1:1 square full bleed high-quality reading-page colored-pencil art, paper grain soft natural reality, no legible letters, numerals, border or watermark. Same powder-blue window alcove, same top of pale birch bench, from middle-height front with window open to same angle. No person or hands. Exactly two small paper windmills on two separate gray trapezoid bases have exchanged places: apricot now LEFT, still shown sharp without movement strokes; green now RIGHT, with tiny motion lines. Same four-paper-sail shapes, each vertical paper stem, no duplicate toy, support shadows. No comparison arrows or text.",
+      "input_refs": [
+        {
+          "path": "04_每日创作/2026-12-11/HXM-CLOUD-MAO-DOT-011/runs/R001/01-output.png",
+          "sha256": "a6d5d6624b150f72c4548336df3a6410c0e8c89488e2f40be41e457e66f890c2"
+        }
+      ],
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "called_at_utc": "2026-12-12T03:31:32.742Z",
+      "adopted": true,
+      "result": "output_received",
+      "output_path": "runs/R001/02-output.png",
+      "output_sha256": "840b5f8dad809cf2548f7a1c30a36209f9ca8573a4ef7161d4ccec560e959087",
+      "output_pixel_size": [
+        1254,
+        1254
+      ],
+      "first_preview_observation": "杏换左绿换右仍单绿有动作，灰底座和窗扇角度一致，非更换玩具。"
+    },
+    {
+      "page": 3,
+      "attempt": "R001",
+      "tool": "image_gen.imagegen",
+      "prompt": "One new 1:1 square full bleed high-quality reading-page colored-pencil art, paper grain soft natural reality, no legible letters, numerals, border or watermark. Close-up of two existing toy paper hubs on same birch bench in two adjacent visual zones with clean edges and no person: foreground left apricot paper spinner hub angled sideways with one bent paper flap rubbing against the nearest pale paper stem behind; on the right green paper spinner's comparable hub with a visible small gap between its blades and standing stem. No machine, metal, added object or technical measurement. Soft graphite and colored-pencil grain, no movement lines in this explanatory resting close-up. Include the two toys only, no letters, no instructions.",
+      "input_refs": [
+        {
+          "path": "04_每日创作/2026-12-11/HXM-CLOUD-MAO-DOT-011/runs/R001/01-output.png",
+          "sha256": "a6d5d6624b150f72c4548336df3a6410c0e8c89488e2f40be41e457e66f890c2"
+        }
+      ],
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "called_at_utc": "2026-12-12T03:31:32.743Z",
+      "adopted": true,
+      "result": "output_received",
+      "output_path": "runs/R001/03-output.png",
+      "output_sha256": "b1b2519871db0bf7bbaf6eb7bc53172aed4b2733720016482c10ffba49640dca",
+      "output_pixel_size": [
+        1254,
+        1254
+      ],
+      "first_preview_observation": "近拍杏色纸边挨杏色竖支杆，绿车叶片和支杆仍可见间隙，灰底座独立承重。"
+    },
+    {
+      "page": 4,
+      "attempt": "R002",
+      "tool": "image_gen.imagegen",
+      "prompt": "A square 1:1 2-panel colored-pencil page, two independent horizontal scenes stacked top and bottom, slim warm-white separator. Same blue window inset and open window angle, same birch shelf, two windmills in both panels. Left APRICOT and right GREEN, each on its own identical little grey base. TOP panel same composition as reference 2, one ochre-cuffed hand just freeing the apricot's bent paper corner from its stem, touching gently, no other hands or body. First reference is locked sleeve identity. BOTTOM panel, no person or hand anywhere: same open window and two toys, show now both are turning, including apricot, with two faint curved motion marks around each rotor, not text or arrowheads. Keep each toy's paper blade orientation distinct and its grey base fully supported on the wood in both shots. Avoid moving locations or adding a third toy. All visible, no logo or text.",
+      "input_refs": [
+        {
+          "path": "09_系列/毛选解读_卡通青年/02_资产/人物/CHAR-XIAOHE-CARTOON-V1/reference.png",
+          "sha256": "ef04419f6c26081269bc72eb954b0fd40f24e4783cbc42e46c7b3e7d9794381f"
+        },
+        {
+          "path": "04_每日创作/2026-12-11/HXM-CLOUD-MAO-DOT-011/runs/R001/04-output.png",
+          "sha256": "1daee728855f5e09f3b27aa0bf105db0d5c3e4f7a95d47199ef7f7c2cdf28cf8"
+        },
+        {
+          "path": "04_每日创作/2026-12-11/HXM-CLOUD-MAO-DOT-011/runs/R001/02-output.png",
+          "sha256": "840b5f8dad809cf2548f7a1c30a36209f9ca8573a4ef7161d4ccec560e959087"
+        }
+      ],
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "called_at_utc": "2026-12-12T03:35:30.316Z",
+      "adopted": true,
+      "result": "output_received",
+      "output_path": "runs/R002/04-output.png",
+      "output_sha256": "380ae84cbdf7e8d80d5a94a75b95c6e1040f78c7b8dc1c215256ff5cf61134e3",
+      "output_pixel_size": [
+        1254,
+        1254
+      ],
+      "first_preview_observation": "上下两格明确先理杏色纸边、离手后两玩具都转；绿右杏左、开窗保持。"
+    },
+    {
+      "page": 5,
+      "attempt": "R001",
+      "tool": "image_gen.imagegen",
+      "prompt": "One new 1:1 square full bleed high-quality reading-page colored-pencil art, paper grain soft natural reality, no legible letters, numerals, border or watermark. Same powder-blue alcove new front static view, now window visibly CLOSED across center, completely flush warm timber edges and same leafy view. Exactly two toys on same bench: apricot LEFT and green RIGHT, both visibly static with clean unblurred four paper blades and zero motion marks, gray trapezoid stands and individually grounded stems. Natural light but no rain or wind marks. No person, readable text, arrow, tools or extra equipment.",
+      "input_refs": [
+        {
+          "path": "04_每日创作/2026-12-11/HXM-CLOUD-MAO-DOT-011/runs/R001/01-output.png",
+          "sha256": "a6d5d6624b150f72c4548336df3a6410c0e8c89488e2f40be41e457e66f890c2"
+        }
+      ],
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "called_at_utc": "2026-12-12T03:31:32.743Z",
+      "adopted": true,
+      "result": "output_received",
+      "output_path": "runs/R001/05-output.png",
+      "output_sha256": "64e3ca876f25a7c618a23f38a222dfeb5f36f5464e8a66b875382b41102fcee5",
+      "output_pixel_size": [
+        1254,
+        1254
+      ],
+      "first_preview_observation": "窗关闭后两只都完整静止，无动线，底座位置与互换后一致。"
+    },
+    {
+      "page": 6,
+      "attempt": "R002",
+      "tool": "image_gen.imagegen",
+      "prompt": "Minimal square editorial colored-pencil EDIT of FIRST image, only change RIGHT small cream record card. Remove its dark wave motif entirely. Replace with one simple two-part graphic of a thin apricot paper edge contacting a muted dark grey post, inspired by close contact between leaf and stem in ref 2. Use just two visible forms touching, absolute NO letters or icons resembling numbers. LEFT card keeps its two warm orange airflow waves. Center keeps its one printed grey toy silhouette on the separate paper. Paper grain and contact shadows on all cards remain; don't redraw, add extra windmills, or invent instructions.",
+      "input_refs": [
+        {
+          "path": "04_每日创作/2026-12-11/HXM-CLOUD-MAO-DOT-011/runs/R001/06-output.png",
+          "sha256": "1dcf2ddde699f6f64839b0a5159887455b7ecae0a3c2f209f867b962871ca9fe"
+        },
+        {
+          "path": "04_每日创作/2026-12-11/HXM-CLOUD-MAO-DOT-011/runs/R001/03-output.png",
+          "sha256": "b1b2519871db0bf7bbaf6eb7bc53172aed4b2733720016482c10ffba49640dca"
+        }
+      ],
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "called_at_utc": "2026-12-12T03:35:30.316Z",
+      "adopted": true,
+      "result": "output_received",
+      "output_path": "runs/R002/06-output.png",
+      "output_sha256": "d7147233145f7e80a41361ddc64a2dc3eb6088ec06f7a5ea044671926322020f",
+      "output_pixel_size": [
+        1254,
+        1254
+      ],
+      "first_preview_observation": "左橙波纹是外来风，右橙纸边碰灰支杆意为阻力；中间印纸图件没有新增实物。"
+    },
+    {
+      "page": 7,
+      "attempt": "R001",
+      "tool": "image_gen.imagegen",
+      "prompt": "One new 1:1 square full bleed high-quality reading-page colored-pencil art, paper grain soft natural reality, no legible letters, numerals, border or watermark. Separate source scene, slate-blue woven cloth and a spare pale ecru blank sewn booklet opened across it, one left page lightly rimlit by hazy daylight, visibly supported at spine and both cover edges. No window frame, windmill, person, label, text, or invented original page. Cozy graphite grain.",
+      "input_refs": [
+        {
+          "path": "04_每日创作/2026-12-11/HXM-CLOUD-MAO-DOT-011/runs/R001/01-output.png",
+          "sha256": "a6d5d6624b150f72c4548336df3a6410c0e8c89488e2f40be41e457e66f890c2"
+        }
+      ],
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "called_at_utc": "2026-12-12T03:31:32.743Z",
+      "adopted": true,
+      "result": "output_received",
+      "output_path": "runs/R001/07-output.png",
+      "output_sha256": "dc1a6de038b49e0ea364ed7d4331686bd7c1447b9a99a574b90d100b8e67c4d0",
+      "output_pixel_size": [
+        1254,
+        1254
+      ],
+      "first_preview_observation": "蓝布独立出处，书封、页边和中缝有支撑，画内无字不冒称影本。"
+    },
+    {
+      "page": 8,
+      "attempt": "R001",
+      "tool": "image_gen.imagegen",
+      "prompt": "One new 1:1 square full bleed high-quality reading-page colored-pencil art, paper grain soft natural reality, no legible letters, numerals, border or watermark. A completely different muted lilac and honey-colored study bench for course enrollment example, NO people. One tiny upright blank table calendar with only faint empty grid of squares not numbers, and one worn closed teal exercise notebook with slightly rounded corners on the same pale rectangle desktop. A soft thin rust bookmark rests partly underneath the notebook, all contact shadows. No labels, green and orange pinwheels, wind icon, or old blue alcove. Warm stippled pencil.",
+      "input_refs": [
+        {
+          "path": "04_每日创作/2026-12-11/HXM-CLOUD-MAO-DOT-011/runs/R001/01-output.png",
+          "sha256": "a6d5d6624b150f72c4548336df3a6410c0e8c89488e2f40be41e457e66f890c2"
+        }
+      ],
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "called_at_utc": "2026-12-12T03:31:32.743Z",
+      "adopted": true,
+      "result": "output_received",
+      "output_path": "runs/R001/08-output.png",
+      "output_sha256": "7ffffa25a29d5aa8a0d0768e593863679be17bc27e5044740190cdf45abc7bb0",
+      "output_pixel_size": [
+        1254,
+        1254
+      ],
+      "first_preview_observation": "日历与旧练习册落在丁香工位，日期无可读号码，窗帘与蓝实验凹位区分。"
+    }
+  ]
+}
