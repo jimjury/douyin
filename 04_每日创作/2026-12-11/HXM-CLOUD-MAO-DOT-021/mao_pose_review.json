@@ -1,0 +1,95 @@
+{
+  "status": "passed",
+  "manifest_sha256": "53ac0d0bb2007cc4174d0a7d25cad97c18f0a3087441f72e4badf8d9a0427865",
+  "pages": [
+    {
+      "page": 1,
+      "sha256": "42ff823e67129ebb5b1389c7ec0661aa90fa681027d67e5b9f99ef006a8c622e",
+      "head_neck": "两人头颈分别面向对方，C卷发辨识。",
+      "shoulders_arms": "左手在木槽边，右试读者另一臂伸掌，互不交叉。",
+      "torso_pelvis": "二人上身各坐木背椅，前臂落桌不穿桌。",
+      "knees_feet": "下半身被展台挡，不补写可见脚。",
+      "ground_support": "板与槽相接，木托和合册平压绒桌，椅定位。",
+      "hand_object_contact": "主角两手靠槽两端，试读者手与另一黑紫袖连贯。",
+      "gaze_object_orientation": "视线互相看着，表达听到问题而不是对镜头。"
+    },
+    {
+      "page": 2,
+      "sha256": "311d70ce3ba97adf3bb358e654bb35dee6ee6ac9c427ae385ff858bc4c2edbc5",
+      "head_neck": "画幅只露一暗紫袖和手，头颈出界。",
+      "shoulders_arms": "手臂自然从近右斜伸，腕与指节同方向。",
+      "torso_pelvis": "没有人物腰胯在画面，手姿由台面辨。",
+      "knees_feet": "特写没拍脚膝，不列足底。",
+      "ground_support": "两叠书签落槽，木托压在绒台。",
+      "hand_object_contact": "手指停于台沿内，未触相似两叠。",
+      "gaze_object_orientation": "手指向前但未选择，视觉体现犹豫。"
+    },
+    {
+      "page": 3,
+      "sha256": "ade726215ffd69f74f896e6fc6c671caafc894108bb47932a062ea945089680d",
+      "head_neck": "只拍单只手和紫袖，未显示头颈。",
+      "shoulders_arms": "从近左侧伸一独立前臂，无交叉动作。",
+      "torso_pelvis": "人物身体不在取件特写，不能推断坐站。",
+      "knees_feet": "膝脚裁幅外，未虚报落脚。",
+      "ground_support": "大小两托及立槽全有底，均稳放在同台面。",
+      "hand_object_contact": "手单捏左堆一纸边，未遮挡辨孔结绳样。",
+      "gaze_object_orientation": "伸手和取出方向都指向左托，与有绳样先识别相容。"
+    },
+    {
+      "page": 4,
+      "sha256": "4eb853dfca032f8f68fa96546c7f2be8f370da88f4efc046b25c60c1ab15afd2",
+      "head_neck": "可验证事实的实样镜头无人可见，不记录头颈。",
+      "shoulders_arms": "可验证事实的实样镜头没有在画面中的肩臂。",
+      "torso_pelvis": "可验证事实的实样镜头不涉及人物重心姿态。",
+      "knees_feet": "可验证事实的实样镜头没有膝脚在画面中。",
+      "ground_support": "小立槽与奶白说明纸占紫台实位，接触软影可见。",
+      "hand_object_contact": "左绳过孔，右没有显影成孔，纸底不悬。",
+      "gaze_object_orientation": "从上方观察一孔一无孔，能理解改动所在。"
+    },
+    {
+      "page": 5,
+      "sha256": "c1835843b814b418096e465d7df1262153643847656abb959edbba297683c0dd",
+      "head_neck": "说明没测量的侧角静物无人可见，不记录头颈。",
+      "shoulders_arms": "说明没测量的侧角静物没有在画面中的肩臂。",
+      "torso_pelvis": "说明没测量的侧角静物不涉及人物重心姿态。",
+      "knees_feet": "说明没测量的侧角静物没有膝脚在画面中。",
+      "ground_support": "计时器与小纸落毡，后木盘角完整。",
+      "hand_object_contact": "没有摸计时器的手、读数、分数或图表。",
+      "gaze_object_orientation": "从空屏到空稿提醒观察到的范围。"
+    },
+    {
+      "page": 6,
+      "sha256": "359445c8785b325e1b10d89418b8ce245cdb9ede18cb762ca3f29bc376fba18c",
+      "head_neck": "头与颈沿C卷、低圆领接自然，转向被提的纸。",
+      "shoulders_arms": "两肘各不同，右手提片左手压底稿，无重肢。",
+      "torso_pelvis": "人物在后方木椅前偏身，面向说明工作台。",
+      "knees_feet": "下腿脚在桌后不入画，没演示走动。",
+      "ground_support": "台托住奶白底稿及样件；提片仅靠手。",
+      "hand_object_contact": "一手抓片上缘，另一手与较大的纸角接，同样板不飘。",
+      "gaze_object_orientation": "目光朝纸片和底稿，不直接指示书签颜色。"
+    },
+    {
+      "page": 7,
+      "sha256": "d5d3df31cf20047cc7d79a21410ce5f8cd10c0ab19a43704b78358ad1c7c8084",
+      "head_neck": "出处过渡的档案静物无人可见，不记录头颈。",
+      "shoulders_arms": "出处过渡的档案静物没有在画面中的肩臂。",
+      "torso_pelvis": "出处过渡的档案静物不涉及人物重心姿态。",
+      "knees_feet": "出处过渡的档案静物没有膝脚在画面中。",
+      "ground_support": "盒底贴上深绿织面，纸贴盒底。",
+      "hand_object_contact": "两铰清晰，打开的盖没有惟一悬浮点。",
+      "gaze_object_orientation": "黄光提示纸面，不伪称原版影印。"
+    },
+    {
+      "page": 8,
+      "sha256": "1bc8dac6c239256a8f1efe750479373104c2e5fa0cb05435f1a88ad647a0c4f7",
+      "head_neck": "学习迁移新桌面无人可见，不记录头颈。",
+      "shoulders_arms": "学习迁移新桌面没有在画面中的肩臂。",
+      "torso_pelvis": "学习迁移新桌面不涉及人物重心姿态。",
+      "knees_feet": "学习迁移新桌面没有膝脚在画面中。",
+      "ground_support": "草图、卷纸、琉璃压片都有接触和投影。",
+      "hand_object_contact": "封闭轮廓和不闭合轮廓是无字图，不是分数结果。",
+      "gaze_object_orientation": "目光能从缺边到补齐辨哪个动作，不透出真实学习材料。"
+    }
+  ],
+  "scope": "按当前最终PNG实际逐张查验；局部和静物明确标注。"
+}
