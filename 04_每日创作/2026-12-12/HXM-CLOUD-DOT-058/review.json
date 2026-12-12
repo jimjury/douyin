@@ -1,0 +1,140 @@
+{
+  "status": "passed",
+  "actual_images_viewed": true,
+  "plan_sha256": "18fc01331b3db843b7a07906eac4ecce6424f1675c6c6a66a4ea77fddc453bc5",
+  "manifest_sha256": "64614e62f1145b0d664cd1dde18f9051b43cee40639fedca5cd2ff242aca3ec6",
+  "pages": [
+    {
+      "page": 1,
+      "sha256": "2a7ca745145cd993e24cf9154b1e2cbb3755f9332f176ea3dd217df23548bab9",
+      "observation": "当天就想挖开看根。",
+      "physical_evidence": "三盆齐全，圆铲悬在左盆土面上方未接触，另一手扶托盘。"
+    },
+    {
+      "page": 2,
+      "sha256": "a19ac2b4b92fd689534107f395bcc4b5e0bb54baf7ce938534ef930540b80705",
+      "observation": "采样会改变被观察的状态。",
+      "physical_evidence": "同一把铲落在黄架左侧，三盆土仍平整。"
+    },
+    {
+      "page": 3,
+      "sha256": "54bd333df2d27efbf023bcd0f34c54545e65db247ad85bb223ea6d1c867ff070",
+      "observation": "把现在的记录与未来的复看分开。",
+      "physical_evidence": "左边夹板上落笔，右边三盆仍保持原状。"
+    },
+    {
+      "page": 4,
+      "sha256": "758e6b4f21fbe027ec85caf89bb9d420055230e39cf2a24a0c9dfac2c01b7511",
+      "observation": "接下来只关注日常条件，不翻土。",
+      "physical_evidence": "亮天、三盆无苗、水壶落在台面而非倒入，盆位未改。"
+    },
+    {
+      "page": 5,
+      "sha256": "8330db0487829b9e9afc0deda4ced7dae88f0e5fcb2dbe26eadfc637d736b364",
+      "observation": "复看不要求三盆结果一致。",
+      "physical_evidence": "两株仅在左中两盆，右盆裸土。"
+    },
+    {
+      "page": 6,
+      "sha256": "d1646043246e2b021682cac09d90f3dc241a9afe78f785419955fbd5d8c47cc9",
+      "observation": "记录无明显变化，暂不判断原因。",
+      "physical_evidence": "右盆居中，左边只裁入中盆及其幼芽，铅笔落在第三组记录。"
+    },
+    {
+      "page": 7,
+      "sha256": "8546e9b55056d6c56ffc22623c584ab16cc9e35748a4352aa1e491397807af27",
+      "observation": "迁移到同类笔画的前后复看。",
+      "physical_evidence": "另一间光线和桌色不同的房间，纸上的两笔可辨、笔尖接触第二笔。"
+    },
+    {
+      "page": 8,
+      "sha256": "a74887d81c74eb6208f7ab1624ca8fb67b1702830ac0882312e1325ce02da92c",
+      "observation": "收束到保留三盆完整记录。",
+      "physical_evidence": "同一温室、托盘、架子和左中芽，右盆空，铲在右侧给左侧夹板留位。"
+    }
+  ],
+  "transitions": [
+    {
+      "from": 1,
+      "to": 2,
+      "observation": "铲从盆上移至左侧架面，和空土构成未翻土的明确图证。"
+    },
+    {
+      "from": 2,
+      "to": 3,
+      "observation": "不挖并非不看，转到纸面订下两个观察时点。"
+    },
+    {
+      "from": 3,
+      "to": 4,
+      "observation": "傍晚到日光使等待可见，保留架上同一组对象。"
+    },
+    {
+      "from": 4,
+      "to": 5,
+      "observation": "结果出现时第一、二盆各有芽，第三盆延迟，回扣早看不等于有信息。"
+    },
+    {
+      "from": 5,
+      "to": 6,
+      "observation": "全景对照后推近裸土与正在写下的第三项，不把裁出左盆当作少一盆。"
+    },
+    {
+      "from": 6,
+      "to": 7,
+      "observation": "从不遗漏无变化到约定下一次写同一笔；两处并未宣称对因果的检验。"
+    },
+    {
+      "from": 7,
+      "to": 8,
+      "observation": "返回温室保留右盆，笔记与铲同时入画收尾。"
+    }
+  ],
+  "criteria": {
+    "depth": {
+      "status": "passed",
+      "evidence": "查看可能改变对象；当前过程指标、预约复看和成效判断分开。"
+    },
+    "hook": {
+      "status": "passed",
+      "evidence": "P01 圆铲和不见芽的同组三盆，半天就查的冲动可见。"
+    },
+    "payoff": {
+      "status": "passed",
+      "evidence": "P05–06 再看原组并盯住右盆，P08 实际记录三盆回扣。"
+    },
+    "anatomy": {
+      "status": "passed",
+      "evidence": "P01、P02、P04双侧眼下无异常脏斑；P07脸与握笔复核，眼外细点不在下眼袋区域；手腕和铅笔有接触。"
+    },
+    "physical": {
+      "status": "passed",
+      "evidence": "盆底在同一锌托盘上，黄架与橄榄腿承重，铲停在土面之外。"
+    },
+    "continuity": {
+      "status": "passed",
+      "evidence": "三只方蓝盆、浅色长签、粉框、托盘一致；后半仅左和中出现各一苗；P06 是裁切特写。"
+    },
+    "typography": {
+      "status": "passed",
+      "evidence": "逐页检查1086×1448最终排版及348像素缩略接触表，三行和‘画小漫’留边完整，无需要读的图内假字。非真实平台预览。"
+    },
+    "novelty": {
+      "status": "passed",
+      "evidence": "暖粉温室、冲孔黄架与连续三盆替代前五篇的后台、模型台、布料台、维修台及礼袋窗口。"
+    }
+  },
+  "defects": [
+    {
+      "status": "closed",
+      "resolution": "旧P06 R006重复常景且裸土没有视觉主位；R007改为右盆裸土和第三个实记的紧景并复核。"
+    }
+  ],
+  "publication_checks": {
+    "actual_douyin_mobile_preview": "pending",
+    "ai_disclosure": "pending",
+    "music_license": "pending",
+    "music_audition": "pending",
+    "published": false
+  }
+}
