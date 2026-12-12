@@ -1,0 +1,144 @@
+{
+  "status": "passed",
+  "actual_images_viewed": true,
+  "plan_sha256": "11876ca45aba6a007946de347ea6d484bc24236bec60abe2545cc93770dfaf07",
+  "manifest_sha256": "602668f5531d8a1895cd664c0a2e78593f16b2fc316009dae9d5b6f80dc95715",
+  "pages": [
+    {
+      "page": 1,
+      "sha256": "77d14a54c7864487835db6f339a10640f27eb443955b7e1641d3a6758aaf8ed0",
+      "observation": "晚班无人接，小严只好坐着等，差点把当次变成从来。",
+      "physical_evidence": "窗口内确无人，灰凳承托，首脸眼下干净，蜜黄箱与蓝册在固定窗台。"
+    },
+    {
+      "page": 2,
+      "sha256": "953cebf35aa96ad3cff4abd4954a7dfae2b6f2c691cac5c565cb838294f87100",
+      "observation": "先请灰褐短发值班负责人接，后来的读者在内廊而不被堵。",
+      "physical_evidence": "责任人站在有蓝垫的窗后，黄箱不悬空，靛衣原值班者此页不在。"
+    },
+    {
+      "page": 3,
+      "sha256": "079edf687cf027c377a508b9059edc3252176d6fe593bf5454305c4b674a6b28",
+      "observation": "当次漏交的事是由原值班者与负责人实际检查，不抹掉迟延。",
+      "physical_evidence": "靛衣与灰褐两人手旁有记录纸，主角持纸，光源和窗台保持。"
+    },
+    {
+      "page": 4,
+      "sha256": "881059099410894d69658bbf84a76a6b45ae21f1a9f7852c3ea52b5b414105f9",
+      "observation": "看完整最近十一班，十次准时，一次未到，明确不只是末页。",
+      "physical_evidence": "蓝封账册在托台，没有姓名；另行数字图实际列 1–11 与状态。"
+    },
+    {
+      "page": 5,
+      "sha256": "d5b4a34ff5e1b7f2bc2ac94ccc25d01f0973bfabbc28b7fbfdb5a81164375e3e",
+      "observation": "本次引起等候及整段习惯用不同记录核对。",
+      "physical_evidence": "一张单班纸和一本蓝册分开堆放，手只贴上开册边，图中文字给两个可用类别。"
+    },
+    {
+      "page": 6,
+      "sha256": "6759af9b205e685184ed2ec1f004d9f3e2799c9ae2a0c843a008890b63a6ed80",
+      "observation": "原值班人确认下次安排，保留这一班没来，也不承诺下一次结果。",
+      "physical_evidence": "同两位工作人员与一只黄箱站位一致，蓝册支撑如初。"
+    },
+    {
+      "page": 7,
+      "sha256": "56416e5b71e3b268c378e1245dbad5a81e4999b47dc3132da5b74916759d2ce0",
+      "observation": "一次严重失约仍需照实际影响处理，旧十次不是抵扣表。",
+      "physical_evidence": "用空灰凳、暖灯反射和独立单页强调已发生的当次状况，不额外编伤害细节。"
+    },
+    {
+      "page": 8,
+      "sha256": "0e57be189712301e324b202a572ddd097d6afadf692bb62537083f1c19de753d",
+      "observation": "再问那晚只说那一班没到，明确不再说从来不守约。",
+      "physical_evidence": "同一窗台、蓝栏、黄箱与当事人站位，首个孤坐实景已变成平静沟通。"
+    }
+  ],
+  "transitions": [
+    {
+      "from": 1,
+      "to": 2,
+      "observation": "由空班等候到补岗，先让服务恢复再做全局判断。"
+    },
+    {
+      "from": 2,
+      "to": 3,
+      "observation": "有了现场替手后，由原值班者就当次真正问题核对漏交。"
+    },
+    {
+      "from": 3,
+      "to": 4,
+      "observation": "单独处理本次再看最近同类十一班，按完整序列不挑亮帧。"
+    },
+    {
+      "from": 4,
+      "to": 5,
+      "observation": "把长期证据和当次影响同时留下，用两份物证分开表达。"
+    },
+    {
+      "from": 5,
+      "to": 6,
+      "observation": "实际说下回怎样安排而非只把好坏作一字结论。"
+    },
+    {
+      "from": 6,
+      "to": 7,
+      "observation": "再指出碰到底线的错误不抹掉，独立事件和行为频率各有自己的关系。"
+    },
+    {
+      "from": 7,
+      "to": 8,
+      "observation": "由具体后果回到原问如何说，最后把从来只记为开头偏断。"
+    }
+  ],
+  "criteria": {
+    "depth": {
+      "status": "passed",
+      "evidence": "用连续同类实际记录核对行为模式，不能反向冲掉一次缺席已经发生的后果。"
+    },
+    "hook": {
+      "status": "passed",
+      "evidence": "首图是真的无人交接，等待成本和开场误判一起可读。"
+    },
+    "payoff": {
+      "status": "passed",
+      "evidence": "下回问到现场可用明确而不过量的一句，说那班没到，不说以前都不守。"
+    },
+    "anatomy": {
+      "status": "passed",
+      "evidence": "检查首脸两眼下及人物凳、脚和纸的支撑，手没有穿过封皮。"
+    },
+    "physical": {
+      "status": "passed",
+      "evidence": "黄资料箱、蓝账册、瓷砖干地、灰凳稳定，未画脱离实际物品。"
+    },
+    "continuity": {
+      "status": "passed",
+      "evidence": "灰绿地、蓝垫窗沿、蜜黄木盒、灰褐和靛色人物保持，不提前让未到者出现。"
+    },
+    "typography": {
+      "status": "passed",
+      "evidence": "实际看八页手机稿，末句修正无歧义，图例有文字不用只辨色。"
+    },
+    "novelty": {
+      "status": "passed",
+      "evidence": "本题同时先补眼下空班又查完整长期记录，不是仅处理信任修复或自己的情绪记忆。"
+    }
+  },
+  "defects": [
+    {
+      "status": "closed",
+      "resolution": "首页删除误生成的两位工作人员，以空窗落实暂没人交接。"
+    },
+    {
+      "status": "closed",
+      "resolution": "第七页换为同场空凳与单页，末页改写为没再说他从来不守约，避免钝逗号引发反义。"
+    }
+  ],
+  "publication_checks": {
+    "platform_preview": "pending",
+    "ai_disclosure": "pending",
+    "music_license": "pending",
+    "music_audition": "pending"
+  },
+  "published": false
+}
