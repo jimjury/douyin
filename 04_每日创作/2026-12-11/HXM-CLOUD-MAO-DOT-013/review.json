@@ -1,0 +1,153 @@
+{
+  "status": "passed",
+  "actual_images_viewed": true,
+  "reviewed_at_utc": "2026-12-12T08:25:15.130704+00:00",
+  "plan_sha256": "b991b3afe72fd2c5d6e29c62b147d786321f02cdce8f849caa2fedf215aa1d00",
+  "manifest_sha256": "04fdd5eb7f6a6d4056b48c05a43c74a38422c6b9010163dffe9ba4736c950f03",
+  "pages": [
+    {
+      "page": 1,
+      "sha256": "29ad280bceecf714f5c12ff53987af709b42be26ef88dc800eba9bd1e488c4e6",
+      "observation": "上层只有目标红书有明显浅横条；下层空位清楚，人物伸手但仍有一小段空隙。",
+      "physical_evidence": "两鞋平踏地砖，书亭腿稳放；指尖和册脊没接触，没有攀踏家具。"
+    },
+    {
+      "page": 2,
+      "sha256": "e457bd8d995e590130f47c96c86edfaa75d72cdfba3559aea1e2010b90f549dd",
+      "observation": "同一蓝亭三层与最下余位可见，上层横条红书避开靠右湿痕。",
+      "physical_evidence": "四脚及地砖透视一致，右柜侧少量水迹、屉板表面干哑，书无湿斑。"
+    },
+    {
+      "page": 3,
+      "sha256": "e9da87f86dbca293a7ff4d940df37e7f3cb0edea95d2c5b7c20efa4086d0254a",
+      "observation": "正面核对上层一册横条红书和下方可放一本的空位，画没有盖住正文。",
+      "physical_evidence": "搁板及书顶线透视合理，前方空地不阻人，空位真实露出板面。"
+    },
+    {
+      "page": 4,
+      "sha256": "9e2a7a947e641f1eebbbfc0fc580209d4596ab7f9e08642ab74f100928eac9a6",
+      "observation": "雨滴与蓝檐、地砖反光同现，横条红书仍在干燥顶层位置。",
+      "physical_evidence": "沿最右屋檐外可见水珠；上层没有增添漂浮书或重复横条红册。"
+    },
+    {
+      "page": 5,
+      "sha256": "de5a422985eb79bf888b234dfad10461aba6419d42383ea3fecbe9205fb58f2e",
+      "observation": "人物下蹲拿低层中央的唯一红条书，旧顶格清空，两脚均接地。",
+      "physical_evidence": "握的是书脊偏左下，图中底面靠住层板，移位后仍是同一横条红书。"
+    },
+    {
+      "page": 6,
+      "sha256": "e1923f52aefc12aa245477afa91232208c2931504031ce730b64c81ae58d4246",
+      "observation": "同一三层台只余静物，低层中央是唯一横浅条书，上层原位空，见下次雨前的当前摆法。",
+      "physical_evidence": "低格红书立在平整黄木面，右前外地砖有极浅反光；没画室内积水。"
+    },
+    {
+      "page": 7,
+      "sha256": "e131f8510f98459ed3db79c50becf9e3aca1399e4d8fe620fdc558d7663361e1",
+      "observation": "圈中嵌两点的卡片明确从两组到组内两个方面，字说明两层，不冒充原著图。",
+      "physical_evidence": "两框画在一张平纸上，胶带固定左边，灰绿毡贴木桌。"
+    },
+    {
+      "page": 8,
+      "sha256": "9b83bc6730ecf8e1790062fff831f235bea7dde7de4e6e6758ab1c281db2ac21",
+      "observation": "淡紫桌面上一行多格有空位、也有两个色时段同格层叠，能迁移到排班的比较。",
+      "physical_evidence": "杏纸片在蓝纸片下，两张有自己的边沿；黄椅和桌隔开，铅笔在桌内。"
+    }
+  ],
+  "transitions": [
+    {
+      "from": 1,
+      "to": 2,
+      "observation": "蓝亭方檐、三层黄板和上高红横条从有人伸手到侧镜无人延续，下层余位始终开。"
+    },
+    {
+      "from": 2,
+      "to": 3,
+      "observation": "侧切至正面，仍只有右上红条书，下低有空，先选需要分析的问题而不是先拣书位。"
+    },
+    {
+      "from": 3,
+      "to": 4,
+      "observation": "从数格与够书卡点切到雨潮近檐，解释同一柜原来为什么放高，未再换书。"
+    },
+    {
+      "from": 4,
+      "to": 5,
+      "observation": "红条册从高层唯一位置移到低层中央；顶格空处、底部双脚接地及手物同时成立。"
+    },
+    {
+      "from": 5,
+      "to": 6,
+      "observation": "保持低格中央和三层几何；人离开后仍可核位置，先用当次试放、留待下次雨复查。"
+    },
+    {
+      "from": 6,
+      "to": 7,
+      "observation": "冷蓝书亭的现场结束，来源页改成灰绿织垫纸图，只讲分析层次。"
+    },
+    {
+      "from": 7,
+      "to": 8,
+      "observation": "来源二框后改用共用时段的格位片作迁移，空位与重叠是不同问题，不复用书亭。"
+    }
+  ],
+  "criteria": {
+    "depth": {
+      "status": "passed",
+      "evidence": "余格能看见、目标上层碰不到，先辨关系再辨取用与干燥哪侧主导摆位。下雨复核约束保留。"
+    },
+    "hook": {
+      "status": "passed",
+      "evidence": "开头同一书亭有余位与具体目标拿不到，人物伸手未触册，三屏内明确差别。"
+    },
+    "payoff": {
+      "status": "passed",
+      "evidence": "同一本换到内低格后可取；同时保留防潮前提，不把最急当原著定义。"
+    },
+    "anatomy": {
+      "status": "passed",
+      "evidence": "实看两个人物页，伸手未接触、蹲取手与书对应，双足在地。"
+    },
+    "physical": {
+      "status": "passed",
+      "evidence": "三层和柜腿、书边、书面干湿各有可见依据，无异常悬空或站位。"
+    },
+    "continuity": {
+      "status": "passed",
+      "evidence": "保留奶油横条红书、初高后低、蓝方檐三层。回望图没有把书调到湿边或吞掉货架。"
+    },
+    "typography": {
+      "status": "passed",
+      "evidence": "实际查看八张终图，三行通读，无溢出、重叠和边缘裁字。"
+    },
+    "novelty": {
+      "status": "passed",
+      "evidence": "不同于粗笔同物两用途、风车内外条件；拆解多个关系和某一关系内部的两层。"
+    }
+  },
+  "defects": [
+    {
+      "page": 6,
+      "status": "closed",
+      "problem": "首版把红书放至最右，与低层中央安放不一致。",
+      "resolution": "用第五页和侧景参考尝试修复；第二版位置正确但错误少了一层，改为仅依第五页约束重做。最终红书居中且三层无缺。"
+    },
+    {
+      "page": 7,
+      "status": "closed",
+      "problem": "初样竖书与止挡复用了前篇出处的静物逻辑。",
+      "resolution": "确实输入原图以保留两层框图，改用灰绿毡和胶带贴纸，确认无书挡。"
+    },
+    {
+      "page": 8,
+      "status": "closed",
+      "problem": "首图仅供概念和构图，正式系列需要实际参考输入。",
+      "resolution": "以先前实际图为参考重做，仍保留同一格叠压的可见迁移。"
+    }
+  ],
+  "douyin_preview": "pending",
+  "phone_feed_check": "pending",
+  "audio_listening_and_license": "pending",
+  "ai_label_check": "pending",
+  "published": false
+}

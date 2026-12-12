@@ -1,0 +1,95 @@
+{
+  "status": "passed",
+  "manifest_sha256": "04fdd5eb7f6a6d4056b48c05a43c74a38422c6b9010163dffe9ba4736c950f03",
+  "pages": [
+    {
+      "page": 1,
+      "sha256": "29ad280bceecf714f5c12ff53987af709b42be26ef88dc800eba9bd1e488c4e6",
+      "head_neck": "黑色C卷头微抬，跟着颈口和视线转向目标。",
+      "shoulders_arms": "靠书亭一臂自然伸出，另一臂沿髋侧稳垂。",
+      "torso_pelvis": "上身有一点向右伸展，腰与两腿站位一致。",
+      "knees_feet": "膝盖不过伸，两鞋朝柜并有横向间距。",
+      "ground_support": "两脚外底同在砖面，软阴线承接脚底。",
+      "hand_object_contact": "抬手指尖未触及书，另手没有借力抓柜沿。",
+      "gaze_object_orientation": "面和双眼朝红书，手向与视线均正确。"
+    },
+    {
+      "page": 2,
+      "sha256": "e457bd8d995e590130f47c96c86edfaa75d72cdfba3559aea1e2010b90f549dd",
+      "head_neck": "斜看柜格无人画中无人，没有头颈入画。",
+      "shoulders_arms": "斜看柜格无人画只有实物，无肩臂需审。",
+      "torso_pelvis": "斜看柜格无人画不是人体镜头，不需假定体态。",
+      "knees_feet": "斜看柜格无人画没有人物脚或膝盖。",
+      "ground_support": "书柜四角的地砖和投影可明确靠地。",
+      "hand_object_contact": "层板承担书册，雨水视觉只落在外缘。",
+      "gaze_object_orientation": "略朝柜右看进深，目标红条在上右不换位置。"
+    },
+    {
+      "page": 3,
+      "sha256": "e9da87f86dbca293a7ff4d940df37e7f3cb0edea95d2c5b7c20efa4086d0254a",
+      "head_neck": "正面查格位图中无人，没有头颈入画。",
+      "shoulders_arms": "正面查格位图只有实物，无肩臂需审。",
+      "torso_pelvis": "正面查格位图不是人体镜头，不需假定体态。",
+      "knees_feet": "正面查格位图没有人物脚或膝盖。",
+      "ground_support": "柜脚四周地砖连续，正立不倾。",
+      "hand_object_contact": "各书底面接搁板；两组低层书之间无假遮挡。",
+      "gaze_object_orientation": "正面同时读上层书和下层空位，朝向有别于上页侧镜。"
+    },
+    {
+      "page": 4,
+      "sha256": "9e2a7a947e641f1eebbbfc0fc580209d4596ab7f9e08642ab74f100928eac9a6",
+      "head_neck": "解释防潮的侧远镜中无人，没有头颈入画。",
+      "shoulders_arms": "解释防潮的侧远镜只有实物，无肩臂需审。",
+      "torso_pelvis": "解释防潮的侧远镜不是人体镜头，不需假定体态。",
+      "knees_feet": "解释防潮的侧远镜没有人物脚或膝盖。",
+      "ground_support": "四脚支撑三层柜，斜檐由柜侧竖架承受。",
+      "hand_object_contact": "目标书底由最高层木板托住；地面反光未触书。",
+      "gaze_object_orientation": "亮点在柜外右檐及浅底砖，带条书仍朝柜口。"
+    },
+    {
+      "page": 5,
+      "sha256": "de5a422985eb79bf888b234dfad10461aba6419d42383ea3fecbe9205fb58f2e",
+      "head_neck": "头低向红书，靠近衣领的颈线没有过折。",
+      "shoulders_arms": "伸入柜内的手臂顺肩弯肘，另一手轻放自身膝旁。",
+      "torso_pelvis": "髋向下移，躯干前倾，手不靠柜沿撑起身体。",
+      "knees_feet": "双膝弯曲，鞋在膝下的同一地砖上。",
+      "ground_support": "两浅鞋外底着地，书亭脚也有独立支撑。",
+      "hand_object_contact": "握取手贴在红书靠下部分，另一手没有多余抓物。",
+      "gaze_object_orientation": "双眼及脸部对低格红书，不看镜头，也不看上格。"
+    },
+    {
+      "page": 6,
+      "sha256": "e1923f52aefc12aa245477afa91232208c2931504031ce730b64c81ae58d4246",
+      "head_neck": "试放位置回望中无人，没有头颈入画。",
+      "shoulders_arms": "试放位置回望只有实物，无肩臂需审。",
+      "torso_pelvis": "试放位置回望不是人体镜头，不需假定体态。",
+      "knees_feet": "试放位置回望没有人物脚或膝盖。",
+      "ground_support": "蓝柜四脚铺平，干层与外面所在砖地分开。",
+      "hand_object_contact": "册底在下层中央，前沿完整，别册两簇不顶倒它。",
+      "gaze_object_orientation": "相机延续上页近正面，移开人物后能重查同一格。"
+    },
+    {
+      "page": 7,
+      "sha256": "e131f8510f98459ed3db79c50becf9e3aca1399e4d8fe620fdc558d7663361e1",
+      "head_neck": "两层来源图中无人，没有头颈入画。",
+      "shoulders_arms": "两层来源图只有实物，无肩臂需审。",
+      "torso_pelvis": "两层来源图不是人体镜头，不需假定体态。",
+      "knees_feet": "两层来源图没有人物脚或膝盖。",
+      "ground_support": "纸和毡均受台面支撑，左带也粘贴在毡上。",
+      "hand_object_contact": "无手遮挡，二框与内点是绘线而不是浮空实体。",
+      "gaze_object_orientation": "卡片斜向右上，两点都在右框内部而不是跨框。"
+    },
+    {
+      "page": 8,
+      "sha256": "9b83bc6730ecf8e1790062fff831f235bea7dde7de4e6e6758ab1c281db2ac21",
+      "head_neck": "排班桌面迁移图中无人，没有头颈入画。",
+      "shoulders_arms": "排班桌面迁移图只有实物，无肩臂需审。",
+      "torso_pelvis": "排班桌面迁移图不是人体镜头，不需假定体态。",
+      "knees_feet": "排班桌面迁移图没有人物脚或膝盖。",
+      "ground_support": "计划纸和木铅笔落桌，淡黄色椅只在边缘外。",
+      "hand_object_contact": "两时段片真的叠在同格而非并排，纸有柔影。",
+      "gaze_object_orientation": "空位可查，冲突格另有重叠；没有人名、标牌或日程文本。"
+    }
+  ],
+  "scope": "按当前最终PNG实际逐张查验；局部和静物明确标注。"
+}
