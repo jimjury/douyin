@@ -1,0 +1,25 @@
+{
+  "page": 8,
+  "attempt": "R001",
+  "tool": "image_gen.imagegen",
+  "prompt": "Exactly SQUARE 1:1, authentic colored-pencil paint on paper, cool slate gray-blue worktop and light buff wood, quiet mauve lavender folded paper. Entirely unlettered, no digits or brand. Use reference ONLY for pencil handling. Distinct grey-ochre plaster wall at a small school/office pass-through desk. Foreground one short mound of three or four thick ivory manuscript sheets with subtle filled gray layout patches but absolutely no legible marks, and on the separate raised small finished ledge toward right one unmarked sheet cleanly resting, a valid difference between handed-in group and cleared single item. No envelope shapes, paper flap triangles, mats or wax seals, no lamps, phones, people, calendars or explicit labels. Distinct sand-gold and clay-grey editorial still; natural horizontal support and clear space separation, no plant",
+  "input_refs": [
+    {
+      "path": "04_每日创作/2026-12-11/HXM-CLOUD-MAO-DOT-018/runs/R001/01-output.png",
+      "sha256": "34b0edd7d140d2a08a3e78b11e8ffe285130e0ce86e0a1803f85d8a01e89fcd5"
+    }
+  ],
+  "model": null,
+  "seed": null,
+  "task_id": null,
+  "called_at_utc": "2026-12-12T08:51:05.655Z",
+  "adopted": true,
+  "result": "output_received",
+  "output_path": "runs/R001/08-output.png",
+  "output_sha256": "fac4abc741ad0a499e862c2d2473df869d6310a6659bddd97fc93e9fd185d520",
+  "output_pixel_size": [
+    1254,
+    1254
+  ],
+  "first_preview_observation": "不同工作地点的未审纸堆和高窗口已准备单页，无印字，不复用信封或灰毡。"
+}

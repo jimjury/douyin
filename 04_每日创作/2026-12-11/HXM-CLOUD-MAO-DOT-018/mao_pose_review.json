@@ -1,0 +1,95 @@
+{
+  "status": "passed",
+  "manifest_sha256": "b5a4cb79029fd05638e666b3d83e1f18e731eaf56189dfb13cbed25d78aaec3a",
+  "pages": [
+    {
+      "page": 1,
+      "sha256": "a210a4ece9ed24496320a0dc36a5e012c0e8e483ba93bb23ebea7952140e663b",
+      "head_neck": "同一轮的铺开静物中没有人物头颈。",
+      "shoulders_arms": "同一轮的铺开静物中没有肩臂动作。",
+      "torso_pelvis": "同一轮的铺开静物没有躯干或人体重心。",
+      "knees_feet": "同一轮的铺开静物不存在可见的膝脚。",
+      "ground_support": "灰蓝底面支撑灰毡及出件浅板，前二者各有投影。",
+      "hand_object_contact": "三封开和二封闭均独立平躺，无第三封叠在出口。",
+      "gaze_object_orientation": "画面水平可先数在制，再数右面已封。"
+    },
+    {
+      "page": 2,
+      "sha256": "17870ea41a3701debeeda34e452c196b47e137d6e88dc567f334ed78e543b552",
+      "head_neck": "头下撇向压线，C发及衣领坐标一致。",
+      "shoulders_arms": "两肩分开张力自然，左近右远两套臂手没有交叉。",
+      "torso_pelvis": "上身坐在椅面，肩到肘朝桌而未穿过桌沿。",
+      "knees_feet": "下肢在台面下方、画幅之外，非镜头可核范围。",
+      "ground_support": "灰桌有接触线、木椅背和桌位分开；不虚报椅脚。",
+      "hand_object_contact": "近手掌压平纸边，远手扶角，二者只抓同样一张。",
+      "gaze_object_orientation": "眼睛和脸朝浅折纹，两手放在应处理的边上。"
+    },
+    {
+      "page": 3,
+      "sha256": "a5829582a2f1477482ff070a0c7f77dbcdc5b099ad208a184c07a7bbeae626dc",
+      "head_neck": "查看封贴工位的斜镜中没有人物头颈。",
+      "shoulders_arms": "查看封贴工位的斜镜中没有肩臂动作。",
+      "torso_pelvis": "查看封贴工位的斜镜没有躯干或人体重心。",
+      "knees_feet": "查看封贴工位的斜镜不存在可见的膝脚。",
+      "ground_support": "两块工作垫顺灰桌斜角，尺寸不同的贴条支在灰套。",
+      "hand_object_contact": "三个开口一览，贴条独立，不遮信封。",
+      "gaze_object_orientation": "从耗材到待件的相对方位可以辨认。"
+    },
+    {
+      "page": 4,
+      "sha256": "c30de13950b6914c07af12a4b19700a1da4e5f426f4b3405afc4312c85a735fe",
+      "head_neck": "同轮件量重核静物中没有人物头颈。",
+      "shoulders_arms": "同轮件量重核静物中没有肩臂动作。",
+      "torso_pelvis": "同轮件量重核静物没有躯干或人体重心。",
+      "knees_feet": "同轮件量重核静物不存在可见的膝脚。",
+      "ground_support": "较低机位可见近灰桌边和木板接地投影。",
+      "hand_object_contact": "五张互不遮摞，不从局部加一封。",
+      "gaze_object_orientation": "状态与位置同第1页，机位不同仍能读。"
+    },
+    {
+      "page": 5,
+      "sha256": "a9b2d1527512f544b7d58f05daacf41dd1fdbdf8c67f0729592476f855d6c5db",
+      "head_neck": "近景只露黄色袖与手，头颈没有入镜。",
+      "shoulders_arms": "只一条有袖前臂，手腕接袖口自然。",
+      "torso_pelvis": "没有躯干在画面，不能判身体重心。",
+      "knees_feet": "腿脚不在这段近镜范围。",
+      "ground_support": "左右托盘均平放灰底，非悬空手托。",
+      "hand_object_contact": "手指触右托唇，未碰压任何信封。",
+      "gaze_object_orientation": "无目光入画，触点清晰朝右侧一大件托沿。"
+    },
+    {
+      "page": 6,
+      "sha256": "d183231caf8225601bd6c9943edae7a1f4b4bca619ccf234932db67e5d3d2edb",
+      "head_neck": "三封试验已闭合的空镜中没有人物头颈。",
+      "shoulders_arms": "三封试验已闭合的空镜中没有肩臂动作。",
+      "torso_pelvis": "三封试验已闭合的空镜没有躯干或人体重心。",
+      "knees_feet": "三封试验已闭合的空镜不存在可见的膝脚。",
+      "ground_support": "灰浅托和暖木浅托边脚各贴桌，有阴影分层。",
+      "hand_object_contact": "三封互不叠且各有一个贴，无第二批量。",
+      "gaze_object_orientation": "左小右大关系从上一页延续。"
+    },
+    {
+      "page": 7,
+      "sha256": "e106182ef5c6598c8220b74909a1a9f91165761e642d5cf4aad39dc2868d41e8",
+      "head_neck": "不平衡类比的来源静物中没有人物头颈。",
+      "shoulders_arms": "不平衡类比的来源静物中没有肩臂动作。",
+      "torso_pelvis": "不平衡类比的来源静物没有躯干或人体重心。",
+      "knees_feet": "不平衡类比的来源静物不存在可见的膝脚。",
+      "ground_support": "架下右木支可见，两摞与蓝条均搭住板。",
+      "hand_object_contact": "没有信封口或贴，可见纸边分层。",
+      "gaze_object_orientation": "镜头斜向麻板，变化高度不当量表。"
+    },
+    {
+      "page": 8,
+      "sha256": "bcab52525808af91004e54d054dd1abaf058dc4510970391bb7a9c1607617a30",
+      "head_neck": "交稿迁移无人物图中没有人物头颈。",
+      "shoulders_arms": "交稿迁移无人物图中没有肩臂动作。",
+      "torso_pelvis": "交稿迁移无人物图没有躯干或人体重心。",
+      "knees_feet": "交稿迁移无人物图不存在可见的膝脚。",
+      "ground_support": "前台与木高口处支撑各自纸张，纸边稳当。",
+      "hand_object_contact": "排版块只示意未审稿，没有可读正文。",
+      "gaze_object_orientation": "从前面的接收堆看向后面的可交单页，不把段数按页数硬数。"
+    }
+  ],
+  "scope": "按当前最终PNG实际逐张查验；局部和静物明确标注。"
+}
