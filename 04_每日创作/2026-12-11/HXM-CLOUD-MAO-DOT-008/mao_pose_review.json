@@ -1,0 +1,95 @@
+{
+  "status": "passed",
+  "manifest_sha256": "44ef8e7c60d28248f5cf4846da998a646ff8aa5a60c5b81603eee69b39ade031",
+  "pages": [
+    {
+      "page": 1,
+      "sha256": "71ed728bdbf38451c1aa85121f800ecc95675d8fe2031743929ddb267b5a0a93",
+      "head_neck": "低头盯末端纸页，颈随前倾不反折。",
+      "shoulders_arms": "左肘向近桌弯曲、右肘向最后文件伸展，衣袖各有方向。",
+      "torso_pelvis": "臀落墨绿坐垫，躯干向桌斜前方但没扭过腿。",
+      "knees_feet": "两膝弯曲，脚尖顺腿方向略右斜，鞋后完整。",
+      "ground_support": "两鞋踩灰地，沙发与矮桌各有支腿。",
+      "hand_object_contact": "右手压住翻页上沿，左手接触桌边未遮第1薄夹。",
+      "gaze_object_orientation": "视线在最右深蓝夹翻动的那张无字白页。"
+    },
+    {
+      "page": 2,
+      "sha256": "a9a69b8e95c31eca268baedd1a3a15da6d2b5647a8a3702df529fc80410761ff",
+      "head_neck": "本页无人，未出现该身体部位。",
+      "shoulders_arms": "本页无人，未出现该身体部位。",
+      "torso_pelvis": "本页无人，未出现该身体部位。",
+      "knees_feet": "本页无人，未出现该身体部位。",
+      "ground_support": "两桌脚可从前视角完整见地，其余由桌遮住。",
+      "hand_object_contact": "没有手，题卡与四文件夹完全分开。",
+      "gaze_object_orientation": "三角卡朝取用面，淡紫器在后。"
+    },
+    {
+      "page": 3,
+      "sha256": "2bba3d5e78bc5cf6cd8597460b7ce4736f868b81ef4b6f0a8111dae54a64cfb7",
+      "head_neck": "手部特写或分格，该身体部位未入镜。",
+      "shoulders_arms": "上下各一短袖腕段，分别入镜不混手。",
+      "torso_pelvis": "手部特写或分格，该身体部位未入镜。",
+      "knees_feet": "手部特写或分格，该身体部位未入镜。",
+      "ground_support": "每格都有台面支撑夹和卡，抬盖未挪动底。",
+      "hand_object_contact": "拇指及食指落抬起的夹皮上，弯指未穿进夹。",
+      "gaze_object_orientation": "只呈选择物证，三角任务和错夹内图相区分。"
+    },
+    {
+      "page": 4,
+      "sha256": "6c98aaabfc890fce560237b2ef245af341bc50d12c1ed269b02d733a87f1e624",
+      "head_neck": "本页无人，未出现该身体部位。",
+      "shoulders_arms": "本页无人，未出现该身体部位。",
+      "torso_pelvis": "本页无人，未出现该身体部位。",
+      "knees_feet": "本页无人，未出现该身体部位。",
+      "ground_support": "桌面托隔板、文件和计时器，两桌脚扎地。",
+      "hand_object_contact": "没有手在画面暗处扶住文件。",
+      "gaze_object_orientation": "三角和圆分为两簇，颜色只是旧封皮。"
+    },
+    {
+      "page": 5,
+      "sha256": "09db1e319f00f7ac01630493de7a95b2ece9a77950c59d272f602b927577b0d7",
+      "head_neck": "本页无人，未出现该身体部位。",
+      "shoulders_arms": "本页无人，未出现该身体部位。",
+      "torso_pelvis": "本页无人，未出现该身体部位。",
+      "knees_feet": "本页无人，未出现该身体部位。",
+      "ground_support": "两个新卡平靠木纹台面，有独立阴影。",
+      "hand_object_contact": "四册叠边与隔板各自贴面，无手或浮标。",
+      "gaze_object_orientation": "几何形状只示意阶段观察，不冒做统计表。"
+    },
+    {
+      "page": 6,
+      "sha256": "49cb2a7f4b3dc180f419caec0c6cd2f8158916bd92de8193bddb60fb99046fef",
+      "head_neck": "手部特写或分格，该身体部位未入镜。",
+      "shoulders_arms": "两腕从各自赭黄袖垂下，非交叉反手。",
+      "torso_pelvis": "手部特写或分格，该身体部位未入镜。",
+      "knees_feet": "手部特写或分格，该身体部位未入镜。",
+      "ground_support": "左套平落桌，右封套的边有承托阴影。",
+      "hand_object_contact": "左掌贴封面角，右手捏边不盖中心原记录。",
+      "gaze_object_orientation": "没有眼睛；两文件都正对近处，颜色和动作区分。"
+    },
+    {
+      "page": 7,
+      "sha256": "242cbc48fa1b692cfe724ecda1ffbb324f986a1ce4a3d607f214bc0e8d97d23a",
+      "head_neck": "本页无人，未出现该身体部位。",
+      "shoulders_arms": "本页无人，未出现该身体部位。",
+      "torso_pelvis": "本页无人，未出现该身体部位。",
+      "knees_feet": "本页无人，未出现该身体部位。",
+      "ground_support": "灰棚架侧边接搁层，书在板上有影。",
+      "hand_object_contact": "没有手和假书章。",
+      "gaze_object_orientation": "书并非上一页丁香封套。"
+    },
+    {
+      "page": 8,
+      "sha256": "aabc9880231c38ad7269f5a099521b0cb1e62056e1395c70ab162f18047b870f",
+      "head_neck": "本页无人，未出现该身体部位。",
+      "shoulders_arms": "本页无人，未出现该身体部位。",
+      "torso_pelvis": "本页无人，未出现该身体部位。",
+      "knees_feet": "本页无人，未出现该身体部位。",
+      "ground_support": "左样张与蓝底样张及笔各自有接触关系。",
+      "hand_object_contact": "没有手；两页为互不遮盖的设计样张。",
+      "gaze_object_orientation": "菜单方向同左三格和右单图，不当作实际餐饮评价。"
+    }
+  ],
+  "scope": "按当前最终PNG实际逐张查验；局部和静物明确标注。"
+}

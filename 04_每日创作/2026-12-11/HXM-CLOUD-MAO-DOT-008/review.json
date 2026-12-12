@@ -1,0 +1,147 @@
+{
+  "status": "passed",
+  "actual_images_viewed": true,
+  "reviewed_at_utc": "2026-12-12T03:11:03.672075+00:00",
+  "plan_sha256": "524a66a84d0c535742ef33f111aa9a07aa6f82dd1cbbd3dc72435be5541eaead",
+  "manifest_sha256": "44ef8e7c60d28248f5cf4846da998a646ff8aa5a60c5b81603eee69b39ade031",
+  "pages": [
+    {
+      "page": 1,
+      "sha256": "71ed728bdbf38451c1aa85121f800ecc95675d8fe2031743929ddb267b5a0a93",
+      "observation": "书夹从锈红到蓝一条边排齐，青年仍翻到最后一本，动作与封面相符。",
+      "physical_evidence": "坐垫在胯下，双低帮鞋底落灰地，右两指捏纸、左掌撑在桌缘。"
+    },
+    {
+      "page": 2,
+      "sha256": "a9a69b8e95c31eca268baedd1a3a15da6d2b5647a8a3702df529fc80410761ff",
+      "observation": "四夹顺序、淡紫计时器和单一三角任务卡一目了然，计时器不造时长。",
+      "physical_evidence": "四薄夹同朝桌前，纸片与木面有薄接触阴影，计时器小脚落桌。"
+    },
+    {
+      "page": 3,
+      "sha256": "2bba3d5e78bc5cf6cd8597460b7ce4736f868b81ef4b6f0a8111dae54a64cfb7",
+      "observation": "上格蓝袖翻红夹出现折线、下格浅紫袖翻灰绿出现圆；两张三角任务卡修到实际画面。",
+      "physical_evidence": "每格只一个手进入并捏起封角，四夹各对同一台面，两格不共用一只手。"
+    },
+    {
+      "page": 4,
+      "sha256": "6c98aaabfc890fce560237b2ef245af341bc50d12c1ed269b02d733a87f1e624",
+      "observation": "四夹变成左红灰绿三角、右淡黄深蓝圆两组；间距错开也能按题型找。",
+      "physical_evidence": "薄隔板靠木面，四页角不飘，丁香计时器留在后方。"
+    },
+    {
+      "page": 5,
+      "sha256": "09db1e319f00f7ac01630493de7a95b2ece9a77950c59d272f602b927577b0d7",
+      "observation": "前后并列记录的一例从红/折线到灰绿/三角；文字只肯定先找对，没拿这次说总耗时。",
+      "physical_evidence": "保留四个实际分类耳标，两个记录卡未盖住分区。"
+    },
+    {
+      "page": 6,
+      "sha256": "49cb2a7f4b3dc180f419caec0c6cd2f8158916bd92de8193bddb60fb99046fef",
+      "observation": "另放新目标不抹去旧项，左旧档右丁香套各自完整。",
+      "physical_evidence": "左掌按旧文件边，右拇指捏新套边且对应手指在下。"
+    },
+    {
+      "page": 7,
+      "sha256": "242cbc48fa1b692cfe724ecda1ffbb324f986a1ce4a3d607f214bc0e8d97d23a",
+      "observation": "灰架、无字线装本转入出处；只写原著谈预想与看到的实践结果。",
+      "physical_evidence": "页脊线相接，底封贴灰搁层，右上薄封边微翘合理。"
+    },
+    {
+      "page": 8,
+      "sha256": "aabc9880231c38ad7269f5a099521b0cb1e62056e1395c70ab162f18047b870f",
+      "observation": "左菜单有杯、碗、叶三个入口方格，右为集中菜图；切换到另一个目标但保留结果的道理清楚。",
+      "physical_evidence": "两样本边分离，铅笔和小罐实际落在宽台，图中不含价钱。"
+    }
+  ],
+  "transitions": [
+    {
+      "from": 1,
+      "to": 2,
+      "observation": "从开最右夹过渡到同一整齐顺序的四夹上方照，加入问题标记。"
+    },
+    {
+      "from": 2,
+      "to": 3,
+      "observation": "单个三角题卡变为两场各自的任务，四夹次序未变，错的是首个选择。"
+    },
+    {
+      "from": 3,
+      "to": 4,
+      "observation": "从颜色顺序切为重新整理的两组，四样同色保留，按题目增类。"
+    },
+    {
+      "from": 4,
+      "to": 5,
+      "observation": "从分类到复试记录保留原四耳标和丁香计时器；数值仍无虚构。"
+    },
+    {
+      "from": 5,
+      "to": 6,
+      "observation": "对照页之后留原记录和另开新目标，赭影袖转回主角动作。"
+    },
+    {
+      "from": 6,
+      "to": 7,
+      "observation": "不同目标转原创来源边界，书架未继续复用两个封套。"
+    },
+    {
+      "from": 7,
+      "to": 8,
+      "observation": "原著出处切菜单，同样检索与图像各自核验，不让图替换原结果。"
+    }
+  ],
+  "criteria": {
+    "depth": {
+      "status": "passed",
+      "evidence": "第3页首轮查错给出实物反证，第4、5页改变入口、看先找对的方向，第6页把美观另开目标。"
+    },
+    "hook": {
+      "status": "passed",
+      "evidence": "首屏排列整齐和翻到最后的动作同时出现，第二页明确先观察分区。"
+    },
+    "payoff": {
+      "status": "passed",
+      "evidence": "菜单的可找与美感分栏，兑现先检验原问题，不拿美照替代。"
+    },
+    "anatomy": {
+      "status": "passed",
+      "evidence": "坐姿一页、分格手两只、封套左右手各清楚手指与物体接触。"
+    },
+    "physical": {
+      "status": "passed",
+      "evidence": "矮桌和沙发接地，计时器双脚落桌，封皮压在桌上，经查无明显漂浮。"
+    },
+    "continuity": {
+      "status": "passed",
+      "evidence": "四夹和淡紫计时器贯穿第1至5页，新分类耳标第4、5一致；后段转解释和出处。"
+    },
+    "typography": {
+      "status": "passed",
+      "evidence": "八页1086×1448，实看成图三行字体不压图，单词与标点可读，没有内部名称。"
+    },
+    "novelty": {
+      "status": "passed",
+      "evidence": "灰黄方格和四讲义夹区别第7篇橘木纸桥。末页灰设计间的两份图样也有不同任务。"
+    }
+  },
+  "defects": [
+    {
+      "page": 3,
+      "status": "closed",
+      "problem": "初版两个错夹没有各自独立三角题卡。",
+      "resolution": "R002两个试次补各一张，原薄夹颜色顺序、折线与圆保持。"
+    },
+    {
+      "page": 5,
+      "status": "closed",
+      "problem": "初版记录把红夹写成圆，且丢掉同组四分类耳。",
+      "resolution": "R002将旧样本标成红/折线，新样本为灰绿/三角，按P4保留四耳。"
+    }
+  ],
+  "douyin_preview": "pending",
+  "phone_feed_check": "pending",
+  "audio_listening_and_license": "pending",
+  "ai_label_check": "pending",
+  "published": false
+}
