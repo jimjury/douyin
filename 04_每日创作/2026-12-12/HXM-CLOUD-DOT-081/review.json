@@ -1,0 +1,148 @@
+{
+  "status": "passed",
+  "actual_images_viewed": true,
+  "plan_sha256": "9c77a98060ed245eab8cc34816cf4c3c3c7582e0fb01afb121ced1accc3b4e54",
+  "manifest_sha256": "6b767ffe4c5b7c60c89f17b3dffce0078b17e661fa1df8f44d84cc3e7ec5c763",
+  "pages": [
+    {
+      "page": 1,
+      "sha256": "d8d1167ec985c9797d5bcb673502b8bcc781b059a071abb10a04bfc1b76346de",
+      "observation": "小严站在干的绿雨棚边，从地砖湿顺口推断刚下雨。",
+      "physical_evidence": "鞋落在哑光砖，挡板内有深湿砖、旧雨棚下人物眼下干净。"
+    },
+    {
+      "page": 2,
+      "sha256": "98e1602d18475ad8a292aa839f48fd36e7bfece13c3c3d265f5a38fd8a479ca1",
+      "observation": "昨天实际下雨时，同种露天砖被可见细雨淋湿。",
+      "physical_evidence": "极近镜头确有雨丝水迹，没有人站在水里，橙砖和绿檐锁住场景。"
+    },
+    {
+      "page": 3,
+      "sha256": "7a462c160148dac7be6655a1a4863a23f715fb770a664a6fef53c93b87415e94",
+      "observation": "另一回，隔挡后清洁车经过，湿痕连续通向车旁，另一段色浅。",
+      "physical_evidence": "车在安全隔离侧，人物只露安全侧的肩，不露操作机构。"
+    },
+    {
+      "page": 4,
+      "sha256": "b04ca12f17a5dbec7dce125912ded115159bca21316ce3725b2cf9c3ce067fc5",
+      "observation": "同一结果的两个来源分别在两张示意纸上，同时呈现。",
+      "physical_evidence": "水点和蓝带确实不同，两纸平放在哑光板上，没有可识别文字。"
+    },
+    {
+      "page": 5,
+      "sha256": "f70dcb87a133d14a50a95071cbd00d04038f3fd2c19cc475b52ed3675b669630",
+      "observation": "沿干处能看出醒目水痕集中在隔挡附近，不把未观测的等暴露写成证据。",
+      "physical_evidence": "灰砖内外之水痕明暗可区分，手脚和推理都没有越过隔挡。"
+    },
+    {
+      "page": 6,
+      "sha256": "2829468004fca70702263643247f28ed277b35d71222b49f54828be867eee8dc",
+      "observation": "值班人员确认刚清洁过这一侧，对方实际持清单说明。",
+      "physical_evidence": "清单无读得出的名字，窗外同色蓝车和蓝挡仍在，一人一个明确站位。"
+    },
+    {
+      "page": 7,
+      "sha256": "7359149d8bdc4a1db5617e6a3b17d590afd2d202a5e46c7f98224e1c508cbb83",
+      "observation": "同一侧湿砖的线索只解释眼前这一段，不判断别处天气。",
+      "physical_evidence": "旧绿窗框截出狭窄现场，整幅无人，只见挡板和局部湿痕，不图示远处证据。"
+    },
+    {
+      "page": 8,
+      "sha256": "927911a4882d37c2308265114fc67362f466f2fb9fa4fc995c912981bc9b943d",
+      "observation": "回到同棚观察湿处，主人公低头看水痕方位，而不是用湿砖判天气。",
+      "physical_evidence": "蓝挡、同一组水平砖与实干落脚处清楚分开，整图一个连续画面。"
+    }
+  ],
+  "transitions": [
+    {
+      "from": 1,
+      "to": 2,
+      "observation": "开场的湿砖只能支持看见湿；下一页给出确知雨能淋湿砖的另一次场景。"
+    },
+    {
+      "from": 2,
+      "to": 3,
+      "observation": "昨天降雨回到今天清洁，铺地同材质，当前多一个现场来源。"
+    },
+    {
+      "from": 3,
+      "to": 4,
+      "observation": "由两个实际场面到简单并置提醒：两个来源都能给出同一结果，不可倒推唯一原因。"
+    },
+    {
+      "from": 4,
+      "to": 5,
+      "observation": "说明原理后沿现地查看湿痕集中区域，不能把示意纸当成现场测量。"
+    },
+    {
+      "from": 5,
+      "to": 6,
+      "observation": "局部空间线索不足时再问负责现场确认时间，人物保持干侧。"
+    },
+    {
+      "from": 6,
+      "to": 7,
+      "observation": "问到本条水痕的额外证据不算问到了全区天气，镜头回到观察边界。"
+    },
+    {
+      "from": 7,
+      "to": 8,
+      "observation": "从短暂停下推断回到第一块湿砖，以由多源开始的现场问法落尾。"
+    }
+  ],
+  "criteria": {
+    "depth": {
+      "status": "passed",
+      "evidence": "区分一个原因可以导致结果，与结果可以唯一推出那一个原因。让现场目击和时间信息补证。"
+    },
+    "hook": {
+      "status": "passed",
+      "evidence": "首图直接看见湿砖与顺口下雨判断，马上接可比较的同景变化。"
+    },
+    "payoff": {
+      "status": "passed",
+      "evidence": "最后仍站原处，但先问其他来源，不用这一片湿砖给整片天空定性。"
+    },
+    "anatomy": {
+      "status": "passed",
+      "evidence": "首脸下眼自然干净；逐页核对手持纸、鞋和视线。"
+    },
+    "physical": {
+      "status": "passed",
+      "evidence": "观察者始终在干处，蓝挡、雨棚、车与证据纸有实际位置和支撑。"
+    },
+    "continuity": {
+      "status": "passed",
+      "evidence": "深绿檐、杏砖、灰砖与雾蓝车贯穿，两日天气与干湿边界有区分。"
+    },
+    "typography": {
+      "status": "passed",
+      "evidence": "实际手机预览，三行居中可读，强调不覆盖水迹或隔挡。"
+    },
+    "novelty": {
+      "status": "passed",
+      "evidence": "不是由两个指标同步变化推因果，也不是观察条件忽然变了；是同结果对应多个可比较的原因。"
+    }
+  },
+  "defects": [
+    {
+      "status": "closed",
+      "resolution": "第三页改用近一点的视角，让连续的新湿带跟清洁车位置相接，原车远停不能独自支撑观察。"
+    },
+    {
+      "status": "closed",
+      "resolution": "第五页只描述实际能见的水痕位置，不假设其他砖与这一侧同样露天或有同样流量。"
+    },
+    {
+      "status": "closed",
+      "resolution": "第七页避免复制首尾，改为同一门廊的窗内近摄，明确局部视野。"
+    }
+  ],
+  "publication_checks": {
+    "platform_preview": "pending",
+    "ai_disclosure": "pending",
+    "music_license": "pending",
+    "music_audition": "pending"
+  },
+  "published": false
+}
