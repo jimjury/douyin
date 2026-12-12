@@ -1,0 +1,148 @@
+{
+  "status": "passed",
+  "actual_images_viewed": true,
+  "plan_sha256": "8b296dc543adec9d9ba91a8a4cdb8ccda2830406b2a81fe6defd34629a6909f7",
+  "manifest_sha256": "53ec2ee91103ab261441a2af5b3b616d9d9171fc4f17d3bb4bd56a12252050b3",
+  "pages": [
+    {
+      "page": 1,
+      "sha256": "9b6a6a0cf1c10d91ffa8545da0970838afe7b765ec49fe051fed4cce5afb10f5",
+      "observation": "第一眼因颜色/跨度错排蓝模型。",
+      "physical_evidence": "两模型同屏，主角站直未俯侧看，右边倚宽和左边窄各有同向实体条，伙伴指向。"
+    },
+    {
+      "page": 2,
+      "sha256": "b0fa7555a1019f83c631d61b6bd3533b0b83c07fea7ad94b20bc0ee994b6b8e9",
+      "observation": "红条的醒目外观不是模型的判别条件。",
+      "physical_evidence": "单红模型窄跨，斜条双端的黑点和两个灰腿、白底座都看得清。"
+    },
+    {
+      "page": 3,
+      "sha256": "f0328aa2ff87c8d8fd7f306415265e66c0dab7ea9931a07bc007c52e5ac44158",
+      "observation": "蓝色模型也有两处相接。",
+      "physical_evidence": "放大指尖不碰，条上端贴桥面下缘，下端相接左侧底座。"
+    },
+    {
+      "page": 4,
+      "sha256": "1a6c802087289e06ab886da39ffc40182c40f8f21de45b872cf5a9b9e845946f",
+      "observation": "不依赖红色的关系在窄/宽都可看。",
+      "physical_evidence": "高位同屏可区分跨度，模型保持各自单底板、双腿、单斜条。"
+    },
+    {
+      "page": 5,
+      "sha256": "de5512643cc49298e69d8bdb94949d67a21f036fe74f76434cb8a532455935e8",
+      "observation": "长得近似也可能只是在视线里重叠。",
+      "physical_evidence": "新反例的红线在玻璃表面正面投到白桥和底座前，透明边和两银脚已可见。"
+    },
+    {
+      "page": 6,
+      "sha256": "e84e47b7f0f2945cb9da06d1a1c6ae97d5f12e888a06e947926109179f0e4ae7",
+      "observation": "换到侧面才看见没有真正连接。",
+      "physical_evidence": "同一前片有红线及两卡脚，后一个实桥只有灰腿；斜视的露出一带赭黄桌面是物理分隔。"
+    },
+    {
+      "page": 7,
+      "sha256": "e54f3660ec68ae4ac0011127d4adb234d878f7ad070a94f6caf2d7d40be23df8",
+      "observation": "样子不同可以都有孔，像孔的也可能只是印色。",
+      "physical_evidence": "两真实开口有厚度和内缘，右方盒是黑椭圆平涂，左木片触到开口边。"
+    },
+    {
+      "page": 8,
+      "sha256": "d7a115782aea1bc9a5e7917cb2b8ced2c6334994d754e40aed1040933b01adf0",
+      "observation": "回到首次错判的蓝桥改用两端判据。",
+      "physical_evidence": "本人俯下不碰模型，右伴在侧跟着看，左红窄后退、右蓝宽仍按原关系在位。"
+    }
+  ],
+  "transitions": [
+    {
+      "from": 1,
+      "to": 2,
+      "observation": "双模型误判后切红色原样，一次只追最醒目的线索。"
+    },
+    {
+      "from": 2,
+      "to": 3,
+      "observation": "原来只扫红色，再走近蓝条后黑接点指向同一结构。"
+    },
+    {
+      "from": 3,
+      "to": 4,
+      "observation": "蓝桥近景定判据后并列红窄与蓝宽，用双端关系对照尺寸和色。"
+    },
+    {
+      "from": 4,
+      "to": 5,
+      "observation": "两真实模型之后加入外观像红条但另立透明片的第三模型，制造可以推翻概念的反例。"
+    },
+    {
+      "from": 5,
+      "to": 6,
+      "observation": "从视觉投影重叠换到同片斜侧，可数同样的两个脚，和后桥之间有清楚净距。"
+    },
+    {
+      "from": 6,
+      "to": 7,
+      "observation": "由两种模型关系迁移到三盒孔/画孔，仍比较正例与反例。"
+    },
+    {
+      "from": 7,
+      "to": 8,
+      "observation": "回到起点蓝桥，指的是两个连接处不是新颜色，两人真正观察同一个模型。"
+    }
+  ],
+  "criteria": {
+    "depth": {
+      "status": "passed",
+      "evidence": "用颜色不同的正例和外观近似的不成立实例共同筛选判据；只谈此模型是否实接，不承诺承载或安全。"
+    },
+    "hook": {
+      "status": "passed",
+      "evidence": "红窄和蓝宽在首图同屏，叙事误判而证据就在脚下。"
+    },
+    "payoff": {
+      "status": "passed",
+      "evidence": "先确认蓝的实接，对照红斜线的前后分层，最后主角重新俯身指蓝桥。"
+    },
+    "anatomy": {
+      "status": "passed",
+      "evidence": "P01 首脸眼下比参照，P07 和 P08 两侧眼下复核；手势在空中，不施加样品载荷。"
+    },
+    "physical": {
+      "status": "passed",
+      "evidence": "两真实模型接点标记与实体相接，灰腿与固定浅石座承托；印线片在其自身两个小脚上，与后模不接触。"
+    },
+    "continuity": {
+      "status": "passed",
+      "evidence": "甲红窄、乙蓝宽同左下至右上、双端实接；丙正侧为同款桥和同款透明片，仅视点变；开口盒为独立场景。"
+    },
+    "typography": {
+      "status": "passed",
+      "evidence": "阅8页最终版和348像素接触表，五六反例的字不盖模型，未用任何图内字或工程注记。"
+    },
+    "novelty": {
+      "status": "passed",
+      "evidence": "雾青玻璃和赭台无动力小模型，玻璃投影假连接与实际端点的成对画面，不是前批的装配模型重放。"
+    }
+  },
+  "defects": [
+    {
+      "status": "closed",
+      "resolution": "R002 原双桥重复再加画中插格，R009 改单红托台全幅。"
+    },
+    {
+      "status": "closed",
+      "resolution": "R005 人物与上两桥复现分散视觉，R010 单独正视透明片及第三桥。"
+    },
+    {
+      "status": "closed",
+      "resolution": "R006 把透明片摆到两座原真桥前，R011 仅同一第三桥的斜侧证据，底板和净距明确。"
+    }
+  ],
+  "publication_checks": {
+    "actual_douyin_mobile_preview": "pending",
+    "ai_disclosure": "pending",
+    "music_license": "pending",
+    "music_audition": "pending",
+    "published": false
+  }
+}
