@@ -1,0 +1,195 @@
+{
+  "plan_sha256": "aca6e3ee2cbdf4bc92f2397dcbe5af89bf001ff30b79418d4d088c0a28148df2",
+  "files": [
+    {
+      "page": 1,
+      "file": "01.png",
+      "sha256": "689c44cb321902c88cef409ba063d60d395bf5db40f25658ee0ce089e192bee5",
+      "raw_sha256": "a031bc8d8276d528d11bcef55ac7517c80440f0f17c76f446c6771a693f39c0e",
+      "artwork_bounds": [
+        36,
+        446,
+        1014,
+        760
+      ]
+    },
+    {
+      "page": 2,
+      "file": "02.png",
+      "sha256": "6193f8edf42ed6ba6dab1edaf8d4733004663006fab3b2bb930a0dd3679ba48d",
+      "raw_sha256": "7937a2f8aee7a47a4fb7a85b352e29011d7b6f20789f026de76f070e30f27156",
+      "artwork_bounds": [
+        36,
+        446,
+        1014,
+        760
+      ]
+    },
+    {
+      "page": 3,
+      "file": "03.png",
+      "sha256": "1b469fb366ea7a6d263d500256da606b7eed806b2e017f826bfda9d99a64a75b",
+      "raw_sha256": "229ba8f19795c7fc650186cef7faf216737899d096183c2bc26dd8528a1ef669",
+      "artwork_bounds": [
+        95,
+        359,
+        896,
+        672
+      ],
+      "diagram": {
+        "title": "同一件，被三人记下",
+        "rows": [
+          [
+            "小严",
+            "A　 B　 C"
+          ],
+          [
+            "同伴甲",
+            "A　 B　 D"
+          ],
+          [
+            "同伴乙",
+            "A　 C　 D"
+          ]
+        ]
+      },
+      "diagram_bounds": [
+        36,
+        1051,
+        1014,
+        270
+      ]
+    },
+    {
+      "page": 4,
+      "file": "04.png",
+      "sha256": "48c70e28d7c5865194b282b32bd022ea68c9aa8ebafb10395802a7a049c990e5",
+      "raw_sha256": "14ba7486822ed01f0c5084cc9c4a06db67869bd01a0228d4deb8aa74b87780a8",
+      "artwork_bounds": [
+        36,
+        396,
+        1014,
+        571
+      ],
+      "diagram": {
+        "title": "每个编号只有一件",
+        "rows": [
+          [
+            "A",
+            "3 次参与"
+          ],
+          [
+            "B / C / D",
+            "各 2 次参与"
+          ]
+        ]
+      },
+      "diagram_bounds": [
+        36,
+        987,
+        1014,
+        270
+      ]
+    },
+    {
+      "page": 5,
+      "file": "05.png",
+      "sha256": "934cd8db68cc4a56eb9ece4f240f05000de695d2d6496939363529a9b46ef1a5",
+      "raw_sha256": "ed7dbb90d407e8ce98deaad9f1071895da0ad6511aa311ffdde16c2d830ff3cd",
+      "artwork_bounds": [
+        95,
+        359,
+        896,
+        672
+      ],
+      "diagram": {
+        "title": "独立成品，共 4 件",
+        "rows": [
+          [
+            "编号",
+            "A　 B　 C　 D"
+          ]
+        ]
+      },
+      "diagram_bounds": [
+        36,
+        1051,
+        1014,
+        270
+      ]
+    },
+    {
+      "page": 6,
+      "file": "06.png",
+      "sha256": "7d1992310c001c0d22ee6062d2b47530cb782304988e7723395a30ea3bb69b69",
+      "raw_sha256": "cf4b6e8efcba55cba408a1ca4bab0fff3a84c1856aef0cac5a4b4f7dfd39e766",
+      "artwork_bounds": [
+        95,
+        359,
+        896,
+        672
+      ],
+      "diagram": {
+        "title": "参与记录，共 9 次",
+        "rows": [
+          [
+            "三位合作者",
+            "3 + 3 + 3 = 9"
+          ]
+        ]
+      },
+      "diagram_bounds": [
+        36,
+        1051,
+        1014,
+        270
+      ]
+    },
+    {
+      "page": 7,
+      "file": "07.png",
+      "sha256": "0d1292304e5da76216c57e700995a2830254c0a5b624ce0884f72bbab3e84144",
+      "raw_sha256": "26469f4cb12a4a6aa757885e4e022efde500e4e6cac207718011de6106ea216e",
+      "artwork_bounds": [
+        95,
+        359,
+        896,
+        672
+      ],
+      "diagram": {
+        "title": "圆浅杯 A 的贡献保留",
+        "rows": [
+          [
+            "贡献者",
+            "小严　同伴甲　同伴乙"
+          ]
+        ]
+      },
+      "diagram_bounds": [
+        36,
+        1051,
+        1014,
+        270
+      ]
+    },
+    {
+      "page": 8,
+      "file": "08.png",
+      "sha256": "6ff52acd1a5ac4fcb42ad3fc347d77d41fcb9df137f55bcf61f3fd04a53384ec",
+      "raw_sha256": "c68a9d2a6afcd1763ab4e803c3f6460ab9d0822b12a0fc479fcd74f86f9770b9",
+      "artwork_bounds": [
+        36,
+        446,
+        1014,
+        760
+      ]
+    }
+  ],
+  "layout": {
+    "font_size": 72,
+    "line_step": 92,
+    "frame": 12,
+    "strategy": "fit uncropped landscape artwork; balance caption and image"
+  },
+  "scope": "Layout/file records, not visual approval."
+}

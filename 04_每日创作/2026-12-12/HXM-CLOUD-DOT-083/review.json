@@ -1,0 +1,144 @@
+{
+  "status": "passed",
+  "actual_images_viewed": true,
+  "plan_sha256": "aca6e3ee2cbdf4bc92f2397dcbe5af89bf001ff30b79418d4d088c0a28148df2",
+  "manifest_sha256": "b4403d6b293b5244cc974068529249bee3b55b4538383ea97837a24e7caff065",
+  "pages": [
+    {
+      "page": 1,
+      "sha256": "689c44cb321902c88cef409ba063d60d395bf5db40f25658ee0ce089e192bee5",
+      "observation": "三个人与四格成品架同图，先显示合计九的预期和眼前四件的矛盾。",
+      "physical_evidence": "短脚浅杯、高灰篮、低棕棚与深蓝椭圆各一，展架稳，首脸眼下无瑕。"
+    },
+    {
+      "page": 2,
+      "sha256": "6193f8edf42ed6ba6dab1edaf8d4733004663006fab3b2bb930a0dd3679ba48d",
+      "observation": "每个人报的是自己参与过的件数，小严手里是他自己的一份。",
+      "physical_evidence": "台面是汇总前的三张纸，架上四件未移动；浅木底架落铜棕台。"
+    },
+    {
+      "page": 3,
+      "sha256": "1b469fb366ea7a6d263d500256da606b7eed806b2e017f826bfda9d99a64a75b",
+      "observation": "中心只见一个共享圆杯，三份名单都包含它，参与者不凭空増出三只圆杯。",
+      "physical_evidence": "纸下确列 ABC、ABD、ACD；圆杯短脚实落桌，三服装边缘不叠。"
+    },
+    {
+      "page": 4,
+      "sha256": "48c70e28d7c5865194b282b32bd022ea68c9aa8ebafb10395802a7a049c990e5",
+      "observation": "灰篮、棕棚、深蓝椭圆每件有两位贡献者，仍分别只有一格。",
+      "physical_evidence": "对角近景单列 B、C、D，切在边上的黄色是原杯，不是第五个模型。"
+    },
+    {
+      "page": 5,
+      "sha256": "934cd8db68cc4a56eb9ece4f240f05000de695d2d6496939363529a9b46ef1a5",
+      "observation": "正面近景逐格数出四件成品。",
+      "physical_evidence": "每格一个实物，材质、高度与轮廓区别清楚，下面 A–D 只标唯一实物。"
+    },
+    {
+      "page": 6,
+      "sha256": "7d1992310c001c0d22ee6062d2b47530cb782304988e7723395a30ea3bb69b69",
+      "observation": "三人各参加三件，共九次参与，不是九个人或九件货。",
+      "physical_evidence": "台面九张纸确有三行三列，手上无额外白条，架的四件与参与纸分层。"
+    },
+    {
+      "page": 7,
+      "sha256": "0d1292304e5da76216c57e700995a2830254c0a5b624ce0884f72bbab3e84144",
+      "observation": "圆浅杯贡献者依然保留三条，去重不删作者劳动。",
+      "physical_evidence": "透明托板平放在该物正下方，三张条不混入其他格，人物手有正常接点。"
+    },
+    {
+      "page": 8,
+      "sha256": "6ff52acd1a5ac4fcb42ad3fc347d77d41fcb9df137f55bcf61f3fd04a53384ec",
+      "observation": "回到一组作坊人和一柜四件，主角在汇总前明确先问单位。",
+      "physical_evidence": "人物三人，仍是同四对象与顺序，每物固定一格，未另生重复品。"
+    }
+  ],
+  "transitions": [
+    {
+      "from": 1,
+      "to": 2,
+      "observation": "由三人与四件矛盾回到个人记录到底是什么，工具是纸，成品是模型。"
+    },
+    {
+      "from": 2,
+      "to": 3,
+      "observation": "从泛说参与过到只看一个被三人写入的原杯，单件可见。"
+    },
+    {
+      "from": 3,
+      "to": 4,
+      "observation": "共同杯的三次之外，继续核验另三件每件两次，确保参与总量不是只讲一个重复。"
+    },
+    {
+      "from": 4,
+      "to": 5,
+      "observation": "局部三件恢复到全架，展示独立对象一格一个，四件可直接数。"
+    },
+    {
+      "from": 5,
+      "to": 6,
+      "observation": "四个对象和九张参与纸同场而物理分层，给两个合法总量不同的单位。"
+    },
+    {
+      "from": 6,
+      "to": 7,
+      "observation": "总量记录之外，圆杯单格下见三张贡献条，明确去重不擦掉合作者。"
+    },
+    {
+      "from": 7,
+      "to": 8,
+      "observation": "以同四格和同合作者回到口头确认究竟问哪种计数。"
+    }
+  ],
+  "criteria": {
+    "depth": {
+      "status": "passed",
+      "evidence": "同一事实可用独立成品和作品参与分别计数，不取消合作劳动记录。"
+    },
+    "hook": {
+      "status": "passed",
+      "evidence": "开场同框三人和四件实际造型，引出为什么三乘三不是总产品。"
+    },
+    "payoff": {
+      "status": "passed",
+      "evidence": "最后给出读者可实际采用的口头确认单位，而不是只背四和九。"
+    },
+    "anatomy": {
+      "status": "passed",
+      "evidence": "首脸双下眼清爽，两个不同姿态手持条与纸格有明确支撑，人物身体没有穿桌。"
+    },
+    "physical": {
+      "status": "passed",
+      "evidence": "四种小模型均在搁架各格安全受托，透明汇总盒、杯底座和每张纸有接面。"
+    },
+    "continuity": {
+      "status": "passed",
+      "evidence": "黄圆杯、灰直筒、棕三角、深蓝浅圆，整集按固定 A–D 区分。"
+    },
+    "typography": {
+      "status": "passed",
+      "evidence": "手机全套按页核对，附图三行与小签无重叠，各数字和编号由实际排字而非图像脑补。"
+    },
+    "novelty": {
+      "status": "passed",
+      "evidence": "以具体作品参与可重叠解释两种总计，与均值、样本偏差或分配舞台职责不同。"
+    }
+  },
+  "defects": [
+    {
+      "status": "closed",
+      "resolution": "第三至第五页替换成单物、后三种、完整四格的逐级近景，消除前三页角度近似。"
+    },
+    {
+      "status": "closed",
+      "resolution": "第六页移除人物手上三张额外纸条，保留可实际逐格数清的三乘三参与卡。"
+    }
+  ],
+  "publication_checks": {
+    "platform_preview": "pending",
+    "ai_disclosure": "pending",
+    "music_license": "pending",
+    "music_audition": "pending"
+  },
+  "published": false
+}
