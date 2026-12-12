@@ -1,0 +1,152 @@
+{
+  "status": "passed",
+  "actual_images_viewed": true,
+  "plan_sha256": "a8079cf1d4fba9a9030e074f2eb98ae09573cf7b007145899d74ebca7358b94c",
+  "manifest_sha256": "789c9ca76a233f114972bde65cff71139cef733eb7c05ec947bd180101eedc6c",
+  "pages": [
+    {
+      "page": 1,
+      "sha256": "977fb8c0b6695b1bcb13fa0d91f81cda9b16ba400febad1d79a3bc19fa53e741",
+      "observation": "航空箱边递来简历，另一个人确实在发问；不是个人获奖画。",
+      "physical_evidence": "两人各手与箱顶、简历分开，箱底和鞋接地，浅紫走廊暖高窗识别。"
+    },
+    {
+      "page": 2,
+      "sha256": "7f103aae017d0e383d109104477dac56aaaa2777225d12cf7039c70f5e1e3ba7",
+      "observation": "一张在场合照能认出三名成员和灯箱，不能读分工。",
+      "physical_evidence": "三人仅在印样边框内；主角指在照片边，夹平放箱盖。近景两眼下方实对原角色，无孤立墨点。"
+    },
+    {
+      "page": 3,
+      "sha256": "2bfb52da560a8e96e6b68d0fd85d042741a81b0c7baf6fa454e2e4afe1b58c11",
+      "observation": "旧景片宽出两侧上导口，持片尚未入槽。",
+      "physical_evidence": "两边各有一手支撑，台脚和人物有承重，灯箱下边落在低梅色台上。"
+    },
+    {
+      "page": 4,
+      "sha256": "8eafae9d64a13a72b179a73b90bc4a00643ec5ee0f9ab05d8c34276335ab9144",
+      "observation": "只掉两道空边；树、拱门与新片的长边未失。",
+      "physical_evidence": "两条空纸平铺且沿边分开，双手在台面前，不误当第三条边或悬浮刀具。"
+    },
+    {
+      "page": 5,
+      "sha256": "25354ca15281b497411f2edeadbf6a70ff4deca6bdea43efa06a08279af51a4a",
+      "observation": "芥黄围裙队友把纸片送进原有固定槽，保留窄的侧缘。",
+      "physical_evidence": "双手各把上缘，明确可见景片下边与后方琥珀光区，两导槽双螺丝和台脚可见。"
+    },
+    {
+      "page": 6,
+      "sha256": "59e679fdf8cb6fbd8ff8c2d49bf245d8e399aa0d18309a52696a16a57383ef4d",
+      "observation": "灰衣同伴调灯底，另一位看导槽，主角只拿一条裁边。",
+      "physical_evidence": "景片底落入槽，窄琥珀色在纸上方；灯在楔托搁板上，两位同伴膝足有支撑。"
+    },
+    {
+      "page": 7,
+      "sha256": "daa6f723d2e870c497049f96557d5c0410a0badaa2d2c6646d385c2fecda21aa",
+      "observation": "从前后照片可见谁持旧片、谁核过进槽，只展示两张。",
+      "physical_evidence": "相片为夹页内两纸片，人只在小照片里；每张内部各有实际持片手，夹边与人物双手关联。"
+    },
+    {
+      "page": 8,
+      "sha256": "c2aa57d260c023e2344cf58b888cca11878b2ef0fee5737ea35a8e8243247c5b",
+      "observation": "最后在简历上实际写，灰夹合拢留有许可图，收束开头问题。",
+      "physical_evidence": "笔尖落在本子所示的一页简历上，另一手稳定那页，材质及两个锁扣同原箱。"
+    }
+  ],
+  "transitions": [
+    {
+      "from": 1,
+      "to": 2,
+      "observation": "长廊转肩后；保留紫梅箱、亮金横扶栏及询问者栗红衣，半开夹和一张合照入镜。"
+    },
+    {
+      "from": 2,
+      "to": 3,
+      "observation": "从照片内团队灯箱切到排练时的同一组琥珀灯箱与木导槽；是真实故事复现，不是三人离开照片。"
+    },
+    {
+      "from": 3,
+      "to": 4,
+      "observation": "尺寸问题转到工作面实际修掉左右空边，树和拱门两者都保合。"
+    },
+    {
+      "from": 4,
+      "to": 5,
+      "observation": "从工作台切回同一灯箱验收，片已变窄并从原槽滑入；队友戴原芥黄围裙。"
+    },
+    {
+      "from": 5,
+      "to": 6,
+      "observation": "从部分插入到坐到底，灯箱前景纸下边落位，剩余光带在上；同伴改为照料各自硬件。"
+    },
+    {
+      "from": 6,
+      "to": 7,
+      "observation": "回到灰夹，两张相分别呈现宽片同轨与窄片复查，并表明使用授权。"
+    },
+    {
+      "from": 7,
+      "to": 8,
+      "observation": "照片入档后扣灰夹，主角重写一页简历；没有凭空换成别的个人资料，也不把照片画成大厅里的人。"
+    }
+  ],
+  "criteria": {
+    "depth": {
+      "status": "passed",
+      "evidence": "P02只见参与，P03–05分别是旧卡点、本人改动和同伴验过，P06再分配灯光、画和架的功劳。"
+    },
+    "hook": {
+      "status": "passed",
+      "evidence": "前三页迅速给出明确提问、原凭证的缺口和能看到的故障，首面在348 px的箱顶动作明确。"
+    },
+    "payoff": {
+      "status": "passed",
+      "evidence": "P08具体重写一份简历，被授权过程图收进真实出现的灰夹，正面答复第一张的哪一步。"
+    },
+    "anatomy": {
+      "status": "passed",
+      "evidence": "P02与P08的近远下眼分别对照主角参考；身高、腿足、P03和P05的持片手、P08的笔纸接触均逐页看。"
+    },
+    "physical": {
+      "status": "passed",
+      "evidence": "木双导槽在三页的联结明确，宽片在槽外、窄片中间、到底后剩上方光带；长条和灯具都有台面承托。"
+    },
+    "continuity": {
+      "status": "passed",
+      "evidence": "原片不换树与红拱门，边条只减左右；箱两锁、灰夹四环和人物衣色在返回时可辨，P06深灰袖已做对版。"
+    },
+    "typography": {
+      "status": "passed",
+      "evidence": "八张1086×1448，Yozai72行距统一，暖纸/青绿，348像素逐页阅读；平台手机预览未核。"
+    },
+    "novelty": {
+      "status": "passed",
+      "evidence": "对比049–053的近期代表页；以窄航空箱、到场合照与暖色导槽插片动作组成独立视觉世界，不套社区演讲台或窗口卖袋。"
+    }
+  },
+  "defects": [
+    {
+      "status": "closed",
+      "resolution": "P05原图的纸边与背光粘住，R006增加真实边线和接触阴影后比回P03、P06。"
+    },
+    {
+      "status": "closed",
+      "resolution": "P06初样添横梁并改变景片高宽，R008移除并正确入槽，R009复原芥黄围裙内的深灰色。"
+    },
+    {
+      "status": "closed",
+      "resolution": "P07左过程图帧中景片离开手，R011恢复P03双手与主体。"
+    },
+    {
+      "status": "closed",
+      "resolution": "P08初版的相片排位不同且旧片支撑不清，R013合起同样四环夹，不误报新证据。"
+    }
+  ],
+  "publication_checks": {
+    "actual_douyin_mobile_preview": "pending",
+    "ai_disclosure": "pending",
+    "music_license": "pending",
+    "music_audition": "pending",
+    "published": false
+  }
+}
