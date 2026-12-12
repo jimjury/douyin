@@ -1,0 +1,95 @@
+{
+  "status": "passed",
+  "manifest_sha256": "5ad6b581a38552e9e244592dfa263e32b4e60afe0786addd1950e9e5a0c1035b",
+  "pages": [
+    {
+      "page": 1,
+      "sha256": "245132e246067315b5d4ac2d3a649fcfcff4c911dc4f2ea8d7931f88854af8eb",
+      "head_neck": "两人头颈各自左/右低向台面，与各自肩宽相符。",
+      "shoulders_arms": "黄色臂屈靠桌前；砖袖两前臂各安台面，没有互相交穿。",
+      "torso_pelvis": "半身镜头显示各自从腰轻向台面俯，下段被桌挡正常。",
+      "knees_feet": "膝脚被桌面遮挡，不假设可见脚落哪。",
+      "ground_support": "同一木展台有脚可见，支撑陶件、板与靠近它的手肘。",
+      "hand_object_contact": "两人手未抓陶件或插入展签，两张卡边都在桌上。",
+      "gaze_object_orientation": "两人目光落在台前物及卡，并不对镜头合照。"
+    },
+    {
+      "page": 2,
+      "sha256": "d87d673ec223236fd10fe1eb6792d400987d5fd2d80551f412690af0d9e59342",
+      "head_neck": "查漏工位的俯镜为无人画面，没有头颈入镜。",
+      "shoulders_arms": "查漏工位的俯镜没有人肩臂伸握。",
+      "torso_pelvis": "查漏工位的俯镜没有人体负重或姿态。",
+      "knees_feet": "查漏工位的俯镜没有人物膝腿及脚。",
+      "ground_support": "木台承住灰缘席垫、各卡和笔，四边透视自然。",
+      "hand_object_contact": "陶件、两张独立卡和右盘没有互相穿进或浮空。",
+      "gaze_object_orientation": "较高视角看清同一右侧缺口和台前重复签。"
+    },
+    {
+      "page": 3,
+      "sha256": "5c4bfe6408162356ad27c22ff880c9659b7b8e9d186f81af2ca314f66630377a",
+      "head_neck": "两人颈和头各转向台中央及陶件，不出现分离颈线。",
+      "shoulders_arms": "左两臂各落桌；右一肘屈手指朝缺口，另一前臂靠台。",
+      "torso_pelvis": "各自从自身工位小幅前倾，不穿过台面。",
+      "knees_feet": "桌后膝脚没有入镜，不虚报底部姿态。",
+      "ground_support": "前端四条木台支撑可辨；手物在木台层平面。",
+      "hand_object_contact": "右食指停在缺角上方，左手没有提前越过空托盘。",
+      "gaze_object_orientation": "砖衣看陶边，主角侧看她的核实，不错看后台。"
+    },
+    {
+      "page": 4,
+      "sha256": "bd970f6b13255045041bd90dce190776d53dc4741d340a0c588ebef3db873043",
+      "head_neck": "黄色主角微低头看返还盘，砖袖同伴也下视。",
+      "shoulders_arms": "左侧伸一臂到中盘，另一前臂弱屈，右两手不与其交错。",
+      "torso_pelvis": "主角上身屈近桌，砖袖同伴撑在本侧外缘。",
+      "knees_feet": "这页只取半身，人物下腿和脚没在画里。",
+      "ground_support": "桌面承托最近两牌及中盘，右远工位结构仍正常。",
+      "hand_object_contact": "触卡的是主角一只手，右同伴没有拿走或盖住卡。",
+      "gaze_object_orientation": "两人视线相交于卡和盘，不会误读为抢走成签。"
+    },
+    {
+      "page": 5,
+      "sha256": "c4c27ab520c4aff2438be73eeb8408df93cbe35ae479a6588d66a74d55a2ffcd",
+      "head_neck": "左角青年头朝缺口与伙伴，右侧人物注意实物边沿。",
+      "shoulders_arms": "左只一手托签，右伸臂一手指缺角，其它不在主体区。",
+      "torso_pelvis": "二人腰以下场外，上身重量不依赖陶器。",
+      "knees_feet": "腿脚被近景桌沿裁去，没有搬起或踩物姿势。",
+      "ground_support": "展台承担签牌、说明图和陶件，绵席下台纹延续。",
+      "hand_object_contact": "左手握板边，右指尖停在器侧前，没有贴颚或穿过容器。",
+      "gaze_object_orientation": "指出的确是陶件右缘小三角缺刻，旁边稿有同样轮廓。"
+    },
+    {
+      "page": 6,
+      "sha256": "6fe80c934d1603e3f89ff19dd32afdadf4eb6d2cc35292824d29bca9e615e97c",
+      "head_neck": "完成台面的物体镜头为无人画面，没有头颈入镜。",
+      "shoulders_arms": "完成台面的物体镜头没有人肩臂伸握。",
+      "torso_pelvis": "完成台面的物体镜头没有人体负重或姿态。",
+      "knees_feet": "完成台面的物体镜头没有人物膝腿及脚。",
+      "ground_support": "大木面承住编织垫与展签木托。",
+      "hand_object_contact": "陶底落于垫心，前牌靠楔不自行斜浮。",
+      "gaze_object_orientation": "台前焦点和后垫转换明确，缺口仍朝右前。"
+    },
+    {
+      "page": 7,
+      "sha256": "05fba2f3c5cde20fc770cc1523057e70e767fbf3f1bbe2a3f377bb7436df3296",
+      "head_neck": "相互依存意象为无人画面，没有头颈入镜。",
+      "shoulders_arms": "相互依存意象没有人肩臂伸握。",
+      "torso_pelvis": "相互依存意象没有人体负重或姿态。",
+      "knees_feet": "相互依存意象没有人物膝腿及脚。",
+      "ground_support": "布支撑两套片，不存在透明零件悬空。",
+      "hand_object_contact": "两不同色窄片在接线处有视觉重叠，边各自独立。",
+      "gaze_object_orientation": "目光可顺着窄条看到套片相接，不冒充站点书影。"
+    },
+    {
+      "page": 8,
+      "sha256": "7f8963d8a1cb72e60e80ca0c7e63df80e1b448f7bcca136a9614fd2a2fa0efc4",
+      "head_neck": "访谈交接迁移静物为无人画面，没有头颈入镜。",
+      "shoulders_arms": "访谈交接迁移静物没有人肩臂伸握。",
+      "torso_pelvis": "访谈交接迁移静物没有人体负重或姿态。",
+      "knees_feet": "访谈交接迁移静物没有人物膝腿及脚。",
+      "ground_support": "桌四脚与两椅腿的着地与阴影一致。",
+      "hand_object_contact": "合上本与小器材靠桌面，两边独立。",
+      "gaze_object_orientation": "两椅分别朝向桌中央，物件无可读个人资料。"
+    }
+  ],
+  "scope": "按当前最终PNG实际逐张查验；局部和静物明确标注。"
+}

@@ -1,0 +1,141 @@
+{
+  "status": "passed",
+  "actual_images_viewed": true,
+  "reviewed_at_utc": "2026-12-12T08:38:25.073566+00:00",
+  "plan_sha256": "86d7ed01ece86da27a1f9a6dc5c78c5a3f81cfff69d560ff87625a0b7dc3cfd5",
+  "manifest_sha256": "5ad6b581a38552e9e244592dfa263e32b4e60afe0786addd1950e9e5a0c1035b",
+  "pages": [
+    {
+      "page": 1,
+      "sha256": "245132e246067315b5d4ac2d3a649fcfcff4c911dc4f2ea8d7931f88854af8eb",
+      "observation": "一件灰青陶柱与并列双色双签；三角缺口朝台前右边。黄色左角色、砖袖同伴都从台后侧俯看。",
+      "physical_evidence": "陶柱底与编织垫着桌，左右签各自平放且不撑陶件。"
+    },
+    {
+      "page": 2,
+      "sha256": "d87d673ec223236fd10fe1eb6792d400987d5fd2d80551f412690af0d9e59342",
+      "observation": "同一陶柱和两签之外，空核实盘落在右侧，左与右笔布置成两份完成同类工作的证物。",
+      "physical_evidence": "笔、签、空白片与原托盘各自靠台面。"
+    },
+    {
+      "page": 3,
+      "sha256": "5c4bfe6408162356ad27c22ff880c9659b7b8e9d186f81af2ca314f66630377a",
+      "observation": "两工位同台，右同伴辨物，左主角等交付，中央空托盘；方图重画保留手和两张垫。",
+      "physical_evidence": "核实那人的食指距缺角一小段，左主角双手在本侧垫边，人物间无凭空跨手。"
+    },
+    {
+      "page": 4,
+      "sha256": "bd970f6b13255045041bd90dce190776d53dc4741d340a0c588ebef3db873043",
+      "observation": "主角把单一米白临签落回中盘；早先两块成稿仍各自摆前、未混成核对卡。",
+      "physical_evidence": "手接触中间薄卡边，其余板没有移动；女同伴两手留在自己一侧。"
+    },
+    {
+      "page": 5,
+      "sha256": "c4c27ab520c4aff2438be73eeb8408df93cbe35ae479a6588d66a74d55a2ffcd",
+      "observation": "三角缺口、核对图示、成签三个实物都清楚；同伴指器口，黄色青年在陶件左边立起一块展签。",
+      "physical_evidence": "手指没挡住浅陶断面；最终暖白签底沿搭住桌面，小核查图另落在台上。"
+    },
+    {
+      "page": 6,
+      "sha256": "6fe80c934d1603e3f89ff19dd32afdadf4eb6d2cc35292824d29bca9e615e97c",
+      "observation": "一件一签的完整成品，台后仍有两垫，正三角缺边与上一页的核验点为同处。",
+      "physical_evidence": "支架木楔托暖白有厚度的签，陶件全底接编织浅垫，无第二牌。"
+    },
+    {
+      "page": 7,
+      "sha256": "05fba2f3c5cde20fc770cc1523057e70e767fbf3f1bbe2a3f377bb7436df3296",
+      "observation": "两张半透明套片斜叠，黄蓝两窄沿相接，换到独立织面；没有幻化成资料原页。",
+      "physical_evidence": "半透明片有窄软影与接线，灰蓝布贴近下方底面。"
+    },
+    {
+      "page": 8,
+      "sha256": "7f8963d8a1cb72e60e80ca0c7e63df80e1b448f7bcca136a9614fd2a2fa0efc4",
+      "observation": "房内两椅相对，蓝灰桌以小无字记录本与朴素小录音器分两处；没有真实采访或数据。",
+      "physical_evidence": "两个椅、台面、书与小器材各自然落在同一结构，门框背景与展室区分。"
+    }
+  ],
+  "transitions": [
+    {
+      "from": 1,
+      "to": 2,
+      "observation": "从两个疑惑人物变成物证俯镜，同一陶件三角缺和两个不同色签贯穿。"
+    },
+    {
+      "from": 2,
+      "to": 3,
+      "observation": "两份写签看到缺少核对象；两工位中间空盘，砖袖同伴确实先核右缘缺刻。"
+    },
+    {
+      "from": 3,
+      "to": 4,
+      "observation": "空盘成为退回临签处，主角左、同伴右，原另外两牌不算当前新交付。"
+    },
+    {
+      "from": 4,
+      "to": 5,
+      "observation": "退回因缺一项证据，下一页实际缺刻与图示对应，主角拿的是最后要摆的展签，未把核对图当展签。"
+    },
+    {
+      "from": 5,
+      "to": 6,
+      "observation": "保留同一圆柱方向与缺边，去掉核对临稿，一张签最后落在矮楔上；后台分工位仍保留。"
+    },
+    {
+      "from": 6,
+      "to": 7,
+      "observation": "实物成片之后才切灰蓝片套说依存，不用一物一签冒称原著原例。"
+    },
+    {
+      "from": 7,
+      "to": 8,
+      "observation": "从连接意象去第二访谈场景，把可核交接迁移到谁说还需追问，画面不复用展件。"
+    }
+  ],
+  "criteria": {
+    "depth": {
+      "status": "passed",
+      "evidence": "把重复劳动与缺少可核输入拆开，出现一次真实退回、可见证据复核和最终摆放。"
+    },
+    "hook": {
+      "status": "passed",
+      "evidence": "先呈现一件两签的具体不便，第三屏前讲原工位缺漏。"
+    },
+    "payoff": {
+      "status": "passed",
+      "evidence": "实际一物一签和三角缺口相符，从开头的问题得到画面确认。"
+    },
+    "anatomy": {
+      "status": "passed",
+      "evidence": "人物皆为合理半身桌旁动作，握卡、指物、压台明确，总共检查可见主角和同伴的肩肘。"
+    },
+    "physical": {
+      "status": "passed",
+      "evidence": "陶件、双签、托盘与垫接触真实；最终支架让倾斜的牌可靠。"
+    },
+    "continuity": {
+      "status": "passed",
+      "evidence": "同一陶柱、右沿缺角、黄窗与左黄右砖袖固定。卡按步骤变动有交代。"
+    },
+    "typography": {
+      "status": "passed",
+      "evidence": "逐页实看八张终图，三行与签名无重叠、溢出或卡字。"
+    },
+    "novelty": {
+      "status": "passed",
+      "evidence": "切入不是主次或减少干扰，而是两不同作业之间如何经可核证据接上，允许退回。"
+    }
+  },
+  "defects": [
+    {
+      "page": 3,
+      "status": "closed",
+      "problem": "初版为 1536×1024，不满足原图真方要求，无法使用。",
+      "resolution": "已真实输入初版和项目人物图重画方形；实看手和台面未裁、空盘和同一缺角正常。"
+    }
+  ],
+  "douyin_preview": "pending",
+  "phone_feed_check": "pending",
+  "audio_listening_and_license": "pending",
+  "ai_label_check": "pending",
+  "published": false
+}
