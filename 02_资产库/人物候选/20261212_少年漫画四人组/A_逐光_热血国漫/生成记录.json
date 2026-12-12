@@ -1,0 +1,19 @@
+{
+  "date": "2026-12-12",
+  "revision": "R001",
+  "tool": "image_gen.imagegen",
+  "mode": "builtin",
+  "model": null,
+  "seed": null,
+  "job_id": null,
+  "input_images": [],
+  "prompt_file": "生成提示词.md",
+  "output": "reference.png",
+  "original_filename": "exec-41de2481-24d6-481e-90db-ed197e263611.png",
+  "sha256": "ba8b4b19f52708fb6ff58a8ab835bd461b9b15d317312ede40d13e16190f77fa",
+  "bytes": 2018339,
+  "width": 1536,
+  "height": 1024,
+  "edited_after_generation": false,
+  "adoption": "复制原始PNG，无后期改像素；人设说明依实际母版整理。"
+}

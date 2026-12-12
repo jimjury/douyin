@@ -1,0 +1,105 @@
+{
+  "date": "2026-12-12",
+  "scope": "人物资产候选，不是作品状态台账",
+  "age_limit": 20,
+  "rendered_candidates": 3,
+  "drafts_without_image": 1,
+  "characters": [
+    {
+      "schema_version": 1,
+      "id": "CHAR-YOUTH-ZHUGUANG-V1",
+      "internal_name": "逐光",
+      "age": 18,
+      "max_age": 20,
+      "kind": "人类少年",
+      "status": "design_candidate_unselected",
+      "series_id": null,
+      "reference": "reference.png",
+      "reference_sha256": "ba8b4b19f52708fb6ff58a8ab835bd461b9b15d317312ede40d13e16190f77fa",
+      "style": "热血轻喜剧国漫，粗墨线与赛璐璐色块",
+      "design": "圆角倒梯形脸，黑色大块楔形短发，额前中央一束橙色火苗形挑染，粗短上扬眉，大而清楚的棕眼，年轻圆润鼻嘴。",
+      "outfit": "亮橙色短袖立领半拉链运动上衣，领口深蓝色，无图案无口袋；深蓝宽松及膝短裤；米白低帮运动鞋，蓝色鞋底。",
+      "palette_intent": [
+        "#EE7B31",
+        "#203758",
+        "#F3E5CB"
+      ],
+      "personality": "好奇、行动快，容易抢着下判断；愿意查证并改正，不靠喊口号获胜",
+      "public_character_name": false,
+      "automatic_adoption": false,
+      "folder": "A_逐光_热血国漫"
+    },
+    {
+      "schema_version": 1,
+      "id": "CHAR-YOUTH-XINGLI-V1",
+      "internal_name": "星梨",
+      "age": 19,
+      "max_age": 20,
+      "kind": "人类少女",
+      "status": "design_candidate_unselected",
+      "series_id": null,
+      "reference": "reference.png",
+      "reference_sha256": "9a9a0ae1682a738408cd13c7ef2e198ef09d725d842a3623da344b048ae13d96",
+      "style": "清亮元气少女漫画，块面大眼与弹性线条",
+      "design": "圆润心形脸，紫黑色短bob，中央分束厚刘海，两侧发梢呈扇形外翘；明亮圆眼、短眉、小鼻和清楚表情嘴。",
+      "outfit": "薄荷绿宽松短袖圆领上衣，无图案无口袋；奶白背带短裤，一对固定背带，胸前无口袋；深紫色低帮运动鞋、奶白鞋底。 前腰固定两枚黄铜色圆扣，背带在背面平行，不随机改成其他连接方式。",
+      "palette_intent": [
+        "#75BEB2",
+        "#F5EDD9",
+        "#493965"
+      ],
+      "personality": "机灵、直率，喜欢提问和动手验证，也会认真照顾别人的边界",
+      "public_character_name": false,
+      "automatic_adoption": false,
+      "folder": "B_星梨_元气少女漫画"
+    },
+    {
+      "schema_version": 1,
+      "id": "CHAR-YOUTH-FANGKE-V1",
+      "internal_name": "方可",
+      "age": 18,
+      "max_age": 20,
+      "kind": "原创拟人纸块少年",
+      "status": "design_candidate_unselected",
+      "series_id": null,
+      "reference": "reference.png",
+      "reference_sha256": "fbc054075347a855f36c54491bcfb1c5e8504ceb0c426ca8139776b44ea0e0e1",
+      "style": "几何潮趣漫画，清晰纸块轮廓和扁平色块",
+      "design": "浅天蓝圆角长方形大头，无头发无耳朵，顶边中央一枚浅浅的V形折痕；两枚深蓝椭圆眼，可动短眉，小嘴。头与颈、躯干相连，不漂浮。 本母版采用每手四指（含拇指）的漫画简化，后续不得随机增减；不混用真人五指设定。",
+      "outfit": "番茄橙纯色无帽长袖上衣，无口袋无图案；炭灰短裤；奶白圆头鞋、深蓝鞋底；手和小腿为同一浅天蓝色。",
+      "palette_intent": [
+        "#8FCFE6",
+        "#E87545",
+        "#354454"
+      ],
+      "personality": "认真又有一点笨拙，遇到问题先拆条件；敢把不知道说出来，再动手尝试",
+      "public_character_name": false,
+      "automatic_adoption": false,
+      "folder": "C_方可_几何脑洞漫画"
+    },
+    {
+      "schema_version": 1,
+      "id": "CHAR-YOUTH-YELI-V1",
+      "internal_name": "野栗",
+      "age": 19,
+      "max_age": 20,
+      "kind": "原创拟人小狐狸少年",
+      "status": "draft_image_unavailable",
+      "series_id": null,
+      "reference": null,
+      "reference_sha256": null,
+      "style": "动物冒险喜剧漫画，铜橙毛色与蓝紫服装",
+      "design": "铜橙色短毛，圆角菱形脸，一对短宽三角狐耳，两侧各一块奶油色面颊，短口鼻与深棕椭圆鼻，深棕眼；单条短粗尾巴，末端奶白色。",
+      "outfit": "蓝紫色纯色无帽短袖圆领上衣，无图案无口袋；奶油色及膝短裤；深绿色低帮运动鞋、奶白鞋底。无领带无腰带无包。",
+      "palette_intent": [
+        "#CA723F",
+        "#665AAD",
+        "#3B675A"
+      ],
+      "personality": "灵活、热心，偶尔想走捷径；会在真实后果里学会耐心、协作与担当",
+      "public_character_name": false,
+      "automatic_adoption": false,
+      "folder": "D_野栗_动物冒险漫画"
+    }
+  ]
+}
