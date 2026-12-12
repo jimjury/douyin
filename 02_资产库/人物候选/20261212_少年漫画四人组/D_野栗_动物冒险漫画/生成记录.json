@@ -1,0 +1,29 @@
+{
+  "status": "image_unavailable",
+  "tool": "image_gen.imagegen",
+  "model": null,
+  "seed": null,
+  "job_id": null,
+  "output": null,
+  "attempts": [
+    {
+      "revision": "R001",
+      "error": "image generation failed: connection failed: error sending request",
+      "output_returned": false,
+      "prompt_file": "生成提示词.md"
+    },
+    {
+      "revision": "R002",
+      "error": "image generation failed: connection failed: error sending request",
+      "output_returned": false,
+      "prompt_file": "生成提示词.md"
+    },
+    {
+      "revision": "R003",
+      "error": "image generation failed: connection failed: error sending request",
+      "output_returned": false,
+      "prompt_file": "生成提示词_R003_简化请求.md"
+    }
+  ],
+  "fallback_used": false
+}

@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "id": "CHAR-YOUTH-ZHUGUANG-V1",
+  "internal_name": "逐光",
+  "age": 18,
+  "max_age": 20,
+  "kind": "人类少年",
+  "status": "design_candidate_unselected",
+  "series_id": null,
+  "reference": "reference.png",
+  "reference_sha256": "ba8b4b19f52708fb6ff58a8ab835bd461b9b15d317312ede40d13e16190f77fa",
+  "style": "热血轻喜剧国漫，粗墨线与赛璐璐色块",
+  "design": "圆角倒梯形脸，黑色大块楔形短发，额前中央一束橙色火苗形挑染，粗短上扬眉，大而清楚的棕眼，年轻圆润鼻嘴。",
+  "outfit": "亮橙色短袖立领半拉链运动上衣，领口深蓝色，无图案无口袋；深蓝宽松及膝短裤；米白低帮运动鞋，蓝色鞋底。",
+  "palette_intent": [
+    "#EE7B31",
+    "#203758",
+    "#F3E5CB"
+  ],
+  "personality": "好奇、行动快，容易抢着下判断；愿意查证并改正，不靠喊口号获胜",
+  "public_character_name": false,
+  "automatic_adoption": false
+}

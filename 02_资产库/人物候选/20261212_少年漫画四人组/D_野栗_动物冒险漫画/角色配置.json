@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "id": "CHAR-YOUTH-YELI-V1",
+  "internal_name": "野栗",
+  "age": 19,
+  "max_age": 20,
+  "kind": "原创拟人小狐狸少年",
+  "status": "draft_image_unavailable",
+  "series_id": null,
+  "reference": null,
+  "reference_sha256": null,
+  "style": "动物冒险喜剧漫画，铜橙毛色与蓝紫服装",
+  "design": "铜橙色短毛，圆角菱形脸，一对短宽三角狐耳，两侧各一块奶油色面颊，短口鼻与深棕椭圆鼻，深棕眼；单条短粗尾巴，末端奶白色。",
+  "outfit": "蓝紫色纯色无帽短袖圆领上衣，无图案无口袋；奶油色及膝短裤；深绿色低帮运动鞋、奶白鞋底。无领带无腰带无包。",
+  "palette_intent": [
+    "#CA723F",
+    "#665AAD",
+    "#3B675A"
+  ],
+  "personality": "灵活、热心，偶尔想走捷径；会在真实后果里学会耐心、协作与担当",
+  "public_character_name": false,
+  "automatic_adoption": false
+}

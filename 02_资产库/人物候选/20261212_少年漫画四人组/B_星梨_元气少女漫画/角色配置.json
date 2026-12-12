@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "id": "CHAR-YOUTH-XINGLI-V1",
+  "internal_name": "星梨",
+  "age": 19,
+  "max_age": 20,
+  "kind": "人类少女",
+  "status": "design_candidate_unselected",
+  "series_id": null,
+  "reference": "reference.png",
+  "reference_sha256": "9a9a0ae1682a738408cd13c7ef2e198ef09d725d842a3623da344b048ae13d96",
+  "style": "清亮元气少女漫画，块面大眼与弹性线条",
+  "design": "圆润心形脸，紫黑色短bob，中央分束厚刘海，两侧发梢呈扇形外翘；明亮圆眼、短眉、小鼻和清楚表情嘴。",
+  "outfit": "薄荷绿宽松短袖圆领上衣，无图案无口袋；奶白背带短裤，一对固定背带，胸前无口袋；深紫色低帮运动鞋、奶白鞋底。 前腰固定两枚黄铜色圆扣，背带在背面平行，不随机改成其他连接方式。",
+  "palette_intent": [
+    "#75BEB2",
+    "#F5EDD9",
+    "#493965"
+  ],
+  "personality": "机灵、直率，喜欢提问和动手验证，也会认真照顾别人的边界",
+  "public_character_name": false,
+  "automatic_adoption": false
+}
