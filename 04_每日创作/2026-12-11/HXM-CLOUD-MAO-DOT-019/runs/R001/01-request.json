@@ -1,0 +1,25 @@
+{
+  "page": 1,
+  "attempt": "R001",
+  "tool": "image_gen.imagegen",
+  "prompt": "Exact SQUARE 1:1 rendered illustration, equal sides. New small color-observation workshop with sea-salt blue matte workshop walls and plain slightly dusty pale-blue small tabletop, no familiar window, plants or old shelves. Warm paper colored-pencil editor's style, thin dark handmade edges, unlettered. The canonical little adult cartoon from reference wears ochre ribbed sweater with thin cream collar and deep teal cuffed pants. Half-body three-quarter view at left, hair black distinctive C curl, eyes lower toward the very real warm amber pool of light cast on the tabletop by ONE matte dull amber small shade coming from upper right, actual lamp supported by short stem and heavy flat foot, not a glowing floating box. In that same single gold pool are EXACTLY TWO discrete pale-gray paper / fabric sample rectangles roughly stamp-sized but big enough to see in frame: left one with one small clipped upper-right corner and cool pale-gray bluish fibers, right one with all corners softly rounded and subtly warm gray fibrous grains. Do not make them dramatically different colors. Their tiny shape difference is identifying property, they are separate and each sits flat. Protagonist tilts forward modestly, hands each gently resting on separate table foreground edges, not touching or obscuring either sample, visibly comparing the two. Balanced half torso, no extra forearm or leg. Let the two samples, warm pool and small adult gaze drive story, not decorative interior. No quote, letters, marks, grids, photos, plants, character color distortions, extra chips, cups, teal shelf, clock or product art.",
+  "input_refs": [
+    {
+      "path": "09_系列/毛选解读_卡通青年/02_资产/人物/CHAR-XIAOHE-CARTOON-V1/reference.png",
+      "sha256": "ef04419f6c26081269bc72eb954b0fd40f24e4783cbc42e46c7b3e7d9794381f"
+    }
+  ],
+  "model": null,
+  "seed": null,
+  "task_id": null,
+  "called_at_utc": "2026-12-12T08:57:50.373Z",
+  "adopted": true,
+  "result": "output_received",
+  "output_path": "runs/R001/01-output.png",
+  "output_sha256": "1ef2e17596665bd0f4a3737ab0bb805caf7501feba89a001573a806ff9566419",
+  "output_pixel_size": [
+    1254,
+    1254
+  ],
+  "first_preview_observation": "暖灯照同一对相近灰纸，左斜角右圆角，主角的眼和肘均朝台面，两掌分开没有遮样。"
+}

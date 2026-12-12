@@ -1,0 +1,25 @@
+{
+  "page": 7,
+  "attempt": "R001",
+  "tool": "image_gen.imagegen",
+  "prompt": "SQUARE 1:1 only, pencil textured matte editorial cartoon, sea salt blue with warm cream, no writing or interface, no letter or number. Reference for colored-pencil grain only. Genuinely different low-key source still of a DARK PLUM muted wall with a slim shallow rectangular clear archival display frame, slightly warm ivory one blank horizontal paper supported by a precisely visible little neutral lower ledge and simple dark mounting point. Reflection subtle to preserve empty non-text paper, same tan and cool-plum texture, not actual Mao book cover. No lamps, sample chips, cool-blue workshop, people, plants, labels, words or decorative hanger. Airy square room detail and one printed-pulp sheet entirely blank.",
+  "input_refs": [
+    {
+      "path": "04_每日创作/2026-12-11/HXM-CLOUD-MAO-DOT-019/runs/R001/01-output.png",
+      "sha256": "1ef2e17596665bd0f4a3737ab0bb805caf7501feba89a001573a806ff9566419"
+    }
+  ],
+  "model": null,
+  "seed": null,
+  "task_id": null,
+  "called_at_utc": "2026-12-12T09:01:25.229Z",
+  "adopted": true,
+  "result": "output_received",
+  "output_path": "runs/R001/07-output.png",
+  "output_sha256": "a866b2dd76426e753c747af1947e635d55e4cfe66d5e359a1cd6a44d0aec8dc2",
+  "output_pixel_size": [
+    1254,
+    1254
+  ],
+  "first_preview_observation": "深梅墙独立透明框内白纸一张，底边压实，画面无原灯、灰样或真实原版影。"
+}
