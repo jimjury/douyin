@@ -1,0 +1,106 @@
+{
+  "status": "passed",
+  "manifest_sha256": "1127964986486d1261d2ab89f16301c96a3e02da719ff483d710e2f1b1aeb9ac",
+  "pages": [
+    {
+      "page": 1,
+      "sha256": "95c8c849782f7e15521c807b0dac82f00807a5999dde9e206a8672e8a48e6f19",
+      "head_neck": "头颈朝右看接手者，接手者头颈低垂看机",
+      "shoulders_arms": "主角右臂摊开、接手者右臂悬抬",
+      "torso_pelvis": "两人躯干骨盆相对站立，实看成立",
+      "knees_feet": "双膝伸直双脚落地，实看成立",
+      "ground_support": "两人双脚平落地面有阴影，实看成立",
+      "hand_object_contact": "接手者悬手未触护罩，主角摊手无接触物",
+      "gaze_object_orientation": "视线相对、接手者朝翻页机"
+    },
+    {
+      "page": 2,
+      "sha256": "cfc4d145b6b383a0ba4532a30bcd14b196c9f28cd38f244c3e5b2312ba31470b",
+      "head_neck": "头颈朝右恍然，接手者低头",
+      "shoulders_arms": "主角双臂前伸摊手，接手者双臂收身前",
+      "torso_pelvis": "躯干骨盆朝向彼此与机器，实看成立",
+      "knees_feet": "双膝伸直双脚落地，实看成立",
+      "ground_support": "双脚平落地面，实看成立",
+      "hand_object_contact": "双手摊开无接触物，接手者双手交叠",
+      "gaze_object_orientation": "视线朝对方与翻页机，实看成立"
+    },
+    {
+      "page": 3,
+      "sha256": "0ca54c7e6d9924739ff23c756ad30ad2af4534d1437a32e2db8c746cca501312",
+      "head_neck": "两人头颈抬起看吊牌，实看成立",
+      "shoulders_arms": "主角右臂抬起指吊牌，接手者双臂收胸前",
+      "torso_pelvis": "躯干骨盆朝向吊牌与机器，实看成立",
+      "knees_feet": "双膝伸直双脚落地，实看成立",
+      "ground_support": "双脚平落地面，实看成立",
+      "hand_object_contact": "指尖朝吊牌未触碰，实看成立",
+      "gaze_object_orientation": "视线朝三张图标吊牌，实看成立"
+    },
+    {
+      "page": 4,
+      "sha256": "8d3e7c0e4ae6855d98b374a3a6fde0cd96203ebd619dabbf8d313360429804df",
+      "head_neck": "主角头颈朝接手者，接手者前倾看机",
+      "shoulders_arms": "主角右臂握柄左臂扶机，接手者双臂背身后",
+      "torso_pelvis": "主角躯干朝机，接手者躯干前倾",
+      "knees_feet": "双膝伸直双脚落地，实看成立",
+      "ground_support": "双脚平落地面，实看成立",
+      "hand_object_contact": "右手握深青手柄、左手触机身",
+      "gaze_object_orientation": "视线朝手柄与翻起纸页，实看成立"
+    },
+    {
+      "page": 5,
+      "sha256": "c47903d5e5e6bc1f29b6e8b90098a7677279b0eacfa27c5a6e5e230f1411e624",
+      "head_neck": "头颈朝右讲解，接手者头颈朝主角",
+      "shoulders_arms": "主角一臂停手示意一臂指维护盖，接手者一手停半空",
+      "torso_pelvis": "躯干骨盆朝向彼此与机器，实看成立",
+      "knees_feet": "双膝伸直双脚落地，实看成立",
+      "ground_support": "双脚平落地面，实看成立",
+      "hand_object_contact": "指尖触深青维护盖，实看成立",
+      "gaze_object_orientation": "视线朝对方与维护盖，实看成立"
+    },
+    {
+      "page": 6,
+      "sha256": "4789edacabf67fbfb6d7ea4f5c9b4398d0b72968ccf9bf8ec8549ac66aee020d",
+      "head_neck": "两人头颈低垂看说明条，实看成立",
+      "shoulders_arms": "主角双臂扶说明条，接手者右臂伸出指条",
+      "torso_pelvis": "躯干骨盆朝向机器正面，实看成立",
+      "knees_feet": "双膝伸直双脚落地，实看成立",
+      "ground_support": "双脚平落地面，实看成立",
+      "hand_object_contact": "双手扶条边缘、指尖近条面",
+      "gaze_object_orientation": "视线朝图标说明条，实看成立"
+    },
+    {
+      "page": 7,
+      "sha256": "d78bafc3e0f8a0e67c3a7a2c0ab2ba9420e5c994ed5bf638ae397f68f33e1290",
+      "head_neck": "主角头颈朝接手者，接手者低头看机",
+      "shoulders_arms": "主角双臂垂身侧，接手者右臂握柄左臂扶罩边",
+      "torso_pelvis": "主角退开站立，接手者躯干朝机",
+      "knees_feet": "双膝伸直双脚落地，实看成立",
+      "ground_support": "双脚平落地面有阴影，实看成立",
+      "hand_object_contact": "接手者右手握手柄，实看成立",
+      "gaze_object_orientation": "视线朝翻页机与纸页，实看成立"
+    },
+    {
+      "page": 8,
+      "sha256": "111d49227789b9e52a63cc7b66102a8082407b5b78696e53359d234bc63fd9d2",
+      "head_neck": "主角头颈朝接手者，接手者头颈朝主角困惑",
+      "shoulders_arms": "主角一臂指说明条一臂持贴纸，接手者右臂停柄上",
+      "torso_pelvis": "主角躯干前倾，接手者躯干朝机",
+      "knees_feet": "双膝微屈双脚落地，实看成立",
+      "ground_support": "双脚平落地面，实看成立",
+      "hand_object_contact": "指尖朝说明条、贴纸在手、握柄停住",
+      "gaze_object_orientation": "视线相对与朝说明条，实看成立"
+    },
+    {
+      "page": 9,
+      "sha256": "cffd2f2c017eb34f3930c037193f082e11ba0be92b95361405c6d2df7a4563c8",
+      "head_neck": "两人头颈朝机器与对方微笑",
+      "shoulders_arms": "主角右臂竖拇指左臂垂侧，接手者右臂握柄",
+      "torso_pelvis": "躯干骨盆相对站立，实看成立",
+      "knees_feet": "双膝伸直双脚落地，实看成立",
+      "ground_support": "双脚平落地面，实看成立",
+      "hand_object_contact": "接手者右手握手柄摇动，实看成立",
+      "gaze_object_orientation": "视线朝纸页扇与对方，实看成立"
+    }
+  ],
+  "scope": "逐页实看 final 大图七项身体观察，绑定每页 PNG 与当前 manifest。"
+}

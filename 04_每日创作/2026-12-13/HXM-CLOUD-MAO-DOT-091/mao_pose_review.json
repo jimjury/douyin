@@ -1,0 +1,106 @@
+{
+  "status": "passed",
+  "manifest_sha256": "d3654433228debdf4e6e04dbc109b4061fc6b167509ea7b957a2d03e93565a54",
+  "pages": [
+    {
+      "page": 1,
+      "sha256": "876e7b2baaffa075b9e9b14673c74de2fe535707d9ebb27b93f3f68580dab177",
+      "head_neck": "头颈朝右上看阶段板",
+      "shoulders_arms": "一臂举日历卡一臂指向阶段板",
+      "torso_pelvis": "躯干骨盆朝桌站立，实看成立",
+      "knees_feet": "双膝伸直双脚落地，实看成立",
+      "ground_support": "双脚平落地面有阴影，实看成立",
+      "hand_object_contact": "手举日历卡、手指阶段板",
+      "gaze_object_orientation": "视线朝阶段板，实看成立"
+    },
+    {
+      "page": 2,
+      "sha256": "8360d35a4c7fbb3124cb7f069bbea819aaf30c7edb0d917f889c7b76e68ce44f",
+      "head_neck": "头颈低垂看船身裂缝",
+      "shoulders_arms": "一臂扶船沿一臂指向裂缝",
+      "torso_pelvis": "躯干前倾屈髋，实看成立",
+      "knees_feet": "双膝微屈双脚落地，实看成立",
+      "ground_support": "双脚平落地面，实看成立",
+      "hand_object_contact": "手扶船沿、手指裂缝接缝",
+      "gaze_object_orientation": "视线朝船身裂缝，实看成立"
+    },
+    {
+      "page": 3,
+      "sha256": "37620ad9a70e18f2eca4f1e1aad736a41ca7f76e634f097ba7b19637f45dd646",
+      "head_neck": "头颈朝右看模型船",
+      "shoulders_arms": "一臂按日历卡一臂摊开指向船",
+      "torso_pelvis": "躯干骨盆朝桌站立，实看成立",
+      "knees_feet": "双膝伸直双脚落地，实看成立",
+      "ground_support": "双脚平落地面有阴影，实看成立",
+      "hand_object_contact": "手按日历卡、摊手朝船",
+      "gaze_object_orientation": "视线朝无帆模型船"
+    },
+    {
+      "page": 4,
+      "sha256": "3c114c5894ec05cef3122a62e8cc0fe43695ca8adf5299711972f3bafdd998aa",
+      "head_neck": "头颈低垂看倾斜船",
+      "shoulders_arms": "一臂扶架沿一臂指向船",
+      "torso_pelvis": "躯干骨盆朝水槽站立，实看成立",
+      "knees_feet": "双膝伸直双脚干地落地，实看成立",
+      "ground_support": "双脚平落干地面，实看成立",
+      "hand_object_contact": "手扶木架沿、手指倾斜船",
+      "gaze_object_orientation": "视线朝试水槽内船"
+    },
+    {
+      "page": 5,
+      "sha256": "8e644a48e9df9566128eeca1e34fae9d3a03bc4230bea634c331a48c920992dd",
+      "head_neck": "头颈上仰看小红旗",
+      "shoulders_arms": "一臂举旗一臂指向水槽",
+      "torso_pelvis": "躯干骨盆朝前站立，实看成立",
+      "knees_feet": "双膝伸直双脚落地，实看成立",
+      "ground_support": "双脚平落地面有阴影，实看成立",
+      "hand_object_contact": "手握小红旗、手指倾斜船",
+      "gaze_object_orientation": "视线朝小红旗，实看成立"
+    },
+    {
+      "page": 6,
+      "sha256": "143226fbd9000123a57e51244a7eb8e0fb457273bd818e19dde8e717e89fec4c",
+      "head_neck": "头颈朝前看读者，实看成立",
+      "shoulders_arms": "一臂持检查卡一臂举放大镜",
+      "torso_pelvis": "躯干骨盆朝前站立，实看成立",
+      "knees_feet": "双膝伸直双脚落地，实看成立",
+      "ground_support": "双脚平落地面，实看成立",
+      "hand_object_contact": "手持检查卡、手握放大镜",
+      "gaze_object_orientation": "视线朝前方读者，实看成立"
+    },
+    {
+      "page": 7,
+      "sha256": "3804e40e31a33ebc0f2238dc6a05b7d4234246e4ff5cec2a03ba49c40a524d47",
+      "head_neck": "头颈低垂看船身，实看成立",
+      "shoulders_arms": "一臂握刷涂接缝一臂扶船内木块",
+      "torso_pelvis": "躯干微前倾，实看成立",
+      "knees_feet": "双膝伸直双脚落地，实看成立",
+      "ground_support": "双脚平落地面有阴影，实看成立",
+      "hand_object_contact": "手握刷子触船身、手扶木块",
+      "gaze_object_orientation": "视线朝船身接缝，实看成立"
+    },
+    {
+      "page": 8,
+      "sha256": "4e9f1851ec35249b1ce6c193a3c309f410d28dca8c46949dfac58c69f5b7ebc5",
+      "head_neck": "头颈朝右看小红旗与船",
+      "shoulders_arms": "一臂扶架沿一臂举旗",
+      "torso_pelvis": "躯干骨盆朝水槽站立，实看成立",
+      "knees_feet": "双膝伸直双脚干地落地，实看成立",
+      "ground_support": "双脚平落干地面，实看成立",
+      "hand_object_contact": "手扶木架沿、手握小红旗",
+      "gaze_object_orientation": "视线朝旗与装帆船"
+    },
+    {
+      "page": 9,
+      "sha256": "56e0d085982c12352a523a67a2fad37c3538b98ce7ef9d0985b326341406aa76",
+      "head_neck": "头颈朝右上看阶段板",
+      "shoulders_arms": "一臂指向阶段板一臂扶板边",
+      "torso_pelvis": "躯干骨盆朝阶段板站立，实看成立",
+      "knees_feet": "双膝伸直双脚落地，实看成立",
+      "ground_support": "双脚平落地面有阴影，实看成立",
+      "hand_object_contact": "手指阶段板、手扶板边",
+      "gaze_object_orientation": "视线朝阶段板条件卡"
+    }
+  ],
+  "scope": "逐页final大图实看七项身体观察，绑定每页PNG与当前manifest；人物为赭黄短身卡通青年。"
+}

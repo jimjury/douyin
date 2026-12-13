@@ -1,0 +1,106 @@
+{
+  "status": "passed",
+  "manifest_sha256": "c8657c2202eda2247807952bf417f5e5f35108595f6212ce0cf429063abc07d0",
+  "pages": [
+    {
+      "page": 1,
+      "sha256": "2f1a4331836abbc87288176266095c1eaca587ff895e0c0d343b6e652eb11c25",
+      "head_neck": "头颈正对微侧看邻居，自信微笑",
+      "shoulders_arms": "双肩平，双臂前伸捧卡",
+      "torso_pelvis": "躯干直立骨盆正，朝向与全身协调一致",
+      "knees_feet": "双膝直双脚分开，朝向与全身协调一致",
+      "ground_support": "双脚落地阴影，朝向与全身协调一致",
+      "hand_object_contact": "双手接触说明卡两侧",
+      "gaze_object_orientation": "视线朝邻居方向，朝向与全身协调一致"
+    },
+    {
+      "page": 2,
+      "sha256": "b6491294a233d8a23efcf7a6dcaa05567c12bf54f900029e8b989f1be58643c6",
+      "head_neck": "头颈微仰看云朵框",
+      "shoulders_arms": "右臂上举扶头侧左臂摊开",
+      "torso_pelvis": "躯干直立微转，朝向与全身协调一致",
+      "knees_feet": "双膝直双脚分开，朝向与全身协调一致",
+      "ground_support": "双脚踩实，朝向与全身协调一致",
+      "hand_object_contact": "右手接触头侧发际左手摊开无物",
+      "gaze_object_orientation": "视线朝云朵框风筝，朝向与全身协调一致"
+    },
+    {
+      "page": 3,
+      "sha256": "0070de8ee06e1a757b9b8586834f06f424d25a886ca2fec67d31318e3f60bdcd",
+      "head_neck": "头颈前倾低看桌面",
+      "shoulders_arms": "双臂下垂双手扶桌沿",
+      "torso_pelvis": "躯干前倾骨盆正，朝向与全身协调一致",
+      "knees_feet": "双膝直双脚在桌下可见",
+      "ground_support": "双脚踩实阴影，朝向与全身协调一致",
+      "hand_object_contact": "双手真实落在桌沿",
+      "gaze_object_orientation": "视线落说明卡与竹条，朝向与全身协调一致"
+    },
+    {
+      "page": 4,
+      "sha256": "fb5ae939fe9b2f451ddc2fc7202eb86066f7e8f3b95d146d4eaa456d07bde1d5",
+      "head_neck": "头颈微侧看邻居倾听",
+      "shoulders_arms": "双臂弯曲双手交叠桌沿",
+      "torso_pelvis": "躯干直立微倾，朝向与全身协调一致",
+      "knees_feet": "双膝直双脚分开，朝向与全身协调一致",
+      "ground_support": "双脚落地，朝向与全身协调一致",
+      "hand_object_contact": "双手交叠真实接触桌沿",
+      "gaze_object_orientation": "视线朝邻居与说明卡"
+    },
+    {
+      "page": 5,
+      "sha256": "b924cee4afe4d86c98de92da6faadf97a4c2e493cd3b34ce525ef3e1a833d9a1",
+      "head_neck": "近景无头颈，赭黄袖手入画",
+      "shoulders_arms": "赭黄袖臂自左上伸入指向竖条正中",
+      "torso_pelvis": "近景无躯干，衣袖朝向与指向一致",
+      "knees_feet": "近景无膝脚，桌面为支撑面",
+      "ground_support": "竹条平放在桌面受支撑",
+      "hand_object_contact": "食指真实接触竖条交叉处",
+      "gaze_object_orientation": "指向位置与邻居手指明显不同"
+    },
+    {
+      "page": 6,
+      "sha256": "9f2ed876a50023a5c556dfc8719ab46d856f599c6e142d0178a83f1bfae405ab",
+      "head_neck": "头颈微低看红绳记号",
+      "shoulders_arms": "左臂扶竖条右臂系红绳",
+      "torso_pelvis": "躯干直立骨盆正，朝向与全身协调一致",
+      "knees_feet": "双膝直双脚分开，朝向与全身协调一致",
+      "ground_support": "双脚落地阴影，朝向与全身协调一致",
+      "hand_object_contact": "左手握竹条右手捏红绳结",
+      "gaze_object_orientation": "视线落红绳记号，朝向与全身协调一致"
+    },
+    {
+      "page": 7,
+      "sha256": "e3941fdd660ecd117e18098c873c2d84c5f044c6c1d32a4cde02dc57a2c675f3",
+      "head_neck": "头颈微仰略朝上方",
+      "shoulders_arms": "双臂下垂双手交叠身前",
+      "torso_pelvis": "躯干直立骨盆正，朝向与全身协调一致",
+      "knees_feet": "双膝直双脚分开，朝向与全身协调一致",
+      "ground_support": "双脚踩实阴影，朝向与全身协调一致",
+      "hand_object_contact": "双手交叠真实接触",
+      "gaze_object_orientation": "视线略朝上方未落绑绳处，已记小偏差"
+    },
+    {
+      "page": 8,
+      "sha256": "ae4e4c4ee646aa2fa2a48c9e8029b13b9bcccbf86904f0aafebdea9241e5a6f1",
+      "head_neck": "头颈微侧看邻居微笑",
+      "shoulders_arms": "右臂扶柜格厚稿左臂递卡",
+      "torso_pelvis": "躯干直立微转，朝向与全身协调一致",
+      "knees_feet": "双膝直双脚分开，朝向与全身协调一致",
+      "ground_support": "双脚落地，朝向与全身协调一致",
+      "hand_object_contact": "右手扶厚稿左手捏说明卡递出",
+      "gaze_object_orientation": "视线朝邻居方向，朝向与全身协调一致"
+    },
+    {
+      "page": 9,
+      "sha256": "ec585512bacbef1d98cf4381fcd0a269061623a741b8f131975a9f5a1511cde1",
+      "head_neck": "头颈仰起望向空中风筝",
+      "shoulders_arms": "右臂下垂持卡左臂上举遮阳",
+      "torso_pelvis": "躯干直立骨盆正，朝向与全身协调一致",
+      "knees_feet": "双膝直双脚分开，朝向与全身协调一致",
+      "ground_support": "双脚踩草地阴影，朝向与全身协调一致",
+      "hand_object_contact": "右手捏说明卡左手扶额遮阳",
+      "gaze_object_orientation": "视线落空中浅蓝风筝，朝向与全身协调一致"
+    }
+  ],
+  "scope": "逐页final大图实际观察：头颈、肩臂、躯干骨盆、膝脚、地面支撑、手物接触、视线朝向七项，绑定final PNG与manifest SHA。"
+}

@@ -1,0 +1,106 @@
+{
+  "status": "passed",
+  "manifest_sha256": "21dac4ad427a5e3fbd48862df89e82d7207dafc984b3477ddcd1f01be83f2b93",
+  "pages": [
+    {
+      "page": 1,
+      "sha256": "ca9e05b4402702f4df0610d2c2ac79411f8856c69be2796d3ff628c4e9d8222c",
+      "head_neck": "头颈微仰望右，颈部连接自然",
+      "shoulders_arms": "双肩放松，双臂前伸扶凳",
+      "torso_pelvis": "躯干骨盆正对前方略右转",
+      "knees_feet": "双膝伸直，双脚分开落地",
+      "ground_support": "双脚平落石板地面有阴影",
+      "hand_object_contact": "双手握已折叠凳顶端",
+      "gaze_object_orientation": "视线望向右侧散放凳子与望远镜"
+    },
+    {
+      "page": 2,
+      "sha256": "4cb8b1e6c246d6deb22f07062e148317101459dbae9f1dd80829acbb68839310",
+      "head_neck": "头颈朝右看板与邻居",
+      "shoulders_arms": "右臂抬起指向板面，左手扶板边",
+      "torso_pelvis": "躯干骨盆朝向分工板",
+      "knees_feet": "双膝伸直双脚落地",
+      "ground_support": "四人双脚均落地面",
+      "hand_object_contact": "指尖近板面、左手触板边",
+      "gaze_object_orientation": "视线朝分工板与邻居"
+    },
+    {
+      "page": 3,
+      "sha256": "35fdd6c1fa28bb9e1229b8778442f7c4496794198c2455778f1c03b3282c58bd",
+      "head_neck": "头颈低垂看线圈，实看成立",
+      "shoulders_arms": "双肩前探，双臂下伸绕线",
+      "torso_pelvis": "躯干前倾骨盆下沉蹲姿",
+      "knees_feet": "双膝弯曲双脚平落",
+      "ground_support": "蹲姿双脚承重落地面",
+      "hand_object_contact": "双手握电线绕圈，实看成立",
+      "gaze_object_orientation": "视线低头看手中电线"
+    },
+    {
+      "page": 4,
+      "sha256": "e98ec07ec065fbd1f1be9620431221fefab4a32d2099f1817eee3232cb2fd893",
+      "head_neck": "头颈朝向桌面卡片",
+      "shoulders_arms": "双肩前探，双臂伸向桌面",
+      "torso_pelvis": "躯干前倾，骨盆在桌后",
+      "knees_feet": "膝脚被桌体自然遮挡",
+      "ground_support": "站姿重心在桌后地面",
+      "hand_object_contact": "双手触第四张清单卡",
+      "gaze_object_orientation": "视线看桌面四张图标卡"
+    },
+    {
+      "page": 5,
+      "sha256": "37049c0d28603c61ed9aee3099bc631ccde899ce713ed384478d8e6611eef5d9",
+      "head_neck": "两人头颈相对，实看成立",
+      "shoulders_arms": "邻居双臂抱垫，主角双臂摊开",
+      "torso_pelvis": "两人躯干骨盆相对站立",
+      "knees_feet": "双膝伸直双脚落地",
+      "ground_support": "两人双脚平落庭院地面",
+      "hand_object_contact": "邻居双手抱瑜伽垫贴身",
+      "gaze_object_orientation": "视线相对，邻居眉头微皱"
+    },
+    {
+      "page": 6,
+      "sha256": "5abafa469af9fe08a9f692653349efc520a7e74b78f76fd1812440d33b421ab2",
+      "head_neck": "主角头颈朝板与邻居",
+      "shoulders_arms": "一手扶板一手贴红圆点",
+      "torso_pelvis": "躯干骨盆朝向分工板",
+      "knees_feet": "三人双膝伸直双脚落地",
+      "ground_support": "双脚落地面有阴影",
+      "hand_object_contact": "指尖触圆点与板面",
+      "gaze_object_orientation": "三人视线朝分工板下排"
+    },
+    {
+      "page": 7,
+      "sha256": "84f8f2652904635e202b1d074fcdc97cdf391b1f890c8d7b2837d367110213ce",
+      "head_neck": "三人头颈各朝任务与对方",
+      "shoulders_arms": "浅紫双臂折凳，主角持卡，珊瑚红抬手挥别",
+      "torso_pelvis": "躯干骨盆朝向各自行动方向",
+      "knees_feet": "折凳者微屈膝，挥别者迈步",
+      "ground_support": "双脚承重与迈步支撑真实",
+      "hand_object_contact": "双手扶折叠凳、单手持环形箭头卡",
+      "gaze_object_orientation": "视线分别看凳子、对方与前方"
+    },
+    {
+      "page": 8,
+      "sha256": "ddc55a92ba4771296bc88532f3c5c05fc57d7eaca7153d50cadeac47f0613529",
+      "head_neck": "三人头颈朝向卡片与分工板",
+      "shoulders_arms": "深蓝双臂递卡，主角指向彩点，珊瑚红扶板",
+      "torso_pelvis": "躯干骨盆朝向桌边",
+      "knees_feet": "双膝伸直双脚落地",
+      "ground_support": "三人双脚平落地面",
+      "hand_object_contact": "双手递卡、指尖近彩点、手扶板边",
+      "gaze_object_orientation": "视线朝卡片与分工板"
+    },
+    {
+      "page": 9,
+      "sha256": "b4e6522a50fcd0527b2dadd1387793a616f1a2a6ad677c1d456e3beddaaa413b",
+      "head_neck": "四人头颈各朝手中任务",
+      "shoulders_arms": "举凳、绕线、抱箱、扶架双臂分工",
+      "torso_pelvis": "躯干骨盆朝向各自任务",
+      "knees_feet": "站立蹲姿迈步膝脚协调",
+      "ground_support": "双脚与蹲姿支撑落地面",
+      "hand_object_contact": "双手分别接触凳子线圈箱子三脚架",
+      "gaze_object_orientation": "视线各看凳摞线圈前方望远镜"
+    }
+  ],
+  "scope": "逐页final大图实际观察：头颈、肩臂、躯干骨盆、膝脚、地面支撑、手物接触、视线朝向七项，绑定final PNG与manifest SHA。"
+}

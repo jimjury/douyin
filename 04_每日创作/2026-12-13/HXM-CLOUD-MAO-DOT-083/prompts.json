@@ -1,0 +1,286 @@
+{
+  "scope": "每页采用图与失败件真实提示词与参考记录；9页采用（第4、6、7页R002采用，R001失败件保留runs/），其余R001采用。每次生图真实传入赭黄短身参考图。工具未返回 model/seed/task_id，留 null。",
+  "pages": [
+    {
+      "page": 1,
+      "tool": "media.image_gen",
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "prompt": "近方形构图，暖白纸底，细腻彩铅手绘插画，柔和纸纹。第一张参考图是主角人物身份与画风参考：同一位约3到3.5头身的短身青年，C形额卷黑色短发、圆眼、圆脸带腮红，穿赭黄色无帽无口袋卫衣和米白内领、深青色卷边长裤、米白低帮帆布鞋带深青鞋头；严格保持脸、发型、比例和服装，不要变成高个子或儿童，不要背包。邻居黑马尾、浅紫上衣、米白长裤，约3到3.5头身短身卡通，与主角明显不同。人物全身入镜、双脚真实支撑地面、柔和落地阴影，手与物体真实接触，无悬浮物。画面中绝对不要出现任何文字、字母、数字、水印或联系方式，卡片稿纸上只有彩色色块。虚构风筝工坊长桌旁斜角：赭黄卫衣主角站在长桌一端，双手捧着一张只有整齐彩色横条色块的说明卡（绝无文字），表情自信又意外；黑马尾、浅紫上衣的邻居站在长桌另一端，一手扶着桌上两根未绑的浅色竹条、一手悬在半空，眉头微皱停住。桌上只有说明卡与两根竹条，背景墙上挂着一只浅蓝菱形风筝。恰好两个人、一张说明卡、两根竹条、一只挂墙风筝，无文字无数字。",
+      "input_refs": [
+        {
+          "path": "09_系列/毛选解读_卡通青年/02_资产/人物/CHAR-XIAOHE-CARTOON-V1/reference.png",
+          "sha256": "ef04419f6c26081269bc72eb954b0fd40f24e4783cbc42e46c7b3e7d9794381f"
+        }
+      ],
+      "time": null,
+      "attempt": "R001",
+      "adopted": true,
+      "runs_file": "runs/R001-page01.webp",
+      "original_return_filename": "media-generation-3-3-5-c-3-3-5-0-87c884be-7b11-4c61-886f-5aeaac0598d6.webp",
+      "protagonist_visible": true,
+      "runs_sha256": "2901e6e584033e31a1fe711c61cab2d9514ac896d04184b9079d47bb824f8069",
+      "output_path": "raw/01.png",
+      "output_sha256": "80a1eb96d592ae0dd310427dbddc47dac6cc4cafa0c647eacf824be457df51ce"
+    },
+    {
+      "page": 2,
+      "tool": "media.image_gen",
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "prompt": "近方形构图，暖白纸底，细腻彩铅手绘插画，柔和纸纹。第一张参考图是主角人物身份与画风参考：同一位约3到3.5头身的短身青年，C形额卷黑色短发、圆眼、圆脸带腮红，穿赭黄色无帽无口袋卫衣和米白内领、深青色卷边长裤、米白低帮帆布鞋带深青鞋头；严格保持脸、发型、比例和服装，不要变成高个子或儿童，不要背包。邻居黑马尾、浅紫上衣、米白长裤，约3到3.5头身短身卡通，与主角明显不同。人物全身入镜、双脚真实支撑地面、柔和落地阴影，手与物体真实接触，无悬浮物。画面中绝对不要出现任何文字、字母、数字、水印或联系方式，卡片稿纸上只有彩色色块。图解对照：赭黄卫衣主角站在左侧，一手扶头侧、一手摊开，头边有一朵暖白云朵框，框内是一只完整的浅蓝菱形风筝图示（白云图形、无文字）；邻居站在右侧，双手各拿一根浅色竹条，低头看着竹条，表情茫然。恰好两个人、两根竹条、一只云朵框内风筝图示，无文字无数字。",
+      "input_refs": [
+        {
+          "path": "09_系列/毛选解读_卡通青年/02_资产/人物/CHAR-XIAOHE-CARTOON-V1/reference.png",
+          "sha256": "ef04419f6c26081269bc72eb954b0fd40f24e4783cbc42e46c7b3e7d9794381f"
+        }
+      ],
+      "time": null,
+      "attempt": "R001",
+      "adopted": true,
+      "runs_file": "runs/R001-page02.webp",
+      "original_return_filename": "media-generation-3-3-5-c-3-3-5-0-1ac913b0-fcaf-4dce-91ea-b23073212ef4.webp",
+      "protagonist_visible": true,
+      "runs_sha256": "7729086679b2982ddca807d6fc4e59cc8a2171df839738e0779d3cd6af83f038",
+      "output_path": "raw/02.png",
+      "output_sha256": "4ed6a458db6a1b72b7fc1b092841d84661e403e3681e57f3e18d124960102041"
+    },
+    {
+      "page": 3,
+      "tool": "media.image_gen",
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "prompt": "近方形构图，暖白纸底，细腻彩铅手绘插画，柔和纸纹。第一张参考图是主角人物身份与画风参考：同一位约3到3.5头身的短身青年，C形额卷黑色短发、圆眼、圆脸带腮红，穿赭黄色无帽无口袋卫衣和米白内领、深青色卷边长裤、米白低帮帆布鞋带深青鞋头；严格保持脸、发型、比例和服装，不要变成高个子或儿童，不要背包。邻居黑马尾、浅紫上衣、米白长裤，约3到3.5头身短身卡通，与主角明显不同。人物全身入镜、双脚真实支撑地面、柔和落地阴影，手与物体真实接触，无悬浮物。画面中绝对不要出现任何文字、字母、数字、水印或联系方式，卡片稿纸上只有彩色色块。风筝工坊长桌近景：邻居站在桌边，一手手指点在说明卡的彩色色块上（绝无文字）、一手悬在两根交叉未绑的浅色竹条上方迟迟不落，表情为难；赭黄卫衣主角站在旁侧俯身看着她悬停的手，表情恍然。恰好两个人、一张说明卡、两根竹条，无文字无数字。",
+      "input_refs": [
+        {
+          "path": "09_系列/毛选解读_卡通青年/02_资产/人物/CHAR-XIAOHE-CARTOON-V1/reference.png",
+          "sha256": "ef04419f6c26081269bc72eb954b0fd40f24e4783cbc42e46c7b3e7d9794381f"
+        }
+      ],
+      "time": null,
+      "attempt": "R001",
+      "adopted": true,
+      "runs_file": "runs/R001-page03.webp",
+      "original_return_filename": "media-generation-3-3-5-c-3-3-5-0-c39f1651-554b-47ac-842d-f452e1d06ae1.webp",
+      "protagonist_visible": true,
+      "runs_sha256": "7ccc8ef88766f8ccd834e62fd534b801f51abf819590bfbd721e9bc7d434cc7e",
+      "output_path": "raw/03.png",
+      "output_sha256": "8bbd5b62a6b0241bfa86ad40f807b7e269c3b215cfbd71c1e4de33892d2bbc5c"
+    },
+    {
+      "page": 4,
+      "tool": "media.image_gen",
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "prompt": "近方形构图，暖白纸底，细腻彩铅手绘插画，柔和纸纹。第一张参考图是主角人物身份与画风参考：同一位约3到3.5头身的短身青年，C形额卷黑色短发、圆眼、圆脸带腮红，穿赭黄色无帽无口袋卫衣和米白内领、深青色卷边长裤、米白低帮帆布鞋带深青鞋头；严格保持脸、发型、比例和服装，不要变成高个子或儿童，不要背包。邻居黑马尾、浅紫上衣、米白长裤，约3到3.5头身短身卡通，与主角明显不同。人物全身入镜、双脚真实支撑地面、柔和落地阴影，手与物体真实接触，无悬浮物。画面中绝对不要出现任何文字、字母、数字、水印或联系方式，卡片稿纸上只有彩色色块。风筝工坊长桌旁：赭黄卫衣主角把笔放回桌面，双手交叠身体微倾，专注倾听；邻居一手扶着说明卡、一手指向桌上两根交叉未绑的竹条，嘴巴微张正在复述，表情认真。桌上有说明卡、一支笔、两根竹条。恰好两个人、一张说明卡、一支笔、两根竹条，无文字无数字。桌面右侧保持空白，不要线轴、纸卷、布料或绳子，画面左侧不要风筝架；说明卡上只有整齐彩色横条色块，不要风筝图案。",
+      "input_refs": [
+        {
+          "path": "09_系列/毛选解读_卡通青年/02_资产/人物/CHAR-XIAOHE-CARTOON-V1/reference.png",
+          "sha256": "ef04419f6c26081269bc72eb954b0fd40f24e4783cbc42e46c7b3e7d9794381f"
+        }
+      ],
+      "time": null,
+      "attempt": "R002",
+      "adopted": true,
+      "runs_file": "runs/R002-page04.webp",
+      "original_return_filename": "media-generation-3-3-5-c-3-3-5-0-cedba0b8-653f-47c2-80cd-34c01afbe01a.webp",
+      "protagonist_visible": true,
+      "runs_sha256": "615fc8c7839e89d7c141103552261d06f41f53b55844e3045ce56f0a23f6389f",
+      "output_path": "raw/04.png",
+      "output_sha256": "3d13c9e905a6ea42147ec8177b23f78bdbb3a7ca174fc88bd1f18c3fea02e149"
+    },
+    {
+      "page": 5,
+      "tool": "media.image_gen",
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "prompt": "近方形构图，暖白纸底，细腻彩铅手绘插画，柔和纸纹。第一张参考图是主角人物身份与画风参考：同一位约3到3.5头身的短身青年，C形额卷黑色短发、圆眼、圆脸带腮红，穿赭黄色无帽无口袋卫衣和米白内领、深青色卷边长裤、米白低帮帆布鞋带深青鞋头；严格保持脸、发型、比例和服装，不要变成高个子或儿童，不要背包。双手手指真实接触竹条，竹条平整不尖锐，桌面支撑竹条，无悬浮物。画面中绝对不要出现任何文字、字母、数字、水印或联系方式。竹条近景：两根浅色竹条在浅木桌面上交叉成十字但尚未绑紧，竖条上没有任何记号；邻居的手指点在竖条偏上的位置，赭黄卫衣主角的手指点在竖条正中附近，两根手指指向不同位置。画面只露两人的手与衣袖一角。恰好两根竹条、两只手，无文字无数字。",
+      "input_refs": [
+        {
+          "path": "09_系列/毛选解读_卡通青年/02_资产/人物/CHAR-XIAOHE-CARTOON-V1/reference.png",
+          "sha256": "ef04419f6c26081269bc72eb954b0fd40f24e4783cbc42e46c7b3e7d9794381f"
+        }
+      ],
+      "time": null,
+      "attempt": "R001",
+      "adopted": true,
+      "runs_file": "runs/R001-page05.webp",
+      "original_return_filename": "media-generation-3-3-5-c-0-0763c200-34ab-4d41-af2c-71879c40fc02.webp",
+      "protagonist_visible": true,
+      "runs_sha256": "eaf3630ba92d9f39eaccc11605ab21f8bf79de5123639cc4fdf07ec7e4d474a9",
+      "output_path": "raw/05.png",
+      "output_sha256": "ece25f90ce652f2d2ad6bebb506f3e49792a52cf827ee62f4eba931c03d5214c"
+    },
+    {
+      "page": 6,
+      "tool": "media.image_gen",
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "prompt": "近方形构图，暖白纸底，细腻彩铅手绘插画，柔和纸纹。第一张参考图是主角人物身份与画风参考：同一位约3到3.5头身的短身青年，C形额卷黑色短发、圆眼、圆脸带腮红，穿赭黄色无帽无口袋卫衣和米白内领、深青色卷边长裤、米白低帮帆布鞋带深青鞋头；严格保持脸、发型、比例和服装，不要变成高个子或儿童，不要背包。邻居黑马尾、浅紫上衣、米白长裤，约3到3.5头身短身卡通，与主角明显不同。人物全身入镜、双脚真实支撑地面、柔和落地阴影，手与物体真实接触，无悬浮物。画面中绝对不要出现任何文字、字母、数字、水印或联系方式，卡片稿纸上只有彩色色块。竹条近景：赭黄卫衣主角站在长桌边，左手扶稳竖放的浅色竹条，右手把一小段红色绳子系在竖条正中做记号，神情认真；邻居站在旁侧双手扶桌沿低头看记号，表情明白过来。桌上另有一根横放的竹条。恰好两个人、两根竹条、一段红绳记号，无文字无数字。竹条是细长扁平的浅色竹篾条，不要粗竹筒、不要竹节；背景暖白空白，不要其他物品。",
+      "input_refs": [
+        {
+          "path": "09_系列/毛选解读_卡通青年/02_资产/人物/CHAR-XIAOHE-CARTOON-V1/reference.png",
+          "sha256": "ef04419f6c26081269bc72eb954b0fd40f24e4783cbc42e46c7b3e7d9794381f"
+        }
+      ],
+      "time": null,
+      "attempt": "R002",
+      "adopted": true,
+      "runs_file": "runs/R002-page06.webp",
+      "original_return_filename": "media-generation-3-3-5-c-3-3-5-0-22221a68-1540-4751-8928-06d168b289b2.webp",
+      "protagonist_visible": true,
+      "runs_sha256": "1c962fae5ad8d6ca405e0484dfe1a4862d4aa5cb9602fd0ce07146ce067df968",
+      "output_path": "raw/06.png",
+      "output_sha256": "8f50b469048494406472d1c0fdf68cc12a0a714d1a49f9bef226b52e3bffc9c1"
+    },
+    {
+      "page": 7,
+      "tool": "media.image_gen",
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "prompt": "近方形构图，暖白纸底，细腻彩铅手绘插画，柔和纸纹。第一张参考图是主角人物身份与画风参考：同一位约3到3.5头身的短身青年，C形额卷黑色短发、圆眼、圆脸带腮红，穿赭黄色无帽无口袋卫衣和米白内领、深青色卷边长裤、米白低帮帆布鞋带深青鞋头；严格保持脸、发型、比例和服装，不要变成高个子或儿童，不要背包。邻居黑马尾、浅紫上衣、米白长裤，约3到3.5头身短身卡通，与主角明显不同。人物全身入镜、双脚真实支撑地面、柔和落地阴影，手与物体真实接触，无悬浮物。画面中绝对不要出现任何文字、字母、数字、水印或联系方式，卡片稿纸上只有彩色色块。风筝工坊长桌旁：邻居站在桌边，双手把红色绳子绕在两根交叉竹条的红绳记号处绑紧十字骨架，表情专注带笑；赭黄卫衣主角站在旁侧双手交叠看着，不伸手代劳，表情欣慰。恰好两个人、两根竹条、一团红色绳子，无文字无数字。背景暖白空白，桌面除两根细竹条和一团红绳外保持空白，不要剪刀、胶水、书本、盆栽、彩纸、线轴、布料、篮子或墙上风筝，不要额外竹条。",
+      "input_refs": [
+        {
+          "path": "09_系列/毛选解读_卡通青年/02_资产/人物/CHAR-XIAOHE-CARTOON-V1/reference.png",
+          "sha256": "ef04419f6c26081269bc72eb954b0fd40f24e4783cbc42e46c7b3e7d9794381f"
+        }
+      ],
+      "time": null,
+      "attempt": "R002",
+      "adopted": true,
+      "runs_file": "runs/R002-page07.webp",
+      "original_return_filename": "media-generation-3-3-5-c-3-3-5-0-873d6921-3908-45f0-8011-43ddd946a49b.webp",
+      "protagonist_visible": true,
+      "runs_sha256": "4da19d5a4d38465d2aa3a70c6ccf94c7190ff497d547e0c87f09a7a62eef4e58",
+      "output_path": "raw/07.png",
+      "output_sha256": "0f3cfe078451c9d7fd17223cecbe4b74aa32bfa4b8cbd855bcc9d3caeb791950"
+    },
+    {
+      "page": 8,
+      "tool": "media.image_gen",
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "prompt": "近方形构图，暖白纸底，细腻彩铅手绘插画，柔和纸纹。第一张参考图是主角人物身份与画风参考：同一位约3到3.5头身的短身青年，C形额卷黑色短发、圆眼、圆脸带腮红，穿赭黄色无帽无口袋卫衣和米白内领、深青色卷边长裤、米白低帮帆布鞋带深青鞋头；严格保持脸、发型、比例和服装，不要变成高个子或儿童，不要背包。邻居黑马尾、浅紫上衣、米白长裤，约3到3.5头身短身卡通，与主角明显不同。人物全身入镜、双脚真实支撑地面、柔和落地阴影，手与物体真实接触，无悬浮物。画面中绝对不要出现任何文字、字母、数字、水印或联系方式，卡片稿纸上只有彩色色块。风筝工坊门口：赭黄卫衣主角一手把一摞厚稿收进浅木柜格、一手只递出一张说明卡，表情体谅；邻居双手接过那一张说明卡，轻松微笑。恰好两个人、一摞厚稿、一张说明卡、一个浅木柜，无文字无数字。",
+      "input_refs": [
+        {
+          "path": "09_系列/毛选解读_卡通青年/02_资产/人物/CHAR-XIAOHE-CARTOON-V1/reference.png",
+          "sha256": "ef04419f6c26081269bc72eb954b0fd40f24e4783cbc42e46c7b3e7d9794381f"
+        }
+      ],
+      "time": null,
+      "attempt": "R001",
+      "adopted": true,
+      "runs_file": "runs/R001-page08.webp",
+      "original_return_filename": "media-generation-3-3-5-c-3-3-5-0-6fc092b9-0c7e-45a3-9e00-99663e318119.webp",
+      "protagonist_visible": true,
+      "runs_sha256": "8197fad4ece604a16484cf97cea77671faa44317e0df9e872b357e04d73c5034",
+      "output_path": "raw/08.png",
+      "output_sha256": "89cb3e1a9e6278c91d377dfc0c08895d51e7cbc0e349b6bfc74205868f076d33"
+    },
+    {
+      "page": 9,
+      "tool": "media.image_gen",
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "prompt": "近方形构图，暖白纸底，细腻彩铅手绘插画，柔和纸纹。第一张参考图是主角人物身份与画风参考：同一位约3到3.5头身的短身青年，C形额卷黑色短发、圆眼、圆脸带腮红，穿赭黄色无帽无口袋卫衣和米白内领、深青色卷边长裤、米白低帮帆布鞋带深青鞋头；严格保持脸、发型、比例和服装，不要变成高个子或儿童，不要背包。邻居黑马尾、浅紫上衣、米白长裤，约3到3.5头身短身卡通，与主角明显不同。人物全身入镜、双脚真实支撑地面、柔和落地阴影，手与物体真实接触，无悬浮物。画面中绝对不要出现任何文字、字母、数字、水印或联系方式，卡片稿纸上只有彩色色块。开阔草地远景：浅蓝菱形风筝（白云图形、无文字）带着彩色长尾巴飞在空中，红色风筝线斜斜连到地面；邻居站在草地上双手握着线轴仰头笑，赭黄卫衣主角站在旁侧一手扶着说明卡、一手遮阳望向风筝，表情欣慰。恰好两个人、一只风筝、一个线轴、一张说明卡，无文字无数字。",
+      "input_refs": [
+        {
+          "path": "09_系列/毛选解读_卡通青年/02_资产/人物/CHAR-XIAOHE-CARTOON-V1/reference.png",
+          "sha256": "ef04419f6c26081269bc72eb954b0fd40f24e4783cbc42e46c7b3e7d9794381f"
+        }
+      ],
+      "time": null,
+      "attempt": "R001",
+      "adopted": true,
+      "runs_file": "runs/R001-page09.webp",
+      "original_return_filename": "media-generation-3-3-5-c-3-3-5-0-13adfc24-77c9-4ee6-aff8-98cf80818b7f.webp",
+      "protagonist_visible": true,
+      "runs_sha256": "a6840cf2ffcff9e628c95b4e4a358ffb4f3897431603f6a45482bcc031ba4bb2",
+      "output_path": "raw/09.png",
+      "output_sha256": "8201c8e0de793c1293ba699a872be2dbf47b290241e1ab4b1eb480ce47bfa0d4"
+    }
+  ],
+  "rejected": [
+    {
+      "page": 4,
+      "tool": "media.image_gen",
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "prompt": "近方形构图，暖白纸底，细腻彩铅手绘插画，柔和纸纹。第一张参考图是主角人物身份与画风参考：同一位约3到3.5头身的短身青年，C形额卷黑色短发、圆眼、圆脸带腮红，穿赭黄色无帽无口袋卫衣和米白内领、深青色卷边长裤、米白低帮帆布鞋带深青鞋头；严格保持脸、发型、比例和服装，不要变成高个子或儿童，不要背包。邻居黑马尾、浅紫上衣、米白长裤，约3到3.5头身短身卡通，与主角明显不同。人物全身入镜、双脚真实支撑地面、柔和落地阴影，手与物体真实接触，无悬浮物。画面中绝对不要出现任何文字、字母、数字、水印或联系方式，卡片稿纸上只有彩色色块。风筝工坊长桌旁：赭黄卫衣主角把笔放回桌面，双手交叠身体微倾，专注倾听；邻居一手扶着说明卡、一手指向桌上两根交叉未绑的竹条，嘴巴微张正在复述，表情认真。桌上有说明卡、一支笔、两根竹条。恰好两个人、一张说明卡、一支笔、两根竹条，无文字无数字。",
+      "input_refs": [
+        {
+          "path": "09_系列/毛选解读_卡通青年/02_资产/人物/CHAR-XIAOHE-CARTOON-V1/reference.png",
+          "sha256": "ef04419f6c26081269bc72eb954b0fd40f24e4783cbc42e46c7b3e7d9794381f"
+        }
+      ],
+      "time": null,
+      "attempt": "R001",
+      "adopted": false,
+      "runs_file": "runs/R001-page04-rejected.webp",
+      "original_return_filename": "media-generation-3-3-5-c-3-3-5-0-bd39c5c4-3bf3-4c7f-acc5-83883b8f8875.webp",
+      "protagonist_visible": true,
+      "runs_sha256": "144c6101126f5c96f89a626f40328503e64f0b77ba6eb3c2f33dc32f97125566",
+      "rejection_reason": "桌面右侧多出线轴纸卷布料、左侧风筝架裁切、说明卡带风筝图案，淘汰返修R002。",
+      "output_path": null,
+      "output_sha256": null
+    },
+    {
+      "page": 6,
+      "tool": "media.image_gen",
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "prompt": "近方形构图，暖白纸底，细腻彩铅手绘插画，柔和纸纹。第一张参考图是主角人物身份与画风参考：同一位约3到3.5头身的短身青年，C形额卷黑色短发、圆眼、圆脸带腮红，穿赭黄色无帽无口袋卫衣和米白内领、深青色卷边长裤、米白低帮帆布鞋带深青鞋头；严格保持脸、发型、比例和服装，不要变成高个子或儿童，不要背包。邻居黑马尾、浅紫上衣、米白长裤，约3到3.5头身短身卡通，与主角明显不同。人物全身入镜、双脚真实支撑地面、柔和落地阴影，手与物体真实接触，无悬浮物。画面中绝对不要出现任何文字、字母、数字、水印或联系方式，卡片稿纸上只有彩色色块。竹条近景：赭黄卫衣主角站在长桌边，左手扶稳竖放的浅色竹条，右手把一小段红色绳子系在竖条正中做记号，神情认真；邻居站在旁侧双手扶桌沿低头看记号，表情明白过来。桌上另有一根横放的竹条。恰好两个人、两根竹条、一段红绳记号，无文字无数字。",
+      "input_refs": [
+        {
+          "path": "09_系列/毛选解读_卡通青年/02_资产/人物/CHAR-XIAOHE-CARTOON-V1/reference.png",
+          "sha256": "ef04419f6c26081269bc72eb954b0fd40f24e4783cbc42e46c7b3e7d9794381f"
+        }
+      ],
+      "time": null,
+      "attempt": "R001",
+      "adopted": false,
+      "runs_file": "runs/R001-page06-rejected.webp",
+      "original_return_filename": "media-generation-3-3-5-c-3-3-5-0-8bd0aeca-bce9-43a7-a49b-ebb1c67ec7be.webp",
+      "protagonist_visible": true,
+      "runs_sha256": "4d1333c5aaf0a416eb92f1d77d43475752c1f8ac7a017f691b856d476c5aef4e",
+      "rejection_reason": "竹条变成粗竹筒带竹节，与前后页细竹条身份不一致，淘汰返修R002。",
+      "output_path": null,
+      "output_sha256": null
+    },
+    {
+      "page": 7,
+      "tool": "media.image_gen",
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "prompt": "近方形构图，暖白纸底，细腻彩铅手绘插画，柔和纸纹。第一张参考图是主角人物身份与画风参考：同一位约3到3.5头身的短身青年，C形额卷黑色短发、圆眼、圆脸带腮红，穿赭黄色无帽无口袋卫衣和米白内领、深青色卷边长裤、米白低帮帆布鞋带深青鞋头；严格保持脸、发型、比例和服装，不要变成高个子或儿童，不要背包。邻居黑马尾、浅紫上衣、米白长裤，约3到3.5头身短身卡通，与主角明显不同。人物全身入镜、双脚真实支撑地面、柔和落地阴影，手与物体真实接触，无悬浮物。画面中绝对不要出现任何文字、字母、数字、水印或联系方式，卡片稿纸上只有彩色色块。风筝工坊长桌旁：邻居站在桌边，双手把红色绳子绕在两根交叉竹条的红绳记号处绑紧十字骨架，表情专注带笑；赭黄卫衣主角站在旁侧双手交叠看着，不伸手代劳，表情欣慰。恰好两个人、两根竹条、一团红色绳子，无文字无数字。",
+      "input_refs": [
+        {
+          "path": "09_系列/毛选解读_卡通青年/02_资产/人物/CHAR-XIAOHE-CARTOON-V1/reference.png",
+          "sha256": "ef04419f6c26081269bc72eb954b0fd40f24e4783cbc42e46c7b3e7d9794381f"
+        }
+      ],
+      "time": null,
+      "attempt": "R001",
+      "adopted": false,
+      "runs_file": "runs/R001-page07-rejected.webp",
+      "original_return_filename": "media-generation-3-3-5-c-3-3-5-0-5afab8df-156d-4900-86b3-2ca8f27e77bc.webp",
+      "protagonist_visible": true,
+      "runs_sha256": "0e47416c476a85e5485977cb0c80cdc01fb7720ee957014bc7000d95a53ae1ce",
+      "rejection_reason": "桌面杂物过多（剪刀胶水彩纸等）、墙上风筝变多彩与浅蓝风筝不一致、额外竹条多，淘汰返修R002。",
+      "output_path": null,
+      "output_sha256": null
+    }
+  ]
+}
