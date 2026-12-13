@@ -2351,7 +2351,7 @@
       "boundary": "真实系统会有交互作用，单项比较不是万能实验",
       "difference": "以本题的问题→判断关系与全库复核；具体场景只作载体，采用时须记录实际近义对比与新增认识，不以换物或加毛选标签代替去重。",
       "source": "04_主题稿/续批50篇成长主题_吸引力升级.md",
-      "status": "draft_available",
+      "status": "candidate_unpublished",
       "batch_id": "B03-20261211-RETENTION",
       "opening_seed": [
         "改了纸、改了墨、又改压力，印得更好了",
@@ -2361,7 +2361,9 @@
       "payoff": "做小试时先写本次只改什么、保持什么",
       "visual_seed": "安全拓印工坊→成对压印夹具→干燥对照架",
       "physical_risks": "仅手动轻压，纸墨色号前后一致",
-      "production_review_status": "not_started"
+      "production_review_status": "not_started",
+      "claimed_by": "muse",
+      "work_id": "HXM-CLOUD-DOT-088"
     },
     {
       "id": "DOT-089",
@@ -4338,6 +4340,35 @@
           "右版报名片由下移上",
           "新读者独立指位置",
           "空圆台新位置对照"
+        ]
+      }
+    },
+    {
+      "id": "HXM-CLOUD-DOT-088",
+      "topic_id": "DOT-088",
+      "title": "我们试了四种改法，为什么不知道哪种有用",
+      "path": "04_每日创作/2026-12-13/HXM-CLOUD-DOT-088",
+      "status": "candidate_unpublished",
+      "published": false,
+      "visual_world": {
+        "world_key": "community-kitchen-tomato-soup",
+        "event_key": "single-variable-tasting-comparison",
+        "primary_setting": "明亮社区厨房、浅木台面、双灶眼灶台、窗边绿植",
+        "core_props": [
+          "一锅番茄汤",
+          "两只相同小碗",
+          "两只相同小锅",
+          "小盐碟",
+          "计时器",
+          "一碗红番茄",
+          "笔记本"
+        ],
+        "composition_signatures": [
+          "尝汤特写",
+          "台面四物清点俯视",
+          "分汤撒盐动作",
+          "双锅并排对照",
+          "小桌记录收束"
         ]
       }
     }
