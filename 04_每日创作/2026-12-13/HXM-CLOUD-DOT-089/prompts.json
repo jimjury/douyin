@@ -1,0 +1,189 @@
+{
+  "pages": [
+    {
+      "page": 1,
+      "tool": "media.image_gen",
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "prompt": "Use the first image as the exact character reference: same 24-year-old Chinese young man, round youthful face, short fluffy black hair with uneven bangs and small upward tuft, no glasses, no beard, muted teal-green open overshirt with rolled sleeves over cream T-shirt, dark indigo jeans. Show him only once, no other people. Hand-drawn colored-pencil comic illustration, fine pencil outlines, visible paper grain, warm muted colors, square composition, no text, no labels, no watermark. Scene: small apartment balcony herb corner in morning light; he stands looking guilty at a wilting basil plant in a terracotta pot on a plant stand, leaves drooping; beside him a closed tidy light-colored storage bench with completely empty top, laundry rail above, railing and city rooftops behind, correct anatomy and support.",
+      "input_refs": [
+        {
+          "path": "02_资产库/01_人物/CHAR-XIAOYAN-YOUNG-V2/reference.png",
+          "sha256": "1364375cdd9fc646b51b48e05d0726728d47313ea0c7afa97ffa01b7c8252931"
+        }
+      ],
+      "output_path": "raw/01.png",
+      "output_sha256": "622141c006ebd79751c25edaafe462945f45c659532d8e4572eb515bbb377e0a",
+      "time": "2026-12-13T14:29:00+08:00",
+      "attempt": "R001",
+      "adopted": true,
+      "sample_review": "viewed usable: wilting basil, closed storage bench with empty top, guilty head-scratch; minor: watering can under stand and pseudo-text plant tag, check at final review"
+    },
+    {
+      "page": 2,
+      "tool": "media.image_gen",
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "prompt": "Use the first image as the exact character reference: same 24-year-old Chinese young man, round youthful face, short fluffy black hair with uneven bangs and small upward tuft, no glasses, no beard, muted teal-green open overshirt with rolled sleeves over cream T-shirt, dark indigo jeans. Show him only once, no other people. Hand-drawn colored-pencil comic illustration, fine pencil outlines, visible paper grain, warm muted colors, square composition, no text, no labels, no watermark. Scene: small balcony, he crouches in front of an open light-colored storage bench, both hands lifting the top layer, a folded waterproof tarp; beneath it a bag of soil and three stacked empty terracotta pots, and deep at the very bottom only the nozzle of a small watering spray bottle is barely visible. Wilting basil pot on stand nearby, correct crouching posture, hands and layers clearly separated.",
+      "input_refs": [
+        {
+          "path": "02_资产库/01_人物/CHAR-XIAOYAN-YOUNG-V2/reference.png",
+          "sha256": "1364375cdd9fc646b51b48e05d0726728d47313ea0c7afa97ffa01b7c8252931"
+        }
+      ],
+      "output_path": "raw/02.png",
+      "output_sha256": "c1aafdd4e3f4187543c63f527a769d4c3dbe8397b800bb9559b8fbf53b2a9146",
+      "time": "2026-12-13T14:29:00+08:00",
+      "attempt": "R001",
+      "adopted": true,
+      "sample_review": "viewed usable: tarp/soil/stacked pots layers clear, spray nozzle deep at bottom, crouch and hands correct"
+    },
+    {
+      "page": 3,
+      "tool": "media.image_gen",
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "prompt": "Use the first image as the exact character reference: same 24-year-old Chinese young man, round youthful face, short fluffy black hair with uneven bangs and small upward tuft, no glasses, no beard, muted teal-green open overshirt with rolled sleeves over cream T-shirt, dark indigo jeans, white sneakers. Use the second image only as scene and object continuity reference for the same small balcony and the same basil in a terracotta pot on a wooden plant stand. Show the man only once, no other people. Hand-drawn colored-pencil comic illustration, fine pencil outlines, visible paper grain, warm muted colors, square composition, absolutely no text, no letters, no plant tags, no labels, no watermark. Basil still wilting with drooping/yellowing leaves, NOT lush. High-angle balcony floor, kneeling sorting two separated groups: left exactly one spray bottle and one pruning scissors; right exactly one plain soil bag and three empty terracotta pots; hands gesture to groups; wilting terracotta basil on stand at edge; no watering can, no extra tools.",
+      "input_refs": [
+        {
+          "path": "02_资产库/01_人物/CHAR-XIAOYAN-YOUNG-V2/reference.png",
+          "sha256": "1364375cdd9fc646b51b48e05d0726728d47313ea0c7afa97ffa01b7c8252931"
+        },
+        {
+          "path": "04_每日创作/2026-12-13/HXM-CLOUD-DOT-089/raw/01.png",
+          "sha256": "622141c006ebd79751c25edaafe462945f45c659532d8e4572eb515bbb377e0a"
+        }
+      ],
+      "output_path": "raw/03.png",
+      "output_sha256": "2c00bcc9350edd1d6f862677251d7b4412fabcf1a82f28cfb7bde6867bed71e7",
+      "time": "2026-12-13T14:31:00+08:00",
+      "attempt": "R002",
+      "adopted": true,
+      "sample_review": "viewed adopted R002: wilting terracotta basil on stand matches pages1-2, two groups clear, spray+scissors left, soil bag+three empty pots right, no tag pseudo-text, no watering can, hands/knees correct"
+    },
+    {
+      "page": 4,
+      "tool": "media.image_gen",
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "prompt": "Use the first image as the exact character reference: same 24-year-old Chinese young man, round youthful face, short fluffy black hair with uneven bangs and small upward tuft, no glasses, no beard, muted teal-green open overshirt with rolled sleeves over cream T-shirt, dark indigo jeans, white sneakers. Use the second image only as scene and object continuity reference for the same small balcony and the same basil in a terracotta pot on a wooden plant stand. Show the man only once, no other people. Hand-drawn colored-pencil comic illustration, fine pencil outlines, visible paper grain, warm muted colors, square composition, absolutely no text, no letters, no plant tags, no labels, no watermark. Basil still wilting, NOT yet watered. Standing beside plant stand placing exactly one spray bottle into shallow wooden side-wall tray at waist height; exactly one pruning scissors flat in tray; wilting terracotta basil within reach; no watering can, no extra tools; tray on wall brackets, laundry rail above.",
+      "input_refs": [
+        {
+          "path": "02_资产库/01_人物/CHAR-XIAOYAN-YOUNG-V2/reference.png",
+          "sha256": "1364375cdd9fc646b51b48e05d0726728d47313ea0c7afa97ffa01b7c8252931"
+        },
+        {
+          "path": "04_每日创作/2026-12-13/HXM-CLOUD-DOT-089/raw/01.png",
+          "sha256": "622141c006ebd79751c25edaafe462945f45c659532d8e4572eb515bbb377e0a"
+        }
+      ],
+      "output_path": "raw/04.png",
+      "output_sha256": "61878ec6db7a1766ab7c0cc13766f95142425c00d0c35a69287234053428502a",
+      "time": "2026-12-13T14:31:00+08:00",
+      "attempt": "R002",
+      "adopted": true,
+      "sample_review": "viewed adopted R002: wilting terracotta basil still drooping before watering, spray being placed in wall tray with one scissors, no tag pseudo-text, no watering can, hand contact and tray brackets correct"
+    },
+    {
+      "page": 5,
+      "tool": "media.image_gen",
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "prompt": "Use the first image as the exact character reference: same 24-year-old Chinese young man, round youthful face, short fluffy black hair with uneven bangs and small upward tuft, no glasses, no beard, muted teal-green open overshirt with rolled sleeves over cream T-shirt, dark indigo jeans, white sneakers. Use the second image only as scene and object continuity reference for the same small balcony and the same basil in a terracotta pot on a wooden plant stand. Show the man only once, no other people. Hand-drawn colored-pencil comic illustration, fine pencil outlines, visible paper grain, warm muted colors, square composition, absolutely no text, no letters, no plant tags, no labels, no watermark. Next morning: exactly one spray bottle misting basil, other hand exactly one pruning scissors just cutting dry brown leaves on stand; basil only beginning to recover, leaves lifting a little, still slightly drooping, not lush; shallow tray on side wall; no extra tools.",
+      "input_refs": [
+        {
+          "path": "02_资产库/01_人物/CHAR-XIAOYAN-YOUNG-V2/reference.png",
+          "sha256": "1364375cdd9fc646b51b48e05d0726728d47313ea0c7afa97ffa01b7c8252931"
+        },
+        {
+          "path": "04_每日创作/2026-12-13/HXM-CLOUD-DOT-089/raw/01.png",
+          "sha256": "622141c006ebd79751c25edaafe462945f45c659532d8e4572eb515bbb377e0a"
+        }
+      ],
+      "output_path": "raw/05.png",
+      "output_sha256": "260a9757b3264f3809bc2e90269254e5d7d1185d87262ddabef246056c1a4410",
+      "time": "2026-12-13T14:31:00+08:00",
+      "attempt": "R001",
+      "adopted": true,
+      "sample_review": "viewed adopted: spray mist on basil, scissors at dry stems, dry leaves on stand, basil beginning to recover without exaggeration; minor: more than two dry leaves visible, watering can under stand carried from page1 reference, tray holds cloth items; final review"
+    },
+    {
+      "page": 6,
+      "tool": "media.image_gen",
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "prompt": "Use the first image as the exact character reference: same 24-year-old Chinese young man, round youthful face, short fluffy black hair with uneven bangs and small upward tuft, no glasses, no beard, muted teal-green open overshirt with rolled sleeves over cream T-shirt, dark indigo jeans, white sneakers. Use the second image only as scene and object continuity reference for the same small balcony and the same basil in a terracotta pot on a wooden plant stand. Show the man only once, no other people. Hand-drawn colored-pencil comic illustration, fine pencil outlines, visible paper grain, warm muted colors, square composition, absolutely no text, no letters, no plant tags, no labels, no watermark. Sideways squeezing through narrow balcony passage holding exactly one spray bottle, returning it to shallow wooden tray protruding into walkway; exactly one pruning scissors in tray; clean shirt hanging beside passage almost brushing shoulder; expression realizing tray blocks laundry path; terracotta basil partly recovered not lush; feet on floor.",
+      "input_refs": [
+        {
+          "path": "02_资产库/01_人物/CHAR-XIAOYAN-YOUNG-V2/reference.png",
+          "sha256": "1364375cdd9fc646b51b48e05d0726728d47313ea0c7afa97ffa01b7c8252931"
+        },
+        {
+          "path": "04_每日创作/2026-12-13/HXM-CLOUD-DOT-089/raw/01.png",
+          "sha256": "622141c006ebd79751c25edaafe462945f45c659532d8e4572eb515bbb377e0a"
+        }
+      ],
+      "output_path": "raw/06.png",
+      "output_sha256": "52055883f7af2edb81fd6ae453e1ec3f6c076e1df679935d48a0d1fb50ce1328",
+      "time": "2026-12-13T14:31:00+08:00",
+      "attempt": "R001",
+      "adopted": true,
+      "sample_review": "viewed adopted: sideways in narrow passage, protruding tray blocks path, hanging shirt touches shoulder/back, spray returning to tray with one scissors, terracotta basil partly recovered; minor: basil pot on ledge not stand, expression mild; final review"
+    },
+    {
+      "page": 7,
+      "tool": "media.image_gen",
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "prompt": "Character ref + page1 scene ref; colored-pencil, no text. Shallow tray moved LOW on side wall in small corner, spray already in tray, one hand returning pruning scissors, passage under laundry rail completely clear, shirt not touching him, basil recovering with a few yellow leaves.",
+      "input_refs": [
+        {
+          "path": "02_资产库/01_人物/CHAR-XIAOYAN-YOUNG-V2/reference.png",
+          "sha256": "1364375cdd9fc646b51b48e05d0726728d47313ea0c7afa97ffa01b7c8252931"
+        },
+        {
+          "path": "04_每日创作/2026-12-13/HXM-CLOUD-DOT-089/raw/01.png",
+          "sha256": "622141c006ebd79751c25edaafe462945f45c659532d8e4572eb515bbb377e0a"
+        }
+      ],
+      "output_path": "raw/07.png",
+      "output_sha256": "59ad7854e0b7f35680de295ce9da35ca14902fd5aa7778d695efc0476921c828",
+      "time": "2026-12-13T14:33:00+08:00",
+      "attempt": "R001",
+      "adopted": true,
+      "sample_review": "viewed adopted: low side-wall tray in corner, spray in tray, scissors being returned one-handed, passage clear, basil recovering with yellow leaves; minor: watering can under stand carried from reference, small green label lines on spray bottle"
+    },
+    {
+      "page": 8,
+      "tool": "media.image_gen",
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "prompt": "Character ref + page1 scene ref; colored-pencil, no text/tags. Evening balcony, basil upright natural in plain terracotta pot no tag, spray+scissors in shallow tray MOUNTED ON SIDE WALL low on brackets above floor, bench closed, passage clear, leaning on railing contentedly.",
+      "input_refs": [
+        {
+          "path": "02_资产库/01_人物/CHAR-XIAOYAN-YOUNG-V2/reference.png",
+          "sha256": "1364375cdd9fc646b51b48e05d0726728d47313ea0c7afa97ffa01b7c8252931"
+        },
+        {
+          "path": "04_每日创作/2026-12-13/HXM-CLOUD-DOT-089/raw/01.png",
+          "sha256": "622141c006ebd79751c25edaafe462945f45c659532d8e4572eb515bbb377e0a"
+        }
+      ],
+      "output_path": "raw/08.png",
+      "output_sha256": "e713335692587dee5d15a07cbf64287c66b0af92dfdcebc54ccd8000dad01818",
+      "time": "2026-12-13T14:33:00+08:00",
+      "attempt": "R002",
+      "adopted": true,
+      "sample_review": "viewed adopted R002: wall-mounted low tray on brackets with spray+scissors, no plant tag, basil upright natural, bench closed, passage clear, leaning on railing; R001 superseded (tray on floor, tag pseudo-text) kept in runs/"
+    }
+  ],
+  "note": "Pages 1-8 generated and adopted; page8 R002 adopted, R001 superseded kept in runs/."
+}

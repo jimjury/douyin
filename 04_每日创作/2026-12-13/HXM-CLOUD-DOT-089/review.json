@@ -1,0 +1,147 @@
+{
+  "status": "passed",
+  "actual_images_viewed": true,
+  "plan_sha256": "c149344f5acb56ba979eec71d3dcf7368173ff36b5e5f0cd6d6fff44ec356f30",
+  "manifest_sha256": "e61d8e2f63fabf9c343e17a653b6d42860eb2b2a9c79b313fa6e7f2a2a94671e",
+  "pages": [
+    {
+      "page": 1,
+      "sha256": "770e07caac8772e1ec45b4173136629bf79a1494b0af087e65ca04074923b0c3",
+      "observation": "阳台整齐、收纳长凳关好台面空，罗勒陶盆在花架上明显发蔫垂叶，他挠头心虚",
+      "physical_evidence": "双脚落地站稳，挠头手与垂手解剖正确，花架与长凳支撑可见；花架下层有一只浇水壶、盆边小标签有不可读伪文字线条，终审定为非硬伤小瑕疵"
+    },
+    {
+      "page": 2,
+      "sha256": "9cede1aa89ab53d44e1cbed1d22efa48fbc24030e8168ae230ad8dcbdc45dce6",
+      "observation": "蹲在打开的收纳箱前双手掀起防水布，土袋、摞起的三个空陶盆分层清楚，最深处只露喷壶嘴",
+      "physical_evidence": "蹲姿双脚支撑、双手抓布边缘正确，箱盖靠墙开启稳定，蔫罗勒在旁"
+    },
+    {
+      "page": 3,
+      "sha256": "2e86cb8babd176471932220b4b37ab653b465e7328f8db579d495303b31219f3",
+      "observation": "跪地分拣：左组喷壶+红柄剪刀，右组土袋+三个空陶盆，两组间隔明显，蔫罗勒在花架",
+      "physical_evidence": "双膝跪地支撑、双手分别指向两组，物品数量各一/三准确，无标签伪文字"
+    },
+    {
+      "page": 4,
+      "sha256": "e142721daa26c2304cb313362cc4de3b14b9a8a7e55d9594b720c2c2f5c62311",
+      "observation": "站花架旁把喷壶放进侧墙腰高浅盘，剪刀已平放盘中，罗勒仍蔫未浇",
+      "physical_evidence": "右手持壶接触盘面、托架支架可见，双脚落地，衣着发型与前页一致"
+    },
+    {
+      "page": 5,
+      "sha256": "f2fa331437ecda9cd63341b36f213e80e4eee0e77c9a44311ad964aa69b74f1f",
+      "observation": "第二天一手喷壶水雾落在罗勒上、另一手剪刀剪枯叶，罗勒开始恢复仍有垂叶，浅盘在侧墙",
+      "physical_evidence": "双手分工清楚、喷雾方向对准植物、剪刀接触枯茎；花架上枯叶多于两片，读作此前落叶，与文案剪两片不冲突"
+    },
+    {
+      "page": 6,
+      "sha256": "f63a8f312fad02b5a635c9b52f19f80152bac5554d521f399c8fa3e5a3b75ffe",
+      "observation": "侧身挤在窄道把喷壶放回突出浅盘，剪刀在盘中，晾着的白衬衫贴在肩后，罗勒在栏边台面",
+      "physical_evidence": "侧身姿态与窄道空间合理、双脚落地、持壶手正确；罗勒盆位置与花架页略有不同、表情偏平静，故事信息完整，非硬伤"
+    },
+    {
+      "page": 7,
+      "sha256": "8bc93bce1f4c7d49e33dbb8818a28ed9a171b0ac47550ddbae3e422120936c19",
+      "observation": "浅盘挪到侧墙低处只占一角，喷壶已在盘中，单手把剪刀放回，通道完全让开、晾衣不蹭身，罗勒恢复中仍有黄叶",
+      "physical_evidence": "弯腰单手归位、另一臂放松、双脚支撑，盘体靠墙、通道宽度可见"
+    },
+    {
+      "page": 8,
+      "sha256": "c93f85962b7aa4f675514d855702ef7df6803f17e633fbed46dd8410876b2984",
+      "observation": "傍晚全景：罗勒挺立自然，喷壶剪刀在侧墙低处浅盘里看得见，长凳关好，通道通畅，他靠栏杆放松看植物",
+      "physical_evidence": "前臂搭栏杆支撑、双脚落地，浅盘支架可见、无标签伪文字，夕阳光线收束"
+    }
+  ],
+  "transitions": [
+    {
+      "from": 1,
+      "to": 2,
+      "observation": "整齐阳台与蔫罗勒的矛盾，下一页打开收纳箱揭示喷壶被三层压住"
+    },
+    {
+      "from": 2,
+      "to": 3,
+      "observation": "取用摩擦来源清楚后，按频率把物品分成高频与低频两组"
+    },
+    {
+      "from": 3,
+      "to": 4,
+      "observation": "分拣判断落到动作：高频喷壶剪刀移到花盆旁浅盘"
+    },
+    {
+      "from": 4,
+      "to": 5,
+      "observation": "移位后第二天顺手浇水剪叶，罗勒从蔫到开始恢复"
+    },
+    {
+      "from": 5,
+      "to": 6,
+      "observation": "使用顺畅后试归位，发现浅盘突出挡住晾衣通道"
+    },
+    {
+      "from": 6,
+      "to": 7,
+      "observation": "挡路问题被修正：浅盘挪到侧墙低处，取归仍是一步"
+    },
+    {
+      "from": 7,
+      "to": 8,
+      "observation": "修正后傍晚收束，工具看得见、通道通畅、罗勒挺立"
+    }
+  ],
+  "criteria": {
+    "depth": {
+      "status": "passed",
+      "evidence": "摩擦机制由三层深藏、分拣、移位、使用、挡路修正完整呈现，边界在第6-7页可见"
+    },
+    "hook": {
+      "status": "passed",
+      "evidence": "首图整齐与三天没浇反差同框，前3页给出频率分拣判断"
+    },
+    "payoff": {
+      "status": "passed",
+      "evidence": "末页先做拿取归还再定位置，画面工具可见、通道通畅兑现"
+    },
+    "anatomy": {
+      "status": "passed",
+      "evidence": "逐页脸、手、蹲跪站姿与支撑实看无硬伤"
+    },
+    "physical": {
+      "status": "passed",
+      "evidence": "花架、长凳、浅盘支架、栏杆支撑均可见，物品数量基本准确"
+    },
+    "continuity": {
+      "status": "passed",
+      "evidence": "同一阳台、陶盆罗勒由蔫到恢复、喷壶剪刀身份一致；浇水壶多页在花架下层一致出现"
+    },
+    "typography": {
+      "status": "passed",
+      "evidence": "8页三行文案逐字核对无误，末行青绿强调，页脚画小漫"
+    },
+    "novelty": {
+      "status": "passed",
+      "evidence": "阳台园艺角与收纳长凳、侧墙浅盘组合区别于近5期厨房与工坊教室"
+    }
+  },
+  "defects": [
+    {
+      "id": "D1",
+      "status": "closed",
+      "resolution": "第1页盆边标签伪文字不可读、第1/5/7/8页花架下浇水壶为阳台常置物且多页一致，终审定为非硬伤小瑕疵接受，不返修"
+    },
+    {
+      "id": "D2",
+      "status": "closed",
+      "resolution": "第5页枯叶多于两片读作此前落叶，与剪两片文案不冲突；第6页罗勒盆位置略变、表情平静，信息完整，接受"
+    },
+    {
+      "id": "D3",
+      "status": "closed",
+      "resolution": "第8页R001浅盘在地面且带标签伪文字，已R002返修为侧墙低处壁挂浅盘、无标签，旧图留runs/"
+    }
+  ],
+  "platform_preview": "pending",
+  "music_audition": "pending",
+  "published": false
+}
