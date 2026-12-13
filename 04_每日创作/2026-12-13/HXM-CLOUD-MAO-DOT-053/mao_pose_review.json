@@ -1,0 +1,117 @@
+{
+  "status": "passed",
+  "manifest_sha256": "cd8085efef59995bb35413ee0de40c3067dba53b1577717f398f9f4c3d4b33c6",
+  "scope": "Actual observations only; not generated from prompts.",
+  "pages": [
+    {
+      "page": 1,
+      "sha256": "29d05c3a6f0c96c9e9decafe96e9cb54c2a338b74116d0df9b1e4be965fc2278",
+      "head_neck": "头颈转向左侧空凳，眉毛皱起，与躯干协调。",
+      "shoulders_arms": "一臂抬起轻触通知纸边、一臂垂落，无多肢。",
+      "torso_pelvis": "躯干与骨盆同向朝观众，重心在双脚之间。",
+      "knees_feet": "双膝自然伸直、双脚平贴地面，鞋头朝前。",
+      "ground_support": "双脚完整落地承重，告示板支架与折叠凳落地。",
+      "hand_object_contact": "手指轻触通知纸下角边缘，无穿模。",
+      "gaze_object_orientation": "视线落左侧空凳，通知纸无字。"
+    },
+    {
+      "page": 2,
+      "sha256": "95baa8dfecd6e81340d8b5d1deb13b1f15fa09215b3e3b3f474ddf7d567e5115",
+      "head_neck": "头颈转向右侧通知纸，眉毛皱起，与躯干协调。",
+      "shoulders_arms": "一臂伸出食指指通知纸、一臂向侧摊开，无多肢。",
+      "torso_pelvis": "躯干骨盆朝观众，重心居中。",
+      "knees_feet": "双膝伸直、双脚平贴地面。",
+      "ground_support": "双脚落地，六格材料架落地。",
+      "hand_object_contact": "指向与摊开的手未抓物，无穿模。",
+      "gaze_object_orientation": "视线落通知纸，纸上只有图形色块。"
+    },
+    {
+      "page": 3,
+      "sha256": "c968766f7e59076d17f900b4a4f5c64cc35bafd26bf9d1bacc8b1dfdccbe335e",
+      "head_neck": "头颈转向右侧材料架，眉毛微皱，与躯干协调。",
+      "shoulders_arms": "一臂伸出扶画板边、一臂摊开，无多肢。",
+      "torso_pelvis": "躯干朝观众偏右、骨盆同向，重心在双脚之间。",
+      "knees_feet": "双膝伸直、双脚平贴地面。",
+      "ground_support": "双脚落地，材料架落地，画板立于格内。",
+      "hand_object_contact": "手掌贴画板边缘，真实接触。",
+      "gaze_object_orientation": "视线落画板，画板空白无字。"
+    },
+    {
+      "page": 4,
+      "sha256": "469f70cc4c7a31b9715c48c2440db5950a33d86b98bab7bc27c3bcf92a9f7d05",
+      "head_neck": "头颈微低转向右侧空凳，眉毛下垂，与躯干协调。",
+      "shoulders_arms": "双臂垂在身侧，无多肢。",
+      "torso_pelvis": "躯干骨盆朝观众，重心居中。",
+      "knees_feet": "双膝伸直、双脚平贴地面。",
+      "ground_support": "双脚落地，三只折叠凳与画架落地。",
+      "hand_object_contact": "双手未抓物，无穿模。",
+      "gaze_object_orientation": "视线落空凳，凳面无人。"
+    },
+    {
+      "page": 5,
+      "sha256": "8d9b4fe6c3a9ea58a6644368de7930f1618e9458639b7e55decf751e979c534a",
+      "head_neck": "头颈转向右侧踏石，表情恍然，与躯干协调。",
+      "shoulders_arms": "一臂伸出食指指踏石、一臂向侧摊开掌心朝上，无多肢。",
+      "torso_pelvis": "躯干骨盆朝观众，重心在双脚之间。",
+      "knees_feet": "双膝伸直、双脚平贴草地，未踩踏石。",
+      "ground_support": "双脚在踏石旁草地承重，踏石平放草地。",
+      "hand_object_contact": "指认与摊开的手未抓物，无穿模。",
+      "gaze_object_orientation": "视线落踏石方向，远处牌面只有三角形图形。"
+    },
+    {
+      "page": 6,
+      "sha256": "a43f348c0a0274f780fe9c9f786d5b62705993ef277daaacfcccf67d83b52b93",
+      "head_neck": "头颈低下看手中颜料盒，与躯干协调。",
+      "shoulders_arms": "双臂前伸双手捧颜料盒，无多肢。",
+      "torso_pelvis": "躯干朝观众偏左、骨盆同向，重心在双脚之间。",
+      "knees_feet": "双膝伸直、双脚平贴地面。",
+      "ground_support": "双脚落地，材料架落地，画板靠架顶。",
+      "hand_object_contact": "双手托住颜料盒底与侧面，真实接触。",
+      "gaze_object_orientation": "视线落颜料盒，画板只有图形色块。"
+    },
+    {
+      "page": 7,
+      "sha256": "16fe97e98e0910a8ad78902334441680afcf355d47a5746743ebe8bd5d13d7f5",
+      "head_neck": "头颈转向右侧材料架，微笑，与躯干协调。",
+      "shoulders_arms": "一手持水杯、一手轻扶架边，无多肢。",
+      "torso_pelvis": "躯干骨盆朝观众，重心居中。",
+      "knees_feet": "双膝伸直、双脚平贴地面。",
+      "ground_support": "双脚落地，六格材料架落地。",
+      "hand_object_contact": "持杯手握杯身、扶边手贴架框，真实接触。",
+      "gaze_object_orientation": "视线落材料架，画板与颜料盒无字。"
+    },
+    {
+      "page": 8,
+      "sha256": "4b9b64249299d37608878b88e4208e882078c7f456af6b97787a312e349019c6",
+      "head_neck": "头颈抬向右上方雨幕，与躯干协调。",
+      "shoulders_arms": "一臂高举握伞柄、一臂向侧摊开，无多肢。",
+      "torso_pelvis": "躯干骨盆朝观众，重心在双脚之间。",
+      "knees_feet": "双膝伸直、双脚平贴草地。",
+      "ground_support": "双脚落地，备用箱落地，伞面遮住人物与箱体上方。",
+      "hand_object_contact": "手握伞柄弯钩处，真实接触。",
+      "gaze_object_orientation": "视线落雨幕，箱内画板空白无字。"
+    },
+    {
+      "page": 9,
+      "sha256": "0d8ae73162b13eca70cd7c32a71eb3e7815c038089b39bb114b7cd9d3e96b90a",
+      "head_neck": "头颈微低看书，与躯干协调。",
+      "shoulders_arms": "双臂弯曲双手捧书，无多肢。",
+      "torso_pelvis": "躯干骨盆朝观众偏右，臀部落圆凳面。",
+      "knees_feet": "双膝弯曲、双脚平贴地面，鞋头朝前。",
+      "ground_support": "圆凳三腿落地承重，双脚落地。",
+      "hand_object_contact": "双手捧住书封两侧，真实接触。",
+      "gaze_object_orientation": "视线落书页，书页朝上向自己、书封无字。"
+    },
+    {
+      "page": 10,
+      "sha256": "2fe8b42bbe1d6540550aaed16f19fde0eab1b4fa96a5b6ccca69ab7b2042574f",
+      "head_neck": "头颈朝观众，微笑，与躯干协调。",
+      "shoulders_arms": "一臂高举挥手、一臂垂下提颜料盒，无多肢。",
+      "torso_pelvis": "躯干骨盆朝观众，重心在双脚之间。",
+      "knees_feet": "双膝伸直、双脚平贴草地。",
+      "ground_support": "双脚落地，三副画架与三只折叠凳落地。",
+      "hand_object_contact": "提盒手握提手，真实接触。",
+      "gaze_object_orientation": "视线朝观众，画板只有色块图形。"
+    }
+  ]
+}

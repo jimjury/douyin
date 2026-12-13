@@ -1,0 +1,117 @@
+{
+ "status": "passed",
+ "manifest_sha256": "3111d91481cba91683a3b21b505ba354429b1d67bfe9f5cdf22014ae26c38505",
+ "scope": "Actual observations only; not generated from prompts.",
+ "pages": [
+  {
+   "page": 1,
+   "sha256": "9f2479009996578c0ab944c01d9a0d5053c4fcb52bda2ac437c80ec0c40a2687",
+   "head_neck": "头颈转向右侧伙伴，眉毛皱起嘴巴抿平，与躯干协调。",
+   "shoulders_arms": "左掌抬向深青墙面、右手垂落；伙伴双手抱画框，无多肢。",
+   "torso_pelvis": "躯干骨盆朝观众，重心在双脚之间。",
+   "knees_feet": "两人双膝自然、双脚平贴地面。",
+   "ground_support": "双脚完整落地，展架两只T形脚落地。",
+   "hand_object_contact": "伙伴手指扣画框真实接触；主角掌与墙留小缝。",
+   "gaze_object_orientation": "视线互落对方，画作无字。"
+  },
+  {
+   "page": 2,
+   "sha256": "cdb9285e6f4810c88b44588096e86cf9eaff7e21c138a52ee7ee7a0b3e2835cf",
+   "head_neck": "头颈转向右侧展墙，表情认真。",
+   "shoulders_arms": "双臂左右摊开分指试色板与展墙。",
+   "torso_pelvis": "躯干骨盆朝观众。",
+   "knees_feet": "双膝伸直、双脚平贴地面。",
+   "ground_support": "双脚落地，试色板小支架与展架脚落地。",
+   "hand_object_contact": "双手不触物，无融合。",
+   "gaze_object_orientation": "视线落右侧展墙三幅画。"
+  },
+  {
+   "page": 3,
+   "sha256": "e962d3c2e99ff19f93e992ab8f5878414872c4f9c3b3286e5d869289e7c929f7",
+   "head_neck": "头颈转向左侧亮斑，眉毛皱起。",
+   "shoulders_arms": "右手食指指向亮斑、左手垂落；伙伴双手交握。",
+   "torso_pelvis": "躯干骨盆朝观众偏左。",
+   "knees_feet": "两人双膝自然、双脚平贴地面。",
+   "ground_support": "双脚落地，展墙落地。",
+   "hand_object_contact": "指尖指向画不接触，无穿模。",
+   "gaze_object_orientation": "视线落浅色画亮斑。"
+  },
+  {
+   "page": 4,
+   "sha256": "121ea1b87551b0e9663b5b484488b187d2d337acd0b8453f4503885b552157be",
+   "head_neck": "头颈转向右侧伙伴，表情平静。",
+   "shoulders_arms": "右掌摊开、左手垂落；伙伴右手竖拇指。",
+   "torso_pelvis": "躯干骨盆朝观众。",
+   "knees_feet": "两人双膝自然、双脚平贴地面。",
+   "ground_support": "双脚落地，展墙落地。",
+   "hand_object_contact": "摊掌与竖拇指不触物，无融合。",
+   "gaze_object_orientation": "视线互落对方，实看确认。"
+  },
+  {
+   "page": 5,
+   "sha256": "4c82aa9477a71e929b01d5d985d3d4a13ba6709b89bd2b2ac577dbca76463384",
+   "head_neck": "头颈转向右侧深青试色板；伙伴头转向复核卡。",
+   "shoulders_arms": "右手食指指向深青板、左手垂落；伙伴右手贴卡、左手垂落。",
+   "torso_pelvis": "主角躯干骨盆朝观众偏右，伙伴背向偏侧。",
+   "knees_feet": "两人双膝自然、双脚平贴地面。",
+   "ground_support": "双脚落地，两块试色板支架落地。",
+   "hand_object_contact": "伙伴指尖压卡面真实接触。",
+   "gaze_object_orientation": "视线落深青板与太阳复核卡。"
+  },
+  {
+   "page": 6,
+   "sha256": "1e41036504ebffa051c51bd943c8c7f4e339d07539642f7ccccdfd6cf6bf02df",
+   "head_neck": "头颈转向画框，表情专注；伙伴侧头看挂画处。",
+   "shoulders_arms": "双手分别扶画框左右侧；伙伴双手扶边框立柱。",
+   "torso_pelvis": "主角躯干骨盆朝展墙偏观众，伙伴侧身朝立柱。",
+   "knees_feet": "两人双膝自然、双脚平贴地面。",
+   "ground_support": "双脚落地，展架脚落地。",
+   "hand_object_contact": "双手扣画框、伙伴掌贴立柱真实接触。",
+   "gaze_object_orientation": "视线落挂画位置。"
+  },
+  {
+   "page": 7,
+   "sha256": "c406624fd98e82eca4ff40738eeeb22e64ef67280a0f3baf86034744504ec98f",
+   "head_neck": "头低向直尺与中间画下框，表情专注。",
+   "shoulders_arms": "双手握长直尺两端水平贴画框下边。",
+   "torso_pelvis": "躯干骨盆朝观众，重心在双脚之间。",
+   "knees_feet": "双膝自然、双脚平贴地面。",
+   "ground_support": "双脚落地承重，展墙充满画面。",
+   "hand_object_contact": "手指握尺、尺面贴画框下边。",
+   "gaze_object_orientation": "视线落直尺与画框。"
+  },
+  {
+   "page": 8,
+   "sha256": "11578c123fb5d86f154b66c03432705d75fb2888f0effe75f00643cc8ad72a6e",
+   "head_neck": "头颈转向右侧伙伴，表情严肃。",
+   "shoulders_arms": "右掌掌心向外停下、左手食指指旋钮；伙伴双掌抬起。",
+   "torso_pelvis": "躯干骨盆朝观众。",
+   "knees_feet": "两人双膝自然、双脚平贴地面。",
+   "ground_support": "双脚落地，立柱底座落地，人不贴靠展架。",
+   "hand_object_contact": "停下掌与指向手不触旋钮，画靠墙地面。",
+   "gaze_object_orientation": "视线互落对方与旋钮方向。"
+  },
+  {
+   "page": 9,
+   "sha256": "0ea5901e20587ad300f187d85b99d65775958dd4d57f4cb8ce3aaf1f3eb4e36a",
+   "head_neck": "头低向书页，表情专注；伙伴头转向主角。",
+   "shoulders_arms": "双手捧打开的深青书两侧；伙伴双手垂落。",
+   "torso_pelvis": "两人躯干骨盆同向朝观众偏侧。",
+   "knees_feet": "双膝自然、双脚平贴地面。",
+   "ground_support": "双脚落地，展墙落地。",
+   "hand_object_contact": "双手握书封面与书脊真实接触。",
+   "gaze_object_orientation": "视线落书页与主角，书无字。"
+  },
+  {
+   "page": 10,
+   "sha256": "3fa8e9ba598e20d07fb5c332351518d84ed68222805921227a5fa623eb41d29c",
+   "head_neck": "两人头颈互朝，表情放松微笑。",
+   "shoulders_arms": "右手相握，主角左手垂落，伙伴左手竖拇指。",
+   "torso_pelvis": "两人躯干骨盆相对朝向彼此。",
+   "knees_feet": "双膝自然、双脚平贴地面。",
+   "ground_support": "双脚落地，展架脚小轮落地。",
+   "hand_object_contact": "握手双手相扣真实接触，无穿模。",
+   "gaze_object_orientation": "视线互落对方，实看确认。"
+  }
+ ]
+}

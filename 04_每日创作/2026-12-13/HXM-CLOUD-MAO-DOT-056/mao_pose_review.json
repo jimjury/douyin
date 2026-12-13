@@ -1,0 +1,117 @@
+{
+ "status": "passed",
+ "manifest_sha256": "d2f725c1b54b9529e83997138d6f1ab846912dfbacbce356db82764f2f269454",
+ "scope": "Actual observations only; not generated from prompts.",
+ "pages": [
+  {
+   "page": 1,
+   "sha256": "af1bba3fa604b65e0414f3f4f48bb973453e259c0b9e6b7864d744afa699959b",
+   "head_neck": "头颈转向左侧记录板，眉皱嘴抿，与躯干协调。",
+   "shoulders_arms": "右臂伸出食指指板，左手捏纸飞机；伙伴双手交握，无多肢。",
+   "torso_pelvis": "躯干骨盆朝观众偏左，重心在双脚之间。",
+   "knees_feet": "两人双膝自然、双脚平贴地面。",
+   "ground_support": "双脚完整落地，画架腿与锥筒落地。",
+   "hand_object_contact": "左手手指捏纸飞机真实接触，右指不触板。",
+   "gaze_object_orientation": "视线落记录板三栏图形，板面无字。"
+  },
+  {
+   "page": 2,
+   "sha256": "09ede3995b0f3aba496cdc4c47bd30b087180fb483b0599b6e27fb626a2cca98",
+   "head_neck": "头颈转向右侧伙伴，表情平静偏笑。",
+   "shoulders_arms": "左掌摆手、右手垂落；伙伴双臂摊开掌心向上。",
+   "torso_pelvis": "躯干骨盆朝观众。",
+   "knees_feet": "两人双膝自然、双脚平贴地面。",
+   "ground_support": "双脚落地，方案柱底座落地。",
+   "hand_object_contact": "双手不触物，无融合。",
+   "gaze_object_orientation": "视线互落对方，箭头牌无字。"
+  },
+  {
+   "page": 3,
+   "sha256": "4d2ce2bfde0788aba444a6c8f3540a1993c62dce3f95563e1602ad5a582223c8",
+   "head_neck": "头颈低向侧线，表情专注偏笑。",
+   "shoulders_arms": "右手食指指侧线，左手垂近左膝；伙伴双手抱纸飞机。",
+   "torso_pelvis": "躯干前倾骨盆朝观众偏右，屈膝俯身。",
+   "knees_feet": "双膝弯曲、双脚平贴地面不跪地。",
+   "ground_support": "双脚落地，观察旗杆与锥筒落地。",
+   "hand_object_contact": "伙伴手指扣纸飞机真实接触。",
+   "gaze_object_orientation": "视线落侧线与锥筒。"
+  },
+  {
+   "page": 4,
+   "sha256": "134e8b6cd5b5ad24511b5c0af6c44ca869909fdccb6d9032d889c69ddaec403d",
+   "head_neck": "头颈转向右侧风筒，眉毛微皱。",
+   "shoulders_arms": "双臂左右分指方案柱与风筒；伙伴双手垂落。",
+   "torso_pelvis": "躯干骨盆朝观众。",
+   "knees_feet": "两人双膝自然、双脚平贴地面。",
+   "ground_support": "双脚落地，方案柱与风筒杆落地。",
+   "hand_object_contact": "双手指人不触物，无融合。",
+   "gaze_object_orientation": "视线落横飘风筒。"
+  },
+  {
+   "page": 5,
+   "sha256": "69843c16b354a74c10a64ac6edd8e0a911e5d36248b9df436ee94377787be0c3",
+   "head_neck": "头颈转向记录板面，表情专注。",
+   "shoulders_arms": "右手握粗笔、左手扶板边；伙伴右指眼睛栏左手垂落。",
+   "torso_pelvis": "躯干骨盆朝观众偏右。",
+   "knees_feet": "两人双膝自然、双脚平贴地面。",
+   "ground_support": "双脚落地，画架三腿落地。",
+   "hand_object_contact": "笔尖近中栏横线、左手指扶板边真实接触。",
+   "gaze_object_orientation": "视线落三栏图形与横线。"
+  },
+  {
+   "page": 6,
+   "sha256": "f16b862e112a7204263f213bde6959ad01c8ed9b99554dde6f00746147309366",
+   "head_neck": "头颈抬向空中纸飞机，表情专注。",
+   "shoulders_arms": "右臂举指、左手垂落；伙伴侧身右臂伸出指向。",
+   "torso_pelvis": "躯干骨盆朝观众偏左。",
+   "knees_feet": "两人双膝自然、双脚平贴地面。",
+   "ground_support": "双脚落地，观察旗与锥筒落地。",
+   "hand_object_contact": "双手不触物，纸飞机在空中飞行合理。",
+   "gaze_object_orientation": "视线落空中纸飞机。"
+  },
+  {
+   "page": 7,
+   "sha256": "0882edd57c5abf0c0eb485d69631b0f373d784d866b92d7d107528838b75a09c",
+   "head_neck": "头颈转向伙伴，表情认真。",
+   "shoulders_arms": "左掌停下手势、右指地面纸飞机；伙伴双手抱纸飞机。",
+   "torso_pelvis": "躯干骨盆朝观众。",
+   "knees_feet": "两人双膝自然、双脚平贴地面。",
+   "ground_support": "双脚落地不跨侧线，锥筒与风筒杆落地。",
+   "hand_object_contact": "伙伴手指扣纸飞机真实接触。",
+   "gaze_object_orientation": "视线互落对方，地面两架飞机分居侧线内外。"
+  },
+  {
+   "page": 8,
+   "sha256": "6ecbbfc2118aac15a4a3867bef261f7cb35ce0d557bb0b4ff8986e03e62044c8",
+   "head_neck": "头颈转向伙伴，眉皱严肃。",
+   "shoulders_arms": "一手握隔离绳、另一掌向外守住；伙伴双手垂落。",
+   "torso_pelvis": "躯干骨盆朝观众偏右。",
+   "knees_feet": "两人双膝自然、双脚平贴地面。",
+   "ground_support": "双脚落地，矮桩与锥筒落地。",
+   "hand_object_contact": "手指握绳真实接触。",
+   "gaze_object_orientation": "视线互落对方，隔离绳完整。"
+  },
+  {
+   "page": 9,
+   "sha256": "a7aa8b0e8c02df17a2455b7311abed8481f694ff5ae69c5ff7af948fde0a5fd4",
+   "head_neck": "头颈低向书页，表情专注。",
+   "shoulders_arms": "双手捧书两侧；伙伴双手垂落。",
+   "torso_pelvis": "躯干骨盆朝观众偏右。",
+   "knees_feet": "两人双膝自然、双脚平贴地面。",
+   "ground_support": "双脚落地，记录板画架与锥筒落地。",
+   "hand_object_contact": "双手手指扣书封真实接触，书页朝主角。",
+   "gaze_object_orientation": "视线落书页，伙伴视线落主角。"
+  },
+  {
+   "page": 10,
+   "sha256": "f082ec1ff287f706df9805f60e0c29e776da952445404a00a226c54a6d4df106",
+   "head_neck": "头颈转向空中纸飞机，表情释然微笑。",
+   "shoulders_arms": "右指记录板、左手垂落；伙伴侧身伸臂指向。",
+   "torso_pelvis": "躯干骨盆朝观众。",
+   "knees_feet": "两人双膝自然、双脚平贴地面。",
+   "ground_support": "双脚落地，画架锥筒隔离绳完好。",
+   "hand_object_contact": "右指不触板，无融合。",
+   "gaze_object_orientation": "视线落纸飞机与记录板三栏。"
+  }
+ ]
+}
