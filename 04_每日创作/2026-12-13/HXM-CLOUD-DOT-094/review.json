@@ -1,0 +1,157 @@
+{
+  "status": "passed",
+  "actual_images_viewed": true,
+  "plan_sha256": "d3ce5ef767380580d7df70134ade04595991e6abc7a26e9754c57d1223fb4e21",
+  "manifest_sha256": "eecdbba37946fe3214c183727d9d597a16333226c12850caad5c122b7183017c",
+  "pages": [
+    {
+      "page": 1,
+      "sha256": "5aa3896886819a1a70e6e4c1453ebbaff9083d36bd455cc6fdc167f6f970ad22",
+      "observation": "朋友双手捧番茄筐，青年侧身双手比划抢讲，报喜与抢话同框。",
+      "physical_evidence": "双手托筐底承重正确，两人站在过道未踩种植床，手指数目正常。"
+    },
+    {
+      "page": 2,
+      "sha256": "b607bf6ec3257ed70a1f4fb8bc73d9e8ac3fe539e1b9d8cacc30074a7e6d128b",
+      "observation": "青年手按嘴边停话，朋友抱筐低头沉默，故事停住可见。",
+      "physical_evidence": "筐由双手抱持贴腰，双脚落地，视线相对。"
+    },
+    {
+      "page": 3,
+      "sha256": "8a78334ccd4035af3a3c503b56f7331dde22f3f8b933a1f360795e3f351e2224",
+      "observation": "青年抬手示意让出话头，朋友低头放下番茄筐，主角归还。",
+      "physical_evidence": "朋友双手握筐柄下放，青年单手抬起另一手垂放，支撑合理。"
+    },
+    {
+      "page": 4,
+      "sha256": "54bb42f1dab620644b7a4768aff68e4a68ff096d581dce2db6b0507fa0e2e1db",
+      "observation": "青年前倾发问，朋友蹲着抬头意外，番茄筐在脚边。",
+      "physical_evidence": "朋友蹲姿双脚落地，一手持番茄一手垂膝，青年手扶床沿。"
+    },
+    {
+      "page": 5,
+      "sha256": "3289a0b159a9a91e083bcd5b77b0f5f90fd017a8b72840fd2666375d5a404814",
+      "observation": "朋友蹲指排水沟与湿土讲述，青年蹲旁安静听。",
+      "physical_evidence": "两人蹲在过道未踩床，手指指向床边沟沿，膝脚支撑正确。"
+    },
+    {
+      "page": 6,
+      "sha256": "198595aadfa1c51e9c6656e01166e4996cfc8e214f5cc585572c53dfcdb917e1",
+      "observation": "朋友轻扶挂果藤蔓，青年在旁恍然点头，筐在脚边。",
+      "physical_evidence": "手轻触藤茎不拉扯，筐落地承重，两人站过道。"
+    },
+    {
+      "page": 7,
+      "sha256": "fbde8e8d817468a82b857efd5ba901695f5c4d748a357f48e3bbf44a6245642e",
+      "observation": "两人坐木箱面对面，筐在中间，青年小幅讲述朋友倾听。",
+      "physical_evidence": "木箱承重，坐姿双脚落地，筐在地面。"
+    },
+    {
+      "page": 8,
+      "sha256": "3b140b18393655e951d02ad1e41dcf0200ccf6b3f8b1f9fa22f8d49b1129ae28",
+      "observation": "两人池边一起洗番茄边聊边笑，水落沥水篮。",
+      "physical_evidence": "水流只落篮中番茄，双手在篮内，筐在台面。"
+    },
+    {
+      "page": 9,
+      "sha256": "fce40c56ad4405841f3a88cf468d2f8ee45ec0ef3579bbc6104d7cde76fc087e",
+      "observation": "傍晚台阶并肩各持一颗番茄，筐在身旁，望向夕阳收束。",
+      "physical_evidence": "坐姿台阶承重，双脚落地，番茄单手握持。"
+    }
+  ],
+  "transitions": [
+    {
+      "from": 1,
+      "to": 2,
+      "observation": "抢讲转停话：同一过道，青年从比划到按嘴，朋友由捧筐到沉默。"
+    },
+    {
+      "from": 2,
+      "to": 3,
+      "observation": "停话转让话：朋友放下筐，青年抬手示意轮到他。"
+    },
+    {
+      "from": 3,
+      "to": 4,
+      "observation": "让话转追问：青年前倾问最难一步，朋友抬头意外。"
+    },
+    {
+      "from": 4,
+      "to": 5,
+      "observation": "追问转讲述：朋友蹲指排水沟，青年蹲旁听。"
+    },
+    {
+      "from": 5,
+      "to": 6,
+      "observation": "讲述转理解：扶藤与点头，归因从运气转为没走开。"
+    },
+    {
+      "from": 6,
+      "to": 7,
+      "observation": "理解转轮换：坐木箱讲述，筐居中，朋友倾听。"
+    },
+    {
+      "from": 7,
+      "to": 8,
+      "observation": "轮换转来回：池边洗番茄笑谈，互换自然。"
+    },
+    {
+      "from": 8,
+      "to": 9,
+      "observation": "来回转收束：傍晚台阶分吃番茄，故事完整落地。"
+    }
+  ],
+  "criteria": {
+    "depth": {
+      "status": "passed",
+      "evidence": "相似经历抢主角的机制与追问承接的方法在正文和画面均可见。"
+    },
+    "hook": {
+      "status": "passed",
+      "evidence": "首图捧筐报喜与抢讲同框，矛盾具体。"
+    },
+    "payoff": {
+      "status": "passed",
+      "evidence": "末页先让他的故事完整落地，兑现首图抢话。"
+    },
+    "anatomy": {
+      "status": "passed",
+      "evidence": "逐页脸手正常，无多手多指。"
+    },
+    "physical": {
+      "status": "passed",
+      "evidence": "筐的抱持下放落地、蹲坐支撑、洗番茄水流落点均合理，未踩种植床。"
+    },
+    "continuity": {
+      "status": "passed",
+      "evidence": "草帽橄榄绿工装朋友与番茄筐全篇一致，场景由收获区到池边到门廊。"
+    },
+    "typography": {
+      "status": "passed",
+      "evidence": "9页文案逐字无误，横图整幅适配未裁切关键物。"
+    },
+    "novelty": {
+      "status": "passed",
+      "evidence": "屋顶菜圃番茄筐载体与最近5期不同。"
+    }
+  },
+  "defects": [
+    {
+      "id": "D1",
+      "page": 2,
+      "description": "第2、3页R001生成后与文案贴合度互换。",
+      "status": "closed",
+      "resolution": "实看后互换采用，prompts.json按实际输出记录提示词，原始webp留runs/。"
+    },
+    {
+      "id": "D2",
+      "page": 1,
+      "description": "横图整幅适配上下留白较多。",
+      "status": "closed",
+      "resolution": "关键人物与番茄筐完整未裁切，定性非硬伤。"
+    }
+  ],
+  "platform_preview": "pending",
+  "music_audition": "pending",
+  "published": false
+}

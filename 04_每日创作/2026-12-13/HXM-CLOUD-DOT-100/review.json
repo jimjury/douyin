@@ -1,0 +1,164 @@
+{
+  "status": "passed",
+  "actual_images_viewed": true,
+  "plan_sha256": "d047f517170b4f7e5c1fb02bcfe639ec151cf6b21739db280b5681bd20e4b0e9",
+  "manifest_sha256": "b47c9733e258cdbff8a9447fa85098f5c8d9d8026f306767c2177e82c09be8ed",
+  "pages": [
+    {
+      "page": 1,
+      "sha256": "aab184d4c73381a19594c6b20aff034a2481f9d13f97672ab6d094c1748d1b84",
+      "observation": "青年示意木架三只成品小包，参观者微笑点头，新队友双手捧素色布片神情紧张，借信任矛盾同框。",
+      "physical_evidence": "三人双脚落地，布片双手捧持，成品恒三只陶土红芥黄雾蓝在木架。"
+    },
+    {
+      "page": 2,
+      "sha256": "a606db691fcc8ae32803bf40fa844e0dc1789dfd19cb1601840b59c5f4650003",
+      "observation": "青年停下手势转头看向新队友，参观者收笑倾听，新队友抱布片低头，团队做过不等于这一班人都会可见。",
+      "physical_evidence": "三人站姿承重正常，布片抱在胸前，三只成品顺序不变。"
+    },
+    {
+      "page": 3,
+      "sha256": "ccd28309ecc01da8fc4780cfedff2db0a9af4f0604f9c567ae6ede52a52c2b6c",
+      "observation": "青年双手把托盘推到长台右侧，托盘内素色布片与未完成试样小包，与左侧三只成品明显分隔留空。",
+      "physical_evidence": "托盘平放台面双手扶边，两人恰好，旧新物理分开。"
+    },
+    {
+      "page": 4,
+      "sha256": "6b6fb16ca6f027763a047aa990f09dd6fecfba4767592e0796734ceace68d8b2",
+      "observation": "青年右手指向中间芥黄成品、其前有青绿圆点，左手摊开示意另外两只，参观者认真听，归属说明可见。",
+      "physical_evidence": "指尖朝向芥黄小包，圆点在架面，两人双脚落地。"
+    },
+    {
+      "page": 5,
+      "sha256": "f64603e2cb39a2387bce26b5cd742254b98d664bd201b6c0963ea1beda477e1c",
+      "observation": "新队友坐圆凳双手对齐两块布片、木夹固定，青年双手背在身后观察不代做，看手上试样可见。",
+      "physical_evidence": "圆凳承重双脚近地，布片平放台面，木夹四只，针线盒在台面。"
+    },
+    {
+      "page": 6,
+      "sha256": "a372b3ff4a9a1f847f6db5da4377afd668a3584329996a60a5da5db11413a391",
+      "observation": "新队友双手捧起试样小包，顶部针脚明显波浪略歪，青年竖拇指鼓励，真实信息可见。",
+      "physical_evidence": "试样双手支撑，针脚歪斜可辨，两人站姿正常。"
+    },
+    {
+      "page": 7,
+      "sha256": "e26ac9e7152b37f28f9b7546ee909f97aa0fc355f45d9fc17dc8999d5c6b4a34",
+      "observation": "青年右手把青绿圆点卡钉向软木板中列，左手扶板边，新队友右手指向卡片，范围按这次来可见。",
+      "physical_evidence": "卡片手持钉位明确，三列彩色圆点卡无可读文字，两人双脚落地。"
+    },
+    {
+      "page": 8,
+      "sha256": "c8d629677d901444734cc858027ba858b288186624c4477eb22f81e9234038da",
+      "observation": "青年手持青绿圆点卡示意，新队友双手捧试样站中间，参观者放松微笑，承诺小支持具体可见。",
+      "physical_evidence": "三人双脚落地，卡与试样均手持支撑，墙面多列空白卡无文字。"
+    },
+    {
+      "page": 9,
+      "sha256": "b0e199903a4e2584ad27e743a16ae65a2a10c9ff1f12f6b4504af189992fcd07",
+      "observation": "长台左三只成品、右托盘内试样小包分隔，三人台后微笑看向试样，信任一件件做出来收束。",
+      "physical_evidence": "托盘平放台面，试样在托盘内，三只成品顺序延续，三人恰好。"
+    }
+  ],
+  "transitions": [
+    {
+      "from": 1,
+      "to": 2,
+      "observation": "示意成品点头转停手看新队友：借信任矛盾点明机制。三人形象与三只成品延续。"
+    },
+    {
+      "from": 2,
+      "to": 3,
+      "observation": "机制句转推托盘分隔：参观者离场，旧作与试样物理分开。"
+    },
+    {
+      "from": 3,
+      "to": 4,
+      "observation": "分隔转指认归属：新队友离场参观者回来，芥黄件加青绿圆点说明参与部分。"
+    },
+    {
+      "from": 4,
+      "to": 5,
+      "observation": "归属说明转工位试样：接待区到试样工位，能不能接看手上试样。"
+    },
+    {
+      "from": 5,
+      "to": 6,
+      "observation": "对齐布片转捧起歪针脚试样：同一工位同一新队友，试样成形。"
+    },
+    {
+      "from": 6,
+      "to": 7,
+      "observation": "试样信息转范围墙钉卡：工位到软木板，范围按这次试样定。"
+    },
+    {
+      "from": 7,
+      "to": 8,
+      "observation": "钉卡转持卡示意参观者：参观者加入，试样回到新队友手中，承诺写法落地。"
+    },
+    {
+      "from": 8,
+      "to": 9,
+      "observation": "范围墙转接待区收束：成品与试样再次分隔同框，兑现首图点头。"
+    }
+  ],
+  "criteria": {
+    "depth": {
+      "status": "passed",
+      "evidence": "团队做过不等于这一班人都会、旧作试样分开放、看手上试样、范围按这次来在正文和画面均可见。"
+    },
+    "hook": {
+      "status": "passed",
+      "evidence": "首图成品墙点头与捧布片紧张的新队友同框，借信任矛盾具体可见。"
+    },
+    "payoff": {
+      "status": "passed",
+      "evidence": "末页成品与试样分隔同框三人微笑，信任一件件做出来由分隔归属试样定范围支撑。"
+    },
+    "anatomy": {
+      "status": "passed",
+      "evidence": "逐页脸手正常，无多手多指，站姿坐姿承重与视线指向合理。"
+    },
+    "physical": {
+      "status": "passed",
+      "evidence": "托盘台面支撑、布片木夹平放、试样双手捧持、卡片钉位明确，无悬空穿模。"
+    },
+    "continuity": {
+      "status": "passed",
+      "evidence": "青年青绿开襟全篇一致；参观者赭红开衫与新队友芥黄围裙圆框眼镜锁定不互换；三只成品陶土红芥黄雾蓝顺序延续；试样小包第3托盘第6捧起第8手中第9托盘。"
+    },
+    "typography": {
+      "status": "passed",
+      "evidence": "9页文案逐字无误，横图方图整幅适配未裁切关键物，无内部人物名，图中卡片无可读文字。"
+    },
+    "novelty": {
+      "status": "passed",
+      "evidence": "手作展接待区成品布艺小包、试样工位布片木夹、范围确认墙软木板彩点卡载体与最近5期故事墙排演区手鼓圆场纪念品展标本拼色晒台不同。"
+    }
+  },
+  "defects": [
+    {
+      "id": "D1",
+      "page": 3,
+      "description": "R001背景窗外有模糊人影且托盘内无试样小包，人数与旧新分隔不清。",
+      "status": "closed",
+      "resolution": "未采用，R002传入第1页场景参考、纯色墙面无背景人、托盘含布片与试样小包实看通过，R001留runs/。"
+    },
+    {
+      "id": "D2",
+      "page": 4,
+      "description": "R001指认陶土红件且青绿圆点在芥黄与雾蓝之间归属不清。",
+      "status": "closed",
+      "resolution": "未采用，R002指认中间芥黄件、青绿圆点在其正前方实看通过，R001留runs/。"
+    },
+    {
+      "id": "D3",
+      "page": 8,
+      "description": "范围墙卡片为四列而非原策划三列。",
+      "status": "closed",
+      "resolution": "实看多列空白彩点卡与文案相符，plan场景描述已据实改为多列后渲染复审。"
+    }
+  ],
+  "platform_preview": "pending",
+  "music_audition": "pending",
+  "published": false
+}
