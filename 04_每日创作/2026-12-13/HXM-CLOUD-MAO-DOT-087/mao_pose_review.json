@@ -1,0 +1,106 @@
+{
+  "status": "passed",
+  "manifest_sha256": "a48b2e06db7c63475754ff56c8b0ac5ba759e130e0d1b16c75709f74fb0ab8b4",
+  "pages": [
+    {
+      "page": 1,
+      "sha256": "c394dc83e22146a156355f4a8622d286b913f0b25d26d759bdad90c7983ff1b6",
+      "head_neck": "头颈朝右看来访者，来访者头颈朝左惊讶",
+      "shoulders_arms": "主角一臂举卡一臂摊开，来访者一臂捏牌一臂摊开",
+      "torso_pelvis": "两人躯干骨盆相对站立，实看成立",
+      "knees_feet": "双膝伸直双脚落地，实看成立",
+      "ground_support": "两人双脚平落地面有阴影，实看成立",
+      "hand_object_contact": "主角手持记录卡，来访者手捏叶形牌",
+      "gaze_object_orientation": "视线相对、朝向彼此"
+    },
+    {
+      "page": 2,
+      "sha256": "fc0724dec083091350b210a55b6ae99be0ae4b5a9cd3609cc62c0ee6b7a539f0",
+      "head_neck": "头颈低垂看空白卡，来访者头颈朝主角委屈",
+      "shoulders_arms": "主角一臂持卡一臂指卡，来访者双臂收身前",
+      "torso_pelvis": "躯干骨盆朝向彼此与寄养架，实看成立",
+      "knees_feet": "双膝伸直双脚落地，实看成立",
+      "ground_support": "双脚平落地面，实看成立",
+      "hand_object_contact": "指尖触卡面，来访者双手捏叶形牌",
+      "gaze_object_orientation": "视线朝空白卡与对方，实看成立"
+    },
+    {
+      "page": 3,
+      "sha256": "33090930136089b1797de74972558ae9a9113dcd83e4ee143bdec742fbc3ec41",
+      "head_neck": "两人头颈低垂看图标卡，实看成立",
+      "shoulders_arms": "主角右臂伸出指台面，来访者右臂举叶形牌",
+      "torso_pelvis": "躯干骨盆朝向工作台，实看成立",
+      "knees_feet": "来访者双膝伸直双脚落地，主角双脚台后落地",
+      "ground_support": "双脚平落地面有阴影，实看成立",
+      "hand_object_contact": "指尖朝台面，来访者手捏叶形牌",
+      "gaze_object_orientation": "视线朝三张图标卡，实看成立"
+    },
+    {
+      "page": 4,
+      "sha256": "c5349f99246894637b021c672bcd6b1990c065f678341cd74a9d6d51d3a2c30d",
+      "head_neck": "头颈朝右示意，来访者头颈前倾看盆",
+      "shoulders_arms": "主角一臂扶盆一臂指蓝带，来访者双臂交握",
+      "torso_pelvis": "主角躯干朝盆，来访者躯干前倾",
+      "knees_feet": "双膝伸直双脚落地，实看成立",
+      "ground_support": "双脚平落地面，实看成立",
+      "hand_object_contact": "手触盆沿、指尖朝蓝带",
+      "gaze_object_orientation": "视线朝蓝带陶盆与对方，实看成立"
+    },
+    {
+      "page": 5,
+      "sha256": "1145c87e6f84c6692a923d3ab4b2c93669afdd04d9c2de0155130cf04dfa32e7",
+      "head_neck": "头颈朝记录板讲解，来访者头颈朝板",
+      "shoulders_arms": "主角一臂指彩点一臂垂侧，来访者一臂举牌",
+      "torso_pelvis": "躯干骨盆朝向记录板，实看成立",
+      "knees_feet": "双膝伸直双脚落地，实看成立",
+      "ground_support": "双脚平落地面，实看成立",
+      "hand_object_contact": "指尖朝彩点行，来访者手捏叶形牌",
+      "gaze_object_orientation": "视线朝彩点记录板，实看成立"
+    },
+    {
+      "page": 6,
+      "sha256": "7f21ce395917d77beb340dc4b6708a58f26e9593fec2ddbe9d15c4d903d86698",
+      "head_neck": "头颈朝右看来访者，来访者头颈低垂看牌",
+      "shoulders_arms": "主角一臂接牌一臂扶盆，来访者一臂递牌",
+      "torso_pelvis": "躯干骨盆朝向彼此与工作台，实看成立",
+      "knees_feet": "双膝伸直双脚落地，实看成立",
+      "ground_support": "双脚平落地面，实看成立",
+      "hand_object_contact": "递接叶形牌接触真实，另一手触盆沿",
+      "gaze_object_orientation": "视线朝叶形牌与陶盆，实看成立"
+    },
+    {
+      "page": 7,
+      "sha256": "f1b8e6227984c6c7e91af75b4b58f700a7dd970dd8a5c89af18485985b2278de",
+      "head_neck": "头颈朝右讲解，来访者头颈朝盆点头",
+      "shoulders_arms": "主角一臂指裂纹一臂掌心朝外，来访者一臂触盆沿",
+      "torso_pelvis": "躯干骨盆分居台两侧朝向陶盆，实看成立",
+      "knees_feet": "双膝伸直四脚落地，实看成立",
+      "ground_support": "四脚平落地面、未站台面，实看成立",
+      "hand_object_contact": "指尖朝盆身裂纹，来访者手触盆沿",
+      "gaze_object_orientation": "视线朝陶盆与对方，实看成立"
+    },
+    {
+      "page": 8,
+      "sha256": "6da606161bac3da0335e5b52bd1f29fee1cb2502f4a921fba278881c4458704d",
+      "head_neck": "头颈朝左看顺序条，来访者头颈朝主角",
+      "shoulders_arms": "主角双臂扶顺序条，来访者双臂抱盆",
+      "torso_pelvis": "躯干骨盆朝向架边与彼此，实看成立",
+      "knees_feet": "双膝伸直双脚落地，实看成立",
+      "ground_support": "双脚平落地面，实看成立",
+      "hand_object_contact": "双手扶顺序条边缘，来访者双手抱盆",
+      "gaze_object_orientation": "视线朝顺序条与对方，实看成立"
+    },
+    {
+      "page": 9,
+      "sha256": "69a3cdf5be00ff19f62ed5038287e849fafe636182f2a3b0cab41cfb94cbfbde",
+      "head_neck": "头颈朝右看来访者，来访者头颈朝主角开心",
+      "shoulders_arms": "主角一臂竖拇指一臂垂侧，来访者双臂抱盆",
+      "torso_pelvis": "躯干骨盆相对站立，实看成立",
+      "knees_feet": "双膝伸直双脚落地，实看成立",
+      "ground_support": "双脚平落地面有阴影，实看成立",
+      "hand_object_contact": "来访者双手稳抱蓝带陶盆",
+      "gaze_object_orientation": "视线相对、朝向彼此，实看成立"
+    }
+  ],
+  "scope": "逐页实看 final 大图七项身体观察，绑定每页 PNG 与当前 manifest。"
+}

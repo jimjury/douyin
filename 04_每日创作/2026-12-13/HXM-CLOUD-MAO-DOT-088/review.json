@@ -1,0 +1,179 @@
+{
+  "status": "passed",
+  "actual_images_viewed": true,
+  "plan_sha256": "dbade8e675e1878ea8bb4d14116a97c958f72e518ccdf2b1b246c0be88574794",
+  "pages": [
+    {
+      "page": 1,
+      "sha256": "a6fd1f6378ef39a7cbfb2007139d03e58288221a3a1df36ae5bf8788ccfaf882",
+      "observation": "主角抱太阳板、合作者抬手叫停并指台面，山形海浪板靠台边，冲突成立，无伪文字。",
+      "physical_evidence": "两人全身站立双脚落地，主角双手抱板，合作者一手暂停一手指向，视线相对。"
+    },
+    {
+      "page": 2,
+      "sha256": "cbce6aed94bed9388bd806868e02d63ff1329ed5fd6383d766e377a7cda1beed",
+      "observation": "R002采用图：主角双手摊开恍然、太阳板在脚边，合作者抱布局小板指向舞台，漏问想法成立。",
+      "physical_evidence": "两人全身双脚清楚落地，主角双臂摊开，合作者一手抱板一手指方向。"
+    },
+    {
+      "page": 3,
+      "sha256": "b5c5a4a404c71d48bb580da132d5b134ce115683f15b66f23b04f2181d2f918f",
+      "observation": "主角摊手询问、合作者双手捧布局小板回应，三块板在台上，先问怎样做可读。",
+      "physical_evidence": "双脚落地，主角一臂摊开一臂垂下，合作者双手捧板，头颈相对。"
+    },
+    {
+      "page": 4,
+      "sha256": "e9e8ee605aac905520f866207c38859cc9bcbdc91c6e355f44f016483d7c2651",
+      "observation": "合作者坐观众椅指舞台、主角台上扶太阳板回望，观众视线成立，两把椅子三块板。",
+      "physical_evidence": "主角双脚落台面双手扶板，合作者坐椅双脚落地一手指舞台。"
+    },
+    {
+      "page": 5,
+      "sha256": "d8c3e8ac406d44e119f45c95ae81353dd458ac71335d27d194a915f7b6c7b4e3",
+      "observation": "主角抱海浪板走向圆点贴、合作者指蓝点扶太阳板，红黄蓝三点齐，搬运与定位置分工成立。",
+      "physical_evidence": "主角迈步双脚落台面双手抱板，合作者一手指点一手扶板。"
+    },
+    {
+      "page": 6,
+      "sha256": "4e02a9b546772d1daee7d236d5f70e65777a8dacac464338c6c8e2f9dc33925e",
+      "observation": "三板错开立好成纵深，主角扶太阳板、合作者扶海浪板竖拇指，远景通了成立。",
+      "physical_evidence": "两人双脚落地，各一手扶板边缘，合作者另一手竖拇指。"
+    },
+    {
+      "page": 7,
+      "sha256": "e3cfa12a53ca8b61e4d7b1d55a5233c518040a633ace9c8eb8193f38fb5bea59",
+      "observation": "山形板倾斜、主角弓步双手扶稳、合作者退开双手抬起紧张，急时先扶稳成立。",
+      "physical_evidence": "两人弓步双脚落地，主角双手握板边用力，合作者双手抬起保持距离。"
+    },
+    {
+      "page": 8,
+      "sha256": "501df3dad7cdea7474b430701770c2c7592d442aa54e8fed16fec8948ad44621",
+      "observation": "主角坐观众椅竖拇指、合作者台上双手调整海浪板，角色互换成立。",
+      "physical_evidence": "主角坐椅双脚落地一手拇指一手扶椅，合作者双脚落台面双手触板。"
+    },
+    {
+      "page": 9,
+      "sha256": "9b4a096d5c5bfed4cfeab900e8380c8511c2c710c6d0b28c7cd2799102e0d23b",
+      "observation": "三板成完整远景、两人并肩台前摊手竖拇指、两把椅子在前，先问怎样参与兑现。",
+      "physical_evidence": "两人双脚落地，主角一手摊开，合作者一手竖拇指，相视微笑。"
+    }
+  ],
+  "transitions": [
+    {
+      "from": 1,
+      "to": 2,
+      "observation": "被叫停转漏问想法，同一台边与三块板延续。"
+    },
+    {
+      "from": 2,
+      "to": 3,
+      "observation": "漏问转先问怎样一起做，布局小板延续。"
+    },
+    {
+      "from": 3,
+      "to": 4,
+      "observation": "询问转观众席视线，舞台与三块板延续。"
+    },
+    {
+      "from": 4,
+      "to": 5,
+      "observation": "视线转搬运与圆点贴定位置。"
+    },
+    {
+      "from": 5,
+      "to": 6,
+      "observation": "定位置转三板错开成景。"
+    },
+    {
+      "from": 6,
+      "to": 7,
+      "observation": "成景转倾斜扶稳的急时边界。"
+    },
+    {
+      "from": 7,
+      "to": 8,
+      "observation": "扶稳转坐观众席角色互换。"
+    },
+    {
+      "from": 8,
+      "to": 9,
+      "observation": "角色互换转并肩完整布景兑现。"
+    }
+  ],
+  "criteria": {
+    "depth": {
+      "status": "passed",
+      "evidence": "第2页漏问想法、第4页观众视线、第7页急时不回报，非口号。"
+    },
+    "hook": {
+      "status": "passed",
+      "evidence": "第1页搬上台被说先别摆，选中钩子A与封面一致。"
+    },
+    "payoff": {
+      "status": "passed",
+      "evidence": "第9页并肩完整布景前先问他想怎样参与，兑现第1页。"
+    },
+    "anatomy": {
+      "status": "passed",
+      "evidence": "逐页头颈肩臂躯干骨盆膝脚朝向协调，无肢体扭曲或多余肢体；第2页返修后双脚可见。"
+    },
+    "physical": {
+      "status": "passed",
+      "evidence": "双脚落地、抱板扶板、坐椅、指圆点贴、弓步扶稳等手物接触逐页实看成立。"
+    },
+    "continuity": {
+      "status": "passed",
+      "evidence": "赭黄主角、红棕发合作者、三块布景板跨页延续；台边到观众席、台上、成景时序清楚。"
+    },
+    "typography": {
+      "status": "passed",
+      "evidence": "9页三行文案字号框线统一，末行青绿强调，图内无伪文字数字，公开图无内部人物名。"
+    },
+    "novelty": {
+      "status": "passed",
+      "evidence": "社区小剧场布景搭建区别于最近5期风筝工坊、羽毛球、星空观测、翻页机、花房盆栽，也避开082竹编展与题卡纸艺展。"
+    }
+  },
+  "defects": [
+    {
+      "page": 1,
+      "status": "closed",
+      "resolution": "太阳板下部多出绿色山丘图案，仍无文字，不影响叫停对照，保留并如实记录。"
+    },
+    {
+      "page": 2,
+      "status": "closed",
+      "resolution": "R001主角双脚被台面遮挡已淘汰返修R002；采用图合作者背心偏背带式、指向画面右侧，小偏差保留。"
+    },
+    {
+      "page": 5,
+      "status": "closed",
+      "resolution": "合作者一只脚大部被太阳板遮挡、鞋尖可见，支撑仍可读，保留。"
+    },
+    {
+      "page": 6,
+      "status": "closed",
+      "resolution": "布景板多出木框支架与云朵图案，错开纵深仍成立，保留。"
+    },
+    {
+      "page": 7,
+      "status": "closed",
+      "resolution": "三块板图案互相融合（太阳山形海浪同板），倾斜扶稳动作仍清楚，保留。"
+    },
+    {
+      "page": 8,
+      "status": "closed",
+      "resolution": "合作者背心变成交叉带围裙式、观众椅只有一把，角色互换仍成立，保留。"
+    },
+    {
+      "page": 9,
+      "status": "closed",
+      "resolution": "三块板均为太阳山形海浪复合图案而非单图案，完整远景与兑现仍成立，保留。"
+    }
+  ],
+  "platform_preview": "pending",
+  "music_audition": "pending",
+  "ai_label": "pending",
+  "published": false,
+  "manifest_sha256": "d1ffa1c3104607a27ddeccd09573b391bc8b95c81e31ff6b02a76af9d04b9ae3"
+}

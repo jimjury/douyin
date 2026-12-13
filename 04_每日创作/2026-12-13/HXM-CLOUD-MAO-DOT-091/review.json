@@ -1,0 +1,184 @@
+{
+  "status": "passed",
+  "actual_images_viewed": true,
+  "plan_sha256": "1c5ceb2210bb171e509579d59e786f285d3a4b4df5ec4d2c8b52484aaf33b41a",
+  "pages": [
+    {
+      "page": 1,
+      "sha256": "876e7b2baaffa075b9e9b14673c74de2fe535707d9ebb27b93f3f68580dab177",
+      "observation": "主角举太阳方格日历卡指三格阶段板，桌上无帆模型船与平放白帆，宣布与未完成同图，无伪文字。",
+      "physical_evidence": "站立双脚落地，一手举日历卡一手指向阶段板，视线朝阶段板。"
+    },
+    {
+      "page": 2,
+      "sha256": "8360d35a4c7fbb3124cb7f069bbea819aaf30c7edb0d917f889c7b76e68ce44f",
+      "observation": "主角弯腰指船身明显裂缝接缝，未装白帆与胶水在桌上，没封严没装好成立。",
+      "physical_evidence": "弯腰屈髋双脚落地，一手扶船沿一手指裂缝，视线朝船身。"
+    },
+    {
+      "page": 3,
+      "sha256": "37620ad9a70e18f2eca4f1e1aad736a41ca7f76e634f097ba7b19637f45dd646",
+      "observation": "主角手按桌上日历卡、摊手指向无帆模型船，阶段板无对勾，不靠翻日历成立。",
+      "physical_evidence": "站立双脚落地，一手按日历卡一手摊开指向船，视线朝船。"
+    },
+    {
+      "page": 4,
+      "sha256": "3c114c5894ec05cef3122a62e8cc0fe43695ca8adf5299711972f3bafdd998aa",
+      "observation": "试水槽内无帆船明显倾斜，主角槽外扶木架指船，入水就歪成立，脚不沾水。",
+      "physical_evidence": "站立双脚干地落地，一手扶架沿一手指倾斜船，低头观察。"
+    },
+    {
+      "page": 5,
+      "sha256": "8e644a48e9df9566128eeca1e34fae9d3a03bc4230bea634c331a48c920992dd",
+      "observation": "主角手握取下的小红旗、另一手指槽内倾斜船，阶段板在墙，框架观察现实成立。",
+      "physical_evidence": "站立双脚落地，一臂举旗一臂指向水槽，视线朝旗与船之间。"
+    },
+    {
+      "page": 6,
+      "sha256": "143226fbd9000123a57e51244a7eb8e0fb457273bd818e19dde8e717e89fec4c",
+      "observation": "主角持水滴平衡帆三图标空方框检查卡与放大镜，太阳日历卡立桌角，提醒检查成立。",
+      "physical_evidence": "站立双脚落地，一手持检查卡一手举放大镜，视线朝前方。"
+    },
+    {
+      "page": 7,
+      "sha256": "3804e40e31a33ebc0f2238dc6a05b7d4234246e4ff5cec2a03ba49c40a524d47",
+      "observation": "主角刷涂船身接缝，两块深灰压载块与未装白帆在桌，补密封调压载成立。",
+      "physical_evidence": "站立微倾双脚落地，一手握刷触船身一手扶船内木块，低头专注。"
+    },
+    {
+      "page": 8,
+      "sha256": "4e9f1851ec35249b1ce6c193a3c309f410d28dca8c46949dfac58c69f5b7ebc5",
+      "observation": "装帆船在试水槽水面直立漂浮帆露水面，主角扶架举小红旗，站稳进入成立。",
+      "physical_evidence": "站立双脚干地落地，一手扶架沿一手举旗，视线朝船与旗。"
+    },
+    {
+      "page": 9,
+      "sha256": "56e0d085982c12352a523a67a2fad37c3538b98ce7ef9d0985b326341406aa76",
+      "observation": "阶段板三格下配水滴平衡小旗条件卡，装帆船在展示架，太阳日历卡在下层，兑现成立。",
+      "physical_evidence": "站立双脚落地，一手指阶段板一手扶板边，视线朝阶段板。"
+    }
+  ],
+  "transitions": [
+    {
+      "from": 1,
+      "to": 2,
+      "observation": "宣布进入转查裂缝与未装帆，同一制作间模型船延续。"
+    },
+    {
+      "from": 2,
+      "to": 3,
+      "observation": "缺条件转放下日历摊手，阶段板与无帆船延续。"
+    },
+    {
+      "from": 3,
+      "to": 4,
+      "observation": "不靠日历转入水倾斜检验，制作间转试水槽区。"
+    },
+    {
+      "from": 4,
+      "to": 5,
+      "observation": "倾斜证据转取下小旗指船，同一试水槽延续。"
+    },
+    {
+      "from": 5,
+      "to": 6,
+      "observation": "框架判断转检查卡与放大镜，试水槽回制作间长桌。"
+    },
+    {
+      "from": 6,
+      "to": 7,
+      "observation": "逐项检查转刷涂接缝与压载块，同一长桌模型船延续。"
+    },
+    {
+      "from": 7,
+      "to": 8,
+      "observation": "补条件转装帆入水站稳举旗，长桌转试水槽验证。"
+    },
+    {
+      "from": 8,
+      "to": 9,
+      "observation": "站稳验证转展示架与条件卡阶段板，模型船装帆延续。"
+    }
+  ],
+  "criteria": {
+    "depth": {
+      "status": "passed",
+      "evidence": "第2页没封严没装好、第4页入水倾斜、第6页日期提醒检查，非口号。"
+    },
+    "hook": {
+      "status": "passed",
+      "evidence": "第1页日子到了宣布进入下一阶段与无帆船同图，选中钩子A与封面一致。"
+    },
+    "payoff": {
+      "status": "passed",
+      "evidence": "第9页阶段板配条件卡、装帆船上展示架，兑现第1页按日期宣布。"
+    },
+    "anatomy": {
+      "status": "passed",
+      "evidence": "逐页头颈肩臂躯干骨盆膝脚朝向协调，无肢体扭曲或多余肢体。"
+    },
+    "physical": {
+      "status": "passed",
+      "evidence": "双脚落地、指阶段板、指裂缝、槽外扶架、举旗、持检查卡、刷涂接缝等手物接触逐页实看成立；人物不踩水。"
+    },
+    "continuity": {
+      "status": "passed",
+      "evidence": "赭黄主角、浅木深青底模型船、三格阶段板、日历卡跨页延续；帆由平放未装到装好上架，试水倾斜到站稳时序清楚。"
+    },
+    "typography": {
+      "status": "passed",
+      "evidence": "9页三行文案字号框线统一，末行青绿强调，图内无伪文字数字，公开图无内部人物名。"
+    },
+    "novelty": {
+      "status": "passed",
+      "evidence": "航海模型制作间加试水槽展示架区别于最近5期翻页机、花房盆栽、小剧场布景、阅读展廊、展品借还。"
+    }
+  },
+  "defects": [
+    {
+      "page": 1,
+      "status": "closed",
+      "resolution": "船身已有一小段桅杆座、桌面工具较多；无帆与平放白帆仍清楚，保留。"
+    },
+    {
+      "page": 3,
+      "status": "closed",
+      "resolution": "船上已有光桅杆无帆、主角表情偏笑未摇头；手按日历摊手指向船仍成立，保留。R001对勾版已淘汰。"
+    },
+    {
+      "page": 4,
+      "status": "closed",
+      "resolution": "试水槽右缘出画、船内有一小木块；倾斜与槽外观察清楚，保留。"
+    },
+    {
+      "page": 5,
+      "status": "closed",
+      "resolution": "阶段板第三格本身是红旗图形，与手中取下的小红旗并存；指倾斜船的判断动作清楚，保留。"
+    },
+    {
+      "page": 6,
+      "status": "closed",
+      "resolution": "放大镜举在空中未贴船身接缝、船身无深青条纹、背景图纸卷有 faint 线条；检查卡三图标空方框与日历卡清楚，保留。"
+    },
+    {
+      "page": 7,
+      "status": "closed",
+      "resolution": "背景架上另有一艘成品帆船模型、刷子落在船内木块上；压载块与未装帆清楚，保留。"
+    },
+    {
+      "page": 8,
+      "status": "closed",
+      "resolution": "水线偏船身下部、阶段板立在槽边地面；船直立漂浮帆露水面成立，保留。R001沉水版淘汰、R002悬空版 superseded。"
+    },
+    {
+      "page": 9,
+      "status": "closed",
+      "resolution": "条件卡已贴在板上、主角是指向而非正在贴；三格配三条件卡与展示船清楚，保留。"
+    }
+  ],
+  "platform_preview": "pending",
+  "music_audition": "pending",
+  "ai_label": "pending",
+  "published": false,
+  "manifest_sha256": "d3654433228debdf4e6e04dbc109b4061fc6b167509ea7b957a2d03e93565a54"
+}
