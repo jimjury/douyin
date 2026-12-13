@@ -1,0 +1,20 @@
+{
+  "status": "passed",
+  "manual_read": true,
+  "plan_sha256": "fe63112d7b1b2e6a22f42661b420ae4c46886442aef6cd442bc72001fa01e475",
+  "primary_source_id": "S09",
+  "source_url": "https://www.marxists.org/chinese/maozedong/marxist.org-chinese-mao-19420201.htm",
+  "source_locator": "纠正错误的目的与方法",
+  "original_context_note": "实读原文：1942-02-01中共中央党校开学典礼演说，论学风/党风/文风不正（主观主义、宗派主义、党八股）及其历史根源；结尾提出反对三股歪风的两条宗旨，一为对以前的错误揭发分析、使后来工作慎重做得好些，一为揭发错误批判缺点目的在于救人改正、不能鲁莽乱打一顿，对愿意改正者应欢迎帮助治好。语境是党内整风与组织作风。",
+  "paraphrase_note": "第8页揭发错误为的是改正、不是把人整倒为意译，概括结尾两条宗旨之意；查混装、认漏抽、贴标记、回收旧页、核对卡、下一轮检验均为现代应用步骤，非原著逐字表达，未用引号冒充原话。",
+  "modern_application_note": "社区剧团排练、台词提示本新旧混装、女演员与回收纸盒等均为原创虚构现代类比，非历史实录。",
+  "limits_note": "原著未规定现代剧团校对或团队纠错的标记回收程序；组织整风语境不等于处理任何私人人际关系的直接命令；真实责任不能被流程分析冲淡，也不要求受影响者立即原谅。",
+  "quote_mode": "no_direct_quotes",
+  "direct_quotes": [],
+  "checked_sections": [
+    "学风党风文风问题提出",
+    "主观主义宗派主义党八股分析",
+    "结尾两条宗旨：揭发错误使后来慎重、批判目的在救人改正"
+  ],
+  "checked_date": "2026-12-13"
+}

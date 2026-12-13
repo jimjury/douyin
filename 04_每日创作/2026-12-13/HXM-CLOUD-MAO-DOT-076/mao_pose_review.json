@@ -1,0 +1,95 @@
+{
+  "status": "passed",
+  "manifest_sha256": "93fcd2d815dd96abf13462bc60a3033f6585459061ab49c4d93a8c81d4d79356",
+  "pages": [
+    {
+      "page": 1,
+      "sha256": "a4e978c872a35b93a9d904624fdd7046f6435a856526904fddc03919d6e01f6e",
+      "head_neck": "头转向同伴，颈部随转头自然",
+      "shoulders_arms": "一臂握绳端一臂摊开",
+      "torso_pelvis": "躯干直立朝体验台，骨盆朝前",
+      "knees_feet": "双膝伸直，双脚朝前分开",
+      "ground_support": "双脚平贴地面承重",
+      "hand_object_contact": "一手握米色绳端，同伴指绳圈",
+      "gaze_object_orientation": "视线对同伴，同伴视线落绳圈"
+    },
+    {
+      "page": 2,
+      "sha256": "33bf9dae9dbece8dac28eebaaa80d0235dfad658e3a817ff571659b50f9db8d8",
+      "head_neck": "头低向滑开绳端，眉头皱起",
+      "shoulders_arms": "双臂前伸扶住滑开的蓝绳",
+      "torso_pelvis": "躯干微前倾，骨盆朝前",
+      "knees_feet": "双膝伸直，双脚分开",
+      "ground_support": "双脚平贴地面承重",
+      "hand_object_contact": "双手握蓝绳滑开端",
+      "gaze_object_orientation": "视线盯滑开处，同伴指同一处"
+    },
+    {
+      "page": 3,
+      "sha256": "98d2bc21568b98322853ffcc0fe7badb6e36909a0a564ca813b5d061ec446077",
+      "head_neck": "头低向短桩，眉头紧皱",
+      "shoulders_arms": "双臂前伸重复绕绳",
+      "torso_pelvis": "躯干直立微倾，骨盆朝前",
+      "knees_feet": "双膝伸直，双脚朝前",
+      "ground_support": "双脚平贴地面承重",
+      "hand_object_contact": "双手接触蓝绳与短桩",
+      "gaze_object_orientation": "视线落松散的蓝色绳圈上"
+    },
+    {
+      "page": 4,
+      "sha256": "6d8017ad8dd477bbea51b0a85d3c248fd88542ff9dbff13ca7415006e93b635d",
+      "head_neck": "头转向同伴讲述，颈部自然",
+      "shoulders_arms": "双臂抬起各捏一种绳",
+      "torso_pelvis": "躯干直立，骨盆朝正前",
+      "knees_feet": "双膝伸直，双脚分开",
+      "ground_support": "双脚平贴地面承重",
+      "hand_object_contact": "双手分别捏蓝绳与米色绳",
+      "gaze_object_orientation": "视线对同伴与样绳之间"
+    },
+    {
+      "page": 5,
+      "sha256": "d63bee1911de7d5fa2c292db18c9932864515e4ea0c0ab8ab2ce01046016eea3",
+      "head_neck": "头抬向同伴讲述，颈部自然",
+      "shoulders_arms": "一臂扶绳圈一臂指向接触处",
+      "torso_pelvis": "躯干直立微转，骨盆朝前",
+      "knees_feet": "双膝伸直，双脚朝前",
+      "ground_support": "双脚平贴地面承重",
+      "hand_object_contact": "手扶蓝绳圈，指向桩绳贴合处",
+      "gaze_object_orientation": "视线对同伴，同伴看接触处"
+    },
+    {
+      "page": 6,
+      "sha256": "f2a786f1bd281fb678461da39015242498d6884f364fb470b77c5a2159baf343",
+      "head_neck": "头低向短桩专注操作",
+      "shoulders_arms": "双臂前伸多绕一圈",
+      "torso_pelvis": "躯干直立微倾，骨盆朝前",
+      "knees_feet": "双膝伸直，双脚分开",
+      "ground_support": "双脚平贴地面承重",
+      "hand_object_contact": "双手操作蓝绳贴合短桩",
+      "gaze_object_orientation": "视线盯接触处，同伴同看"
+    },
+    {
+      "page": 7,
+      "sha256": "4bac644d14c58bf98844f26d0fb824e6c5f60c7a4ecf2aa4cd19a9e3d2b0c5af",
+      "head_neck": "头转向同伴微笑，颈部自然",
+      "shoulders_arms": "双臂摊开离开绳子",
+      "torso_pelvis": "躯干直立，骨盆朝前",
+      "knees_feet": "双膝伸直，双脚朝前",
+      "ground_support": "双脚平贴地面承重",
+      "hand_object_contact": "双手不接触绳子，同伴竖拇指",
+      "gaze_object_orientation": "视线对同伴与展示座之间"
+    },
+    {
+      "page": 8,
+      "sha256": "9ad223b87f5c5391bf7c8f7282e0b4d7341d45552c30f2896f1bbccd80d7e1d8",
+      "head_neck": "头转向同伴讲述，颈部自然",
+      "shoulders_arms": "双臂捧无字深青书于身前",
+      "torso_pelvis": "坐姿躯干直立，骨盆落凳面",
+      "knees_feet": "双膝弯曲，双脚朝前",
+      "ground_support": "臀部落凳面双脚平贴地面",
+      "hand_object_contact": "双手捧无字深青书",
+      "gaze_object_orientation": "视线对同伴，同伴回望"
+    }
+  ],
+  "scope": "Actual observations only; not generated from prompts."
+}

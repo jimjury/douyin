@@ -1,0 +1,159 @@
+{
+ "status": "passed",
+ "actual_images_viewed": true,
+ "reviewed_at_utc": "2026-12-13T10:24:14.190053+00:00",
+ "plan_sha256": "57627d31d30561ddfa3ae3799dff5faa9104600966397ef6427b445396741a1e",
+ "manifest_sha256": "378fecee3e079fb31a7daf04cab31b6086b4b346ff8ea3ba525c3e1b55024b91",
+ "pages": [
+  {
+   "page": 1,
+   "sha256": "9a1aadb6466e52cf462f6256d919ff05b2fdbb2797da1806ca15bf36adc8f2e6",
+   "observation": "主角抱臂站圆桌左，三位使用者僵坐右侧礼貌微笑，桌上合着深青记录本，背景两张折叠桌竖放。",
+   "physical_evidence": "主角双臂抱胸双脚平贴地面，三人坐姿双手放膝双脚落地。"
+  },
+  {
+   "page": 2,
+   "sha256": "5ff3b78d559d9bb810885fe2265f7343e6c877044bbdaed06710dbb73f479f5d",
+   "observation": "主角站着叉腰指桌反驳，陶土红伙伴低头退缩，记录本摊开无字。",
+   "physical_evidence": "主角一手叉腰一手前指，伙伴双手攥膝上，坐姿双脚落地。"
+  },
+  {
+   "page": 3,
+   "sha256": "ccf3e3b5a47502800a98e9d4512cad1df53da6a5a34c870bff4faaa5b2495556",
+   "observation": "主角捏笔停在记录本上方怔住，三人回避低头闭嘴。",
+   "physical_evidence": "主角左手捏笔悬停右手垂落，三人双手放膝坐姿端正。"
+  },
+  {
+   "page": 4,
+   "sha256": "84d3b15857438d9873ebba0823ac4dc010cf870cd2167b2bc8b6e7ba61e3f855",
+   "observation": "记录本左页整齐无字横线、右页空白，主角指页懊恼，伙伴旁坐闭嘴。",
+   "physical_evidence": "主角一手指横线页一手扶空白页，双脚落地；伙伴坐姿双脚落地。"
+  },
+  {
+   "page": 5,
+   "sha256": "5ed8076e27e2f638905bc21b3405a66246e6edfbdca9db5256f58baa40d79acf",
+   "observation": "主角与伙伴同高对坐，笔平放桌面记录本旁，伙伴比划说话。",
+   "physical_evidence": "两人坐姿同高双脚落地，主角双手放膝，伙伴一手比划一手放膝。"
+  },
+  {
+   "page": 6,
+   "sha256": "cc0c0e0490b0e012ae811ac7ed009e9e24e95e3ad303f16a20eeaa458832ba0a",
+   "observation": "屏风前小桌卡盒与三色卡，伙伴捏青绿卡投入卡盒，主角摊手示意。",
+   "physical_evidence": "两人站立双脚平贴地面，手与卡片卡盒真实接触。"
+  },
+  {
+   "page": 7,
+   "sha256": "bbec383a09b9ce71b3e07730369ee3b8cb6c8d7222ce0f35091fe72c19e15a92",
+   "observation": "主角双手捧青绿卡意外，桌上陶土红赭黄卡与卡盒，伙伴在屏风旁侧身。",
+   "physical_evidence": "主角双手捧卡双脚落地，伙伴侧身站立下身被小桌卡盒遮挡。"
+  },
+  {
+   "page": 8,
+   "sha256": "42231f9d56462454d70b6b77349789932c5cbdb54ab2d2c401b65c39ab2a7e76",
+   "observation": "伙伴拉青绿拉带吃力，主角双手扶桌沿稳住半展开折叠桌，银色卡扣清晰。",
+   "physical_evidence": "两人双脚平贴地面用力站稳，手与拉带桌沿真实接触，桌被扶起半展开。"
+  },
+  {
+   "page": 9,
+   "sha256": "6b7aad3999a189f06ba8e8f09f86ce78d211f12c70112601cc4400e115205f74",
+   "observation": "主角坐着捧深青无字书，三人放松对坐，桌上三色意见卡，背景折叠桌。",
+   "physical_evidence": "四人坐姿双脚落地，主角双手捧书，三人双手放膝。"
+  },
+  {
+   "page": 10,
+   "sha256": "e08f63e2becc4e91018ce35ee25c895c63004883453ca591d2f62ef9eec711c5",
+   "observation": "主角独坐点胸口自省，记录本三色无字横线，桌上三色卡，空椅与系拉带折叠桌。",
+   "physical_evidence": "主角坐姿双脚落地，一手点胸口一手扶记录本。"
+  }
+ ],
+ "transitions": [
+  {
+   "from": 1,
+   "to": 2,
+   "observation": "第1页人坐满回答排练→第2页反驳事件揭示成本来源。"
+  },
+  {
+   "from": 2,
+   "to": 3,
+   "observation": "第2页被反驳低头→第3页三人回避，判断只有一种答案安全。"
+  },
+  {
+   "from": 3,
+   "to": 4,
+   "observation": "第3页判断早给→第4页记录本横线与空白页作证据。"
+  },
+  {
+   "from": 4,
+   "to": 5,
+   "observation": "第4页说困难要过关→第5页坐下放笔听完，姿态改变。"
+  },
+  {
+   "from": 5,
+   "to": 6,
+   "observation": "第5页当面听完→第6页独立表达角写卡可跳过，渠道与边界。"
+  },
+  {
+   "from": 6,
+   "to": 7,
+   "observation": "第6页投入意见卡→第7页捧卡读到卡扣太紧，真信息出现。"
+  },
+  {
+   "from": 7,
+   "to": 8,
+   "observation": "第7页卡扣信息→第8页现场拉拉带打开，核验与回应。"
+  },
+  {
+   "from": 8,
+   "to": 9,
+   "observation": "第8页现场回应→第9页捧书意译序言请教先当学生。"
+  },
+  {
+   "from": 9,
+   "to": 10,
+   "observation": "第9页来源意译→第10页独坐反问只有一种答案安全，兑现首图。"
+  }
+ ],
+ "criteria": {
+  "depth": {
+   "status": "passed",
+   "evidence": "第2页反驳事件、第4页记录本空白页、第6页独立渠道可跳过、第7页卡扣信息，证据链支撑表达成本机制。"
+  },
+  "hook": {
+   "status": "passed",
+   "evidence": "首图主角抱臂站三人僵坐，文案人坐满了一圈回答却像排练过与选中钩子A逐字一致。"
+  },
+  "payoff": {
+   "status": "passed",
+   "evidence": "第10页点胸口反问我有没有让对方觉得只有一种答案安全，回答首图真话没到场。"
+  },
+  "anatomy": {
+   "status": "passed",
+   "evidence": "逐页大图核头颈肩臂躯干髋膝脚朝向协调，无扭曲；坐姿双脚落地，站姿双脚平贴地面。"
+  },
+  "physical": {
+   "status": "passed",
+   "evidence": "手与记录本笔意见卡卡盒拉带桌沿真实接触，无悬浮；第8页折叠桌被两人扶起半展开、桌腿离地可读。"
+  },
+  "continuity": {
+   "status": "passed",
+   "evidence": "三位伙伴发型上衣全篇一致；深青记录本、三色意见卡、折叠桌与青绿拉带跨页一致。"
+  },
+  "typography": {
+   "status": "passed",
+   "evidence": "final逐页大图核文案与plan逐字一致，两行末行青绿，图内无文字数字水印。"
+  },
+  "novelty": {
+   "status": "passed",
+   "evidence": "载体青年社团租物访谈区独立表达角现场折叠桌，避开近5期纸飞机投影棚纸影剧导览径图书漂流亭；去道具后降低表达成本判断仍成立。"
+  }
+ },
+ "defects": [
+  {
+   "status": "closed",
+   "resolution": "无返修。小偏差如实记录：第2页左右手与分镜互换（右叉腰左指）；第3页笔在左手；第5页圆桌为单柱底座与其余页四腿桌略异；第6页意见卡桌上三张加手里一张共四张；第7页伙伴下身被小桌卡盒遮挡、卡盒内另有卡片；第8页折叠桌被扶起桌腿离地；第10页空椅一张被桌沿裁切。均非硬伤。"
+  }
+ ],
+ "platform_preview": "pending",
+ "music_audition": "pending",
+ "published": false
+}

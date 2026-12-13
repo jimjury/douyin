@@ -1,0 +1,32 @@
+{
+  "run_id": "R002",
+  "page": 1,
+  "tool": "built-in ImageGen",
+  "model": null,
+  "seed": null,
+  "task_id": null,
+  "prompt": "4:5 portrait frame filled with the actual pencil illustration, no border or white page around it. Same warm colored pencil and graphite crosshatching and warm paper as young-man reference and fabric master. Thin uniform charcoal shape strokes. Absolutely no lettering, numerals, marks, logos, color fills or extra lines. Opening image at mat-level high diagonal 3/4 view. Same canonical 24-year-old young Chinese man in teal/sage open rolled-sleeve overshirt, cream tee, loose dark jeans, white sneakers. He crouches just to the left of the slate-blue woven floor mat, his left palm planted on the pale wood floor carrying his lean. Right thumb and forefinger lightly take the bottom left corner of the LEFTMOST TOP cream card, still flat; no finger or shadow covers any outline. Camera foreground frames ONLY two adjacent top-left cards, very visible and fully supported on the mat, same orientation as reference. On viewer left exactly the same OPEN triangle-like shape, three black straight strokes, the lower-right corner BREAK obvious between horizontal and descending slope. On viewer right exact regular upright CLOSED triangle on the other card, both drawn same color. Watch where a thought slips, curious young face looking down. The mat is on the floor, no furniture, no floating objects. Both under-eye areas plain clean skin as in reference. Cropped lens naturally excludes the six other cards on right or bottom, never add props. No labels.",
+  "input_refs": [
+    {
+      "path": "02_资产库/01_人物/CHAR-XIAOYAN-YOUNG-V2/reference.png",
+      "sha256": "1364375cdd9fc646b51b48e05d0726728d47313ea0c7afa97ffa01b7c8252931"
+    },
+    {
+      "path": "04_每日创作/2026-12-11/HXM-CLOUD-DOT-017/refs/floor-mat-eight.png",
+      "sha256": "de26a3f2b61dae4af96e5401f71abfbb170aad055fb52b711db6efc69a81618f"
+    },
+    {
+      "path": "04_每日创作/2026-12-11/HXM-CLOUD-DOT-017/refs/eight-card-geometry.png",
+      "sha256": "64ec5b55a76840f081a671e75943b75dcd21e178557ec23a02ec65cf94f3f106"
+    }
+  ],
+  "time": "2026-12-11T08:35:11.510938+00:00",
+  "output_path": "runs/R002/01.png",
+  "output_sha256": "cee109326bb71b73ef873a9d213d7c463f44af196cf7270773e74944392ae1e4",
+  "tool_return": {
+    "filename": "exec-fed1afa3-fdb8-41d1-a34e-a2842f4cd24c.png",
+    "image_mime": "image/png"
+  },
+  "selected": true,
+  "review": "与原角色对读双眼下，未见孤立污点或加痣；短发、青绿开襟卷袖、素内搭与白鞋合。左掌撑在木地，右手只触 D 纸的左边缘，不遮炭线。左开口右闭合，两个等大米卡都落于织毡。"
+}

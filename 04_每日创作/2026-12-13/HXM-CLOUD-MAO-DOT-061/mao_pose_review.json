@@ -1,0 +1,117 @@
+{
+ "status": "passed",
+ "manifest_sha256": "378fecee3e079fb31a7daf04cab31b6086b4b346ff8ea3ba525c3e1b55024b91",
+ "scope": "Actual observations only; not generated from prompts. final逐页大图与相邻同物横查后填写，小偏差如实记录。",
+ "pages": [
+  {
+   "page": 1,
+   "sha256": "9a1aadb6466e52cf462f6256d919ff05b2fdbb2797da1806ca15bf36adc8f2e6",
+   "head_neck": "头颈转向三人，与躯干协调",
+   "shoulders_arms": "双臂抱胸，三人双手放膝",
+   "torso_pelvis": "躯干朝右，骨盆正对前方",
+   "knees_feet": "双膝伸直双脚朝前，三人坐姿屈膝",
+   "ground_support": "双脚平贴干地面有阴影",
+   "hand_object_contact": "抱臂不接触物，记录本落桌面",
+   "gaze_object_orientation": "视线落三人，记录本朝观众"
+  },
+  {
+   "page": 2,
+   "sha256": "5ff3b78d559d9bb810885fe2265f7343e6c877044bbdaed06710dbb73f479f5d",
+   "head_neck": "头颈转向伙伴，眉竖嘴张",
+   "shoulders_arms": "一手叉腰一手前指，伙伴双手攥膝",
+   "torso_pelvis": "躯干朝右前倾，骨盆正对前方",
+   "knees_feet": "双膝伸直，伙伴坐姿屈膝",
+   "ground_support": "双脚平贴地面，伙伴双脚落地",
+   "hand_object_contact": "手指不接触物，记录本摊桌面",
+   "gaze_object_orientation": "视线落伙伴，记录本朝观众"
+  },
+  {
+   "page": 3,
+   "sha256": "ccf3e3b5a47502800a98e9d4512cad1df53da6a5a34c870bff4faaa5b2495556",
+   "head_neck": "头颈转向三人怔住",
+   "shoulders_arms": "左手捏笔悬停右手垂落，三人双手放膝",
+   "torso_pelvis": "躯干朝观众偏右，骨盆正对前方",
+   "knees_feet": "双膝伸直，三人坐姿屈膝",
+   "ground_support": "双脚平贴地面有阴影",
+   "hand_object_contact": "手捏笔真实接触，记录本落桌面",
+   "gaze_object_orientation": "视线落三人，横线页朝观众"
+  },
+  {
+   "page": 4,
+   "sha256": "84d3b15857438d9873ebba0823ac4dc010cf870cd2167b2bc8b6e7ba61e3f855",
+   "head_neck": "头低看记录本懊恼",
+   "shoulders_arms": "一手指横线页一手扶空白页",
+   "torso_pelvis": "躯干朝圆桌前倾，骨盆正对前方",
+   "knees_feet": "双膝伸直，伙伴坐姿屈膝",
+   "ground_support": "双脚平贴地面，伙伴双脚落地",
+   "hand_object_contact": "手指与记录本页缘接触",
+   "gaze_object_orientation": "视线落记录本，页面朝观众"
+  },
+  {
+   "page": 5,
+   "sha256": "5ed8076e27e2f638905bc21b3405a66246e6edfbdca9db5256f58baa40d79acf",
+   "head_neck": "头颈转向伙伴倾听",
+   "shoulders_arms": "双手放膝，伙伴一手比划一手放膝",
+   "torso_pelvis": "两人躯干相对，骨盆坐稳椅面",
+   "knees_feet": "坐姿屈膝双脚朝前",
+   "ground_support": "椅面承重双脚落地",
+   "hand_object_contact": "笔与记录本平放桌面",
+   "gaze_object_orientation": "视线相对，记录本朝上"
+  },
+  {
+   "page": 6,
+   "sha256": "cc0c0e0490b0e012ae811ac7ed009e9e24e95e3ad303f16a20eeaa458832ba0a",
+   "head_neck": "头颈转向伙伴温和",
+   "shoulders_arms": "一手摊开示意一手垂落，伙伴捏卡投入",
+   "torso_pelvis": "躯干朝观众偏右，伙伴朝左",
+   "knees_feet": "双膝伸直双脚朝前",
+   "ground_support": "双脚平贴干地面有阴影",
+   "hand_object_contact": "手捏意见卡对准卡盒口",
+   "gaze_object_orientation": "视线落伙伴与卡盒，卡面朝观众"
+  },
+  {
+   "page": 7,
+   "sha256": "bbec383a09b9ce71b3e07730369ee3b8cb6c8d7222ce0f35091fe72c19e15a92",
+   "head_neck": "头颈微低看意见卡，表情意外",
+   "shoulders_arms": "双手捧青绿卡，伙伴双手垂落",
+   "torso_pelvis": "躯干朝观众偏右，伙伴侧身",
+   "knees_feet": "双膝伸直，伙伴下身被桌遮挡",
+   "ground_support": "主角双脚平贴地面",
+   "hand_object_contact": "双手捧卡真实接触，卡落桌面卡盒",
+   "gaze_object_orientation": "视线落卡片，卡面朝观众"
+  },
+  {
+   "page": 8,
+   "sha256": "42231f9d56462454d70b6b77349789932c5cbdb54ab2d2c401b65c39ab2a7e76",
+   "head_neck": "头颈转向伙伴与卡扣",
+   "shoulders_arms": "伙伴一手拉拉带一手扶桌沿，主角双手扶桌沿",
+   "torso_pelvis": "两人躯干相对用力前倾",
+   "knees_feet": "双膝微屈站稳双脚朝前",
+   "ground_support": "双脚平贴地面，桌被扶起",
+   "hand_object_contact": "手与拉带桌沿真实接触，卡扣在桌侧",
+   "gaze_object_orientation": "视线落卡扣与对方，桌面向观众"
+  },
+  {
+   "page": 9,
+   "sha256": "6b7aad3999a189f06ba8e8f09f86ce78d211f12c70112601cc4400e115205f74",
+   "head_neck": "头颈转向三人谦和",
+   "shoulders_arms": "双手捧深青书，三人双手放膝",
+   "torso_pelvis": "坐姿躯干朝右，骨盆坐稳",
+   "knees_feet": "坐姿屈膝双脚朝前",
+   "ground_support": "椅面承重双脚落地",
+   "hand_object_contact": "双手捧书，意见卡落桌面",
+   "gaze_object_orientation": "视线落三人，书与卡朝观众"
+  },
+  {
+   "page": 10,
+   "sha256": "e08f63e2becc4e91018ce35ee25c895c63004883453ca591d2f62ef9eec711c5",
+   "head_neck": "头颈转向右侧自省",
+   "shoulders_arms": "一手点胸口一手扶记录本",
+   "torso_pelvis": "坐姿躯干朝观众偏右",
+   "knees_feet": "坐姿屈膝双脚朝前",
+   "ground_support": "椅面承重双脚落地",
+   "hand_object_contact": "手扶记录本页缘，卡落桌面",
+   "gaze_object_orientation": "视线朝右，记录本三色横线朝观众"
+  }
+ ]
+}

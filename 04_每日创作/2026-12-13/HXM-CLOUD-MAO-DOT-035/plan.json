@@ -1,0 +1,402 @@
+{
+  "id": "HXM-CLOUD-MAO-DOT-035",
+  "title": "提出要求的人，也要走进一个具体问题里",
+  "source_topic_id": "MAO-DOT-035",
+  "status": "draft",
+  "editorial": {
+    "topic_key": "MAO-DOT-035",
+    "reader_problem": "总提出标准却从未了解执行者遇到的实际困难",
+    "central_claim": "在具体案例里学习要求怎样落地，再修正指导",
+    "mechanism": "要求落空常因提出者没进过具体案例：只给一般标准，没看见执行流程的真实困难，也没写清关键判断。走进一个具体问题，跟做一遍、定位未说明的判断、共同试出可观察说明、让执行者独立再用，再据此修正一般要求并注明范围；一个案例不等于全局，接管全部也不是指导。",
+    "transfer": "给新同事定回复要及时时，先跟一个具体工单走完流程，看清卡点与判断标准，共同试出可观察的回复说明，让他独立处理下一单，再修正统一要求并注明适用范围。",
+    "boundary": "指导不是越过执行者接管全部，也不是只看一个案例就断言全局",
+    "content_positioning": {
+      "primary_pillar": "阅读与经典启发",
+      "secondary_pillars": [
+        "独立思考",
+        "协作方法"
+      ],
+      "growth_problem": "总提出标准却从未了解执行者遇到的实际困难。",
+      "reader_change": "从只发一般要求，转到走进一个具体案例学习落地再修正指导。",
+      "positive_value_evidence": "第3页跟浇一遍，第5页共同试探土定量，第6页独立再用，第7页写清范围推广。"
+    },
+    "tag_selection": [
+      {
+        "tag": "毛选",
+        "evidence": "第8页篇名意译"
+      },
+      {
+        "tag": "领导方法",
+        "evidence": "第3-7页具体指导修正一般要求"
+      },
+      {
+        "tag": "协作方法",
+        "evidence": "第5-6页共同试与独立再用"
+      }
+    ]
+  },
+  "scenes": [
+    {
+      "id": "A",
+      "types": "社区共享菜园入口与公告牌",
+      "world": "无字图形公告牌、左右两畦菜苗、土路。"
+    },
+    {
+      "id": "B",
+      "types": "菜园畦间土路与水源",
+      "world": "远处墙边水龙头、长土路、菜畦、畦头小牌。"
+    },
+    {
+      "id": "C",
+      "types": "菜园边木长椅",
+      "world": "长椅、无字书、背景菜畦。"
+    }
+  ],
+  "props": [
+    {
+      "id": "notice_board",
+      "identity": "无字图形公告牌，先整版水滴图，后分区水滴图"
+    },
+    {
+      "id": "beds",
+      "identity": "共享菜园菜畦，蔫苗/积水到整齐挺立"
+    },
+    {
+      "id": "watering_can",
+      "identity": "同一只浅色水壶，阿姨与青年先后提用"
+    },
+    {
+      "id": "soil",
+      "identity": "干裂土与湿土对比，手指探土"
+    },
+    {
+      "id": "marker",
+      "identity": "畦头无字水滴图形小牌"
+    },
+    {
+      "id": "tap",
+      "identity": "远处墙边水龙头"
+    },
+    {
+      "id": "book",
+      "identity": "无字封面书"
+    }
+  ],
+  "pages": [
+    {
+      "page": 1,
+      "lines": [
+        "要求写得清清楚楚，",
+        "菜还是蔫了一半。"
+      ],
+      "scene_id": "A",
+      "scene": "社区共享菜园入口，赭黄卫衣青年站在无字图形公告牌旁一手指向牌面，前景左畦菜苗蔫垂、右畦积水反光，他困惑皱眉，提水壶的种菜阿姨站在畦边无奈摊手。",
+      "reader_gain": "标准已提出却一半蔫一半涝，矛盾同屏成立。",
+      "next_reason": "是大家没照做，还是要求有问题？",
+      "deletion_cost": "删掉失去具体问题与钩子。",
+      "protagonist_visible": true,
+      "props": [
+        "notice_board",
+        "beds",
+        "watering_can"
+      ]
+    },
+    {
+      "page": 2,
+      "lines": [
+        "不是大家没照做，",
+        "是要求没走进菜地。"
+      ],
+      "scene_id": "A",
+      "scene": "青年蹲在两畦之间的土路边，左手边干裂土面蔫苗、右手边湿泥积水苗，他低头对比两边，阿姨提壶站在身后。",
+      "reader_gain": "问题定位从执行者态度转到要求未进现场。",
+      "next_reason": "走进菜地先看什么？",
+      "deletion_cost": "删掉核心区分，只剩抱怨。",
+      "protagonist_visible": true,
+      "props": [
+        "beds",
+        "watering_can"
+      ]
+    },
+    {
+      "page": 3,
+      "lines": [
+        "我跟着浇一遍，",
+        "才看见难处在哪。"
+      ],
+      "scene_id": "B",
+      "scene": "菜园长土路，青年双手提满水的水壶跟在阿姨身后走，水龙头在远处墙边，近处菜畦离水源很远，他走得吃力、壶口洒出几滴。",
+      "reader_gain": "真实流程显形：水源远、提水成本高。",
+      "next_reason": "除了路远，还有什么没写清？",
+      "deletion_cost": "删掉要求与现场的落差无证据。",
+      "protagonist_visible": true,
+      "props": [
+        "watering_can",
+        "tap"
+      ]
+    },
+    {
+      "page": 4,
+      "lines": [
+        "浇透到底多透？",
+        "要求里没写判断。"
+      ],
+      "scene_id": "B",
+      "scene": "畦边近景，青年蹲下右手食指探进干土、左手捏一小撮湿土对比，阿姨蹲在对面指着土层，两人恍然。",
+      "reader_gain": "未说明的判断被定位：浇透无可观察标准。",
+      "next_reason": "怎样把判断写得能用？",
+      "deletion_cost": "删掉无法知道要补什么。",
+      "protagonist_visible": true,
+      "props": [
+        "soil",
+        "beds"
+      ]
+    },
+    {
+      "page": 5,
+      "lines": [
+        "我们先在一畦试：",
+        "探土，再定水量。"
+      ],
+      "scene_id": "B",
+      "scene": "青年与阿姨并排蹲在一畦前，阿姨手指探土，青年把一块画着大小水滴图形的无字小牌插进畦头土里，旁边放半壶水。",
+      "reader_gain": "共同试出可观察说明：先探土后定量。",
+      "next_reason": "她离开我还能用吗？",
+      "deletion_cost": "删掉办法停留在口头。",
+      "protagonist_visible": true,
+      "props": [
+        "soil",
+        "marker",
+        "watering_can"
+      ]
+    },
+    {
+      "page": 6,
+      "lines": [
+        "她自己浇下一畦，",
+        "不用我站在旁边。"
+      ],
+      "scene_id": "B",
+      "scene": "阿姨独自在另一畦探土后提壶浇水，青年站在远处土路边双手自然下垂观看、不插手，菜苗挺立。",
+      "reader_gain": "执行者独立再用，指导不等于接管。",
+      "next_reason": "一畦经验能推广全部吗？",
+      "deletion_cost": "删掉独立核验缺失。",
+      "protagonist_visible": true,
+      "props": [
+        "beds",
+        "watering_can",
+        "marker"
+      ]
+    },
+    {
+      "page": 7,
+      "lines": [
+        "一畦试出的办法，",
+        "写清范围再推广。"
+      ],
+      "scene_id": "A",
+      "scene": "青年在公告牌前把无字图形牌面换成分区水滴图，阿姨在旁指着新苗小畦点头，牌边另有一块画问号图形的小牌表示待核。",
+      "reader_gain": "一般要求被具体经验修正并注明范围与待核。",
+      "next_reason": "这和原著有什么关系？",
+      "deletion_cost": "删掉边界：一个案例断言全局。",
+      "protagonist_visible": true,
+      "props": [
+        "notice_board",
+        "marker"
+      ]
+    },
+    {
+      "page": 8,
+      "lines": [
+        "读《关于领导方法的",
+        "若干问题》：一般要求，",
+        "要和具体指导结合。"
+      ],
+      "scene_id": "C",
+      "scene": "青年坐在菜园边木长椅上低头读一本无字封面的书，双脚平贴地面，背景是整齐菜畦与公告牌，神情专注。",
+      "reader_gain": "原著意译归属与界线说清。",
+      "next_reason": "回到菜园怎样收尾？",
+      "deletion_cost": "删掉失去来源界线说明。",
+      "protagonist_visible": true,
+      "props": [
+        "book",
+        "beds"
+      ]
+    },
+    {
+      "page": 9,
+      "lines": [
+        "提出要求的人，",
+        "也要走进一个",
+        "具体问题里。"
+      ],
+      "scene_id": "A",
+      "scene": "清晨菜园全景，菜苗整齐挺立，青年提水壶与阿姨并肩走在土路上，阿姨手指探土、青年点头，公告牌在背景。",
+      "reader_gain": "末页兑现：指导包含到现场学习。",
+      "next_reason": "下次提要求，先走进哪个具体问题？",
+      "deletion_cost": "没有返场问题未闭合。",
+      "protagonist_visible": true,
+      "props": [
+        "beds",
+        "watering_can",
+        "notice_board"
+      ]
+    }
+  ],
+  "story_review": {
+    "status": "passed",
+    "manual_read": true,
+    "hook_candidates": [
+      {
+        "id": "A",
+        "lines": [
+          "要求写得清清楚楚，",
+          "菜还是蔫了一半。"
+        ],
+        "why": "公告牌与蔫苗积水同屏，要求落空具体可见。"
+      },
+      {
+        "id": "B",
+        "lines": [
+          "你提的要求，",
+          "自己做过一遍吗？"
+        ],
+        "why": "提问直接但无现场载体。"
+      },
+      {
+        "id": "C",
+        "lines": [
+          "好的指导，",
+          "先走进现场。"
+        ],
+        "why": "判断先行少过程与人物。"
+      }
+    ],
+    "selected_hook_id": "A",
+    "beats": [
+      {
+        "page": 1,
+        "reader_gain": "标准已提出却一半蔫一半涝，矛盾同屏成立。",
+        "next_reason": "是大家没照做，还是要求有问题？",
+        "deletion_cost": "删掉失去具体问题与钩子。"
+      },
+      {
+        "page": 2,
+        "reader_gain": "问题定位从执行者态度转到要求未进现场。",
+        "next_reason": "走进菜地先看什么？",
+        "deletion_cost": "删掉核心区分，只剩抱怨。"
+      },
+      {
+        "page": 3,
+        "reader_gain": "真实流程显形：水源远、提水成本高。",
+        "next_reason": "除了路远，还有什么没写清？",
+        "deletion_cost": "删掉要求与现场的落差无证据。"
+      },
+      {
+        "page": 4,
+        "reader_gain": "未说明的判断被定位：浇透无可观察标准。",
+        "next_reason": "怎样把判断写得能用？",
+        "deletion_cost": "删掉无法知道要补什么。"
+      },
+      {
+        "page": 5,
+        "reader_gain": "共同试出可观察说明：先探土后定量。",
+        "next_reason": "她离开我还能用吗？",
+        "deletion_cost": "删掉办法停留在口头。"
+      },
+      {
+        "page": 6,
+        "reader_gain": "执行者独立再用，指导不等于接管。",
+        "next_reason": "一畦经验能推广全部吗？",
+        "deletion_cost": "删掉独立核验缺失。"
+      },
+      {
+        "page": 7,
+        "reader_gain": "一般要求被具体经验修正并注明范围与待核。",
+        "next_reason": "这和原著有什么关系？",
+        "deletion_cost": "删掉边界：一个案例断言全局。"
+      },
+      {
+        "page": 8,
+        "reader_gain": "原著意译归属与界线说清。",
+        "next_reason": "回到菜园怎样收尾？",
+        "deletion_cost": "删掉失去来源界线说明。"
+      },
+      {
+        "page": 9,
+        "reader_gain": "末页兑现：指导包含到现场学习。",
+        "next_reason": "下次提要求，先走进哪个具体问题？",
+        "deletion_cost": "没有返场问题未闭合。"
+      }
+    ],
+    "depth_review": {
+      "default_belief": "要求写清楚、说到位，执行不好就是执行者没照做。",
+      "mechanism": "要求落空常因提出者没进过具体案例：只给一般标准，没看见执行流程的真实困难，也没写清关键判断。走进一个具体问题，跟做一遍、定位未说明的判断、共同试出可观察说明、让执行者独立再用，再据此修正一般要求并注明范围；一个案例不等于全局，接管全部也不是指导。",
+      "evidence_chain": [
+        {
+          "pages": [
+            2,
+            3,
+            4
+          ],
+          "observation": "两畦一干一涝；跟浇一遍见水源远提水难；探土对比发现浇透无判断标准。",
+          "inference": "落空来自要求未进现场、判断未写清，不是态度问题。"
+        },
+        {
+          "pages": [
+            5,
+            6,
+            7
+          ],
+          "observation": "一畦共同试探土定量并插小牌；阿姨独立浇下一畦；公告牌改分区图并留待核小牌。",
+          "inference": "具体经验修正一般要求，独立再用与范围注明使指导可检验。"
+        }
+      ],
+      "transfer_test": {
+        "different_context": "给新同事定回复时限要求。",
+        "application": "给新同事定回复要及时时，先跟一个具体工单走完流程，看清卡点与判断标准，共同试出可观察的回复说明，让他独立处理下一单，再修正统一要求并注明适用范围。"
+      },
+      "boundary": "指导不是越过执行者接管全部，也不是只看一个案例就断言全局；不能把个人喜好或一次投票等同于原文群众路线。"
+    },
+    "page_budget": {
+      "page_count": 9,
+      "why_this_length": "要求落空、定位、跟做流程、未写判断、共同试、独立再用、修正推广与范围、来源、返场兑现九页各承担一步。",
+      "merge_check": "跟做与探土相邻但一个看流程成本、一个定位判断缺口，合并会丢证据，保留。",
+      "expansion_check": "保留独立再用页，避免指导变成接管。"
+    }
+  },
+  "published": false,
+  "visual_world": {
+    "world_key": "community_shared_garden_watering_requirement",
+    "event_key": "requirement_maker_enters_one_concrete_bed",
+    "primary_setting": "社区共享菜园公告牌、菜畦、畦间土路与远处水龙头",
+    "core_props": [
+      "无字图形公告牌",
+      "蔫苗与积水两畦",
+      "浅色水壶",
+      "水滴图形畦头小牌"
+    ],
+    "composition_signatures": [
+      "指牌对蔫苗积水",
+      "蹲看一干一涝",
+      "提壶走长土路",
+      "手指探土对比",
+      "插水滴小牌",
+      "远处不插手观看",
+      "分区图加待核牌",
+      "长椅读书",
+      "并肩走土路"
+    ]
+  },
+  "series_id": "HXM-MAO-CARTOON-V1",
+  "character_id": "CHAR-XIAOHE-CARTOON-V1",
+  "narrative_mode": "multi_scene_explanatory_visual_metaphors",
+  "primary_source": {
+    "id": "S07",
+    "title": "关于领导方法的若干问题",
+    "url": "https://www.marxists.org/chinese/maozedong/marxist.org-chinese-mao-19430601.htm",
+    "volume": 3,
+    "date": "1943-06-01",
+    "locator": "一般号召与个别指导结合"
+  }
+}

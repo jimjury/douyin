@@ -1,0 +1,117 @@
+{
+ "status": "passed",
+ "manifest_sha256": "fef6ca890e1411481ecd1d6f313efdf8faf214899ae4fb0202ccb0c4fbc3fa63",
+ "scope": "Actual observations only; not generated from prompts.",
+ "pages": [
+  {
+   "page": 1,
+   "sha256": "5750c85b30697f9c46f4d228381f66dca1849bd2da8f816550b7ae8acd10bdeb",
+   "head_neck": "头颈转向左侧配角甲，眉毛皱起，与躯干协调。",
+   "shoulders_arms": "右手半掩嘴边、左手垂落，配角掩嘴与交握，无多肢。",
+   "torso_pelvis": "躯干骨盆朝观众，重心在双脚之间。",
+   "knees_feet": "三人双膝自然、双脚平贴地面。",
+   "ground_support": "三人双脚完整落地，会议室门落地。",
+   "hand_object_contact": "掩嘴手贴近嘴边无穿模，气泡空白。",
+   "gaze_object_orientation": "视线互落对方，门与气泡无字。"
+  },
+  {
+   "page": 2,
+   "sha256": "a70e61f7dbd04e0c58571e84d5518acba7f7d6034cbaef7d4056fba945201606",
+   "head_neck": "头颈转向右侧气泡，眉毛皱起。",
+   "shoulders_arms": "左手摊开指向气泡、右手垂落。",
+   "torso_pelvis": "躯干骨盆朝观众偏右。",
+   "knees_feet": "双膝伸直、双脚平贴地面。",
+   "ground_support": "双脚落地承重，门框落地。",
+   "hand_object_contact": "摊开手不触气泡，无融合。",
+   "gaze_object_orientation": "视线落三个空白气泡。"
+  },
+  {
+   "page": 3,
+   "sha256": "3b652c9588c174187d2e6d6025b13e04bd3d349a1217f6c49d6a673e29937e3f",
+   "head_neck": "头颈转向翘角标记，眉毛皱起。",
+   "shoulders_arms": "右手食指指向标记、左手垂落。",
+   "torso_pelvis": "躯干骨盆朝观众偏右。",
+   "knees_feet": "双膝自然、双脚平贴台前平地。",
+   "ground_support": "双脚落地，舞台与隔离锥落地。",
+   "hand_object_contact": "指尖指向标记不接触，无穿模。",
+   "gaze_object_orientation": "视线落翘角X标记。"
+  },
+  {
+   "page": 4,
+   "sha256": "cd285626eb8a019f0b14bb4c71c76add682cbf48015767703c6c03a918a3b191",
+   "head_neck": "头低向标记，表情专注微笑。",
+   "shoulders_arms": "右手握卷尺壳、左手食指指标记。",
+   "torso_pelvis": "上身微前倾，骨盆与双脚同向。",
+   "knees_feet": "双膝微弯、双脚平贴地面。",
+   "ground_support": "双脚落地，卷尺平铺台面。",
+   "hand_object_contact": "手握卷尺壳真实接触，尺端抵标记。",
+   "gaze_object_orientation": "视线落翘角标记与卷尺。"
+  },
+  {
+   "page": 5,
+   "sha256": "9d7f89b7a8c9dc6585622ea27e95e1a9e152ee6d957a455c86b5a84011b2a255",
+   "head_neck": "头颈低向左侧标记，眉毛皱起。",
+   "shoulders_arms": "右掌摊开指台边空隙、左手垂落。",
+   "torso_pelvis": "躯干骨盆朝观众。",
+   "knees_feet": "双膝自然、双脚平贴平地。",
+   "ground_support": "双脚落地，隔离锥立台面。",
+   "hand_object_contact": "摊掌不触标记，无融合。",
+   "gaze_object_orientation": "视线落翘角标记。"
+  },
+  {
+   "page": 6,
+   "sha256": "72009d17241d8c856a257010fa1541edb49a02c26ed1e4f15c4833980fa45710",
+   "head_neck": "头颈转向右卡，表情认真。",
+   "shoulders_arms": "双手左右摊开分指两卡。",
+   "torso_pelvis": "躯干骨盆朝观众。",
+   "knees_feet": "双膝伸直、双脚平贴地面。",
+   "ground_support": "双脚落地，方案卡钉墙。",
+   "hand_object_contact": "双手不触卡片，无穿模。",
+   "gaze_object_orientation": "视线落右卡隔离锥图形。"
+  },
+  {
+   "page": 7,
+   "sha256": "d2f7a2272774732f54072609673b79ac3e55e7703f6fed01bc3e88b47c8a09c6",
+   "head_neck": "三人头颈朝向桌面与彼此。",
+   "shoulders_arms": "主角食指点中卡、左手搭桌沿；甲竖拇指、乙双手搭桌沿。",
+   "torso_pelvis": "三人躯干骨盆朝观众。",
+   "knees_feet": "双膝在桌下自然、双脚平贴地面。",
+   "ground_support": "三人双脚落地，长桌四腿落地。",
+   "hand_object_contact": "指尖点卡面、双手搭桌沿真实接触。",
+   "gaze_object_orientation": "视线落桌面卡片与彼此。"
+  },
+  {
+   "page": 8,
+   "sha256": "ba4cdf991b24186c93aece3b30d31aa0d1325960013be00d31ed881f82cc7139",
+   "head_neck": "头颈转向投递箱，表情平静。",
+   "shoulders_arms": "右手捏卡送入箱顶口、左手垂落。",
+   "torso_pelvis": "躯干骨盆朝观众偏右。",
+   "knees_feet": "双膝自然、双脚平贴地面。",
+   "ground_support": "双脚落地，投递箱落地。",
+   "hand_object_contact": "手指捏卡、卡半插入投递口。",
+   "gaze_object_orientation": "视线落投递箱方向。"
+  },
+  {
+   "page": 9,
+   "sha256": "e9c4e30d7a0a4a5b77155b4f37ea87d91196fd2befeb0d4b90db28865fc05a0d",
+   "head_neck": "头低向书页，表情专注。",
+   "shoulders_arms": "双手捧无字深青书两侧。",
+   "torso_pelvis": "躯干骨盆同向坐姿。",
+   "knees_feet": "双膝弯曲、双脚平贴地面。",
+   "ground_support": "臀部落圆凳面，凳腿与双脚落地。",
+   "hand_object_contact": "双手握书脊封面真实接触。",
+   "gaze_object_orientation": "视线落书页，书无字。"
+  },
+  {
+   "page": 10,
+   "sha256": "175fabf1323c2fd04a4e625530cd9ca8e7212e08f4454d1fe2330376d21ad610",
+   "head_neck": "三人头颈互朝，表情放松微笑。",
+   "shoulders_arms": "主角右手竖拇指、左手摊开；甲竖拇指、乙双手鼓掌。",
+   "torso_pelvis": "三人躯干骨盆朝观众。",
+   "knees_feet": "双膝自然、双脚平贴台前平地。",
+   "ground_support": "三人双脚落地，无人上台，隔离锥立台面。",
+   "hand_object_contact": "鼓掌双手相贴，无穿模。",
+   "gaze_object_orientation": "视线互落彼此与舞台方向。"
+  }
+ ]
+}

@@ -1,0 +1,154 @@
+{
+  "status": "passed",
+  "actual_images_viewed": true,
+  "reviewed_at_utc": "2026-12-13T10:12:02.285038+00:00",
+  "plan_sha256": "acecc47e563f70aaba5f13f0a851b0b1e0c6f2cb441fe3fd3f79d6d6b67c1589",
+  "manifest_sha256": "d53acd62070a9f62b8aad1560c647395c1bad3f462af02aec833e243c6fdda09",
+  "pages": [
+    {
+      "page": 1,
+      "sha256": "fc917620a82f4112973c514eed25977721be3fb7651921ef85bc0accab209fe4",
+      "observation": "三块彩色节目块紧贴无空隙，主角指接缝皱眉，伙伴扶山形景片为难，小舞台框在右后；舞台带红帘、伙伴仅一手可见。",
+      "physical_evidence": "头颈转向排期板，右手指接缝左手垂落，伙伴手扶景片，两人双脚平贴地面，视线落板面。"
+    },
+    {
+      "page": 2,
+      "sha256": "77fde08346b7a93587e7e796392bda5a600df2f4044fed9e5628e3c9dec00002",
+      "observation": "伙伴沿三圆点轨迹带推山形景片，主角在轨迹外侧；主角手势偏低未掌心向下示轨，舞台成青绿檐框。",
+      "physical_evidence": "伙伴身体朝左双脚一前一后双手扶把手，主角双脚落地，景片底座贴地，视线朝伙伴与景片。"
+    },
+    {
+      "page": 3,
+      "sha256": "0fcac8d6f5ccc7ac7db56470504ef7491b7d8c6ab19c85be7aad71d14eba29c4",
+      "observation": "主角双手捧米白间隔块放向节目块，伙伴持小山景片；板面带网格，伙伴景片成扇形杆持，节目块已预分离。",
+      "physical_evidence": "头颈转向间隔块，双手捧块，伙伴一手持景片一手垂落，两人双脚平贴地面。"
+    },
+    {
+      "page": 4,
+      "sha256": "0e84f87e0178a2f07615b77f5bd736db6477f1125a3b5a2034956d1c7e3902ce",
+      "observation": "主角亲自沿轨迹推桥形景片，伙伴捧沙漏计时，小舞台在右；舞台偏小带粉帘，地面有小草丛。",
+      "physical_evidence": "身体朝右双脚一前一后，双手扶景片上沿，伙伴双手捧沙漏，景片底座贴地。"
+    },
+    {
+      "page": 5,
+      "sha256": "6891f8beb4df72e39459e62ab807c5e4f5323560a829b480109baeb9bec559e2",
+      "observation": "桥形与山形景片迎面停住留安全距离，主角举手停下，伙伴扶景片；表情偏笑非惊讶，左右手与分镜互换，轨迹仅虚线弧段。",
+      "physical_evidence": "两人各在景片外侧，无人站在两景片之间，双脚落地，景片底座贴地，视线相对。"
+    },
+    {
+      "page": 6,
+      "sha256": "4df049611de153aa725938ecd983a2921a8e3e4e34c528e14691fa8e4e604863",
+      "observation": "伙伴沿外圈推山形景片，主角扶桥形景片等待，两条轨迹可见；景片成三角带旋钮，左右各一舞台帘，轨迹前端汇合。",
+      "physical_evidence": "主角双脚落地一手扶景片，伙伴身体朝右双手推景片，路线不交叉，无人被夹。"
+    },
+    {
+      "page": 7,
+      "sha256": "efa36ec35939c0e33656a1f4399d9e770460fd3d361057bf8b78d51d54d4cb1b",
+      "observation": "三节目块两适中间隔块交替，主角量尺比量，伙伴捧沙漏，过长块靠右；量尺带刻度，伙伴偏小。",
+      "physical_evidence": "头颈转向板面，右手持尺左手垂落，伙伴双手捧沙漏，两人双脚平贴地面。"
+    },
+    {
+      "page": 8,
+      "sha256": "7a92fae0f45cb1412c2cfada49d67e8b9edc46a11efa161934ec0801d9a1b303",
+      "observation": "排期板横排五块交替，主角指块，幕面山桥影子，伙伴扶山形景片；指尖落绿色节目块邻间隔块，景片底座在舞台台面上。",
+      "physical_evidence": "右手指板左手垂落，伙伴双手扶景片，双脚落地，视线分别落板面与幕面。"
+    },
+    {
+      "page": 9,
+      "sha256": "48c5c3722ac7ce48469b539bac5330f23c92b571bee4bb123cf67116d4569e4e",
+      "observation": "主角双手扶深青书，伙伴指排期板五块交替，矮木桌承托；伙伴指尖近绿色块边缘，排期板偏小置桌上。",
+      "physical_evidence": "双手扶书下沿，伙伴一手指板一手垂落，两人双脚平贴地面，书板朝使用者。"
+    },
+    {
+      "page": 10,
+      "sha256": "c859dc0c2411f2abfcf27dd298c9294076f9846c259e5cf39895100056cbb1ab",
+      "observation": "空场侧幕两景片停稳，S形轨迹箭头，主角走起点扶间隔块模型，伙伴捧沙漏；非俯视成斜视，景片成矩形，间隔块成方块落地。",
+      "physical_evidence": "身体朝右双脚一前一后，右手触方块左手垂落，伙伴双手捧沙漏，双脚落地。"
+    }
+  ],
+  "transitions": [
+    {
+      "from": 1,
+      "to": 2,
+      "observation": "节目排满无空隙转景片路上也要花时间。"
+    },
+    {
+      "from": 2,
+      "to": 3,
+      "observation": "路程证据转切换也是工作的一部分。"
+    },
+    {
+      "from": 3,
+      "to": 4,
+      "observation": "核心判断转亲自走一遍实测。"
+    },
+    {
+      "from": 4,
+      "to": 5,
+      "observation": "实测推景转两景片迎面相遇。"
+    },
+    {
+      "from": 5,
+      "to": 6,
+      "observation": "迎面冲突转外圈与等待顺序。"
+    },
+    {
+      "from": 6,
+      "to": 7,
+      "observation": "顺序定好转间隙够用即可边界。"
+    },
+    {
+      "from": 7,
+      "to": 8,
+      "observation": "间隙边界转留位置下一幕准时。"
+    },
+    {
+      "from": 8,
+      "to": 9,
+      "observation": "准时结果转原著节奏配合意译。"
+    },
+    {
+      "from": 9,
+      "to": 10,
+      "observation": "来源归属转先走切换再定空隙兑现。"
+    }
+  ],
+  "criteria": {
+    "depth": {
+      "status": "passed",
+      "evidence": "第2页路程、第3页切换是工作、第5页迎面相遇、第6页外圈等待、第8页准时开始，证据支撑机制。"
+    },
+    "hook": {
+      "status": "passed",
+      "evidence": "第1页节目排满换场一眨眼，前3页交付路上花时间与切换是工作。"
+    },
+    "payoff": {
+      "status": "passed",
+      "evidence": "第10页先走一次切换再决定留多少空隙，S形轨迹与沙漏兑现首图。"
+    },
+    "anatomy": {
+      "status": "passed",
+      "evidence": "逐页头颈肩臂躯干骨盆膝脚协调，无多肢扭身，见mao_pose_review七项。"
+    },
+    "physical": {
+      "status": "passed",
+      "evidence": "景片贴地移动、底座承托、无人站在两景片之间或被板件挤夹，双脚落地。"
+    },
+    "continuity": {
+      "status": "passed",
+      "evidence": "排期板节目块间隔块、山桥景片、轨迹带、沙漏跨页身份一致，小偏差如实记录。"
+    },
+    "typography": {
+      "status": "passed",
+      "evidence": "final逐页文案与plan逐字核对一致，72字号两行，末行青绿，画小漫落款。"
+    },
+    "novelty": {
+      "status": "passed",
+      "evidence": "桌面纸影剧小舞台侧幕轨迹空场复位，避开近5期053至057载体，与030抓中心区分。 "
+    }
+  },
+  "defects": [],
+  "platform_preview": "pending",
+  "music_audition": "pending",
+  "published": false
+}

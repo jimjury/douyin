@@ -1,0 +1,140 @@
+{
+  "status": "passed",
+  "actual_images_viewed": true,
+  "plan_sha256": "b5395aeb01f54a9d55efd409206f24452e23b75d6fde8991a5cbaea0735bb072",
+  "manifest_sha256": "7af7a81df2c7026e0a0590c68a774c94788c6d79e81a9fb7b1255813fa292e69",
+  "pages": [
+    {
+      "page": 1,
+      "sha256": "558c0da5c01be456d5cea4abea00369527d02357e40114030b49ff3667a22109",
+      "observation": "面对湿木道的雨，深紫衣同伴要取消室外活动，小严想至少保留约定的开门时段。",
+      "physical_evidence": "两位成人都在蓝框玻璃内干地，双眼下方干净，原蓝预约卡与紫色闭伞落于不同支撑。"
+    },
+    {
+      "page": 2,
+      "sha256": "9c2fb53d904b949aed2fdaf83fdeb0515a2b64a9a0f07b29767c524dcac5c9d0",
+      "observation": "深紫衣同伴从门厅左侧指出，木道已经被雨淋湿。",
+      "physical_evidence": "窗外木面有纵向反光水迹，没有人踩湿道；改版没有先出现后面的来访者。"
+    },
+    {
+      "page": 3,
+      "sha256": "230277f1a8773954ca4d4976613dee021ec5493873f92b28ac09646919d60e0f",
+      "observation": "小严想到旧时间来的人可能找不到队伍，面向原门厅和预约卡说明。",
+      "physical_evidence": "深紫帘、蓝框与窗外无人的木道持续，原形固定鹭鸟模型和唯一闭伞都不在通行线。"
+    },
+    {
+      "page": 4,
+      "sha256": "45d5d26e229aa6b9bcf5beecdad404f14d823cffe825ae9db6467d18dc5d7712",
+      "observation": "穿芥黄衣的访客实际从室内门廊来到旧集合点，开口找队伍。",
+      "physical_evidence": "访客的包由带子受托，两位工作人员在干地内迎接，紫折伞仍只有架上那一把。"
+    },
+    {
+      "page": 5,
+      "sha256": "8561d5c96594e2dd535c01df3575e2fd9f72c198970ecc7aff8af34d07858ec0",
+      "observation": "在同桌并排说出两件担心，双方分别对应蓝卡与米卡。",
+      "physical_evidence": "两张薄卡完全平放、独立不重叠；同一鹭模型有固定椭圆底座，在桌内侧。"
+    },
+    {
+      "page": 6,
+      "sha256": "76a1f9821590d9359ebfd8580378a604efc444e9a91364eec778386de9fda86d",
+      "observation": "室外路线停掉，深紫衣留近室内入口，小严在已有独立观察台等候。",
+      "physical_evidence": "方桌、木凳和唯一椭圆基座都稳，旧木道还在玻璃后，门厅与之物理分开。"
+    },
+    {
+      "page": 7,
+      "sha256": "1595b87ac54386b359899b84b966d2808d7da8404b8153cac8e0432fe4331db9",
+      "observation": "芥黄衣访客愿意留下，站在干地和小严一起看固定的鹭鸟模型。",
+      "physical_evidence": "同一鹭鸟脚接椭圆底，人物脚落地没有接近窗外木面，紫色闭伞仍在铜架。"
+    },
+    {
+      "page": 8,
+      "sha256": "8194f661fd90923a4745efdc68e4e077daa11bbcfc8c3a4c469eed6e89936a0b",
+      "observation": "广角确认开放的是室内接待入口，工作人员仍在，选择留人的活动在另一内侧桌继续。",
+      "physical_evidence": "背后的湿道与参与者隔有墨蓝框固定玻璃；两张卡、同鹭、同一紫伞仍受托。"
+    }
+  ],
+  "transitions": [
+    {
+      "from": 1,
+      "to": 2,
+      "observation": "从门厅争归到湿木道的直接证据，不利用旁人走湿地制造危险。"
+    },
+    {
+      "from": 2,
+      "to": 3,
+      "observation": "雨天的户外条件已证实，随后说明室内集合未取消也有不同的安全理由。"
+    },
+    {
+      "from": 3,
+      "to": 4,
+      "observation": "从不一定看见临时改动的可能展成真的一位访客到场，原门厅和同样雨景不换。"
+    },
+    {
+      "from": 4,
+      "to": 5,
+      "observation": "由同一真实访客引出两项都想避免的损失，而非只以原词评价两方。"
+    },
+    {
+      "from": 5,
+      "to": 6,
+      "observation": "两张约束卡具体化为停户外却留集合点，同一门厅不搬走。"
+    },
+    {
+      "from": 6,
+      "to": 7,
+      "observation": "室内确实有一项不靠木道的观察，愿意留下的人才参与。"
+    },
+    {
+      "from": 7,
+      "to": 8,
+      "observation": "回到门与木道两个空间，保持同一深蓝窗及门厅实际安排。"
+    }
+  ],
+  "criteria": {
+    "depth": {
+      "status": "passed",
+      "evidence": "两种手段分别照顾同一类首次到场人的风险，共同关切改变方案但不是所有价值冲突的万用解。"
+    },
+    "hook": {
+      "status": "passed",
+      "evidence": "取消观鸟与至少开门同页起冲突，眼前木道确实淋湿。"
+    },
+    "payoff": {
+      "status": "passed",
+      "evidence": "停止室外走道但在原集合地点仍留人，出现愿意留下做室内辨鸟的到场者。"
+    },
+    "anatomy": {
+      "status": "passed",
+      "evidence": "逐页确认手在物品附近的实接触，双脚在干地，首图两侧眼下区域自然。"
+    },
+    "physical": {
+      "status": "passed",
+      "evidence": "人和雨隔在固定玻璃内外；伞架、淡橡木底座与纸卡有足够支撑。"
+    },
+    "continuity": {
+      "status": "passed",
+      "evidence": "墨蓝窗、深紫帘、两色卡、唯一伞和三位成人衣着清楚，访客不在到场页之前出现。"
+    },
+    "typography": {
+      "status": "passed",
+      "evidence": "实际手机缩图逐页检查三行高度、对比和字形，未压人物或实物。"
+    },
+    "novelty": {
+      "status": "passed",
+      "evidence": "不是为既有入口申请普遍改变，也不是保持各找各活动，而是将两种做法对照同一组需要避免的危险。"
+    }
+  },
+  "defects": [
+    {
+      "status": "closed",
+      "resolution": "首版第二页误生已到场的访客，移除后保留空湿木道与听到建议的人，确保到场发生在第四页。"
+    }
+  ],
+  "publication_checks": {
+    "platform_preview": "pending",
+    "ai_disclosure": "pending",
+    "music_license": "pending",
+    "music_audition": "pending"
+  },
+  "published": false
+}

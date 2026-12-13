@@ -1,0 +1,117 @@
+{
+ "status": "passed",
+ "manifest_sha256": "f5e78f1b051e6497d4d7decc4c61bbc3b28f36c2a792d4321781cdca3f5eb497",
+ "scope": "Actual observations only; not generated from prompts.",
+ "pages": [
+  {
+   "page": 1,
+   "sha256": "85898658e55879ad48afa4aa1787fd91f8f0b33a88f3bf22bc042aa90f468734",
+   "head_neck": "头颈转向左侧确认板，自信笑，与躯干协调。",
+   "shoulders_arms": "右臂握粗笔触板，左手垂落；伙伴双手抱木箱，无多肢。",
+   "torso_pelvis": "躯干骨盆朝观众偏左，重心双脚之间。",
+   "knees_feet": "两人双膝自然、双脚平贴地面。",
+   "ground_support": "双脚完整落地，画架桌腿落地。",
+   "hand_object_contact": "手指握笔与抱箱真实接触。",
+   "gaze_object_orientation": "视线落确认板三图形，板面无字。"
+  },
+  {
+   "page": 2,
+   "sha256": "d56a84b47b9e9d87b05d51c215400bb170eddb2c2fa0da664e44325cda3d076c",
+   "head_neck": "头颈转向方形接件，眉皱。",
+   "shoulders_arms": "右指投影机圆座、左掌托向；伙伴双手捧接件。",
+   "torso_pelvis": "躯干骨盆朝伙伴偏观众。",
+   "knees_feet": "两人双膝自然、双脚平贴地面。",
+   "ground_support": "双脚落地，矮桌四腿落地。",
+   "hand_object_contact": "伙伴手指扣接件真实接触。",
+   "gaze_object_orientation": "视线落接件与圆座，旗面无字。"
+  },
+  {
+   "page": 3,
+   "sha256": "a71a3a93cee8ad1cf31425ce688f028bb105b0bed2697df6e6008a3a8f20a99a",
+   "head_neck": "头颈转向空白今日牌，表情认真。",
+   "shoulders_arms": "一手指成功牌、一掌挡今日牌；伙伴双手交握。",
+   "torso_pelvis": "躯干骨盆朝观众。",
+   "knees_feet": "两人双膝自然、双脚平贴地面。",
+   "ground_support": "双脚落地，挂架与画架落地。",
+   "hand_object_contact": "双手不触物，无融合。",
+   "gaze_object_orientation": "视线落今日牌，牌面空白。"
+  },
+  {
+   "page": 4,
+   "sha256": "5e1b74a965181308f05f60cb78102a4331029a53ee764689975d35f2dc56114a",
+   "head_neck": "头颈转向桌上接件，专注。",
+   "shoulders_arms": "双臂分指圆窗与接件；伙伴右手扶支架。",
+   "torso_pelvis": "躯干骨盆朝观众。",
+   "knees_feet": "两人双膝自然、双脚平贴地面。",
+   "ground_support": "双脚落地，桌与支架落地。",
+   "hand_object_contact": "伙伴手指扶支架真实接触。",
+   "gaze_object_orientation": "视线落接件，圆窗透光。"
+  },
+  {
+   "page": 5,
+   "sha256": "309e30bc9781c198436b2c0ec240fda7df96529d4d986acc5d4907a6b5b9007c",
+   "head_neck": "头颈低向接件，眉皱抿嘴。",
+   "shoulders_arms": "右手捏方接件、左手扶桌沿；伙伴双掌停下。",
+   "torso_pelvis": "躯干前倾骨盆朝观众偏右。",
+   "knees_feet": "两人双膝自然、双脚平贴地面。",
+   "ground_support": "双脚落地，桌面圆盘平放。",
+   "hand_object_contact": "手指捏接件与扶桌沿真实接触。",
+   "gaze_object_orientation": "视线落方接件与圆盘。"
+  },
+  {
+   "page": 6,
+   "sha256": "594ba71ff812b392ca28794b413e6a00b437bf5907358fba169d9e1a2196562f",
+   "head_neck": "头颈转向确认板，平静微笑。",
+   "shoulders_arms": "右指方框、左手垂落；伙伴右指板面。",
+   "torso_pelvis": "躯干骨盆朝观众偏右。",
+   "knees_feet": "两人双膝自然、双脚平贴地面。",
+   "ground_support": "双脚落地，画架三腿落地。",
+   "hand_object_contact": "双手指人不触板，无融合。",
+   "gaze_object_orientation": "视线落三图形与空方框。"
+  },
+  {
+   "page": 7,
+   "sha256": "2b94ede2c891af448ca6bef0e8a8e382c13787799d5ed1c7ce433ccef9a46d37",
+   "head_neck": "头颈转向投影机，专注微皱。",
+   "shoulders_arms": "一手握曲柄、一手触机身侧；伙伴双手垂落。",
+   "torso_pelvis": "躯干骨盆朝观众偏右。",
+   "knees_feet": "两人双膝自然、双脚平贴地面。",
+   "ground_support": "双脚落地，投影机平放桌面。",
+   "hand_object_contact": "手指握曲柄真实接触。",
+   "gaze_object_orientation": "视线落投影机镜头转接环。"
+  },
+  {
+   "page": 8,
+   "sha256": "1b75804a756eb6e2679cc3246476fbd7c1a94143c21439ee8db2a91d1be45f46",
+   "head_neck": "头颈转向幕布光斑，释然笑。",
+   "shoulders_arms": "一手握曲柄、一手指向光斑；伙伴双手交握。",
+   "torso_pelvis": "躯干骨盆朝观众偏右。",
+   "knees_feet": "两人双膝自然、双脚平贴地面。",
+   "ground_support": "双脚落地，幕布支架落地。",
+   "hand_object_contact": "手指握曲柄真实接触。",
+   "gaze_object_orientation": "视线落光斑山形太阳。"
+  },
+  {
+   "page": 9,
+   "sha256": "6440bab5897e32b6f769dc5e7681ef15c8eed7651fbcf60919fff1eba44a9116",
+   "head_neck": "头颈低向书页，专注。",
+   "shoulders_arms": "双手捧书两侧；伙伴双手垂落。",
+   "torso_pelvis": "躯干骨盆朝观众偏右。",
+   "knees_feet": "两人双膝自然、双脚平贴地面。",
+   "ground_support": "双脚落地，画架桌腿落地。",
+   "hand_object_contact": "手指扣书封真实接触，书页朝主角。",
+   "gaze_object_orientation": "视线落书页，伙伴视线落主角。"
+  },
+  {
+   "page": 10,
+   "sha256": "a02e567925ae61842082ee1534a76820aa7e5d87a37acc46283307701c1d9e49",
+   "head_neck": "头颈转向幕布光斑，自信笑。",
+   "shoulders_arms": "右指光斑、左手垂落；伙伴右手竖拇指。",
+   "torso_pelvis": "躯干骨盆朝观众偏右。",
+   "knees_feet": "两人双膝自然、双脚平贴地面。",
+   "ground_support": "双脚落地，幕布垂落近地。",
+   "hand_object_contact": "双手不触物，无融合。",
+   "gaze_object_orientation": "视线落光斑，确认板三对勾。"
+  }
+ ]
+}

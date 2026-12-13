@@ -1,0 +1,78 @@
+{
+  "status": "passed",
+  "actual_images_viewed": true,
+  "plan_sha256": "c3eec32955cb38b31a767f8636b7376f81d13552c91c6a6f54d1dd6c7bd2d65c",
+  "manifest_sha256": "cd0b743f2081cd088d86a6202a783a3ff0a52808b49b7a5e6f780eb32b97852f",
+  "pages": [
+    {
+      "page": 1,
+      "sha256": "d4124e7e150bec632cf0f8417a308fdc95ed7d3d9eb60b0babd33dace4e480d2"
+    },
+    {
+      "page": 2,
+      "sha256": "16f01598da8896cddc9f8e6aacf2a98c1c9618239ccc88f3bc8520dbb9192309"
+    },
+    {
+      "page": 3,
+      "sha256": "7bb3151757b4a3d7997ee7c4caaa12e38776ae133d19d0ed4b9b816471d4587b"
+    },
+    {
+      "page": 4,
+      "sha256": "341aafc6ae8a785952a1ea9f1c377a30c6128faf1af6b0b50c01019fb9903273"
+    },
+    {
+      "page": 5,
+      "sha256": "d59bf13eda8db10a703976cb3afc96926b8a6e5129ae18129c1b0c7fe6cb16ee"
+    },
+    {
+      "page": 6,
+      "sha256": "640118b84903360229e1a82f6de91699e9859eda3945dd384d0f09be09bfa8fb"
+    },
+    {
+      "page": 7,
+      "sha256": "0c514b40462bb877ff5e296dd554574c7d039ffb31d524ded4acd969175c4cf7"
+    },
+    {
+      "page": 8,
+      "sha256": "15c59e673d09577bbf75a5b02c81fb0b91d5868cc1d42c9b04f976f4ad14fbee"
+    },
+    {
+      "page": 9,
+      "sha256": "82d1705b31d296a6611d181d4845fc23ad7bd3487fb18e16e155d8e134b26d95"
+    }
+  ],
+  "transitions": [
+    {
+      "from": 1,
+      "to": 2
+    },
+    {
+      "from": 2,
+      "to": 3
+    },
+    {
+      "from": 3,
+      "to": 4
+    },
+    {
+      "from": 4,
+      "to": 5
+    },
+    {
+      "from": 5,
+      "to": 6
+    },
+    {
+      "from": 6,
+      "to": 7
+    },
+    {
+      "from": 7,
+      "to": 8
+    },
+    {
+      "from": 8,
+      "to": 9
+    }
+  ]
+}

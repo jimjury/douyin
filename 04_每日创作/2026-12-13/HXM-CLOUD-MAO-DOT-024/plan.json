@@ -1,0 +1,377 @@
+{
+  "id": "HXM-CLOUD-MAO-DOT-024",
+  "title": "把语气写狠一点，不能替论证补上一条证据",
+  "source_topic_id": "MAO-DOT-024",
+  "status": "draft",
+  "editorial": {
+    "topic_key": "MAO-DOT-024",
+    "reader_problem": "用不容质疑的语气掩盖理由不足",
+    "central_claim": "区分坚定表达与封堵追问，以可核依据承担结论",
+    "mechanism": "语气强度不增加证据：把质疑改写成可回答问题，补可核事实与推断边界，态度才有依据承担。",
+    "transfer": "提醒同伴改流程时不靠加重语气，先给出出错记录与影响，再明确必须改的底线。",
+    "boundary": "涉及事实和基本底线可明确，不要求对伤害迁就或无限争论",
+    "content_positioning": {
+      "primary_pillar": "阅读与经典启发",
+      "secondary_pillars": [
+        "独立思考"
+      ],
+      "growth_problem": "用不容质疑语气掩盖理由不足。",
+      "reader_change": "区分坚定表达与封堵追问，用依据承担结论。",
+      "positive_value_evidence": "第4页补可核事实，第6页保留有依据态度。"
+    },
+    "tag_selection": [
+      {
+        "tag": "毛选",
+        "evidence": "第8页篇名意译"
+      },
+      {
+        "tag": "独立思考",
+        "evidence": "第3-4页把疑问变问题补依据"
+      },
+      {
+        "tag": "表达方法",
+        "evidence": "第5-7页删承诺保留态度邀质疑"
+      }
+    ]
+  },
+  "scenes": [
+    {
+      "id": "A",
+      "types": "倡议稿阅读角与返场",
+      "world": "珊瑚色阅读角，两份稿纸与一盏台灯，圆桌。"
+    },
+    {
+      "id": "B",
+      "types": "证据卡说明",
+      "world": "桌面俯拍事实卡、推断卡、承诺卡三类图形。"
+    },
+    {
+      "id": "C",
+      "types": "原著阅读",
+      "world": "杏色阅读台素册。"
+    }
+  ],
+  "props": [
+    {
+      "id": "drafts",
+      "identity": "两份稿纸：一份满是红色惊叹图形，一份留白"
+    },
+    {
+      "id": "cards",
+      "identity": "三类卡：眼睛事实卡、箭头推断卡、星形承诺卡"
+    },
+    {
+      "id": "lamp",
+      "identity": "一盏黄色台灯"
+    }
+  ],
+  "pages": [
+    {
+      "page": 1,
+      "lines": [
+        "稿子越改越狠，",
+        "理由却一条没多。",
+        "读者只剩不敢问。"
+      ],
+      "scene_id": "A",
+      "scene": "全景。青年站圆桌旁，桌上稿纸满是红色惊叹图形，他双手撑桌表情强硬；台灯亮，另一份留白稿在旁。",
+      "reader_gain": "问题成立：强度替代证据。",
+      "next_reason": "读者的问题去了哪里？",
+      "deletion_cost": "删掉失去具体误操作。",
+      "protagonist_visible": true,
+      "props": [
+        "drafts",
+        "lamp"
+      ]
+    },
+    {
+      "page": 2,
+      "lines": [
+        "有人问了一句，",
+        "就被说成不够上进。",
+        "疑问变成了罪名。"
+      ],
+      "scene_id": "A",
+      "scene": "朋友坐桌对面举手欲问，青年转身摆手制止；朋友表情委屈，稿纸在桌中。",
+      "reader_gain": "封堵追问的代价可见。",
+      "next_reason": "疑问本身能不能被改写？",
+      "deletion_cost": "没有受害反应，危害抽象。",
+      "protagonist_visible": true,
+      "props": [
+        "drafts"
+      ]
+    },
+    {
+      "page": 3,
+      "lines": [
+        "把疑问改一改：",
+        "到底哪一步没证据？",
+        "问题就能回答了。"
+      ],
+      "scene_id": "B",
+      "scene": "俯拍：问号图形卡旁放眼睛事实卡与箭头推断卡，两卡分开，问号卡被翻到背面空白。",
+      "reader_gain": "质疑转成可核问题。",
+      "next_reason": "哪些是事实，哪些只是推断？",
+      "deletion_cost": "删掉方法只剩别吓人。",
+      "protagonist_visible": false,
+      "props": [
+        "cards"
+      ]
+    },
+    {
+      "page": 4,
+      "lines": [
+        "补上能核实的，",
+        "标明只是推断的。",
+        "结论才站得住。"
+      ],
+      "scene_id": "B",
+      "scene": "俯拍事实卡在左、推断卡在右，中间一条细线连接，星形承诺卡被推到边缘。",
+      "reader_gain": "证据分层承担结论。",
+      "next_reason": "站不住的承诺怎么办？",
+      "deletion_cost": "没有分层，补证据仍含糊。",
+      "protagonist_visible": false,
+      "props": [
+        "cards"
+      ]
+    },
+    {
+      "page": 5,
+      "lines": [
+        "不成立的承诺，",
+        "就老实删掉。",
+        "少一句，多一分可信。"
+      ],
+      "scene_id": "A",
+      "scene": "青年坐桌前双手把星形承诺卡撕成两半放进回收盒，表情释然；台灯光暖。",
+      "reader_gain": "删承诺是表达责任。",
+      "next_reason": "删完以后态度还在吗？",
+      "deletion_cost": "删掉会误以为补证据即可保留一切。",
+      "protagonist_visible": true,
+      "props": [
+        "cards",
+        "lamp"
+      ]
+    },
+    {
+      "page": 6,
+      "lines": [
+        "有依据的态度，",
+        "反而更坚定。",
+        "不必靠吓人撑场。"
+      ],
+      "scene_id": "A",
+      "scene": "青年站直单手轻按稿纸，神情平静坚定，朋友在旁点头；红惊叹稿已翻面。",
+      "reader_gain": "坚定与封口被区分。",
+      "next_reason": "质疑还能怎样进来？",
+      "deletion_cost": "没有这页容易把温和当软弱。",
+      "protagonist_visible": true,
+      "props": [
+        "drafts"
+      ]
+    },
+    {
+      "page": 7,
+      "lines": [
+        "欢迎你来质疑，",
+        "请落在具体论据上。",
+        "我们一起核。"
+      ],
+      "scene_id": "A",
+      "scene": "青年与朋友并排看桌上事实卡，青年手指轻点卡面，朋友拿放大镜看，合作气氛。",
+      "reader_gain": "邀请质疑落到论据。",
+      "next_reason": "原著怎样看装腔作势？",
+      "deletion_cost": "删掉开放性只停在作者自省。",
+      "protagonist_visible": true,
+      "props": [
+        "cards"
+      ]
+    },
+    {
+      "page": 8,
+      "lines": [
+        "读《反对党八股》，",
+        "我学到靠说理，",
+        "不靠装样子吓人。"
+      ],
+      "scene_id": "C",
+      "scene": "阅读台青年坐凳扶素册，认真，脚平放。",
+      "reader_gain": "意译归属，这是本页给读者的新增理解。",
+      "next_reason": "回到圆桌怎样收尾？",
+      "deletion_cost": "删掉来源界线，删掉会损失本页的推进作用。",
+      "protagonist_visible": true,
+      "props": []
+    },
+    {
+      "page": 9,
+      "lines": [
+        "有力量的文字，",
+        "也愿意说明为什么。",
+        "语气服从证据。"
+      ],
+      "scene_id": "A",
+      "scene": "返场圆桌，青年把事实卡放在稿纸上方，台灯下神情笃定，朋友竖拇指。",
+      "reader_gain": "末页兑现，这是本页给读者的新增理解。",
+      "next_reason": "下次加重语气前先补一条证据。",
+      "deletion_cost": "没有返场问题未闭合。",
+      "protagonist_visible": true,
+      "props": [
+        "drafts",
+        "cards",
+        "lamp"
+      ]
+    }
+  ],
+  "story_review": {
+    "status": "passed",
+    "manual_read": true,
+    "hook_candidates": [
+      {
+        "id": "A",
+        "lines": [
+          "稿子越改越狠，",
+          "理由却一条没多。",
+          "读者只剩不敢问。"
+        ],
+        "why": "语气与证据反差同屏。"
+      },
+      {
+        "id": "B",
+        "lines": [
+          "语气加重以后，",
+          "论证会自己变强吗？"
+        ],
+        "why": "提问清楚但无现场。"
+      },
+      {
+        "id": "C",
+        "lines": [
+          "坚定不是封口，",
+          "是敢把依据摆出来。"
+        ],
+        "why": "判断先行少过程。"
+      }
+    ],
+    "selected_hook_id": "A",
+    "beats": [
+      {
+        "page": 1,
+        "reader_gain": "问题成立：强度替代证据。",
+        "next_reason": "读者的问题去了哪里？",
+        "deletion_cost": "删掉失去具体误操作。"
+      },
+      {
+        "page": 2,
+        "reader_gain": "封堵追问的代价可见。",
+        "next_reason": "疑问本身能不能被改写？",
+        "deletion_cost": "没有受害反应，危害抽象。"
+      },
+      {
+        "page": 3,
+        "reader_gain": "质疑转成可核问题。",
+        "next_reason": "哪些是事实，哪些只是推断？",
+        "deletion_cost": "删掉方法只剩别吓人。"
+      },
+      {
+        "page": 4,
+        "reader_gain": "证据分层承担结论。",
+        "next_reason": "站不住的承诺怎么办？",
+        "deletion_cost": "没有分层，补证据仍含糊。"
+      },
+      {
+        "page": 5,
+        "reader_gain": "删承诺是表达责任。",
+        "next_reason": "删完以后态度还在吗？",
+        "deletion_cost": "删掉会误以为补证据即可保留一切。"
+      },
+      {
+        "page": 6,
+        "reader_gain": "坚定与封口被区分。",
+        "next_reason": "质疑还能怎样进来？",
+        "deletion_cost": "没有这页容易把温和当软弱。"
+      },
+      {
+        "page": 7,
+        "reader_gain": "邀请质疑落到论据。",
+        "next_reason": "原著怎样看装腔作势？",
+        "deletion_cost": "删掉开放性只停在作者自省。"
+      },
+      {
+        "page": 8,
+        "reader_gain": "意译归属，这是本页给读者的新增理解。",
+        "next_reason": "回到圆桌怎样收尾？",
+        "deletion_cost": "删掉来源界线，删掉会损失本页的推进作用。"
+      },
+      {
+        "page": 9,
+        "reader_gain": "末页兑现，这是本页给读者的新增理解。",
+        "next_reason": "下次加重语气前先补一条证据。",
+        "deletion_cost": "没有返场问题未闭合。"
+      }
+    ],
+    "depth_review": {
+      "default_belief": "语气越狠，观点越有力量。",
+      "mechanism": "语气强度不增加证据：把质疑改写成可回答问题，补可核事实与推断边界，态度才有依据承担。",
+      "evidence_chain": [
+        {
+          "pages": [
+            2,
+            3,
+            4
+          ],
+          "observation": "疑问被当罪名；改写成哪步没证据后可分事实推断。",
+          "inference": "封堵追问掩盖的是证据缺口。"
+        },
+        {
+          "pages": [
+            5,
+            6,
+            7
+          ],
+          "observation": "删不成立承诺后态度更坚定，质疑可落在论据。",
+          "inference": "力量来自可核依据而非吓人。"
+        }
+      ],
+      "transfer_test": {
+        "different_context": "提醒同伴改流程。",
+        "application": "提醒同伴改流程时不靠加重语气，先给出出错记录与影响，再明确必须改的底线。"
+      },
+      "boundary": "事实与基本底线可明确，不要求对伤害迁就或无限争论。"
+    },
+    "page_budget": {
+      "page_count": 9,
+      "why_this_length": "改狠、封口、改写疑问、分层、删承诺、坚定、邀质疑、来源、兑现九页。",
+      "merge_check": "事实推断合并一页分栏。",
+      "expansion_check": "保留边界与来源，避免把坚定误作软弱。"
+    }
+  },
+  "published": false,
+  "visual_world": {
+    "world_key": "coral_reading_corner_two_drafts_lamp",
+    "event_key": "tone_replaced_by_checkable_evidence",
+    "primary_setting": "珊瑚阅读角圆桌台灯两份倡议稿",
+    "core_props": [
+      "惊叹稿",
+      "三类证据卡",
+      "台灯"
+    ],
+    "composition_signatures": [
+      "红惊叹压稿",
+      "疑问变问题卡",
+      "事实推断分栏",
+      "删星形承诺",
+      "返场平静坚定"
+    ]
+  },
+  "series_id": "HXM-MAO-CARTOON-V1",
+  "character_id": "CHAR-XIAOHE-CARTOON-V1",
+  "narrative_mode": "multi_scene_explanatory_visual_metaphors",
+  "primary_source": {
+    "id": "S05",
+    "title": "反对党八股",
+    "url": "https://www.marxists.org/chinese/maozedong/marxist.org-chinese-mao-19420208.htm",
+    "volume": 3,
+    "date": "1942-02-08",
+    "locator": "表达态度与说理责任"
+  }
+}

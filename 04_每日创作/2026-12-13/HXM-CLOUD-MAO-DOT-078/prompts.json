@@ -1,0 +1,213 @@
+{
+  "scope": "每页采用图真实提示词与参考记录；9页均R001采用、无淘汰件。每次生图真实传入赭黄短身参考图。工具未返回 model/seed/task_id，留 null。",
+  "pages": [
+    {
+      "page": 1,
+      "tool": "media.image_gen",
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "prompt": "近方形构图，暖白纸底，细腻彩铅手绘插画，柔和纸纹。第一张参考图是主角人物身份与画风参考：同一位约3到3.5头身的短身青年，C形额卷黑色短发、圆眼、圆脸带腮红，穿赭黄色无帽无口袋卫衣和米白内领、深青色卷边长裤、米白低帮帆布鞋带深青鞋头；严格保持脸、发型、比例和服装，不要变成高个子或儿童，不要背包。同伴棕色短发、浅绿外套、米白长裤，同样约3到3.5头身短身卡通，与主角明显不同。人物全身入镜、双脚真实支撑地面、柔和落地阴影，手与物体真实接触，无悬浮物。牌面只用山形、箭头和色块图示，绝不出现伪文字。画面中绝对不要出现任何文字、字母、数字或水印。山地步道观景平台：木栏杆后远山与松树，平台一侧立一块无字木质路线牌，牌面只有山形和粗箭头色块图示；赭黄卫衣主角站在路线牌旁，一手沿牌面箭头依次点过，一手叉腰，自信讲述；浅绿外套同伴站在旁侧抱臂听他讲。恰好两个人、一个路线牌、一段木栏杆，无文字无数字。",
+      "input_refs": [
+        {
+          "path": "09_系列/毛选解读_卡通青年/02_资产/人物/CHAR-XIAOHE-CARTOON-V1/reference.png",
+          "sha256": "ef04419f6c26081269bc72eb954b0fd40f24e4783cbc42e46c7b3e7d9794381f"
+        }
+      ],
+      "time": null,
+      "attempt": "R001",
+      "adopted": true,
+      "runs_file": "runs/R001-page01.webp",
+      "original_return_filename": "media-generation-3-3-5-c-3-3-5-0-c0ff0181-a74c-4b9b-a119-7b456393a0a4.webp",
+      "protagonist_visible": true,
+      "runs_sha256": "318fb3aeb923294c5edac128d86c60e86db2cda7ca60540f8593a553fa754e0f",
+      "output_path": "raw/01.png",
+      "output_sha256": "d148862a02fa8ad12a70a5d3f319cd3d26dbaba99afe105a1f4c5c154c8e6988"
+    },
+    {
+      "page": 2,
+      "tool": "media.image_gen",
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "prompt": "近方形构图，暖白纸底，细腻彩铅手绘插画，柔和纸纹。第一张参考图是主角人物身份与画风参考：同一位约3到3.5头身的短身青年，C形额卷黑色短发、圆眼、圆脸带腮红，穿赭黄色无帽无口袋卫衣和米白内领、深青色卷边长裤、米白低帮帆布鞋带深青鞋头；严格保持脸、发型、比例和服装，不要变成高个子或儿童，不要背包。同伴棕色短发、浅绿外套、米白长裤，同样约3到3.5头身短身卡通，与主角明显不同。人物全身入镜、双脚真实支撑地面、柔和落地阴影，手与物体真实接触，无悬浮物。牌面只用山形、箭头和色块图示，绝不出现伪文字。画面中绝对不要出现任何文字、字母、数字或水印。山地步道观景平台近景：无字木质路线牌只有山形和粗箭头色块图示，背景木栏杆与远山松树；浅绿外套同伴一手指向路线牌、一手摊开追问，眉毛挑起；赭黄卫衣主角双手停在半空、嘴巴微张愣住，视线落在路线牌上。恰好两个人、一个路线牌，无文字无数字。",
+      "input_refs": [
+        {
+          "path": "09_系列/毛选解读_卡通青年/02_资产/人物/CHAR-XIAOHE-CARTOON-V1/reference.png",
+          "sha256": "ef04419f6c26081269bc72eb954b0fd40f24e4783cbc42e46c7b3e7d9794381f"
+        }
+      ],
+      "time": null,
+      "attempt": "R001",
+      "adopted": true,
+      "runs_file": "runs/R001-page02.webp",
+      "original_return_filename": "media-generation-3-3-5-c-3-3-5-0-3069d146-9fc7-4f15-81c5-0ad9d290b6aa.webp",
+      "protagonist_visible": true,
+      "runs_sha256": "6355efd7006958a7731f0fb3efae743cffdf646bfbddf5351b8a0b0e18d21324",
+      "output_path": "raw/02.png",
+      "output_sha256": "c7463427c8d4bb1f1c63c7d01f6774e718b621294e8a0eef3cb1dbb615042da5"
+    },
+    {
+      "page": 3,
+      "tool": "media.image_gen",
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "prompt": "近方形构图，暖白纸底，细腻彩铅手绘插画，柔和纸纹。第一张参考图是主角人物身份与画风参考：同一位约3到3.5头身的短身青年，C形额卷黑色短发、圆眼、圆脸带腮红，穿赭黄色无帽无口袋卫衣和米白内领、深青色卷边长裤、米白低帮帆布鞋带深青鞋头；严格保持脸、发型、比例和服装，不要变成高个子或儿童，不要背包。同伴棕色短发、浅绿外套、米白长裤，同样约3到3.5头身短身卡通，与主角明显不同。人物全身入镜、双脚真实支撑地面、柔和落地阴影，手与物体真实接触。画面中绝对不要出现任何文字、字母、数字或水印。推导链图解场景：暖白背景中横排四块圆角色块砖，由三支粗箭头依次相连，第一块是空心浅灰色砖块、块面只有一个大问号图形符号，后面三块是实心深青色砖块；四块砖由下方一条浅木长托架支撑落地。赭黄卫衣主角站在链左侧，一手扶住空心第一块，一手指向后面的实心块，表情恍然；浅绿外套同伴站在右侧看着这条链。恰好两个人、四块色块砖、三支箭头、一个木托架，无文字无数字，问号图形符号除外。",
+      "input_refs": [
+        {
+          "path": "09_系列/毛选解读_卡通青年/02_资产/人物/CHAR-XIAOHE-CARTOON-V1/reference.png",
+          "sha256": "ef04419f6c26081269bc72eb954b0fd40f24e4783cbc42e46c7b3e7d9794381f"
+        }
+      ],
+      "time": null,
+      "attempt": "R001",
+      "adopted": true,
+      "runs_file": "runs/R001-page03.webp",
+      "original_return_filename": "media-generation-3-3-5-c-3-3-5-0-aa5957a5-15cd-4ace-a609-0adf6badfa57.webp",
+      "protagonist_visible": true,
+      "runs_sha256": "45bb944fe81eb837ada35f815f7df2d268c843e695c5dd4091abde0b48c0dd05",
+      "output_path": "raw/03.png",
+      "output_sha256": "54a702d372ecb9e3016615d8df68a4b79a0ae53e4841322457c2d5036fcc7e6f"
+    },
+    {
+      "page": 4,
+      "tool": "media.image_gen",
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "prompt": "近方形构图，暖白纸底，细腻彩铅手绘插画，柔和纸纹。第一张参考图是主角人物身份与画风参考：同一位约3到3.5头身的短身青年，C形额卷黑色短发、圆眼、圆脸带腮红，穿赭黄色无帽无口袋卫衣和米白内领、深青色卷边长裤、米白低帮帆布鞋带深青鞋头；严格保持脸、发型、比例和服装，不要变成高个子或儿童，不要背包。同伴棕色短发、浅绿外套、米白长裤，同样约3到3.5头身短身卡通，与主角明显不同。人物全身入镜、双脚真实支撑地面、柔和落地阴影，手与物体真实接触，无悬浮物。牌面只用图形图示，绝不出现伪文字。画面中绝对不要出现任何文字、字母、数字或水印。虚构山地步道接驳点：空停车坪入口横拦一个红白条纹路障、两端支脚落地，路障旁立一块无字告示牌，牌面只画一辆小接驳车图形加一道红色斜杠；赭黄卫衣主角站在路障外侧，一手扶路障横杆，一手指向告示牌，表情错愕；浅绿外套同伴站在旁侧双手摊开。背景松林与山坡。恰好两个人、一个路障、一个告示牌，无文字无数字，人物不翻越路障。",
+      "input_refs": [
+        {
+          "path": "09_系列/毛选解读_卡通青年/02_资产/人物/CHAR-XIAOHE-CARTOON-V1/reference.png",
+          "sha256": "ef04419f6c26081269bc72eb954b0fd40f24e4783cbc42e46c7b3e7d9794381f"
+        }
+      ],
+      "time": null,
+      "attempt": "R001",
+      "adopted": true,
+      "runs_file": "runs/R001-page04.webp",
+      "original_return_filename": "media-generation-3-3-5-c-3-3-5-0-07e418bd-2746-4471-91d1-779e4d249f06.webp",
+      "protagonist_visible": true,
+      "runs_sha256": "dc5b35592f0ceb3bc6a6127fb27a68cfed5e5fc6c78be550bd7b8ac8301bd445",
+      "output_path": "raw/04.png",
+      "output_sha256": "670f710a48744c7ebe8a08e1ca069c1831f00a7162b38cd5468388131df4f271"
+    },
+    {
+      "page": 5,
+      "tool": "media.image_gen",
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "prompt": "近方形构图，暖白纸底，细腻彩铅手绘插画，柔和纸纹。第一张参考图是主角人物身份与画风参考：同一位约3到3.5头身的短身青年，C形额卷黑色短发、圆眼、圆脸带腮红，穿赭黄色无帽无口袋卫衣和米白内领、深青色卷边长裤、米白低帮帆布鞋带深青鞋头；严格保持脸、发型、比例和服装，不要变成高个子或儿童，不要背包。同伴棕色短发、浅绿外套、米白长裤，同样约3到3.5头身短身卡通，与主角明显不同。人物全身入镜、双脚真实支撑地面、柔和落地阴影，手与物体真实接触。画面中绝对不要出现任何文字、字母、数字或水印。推导链图解场景：暖白背景中一条浅木长托架落地，托架上横排四块圆角色块砖由三支粗箭头依次相连，后面三块是实心深青色砖块；赭黄卫衣主角站在链左侧，双手把第一块空心浅灰色砖块（块面只有一个大问号图形符号）轻轻托起端详，表情认真复盘；浅绿外套同伴站在右侧一手指向这块空心砖讲述。恰好两个人、四块色块砖、三支箭头、一个木托架，无文字无数字，问号图形符号除外。",
+      "input_refs": [
+        {
+          "path": "09_系列/毛选解读_卡通青年/02_资产/人物/CHAR-XIAOHE-CARTOON-V1/reference.png",
+          "sha256": "ef04419f6c26081269bc72eb954b0fd40f24e4783cbc42e46c7b3e7d9794381f"
+        }
+      ],
+      "time": null,
+      "attempt": "R001",
+      "adopted": true,
+      "runs_file": "runs/R001-page05.webp",
+      "original_return_filename": "media-generation-3-3-5-c-3-3-5-0-3c368afd-8f06-4900-bdbd-f3f5468748fc.webp",
+      "protagonist_visible": true,
+      "runs_sha256": "147155571490809d65af89e651bb2111ca8f8ba62d17eb2ad4f6bb29e2c4e96f",
+      "output_path": "raw/05.png",
+      "output_sha256": "bdbb212ec9db2febf74215c4fc2f4782983221b447062517569006d243a3efeb"
+    },
+    {
+      "page": 6,
+      "tool": "media.image_gen",
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "prompt": "近方形构图，暖白纸底，细腻彩铅手绘插画，柔和纸纹。第一张参考图是主角人物身份与画风参考：同一位约3到3.5头身的短身青年，C形额卷黑色短发、圆眼、圆脸带腮红，穿赭黄色无帽无口袋卫衣和米白内领、深青色卷边长裤、米白低帮帆布鞋带深青鞋头；严格保持脸、发型、比例和服装，不要变成高个子或儿童，不要背包。同伴棕色短发、浅绿外套、米白长裤，同样约3到3.5头身短身卡通，与主角明显不同。人物全身入镜、双脚真实支撑地面、柔和落地阴影，手与物体真实接触，无悬浮物。卡片和牌面只用图形图示，绝不出现伪文字。画面中绝对不要出现任何文字、字母、数字或水印。虚构山地步道接驳点告示牌前：背景红白路障横拦入口、无字告示牌只画接驳车图形加红色斜杠、松林山坡；赭黄卫衣主角双手依次举起三张无字前提卡，卡面分别只画小接驳车、步道、太阳图形符号；浅绿外套同伴一手指向接驳车卡、一手扶告示牌立柱。恰好两个人、三张前提卡、一个告示牌、一个路障，无文字无数字。",
+      "input_refs": [
+        {
+          "path": "09_系列/毛选解读_卡通青年/02_资产/人物/CHAR-XIAOHE-CARTOON-V1/reference.png",
+          "sha256": "ef04419f6c26081269bc72eb954b0fd40f24e4783cbc42e46c7b3e7d9794381f"
+        }
+      ],
+      "time": null,
+      "attempt": "R001",
+      "adopted": true,
+      "runs_file": "runs/R001-page06.webp",
+      "original_return_filename": "media-generation-3-3-5-c-3-3-5-0-7d522fab-c195-4306-b709-f41379232746.webp",
+      "protagonist_visible": true,
+      "runs_sha256": "bc2b9bbbc87130c064dd891cd569853306d81d4dc464ac8805cbb4d52fc1dd9b",
+      "output_path": "raw/06.png",
+      "output_sha256": "1554302508b73a94e9b425e2168b8f31cc3e24ba5c15c149e152c9f0634b9cb8"
+    },
+    {
+      "page": 7,
+      "tool": "media.image_gen",
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "prompt": "近方形构图，暖白纸底，细腻彩铅手绘插画，柔和纸纹。第一张参考图是主角人物身份与画风参考：同一位约3到3.5头身的短身青年，C形额卷黑色短发、圆眼、圆脸带腮红，穿赭黄色无帽无口袋卫衣和米白内领、深青色卷边长裤、米白低帮帆布鞋带深青鞋头；严格保持脸、发型、比例和服装，不要变成高个子或儿童，不要背包。同伴棕色短发、浅绿外套、米白长裤，同样约3到3.5头身短身卡通，与主角明显不同。人物全身入镜、双脚真实支撑地面、柔和落地阴影，手与物体真实接触，无悬浮物。画面中绝对不要出现任何文字、字母、数字或水印。缓坡下山步道：平缓石板步道向远处下山方向延伸，步道一侧木扶手栏杆，路边松树与远山，夕阳暖光；赭黄卫衣主角与浅绿外套同伴并肩走在步道上，主角一手扶木扶手栏杆、一手指向前方下山方向，表情踏实；同伴走在旁侧看前方。恰好两个人、一段木扶手栏杆，无文字无数字。",
+      "input_refs": [
+        {
+          "path": "09_系列/毛选解读_卡通青年/02_资产/人物/CHAR-XIAOHE-CARTOON-V1/reference.png",
+          "sha256": "ef04419f6c26081269bc72eb954b0fd40f24e4783cbc42e46c7b3e7d9794381f"
+        }
+      ],
+      "time": null,
+      "attempt": "R001",
+      "adopted": true,
+      "runs_file": "runs/R001-page07.webp",
+      "original_return_filename": "media-generation-3-3-5-c-3-3-5-0-15b0828f-e7ff-44b5-86d5-d9969bcbd5ad.webp",
+      "protagonist_visible": true,
+      "runs_sha256": "679aab3aa3de765938b77720c940431bb4dfc972296364c0c7a85b3ae28386b1",
+      "output_path": "raw/07.png",
+      "output_sha256": "e92fa2e7fb3c43700fb1f20ae009867b1d23b6faea1ef444999f7d54f37d4fbe"
+    },
+    {
+      "page": 8,
+      "tool": "media.image_gen",
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "prompt": "近方形构图，暖白纸底，细腻彩铅手绘插画，柔和纸纹。第一张参考图是主角人物身份与画风参考：同一位约3到3.5头身的短身青年，C形额卷黑色短发、圆眼、圆脸带腮红，穿赭黄色无帽无口袋卫衣和米白内领、深青色卷边长裤、米白低帮帆布鞋带深青鞋头；严格保持脸、发型、比例和服装，不要变成高个子或儿童，不要背包。同伴棕色短发、浅绿外套、米白长裤，同样约3到3.5头身短身卡通，与主角明显不同。人物全身入镜、双脚真实支撑地面、柔和落地阴影，手与物体真实接触，无悬浮物。画面中绝对不要出现任何文字、字母、数字或水印。山地步道转弯处：平缓石板步道与木扶手栏杆，松树与远山，远处背景可见接驳点的红白路障小景；赭黄卫衣主角停下脚步，一手扶栏杆、一手摊开讲述，表情平和；浅绿外套同伴站在旁侧点头倾听。恰好两个人、一段栏杆、远处一个小路障，无文字无数字。",
+      "input_refs": [
+        {
+          "path": "09_系列/毛选解读_卡通青年/02_资产/人物/CHAR-XIAOHE-CARTOON-V1/reference.png",
+          "sha256": "ef04419f6c26081269bc72eb954b0fd40f24e4783cbc42e46c7b3e7d9794381f"
+        }
+      ],
+      "time": null,
+      "attempt": "R001",
+      "adopted": true,
+      "runs_file": "runs/R001-page08.webp",
+      "original_return_filename": "media-generation-3-3-5-c-3-3-5-0-ab16dd7c-b790-43a6-a24d-910de3987d44.webp",
+      "protagonist_visible": true,
+      "runs_sha256": "5333fb2c3820831ebdd29a66f6fe820fc1672c84e0577bc3fd15a8bef50ac23c",
+      "output_path": "raw/08.png",
+      "output_sha256": "529311228d63037d921a1f7ee22c055fba6c324619b0647528e87696966ff213"
+    },
+    {
+      "page": 9,
+      "tool": "media.image_gen",
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "prompt": "近方形构图，暖白纸底，细腻彩铅手绘插画，柔和纸纹。第一张参考图是主角人物身份与画风参考：同一位约3到3.5头身的短身青年，C形额卷黑色短发、圆眼、圆脸带腮红，穿赭黄色无帽无口袋卫衣和米白内领、深青色卷边长裤、米白低帮帆布鞋带深青鞋头；严格保持脸、发型、比例和服装，不要变成高个子或儿童，不要背包。同伴棕色短发、浅绿外套、米白长裤，同样约3到3.5头身短身卡通，与主角明显不同。人物全身入镜、坐姿臀部真实落在长椅面上、双脚平贴地面支撑，柔和落地阴影，手与物体真实接触，无悬浮物。画面中绝对不要出现任何文字、字母、数字或水印。山脚步道旁休息长椅：木长椅四腿落地，身后松树与夕阳远山；赭黄卫衣主角与浅绿外套同伴并排坐在长椅上，主角双手捧一本无字深青色书讲述，同伴双手扶膝倾听。恰好两个人、一张长椅、一本书，无文字无数字。",
+      "input_refs": [
+        {
+          "path": "09_系列/毛选解读_卡通青年/02_资产/人物/CHAR-XIAOHE-CARTOON-V1/reference.png",
+          "sha256": "ef04419f6c26081269bc72eb954b0fd40f24e4783cbc42e46c7b3e7d9794381f"
+        }
+      ],
+      "time": null,
+      "attempt": "R001",
+      "adopted": true,
+      "runs_file": "runs/R001-page09.webp",
+      "original_return_filename": "media-generation-3-3-5-c-3-3-5-0-7c8bcfeb-cf71-4a5f-a203-ed8d79e724fc.webp",
+      "protagonist_visible": true,
+      "runs_sha256": "53e0172d028b5c6ef7afe7f51c13f66bcfb2167253a0b802183e487848a5c247",
+      "output_path": "raw/09.png",
+      "output_sha256": "586b339754259910d454847dcd95e8296114a70faed8d1bce0be4d7ca5f9b06f"
+    }
+  ],
+  "attempts": []
+}

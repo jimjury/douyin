@@ -1,0 +1,144 @@
+{
+  "status": "passed",
+  "actual_images_viewed": true,
+  "plan_sha256": "41c8cd541d1adca89606e122cfa61dd6bfce67100b02d75872a2a592a380fb90",
+  "manifest_sha256": "6747bb4f3d96154949d97cce1fedbfc584e0589fd156e9c068c0722ba71047c0",
+  "pages": [
+    {
+      "page": 1,
+      "sha256": "2584cd9185bc17d8b9a4788888b30d51e86ccaf4a55526b39101fd70b219601e",
+      "observation": "小严和沙褐衣作者在展廊看同一幅暖石巷，顺便听到记词建议。",
+      "physical_evidence": "木框由画轨稳定悬挂，主角眼下干净，样册靠在身体和手托上。"
+    },
+    {
+      "page": 2,
+      "sha256": "ae5e036661051dceda867b7879f05ebf87bd023c2c58437c9799cbef05d71126",
+      "observation": "主人公实际开始抄写，当时没有再检查能否想起。",
+      "physical_evidence": "暖铜灯与浅木桌确实有用，纸册着桌，手自然持笔，两蓝边卡组保持。"
+    },
+    {
+      "page": 3,
+      "sha256": "1610aaec7ca40efecce05b3a570b1f8b4167e495204281f50495760c714b2690",
+      "observation": "隔天合起本子，在晨光下看单张卡，有几词还没想起来。",
+      "physical_evidence": "封闭本子与两小卡组可见，单张和手有明确接点，脚下支撑正常。"
+    },
+    {
+      "page": 4,
+      "sha256": "24689ef0abe23a6a155ad48408db1df9673861225897c459da297016e33d13fc",
+      "observation": "只近看原先那一幅石巷画，作为作品好在哪里的证据。",
+      "physical_evidence": "右侧拱门的金色受光面和内侧蓝影清楚，没有把画本身当作学习论证。"
+    },
+    {
+      "page": 5,
+      "sha256": "174e24e3ce8be96e9b309b0f84ffdfe8417d786e624a9f6f265189f81482afa4",
+      "observation": "定义实际想验证的是隔日能不能想起，不急着为谁下判断。",
+      "physical_evidence": "画面中两小组蓝边卡平放且分离，铜灯、奶白本和青灰册各落桌。"
+    },
+    {
+      "page": 6,
+      "sha256": "fe0541b3d7902a9ee2904b194f499d84e77c1d66b38255908455a7aeefe7fb30",
+      "observation": "同样练一小段后分别抄写或遮住回想，手指挡住一张卡。",
+      "physical_evidence": "两组相近的卡留同一桌，单张练习卡及遮挡纸稳定有支撑，无遮人脸。"
+    },
+    {
+      "page": 7,
+      "sha256": "3fd739010b2257841cd50751d1602911263aa7f27873966ebc70ab8a93c90d91",
+      "observation": "日光下小严自己比对一小组并把拿出的卡放回，只说自己的数量。",
+      "physical_evidence": "已无旁人持续示意，两个蓝边组分清，笔记和案台都没有虚构读成可听的结果。"
+    },
+    {
+      "page": 8,
+      "sha256": "1b1e895a5c39f08d6c4c76157799cc63fdadcc31cf0a41f59d6eddc9215d3636",
+      "observation": "小严还是来欣赏原画，但问建议适用的情况，作者正常倾听。",
+      "physical_evidence": "肩手放松，石巷木框稳定，桌上原本与卡不复制，青灰册搁在钝角台。"
+    }
+  ],
+  "transitions": [
+    {
+      "from": 1,
+      "to": 2,
+      "observation": "由欣赏一幅实际画到马上开始抄写，铜灯旁的纸卡连起两个领域。"
+    },
+    {
+      "from": 2,
+      "to": 3,
+      "observation": "从夜间抄的时候换到隔日的闭本个人回想，时点变化可见。"
+    },
+    {
+      "from": 3,
+      "to": 4,
+      "observation": "中段拱门细节让说得出喜欢的原因落在画上，而不是认定跨领域观点。"
+    },
+    {
+      "from": 4,
+      "to": 5,
+      "observation": "近景画回到真正要问的记词目标，在两小卡组上明确说出隔天。"
+    },
+    {
+      "from": 5,
+      "to": 6,
+      "observation": "有目标以后才进行两种小组练习，尽量保持同量而不宣称研究。"
+    },
+    {
+      "from": 6,
+      "to": 7,
+      "observation": "从练习动作切到本人次日结果，收回抽出的卡，不把两组当普遍结果。"
+    },
+    {
+      "from": 7,
+      "to": 8,
+      "observation": "个人小试没有取消原来喜欢的画，最后带着适用条件的问题再到原画前。"
+    }
+  ],
+  "criteria": {
+    "depth": {
+      "status": "passed",
+      "evidence": "区分作品直接观察、作者在这个领域的能力和跨领域建议的理由，小试只回答自己的当前条件。"
+    },
+    "hook": {
+      "status": "passed",
+      "evidence": "第一幕就同时出现真喜欢的作品与照单全收的记词建议，第二幕确有抄写行为。"
+    },
+    "payoff": {
+      "status": "passed",
+      "evidence": "结尾继续回看同一画，也实际准备问这条建议是什么条件下成立。"
+    },
+    "anatomy": {
+      "status": "passed",
+      "evidence": "首脸可见眼下无异色，桌上手、持笔、坐腿与椅脚逐页核对。"
+    },
+    "physical": {
+      "status": "passed",
+      "evidence": "画框借挂轨稳住，两卡组和书册实际落桌，笔与练习卡各有正常手指接点。"
+    },
+    "continuity": {
+      "status": "passed",
+      "evidence": "沙金石巷右拱与紫蓝影、梅灰墙、铜灯、作者沙褐衣、笔记与两蓝边卡一致。"
+    },
+    "typography": {
+      "status": "passed",
+      "evidence": "已逐页看缩图，三行换行、强调色和安全框完整，内画无可辨标签。"
+    },
+    "novelty": {
+      "status": "passed",
+      "evidence": "不以喜欢某人证明所有主张，也不是测试一种方法对所有人，重点是分别查所需的证据。"
+    }
+  },
+  "defects": [
+    {
+      "status": "closed",
+      "resolution": "第四页全景与首页近似，用同幅石巷的单框近景取代；右拱受光与影处可实见。"
+    },
+    {
+      "status": "closed",
+      "resolution": "第七页删除重复的作者站姿，保留读者独自还卡的隔日小试。"
+    }
+  ],
+  "publication_checks": {
+    "platform_preview": "pending",
+    "ai_disclosure": "pending",
+    "music_license": "pending",
+    "music_audition": "pending"
+  },
+  "published": false
+}

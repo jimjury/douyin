@@ -1,0 +1,148 @@
+{
+  "status": "passed",
+  "actual_images_viewed": true,
+  "plan_sha256": "b38a17dba965bac804f756677f33042b5c0b9666c2f218fe75337ff6323a7ebe",
+  "manifest_sha256": "bb6131bb2f37d969ecb555df1668062fef5d77867750784797ee1c18af60d468",
+  "pages": [
+    {
+      "page": 1,
+      "sha256": "49c3cfeb170c0e0bf7978a6d7a0439ac5412a49c9ecaf9e139e104e8d1b95f28",
+      "observation": "最后实际只录六分钟不是纸面的十。",
+      "physical_evidence": "蓝衣人从黄门带稿出来，管理员提醒硬截止，等候两人的角色可区分。"
+    },
+    {
+      "page": 2,
+      "sha256": "13756c300dafbed79c6a213dffebcf64b1c8fbdc7525c88058bb1191415b0740",
+      "observation": "前三个纸上时段等量，首位有额外准备。",
+      "physical_evidence": "青衣的夹板只有橙青靛同宽发现片；橙衣在灰蓝亭内整理浅纸，没在录播。"
+    },
+    {
+      "page": 3,
+      "sha256": "bb37ffdd95f60d87ae66f5c6ac281024f9888e63c1be8b6ca2cc2244030d028f",
+      "observation": "前两位各十，少的是最后一段。",
+      "physical_evidence": "背面计时小圆器不显示读数，压纸遮蓝块末段，橙青都完整；数字由文字30、10、4、6约束。"
+    },
+    {
+      "page": 4,
+      "sha256": "87a63a502911a34e52cc92bf7b567ee49dcbfb463c1e096b102c984d1cbffdb9",
+      "observation": "下一轮真实有共同准备窗口。",
+      "physical_evidence": "四个成年人定位清楚，三位各拿一份浅稿在暖软木等候凳，管理员同意提前。"
+    },
+    {
+      "page": 5,
+      "sha256": "8b85d6c844d4ca3618aff523d3d910b4726908dca28d46e74736379e7fa5c7e4",
+      "observation": "把准备及两次交接提前安排，绘为灰短+三等色。",
+      "physical_evidence": "平放新计划片，浅灰明显短于每轮，三彩等宽并有小间隙；数字和间隔只以排版正文为准。"
+    },
+    {
+      "page": 6,
+      "sha256": "1c54f753dfb5a100b703cded8ba09f10530bf0427825421ea6d1e329b2bd53e7",
+      "observation": "轮换有空间，末位能准时进去。",
+      "physical_evidence": "原青衣带稿从旁边退出，靛蓝衣不与之冲撞，右铰原黄门开向一侧，管理员没有堵路。"
+    },
+    {
+      "page": 7,
+      "sha256": "c0676f20bdbcd369dbec60cab7c74c52f5a3da8482987b8b0dc9076667b772e1",
+      "observation": "若没额外窗，补录没真用不能当已获得。",
+      "physical_evidence": "另一个矿蓝角，只有两人谈纸条和空的补录卡，未显示者姓名或任何预订。"
+    },
+    {
+      "page": 8,
+      "sha256": "b7cc8d7603c801b57ae152d902f5646fcd4c97a763ac80c99ea0336b34e5ea33",
+      "observation": "末位这次真实用十分钟。",
+      "physical_evidence": "蓝衣同稿从同门出来，青衣等候，橙衣在墙边，管理员不再做打断手势，底无假文字。"
+    }
+  ],
+  "transitions": [
+    {
+      "from": 1,
+      "to": 2,
+      "observation": "从六分的实际结束，回到最初纸上三同宽且首位准备的更早画面。"
+    },
+    {
+      "from": 2,
+      "to": 3,
+      "observation": "把约束的损失具体分给末色，不借模糊‘时间不够’误解释所有人都少。"
+    },
+    {
+      "from": 3,
+      "to": 4,
+      "observation": "原先总共30，再讲由有权安排的人明确同意下一次早开六分钟；不是临时求后位早点让。"
+    },
+    {
+      "from": 4,
+      "to": 5,
+      "observation": "把四分钟公共准备和第1/2轮换留成相邻三正式时段，并明确合计36。"
+    },
+    {
+      "from": 5,
+      "to": 6,
+      "observation": "从规划片到第2位离开/第3位入门的真实顺序，时间不是压过两人的准备动作。"
+    },
+    {
+      "from": 6,
+      "to": 7,
+      "observation": "若不可以延，切另一谈事角承认机会不足，不把补录许诺画为事实。"
+    },
+    {
+      "from": 7,
+      "to": 8,
+      "observation": "回同门实际完整使用后走出，验证她拿到的而不只展示计划。"
+    }
+  ],
+  "criteria": {
+    "depth": {
+      "status": "passed",
+      "evidence": "把纸面时长、无人计入的准备与轮换、硬截止及可实际使用的机会分开。两轮的数值守恒，后者确实多6。"
+    },
+    "hook": {
+      "status": "passed",
+      "evidence": "六分结束的蓝衣末位，与十分钟原约对比在首图明确，不预先指责首位。"
+    },
+    "payoff": {
+      "status": "passed",
+      "evidence": "重排后画出末位进入和最终完成，不把均分时段写出来就当成功。"
+    },
+    "anatomy": {
+      "status": "passed",
+      "evidence": "首处两侧眼下与参照、P02局部侧线、P07双眼近脸、P08脸及持稿均逐看，动作非拥挤。"
+    },
+    "physical": {
+      "status": "passed",
+      "evidence": "奶黄门单屉右三铰、椭圆窗透灰蓝，场地均走，手不触铰；桌/椅/麦支撑，无设备实操。"
+    },
+    "continuity": {
+      "status": "passed",
+      "evidence": "橙首青二靛蓝末的着色卡，原亭门圆舷与三铰、明暗玻璃，图内计时无真标号。第5页空白分隔只是示意，文字两次交接各一分钟。"
+    },
+    "typography": {
+      "status": "passed",
+      "evidence": "逐看八张最终PNG、348像素接触表，P02/P07新定稿检查；R010全去英文，不冒充平台预览。"
+    },
+    "novelty": {
+      "status": "passed",
+      "evidence": "奶黄圆窗录音亭和末位实际时长校验，不把先前阅读/口语、补公共材料或座位容量场景重演。"
+    }
+  },
+  "defects": [
+    {
+      "status": "closed",
+      "resolution": "R005灰备料段比十分钟条长，R009缩为明显短于任一彩块，数字由正文控制。"
+    },
+    {
+      "status": "closed",
+      "resolution": "R008底部误渲染英文脚注，R010用原纸纹地面彻底去掉，保留人物和门。"
+    },
+    {
+      "status": "closed",
+      "resolution": "文案把‘约到补录’修为‘真用上才算’，并将首位动作统一为准备，不写设备调整。"
+    }
+  ],
+  "publication_checks": {
+    "actual_douyin_mobile_preview": "pending",
+    "ai_disclosure": "pending",
+    "music_license": "pending",
+    "music_audition": "pending",
+    "published": false
+  }
+}

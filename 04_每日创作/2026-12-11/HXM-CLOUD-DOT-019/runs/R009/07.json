@@ -1,0 +1,32 @@
+{
+  "run_id": "R009",
+  "page": 7,
+  "tool": "built-in ImageGen",
+  "model": null,
+  "seed": null,
+  "task_id": null,
+  "prompt": "One continuous 4:5 portrait Chinese editorial illustration, warm colored-pencil graphite paper texture. No lettering (including invented glyphs), numbers, caption or frame. Same warm sage original room and single built-in oyster desk. Clearly the canonical youthful 24-year-old man is now LISTENING, not broadcasting; his lips closed, head a little back from the original wall boom. Same warm gray padded over-ear wired headphones from master worn properly, BOTH cups over ears and headband resting atop short tousled dark hair, ONE dark headphone wire curves down and can be traced to the ONE small flat charcoal recorder already on the left side of the desk, a real audio jack at the front left corner. His natural near right hand touches one physical playback button on recorder only, left hand rests open on table near one script sheet with separated non-text gray pencil clumps. Same burgundy vertical mic at EXACT single straight old gray wall arm, anchored with round wall plate, not additional stand or branch. Headphones tray at far right can be cropped or empty. Youthful clean forehead, under-eyes and cheeks. Mid-close listening posture, no false screen interface, no waveform, no labels.",
+  "input_refs": [
+    {
+      "path": "04_每日创作/2026-12-11/HXM-CLOUD-DOT-019/refs/wall-boom-radio-nook.png",
+      "sha256": "134d10a5c290c002031d2333beb5a85b364b796e90efd4d45f1d5cf6ba573b88"
+    },
+    {
+      "path": "04_每日创作/2026-12-11/HXM-CLOUD-DOT-019/raw/02.png",
+      "sha256": "5b063b44d79e1f9ece3a1dae7a0f569f1dfa11e14d10bc6300c500a086462004"
+    },
+    {
+      "path": "02_资产库/01_人物/CHAR-XIAOYAN-YOUNG-V2/reference.png",
+      "sha256": "1364375cdd9fc646b51b48e05d0726728d47313ea0c7afa97ffa01b7c8252931"
+    }
+  ],
+  "time": "2026-12-11T09:23:58.845206+00:00",
+  "output_path": "runs/R009/07.png",
+  "output_sha256": "69215b3d5d8e6b185ef73c1146caf55d928143d96966e4949b3a739efbf190f3",
+  "tool_return": {
+    "filename": "exec-d477305c-195d-4385-ac8d-02dc4fcc166f.png",
+    "image_mime": "image/png"
+  },
+  "selected": false,
+  "review": "监听布线、嘴闭合和座面支撑合适，但练稿可见的线组数量和 P05 不一致；留退稿，修纸面。"
+}

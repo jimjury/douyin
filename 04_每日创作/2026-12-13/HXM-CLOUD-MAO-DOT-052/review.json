@@ -1,0 +1,154 @@
+{
+  "status": "passed",
+  "actual_images_viewed": true,
+  "reviewed_at_utc": "2026-12-13T09:47:10Z",
+  "plan_sha256": "ab8a735bf90ae3c3f8bc0fbf1c971ac4b8820023dcd5b373ed7848cd559c4b3d",
+  "manifest_sha256": "31a63d8eb17327e8f4d576410d05ec0f3a6114fdcf2d2135af72b93132523d36",
+  "pages": [
+    {
+      "page": 1,
+      "sha256": "deff1e942974e2ef81f19d92996fa8ad8fc4efe0e68d8402f5b6599acff3243a",
+      "observation": "三张无字分工表贴墙、桌上两个纸偶与纸船画板、空画架，无海浪板，皱眉发愁，无可读伪字。",
+      "physical_evidence": "头颈转向右侧分工表，一手摊向表墙、一手指桌边道具，躯干骨盆朝观众，双脚平贴地面，视线落表墙。"
+    },
+    {
+      "page": 2,
+      "sha256": "5dd36476dfbb877d69873e9bc1357e67ea476eed99a04f7c746fbdb992f2999d",
+      "observation": "手指中间分工表色块，墙上恰好三张表，桌上两个纸偶与纸船板。",
+      "physical_evidence": "头颈抬向分工表，一手食指点色块、一手垂落，双脚平贴地面，视线落指尖所指色块。"
+    },
+    {
+      "page": 3,
+      "sha256": "8ba4240cf6e510b0f215b50f95e7123403a5690e94fc8b61d352012eed10664c",
+      "observation": "空接收架层板全空、架下空纸箱，双手摊开耸肩，皱眉无奈。",
+      "physical_evidence": "头颈微歪朝观众，双手摊开，躯干骨盆朝观众，双脚平贴地面，视线朝观众偏右。"
+    },
+    {
+      "page": 4,
+      "sha256": "69c1849976816396821651270dad5644bf7c4b6aa0c049493d73394712ea9550",
+      "observation": "一手指空层板、一手扶额，空架与敞口空纸箱，表情着急。",
+      "physical_evidence": "头颈转向右侧空架，双手分工指认与扶额，双脚平贴地面，视线落空层板。"
+    },
+    {
+      "page": 5,
+      "sha256": "9b1b3ed5891dbf4836cf79b0b51836b8b4e34d5cfde40045c4ef4abac430f3c6",
+      "observation": "高举挂青绿节点牌、另一手提米色与锈红两牌，恰好三枚。",
+      "physical_evidence": "头颈抬向挂牌手，一臂高举捏牌环、一手提两牌，双脚平贴地面，视线落青绿牌。"
+    },
+    {
+      "page": 6,
+      "sha256": "feab82ac6c2fa51d59d781639d5547b9487dfbd226c0df7287ec027216355675",
+      "observation": "食指点数桌上两个纸偶，纸船与空布景框在桌，未到海浪板未出场。",
+      "physical_evidence": "头颈低向纸偶，一手食指点数、一手摊开，双脚平贴地面，视线落指尖所指纸偶。"
+    },
+    {
+      "page": 7,
+      "sha256": "0f809537dc3e63bfb27c9ffad3177dedef3c91cb553d83d42a4627b5daa546a3",
+      "observation": "双手把两条深蓝波浪带挂上布景架，远处两个纸偶与纸船。",
+      "physical_evidence": "头颈转向波浪带，双手真实扶挂布带，双脚平贴地面，视线落双手接触处。"
+    },
+    {
+      "page": 8,
+      "sha256": "158f88c00ff4bd0a2c5e9075be5c61c4c55985d484a5ebdefd1394cdbe51fbf1",
+      "observation": "掌心朝外停一停手势，身后三张分工表、两个纸偶与小纸船。",
+      "physical_evidence": "头颈朝观众，一手掌心朝外、一手垂落，躯干骨盆朝观众，双脚平贴地面，视线朝观众。"
+    },
+    {
+      "page": 9,
+      "sha256": "e90bd82d50fd16ed220d1ded0eaaf0eb784eb07f2461e00f99e1b8943aba2c36",
+      "observation": "坐圆凳双手捧无字深青书，身后两个纸偶。",
+      "physical_evidence": "头颈低向书页，双手捧书两侧，臀部落凳面、双膝弯曲双脚平贴地面，视线落书页，书朝使用者。"
+    },
+    {
+      "page": 10,
+      "sha256": "d7d5a6b2592fabe877bba75037fa70a1d1e103290467e4c6c8f827a6dfc0d880",
+      "observation": "一手指绳上三枚节点牌、一手摊向齐备道具，两纸偶、纸船、两条波浪带齐备，踏实微笑。",
+      "physical_evidence": "头颈转向节点牌，一手指认一手摊开，双脚平贴地面，视线落节点牌。"
+    }
+  ],
+  "transitions": [
+    {
+      "from": 1,
+      "to": 2,
+      "observation": "表贴满却缺件转手指分工表，分工本身写清了。"
+    },
+    {
+      "from": 2,
+      "to": 3,
+      "observation": "分工写清转空接收架摊手，缺的是节点约定。"
+    },
+    {
+      "from": 3,
+      "to": 4,
+      "observation": "没约节点转扶额指空架，三天偏差拖到最后一刻。"
+    },
+    {
+      "from": 4,
+      "to": 5,
+      "observation": "集中催问转挂节点牌，跟进抓节点不盯人。"
+    },
+    {
+      "from": 5,
+      "to": 6,
+      "observation": "挂牌转点数纸偶指空框，节点核什么具体化。"
+    },
+    {
+      "from": 6,
+      "to": 7,
+      "observation": "发现未到转挂备用波浪带，提前说来得及替代。"
+    },
+    {
+      "from": 7,
+      "to": 8,
+      "observation": "替代办法转掌心朝外，节点核障碍不等于监视。"
+    },
+    {
+      "from": 8,
+      "to": 9,
+      "observation": "边界转坐凳读书，来源归属。"
+    },
+    {
+      "from": 9,
+      "to": 10,
+      "observation": "意译转指节点牌与齐备道具，兑现首图。"
+    }
+  ],
+  "criteria": {
+    "depth": {
+      "status": "passed",
+      "evidence": "第2页分工写清、第3页没约节点、第4页空架扶额、第5页节点牌、第6页点数核对、第7页备用波浪带、第8页不监视边界，证据支撑机制。"
+    },
+    "hook": {
+      "status": "passed",
+      "evidence": "第1页三张分工表贴满墙合排前海浪板还没到，前3页交付分工写清与没约节点。"
+    },
+    "payoff": {
+      "status": "passed",
+      "evidence": "第10页交任务时先约好下次核什么卡住先说，兑现首图。"
+    },
+    "anatomy": {
+      "status": "passed",
+      "evidence": "逐页七项身体观察见mao_pose_review，无多肢扭身；第1页篮中多纸偶头、第3页微笑已返修。"
+    },
+    "physical": {
+      "status": "passed",
+      "evidence": "双脚/凳面承重、手物接触、空架空位、未到海浪板不凭空出场逐页实看，无悬浮穿模。"
+    },
+    "continuity": {
+      "status": "passed",
+      "evidence": "分工表第1、2、8页三张一致；纸偶各页恰好两个（衣色造型略异）；节点牌第5、10页三枚；波浪带第7、10页两条；空接收架第3、4页延续。"
+    },
+    "typography": {
+      "status": "passed",
+      "evidence": "final逐页文案与plan逐字一致，无伪字。"
+    },
+    "novelty": {
+      "status": "passed",
+      "evidence": "纸偶剧后台接收棚检查区载体避开近5期，topic_review全库199题去重，与051机制区分。"
+    }
+  },
+  "defects": [],
+  "platform_preview": "pending",
+  "music_audition": "pending",
+  "published": false
+}

@@ -1,0 +1,17 @@
+{
+  "status": "planned",
+  "plan_sha256": "e7c173671e1753c341a3be165a9828b1b24a06fd730580b6c1adce606c57bcc2",
+  "cloud_compared_ids": [
+    "HXM-CLOUD-DOT-009",
+    "HXM-CLOUD-DOT-010",
+    "HXM-CLOUD-DOT-011",
+    "HXM-CLOUD-DOT-012",
+    "HXM-CLOUD-DOT-013"
+  ],
+  "archive_scope": "本期实看近五期 P01/P05 作为设计对照。",
+  "differences": [
+    "本期固定白圆台与角窗，无蓝柱楼梯或压层地图、植物架与目录。",
+    "不回用钴蓝斜台，透明兜和三栏落地板；两份同尺出版样纸一左一右，在同一水平圆台比较。",
+    "报名片只在右版内部移位置，不对应第二份源译新卡。"
+  ]
+}

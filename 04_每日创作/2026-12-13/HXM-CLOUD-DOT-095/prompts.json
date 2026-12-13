@@ -1,0 +1,184 @@
+{
+  "scope": "每页当前采用raw对应一条，原始返回webp留runs/。第8、9页真实传入人物参考与第6页编辑/复核架参考。",
+  "pages": [
+    {
+      "page": 1,
+      "tool": "media.image_gen",
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "prompt": "Use the first image as the exact character reference for the protagonist: same 24-year-old Chinese young man, round youthful face, short fluffy black hair with uneven bangs and small upward tuft, no glasses, no beard, muted teal-green open overshirt with rolled sleeves over cream T-shirt, dark indigo jeans, white sneakers. Show him exactly once, exactly two arms and two hands. Hand-drawn colored-pencil comic illustration, fine pencil outlines, visible paper grain, warm muted colors, square composition, no text, no letters, no labels, no watermark, correct anatomy, hands and support. Scene: an original story-wall preparation area indoors. A low long rack holds exactly eight upright storyboard boards in a row, each board showing only a similar simple sunrise pictogram (semicircle sun and rays), no words. The protagonist kneels on the floor in front of the rack, one hand resting on the last board, other hand on his knee, looking stunned as he realizes all eight repeat the same encouragement. Boards are supported by the rack slots.",
+      "input_refs": [
+        {
+          "path": "02_资产库/01_人物/CHAR-XIAOYAN-YOUNG-V2/reference.png",
+          "sha256": "1364375cdd9fc646b51b48e05d0726728d47313ea0c7afa97ffa01b7c8252931"
+        }
+      ],
+      "output_path": "raw/01.png",
+      "output_sha256": "7527001f019519c8bcb5dffebe1c1d4cb04742d2a058ff6f0480787243454345",
+      "time": "2026-12-13",
+      "attempt": "R001",
+      "adopted": true
+    },
+    {
+      "page": 2,
+      "tool": "media.image_gen",
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "prompt": "Use the first image as the exact character reference for the protagonist: same 24-year-old Chinese young man, round youthful face, short fluffy black hair with uneven bangs and small upward tuft, no glasses, no beard, muted teal-green open overshirt with rolled sleeves over cream T-shirt, dark indigo jeans, white sneakers. Show him exactly once, exactly two arms and two hands. Hand-drawn colored-pencil comic illustration, fine pencil outlines, visible paper grain, warm muted colors, square composition, no text, no letters, no labels, no watermark, correct anatomy, hands and support. Scene: same story-wall preparation area. The protagonist stands beside a shallow tray of large topic cards with simple pictograms only (maze, balance scale, fork in a path), no words. He has just easily picked up one sunrise pictogram card with his right hand, left hand lowered; his comfortable smile is fading as he looks down at the card, realizing he chose it because it was familiar and easy to draw. The harder pictogram cards remain in the tray.",
+      "input_refs": [
+        {
+          "path": "02_资产库/01_人物/CHAR-XIAOYAN-YOUNG-V2/reference.png",
+          "sha256": "1364375cdd9fc646b51b48e05d0726728d47313ea0c7afa97ffa01b7c8252931"
+        }
+      ],
+      "output_path": "raw/02.png",
+      "output_sha256": "285e67c155cb089416c47260a1476d760070f4ba3a58cd51e20d39e8dafeeb8f",
+      "time": "2026-12-13",
+      "attempt": "R001",
+      "adopted": true
+    },
+    {
+      "page": 3,
+      "tool": "media.image_gen",
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "prompt": "Use the first image as the exact character reference for the protagonist: same 24-year-old Chinese young man, round youthful face, short fluffy black hair with uneven bangs and small upward tuft, no glasses, no beard, muted teal-green open overshirt with rolled sleeves over cream T-shirt, dark indigo jeans, white sneakers. Show him exactly once, exactly two arms and two hands. Hand-drawn colored-pencil comic illustration, fine pencil outlines, visible paper grain, warm muted colors, square composition, no text, no letters, no labels, no watermark, correct anatomy, hands and support. Scene: same story-wall preparation area, low long rack with upright sunrise pictogram storyboard boards and one clear empty slot in the middle. The protagonist stands holding the removed sunrise board with both hands at waist height, looking at the empty slot with dawning realization that removing it changed nothing. A plain grey crate sits on the floor beside his feet. No words anywhere.",
+      "input_refs": [
+        {
+          "path": "02_资产库/01_人物/CHAR-XIAOYAN-YOUNG-V2/reference.png",
+          "sha256": "1364375cdd9fc646b51b48e05d0726728d47313ea0c7afa97ffa01b7c8252931"
+        }
+      ],
+      "output_path": "raw/03.png",
+      "output_sha256": "cb9a40f959e22eaefd478d260dea07042ea1b6d0737afbb4add498d4a5fb2d2b",
+      "time": "2026-12-13",
+      "attempt": "R001",
+      "adopted": true
+    },
+    {
+      "page": 4,
+      "tool": "media.image_gen",
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "prompt": "Use the first image as the exact character reference for the protagonist: same 24-year-old Chinese young man, round youthful face, short fluffy black hair with uneven bangs and small upward tuft, no glasses, no beard, muted teal-green open overshirt with rolled sleeves over cream T-shirt, dark indigo jeans, white sneakers. Show him exactly once, exactly two arms and two hands. Hand-drawn colored-pencil comic illustration, fine pencil outlines, visible paper grain, warm muted colors, square composition, no text, no letters, no labels, no watermark, correct anatomy, hands and support. Scene: same preparation area, a large blank upright board on a sturdy easel stand. The protagonist stands beside it pinning two wordless cards side by side onto the board: left card shows a maze in fog pictogram, right card shows a clear fork-in-the-path pictogram. His right hand holds a pin at the right card corner, left hand steadies the card edge. He studies the two cards seriously. No words or letters.",
+      "input_refs": [
+        {
+          "path": "02_资产库/01_人物/CHAR-XIAOYAN-YOUNG-V2/reference.png",
+          "sha256": "1364375cdd9fc646b51b48e05d0726728d47313ea0c7afa97ffa01b7c8252931"
+        }
+      ],
+      "output_path": "raw/04.png",
+      "output_sha256": "0beb4edfaad10e57c1cc207c72549bc24130db119118f207628c351579fe4577",
+      "time": "2026-12-13",
+      "attempt": "R001",
+      "adopted": true
+    },
+    {
+      "page": 5,
+      "tool": "media.image_gen",
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "prompt": "Use the first image as the exact character reference for the protagonist: same 24-year-old Chinese young man, round youthful face, short fluffy black hair with uneven bangs and small upward tuft, no glasses, no beard, muted teal-green open overshirt with rolled sleeves over cream T-shirt, dark indigo jeans, white sneakers. Show him exactly once, exactly two arms and two hands. Hand-drawn colored-pencil comic illustration, fine pencil outlines, visible paper grain, warm muted colors, square composition, no text, no letters, no labels, no watermark, correct anatomy, hands and support. Scene: a location-scouting corridor indoors, large wordless backdrop panels leaning along both walls showing simple painted scenes: a mountain path, a workshop, a kitchen. The protagonist walks in the clear middle of the corridor carrying one blank storyboard board against his chest with his left arm, right hand raised comparing it toward a backdrop panel showing a fork in a path. He looks focused, choosing material only after defining the question. Feet on floor, no words.",
+      "input_refs": [
+        {
+          "path": "02_资产库/01_人物/CHAR-XIAOYAN-YOUNG-V2/reference.png",
+          "sha256": "1364375cdd9fc646b51b48e05d0726728d47313ea0c7afa97ffa01b7c8252931"
+        }
+      ],
+      "output_path": "raw/05.png",
+      "output_sha256": "ab51c077e3c64da22d65efa55d91dc7403f61775f2203bd5a0676b0bcde1956b",
+      "time": "2026-12-13",
+      "attempt": "R001",
+      "adopted": true
+    },
+    {
+      "page": 6,
+      "tool": "media.image_gen",
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "prompt": "Use the first image as the exact character reference for the protagonist: same 24-year-old Chinese young man, round youthful face, short fluffy black hair with uneven bangs and small upward tuft, no glasses, no beard, muted teal-green open overshirt with rolled sleeves over cream T-shirt, dark indigo jeans, white sneakers. Show him exactly once, exactly two arms and two hands. Hand-drawn colored-pencil comic illustration, fine pencil outlines, visible paper grain, warm muted colors, square composition, no text, no letters, no labels, no watermark, correct anatomy, hands and support. The editor is a 29-year-old Chinese woman with shoulder-length straight dark brown hair, mustard-yellow short-sleeve shirt, dark grey straight trousers, white sneakers, no glasses, shown exactly once with exactly two arms and two hands. Scene: a storyboard review rack, a slanted stand holding upright wordless boards with different simple pictograms: maze, fork in path, balance scale, open door. The protagonist and the editor stand on opposite sides of the rack, each steadying one board with one hand, checking the sequence seriously. No words or letters.",
+      "input_refs": [
+        {
+          "path": "02_资产库/01_人物/CHAR-XIAOYAN-YOUNG-V2/reference.png",
+          "sha256": "1364375cdd9fc646b51b48e05d0726728d47313ea0c7afa97ffa01b7c8252931"
+        }
+      ],
+      "output_path": "raw/06.png",
+      "output_sha256": "2800b1105707885f47e2f9b9f6f36ed8f4c1b290d8b7f56a06dfcf706eca39c3",
+      "time": "2026-12-13",
+      "attempt": "R001",
+      "adopted": true
+    },
+    {
+      "page": 7,
+      "tool": "media.image_gen",
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "prompt": "Use the first image as the exact character reference for the protagonist: same 24-year-old Chinese young man, round youthful face, short fluffy black hair with uneven bangs and small upward tuft, no glasses, no beard, muted teal-green open overshirt with rolled sleeves over cream T-shirt, dark indigo jeans, white sneakers. Show him exactly once, exactly two arms and two hands. Hand-drawn colored-pencil comic illustration, fine pencil outlines, visible paper grain, warm muted colors, square composition, no text, no letters, no labels, no watermark, correct anatomy, hands and support. Scene: beside the slanted storyboard review rack with varied pictogram boards, the protagonist bends slightly and places one duplicate sunrise pictogram board with both hands into a plain grey crate on the floor. Inside the crate, older blank discarded boards are clearly marked with a bold red diagonal striped tape cross across them, visibly eliminated and separate from the formal boards on the rack. No words or letters.",
+      "input_refs": [
+        {
+          "path": "02_资产库/01_人物/CHAR-XIAOYAN-YOUNG-V2/reference.png",
+          "sha256": "1364375cdd9fc646b51b48e05d0726728d47313ea0c7afa97ffa01b7c8252931"
+        }
+      ],
+      "output_path": "raw/07.png",
+      "output_sha256": "f71fcf572b0a98df9a1efe2e48311a100037932b1727244f131eb15943012541",
+      "time": "2026-12-13",
+      "attempt": "R001",
+      "adopted": true
+    },
+    {
+      "page": 8,
+      "tool": "media.image_gen",
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "prompt": "Use the first image as the exact character reference for the protagonist: same 24-year-old Chinese young man, round youthful face, short fluffy black hair with uneven bangs and small upward tuft, no glasses, no beard, muted teal-green open overshirt with rolled sleeves over cream T-shirt, dark indigo jeans, white sneakers. Show him exactly once, exactly two arms and two hands. Use the second image as reference for the same editor woman (shoulder-length straight dark brown hair, mustard-yellow short-sleeve shirt, dark grey straight trousers, white sneakers, no glasses) and the same slanted storyboard review rack. Hand-drawn colored-pencil comic illustration, fine pencil outlines, visible paper grain, warm muted colors, square composition, no text, no letters, no labels, no watermark, correct anatomy, hands and support. Scene: the storyboard review rack holding varied wordless pictogram boards (maze, fork in path, balance scale) with one sunrise pictogram board kept as just one panel among them. The editor gently steadies the sunrise board with one hand; the protagonist beside her nods with a warm smile, other hand relaxed. Warm light, but the sunrise is only one of several boards. No words.",
+      "input_refs": [
+        {
+          "path": "02_资产库/01_人物/CHAR-XIAOYAN-YOUNG-V2/reference.png",
+          "sha256": "1364375cdd9fc646b51b48e05d0726728d47313ea0c7afa97ffa01b7c8252931"
+        },
+        {
+          "path": "04_每日创作/2026-12-13/HXM-CLOUD-DOT-095/runs/R001-page06.webp",
+          "sha256": "f354b5e3c185e15e2ce5edd13d01ae56a22764ab2a68d59ce1d0ef1d00bf9b3e"
+        }
+      ],
+      "output_path": "raw/08.png",
+      "output_sha256": "ab742c3e5a976fc07fb155c811f38faa1dbbb582aea29fb10530a9289d7b8314",
+      "time": "2026-12-13",
+      "attempt": "R001",
+      "adopted": true
+    },
+    {
+      "page": 9,
+      "tool": "media.image_gen",
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "prompt": "Use the first image as the exact character reference for the protagonist: same 24-year-old Chinese young man, round youthful face, short fluffy black hair with uneven bangs and small upward tuft, no glasses, no beard, muted teal-green open overshirt with rolled sleeves over cream T-shirt, dark indigo jeans, white sneakers. Show him exactly once, exactly two arms and two hands. Use the second image as reference for the same editor woman (shoulder-length straight dark brown hair, mustard-yellow short-sleeve shirt, dark grey straight trousers, white sneakers, no glasses) and the same slanted storyboard review rack. Hand-drawn colored-pencil comic illustration, fine pencil outlines, visible paper grain, warm muted colors, square composition, no text, no letters, no labels, no watermark, correct anatomy, hands and support. Scene: wide view of the story-wall preparation area. The protagonist stands before the completed slanted review rack holding a pencil in his right hand, ready to draw, boards showing a sequence from maze pictogram to clear fork-in-path pictogram. The editor stands beside him nodding approvingly. In the side background, the grey crate with old blank boards marked by a red diagonal striped tape cross sits clearly apart as discarded. No words or letters.",
+      "input_refs": [
+        {
+          "path": "02_资产库/01_人物/CHAR-XIAOYAN-YOUNG-V2/reference.png",
+          "sha256": "1364375cdd9fc646b51b48e05d0726728d47313ea0c7afa97ffa01b7c8252931"
+        },
+        {
+          "path": "04_每日创作/2026-12-13/HXM-CLOUD-DOT-095/runs/R001-page06.webp",
+          "sha256": "f354b5e3c185e15e2ce5edd13d01ae56a22764ab2a68d59ce1d0ef1d00bf9b3e"
+        }
+      ],
+      "output_path": "raw/09.png",
+      "output_sha256": "a122eb66d15e572d6ff0e0bb5e9956bbff5d1e5f190330c2f60aed371c5b7d57",
+      "time": "2026-12-13",
+      "attempt": "R001",
+      "adopted": true
+    }
+  ]
+}

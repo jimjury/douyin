@@ -1,0 +1,24 @@
+{
+  "run_id": "R006",
+  "page": 5,
+  "tool": "built-in ImageGen",
+  "model": null,
+  "seed": null,
+  "task_id": null,
+  "prompt": "One unlettered full-bleed 4:5 portrait illustration, fine colored pencils over warm ivory tactile paper with soft graphite hatching, muted editorial comic, no logos or typography. Strictly top-down straight overhead shot, no perspective distortion: on the cream circular table are exactly two same-size portrait proof sheets side by side under exactly the same illumination. Left outlined in apricot, exactly two wide charcoal bars at top, rest empty. Right outlined in indigo-purple, several thin horizontal rows alternating three light blocks. Only ONE small muted teal detachable tile resting flat at lower right of the right sheet. Each proof has one matching dull silver binder clip centered on the top edge. Nothing overlaps, readable diagrammatic layout. Match reference design closely but change to pure overhead. No people or hands; just two sheets, one tile and two clips. Enough cream tabletop around all four corners of both proofs. Curved rim visible beyond lower edges.",
+  "input_refs": [
+    {
+      "path": "04_每日创作/2026-12-11/HXM-CLOUD-DOT-014/refs/round-proof-master.png",
+      "sha256": "a28da6a369ca9b71dd00f1b4556b2f944f9ebb3048952e80c0ba9b54e76e27df"
+    }
+  ],
+  "time": "2026-12-11T07:17:17.569691+00:00",
+  "output_path": "runs/R006/05.png",
+  "output_sha256": "88851c8f6684b16df4d3127757e3e6e03f3f7dc1f90d3d08a4e35c8893760778",
+  "tool_return": {
+    "filename": "exec-74999097-45b7-4d91-8483-128a6fc3a93e.png",
+    "image_mime": "image/png"
+  },
+  "selected": true,
+  "review": "正上方实核两稿上下边齐；左版两粗线、右版三浅段各保留，右下恰一青片；同光，双夹，材料都贴台。"
+}

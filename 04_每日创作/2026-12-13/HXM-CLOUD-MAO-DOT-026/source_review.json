@@ -1,0 +1,18 @@
+{
+  "status": "passed",
+  "manual_read": true,
+  "plan_sha256": "718963a457957e24cd711f46934a98d8c523d553666e75fe90902fc7a84629b2",
+  "primary_source_id": "S05",
+  "source_url": "https://www.marxists.org/chinese/maozedong/marxist.org-chinese-mao-19420208.htm",
+  "source_locator": "公开表达前的认真检查",
+  "original_context_note": "实读全文，1942年反对党八股，强调写文章要考虑读者、认真负责。",
+  "paraphrase_note": "写前想清写后检查为意译；展讯卡试读步骤为现代应用。",
+  "modern_application_note": "社区展讯交稿台为原创虚构现代类比。",
+  "limits_note": "原著未规定现代试读流程；不保证杜绝误读。",
+  "quote_mode": "no_direct_quotes",
+  "direct_quotes": [],
+  "checked_sections": [
+    "反对党八股：写文章要替读者着想相关段落"
+  ],
+  "checked_date": "2026-12-13"
+}

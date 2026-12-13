@@ -1,0 +1,226 @@
+{
+  "scope": "DOT-092 全9页记录（R001一次采用，无返修）",
+  "pages": [
+    {
+      "page": 1,
+      "tool": "media.image_gen",
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "prompt": "Use the first image as the exact character reference for the protagonist: same 24-year-old Chinese young man, round youthful face, short fluffy black hair with uneven bangs and small upward tuft, no glasses, no beard, muted teal-green open overshirt with rolled sleeves over cream T-shirt, dark indigo jeans, white sneakers. Show him exactly once, exactly two arms and two hands. Hand-drawn colored-pencil comic illustration, fine pencil outlines, visible paper grain, warm muted colors, square composition, no text, no labels, no watermark, correct anatomy, hands and support. Scene: indoor balance-board safety experience gym, achievement display area. The young man stands before a wall covered with plain blank gold medals on ribbons (no text or symbols on medals), body turned sideways as he deliberately walks around and avoids a new low wobble balance board resting on a thick soft mat beside him; low safety handrails flank the board. Sheepish, avoidant expression, glancing at the board while stepping away from it. Both feet flat on the floor.",
+      "input_refs": [
+        {
+          "path": "02_资产库/01_人物/CHAR-XIAOYAN-YOUNG-V2/reference.png",
+          "sha256": "1364375cdd9fc646b51b48e05d0726728d47313ea0c7afa97ffa01b7c8252931"
+        }
+      ],
+      "output_path": "raw/01.png",
+      "output_sha256": "1909851976e692b382d67e58922bcb3471aa8c28cb6427e50a4361c43f82030e",
+      "time": "2026-12-13T14:43:00+08:00",
+      "attempt": "R001",
+      "adopted": true,
+      "sample_review": "viewed usable: blank medal wall, avoiding new wobble board on blue mat with rails, sheepish glance, feet on floor",
+      "run_file": "runs/R001-page01.webp"
+    },
+    {
+      "page": 2,
+      "tool": "media.image_gen",
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "prompt": "Use the first image as the exact character reference for the protagonist: same 24-year-old Chinese young man, round youthful face, short fluffy black hair with uneven bangs and small upward tuft, no glasses, no beard, muted teal-green open overshirt with rolled sleeves over cream T-shirt, dark indigo jeans, white sneakers. Use the second image only as scene reference: same indoor balance-board safety gym, blue soft mats, warm colored-pencil style. Show the protagonist exactly once, exactly two arms and two hands. Hand-drawn colored-pencil comic illustration, fine pencil outlines, visible paper grain, warm muted colors, square composition, no text, no labels, no watermark, correct anatomy and support. Scene: the young man walks confidently along a low familiar wooden balance beam only ankle-height above blue soft mats, arms spread wide for balance, one foot flat on the beam and the other stepping forward on the beam, proud relaxed smile, clearly skilled and steady.",
+      "input_refs": [
+        {
+          "path": "02_资产库/01_人物/CHAR-XIAOYAN-YOUNG-V2/reference.png",
+          "sha256": "1364375cdd9fc646b51b48e05d0726728d47313ea0c7afa97ffa01b7c8252931"
+        },
+        {
+          "path": "04_每日创作/2026-12-13/HXM-CLOUD-DOT-092/raw/01.png",
+          "sha256": "1909851976e692b382d67e58922bcb3471aa8c28cb6427e50a4361c43f82030e"
+        }
+      ],
+      "output_path": "raw/02.png",
+      "output_sha256": "e5c4493c20c9695971e09b889574c1c1cf89ecb47ec20aefcbbbe1f22c2e8a5d",
+      "time": "2026-12-13T14:43:00+08:00",
+      "attempt": "R001",
+      "adopted": true,
+      "sample_review": "viewed usable: low beam walk arms spread, both feet on beam, confident smile",
+      "run_file": "runs/R001-page02.webp"
+    },
+    {
+      "page": 3,
+      "tool": "media.image_gen",
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "prompt": "Use the first image as the exact character reference for the protagonist: same 24-year-old Chinese young man, round youthful face, short fluffy black hair with uneven bangs and small upward tuft, no glasses, no beard, muted teal-green open overshirt with rolled sleeves over cream T-shirt, dark indigo jeans, white sneakers. Use the second image only as scene reference: same indoor balance-board safety gym, same black low wobble balance board on a blue soft mat flanked by two low metal handrails, warm colored-pencil style. Show the protagonist exactly once, exactly two arms and two hands. Hand-drawn colored-pencil comic illustration, fine pencil outlines, visible paper grain, warm muted colors, square composition, no text, no labels, no watermark, correct anatomy and support. Scene: the young man stands on the floor at the edge of the blue mat looking down hesitantly at the black wobble board, both hands clasped behind his back, not touching the board or rails, both feet flat on the floor, worried reluctant expression.",
+      "input_refs": [
+        {
+          "path": "02_资产库/01_人物/CHAR-XIAOYAN-YOUNG-V2/reference.png",
+          "sha256": "1364375cdd9fc646b51b48e05d0726728d47313ea0c7afa97ffa01b7c8252931"
+        },
+        {
+          "path": "04_每日创作/2026-12-13/HXM-CLOUD-DOT-092/raw/01.png",
+          "sha256": "1909851976e692b382d67e58922bcb3471aa8c28cb6427e50a4361c43f82030e"
+        }
+      ],
+      "output_path": "raw/03.png",
+      "output_sha256": "e3ab2d729652b64be408691810e5049aa3d18c2a36433872d6a528f38f35054b",
+      "time": "2026-12-13T14:43:00+08:00",
+      "attempt": "R001",
+      "adopted": true,
+      "sample_review": "viewed usable: hands behind back looking down at wobble board, hesitant, feet flat",
+      "run_file": "runs/R001-page03.webp"
+    },
+    {
+      "page": 4,
+      "tool": "media.image_gen",
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "prompt": "Use the first image as the exact character reference for the protagonist: same 24-year-old Chinese young man, round youthful face, short fluffy black hair with uneven bangs and small upward tuft, no glasses, no beard, muted teal-green open overshirt with rolled sleeves over cream T-shirt, dark indigo jeans, white sneakers. Use the second image only as scene reference: same indoor balance-board safety gym, same black low wobble balance board on a blue soft mat flanked by two low metal handrails, warm colored-pencil style. Exactly two people, each shown once, each with exactly two arms and two hands. The second person is a 32-year-old Chinese woman coach with black ponytail, dark grey sports jacket and black sports trousers. Hand-drawn colored-pencil comic illustration, fine pencil outlines, visible paper grain, warm muted colors, square composition, no text, no labels, no watermark, correct anatomy and support. Scene: the coach stands on the floor beside the mat calmly asking the young man a question, one open palm raised at waist height; the young man stands facing her listening seriously, hands relaxed at his sides; the wobble board and handrails are between them on the blue mat, nobody standing on the board.",
+      "input_refs": [
+        {
+          "path": "02_资产库/01_人物/CHAR-XIAOYAN-YOUNG-V2/reference.png",
+          "sha256": "1364375cdd9fc646b51b48e05d0726728d47313ea0c7afa97ffa01b7c8252931"
+        },
+        {
+          "path": "04_每日创作/2026-12-13/HXM-CLOUD-DOT-092/raw/01.png",
+          "sha256": "1909851976e692b382d67e58922bcb3471aa8c28cb6427e50a4361c43f82030e"
+        }
+      ],
+      "output_path": "raw/04.png",
+      "output_sha256": "94e5ddafbdd401ce4935724782ce60537252c98181469133886509746073588d",
+      "time": "2026-12-13T14:43:00+08:00",
+      "attempt": "R001",
+      "adopted": true,
+      "sample_review": "viewed usable: coach open-palm question, protagonist listening, board between them, nobody on board",
+      "run_file": "runs/R001-page04.webp"
+    },
+    {
+      "page": 5,
+      "tool": "media.image_gen",
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "prompt": "Use the first image as the exact character reference for the protagonist: same 24-year-old Chinese young man, round youthful face, short fluffy black hair, no glasses, muted teal-green open overshirt with rolled sleeves over cream T-shirt, dark indigo jeans, white sneakers. Use the second image as scene and coach reference: same balance-board safety gym, same black low wobble board on blue soft mat with two low metal handrails, same 32-year-old Chinese woman coach with black ponytail, dark grey sports jacket, black sports trousers, white sneakers. Exactly two people, each once, each exactly two arms and two hands. Hand-drawn colored-pencil comic illustration, fine pencil outlines, paper grain, warm muted colors, square composition, no text, no watermark, correct anatomy and support. Scene: the young man stands on the floor beside the wobble board, one hand gripping a handrail, the other hand lightly touching his own chest as he honestly explains he is a beginner; the coach faces him nodding and listening. Nobody on the board yet.",
+      "input_refs": [
+        {
+          "path": "02_资产库/01_人物/CHAR-XIAOYAN-YOUNG-V2/reference.png",
+          "sha256": "1364375cdd9fc646b51b48e05d0726728d47313ea0c7afa97ffa01b7c8252931"
+        },
+        {
+          "path": "04_每日创作/2026-12-13/HXM-CLOUD-DOT-092/raw/04.png",
+          "sha256": "94e5ddafbdd401ce4935724782ce60537252c98181469133886509746073588d"
+        }
+      ],
+      "output_path": "raw/05.png",
+      "output_sha256": "a16df1e6796a4ae84d03bc9fa110691b2b43eb4ed0d418dddc9ad07fff35eb83",
+      "time": "2026-12-13T14:43:00+08:00",
+      "attempt": "R001",
+      "adopted": true,
+      "sample_review": "viewed usable: one hand on rail, other on chest declaring beginner, coach nodding",
+      "run_file": "runs/R001-page05.webp"
+    },
+    {
+      "page": 6,
+      "tool": "media.image_gen",
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "prompt": "Use the first image as the exact character reference for the protagonist: same 24-year-old Chinese young man, round youthful face, short fluffy black hair, no glasses, muted teal-green open overshirt with rolled sleeves over cream T-shirt, dark indigo jeans, white sneakers. Use the second image as scene and coach reference: same balance-board safety gym, same black low wobble board on blue soft mat with two low metal handrails, same 32-year-old Chinese woman coach with black ponytail, dark grey sports jacket, black sports trousers. Exactly two people, each once, each exactly two arms and two hands. Hand-drawn colored-pencil comic illustration, fine pencil outlines, paper grain, warm muted colors, square composition, no text, no watermark, correct anatomy and support. Scene: the young man stands with both feet close together on the low black wobble board, both hands gripping the two handrails, body tilting and wobbling with a nervous expression, board tilted on the blue mat; the coach crouches on the floor beside the mat pointing toward his feet to guide his foot position, not touching the board.",
+      "input_refs": [
+        {
+          "path": "02_资产库/01_人物/CHAR-XIAOYAN-YOUNG-V2/reference.png",
+          "sha256": "1364375cdd9fc646b51b48e05d0726728d47313ea0c7afa97ffa01b7c8252931"
+        },
+        {
+          "path": "04_每日创作/2026-12-13/HXM-CLOUD-DOT-092/raw/04.png",
+          "sha256": "94e5ddafbdd401ce4935724782ce60537252c98181469133886509746073588d"
+        }
+      ],
+      "output_path": "raw/06.png",
+      "output_sha256": "20d34c6341341819e38893078d4a14d9ce81472162a4c84ee81522e407d9b44c",
+      "time": "2026-12-13T14:43:00+08:00",
+      "attempt": "R001",
+      "adopted": true,
+      "sample_review": "viewed usable: feet close on tilted board gripping rails, coach crouching pointing at feet",
+      "run_file": "runs/R001-page06.webp"
+    },
+    {
+      "page": 7,
+      "tool": "media.image_gen",
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "prompt": "Use the first image as the exact character reference for the protagonist: same 24-year-old Chinese young man, round youthful face, short fluffy black hair, no glasses, muted teal-green open overshirt with rolled sleeves over cream T-shirt, dark indigo jeans, white sneakers. Use the second image as scene and coach reference: same balance-board safety gym, same black low wobble board on blue soft mat with two low metal handrails, same 32-year-old Chinese woman coach with black ponytail, dark grey sports jacket, black sports trousers. Exactly two people, each once, each exactly two arms and two hands. Hand-drawn colored-pencil comic illustration, fine pencil outlines, paper grain, warm muted colors, square composition, no text, no watermark, correct anatomy and support. Scene: the young man stands more steadily on the low black wobble board with feet clearly apart, hands lightly holding the handrails, small relieved smile, board nearly level; the coach stands beside the mat holding a blank clipboard with no writing and making a small note with a pen, looking at him encouragingly.",
+      "input_refs": [
+        {
+          "path": "02_资产库/01_人物/CHAR-XIAOYAN-YOUNG-V2/reference.png",
+          "sha256": "1364375cdd9fc646b51b48e05d0726728d47313ea0c7afa97ffa01b7c8252931"
+        },
+        {
+          "path": "04_每日创作/2026-12-13/HXM-CLOUD-DOT-092/raw/04.png",
+          "sha256": "94e5ddafbdd401ce4935724782ce60537252c98181469133886509746073588d"
+        }
+      ],
+      "output_path": "raw/07.png",
+      "output_sha256": "7bc3f8245d4658ca7175e28f706f0c2128c40903bcd45256578bb1169d6ef799",
+      "time": "2026-12-13T14:43:00+08:00",
+      "attempt": "R001",
+      "adopted": true,
+      "sample_review": "viewed usable: feet apart steadier on near-level board, coach blank clipboard noting",
+      "run_file": "runs/R001-page07.webp"
+    },
+    {
+      "page": 8,
+      "tool": "media.image_gen",
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "prompt": "Use the first image as the exact character reference for the protagonist: same 24-year-old Chinese young man, round youthful face, short fluffy black hair, no glasses, muted teal-green open overshirt with rolled sleeves over cream T-shirt, dark indigo jeans, white sneakers. Use the second image as scene and coach reference: same balance-board safety gym, same black low wobble board on blue soft mat with two low metal handrails, same 32-year-old Chinese woman coach with black ponytail, dark grey sports jacket, black sports trousers. Exactly two people, each once, each exactly two arms and two hands. Hand-drawn colored-pencil comic illustration, fine pencil outlines, paper grain, warm muted colors, square composition, no text, no watermark, correct anatomy and support. Scene: the young man stands on the blue mat shaking his head and raising one palm to decline a taller empty balance platform with safety rails beside him, nobody on the tall platform; the coach nods in agreement and points back toward the low black wobble board on the mat.",
+      "input_refs": [
+        {
+          "path": "02_资产库/01_人物/CHAR-XIAOYAN-YOUNG-V2/reference.png",
+          "sha256": "1364375cdd9fc646b51b48e05d0726728d47313ea0c7afa97ffa01b7c8252931"
+        },
+        {
+          "path": "04_每日创作/2026-12-13/HXM-CLOUD-DOT-092/raw/04.png",
+          "sha256": "94e5ddafbdd401ce4935724782ce60537252c98181469133886509746073588d"
+        }
+      ],
+      "output_path": "raw/08.png",
+      "output_sha256": "4d8b5d7b7e32f919b862a353692a85833f509b41dac5bda7b3cea72864598787",
+      "time": "2026-12-13T14:43:00+08:00",
+      "attempt": "R001",
+      "adopted": true,
+      "sample_review": "viewed usable: palm declining taller empty platform, coach pointing toward low board",
+      "run_file": "runs/R001-page08.webp"
+    },
+    {
+      "page": 9,
+      "tool": "media.image_gen",
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "prompt": "Use the first image as the exact character reference for the protagonist: same 24-year-old Chinese young man, round youthful face, short fluffy black hair, no glasses, muted teal-green open overshirt with rolled sleeves over cream T-shirt, dark indigo jeans, white sneakers. Use the second image only as scene reference: same balance-board safety gym, wall of plain blank gold medals, same black low wobble board on blue soft mat with two low metal handrails. Show the protagonist exactly once, exactly two arms and two hands. Hand-drawn colored-pencil comic illustration, fine pencil outlines, paper grain, warm muted colors, square composition, no text, no watermark, correct anatomy and support. Scene: quiet evening light in the gym, the young man stands relaxed between the medal wall and the low wobble board, one hand resting lightly on a handrail, smiling calmly while looking at the board, both feet flat on the floor, peaceful closing mood.",
+      "input_refs": [
+        {
+          "path": "02_资产库/01_人物/CHAR-XIAOYAN-YOUNG-V2/reference.png",
+          "sha256": "1364375cdd9fc646b51b48e05d0726728d47313ea0c7afa97ffa01b7c8252931"
+        },
+        {
+          "path": "04_每日创作/2026-12-13/HXM-CLOUD-DOT-092/raw/01.png",
+          "sha256": "1909851976e692b382d67e58922bcb3471aa8c28cb6427e50a4361c43f82030e"
+        }
+      ],
+      "output_path": "raw/09.png",
+      "output_sha256": "a8e31c86c86543df8159cd3695cb3bb1076bb15c04ba86a417047de8e82b6a80",
+      "time": "2026-12-13T14:43:00+08:00",
+      "attempt": "R001",
+      "adopted": true,
+      "sample_review": "viewed usable: evening calm beside medal wall and board, hand lightly on rail",
+      "run_file": "runs/R001-page09.webp"
+    }
+  ]
+}

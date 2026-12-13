@@ -1,0 +1,273 @@
+{
+  "scope": "每页采用raw对应一条；第4、5页各一次返修，失败件保留runs/。工具未返回model/seed/task_id/time，留null。",
+  "pages": [
+    {
+      "page": 1,
+      "tool": "media.image_gen",
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "prompt": "近方形构图，暖白纸底，细腻彩铅手绘插画，柔和纸纹。第一张参考图是主角人物身份与画风参考：同一位约3到3.5头身的短身青年，C形额卷黑色短发、圆眼、圆脸带腮红，穿赭黄色无帽无口袋卫衣和米白内领、深青色卷边长裤、米白低帮帆布鞋带深青鞋头；严格保持脸、发型、比例和服装，不要变成高个子或儿童，不要背包。同伴是栗色低马尾、浅灰蓝衬衫、深灰长裤的短身卡通人物，与主角明显不同。人物全身入镜、双脚真实支撑地面、柔和落地阴影，手与物体真实接触，无悬浮物。画面中绝对不要出现任何文字、字母、数字、问号或水印。本地社区小食堂浅木桌前：桌上是小食堂平面模型，模型中央的深青自助岛台模型块正挡住模型唯一的门洞；赭黄卫衣主角一手扶模型边缘、一手指向被堵的模型门洞，表情错愕；同伴双手端着空的浅灰托盘站在一旁皱眉。背景真实食堂门敞开、没有被堵。恰好两个人、一个桌上模型、一个托盘、无文字无数字。",
+      "input_refs": [
+        {
+          "path": "09_系列/毛选解读_卡通青年/02_资产/人物/CHAR-XIAOHE-CARTOON-V1/reference.png",
+          "sha256": "ef04419f6c26081269bc72eb954b0fd40f24e4783cbc42e46c7b3e7d9794381f"
+        }
+      ],
+      "time": null,
+      "attempt": "R001",
+      "adopted": true,
+      "runs_file": "runs/R001-page01.webp",
+      "original_return_filename": "media-generation-3-3-5-c-0-495cd7b0-bda9-47e1-8cbf-9a4e773faefe.webp",
+      "protagonist_visible": true,
+      "output_path": "raw/01.png",
+      "output_sha256": "2a210e794f96b6db118c8f3ecae4172fdbf26396bb792ad951ef5b7ac2ec945d"
+    },
+    {
+      "page": 2,
+      "tool": "media.image_gen",
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "prompt": "近方形构图，暖白纸底，细腻彩铅手绘插画，柔和纸纹。第一张参考图是主角人物身份与画风参考：同一位约3到3.5头身的短身青年，C形额卷黑色短发、圆眼、圆脸带腮红，穿赭黄色无帽无口袋卫衣和米白内领、深青色卷边长裤、米白低帮帆布鞋带深青鞋头；严格保持脸、发型、比例和服装，不要变成高个子或儿童，不要背包。另有两位普通食客是短身卡通人物，服装与主角明显不同。人物全身入镜、双脚真实支撑地面、柔和落地阴影，手与物体真实接触，无悬浮物。画面中绝对不要出现任何文字、字母、数字、问号或水印。宽敞明亮的异地知名社区食堂大厅：中央深青自助岛台带餐盘，岛台两侧各有一位食客双手端浅灰托盘从容取餐，两侧通道都很宽阔，远处墙上有两扇敞开的门；赭黄卫衣主角站在岛台一端观察，一手扶着自己的托盘、一手指向宽通道。恰好三个人、一个中央岛台、无文字无数字。",
+      "input_refs": [
+        {
+          "path": "09_系列/毛选解读_卡通青年/02_资产/人物/CHAR-XIAOHE-CARTOON-V1/reference.png",
+          "sha256": "ef04419f6c26081269bc72eb954b0fd40f24e4783cbc42e46c7b3e7d9794381f"
+        }
+      ],
+      "time": null,
+      "attempt": "R001",
+      "adopted": true,
+      "runs_file": "runs/R001-page02.webp",
+      "original_return_filename": "media-generation-3-3-5-c-0-42f8c844-e551-4085-9e19-682f7c74b128.webp",
+      "protagonist_visible": true,
+      "output_path": "raw/02.png",
+      "output_sha256": "c2afa5f96f18d204fa6b813d13d639be5eca07471bb5ab2c6e157011d27d0ee3"
+    },
+    {
+      "page": 3,
+      "tool": "media.image_gen",
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "prompt": "近方形构图，暖白纸底，细腻彩铅手绘插画，柔和纸纹。第一张参考图是主角人物身份与画风参考：同一位约3到3.5头身的短身青年，C形额卷黑色短发、圆眼、圆脸带腮红，穿赭黄色无帽无口袋卫衣和米白内领、深青色卷边长裤、米白低帮帆布鞋带深青鞋头；严格保持脸、发型、比例和服装，不要变成高个子或儿童，不要背包。同伴是栗色低马尾、浅灰蓝衬衫、深灰长裤的短身卡通人物，与主角明显不同。人物全身入镜、双脚真实支撑地面、柔和落地阴影，手与物体真实接触，无悬浮物。画面中绝对不要出现任何文字、字母、数字、问号或水印。本地窄门面社区小食堂全景：只有一个敞开的门，地面用浅色胶带贴出一个长方形轮廓框，轮廓几乎占满通道；同伴双手端浅灰托盘侧身站在轮廓与墙之间的窄空隙里，赭黄卫衣主角蹲在轮廓边，一手按着胶带、一手示意狭窄空隙。真实门保持敞开、没有实物堵门。恰好两个人、一个托盘、一圈地面胶带轮廓、无文字无数字。",
+      "input_refs": [
+        {
+          "path": "09_系列/毛选解读_卡通青年/02_资产/人物/CHAR-XIAOHE-CARTOON-V1/reference.png",
+          "sha256": "ef04419f6c26081269bc72eb954b0fd40f24e4783cbc42e46c7b3e7d9794381f"
+        }
+      ],
+      "time": null,
+      "attempt": "R001",
+      "adopted": true,
+      "runs_file": "runs/R001-page03.webp",
+      "original_return_filename": "media-generation-3-3-5-c-0-7942952f-5d68-4e66-83a1-c74f9a81c7a4.webp",
+      "protagonist_visible": true,
+      "output_path": "raw/03.png",
+      "output_sha256": "f575e14607fd8aaad79446ac2e552e9ebec77f4ad7fb30ec87dc988a6e93a5bc"
+    },
+    {
+      "page": 4,
+      "tool": "media.image_gen",
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "prompt": "近方形构图，暖白纸底，细腻彩铅手绘插画，柔和纸纹。第一张参考图是主角人物身份与画风参考：同一位约3到3.5头身的短身青年，C形额卷黑色短发、圆眼、圆脸带腮红，穿赭黄色无帽无口袋卫衣和米白内领、深青色卷边长裤、米白低帮帆布鞋带深青鞋头；严格保持脸、发型、比例和服装，不要变成高个子或儿童，不要背包。同伴是栗色低马尾、浅灰蓝衬衫、深灰长裤的短身卡通人物，与主角明显不同。人物全身入镜、双脚真实支撑地面、柔和落地阴影，手与物体真实接触，无悬浮物。画面中绝对不要出现任何文字、字母、数字、问号或水印。本地社区小食堂内，一张有四条桌腿稳稳立在地面上的浅木桌完整入镜：赭黄卫衣主角站在桌后，双手把一块纯深青色、无任何装饰的长方形中央岛台模型块从桌上小食堂平面模型里轻轻拿起、放到模型旁的桌面上，模型唯一的门洞重新露出；同伴站在桌边，浅灰托盘放在桌面上，她点头看着主角。背景暖白墙面和敞开的门。恰好两个人、一张四腿桌、一个平面模型、一个纯深青岛台模型块、一个托盘、无文字无数字。",
+      "input_refs": [
+        {
+          "path": "09_系列/毛选解读_卡通青年/02_资产/人物/CHAR-XIAOHE-CARTOON-V1/reference.png",
+          "sha256": "ef04419f6c26081269bc72eb954b0fd40f24e4783cbc42e46c7b3e7d9794381f"
+        }
+      ],
+      "time": null,
+      "attempt": "R002",
+      "adopted": true,
+      "runs_file": "runs/R002-page04.webp",
+      "original_return_filename": "media-generation-3-3-5-c-0-1d507243-9e3f-416c-a322-9d4250958e27.webp",
+      "protagonist_visible": true,
+      "output_path": "raw/04.png",
+      "output_sha256": "e80947877f167cb6b3cdbf734f2a8a7d33c28cd81a5a358c7078fdcbf155aec1"
+    },
+    {
+      "page": 5,
+      "tool": "media.image_gen",
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "prompt": "近方形构图，暖白纸底，细腻彩铅手绘插画，柔和纸纹。第一张参考图是主角人物身份与画风参考：同一位约3到3.5头身的短身青年，C形额卷黑色短发、圆眼、圆脸带腮红，穿赭黄色无帽无口袋卫衣和米白内领、深青色卷边长裤、米白低帮帆布鞋带深青鞋头；严格保持脸、发型、比例和服装，不要变成高个子或儿童，不要背包。同伴是栗色低马尾、浅灰蓝衬衫、深灰长裤的短身卡通人物，与主角明显不同。人物全身入镜、双脚真实支撑地面、柔和落地阴影，手与物体真实接触，无悬浮物。画面中绝对不要出现任何文字、字母、数字、问号、标签或水印，背景墙面保持干净空白、不要罐子不要架子。社区小食堂靠墙浅木小桌旁，桌子有桌腿稳稳立在地面上：桌上摊开三张无字条件卡，卡上分别只有宽大厅、两扇门、一个人补菜的简单图样；赭黄卫衣主角站在桌边，一手扶一张条件卡、一手握笔在无字笔记本上记录，同伴站在另一边一手指向两扇门图样的卡。恰好两个人、三张条件卡、一本笔记本、无文字无数字。",
+      "input_refs": [
+        {
+          "path": "09_系列/毛选解读_卡通青年/02_资产/人物/CHAR-XIAOHE-CARTOON-V1/reference.png",
+          "sha256": "ef04419f6c26081269bc72eb954b0fd40f24e4783cbc42e46c7b3e7d9794381f"
+        }
+      ],
+      "time": null,
+      "attempt": "R002",
+      "adopted": true,
+      "runs_file": "runs/R002-page05.webp",
+      "original_return_filename": "media-generation-3-3-5-c-0-a9825993-da6c-4b1f-8191-61affd27f1db.webp",
+      "protagonist_visible": true,
+      "output_path": "raw/05.png",
+      "output_sha256": "e616a781548ae4b2815059eb8deccf48562c5dbe0a9c5d8562a77de78163780e"
+    },
+    {
+      "page": 6,
+      "tool": "media.image_gen",
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "prompt": "近方形构图，暖白纸底，细腻彩铅手绘插画，柔和纸纹。第一张参考图是主角人物身份与画风参考：同一位约3到3.5头身的短身青年，C形额卷黑色短发、圆眼、圆脸带腮红，穿赭黄色无帽无口袋卫衣和米白内领、深青色卷边长裤、米白低帮帆布鞋带深青鞋头；严格保持脸、发型、比例和服装，不要变成高个子或儿童，不要背包。同伴是栗色低马尾、浅灰蓝衬衫、深灰长裤的短身卡通人物，与主角明显不同。人物全身入镜、双脚真实支撑地面、柔和落地阴影，手与物体真实接触，无悬浮物。画面中绝对不要出现任何文字、字母、数字、问号或水印。本地社区小食堂内只有一个敞开的门：赭黄卫衣主角站在门边，一手举一张无字条件卡、另一手拉开一把没有数字刻度的黄色卷尺横量门洞宽度，卷尺两端分别抵住门框两侧；同伴双手端浅灰托盘从门边走过示意人流；背景墙上挂一面没有数字只有指针的圆钟，远处后厨出菜口。恰好两个人、一张条件卡、一把卷尺、一个托盘、一面圆钟、无文字无数字。",
+      "input_refs": [
+        {
+          "path": "09_系列/毛选解读_卡通青年/02_资产/人物/CHAR-XIAOHE-CARTOON-V1/reference.png",
+          "sha256": "ef04419f6c26081269bc72eb954b0fd40f24e4783cbc42e46c7b3e7d9794381f"
+        }
+      ],
+      "time": null,
+      "attempt": "R001",
+      "adopted": true,
+      "runs_file": "runs/R001-page06.webp",
+      "original_return_filename": "media-generation-3-3-5-c-0-4e448007-43c2-4322-b204-5585eae692e2.webp",
+      "protagonist_visible": true,
+      "output_path": "raw/06.png",
+      "output_sha256": "7aabb401bb3280bf4fb94ba29e53b73545007d043852dc4b89629de7de9fb104"
+    },
+    {
+      "page": 7,
+      "tool": "media.image_gen",
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "prompt": "近方形构图，暖白纸底，细腻彩铅手绘插画，柔和纸纹。第一张参考图是主角人物身份与画风参考：同一位约3到3.5头身的短身青年，C形额卷黑色短发、圆眼、圆脸带腮红，穿赭黄色无帽无口袋卫衣和米白内领、深青色卷边长裤、米白低帮帆布鞋带深青鞋头；严格保持脸、发型、比例和服装，不要变成高个子或儿童，不要背包。同伴是栗色低马尾、浅灰蓝衬衫、深灰长裤的短身卡通人物，与主角明显不同。人物全身入镜、双脚真实支撑地面、柔和落地阴影，手与物体真实接触，无悬浮物。画面中绝对不要出现任何文字、字母、数字、问号或水印。社区小食堂靠墙浅木小桌旁，桌子有桌腿稳稳立在地面上：赭黄卫衣主角站着双手捧一本无字深青色书向同伴讲述，同伴站在一旁点头倾听；桌上摊着三张只有简单图样的无字条件卡。恰好两个人、一本书、三张条件卡、无文字无数字。",
+      "input_refs": [
+        {
+          "path": "09_系列/毛选解读_卡通青年/02_资产/人物/CHAR-XIAOHE-CARTOON-V1/reference.png",
+          "sha256": "ef04419f6c26081269bc72eb954b0fd40f24e4783cbc42e46c7b3e7d9794381f"
+        }
+      ],
+      "time": null,
+      "attempt": "R001",
+      "adopted": true,
+      "runs_file": "runs/R001-page07.webp",
+      "original_return_filename": "media-generation-3-3-5-c-0-1213ef93-75fb-4bc8-bc08-da461aebccac.webp",
+      "protagonist_visible": true,
+      "output_path": "raw/07.png",
+      "output_sha256": "f638701f0a8e74c2f59550bf77fd3b70e93f697250e10e5f858b8f1e4e8cb229"
+    },
+    {
+      "page": 8,
+      "tool": "media.image_gen",
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "prompt": "近方形构图，暖白纸底，细腻彩铅手绘插画，柔和纸纹。第一张参考图是主角人物身份与画风参考：同一位约3到3.5头身的短身青年，C形额卷黑色短发、圆眼、圆脸带腮红，穿赭黄色无帽无口袋卫衣和米白内领、深青色卷边长裤、米白低帮帆布鞋带深青鞋头；严格保持脸、发型、比例和服装，不要变成高个子或儿童，不要背包。同伴是栗色低马尾、浅灰蓝衬衫、深灰长裤的短身卡通人物，与主角明显不同。人物全身入镜、双脚真实支撑地面、柔和落地阴影，手与物体真实接触，无悬浮物。画面中绝对不要出现任何文字、字母、数字、问号或水印。本地社区小食堂内，一张有四条桌腿稳稳立在地面上的浅木桌完整入镜：桌上小食堂平面模型已改好，模型内沿墙放一条浅色靠墙选菜台模型，模型中间通道与门洞畅通，深青中央岛台模型块被放在模型旁的桌面上；赭黄卫衣主角一手扶靠墙台模型、一手指向模型里畅通的通道，同伴双手端浅灰托盘微笑看着。恰好两个人、一个平面模型、一条靠墙台模型、一个深青岛台模型块、一个托盘、无文字无数字。",
+      "input_refs": [
+        {
+          "path": "09_系列/毛选解读_卡通青年/02_资产/人物/CHAR-XIAOHE-CARTOON-V1/reference.png",
+          "sha256": "ef04419f6c26081269bc72eb954b0fd40f24e4783cbc42e46c7b3e7d9794381f"
+        }
+      ],
+      "time": null,
+      "attempt": "R001",
+      "adopted": true,
+      "runs_file": "runs/R001-page08.webp",
+      "original_return_filename": "media-generation-3-3-5-c-0-f982ebc2-4dee-4fee-9620-99de658c0fe1.webp",
+      "protagonist_visible": true,
+      "output_path": "raw/08.png",
+      "output_sha256": "938e6ec1808a818aabaace2ea57582981ecb590fe22dee6ce2d8ed9b1e1d1eed"
+    },
+    {
+      "page": 9,
+      "tool": "media.image_gen",
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "prompt": "近方形构图，暖白纸底，细腻彩铅手绘插画，柔和纸纹。第一张参考图是主角人物身份与画风参考：同一位约3到3.5头身的短身青年，C形额卷黑色短发、圆眼、圆脸带腮红，穿赭黄色无帽无口袋卫衣和米白内领、深青色卷边长裤、米白低帮帆布鞋带深青鞋头；严格保持脸、发型、比例和服装，不要变成高个子或儿童，不要背包。同伴是栗色低马尾、浅灰蓝衬衫、深灰长裤的短身卡通人物，与主角明显不同。人物全身入镜、双脚真实支撑地面、柔和落地阴影，手与物体真实接触，无悬浮物。画面中绝对不要出现任何文字、字母、数字、问号或水印。本地社区小食堂靠墙处试装一小段浅色靠墙选菜浅台，台面上有三只带盖餐盘，台前通道宽阔畅通，背景门敞开：赭黄卫衣主角站在台边，一手扶台面边缘、一手举一张只有盾形图样的无字确认卡；同伴双手端浅灰托盘沿畅通通道从容走过。恰好两个人、一段靠墙浅台、三只带盖餐盘、一张盾形确认卡、一个托盘、无文字无数字。",
+      "input_refs": [
+        {
+          "path": "09_系列/毛选解读_卡通青年/02_资产/人物/CHAR-XIAOHE-CARTOON-V1/reference.png",
+          "sha256": "ef04419f6c26081269bc72eb954b0fd40f24e4783cbc42e46c7b3e7d9794381f"
+        }
+      ],
+      "time": null,
+      "attempt": "R001",
+      "adopted": true,
+      "runs_file": "runs/R001-page09.webp",
+      "original_return_filename": "media-generation-3-3-5-c-0-915c29fa-1469-4bbb-b9c5-136da851fddd.webp",
+      "protagonist_visible": true,
+      "output_path": "raw/09.png",
+      "output_sha256": "9afd280001f922ba9f8a0d9d653b164e4fe6959a11c723b2adba404a9482bb7a"
+    },
+    {
+      "page": 10,
+      "tool": "media.image_gen",
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "prompt": "近方形构图，暖白纸底，细腻彩铅手绘插画，柔和纸纹。第一张参考图是主角人物身份与画风参考：同一位约3到3.5头身的短身青年，C形额卷黑色短发、圆眼、圆脸带腮红，穿赭黄色无帽无口袋卫衣和米白内领、深青色卷边长裤、米白低帮帆布鞋带深青鞋头；严格保持脸、发型、比例和服装，不要变成高个子或儿童，不要背包。同伴是栗色低马尾、浅灰蓝衬衫、深灰长裤的短身卡通人物，与主角明显不同。人物全身入镜、双脚真实支撑地面、柔和落地阴影，手与物体真实接触，无悬浮物。画面中绝对不要出现任何文字、字母、数字、问号或水印。本地社区小食堂靠墙选菜浅台旁，一张有桌腿稳稳立在地面上的浅木小桌：赭黄卫衣主角站着俯身，一手扶桌、一手握笔在桌上一张无字清单卡上认真书写打勾，卡上只有简单图样与勾形；同伴双手端着装有餐盘的浅灰托盘站在一旁微笑。背景靠墙浅台、敞开的门与畅通通道。恰好两个人、一张清单卡、一个托盘、无文字无数字。",
+      "input_refs": [
+        {
+          "path": "09_系列/毛选解读_卡通青年/02_资产/人物/CHAR-XIAOHE-CARTOON-V1/reference.png",
+          "sha256": "ef04419f6c26081269bc72eb954b0fd40f24e4783cbc42e46c7b3e7d9794381f"
+        }
+      ],
+      "time": null,
+      "attempt": "R001",
+      "adopted": true,
+      "runs_file": "runs/R001-page10.webp",
+      "original_return_filename": "media-generation-3-3-5-c-0-b570255a-d503-42ff-9de7-c41d69ce7517.webp",
+      "protagonist_visible": true,
+      "output_path": "raw/10.png",
+      "output_sha256": "1a8d60caa34563c0d808c937c4c09db7f32d761d6620a666badc2cfb05d7ce47"
+    }
+  ],
+  "failed_attempts": [
+    {
+      "page": 4,
+      "tool": "media.image_gen",
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "prompt": "近方形构图，暖白纸底，细腻彩铅手绘插画，柔和纸纹。第一张参考图是主角人物身份与画风参考：同一位约3到3.5头身的短身青年，C形额卷黑色短发、圆眼、圆脸带腮红，穿赭黄色无帽无口袋卫衣和米白内领、深青色卷边长裤、米白低帮帆布鞋带深青鞋头；严格保持脸、发型、比例和服装，不要变成高个子或儿童，不要背包。同伴是栗色低马尾、浅灰蓝衬衫、深灰长裤的短身卡通人物，与主角明显不同。人物全身入镜、双脚真实支撑地面、柔和落地阴影，手与物体真实接触，无悬浮物。画面中绝对不要出现任何文字、字母、数字、问号或水印。本地社区小食堂浅木桌前：赭黄卫衣主角双手把深青中央岛台模型块从桌上小食堂平面模型里轻轻拿起、放到模型旁的桌面上，模型唯一的门洞重新露出；同伴站在桌边，浅灰托盘放在桌面上，她点头看着主角。恰好两个人、一个平面模型、一个岛台模型块、一个托盘、无文字无数字。",
+      "input_refs": [
+        {
+          "path": "09_系列/毛选解读_卡通青年/02_资产/人物/CHAR-XIAOHE-CARTOON-V1/reference.png",
+          "sha256": "ef04419f6c26081269bc72eb954b0fd40f24e4783cbc42e46c7b3e7d9794381f"
+        }
+      ],
+      "time": null,
+      "attempt": "R001",
+      "adopted": false,
+      "runs_file": "runs/R001-page04.webp",
+      "original_return_filename": "media-generation-3-3-5-c-0-e424a78c-9634-4bcf-b70c-5023b35f6220.webp",
+      "protagonist_visible": true,
+      "output_path": null,
+      "output_sha256": "1ff5d91f9551cebed14bae3f8559e26d347f3946e2bbecf1ac9a28c7603c36f9",
+      "failure_reason": "第4页桌面无桌腿呈悬空木板、岛台块带小树装饰"
+    },
+    {
+      "page": 5,
+      "tool": "media.image_gen",
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "prompt": "近方形构图，暖白纸底，细腻彩铅手绘插画，柔和纸纹。第一张参考图是主角人物身份与画风参考：同一位约3到3.5头身的短身青年，C形额卷黑色短发、圆眼、圆脸带腮红，穿赭黄色无帽无口袋卫衣和米白内领、深青色卷边长裤、米白低帮帆布鞋带深青鞋头；严格保持脸、发型、比例和服装，不要变成高个子或儿童，不要背包。同伴是栗色低马尾、浅灰蓝衬衫、深灰长裤的短身卡通人物，与主角明显不同。人物全身入镜、双脚真实支撑地面、柔和落地阴影，手与物体真实接触，无悬浮物。画面中绝对不要出现任何文字、字母、数字、问号或水印。社区小食堂靠墙浅木小桌旁，桌子有桌腿稳稳立在地面上：桌上摊开三张无字条件卡，卡上分别只有宽大厅、两扇门、一个人补菜的简单图样；赭黄卫衣主角站在桌边，一手扶一张条件卡、一手握笔在无字笔记本上记录，同伴站在另一边一手指向两扇门图样的卡。恰好两个人、三张条件卡、一本笔记本、无文字无数字。",
+      "input_refs": [
+        {
+          "path": "09_系列/毛选解读_卡通青年/02_资产/人物/CHAR-XIAOHE-CARTOON-V1/reference.png",
+          "sha256": "ef04419f6c26081269bc72eb954b0fd40f24e4783cbc42e46c7b3e7d9794381f"
+        }
+      ],
+      "time": null,
+      "attempt": "R001",
+      "adopted": false,
+      "runs_file": "runs/R001-page05.webp",
+      "original_return_filename": "media-generation-3-3-5-c-0-6fa2d5f2-58ba-4f2c-b2e1-95f8a4626ad4.webp",
+      "protagonist_visible": true,
+      "output_path": null,
+      "output_sha256": "95f568bab0db63f3421d41e9f0e57f3bfe27fac1dfb7c0f4a37ae3c6c0dc9bb9",
+      "failure_reason": "第5页背景罐子出现数字样标记"
+    }
+  ]
+}

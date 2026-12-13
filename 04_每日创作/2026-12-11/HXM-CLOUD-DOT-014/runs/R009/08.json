@@ -1,0 +1,24 @@
+{
+  "run_id": "R009",
+  "page": 8,
+  "tool": "built-in ImageGen",
+  "model": null,
+  "seed": null,
+  "task_id": null,
+  "prompt": "One unlettered full-bleed 4:5 portrait illustration, fine colored pencils over warm ivory tactile paper with soft graphite hatching, muted editorial comic, no logos or typography. Independent location, not the workshop. In a quiet community book lending nook, the youthful young man from character reference wearing open rolled sage overshirt, cream shirt and dark indigo jeans, shown head and torso 3/4 with hands in clear view. He is setting one thick closed book with pale cream cover halfway down into a pale indigo plain canvas tote; his right hand holds its real sewn carrying loop taut, his left grips the spine of the single closed book; canvas bottom is on a light oak counter while he checks it fits. A clearly separate folded ochre tote rests on an adjacent smoked-blue wooden chair; no other bags. No signs, readable words, letters, logos, slips, poster proofs or room details from other scenes. Quiet light, off-white paper, credible fingers and book edge, medium shot with chair visible.",
+  "input_refs": [
+    {
+      "path": "02_资产库/01_人物/CHAR-XIAOYAN-YOUNG-V2/reference.png",
+      "sha256": "1364375cdd9fc646b51b48e05d0726728d47313ea0c7afa97ffa01b7c8252931"
+    }
+  ],
+  "time": "2026-12-11T07:15:51.021726+00:00",
+  "output_path": "runs/R009/08.png",
+  "output_sha256": "25b1faed05b958876ce2de9ad09a971cd507910c6007758a1904098e35117ef9",
+  "tool_return": {
+    "filename": "exec-f35522de-b78b-47ca-869c-c945810252ce.png",
+    "image_mime": "image/png"
+  },
+  "selected": true,
+  "review": "三分之二侧身检查两眼下方；右手扶书，左手实握蓝灰袋提带，袋底落木面；赭袋叠在蓝椅上，书尚在试装，不宣称承重试完。"
+}

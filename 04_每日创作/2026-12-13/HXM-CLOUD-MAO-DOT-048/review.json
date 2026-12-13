@@ -1,0 +1,154 @@
+{
+  "status": "passed",
+  "actual_images_viewed": true,
+  "reviewed_at_utc": "2026-12-13T09:30:23Z",
+  "plan_sha256": "bdf92b87d346185e212572dc6ed1b19849df866b8620b51bcac9d30ff83d71bb",
+  "manifest_sha256": "5f19b737731cd91447c9d6c74bca5594ebf40a5cfc6ec334d356996564108df0",
+  "pages": [
+    {
+      "page": 1,
+      "sha256": "7c1bbb68544ddf062e47911c59987b2258aa41fe2166e64d0975290410b78ef7",
+      "observation": "抱厚观测表纸卷得意看望远镜与星空，小桌上星图、地球仪与杯子，无可读伪字。",
+      "physical_evidence": "头颈抬向星空，双手抱纸卷，躯干骨盆朝望远镜，双脚平贴石板，视线落筒身指向的星空。"
+    },
+    {
+      "page": 2,
+      "sha256": "d63842fa28ea81170d3794bd43a7e3db2599bda1b0fbb223d8e0719fe9c766cf",
+      "observation": "扶桌上厚纸卷困惑看空圆凳，桌面深蓝日志本与杯子，背景小望远镜。",
+      "physical_evidence": "头颈低向空凳，一手扶纸卷一手垂身侧，躯干骨盆朝小桌，双脚平贴地面，视线落空圆凳。"
+    },
+    {
+      "page": 3,
+      "sha256": "d9d5cc39ed489ea51d5b433d2c13e4b004c0a91a4df79d45700ddcf500b3782c",
+      "observation": "站桌前指打开的日志本，星图卡在桌上、厚纸卷推到桌边，背景望远镜。",
+      "physical_evidence": "头颈低向日志本，一手食指指内页一手按页，躯干微前倾骨盆同向，双脚平贴地面，视线落日志本。"
+    },
+    {
+      "page": 4,
+      "sha256": "e407e1047265a52d74b343a6adeb918e50518d7d31b0dcc20b8256c6a73e2831",
+      "observation": "坐圆凳握铅笔在日志本画云图形，内页有月亮星星，望远镜在左侧背景。",
+      "physical_evidence": "头颈低向日志本，一手握笔落页一手扶页边，躯干骨盆同向坐凳面，双膝弯曲双脚平贴地面，视线落云图形。"
+    },
+    {
+      "page": 5,
+      "sha256": "d50d7482ef2367d343e7633be8b24bb9b945ec2333cd6212e1e504235ed8e853",
+      "observation": "站望远镜旁一手握筒身一手扶三脚架腿，抬头顺筒身看星空。",
+      "physical_evidence": "头颈抬向星空，双臂分工握筒扶架，躯干骨盆朝望远镜，双脚平贴石板，视线顺筒身方向。"
+    },
+    {
+      "page": 6,
+      "sha256": "2eec3447bff356cabe0738edd32831930187eaf6cac8d111fa01dc4f2ecf2cee",
+      "observation": "路灯暖黄光晕下抬手挡额前皱眉，望远镜在身侧，无背包箱子。",
+      "physical_evidence": "头颈朝路灯微皱眉，一手挡额前一手垂身侧，躯干骨盆朝路灯，双脚平贴地面，视线落路灯光晕。"
+    },
+    {
+      "page": 7,
+      "sha256": "f1e2c92cc13791d39370d0a563d76795e8accf25c2a5f2fc11a760da17addbc9",
+      "observation": "双手摊开请便手势对空圆凳，圆桌上日志本只有月亮星星图形、星图卡在旁。",
+      "physical_evidence": "头颈朝空凳方向，双臂摊开双手可见，躯干骨盆朝圆桌，双脚平贴地面，视线落空圆凳与桌面。"
+    },
+    {
+      "page": 8,
+      "sha256": "61dadfaf3c3297a6992c8eaa644326f7cd0794f1972a1f6b9e4e157e7fcadebf",
+      "observation": "坐圆凳把空白卡推向桌面对面空圆凳，星图卡在桌面，背景小望远镜。",
+      "physical_evidence": "头颈抬向空凳，一手推空白卡一手扶桌沿，躯干骨盆同向坐凳面，双膝弯曲双脚平贴地面，视线落空圆凳方向。"
+    },
+    {
+      "page": 9,
+      "sha256": "e1d9d6c5694aebf24f1f8d3501a352531ebaee019711d3d535ad6c7221e6a423",
+      "observation": "坐圆凳双手捧无字深青书低头读，望远镜立在右侧星空下。",
+      "physical_evidence": "头颈低向书，双手捧书两侧，躯干骨盆同向坐凳面，双膝弯曲双脚平贴地面，视线落书页。"
+    },
+    {
+      "page": 10,
+      "sha256": "6533d35582efb486448a6a3340abd575439e49c5babed05e3c7c02e2b96ee3d6",
+      "observation": "踏步石旁扶望远镜三脚架微笑，圆桌上合着的深蓝日志本与星图卡，空圆凳在桌边。",
+      "physical_evidence": "头颈抬向星空，一手扶三脚架一手垂身侧，躯干骨盆朝观测角，双脚平贴踏步石旁地面，视线落星空与桌面。"
+    }
+  ],
+  "transitions": [
+    {
+      "from": 1,
+      "to": 2,
+      "observation": "抱表得意转扶表看空凳，没人敢接成立。"
+    },
+    {
+      "from": 2,
+      "to": 3,
+      "observation": "空凳困惑转指日志推开厚表，核心区分落地。"
+    },
+    {
+      "from": 3,
+      "to": 4,
+      "observation": "指日志转坐写云夜原因，同一深蓝日志本延续。"
+    },
+    {
+      "from": 4,
+      "to": 5,
+      "observation": "记经验转校准望远镜，条件从纸面到设备。"
+    },
+    {
+      "from": 5,
+      "to": 6,
+      "observation": "校准好的望远镜转路灯下遮光，新条件出现。"
+    },
+    {
+      "from": 6,
+      "to": 7,
+      "observation": "被光刺到转摊手对空凳，允许改与不来。"
+    },
+    {
+      "from": 7,
+      "to": 8,
+      "observation": "摊手请便转推空白卡发问，空凳延续。"
+    },
+    {
+      "from": 8,
+      "to": 9,
+      "observation": "发问转坐读无字深青书，来源归属。"
+    },
+    {
+      "from": 9,
+      "to": 10,
+      "observation": "读后到踏步石旁扶三脚架，日志星图空凳齐备兑现首图。"
+    }
+  ],
+  "criteria": {
+    "depth": {
+      "status": "passed",
+      "evidence": "第2页没人敢接、第3页本领条件与愿望区分、第4-8页记失败校准新条件退出权发问，证据支撑机制。"
+    },
+    "hook": {
+      "status": "passed",
+      "evidence": "第1页观测表排满十年后来人照着看就行，做法具体，前3页交付区分。"
+    },
+    "payoff": {
+      "status": "passed",
+      "evidence": "第10页路留好了怎么走由后来的人定，兑现首图。"
+    },
+    "anatomy": {
+      "status": "passed",
+      "evidence": "逐页七项身体观察见mao_pose_review，无多肢扭身；第6页背包、第7页伪文字首版已返修。"
+    },
+    "physical": {
+      "status": "passed",
+      "evidence": "双脚/凳面/桌面/三脚架承重、手物接触逐页实看，无悬浮穿模。"
+    },
+    "continuity": {
+      "status": "passed",
+      "evidence": "厚纸卷由抱持、桌上、推到桌边；深蓝日志本、星图卡、空圆凳、望远镜相邻与同物延续核过。"
+    },
+    "typography": {
+      "status": "passed",
+      "evidence": "final逐页文案与plan逐字一致，无伪字。"
+    },
+    "novelty": {
+      "status": "passed",
+      "evidence": "天文观测角交接载体避开近5期，topic_review全库去重。"
+    }
+  },
+  "defects": [],
+  "platform_preview": "pending",
+  "music_audition": "pending",
+  "published": false
+}

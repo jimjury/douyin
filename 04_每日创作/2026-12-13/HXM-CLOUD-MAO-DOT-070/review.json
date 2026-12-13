@@ -1,0 +1,159 @@
+{
+  "status": "passed",
+  "actual_images_viewed": true,
+  "reviewed_at_utc": "2026-12-13T10:58:57.790061+00:00",
+  "plan_sha256": "79fdd15849318fc8c250787655614a9a5f50ea192ba076b21ac502419fa59817",
+  "manifest_sha256": "06371137d28ef3691480a9cb057b2ad4e1652cb93d16f2cb9615ec8f2a8fdc2c",
+  "pages": [
+    {
+      "page": 1,
+      "sha256": "b72f7568b095fc8d15bfdc6fccf400216d8735ea5146401b42a1d30f3e59c5b6",
+      "observation": "主角指桌上模型里挡门洞的深青岛台块错愕，同伴端空托盘皱眉，真实门敞开。",
+      "physical_evidence": "两人双脚平贴地面，指模型与双手端托盘真实接触。"
+    },
+    {
+      "page": 2,
+      "sha256": "1646176792f85cd9edd9ce8e4e1b5fa855306600f5458cb5aa110137ab72c5ff",
+      "observation": "宽厅中央深青岛台，两位食客端托盘取餐，主角端托盘指宽通道，远处双开门。",
+      "physical_evidence": "三人双脚落地，端托盘与指向真实。"
+    },
+    {
+      "page": 3,
+      "sha256": "2872d0f1990c3c48fd42d6239092e0fafac4a6f5a9b8cd94cf75139b817b54eb",
+      "observation": "单门边同伴侧身端托盘，主角蹲在地面胶带轮廓边一手按胶带。",
+      "physical_evidence": "站姿双脚落地、蹲姿双脚平贴，手按胶带真实接触。"
+    },
+    {
+      "page": 4,
+      "sha256": "17f89eff0d35df340cdf00646ba63a8fd62c2ea0433dc2e51052e67f59ba090a",
+      "observation": "主角双手抱起深青岛台模型块，平面模型门洞露出，同伴扶桌点头，托盘在桌面。",
+      "physical_evidence": "两人双脚落地，四腿桌稳立，抱块真实接触。"
+    },
+    {
+      "page": 5,
+      "sha256": "71cb762db67890259633462795311fc594d3aec6f81a565f0c1af5f818fc5ff8",
+      "observation": "桌上两张条件卡（双门、补菜人图样），主角握笔记录，同伴指卡。",
+      "physical_evidence": "两人双脚落地，握笔触本、指卡真实。"
+    },
+    {
+      "page": 6,
+      "sha256": "1d549fd4e3e67a8aace627e0923a8be6c5e22fbc555a8f595e4df2807ab6ecb5",
+      "observation": "主角举空白条件卡并拉黄卷尺横量门洞，同伴端托盘走过，无数字圆钟在墙上。",
+      "physical_evidence": "两人双脚落地，卷尺两端抵门框、端托盘真实。"
+    },
+    {
+      "page": 7,
+      "sha256": "46e850531c9505515c84262fc25c43fc1feccc0a60f05f3672bb90dd938ed3ec",
+      "observation": "主角双手捧深青书讲述，同伴双手相握倾听，桌上三张图样卡。",
+      "physical_evidence": "两人双脚落地，双手捧书真实接触。"
+    },
+    {
+      "page": 8,
+      "sha256": "2e98d29342508a7b03428d22b9430a40e0ffc753a3aca72cc1fbd63099941288",
+      "observation": "模型内靠墙浅台与畅通通道，深青岛台块在模型旁桌面，主角指通道，同伴端托盘。",
+      "physical_evidence": "两人双脚落地，四腿桌稳立，指模型与端托盘真实。"
+    },
+    {
+      "page": 9,
+      "sha256": "73e54128945661210f634bf16e41b6824b6cb0cc314d11c553897a3b3846f47d",
+      "observation": "靠墙浅台三只带盖餐盘，主角扶台举盾形勾卡，同伴端托盘沿畅通通道走过，门敞开。",
+      "physical_evidence": "两人双脚落地，扶台、捏卡、端托盘真实接触。"
+    },
+    {
+      "page": 10,
+      "sha256": "de66438a3f627d9c6ea131dff9ef2ec14b3df991305e1bb1afc0c4e69e7f711a",
+      "observation": "主角俯身在清单卡上书写，同伴端装餐托盘微笑，背景靠墙台与敞开门。",
+      "physical_evidence": "两人双脚落地，握笔触卡、端托盘真实接触。"
+    }
+  ],
+  "transitions": [
+    {
+      "from": 1,
+      "to": 2,
+      "observation": "模型堵门→名店宽厅双侧走人，成功条件显形。"
+    },
+    {
+      "from": 2,
+      "to": 3,
+      "observation": "名店宽厅→本地单门胶带轮廓，条件对照。"
+    },
+    {
+      "from": 3,
+      "to": 4,
+      "observation": "单门挤一处→拿起岛台块，判断转折。"
+    },
+    {
+      "from": 4,
+      "to": 5,
+      "observation": "省掉核对→拆条件卡，方法落地。"
+    },
+    {
+      "from": 5,
+      "to": 6,
+      "observation": "拆条件→量门宽逐项对本地。"
+    },
+    {
+      "from": 6,
+      "to": 7,
+      "observation": "逐项核→理论联系具体实际，来源锚定。"
+    },
+    {
+      "from": 7,
+      "to": 8,
+      "observation": "来源→保留自助选菜改靠墙浅台。"
+    },
+    {
+      "from": 8,
+      "to": 9,
+      "observation": "改形式→许可安全确认后试行。"
+    },
+    {
+      "from": 9,
+      "to": 10,
+      "observation": "试行→先列条件逐项核，兑现。"
+    }
+  ],
+  "criteria": {
+    "depth": {
+      "status": "passed",
+      "evidence": "模型堵门、宽厅与单门对照、拆条件、量门核对、保留原则改形式、许可试行层层推进，非口号。"
+    },
+    "hook": {
+      "status": "passed",
+      "evidence": "首图模型岛台块挡门洞、主角错愕同伴皱眉，选定钩子与plan一致。"
+    },
+    "payoff": {
+      "status": "passed",
+      "evidence": "末页俯身写清单卡、同伴端餐托盘，先列条件逐项核本地兑现。"
+    },
+    "anatomy": {
+      "status": "passed",
+      "evidence": "逐页头颈肩臂躯干骨盆膝脚朝向协调，蹲姿合理，无扭曲肢体。"
+    },
+    "physical": {
+      "status": "passed",
+      "evidence": "双脚落地、手物真实接触、无悬浮，错误布局只用模型与胶带表示，真实门未堵。"
+    },
+    "continuity": {
+      "status": "passed",
+      "evidence": "平面模型、深青岛台块、托盘、条件卡、靠墙浅台跨页身份基本一致，小偏差见defects。"
+    },
+    "typography": {
+      "status": "passed",
+      "evidence": "final逐页文案与plan逐字一致，无错字溢出，图内无文字数字。"
+    },
+    "novelty": {
+      "status": "passed",
+      "evidence": "社区小食堂中央岛台载体避开最近5期，核心机制与近义题已区分。"
+    }
+  },
+  "defects": [
+    {
+      "status": "closed",
+      "resolution": "返修2次：第4页R001桌面无桌腿悬空、岛台块带小树，R002通过；第5页R001背景罐子数字样标记，R002通过，失败件保留runs/。小偏差如实记录：第2页两位食客在岛台同一侧、双门呈双开门；第3页同伴表情偏笑；第4页岛台块偏立方体；第5页条件卡可见两张；第6页条件卡空白；第7页卡面为水滴太阳幼苗图样；第8页靠墙台呈L形；第10页清单卡为食物图样。均非硬伤。"
+    }
+  ],
+  "platform_preview": "pending",
+  "music_audition": "pending",
+  "published": false
+}

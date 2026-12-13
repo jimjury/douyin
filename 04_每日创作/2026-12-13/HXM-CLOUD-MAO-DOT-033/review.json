@@ -1,0 +1,145 @@
+{
+  "status": "passed",
+  "actual_images_viewed": true,
+  "reviewed_at_utc": "2026-12-13T08:27:24Z",
+  "plan_sha256": "27e10af7aa30995fd245712b857363dd6554f976242c4db74eb1588a05db85b4",
+  "manifest_sha256": "2460dc40db25001999f80b0b955d350b4d71d1f9764a4f527947581bd8a3cb2f",
+  "pages": [
+    {
+      "page": 1,
+      "sha256": "ceea2bdba1b5456ce0267f56064441b2d30443a493813b1aca08f1ea28981f6b",
+      "observation": "半开卷帘门前青年双手抱塞满无字纸条的木建议箱，迟疑回望，邻居摊手，洞洞板与铝梯挂锁在后，双脚平贴。",
+      "physical_evidence": "半开卷帘门前青年双手抱塞满无字纸条的木建议箱，迟疑回望，邻居摊手，洞洞板与铝梯挂锁在后，双脚平贴。"
+    },
+    {
+      "page": 2,
+      "sha256": "32da43f6d7927ce0951cf4513e97a93c09e198177733c15e58ea2744ea7edc38",
+      "observation": "紧闭卷帘门前邻居手扶门把望小窗内铝梯失望，青年蹲地双手捧无字本抬头确认，太阳牌挂门，双脚平贴。",
+      "physical_evidence": "紧闭卷帘门前邻居手扶门把望小窗内铝梯失望，青年蹲地双手捧无字本抬头确认，太阳牌挂门，双脚平贴。"
+    },
+    {
+      "page": 3,
+      "sha256": "c00be17557f45394921e8c939b6a43a45d1c27ca3189b541dc20505a7bb80ed8",
+      "observation": "工作台旁青年左手按勾选图形表格纸、右手握笔恍然，邻居双手摊开，台面锤子卷尺，铝梯靠墙，双脚平贴。",
+      "physical_evidence": "工作台旁青年左手按勾选图形表格纸、右手握笔恍然，邻居双手摊开，台面锤子卷尺，铝梯靠墙，双脚平贴。"
+    },
+    {
+      "page": 4,
+      "sha256": "e630e8a2a143e0c2947526a253a24197449c52bd58c939c238e95140fe49c623",
+      "observation": "卷帘门大开阳光入内，青年双手扶铝梯递邻居、邻居双手接梯，太阳牌与登记本小桌在旁，梯脚落地。",
+      "physical_evidence": "卷帘门大开阳光入内，青年双手扶铝梯递邻居、邻居双手接梯，太阳牌与登记本小桌在旁，梯脚落地。"
+    },
+    {
+      "page": 5,
+      "sha256": "9eb258f31d731ff1caac419a099a1106c139cab24d15a23da3a30331fac19d18",
+      "observation": "上锁玻璃柜内单把电钻，青年一手扶柜门一手摊开解释，邻居托下巴理解，月亮斜线牌在墙，双脚平贴。",
+      "physical_evidence": "上锁玻璃柜内单把电钻，青年一手扶柜门一手摊开解释，邻居托下巴理解，月亮斜线牌在墙，双脚平贴。"
+    },
+    {
+      "page": 6,
+      "sha256": "2c27dca2f2400b93b93bb5a04512de8f728b44e4c25b8002c8367195d1664380",
+      "observation": "返修页：柜内单把电钻上锁，青年右手按贴黄色放大镜待核卡于洞洞板，邻居旁看红圈日历牌，双脚平贴。",
+      "physical_evidence": "返修页：柜内单把电钻上锁，青年右手按贴黄色放大镜待核卡于洞洞板，邻居旁看红圈日历牌，双脚平贴。"
+    },
+    {
+      "page": 7,
+      "sha256": "bf0c032dcca63281ad0ef29942e8d9199013b8a852b08851a96ce71ed3cf6a50",
+      "observation": "门口邻居双手扶铝梯走出，两邻居排队一人看无数字手表，青年持本记录抬头看队列，梯脚落地。",
+      "physical_evidence": "门口邻居双手扶铝梯走出，两邻居排队一人看无数字手表，青年持本记录抬头看队列，梯脚落地。"
+    },
+    {
+      "page": 8,
+      "sha256": "46518ec90254cb8051f99261e14c3df7f6471c8f47ad0075c7d303459f6929fe",
+      "observation": "长凳实坐双手捧素色册子阅读，双脚平放，旁桌锤子水杯，半开卷帘与洞洞板在后。",
+      "physical_evidence": "长凳实坐双手捧素色册子阅读，双脚平放，旁桌锤子水杯，半开卷帘与洞洞板在后。"
+    },
+    {
+      "page": 9,
+      "sha256": "5d63844d4c680f07354a32df2e5c16c622c9777232231ae163cbcfe2af103d67",
+      "observation": "返场三色回应牌绿勾黄放大镜灰月亮并排，邻居扶梯归还靠墙，青年捧登记本微笑，另一邻居取锤。",
+      "physical_evidence": "返场三色回应牌绿勾黄放大镜灰月亮并排，邻居扶梯归还靠墙，青年捧登记本微笑，另一邻居取锤。"
+    }
+  ],
+  "transitions": [
+    {
+      "from": 1,
+      "to": 2,
+      "observation": "箱满无变化，核实周末扑空一条"
+    },
+    {
+      "from": 2,
+      "to": 3,
+      "observation": "核实后分收集与处理"
+    },
+    {
+      "from": 3,
+      "to": 4,
+      "observation": "分清后采用写清动作"
+    },
+    {
+      "from": 4,
+      "to": 5,
+      "observation": "采用落地，未采用说清条件"
+    },
+    {
+      "from": 5,
+      "to": 6,
+      "observation": "未采用说明后待核给期限"
+    },
+    {
+      "from": 6,
+      "to": 7,
+      "observation": "待核承诺后试行回访"
+    },
+    {
+      "from": 7,
+      "to": 8,
+      "observation": "回访新问题后读原著"
+    },
+    {
+      "from": 8,
+      "to": 9,
+      "observation": "来源意译后返场三色牌兑现"
+    }
+  ],
+  "criteria": {
+    "depth": {
+      "status": "passed",
+      "evidence": "箱满矛盾推进核实、分收集处理、采用未采用待核三类回应、试行回访，闭环机制完整。"
+    },
+    "hook": {
+      "status": "passed",
+      "evidence": "首图满溢建议箱与半开锁门工具屋、邻居摊手，收集满≠闭环同屏成立，与selected钩子A一致。"
+    },
+    "payoff": {
+      "status": "passed",
+      "evidence": "末页三色回应牌与归还铝梯，兑现改了什么没改什么都告知。"
+    },
+    "anatomy": {
+      "status": "passed",
+      "evidence": "逐页核赭黄短身青年与邻居站蹲坐手部，无主系列人物。"
+    },
+    "physical": {
+      "status": "passed",
+      "evidence": "双脚梯脚柜脚桌腿落地，手与箱梯柜门卡片书接触成立，无悬浮物。"
+    },
+    "continuity": {
+      "status": "passed",
+      "evidence": "同一工具屋卷帘门洞洞板铝梯，电钻单把上锁，太阳牌到三色回应牌状态可追踪；第6页R001多电钻已淘汰返修。"
+    },
+    "typography": {
+      "status": "passed",
+      "evidence": "9页final文字逐字核对与plan一致，图内纸条本子卡牌无伪字。"
+    },
+    "novelty": {
+      "status": "passed",
+      "evidence": "共享工具屋建议箱与借梯回访，不同于近5期讨论区托盘任务板纸琴键图书角食堂留言墙。"
+    }
+  },
+  "defects": [],
+  "douyin_preview": "pending",
+  "phone_feed_check": "pending",
+  "audio_listening_and_license": "pending",
+  "ai_label_check": "pending",
+  "published": false
+}

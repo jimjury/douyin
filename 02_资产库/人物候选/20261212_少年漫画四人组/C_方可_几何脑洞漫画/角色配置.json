@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "id": "CHAR-YOUTH-FANGKE-V1",
+  "internal_name": "方可",
+  "age": 18,
+  "max_age": 20,
+  "kind": "原创拟人纸块少年",
+  "status": "design_candidate_unselected",
+  "series_id": null,
+  "reference": "reference.png",
+  "reference_sha256": "fbc054075347a855f36c54491bcfb1c5e8504ceb0c426ca8139776b44ea0e0e1",
+  "style": "几何潮趣漫画，清晰纸块轮廓和扁平色块",
+  "design": "浅天蓝圆角长方形大头，无头发无耳朵，顶边中央一枚浅浅的V形折痕；两枚深蓝椭圆眼，可动短眉，小嘴。头与颈、躯干相连，不漂浮。 本母版采用每手四指（含拇指）的漫画简化，后续不得随机增减；不混用真人五指设定。",
+  "outfit": "番茄橙纯色无帽长袖上衣，无口袋无图案；炭灰短裤；奶白圆头鞋、深蓝鞋底；手和小腿为同一浅天蓝色。",
+  "palette_intent": [
+    "#8FCFE6",
+    "#E87545",
+    "#354454"
+  ],
+  "personality": "认真又有一点笨拙，遇到问题先拆条件；敢把不知道说出来，再动手尝试",
+  "public_character_name": false,
+  "automatic_adoption": false
+}

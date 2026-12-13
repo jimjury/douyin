@@ -1,0 +1,226 @@
+{
+  "scope": "每页采用raw对应一条；10页均R001一次采用，无失败返修件。工具未返回model/seed/task_id/time，留null。第4页歌唱需求卡上有小音符图样，属图标保留。",
+  "pages": [
+    {
+      "page": 1,
+      "tool": "media.image_gen",
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "prompt": "近方形构图，暖白纸底，细腻彩铅手绘插画，柔和纸纹。第一张参考图是主角人物身份与画风参考：同一位约3到3.5头身的短身青年，C形额卷黑色短发、圆眼、圆脸带腮红，穿赭黄色无帽无口袋卫衣和米白内领、深青色卷边长裤、米白低帮帆布鞋带深青鞋头；严格保持脸、发型、比例和服装，不要变成高个子或儿童，不要背包。同伴是栗色低马尾、浅灰蓝衬衫、深灰长裤的短身卡通人物，与主角明显不同。人物全身入镜、双脚真实支撑地面（坐姿则双脚平贴地面、椅子四腿稳立）、柔和落地阴影，手与物体真实接触，无悬浮物。画面中绝对不要出现任何文字、字母、数字、音符、问号或水印。社区文艺活动室：赭黄卫衣主角坐浅木小桌前双手捧一本无字浅青书、皱眉抬头看向同伴，同伴站在黑色三脚谱架后张口练唱、一手扶谱架边缘。两人同处一间无隔断的房间，背景窗户明亮。恰好两个人、一本书、一个谱架、无文字无数字无音符。",
+      "input_refs": [
+        {
+          "path": "09_系列/毛选解读_卡通青年/02_资产/人物/CHAR-XIAOHE-CARTOON-V1/reference.png",
+          "sha256": "ef04419f6c26081269bc72eb954b0fd40f24e4783cbc42e46c7b3e7d9794381f"
+        }
+      ],
+      "time": null,
+      "attempt": "R001",
+      "adopted": true,
+      "runs_file": "runs/R001-page01.webp",
+      "original_return_filename": "media-generation-3-3-5-c-0-57d83228-5eac-4ff2-8810-6e79ec5effcd.webp",
+      "protagonist_visible": true,
+      "output_path": "raw/01.png",
+      "output_sha256": "98f45b3d833ebb54621d5cfb776a4a3373d999ba195e65c1680e8a28e8fa54e8"
+    },
+    {
+      "page": 2,
+      "tool": "media.image_gen",
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "prompt": "近方形构图，暖白纸底，细腻彩铅手绘插画，柔和纸纹。第一张参考图是主角人物身份与画风参考：同一位约3到3.5头身的短身青年，C形额卷黑色短发、圆眼、圆脸带腮红，穿赭黄色无帽无口袋卫衣和米白内领、深青色卷边长裤、米白低帮帆布鞋带深青鞋头；严格保持脸、发型、比例和服装，不要变成高个子或儿童，不要背包。同伴是栗色低马尾、浅灰蓝衬衫、深灰长裤的短身卡通人物，与主角明显不同。人物全身入镜、双脚真实支撑地面、柔和落地阴影，手与物体真实接触，无悬浮物。画面中绝对不要出现任何文字、字母、数字、音符、问号或水印。社区文艺活动室墙前：赭黄卫衣主角站着一手指向墙上无数字圆钟、一手指向脚下同一块浅色地毯，向同伴讲述；同伴双手抱着无字深灰歌词夹点头倾听。恰好两个人、一面圆钟、一个歌词夹、无文字无数字。",
+      "input_refs": [
+        {
+          "path": "09_系列/毛选解读_卡通青年/02_资产/人物/CHAR-XIAOHE-CARTOON-V1/reference.png",
+          "sha256": "ef04419f6c26081269bc72eb954b0fd40f24e4783cbc42e46c7b3e7d9794381f"
+        }
+      ],
+      "time": null,
+      "attempt": "R001",
+      "adopted": true,
+      "runs_file": "runs/R001-page02.webp",
+      "original_return_filename": "media-generation-3-3-5-c-0-e41c2565-9dae-4f93-b187-7a26e25b4cbf.webp",
+      "protagonist_visible": true,
+      "output_path": "raw/02.png",
+      "output_sha256": "cb2a5b3cd6e409635200dbe11628732d01b7b171f11b52fdffc3b504ae7a659e"
+    },
+    {
+      "page": 3,
+      "tool": "media.image_gen",
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "prompt": "近方形构图，暖白纸底，细腻彩铅手绘插画，柔和纸纹。第一张参考图是主角人物身份与画风参考：同一位约3到3.5头身的短身青年，C形额卷黑色短发、圆眼、圆脸带腮红，穿赭黄色无帽无口袋卫衣和米白内领、深青色卷边长裤、米白低帮帆布鞋带深青鞋头；严格保持脸、发型、比例和服装，不要变成高个子或儿童，不要背包。同伴是栗色低马尾、浅灰蓝衬衫、深灰长裤的短身卡通人物，与主角明显不同。人物全身入镜、双脚真实支撑地面、柔和落地阴影，手与物体真实接触，无悬浮物。画面中绝对不要出现任何文字、字母、数字、音符、问号或水印。活动室预约墙前：墙上是两排无字时段格，格里有太阳图样块和月亮图样块；赭黄卫衣主角一手扶一块太阳图样时段块、一手向同伴示意讲述，同伴一手托腮思考。恰好两个人、一面预约墙、无文字无数字。",
+      "input_refs": [
+        {
+          "path": "09_系列/毛选解读_卡通青年/02_资产/人物/CHAR-XIAOHE-CARTOON-V1/reference.png",
+          "sha256": "ef04419f6c26081269bc72eb954b0fd40f24e4783cbc42e46c7b3e7d9794381f"
+        }
+      ],
+      "time": null,
+      "attempt": "R001",
+      "adopted": true,
+      "runs_file": "runs/R001-page03.webp",
+      "original_return_filename": "media-generation-3-3-5-c-0-091b8882-447d-4b85-a0fd-a534fd62c96d.webp",
+      "protagonist_visible": true,
+      "output_path": "raw/03.png",
+      "output_sha256": "c89b31b492c870ee6bc1246cf5514c33aaba88e48152d2ecabcc1ab8f1a8d148"
+    },
+    {
+      "page": 4,
+      "tool": "media.image_gen",
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "prompt": "近方形构图，暖白纸底，细腻彩铅手绘插画，柔和纸纹。第一张参考图是主角人物身份与画风参考：同一位约3到3.5头身的短身青年，C形额卷黑色短发、圆眼、圆脸带腮红，穿赭黄色无帽无口袋卫衣和米白内领、深青色卷边长裤、米白低帮帆布鞋带深青鞋头；严格保持脸、发型、比例和服装，不要变成高个子或儿童，不要背包。同伴是栗色低马尾、浅灰蓝衬衫、深灰长裤的短身卡通人物，与主角明显不同。人物全身入镜、双脚真实支撑地面、柔和落地阴影，手与物体真实接触，无悬浮物。画面中绝对不要出现任何文字、字母、数字、音符、问号或水印。活动室预约墙前浅木小桌：桌上摊开两张无字需求卡，一张只有张口歌唱的人物图样、一张只有翻开书本的图样；赭黄卫衣主角一手扶翻书图样卡向同伴讲述，同伴一手扶歌唱图样卡点头。恰好两个人、两张需求卡、无文字无数字。",
+      "input_refs": [
+        {
+          "path": "09_系列/毛选解读_卡通青年/02_资产/人物/CHAR-XIAOHE-CARTOON-V1/reference.png",
+          "sha256": "ef04419f6c26081269bc72eb954b0fd40f24e4783cbc42e46c7b3e7d9794381f"
+        }
+      ],
+      "time": null,
+      "attempt": "R001",
+      "adopted": true,
+      "runs_file": "runs/R001-page04.webp",
+      "original_return_filename": "media-generation-3-3-5-c-0-8a1d5bb6-0cc1-4479-81c3-1416ce37afda.webp",
+      "protagonist_visible": true,
+      "output_path": "raw/04.png",
+      "output_sha256": "51e197b5a43bd33547172830f6cd5d6060cf9084d679d18cdf19a47471ae70b7"
+    },
+    {
+      "page": 5,
+      "tool": "media.image_gen",
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "prompt": "近方形构图，暖白纸底，细腻彩铅手绘插画，柔和纸纹。第一张参考图是主角人物身份与画风参考：同一位约3到3.5头身的短身青年，C形额卷黑色短发、圆眼、圆脸带腮红，穿赭黄色无帽无口袋卫衣和米白内领、深青色卷边长裤、米白低帮帆布鞋带深青鞋头；严格保持脸、发型、比例和服装，不要变成高个子或儿童，不要背包。人物全身入镜、坐姿双脚平贴地面、椅子四腿稳立、柔和落地阴影，手与物体真实接触，无悬浮物。画面中绝对不要出现任何文字、字母、数字、音符、问号或水印。社区文艺活动室窗边上午阳光：赭黄卫衣主角独自坐窗边浅木小桌前双手捧无字浅青书安静微笑阅读，墙上预约时段格里有一块太阳图样块，房间里没有其他人、没有谱架。恰好一个人、一本书、无文字无数字。",
+      "input_refs": [
+        {
+          "path": "09_系列/毛选解读_卡通青年/02_资产/人物/CHAR-XIAOHE-CARTOON-V1/reference.png",
+          "sha256": "ef04419f6c26081269bc72eb954b0fd40f24e4783cbc42e46c7b3e7d9794381f"
+        }
+      ],
+      "time": null,
+      "attempt": "R001",
+      "adopted": true,
+      "runs_file": "runs/R001-page05.webp",
+      "original_return_filename": "media-generation-3-3-5-c-0-4ccd549a-a3e8-4335-8080-65c6aa3e84f4.webp",
+      "protagonist_visible": true,
+      "output_path": "raw/05.png",
+      "output_sha256": "bf1a319fae19d43441b85565c53a40c7b05bcfe51a350cb0d8f9ac2012ee1e7e"
+    },
+    {
+      "page": 6,
+      "tool": "media.image_gen",
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "prompt": "近方形构图，暖白纸底，细腻彩铅手绘插画，柔和纸纹。第一张参考图是主角人物身份与画风参考：同一位约3到3.5头身的短身青年，C形额卷黑色短发、圆眼、圆脸带腮红，穿赭黄色无帽无口袋卫衣和米白内领、深青色卷边长裤、米白低帮帆布鞋带深青鞋头；严格保持脸、发型、比例和服装，不要变成高个子或儿童，不要背包。同伴是栗色低马尾、浅灰蓝衬衫、深灰长裤的短身卡通人物，与主角明显不同。人物全身入镜、双脚真实支撑地面（坐姿双脚平贴地面、椅子四腿稳立）、柔和落地阴影，手与物体真实接触，无悬浮物。画面中绝对不要出现任何文字、字母、数字、音符、问号或水印。社区文艺活动室中央一道浅木色移动隔断屏风把房间分左右：左侧赭黄卫衣主角坐浅木小桌前双手捧无字浅青书微笑阅读，右侧同伴站在黑色三脚谱架后张口练唱、一手扶谱架，两人表情放松互不打扰。恰好两个人、一道隔断、一本书、一个谱架、无文字无数字无音符。",
+      "input_refs": [
+        {
+          "path": "09_系列/毛选解读_卡通青年/02_资产/人物/CHAR-XIAOHE-CARTOON-V1/reference.png",
+          "sha256": "ef04419f6c26081269bc72eb954b0fd40f24e4783cbc42e46c7b3e7d9794381f"
+        }
+      ],
+      "time": null,
+      "attempt": "R001",
+      "adopted": true,
+      "runs_file": "runs/R001-page06.webp",
+      "original_return_filename": "media-generation-3-3-5-c-0-c577bb2d-0fae-4197-b418-79527329414d.webp",
+      "protagonist_visible": true,
+      "output_path": "raw/06.png",
+      "output_sha256": "65b12765b368ef5f5309f75618a2bd738f132d40dcd77b9ab2268a877c81b1d8"
+    },
+    {
+      "page": 7,
+      "tool": "media.image_gen",
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "prompt": "近方形构图，暖白纸底，细腻彩铅手绘插画，柔和纸纹。第一张参考图是主角人物身份与画风参考：同一位约3到3.5头身的短身青年，C形额卷黑色短发、圆眼、圆脸带腮红，穿赭黄色无帽无口袋卫衣和米白内领、深青色卷边长裤、米白低帮帆布鞋带深青鞋头；严格保持脸、发型、比例和服装，不要变成高个子或儿童，不要背包。同伴是栗色低马尾、浅灰蓝衬衫、深灰长裤的短身卡通人物，与主角明显不同。人物全身入镜、双脚真实支撑地面、柔和落地阴影，手与物体真实接触，无悬浮物。画面中绝对不要出现任何文字、字母、数字、音符、问号或水印。活动室靠墙浅木小桌旁：赭黄卫衣主角双手捧一本合上的无字深青色书向同伴讲述，同伴双手相握倾听点头，桌上两张无字图样卡一角入镜。恰好两个人、一本书、两张卡、无文字无数字。",
+      "input_refs": [
+        {
+          "path": "09_系列/毛选解读_卡通青年/02_资产/人物/CHAR-XIAOHE-CARTOON-V1/reference.png",
+          "sha256": "ef04419f6c26081269bc72eb954b0fd40f24e4783cbc42e46c7b3e7d9794381f"
+        }
+      ],
+      "time": null,
+      "attempt": "R001",
+      "adopted": true,
+      "runs_file": "runs/R001-page07.webp",
+      "original_return_filename": "media-generation-3-3-5-c-0-cdd60084-463c-4338-bf5d-448b1419ceff.webp",
+      "protagonist_visible": true,
+      "output_path": "raw/07.png",
+      "output_sha256": "dfa62f2326310d263afa1b4fd3e12a61f66fda67ee67c6090b7876917378796f"
+    },
+    {
+      "page": 8,
+      "tool": "media.image_gen",
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "prompt": "近方形构图，暖白纸底，细腻彩铅手绘插画，柔和纸纹。第一张参考图是主角人物身份与画风参考：同一位约3到3.5头身的短身青年，C形额卷黑色短发、圆眼、圆脸带腮红，穿赭黄色无帽无口袋卫衣和米白内领、深青色卷边长裤、米白低帮帆布鞋带深青鞋头；严格保持脸、发型、比例和服装，不要变成高个子或儿童，不要背包。同伴是栗色低马尾、浅灰蓝衬衫、深灰长裤的短身卡通人物，与主角明显不同。人物全身入镜、双脚真实支撑地面、柔和落地阴影，手与物体真实接触，无悬浮物。画面中绝对不要出现任何文字、字母、数字、音符、问号或水印。活动室预约墙前：墙上两排无字时段格，赭黄卫衣主角一手把太阳图样块放进上排格子，同伴一手把月亮图样块放进下排格子，两人相视微笑。恰好两个人、一面预约墙、太阳块与月亮块各一块正在被放、无文字无数字。",
+      "input_refs": [
+        {
+          "path": "09_系列/毛选解读_卡通青年/02_资产/人物/CHAR-XIAOHE-CARTOON-V1/reference.png",
+          "sha256": "ef04419f6c26081269bc72eb954b0fd40f24e4783cbc42e46c7b3e7d9794381f"
+        }
+      ],
+      "time": null,
+      "attempt": "R001",
+      "adopted": true,
+      "runs_file": "runs/R001-page08.webp",
+      "original_return_filename": "media-generation-3-3-5-c-0-0047e7eb-8b9b-47ab-a379-6c7134e3e5ac.webp",
+      "protagonist_visible": true,
+      "output_path": "raw/08.png",
+      "output_sha256": "e77f2d0ce7459a2e40970bc548c6e075a50d01c476ed89d2ea3e48f41bdf54bb"
+    },
+    {
+      "page": 9,
+      "tool": "media.image_gen",
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "prompt": "近方形构图，暖白纸底，细腻彩铅手绘插画，柔和纸纹。第一张参考图是主角人物身份与画风参考：同一位约3到3.5头身的短身青年，C形额卷黑色短发、圆眼、圆脸带腮红，穿赭黄色无帽无口袋卫衣和米白内领、深青色卷边长裤、米白低帮帆布鞋带深青鞋头；严格保持脸、发型、比例和服装，不要变成高个子或儿童，不要背包。同伴是栗色低马尾、浅灰蓝衬衫、深灰长裤的短身卡通人物，与主角明显不同。人物全身入镜、双脚真实支撑地面、柔和落地阴影，手与物体真实接触，无悬浮物。画面中绝对不要出现任何文字、字母、数字、音符、问号或水印。活动室靠墙浅木小桌旁：赭黄卫衣主角表情坚定，一手举着一张带盾形图样的无字卡、一手掌心朝外作停止手势；同伴站在小桌另一侧认真点头、双手自然垂放。恰好两个人、一张盾形卡、无文字无数字。",
+      "input_refs": [
+        {
+          "path": "09_系列/毛选解读_卡通青年/02_资产/人物/CHAR-XIAOHE-CARTOON-V1/reference.png",
+          "sha256": "ef04419f6c26081269bc72eb954b0fd40f24e4783cbc42e46c7b3e7d9794381f"
+        }
+      ],
+      "time": null,
+      "attempt": "R001",
+      "adopted": true,
+      "runs_file": "runs/R001-page09.webp",
+      "original_return_filename": "media-generation-3-3-5-c-0-b98886d0-60f5-49d9-829e-379a3406800c.webp",
+      "protagonist_visible": true,
+      "output_path": "raw/09.png",
+      "output_sha256": "1b748c47102f1afe41de4f4621248d4455b87be19184c1ea4b66a856f9735be4"
+    },
+    {
+      "page": 10,
+      "tool": "media.image_gen",
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "prompt": "近方形构图，暖白纸底，细腻彩铅手绘插画，柔和纸纹。第一张参考图是主角人物身份与画风参考：同一位约3到3.5头身的短身青年，C形额卷黑色短发、圆眼、圆脸带腮红，穿赭黄色无帽无口袋卫衣和米白内领、深青色卷边长裤、米白低帮帆布鞋带深青鞋头；严格保持脸、发型、比例和服装，不要变成高个子或儿童，不要背包。同伴是栗色低马尾、浅灰蓝衬衫、深灰长裤的短身卡通人物，与主角明显不同。人物全身入镜、双脚真实支撑地面（坐姿双脚平贴地面、椅子四腿稳立）、柔和落地阴影，手与物体真实接触，无悬浮物。画面中绝对不要出现任何文字、字母、数字、音符、问号或水印。社区文艺活动室隔断旁全景：浅木移动隔断屏风在中间，左侧赭黄卫衣主角坐小桌前合上无字浅青书微笑、转头看向右侧，右侧同伴一手扶黑色三脚谱架微笑回望，背景墙上预约时段格有太阳与月亮图样块。恰好两个人、一道隔断、一本书、一个谱架、无文字无数字无音符。",
+      "input_refs": [
+        {
+          "path": "09_系列/毛选解读_卡通青年/02_资产/人物/CHAR-XIAOHE-CARTOON-V1/reference.png",
+          "sha256": "ef04419f6c26081269bc72eb954b0fd40f24e4783cbc42e46c7b3e7d9794381f"
+        }
+      ],
+      "time": null,
+      "attempt": "R001",
+      "adopted": true,
+      "runs_file": "runs/R001-page10.webp",
+      "original_return_filename": "media-generation-3-3-5-c-0-7996e071-5191-4853-bcd0-1b859cb6865d.webp",
+      "protagonist_visible": true,
+      "output_path": "raw/10.png",
+      "output_sha256": "c7569db9ed04bf968b2952474b48b5117e55025528eb84856e2eca3bdcc20bed"
+    }
+  ],
+  "failed_attempts": []
+}

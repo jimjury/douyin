@@ -1,0 +1,28 @@
+{
+  "run_id": "R003",
+  "page": 2,
+  "tool": "built-in ImageGen",
+  "model": null,
+  "seed": null,
+  "task_id": null,
+  "prompt": "Portrait 4:5 colored pencil warm graphite and colored-pencil editorial comic illustration. No text or border. Physical paper study, precise objects. A tighter proof shot at tabletop level from the end of the SAME walnut bench: two upright rectangular cardstock panels appear side-by-side fully visible: lilac left and honey-yellow right, held separately by real human hands at outer left/right edges, naturally supported. Lower edges both touch same dark wood tabletop. Each panel has exactly one thin slot cut out FROM THE CENTER OF THE TOP EDGE, extending vertically down halfway, paper absent along the cut; both open vertically upward. Above and at center only pale plaster room through the gaps. Do not make an elongated hole drilled inside the card, notch opens to top sky. No cuts at bottom edges. Demonstration participant's other hand may be out of shot. Do not add a third hand, arrow, label, pen or extra paper. Empirical orientation close up, charcoal-pastel grain and exact same dusky muted lilac and honey yellow as diagram.",
+  "input_refs": [
+    {
+      "path": "04_每日创作/2026-12-11/HXM-CLOUD-DOT-018/refs/walnut-trestle-master.png",
+      "sha256": "210983090c7b329509fd7f4b8bfb71027195a2a15434f5a50fd60118d7179be7"
+    },
+    {
+      "path": "04_每日创作/2026-12-11/HXM-CLOUD-DOT-018/refs/both-up-diagram.png",
+      "sha256": "de09517ed495ea582bf320b541d7763095169aa3b22ae70f242e91b799ce12a8"
+    }
+  ],
+  "time": "2026-12-11T08:52:27.858313+00:00",
+  "output_path": "runs/R003/02.png",
+  "output_sha256": "ee5ac4d743f21b3ff4bba4f760f854b547b3bda42da040cab05e60b210a3f628",
+  "tool_return": {
+    "filename": "exec-c175170e-0772-4023-b57c-8665f41e0930.png",
+    "image_mime": "image/png"
+  },
+  "selected": true,
+  "review": "同框紫左黄右，各一片同高等尺寸，单槽从顶边开向上、底边都压住同一台面。正常指腹从两外缘托纸，不挡槽。"
+}

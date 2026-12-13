@@ -1,0 +1,419 @@
+{
+  "id": "HXM-CLOUD-MAO-DOT-032",
+  "title": "意见汇总，不只是把最多人说的话抄在最上面",
+  "source_topic_id": "MAO-DOT-032",
+  "status": "draft",
+  "editorial": {
+    "topic_key": "MAO-DOT-032",
+    "reader_problem": "将收集意见等同于简单计票或挑响亮口号",
+    "central_claim": "分析意见背后的事实、需要和可行性，再把形成的方案交回检验",
+    "mechanism": "意见汇总要先分开相同用词背后的不同需要，核事实与影响范围，兼顾未被多数声量覆盖的安全等条件，形成能解释取舍的方案，交回参与者理解，实施后收新事实再检验。",
+    "transfer": "把社区食堂留言墙的做法用到班级活动征集时，先分需要、核时间与场地事实、保留少数安全条件，再公布试行方案并回收新反馈。",
+    "boundary": "不以分析为名取消合理参与，正式表决另按真实规则；不能把个人喜好或一次投票等同于原文群众路线。",
+    "content_positioning": {
+      "primary_pillar": "阅读与经典启发",
+      "secondary_pillars": [
+        "独立思考",
+        "协作方法"
+      ],
+      "growth_problem": "将收集意见等同于简单计票或挑响亮口号。",
+      "reader_change": "分需要、核事实、顾少数条件，形成方案交回检验。",
+      "positive_value_evidence": "第2页分三种需要，第4页少数安全意见，第7页试行后收新话。"
+    },
+    "tag_selection": [
+      {
+        "tag": "毛选",
+        "evidence": "第8页篇名意译"
+      },
+      {
+        "tag": "独立思考",
+        "evidence": "第2-4页分需要核事实"
+      },
+      {
+        "tag": "协作方法",
+        "evidence": "第5-7页方案交回检验"
+      }
+    ]
+  },
+  "scenes": [
+    {
+      "id": "A",
+      "types": "社区小食堂留言墙与餐桌",
+      "world": "陶土色墙面留言墙、无字彩色便签、蒸笼与小餐桌。"
+    },
+    {
+      "id": "B",
+      "types": "后厨出餐窗口",
+      "world": "大汤锅、记录板、出餐台与托盘。"
+    },
+    {
+      "id": "C",
+      "types": "食堂入口台阶",
+      "world": "一级台阶、水光地面与深青防滑垫。"
+    },
+    {
+      "id": "D",
+      "types": "食堂窗边长凳阅读",
+      "world": "窗边长凳、素色册子与一杯水。"
+    }
+  ],
+  "props": [
+    {
+      "id": "notes",
+      "identity": "无字彩色便签，墙上多张、方案纸一张较大"
+    },
+    {
+      "id": "wall",
+      "identity": "陶土色留言墙，返场时便签按三组整齐排列"
+    },
+    {
+      "id": "tables",
+      "identity": "食堂小餐桌三张，各坐一位食客"
+    },
+    {
+      "id": "pot",
+      "identity": "后厨大汤锅一口，试行后晚市分两口小锅"
+    },
+    {
+      "id": "board",
+      "identity": "无字记录板与时钟图形"
+    },
+    {
+      "id": "mat",
+      "identity": "深青色防滑垫一块，铺在入口台阶前"
+    },
+    {
+      "id": "cards",
+      "identity": "三张无字图形卡：小锅、盐罐、防滑垫"
+    },
+    {
+      "id": "tray",
+      "identity": "浅色出餐托盘"
+    }
+  ],
+  "pages": [
+    {
+      "page": 1,
+      "lines": [
+        "“太咸了”贴了满墙，",
+        "我把这句抄到最上面。",
+        "问题就解决了吗？"
+      ],
+      "scene_id": "A",
+      "scene": "社区小食堂留言墙贴满无字彩色便签，青年踮脚把一张大便签钉在墙面最高处，其余便签在下方，旁边蒸笼冒热气，他回头露出迟疑表情。",
+      "reader_gain": "计票式汇总的误操作成立。",
+      "next_reason": "同一句背后大家要的一样吗？",
+      "deletion_cost": "删掉失去具体问题与钩子。",
+      "protagonist_visible": true,
+      "props": [
+        "notes",
+        "wall"
+      ]
+    },
+    {
+      "page": 2,
+      "lines": [
+        "同样一句“太咸了”，",
+        "背后是三种需要。",
+        "先别急着数票。"
+      ],
+      "scene_id": "A",
+      "scene": "食堂三张小餐桌各坐一位食客：赶时间的年轻工人看墙上无数字时钟、需少盐的老人面前一小碗清汤、晚到的食客面前一盘收汁的菜，青年站在中间侧身观察三人。",
+      "reader_gain": "相同用词背后的不同需要被分开。",
+      "next_reason": "哪一种说法有事实依据？",
+      "deletion_cost": "删掉会把需要误当票数。",
+      "protagonist_visible": true,
+      "props": [
+        "notes",
+        "tables"
+      ]
+    },
+    {
+      "page": 3,
+      "lines": [
+        "去后厨核一核：",
+        "晚市那锅收汁久，",
+        "咸味确实更重。"
+      ],
+      "scene_id": "B",
+      "scene": "食堂后厨窗口内一口大汤锅冒热气，厨师用长勺搅动，青年站在窗口外指着墙上无字记录板与时钟图形，核对出锅时段。",
+      "reader_gain": "意见背后的事实被核实而非只计数。",
+      "next_reason": "人少的意见怎么办？",
+      "deletion_cost": "删掉核事实，方案只是猜测。",
+      "protagonist_visible": true,
+      "props": [
+        "pot",
+        "board"
+      ]
+    },
+    {
+      "page": 4,
+      "lines": [
+        "只有两张写“台阶滑”，",
+        "人少，不等于不重要。",
+        "安全不能靠声量。"
+      ],
+      "scene_id": "C",
+      "scene": "食堂入口一级台阶地面有水光，青年蹲下把深青色防滑垫平铺在台阶前地面，拄拐老人站在干地面上等候，墙边两张小便签。",
+      "reader_gain": "少数意见涉及安全时不能被声量淹没。",
+      "next_reason": "事实与需要都清楚后怎样形成方案？",
+      "deletion_cost": "删掉失去边界与反例。",
+      "protagonist_visible": true,
+      "props": [
+        "mat",
+        "notes"
+      ]
+    },
+    {
+      "page": 5,
+      "lines": [
+        "方案分三件：",
+        "晚市分锅、少盐可选、",
+        "台阶先铺防滑垫。"
+      ],
+      "scene_id": "B",
+      "scene": "俯拍食堂出餐台面，三张无字图形卡平放：一口小锅图形、一只盐罐图形、一块防滑垫图形，旁边放一双筷子与空托盘，卡片彼此分开。",
+      "reader_gain": "取舍被整理成可解释的方案。",
+      "next_reason": "方案怎样交回提出意见的人？",
+      "deletion_cost": "删掉方案，研究没有落点。",
+      "protagonist_visible": false,
+      "props": [
+        "cards",
+        "tray"
+      ]
+    },
+    {
+      "page": 6,
+      "lines": [
+        "把方案贴回留言墙，",
+        "说清取舍，试行一周。",
+        "不是只宣布结果。"
+      ],
+      "scene_id": "A",
+      "scene": "青年把一张大方案纸贴回留言墙中央，两位食客站在墙前看纸面图形，一人点头一人指着纸面提问，蒸笼在旁。",
+      "reader_gain": "方案交回参与者理解与质疑。",
+      "next_reason": "试行后怎样知道有没有用？",
+      "deletion_cost": "删掉解释，汇总变成单向宣布。",
+      "protagonist_visible": true,
+      "props": [
+        "wall",
+        "notes"
+      ]
+    },
+    {
+      "page": 7,
+      "lines": [
+        "试了一周再收新话：",
+        "晚市淡了，少盐有人选，",
+        "台阶还滑不滑？"
+      ],
+      "scene_id": "B",
+      "scene": "出餐窗口前食客端托盘排队，窗口内两口小锅分开，台面有少盐小碗，青年在留言墙边收集新便签，表情认真。",
+      "reader_gain": "实施后收新事实检验方案。",
+      "next_reason": "原著怎样说这种往返？",
+      "deletion_cost": "删掉再检验，方案未经考验。",
+      "protagonist_visible": true,
+      "props": [
+        "pot",
+        "tray",
+        "notes"
+      ]
+    },
+    {
+      "page": 8,
+      "lines": [
+        "读《关于领导方法的",
+        "若干问题》，我学到",
+        "集中要经过研究。"
+      ],
+      "scene_id": "D",
+      "scene": "食堂窗边长凳上青年坐着双手捧素色册子认真阅读，窗外暖光，旁边小桌放一杯水，脚平放地面。",
+      "reader_gain": "原著意译归属与界线说清。",
+      "next_reason": "回到食堂怎样收尾？",
+      "deletion_cost": "删掉失去来源界线说明。",
+      "protagonist_visible": true,
+      "props": []
+    },
+    {
+      "page": 9,
+      "lines": [
+        "汇总不是叠高声音，",
+        "是把话研究成方案，",
+        "再交回生活检验。"
+      ],
+      "scene_id": "A",
+      "scene": "返场留言墙便签按三组整齐排列，中央方案纸，食客在餐桌安心吃饭，青年端托盘微笑走过，台阶防滑垫在入口可见。",
+      "reader_gain": "末页兑现研究加工而非叠高声音。",
+      "next_reason": "下次汇总先问事实与需要。",
+      "deletion_cost": "没有返场问题未闭合。",
+      "protagonist_visible": true,
+      "props": [
+        "wall",
+        "mat",
+        "tray"
+      ]
+    }
+  ],
+  "story_review": {
+    "status": "passed",
+    "manual_read": true,
+    "hook_candidates": [
+      {
+        "id": "A",
+        "lines": [
+          "“太咸了”贴了满墙，",
+          "我把这句抄到最上面。",
+          "问题就解决了吗？"
+        ],
+        "why": "满墙同一句与抄到最上面同屏，误操作具体。"
+      },
+      {
+        "id": "B",
+        "lines": [
+          "票数最多的意见，",
+          "就是最该先办的吗？"
+        ],
+        "why": "提问清楚但无现场。"
+      },
+      {
+        "id": "C",
+        "lines": [
+          "意见汇总先分需要，",
+          "再核事实。"
+        ],
+        "why": "判断先行少过程。"
+      }
+    ],
+    "selected_hook_id": "A",
+    "beats": [
+      {
+        "page": 1,
+        "reader_gain": "计票式汇总的误操作成立。",
+        "next_reason": "同一句背后大家要的一样吗？",
+        "deletion_cost": "删掉失去具体问题与钩子。"
+      },
+      {
+        "page": 2,
+        "reader_gain": "相同用词背后的不同需要被分开。",
+        "next_reason": "哪一种说法有事实依据？",
+        "deletion_cost": "删掉会把需要误当票数。"
+      },
+      {
+        "page": 3,
+        "reader_gain": "意见背后的事实被核实而非只计数。",
+        "next_reason": "人少的意见怎么办？",
+        "deletion_cost": "删掉核事实，方案只是猜测。"
+      },
+      {
+        "page": 4,
+        "reader_gain": "少数意见涉及安全时不能被声量淹没。",
+        "next_reason": "事实与需要都清楚后怎样形成方案？",
+        "deletion_cost": "删掉失去边界与反例。"
+      },
+      {
+        "page": 5,
+        "reader_gain": "取舍被整理成可解释的方案。",
+        "next_reason": "方案怎样交回提出意见的人？",
+        "deletion_cost": "删掉方案，研究没有落点。"
+      },
+      {
+        "page": 6,
+        "reader_gain": "方案交回参与者理解与质疑。",
+        "next_reason": "试行后怎样知道有没有用？",
+        "deletion_cost": "删掉解释，汇总变成单向宣布。"
+      },
+      {
+        "page": 7,
+        "reader_gain": "实施后收新事实检验方案。",
+        "next_reason": "原著怎样说这种往返？",
+        "deletion_cost": "删掉再检验，方案未经考验。"
+      },
+      {
+        "page": 8,
+        "reader_gain": "原著意译归属与界线说清。",
+        "next_reason": "回到食堂怎样收尾？",
+        "deletion_cost": "删掉失去来源界线说明。"
+      },
+      {
+        "page": 9,
+        "reader_gain": "末页兑现研究加工而非叠高声音。",
+        "next_reason": "下次汇总先问事实与需要。",
+        "deletion_cost": "没有返场问题未闭合。"
+      }
+    ],
+    "depth_review": {
+      "default_belief": "收集意见就是计票，票多的话抄在最上面照办。",
+      "mechanism": "意见汇总要先分开相同用词背后的不同需要，核事实与影响范围，兼顾未被多数声量覆盖的安全等条件，形成能解释取舍的方案，交回参与者理解，实施后收新事实再检验。",
+      "evidence_chain": [
+        {
+          "pages": [
+            2,
+            3,
+            4
+          ],
+          "observation": "同一句太咸分出三种需要，后厨核晚市收汁，少数台阶滑涉及安全。",
+          "inference": "票数掩盖需要差异与事实条件。"
+        },
+        {
+          "pages": [
+            5,
+            6,
+            7
+          ],
+          "observation": "三件方案贴回留言墙解释取舍，试行一周收新话。",
+          "inference": "集中是研究加工并交回检验。"
+        }
+      ],
+      "transfer_test": {
+        "different_context": "班级活动意见征集。",
+        "application": "把社区食堂留言墙的做法用到班级活动征集时，先分需要、核时间与场地事实、保留少数安全条件，再公布试行方案并回收新反馈。"
+      },
+      "boundary": "不以分析为名取消合理参与，正式表决另按真实规则；不能把个人喜好或一次投票等同于原文群众路线。"
+    },
+    "page_budget": {
+      "page_count": 9,
+      "why_this_length": "计票误操作、分需要、核事实、少数安全、方案、交回解释、试行检验、来源、兑现九页。",
+      "merge_check": "分需要与核事实相邻但功能不同，保留。",
+      "expansion_check": "保留少数安全一页呈现声量边界。"
+    }
+  },
+  "published": false,
+  "visual_world": {
+    "world_key": "community_canteen_message_wall_tasting_window",
+    "event_key": "opinions_researched_into_plan_and_retested",
+    "primary_setting": "社区小食堂留言墙、后厨出餐窗口与入口台阶",
+    "core_props": [
+      "无字彩色便签墙",
+      "大汤锅与分锅",
+      "深青防滑垫"
+    ],
+    "composition_signatures": [
+      "满墙便签抄最高",
+      "三桌三种需要",
+      "后厨核收汁",
+      "台阶铺防滑垫",
+      "返场分组留言墙"
+    ]
+  },
+  "series_id": "HXM-MAO-CARTOON-V1",
+  "character_id": "CHAR-XIAOHE-CARTOON-V1",
+  "narrative_mode": "multi_scene_explanatory_visual_metaphors",
+  "primary_source": {
+    "id": "S07",
+    "title": "关于领导方法的若干问题",
+    "url": "https://www.marxists.org/chinese/maozedong/marxist.org-chinese-mao-19430601.htm",
+    "volume": 3,
+    "date": "1943-06-01",
+    "locator": "分散意见的研究集中与再检验"
+  },
+  "characters": [
+    {
+      "id": "CHAR-XIAOHE-CARTOON-V1",
+      "lock": "赭黄无帽无口袋卫衣、米白内领、深青卷边长裤、米白深青鞋头低帮鞋，3-3.5头身，C形额卷黑短发圆眼；参考图真实传入每次生图"
+    },
+    {
+      "id": "diners",
+      "lock": "普通食客：赶时间工人、拄拐老人、晚到食客、厨师，均为配角不抢主角服装"
+    }
+  ]
+}

@@ -1,0 +1,117 @@
+{
+  "status": "passed",
+  "manifest_sha256": "d53acd62070a9f62b8aad1560c647395c1bad3f462af02aec833e243c6fdda09",
+  "scope": "Actual observations only; not generated from prompts.",
+  "pages": [
+    {
+      "page": 1,
+      "sha256": "fc917620a82f4112973c514eed25977721be3fb7651921ef85bc0accab209fe4",
+      "head_neck": "头颈转向右侧排期板，皱眉，与躯干协调。",
+      "shoulders_arms": "右臂手指接缝，左手垂落；伙伴手扶山形景片，无多肢。",
+      "torso_pelvis": "躯干骨盆朝观众偏右，重心双脚之间。",
+      "knees_feet": "两人双膝自然、双脚平贴地面。",
+      "ground_support": "双脚完整落地，画架与景片底座落地。",
+      "hand_object_contact": "指尖触板面，伙伴手与景片边缘真实接触。",
+      "gaze_object_orientation": "主角视线落接缝，伙伴视线落排期板，板面朝使用者。"
+    },
+    {
+      "page": 2,
+      "sha256": "77fde08346b7a93587e7e796392bda5a600df2f4044fed9e5628e3c9dec00002",
+      "head_neck": "主角头颈转向伙伴，伙伴侧脸朝左。",
+      "shoulders_arms": "主角双手低垂示意，伙伴双手扶景片把手。",
+      "torso_pelvis": "主角躯干朝观众偏右，伙伴躯干朝左前倾推行。",
+      "knees_feet": "伙伴双脚一前一后，主角双脚平贴地面。",
+      "ground_support": "景片宽底座贴地，舞台框落地。",
+      "hand_object_contact": "伙伴双手握把手真实接触。",
+      "gaze_object_orientation": "视线沿轨迹方向，景片朝舞台移动。"
+    },
+    {
+      "page": 3,
+      "sha256": "0fcac8d6f5ccc7ac7db56470504ef7491b7d8c6ab19c85be7aad71d14eba29c4",
+      "head_neck": "头颈转向间隔块，表情认真。",
+      "shoulders_arms": "双手捧间隔块；伙伴一手持小景片一手垂落。",
+      "torso_pelvis": "躯干朝右，骨盆与双脚同向。",
+      "knees_feet": "双膝自然、双脚平贴地面。",
+      "ground_support": "画架腿落地，人物双脚承重。",
+      "hand_object_contact": "双手与间隔块接触，伙伴手握景片杆。",
+      "gaze_object_orientation": "视线落间隔块与板面，板面朝使用者。"
+    },
+    {
+      "page": 4,
+      "sha256": "0e84f87e0178a2f07615b77f5bd736db6477f1125a3b5a2034956d1c7e3902ce",
+      "head_neck": "头颈朝右前方，笑，与行走方向协调。",
+      "shoulders_arms": "双手扶桥形景片上沿；伙伴双手捧沙漏。",
+      "torso_pelvis": "躯干前倾朝右，骨盆随步伐。",
+      "knees_feet": "双脚一前一后平贴地面，膝自然弯曲。",
+      "ground_support": "景片底座贴轨迹带，伙伴双脚落地。",
+      "hand_object_contact": "双手与景片边缘真实接触。",
+      "gaze_object_orientation": "视线朝舞台方向，沙漏朝使用者。"
+    },
+    {
+      "page": 5,
+      "sha256": "6891f8beb4df72e39459e62ab807c5e4f5323560a829b480109baeb9bec559e2",
+      "head_neck": "两人头颈相对转向对方景片。",
+      "shoulders_arms": "主角一手扶把手一手举起停下，伙伴双手扶把手。",
+      "torso_pelvis": "躯干分别朝右与朝左，骨盆同向。",
+      "knees_feet": "双脚平贴地面，膝自然。",
+      "ground_support": "两景片宽底座贴地，中间留安全距离。",
+      "hand_object_contact": "手与把手真实接触，无人被夹。",
+      "gaze_object_orientation": "视线相对，景片迎面停住。"
+    },
+    {
+      "page": 6,
+      "sha256": "4df049611de153aa725938ecd983a2921a8e3e4e34c528e14691fa8e4e604863",
+      "head_neck": "主角头颈转向伙伴，伙伴侧脸朝右。",
+      "shoulders_arms": "主角一手扶桥形景片，伙伴双手推山形景片。",
+      "torso_pelvis": "主角躯干朝观众偏右，伙伴躯干朝右前倾。",
+      "knees_feet": "双脚平贴地面，伙伴步伐一前一后。",
+      "ground_support": "景片底沿贴地，轨迹带在地面。",
+      "hand_object_contact": "手与景片边缘真实接触。",
+      "gaze_object_orientation": "主角视线落伙伴，伙伴视线朝侧幕。"
+    },
+    {
+      "page": 7,
+      "sha256": "efa36ec35939c0e33656a1f4399d9e770460fd3d361057bf8b78d51d54d4cb1b",
+      "head_neck": "头颈转向排期板，笑。",
+      "shoulders_arms": "右手持量尺贴板，左手垂落；伙伴双手捧沙漏。",
+      "torso_pelvis": "躯干朝观众偏右，重心双脚之间。",
+      "knees_feet": "双膝自然、双脚平贴地面。",
+      "ground_support": "画架腿与过长块落地。",
+      "hand_object_contact": "手与量尺、沙漏真实接触。",
+      "gaze_object_orientation": "视线落间隔块，板面朝使用者。"
+    },
+    {
+      "page": 8,
+      "sha256": "7a92fae0f45cb1412c2cfada49d67e8b9edc46a11efa161934ec0801d9a1b303",
+      "head_neck": "头颈转向排期板，笑；伙伴侧脸朝幕面。",
+      "shoulders_arms": "右手指板左手垂落；伙伴双手扶山形景片。",
+      "torso_pelvis": "躯干朝观众偏左，伙伴躯干朝左。",
+      "knees_feet": "双脚平贴地面，膝自然。",
+      "ground_support": "景片底座落在舞台台面，画架落地。",
+      "hand_object_contact": "指尖近板面，伙伴手扶景片边缘。",
+      "gaze_object_orientation": "视线分别落板面与幕面影子。"
+    },
+    {
+      "page": 9,
+      "sha256": "48c5c3722ac7ce48469b539bac5330f23c92b571bee4bb123cf67116d4569e4e",
+      "head_neck": "头颈转向伙伴与排期板。",
+      "shoulders_arms": "双手扶深青书；伙伴一手指板一手垂落。",
+      "torso_pelvis": "躯干朝右，骨盆与双脚同向。",
+      "knees_feet": "双膝自然、双脚平贴地面。",
+      "ground_support": "矮木桌四腿落地，书在桌面。",
+      "hand_object_contact": "双手与书边真实接触。",
+      "gaze_object_orientation": "视线落排期板，书板朝使用者。"
+    },
+    {
+      "page": 10,
+      "sha256": "c859dc0c2411f2abfcf27dd298c9294076f9846c259e5cf39895100056cbb1ab",
+      "head_neck": "头颈朝右前方，笑，与行走方向协调。",
+      "shoulders_arms": "右手触间隔块模型，左手垂落；伙伴双手捧沙漏。",
+      "torso_pelvis": "躯干朝右，骨盆随步伐。",
+      "knees_feet": "双脚一前一后平贴地面。",
+      "ground_support": "景片底座贴地停侧幕，方块落地。",
+      "hand_object_contact": "手与方块、沙漏真实接触。",
+      "gaze_object_orientation": "视线朝轨迹前方，伙伴视线落主角。"
+    }
+  ]
+}

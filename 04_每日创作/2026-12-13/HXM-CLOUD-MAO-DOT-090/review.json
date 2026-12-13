@@ -1,0 +1,174 @@
+{
+  "status": "passed",
+  "actual_images_viewed": true,
+  "plan_sha256": "6919939acbb3f7a8b0ab8bc095672dfc62f450f52fd3bd2592fae22f9485ab96",
+  "pages": [
+    {
+      "page": 1,
+      "sha256": "5097e2206de40a75295d55d482eb002e68c3f69b29d4f8281116c81adf7b8ac4",
+      "observation": "主角举桥梁图形说明卡解释，展品箱一格明显空着，借用者扶台低头为难，空格还在成立，无伪文字。",
+      "physical_evidence": "站立双脚落地，一手举卡一手扶箱沿，借用者双手扶台面，视线朝空格。"
+    },
+    {
+      "page": 2,
+      "sha256": "8e325c206682d92eecc6b0bd5f478a31b2f5305e2d8a450bb7b317140796a367",
+      "observation": "主角指墙上清单卡、摊手朝空格展品箱，借用者抱桥梁模型，解释与少件对照成立。",
+      "physical_evidence": "双脚落地，一臂上指清单一臂摊开，借用者双手抱模型站立。"
+    },
+    {
+      "page": 3,
+      "sha256": "61f1fa259f17ec547eec210c9357be3d15c44d60d504a0e91e61f0f57101b133",
+      "observation": "主角弯腰在归还箱分格里寻找，地上展品箱空格可见，借用者抱模型等待，我来找成立。",
+      "physical_evidence": "弯腰屈髋双脚落地，一手扶箱沿一手伸入分格，视线朝箱内。"
+    },
+    {
+      "page": 4,
+      "sha256": "c5cd025168384df55619696957ba72cc07dae09eb8f7cdc6e1c9f568320e7935",
+      "observation": "主角举起木质支撑杆，借用者指箱内分格逐格核对，桥梁模型在核对台上，数清成立。",
+      "physical_evidence": "站直双脚落地，一手高举支撑杆一手扶箱，借用者一手指格一手扶箱。"
+    },
+    {
+      "page": 5,
+      "sha256": "6d08bf311d7e0e303e3d9e73bb5b5c117fa6087a593ddaa62b986e2e947dd8ec",
+      "observation": "主角扶大号清单板，指第三行缺失方框处，其余行有方框，清单没留核对格一眼可见。",
+      "physical_evidence": "站立双脚落地，一手扶板边一手指缺口，视线朝清单板。"
+    },
+    {
+      "page": 6,
+      "sha256": "4392b1f70f7c68463cc46f665e0b294d19294e6234098eeb03235ec8d86090d2",
+      "observation": "主角一手按台面小牌、一手与借用者共同贴新核对卡到清单板下，改入口成立。",
+      "physical_evidence": "双脚落地，一手触小牌一手扶卡，借用者双手扶卡仰头。"
+    },
+    {
+      "page": 7,
+      "sha256": "4eeaec3a3ec6b12ca0d4cdccb1293da8710462364425f596a672b6b880a174d2",
+      "observation": "主角站在左右对照小窗之间双手分指，左窗低头人物与旧清单、右窗空箱，只追责还会漏成立。",
+      "physical_evidence": "站立双脚落地，双臂向两侧伸展指小窗，头颈朝前表情认真。"
+    },
+    {
+      "page": 8,
+      "sha256": "8fb6c91405ba7f8e20faa46750555edab3bb7c0e32cc0053e1c0d4ac8628c39f",
+      "observation": "三栏板空格、托举双手、箱子打勾三图标分栏，主角持铅笔、借用者指第三栏，三栏成立。",
+      "physical_evidence": "并肩站立双脚落地，主角一手持铅笔，借用者一手指板。"
+    },
+    {
+      "page": 9,
+      "sha256": "03c97217056af415650cc9a5a516162650d1401992c03067079785c7cd9e4270",
+      "observation": "主角与借用者双手交接部件齐全的展品箱，清单板与新核对卡在旁，三件事完成兑现。",
+      "physical_evidence": "面对面站立双脚落地，双方双手托箱交接，视线互朝。"
+    }
+  ],
+  "transitions": [
+    {
+      "from": 1,
+      "to": 2,
+      "observation": "空格还在转解释补不上少件，同一借还窗口与展品箱延续。"
+    },
+    {
+      "from": 2,
+      "to": 3,
+      "observation": "解释对照转库房寻找，窗口转核对区，桥梁模型延续。"
+    },
+    {
+      "from": 3,
+      "to": 4,
+      "observation": "寻找转举杆数清，同一库房核对区与展品箱延续。"
+    },
+    {
+      "from": 4,
+      "to": 5,
+      "observation": "数清转指清单缺口，核对台转清单墙，展品箱合上在脚边。"
+    },
+    {
+      "from": 5,
+      "to": 6,
+      "observation": "查清缺口转共同贴新核对卡，清单板延续。"
+    },
+    {
+      "from": 6,
+      "to": 7,
+      "observation": "改入口转只追责反例对照小窗，清单与空箱以小窗形式延续。"
+    },
+    {
+      "from": 7,
+      "to": 8,
+      "observation": "反例转三栏板方法，空箱图标进入第一栏。"
+    },
+    {
+      "from": 8,
+      "to": 9,
+      "observation": "三栏转完整交接，回到借还窗口，清单与新卡在旁。"
+    }
+  ],
+  "criteria": {
+    "depth": {
+      "status": "passed",
+      "evidence": "第2页解释补不上、第5页清单没核对格、第7页只追责还会漏，非口号。"
+    },
+    "hook": {
+      "status": "passed",
+      "evidence": "第1页原因找到了空格还在，选中钩子A与封面一致。"
+    },
+    "payoff": {
+      "status": "passed",
+      "evidence": "第9页原因说清影响补上入口改好，完整交接兑现第1页空格。"
+    },
+    "anatomy": {
+      "status": "passed",
+      "evidence": "逐页头颈肩臂躯干骨盆膝脚朝向协调，无肢体扭曲或多余肢体。"
+    },
+    "physical": {
+      "status": "passed",
+      "evidence": "双脚落地、扶箱举卡、弯腰寻找、举杆数清、贴卡、双手交接等手物接触逐页实看成立。"
+    },
+    "continuity": {
+      "status": "passed",
+      "evidence": "赭黄主角、深蓝短发借用者、展品箱、桥梁模型、清单板跨页延续；窗口到库房、清单墙、小窗、三栏板、回窗口时序清楚。"
+    },
+    "typography": {
+      "status": "passed",
+      "evidence": "9页三行文案字号框线统一，末行青绿强调，图内无伪文字数字，公开图无内部人物名。"
+    },
+    "novelty": {
+      "status": "passed",
+      "evidence": "展品借还窗口加库房核对区区别于最近5期星空观测、翻页机、花房盆栽、小剧场布景、阅读展廊。"
+    }
+  },
+  "defects": [
+    {
+      "page": 2,
+      "status": "closed",
+      "resolution": "清单卡上已有一个方框、借用者表情偏轻松、桥梁模型缺杆不明显；空格与指清单对照仍清楚，保留并如实记录。"
+    },
+    {
+      "page": 3,
+      "status": "closed",
+      "resolution": "借用者裤色变为棕色、桥梁模型变为桁架式、地面有小草、箱内卡片有叉形标记；寻找动作与等待关系清楚，保留。"
+    },
+    {
+      "page": 4,
+      "status": "closed",
+      "resolution": "支撑杆偏长如长棍、展品箱分格为空；举杆与逐格数清仍可读，保留。"
+    },
+    {
+      "page": 6,
+      "status": "closed",
+      "resolution": "新核对卡图标为星星书本箱子、台面小牌有叶形图案、展品箱为空箱；共同贴卡动作清楚，保留。"
+    },
+    {
+      "page": 7,
+      "status": "closed",
+      "resolution": "左窗旧清单各行均有方框，未画出缺口；低头人物与右窗空箱的对照仍成立，保留。"
+    },
+    {
+      "page": 9,
+      "status": "closed",
+      "resolution": "借用者裤色变为深青、背景另有桥梁模型箱；双手交接与清单新卡清楚，保留。"
+    }
+  ],
+  "platform_preview": "pending",
+  "music_audition": "pending",
+  "ai_label": "pending",
+  "published": false,
+  "manifest_sha256": "dba82c269f92a7f23a305806ca1f182ef077af409f49ebe210fe3b8854329a8a"
+}

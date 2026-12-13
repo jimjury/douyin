@@ -1,0 +1,194 @@
+{
+  "scope": "每页采用raw对应一条；runs图片用短标准名R001-pageXX.webp，original_return_filename记录工具原始返回长文件名对应关系；失败件留runs。",
+  "pages": [
+    {
+      "page": 1,
+      "tool": "media.image_gen",
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "prompt": "近方形构图，暖白纸底，细腻彩铅手绘插画，柔和纸纹。第一张参考图是主角人物身份与画风参考：同一位约3到3.5头身的短身青年，C形额卷黑色短发、圆眼、圆脸带腮红，穿赭黄色无帽无口袋卫衣和米白内领、深绿色卷边长裤、白色低帮鞋带青绿色鞋头；严格保持他的脸、发型、身材比例和服装配色，不要变成高个子或儿童。所有人物身体完整入镜、双脚平贴地面，带柔和落地阴影；手与物体真实接触；不要悬浮物。画面中绝对不要出现任何文字、字母、数字、伪文字、水印、标志；便签全部无字，只有纯色。\n\n场景：社区小食堂的陶土色留言墙，墙上贴满许多无字彩色小便签。青年站在墙前，右手高举把一张明显更大的无字浅黄便签按贴在墙面最高处，左手垂放，身体朝向墙面、头微微回转看向观众方向，眉头微皱、表情迟疑。墙边地上有一只竹蒸笼冒着淡淡热气。双脚完整平贴地面。",
+      "input_refs": [
+        {
+          "path": "09_系列/毛选解读_卡通青年/02_资产/人物/CHAR-XIAOHE-CARTOON-V1/reference.png",
+          "sha256": "ef04419f6c26081269bc72eb954b0fd40f24e4783cbc42e46c7b3e7d9794381f"
+        }
+      ],
+      "output_path": "raw/01.png",
+      "output_sha256": "1e774b911607a2bf51a2b7923d06b120353a9b27e47d78bb132797e23a99ee81",
+      "runs_file": "runs/R001-page01.webp",
+      "original_return_filename": "media-generation-3-3-5-c-0-78dac5de-a884-47af-919a-440b1ce76550.webp",
+      "time": null,
+      "attempt": "R001",
+      "adopted": true
+    },
+    {
+      "page": 2,
+      "tool": "media.image_gen",
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "prompt": "近方形构图，暖白纸底，细腻彩铅手绘插画，柔和纸纹。第一张参考图是主角人物身份与画风参考：同一位约3到3.5头身的短身青年，C形额卷黑色短发、圆眼、圆脸带腮红，穿赭黄色无帽无口袋卫衣和米白内领、深绿色卷边长裤、白色低帮鞋带青绿色鞋头；严格保持他的脸、发型、身材比例和服装配色，不要变成高个子或儿童。所有人物身体完整入镜、双脚平贴地面或臀部实坐椅面，带柔和落地阴影；手与物体真实接触；不要悬浮物。画面中绝对不要出现任何文字、字母、数字、伪文字、水印、标志；时钟表盘无数字只有指针。\n\n场景：社区小食堂内三张小餐桌并排，每桌坐一位食客实坐椅面、双脚平贴地面：左边赶时间的年轻工人抬头看墙上无数字时钟、手握筷子；中间白发老人面前一小碗清汤、慢慢喝汤；右边晚到的食客面前一盘深色收汁的菜、皱眉尝了一口。赭黄卫衣青年站在三桌前方中间，侧身逐一观察三人，一手托下巴思考。桌椅腿完整落地。",
+      "input_refs": [
+        {
+          "path": "09_系列/毛选解读_卡通青年/02_资产/人物/CHAR-XIAOHE-CARTOON-V1/reference.png",
+          "sha256": "ef04419f6c26081269bc72eb954b0fd40f24e4783cbc42e46c7b3e7d9794381f"
+        }
+      ],
+      "output_path": "raw/02.png",
+      "output_sha256": "f01b783f3bedf2a6866eef27ce1a367e2fe0e937b272737861bd865c2426b0bb",
+      "runs_file": "runs/R001-page02.webp",
+      "original_return_filename": "media-generation-3-3-5-c-0-19add660-d213-4b9a-9278-d9ab3240041e.webp",
+      "time": null,
+      "attempt": "R001",
+      "adopted": true
+    },
+    {
+      "page": 3,
+      "tool": "media.image_gen",
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "prompt": "近方形构图，暖白纸底，细腻彩铅手绘插画，柔和纸纹。第一张参考图是主角人物身份与画风参考：同一位约3到3.5头身的短身青年，C形额卷黑色短发、圆眼、圆脸带腮红，穿赭黄色无帽无口袋卫衣和米白内领、深绿色卷边长裤、白色低帮鞋带青绿色鞋头；严格保持他的脸、发型、身材比例和服装配色，不要变成高个子或儿童。所有人物身体完整入镜、双脚平贴地面，带柔和落地阴影；手与物体真实接触；不要悬浮物。画面中绝对不要出现任何文字、字母、数字、伪文字、水印、标志；记录板和时钟无字无数字，只有色块和指针图形。\n\n场景：社区小食堂后厨出餐窗口。窗口内一位戴白色厨师帽的厨师站在灶台边，右手握长勺伸进一口大汤锅里搅动，锅里冒热气，汤面颜色偏深。窗口外赭黄卫衣青年站在地面上，右手指向墙上一块无字记录板，记录板上有太阳和月亮两个简单图形，旁边挂无数字时钟。青年表情认真核对，厨师看向青年点头。",
+      "input_refs": [
+        {
+          "path": "09_系列/毛选解读_卡通青年/02_资产/人物/CHAR-XIAOHE-CARTOON-V1/reference.png",
+          "sha256": "ef04419f6c26081269bc72eb954b0fd40f24e4783cbc42e46c7b3e7d9794381f"
+        }
+      ],
+      "output_path": "raw/03.png",
+      "output_sha256": "4caa0b0cdc6bbadc0039a2d27fa37a6e8371a58191a4c9f4f8c101826447b14f",
+      "runs_file": "runs/R001-page03.webp",
+      "original_return_filename": "media-generation-3-3-5-c-0-8951c66c-8dfc-416c-8398-780bc80742e4.webp",
+      "time": null,
+      "attempt": "R001",
+      "adopted": true
+    },
+    {
+      "page": 4,
+      "tool": "media.image_gen",
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "prompt": "近方形构图，暖白纸底，细腻彩铅手绘插画，柔和纸纹。第一张参考图是主角人物身份与画风参考：同一位约3到3.5头身的短身青年，C形额卷黑色短发、圆眼、圆脸带腮红，穿赭黄色无帽无口袋卫衣和米白内领、深绿色卷边长裤、白色低帮鞋带青绿色鞋头；严格保持他的脸、发型、身材比例和服装配色，不要变成高个子或儿童。所有人物身体完整入镜、双脚平贴地面，带柔和落地阴影；手与物体真实接触；不要悬浮物。画面中绝对不要出现任何文字、字母、数字、伪文字、水印、标志；便签无字只有纯色。\n\n场景：社区小食堂入口，一级低台阶，台阶旁地面有一小片水光。赭黄卫衣青年蹲在台阶前干地面上，双手把一块深青色防滑垫平铺压实在地面上，双脚平贴地面、膝盖弯曲自然。旁边一位拄拐杖的白发老人站在干地面上等候，一手握拐杖把手、拐杖底端落在地面。墙边贴着两张无字小便签。",
+      "input_refs": [
+        {
+          "path": "09_系列/毛选解读_卡通青年/02_资产/人物/CHAR-XIAOHE-CARTOON-V1/reference.png",
+          "sha256": "ef04419f6c26081269bc72eb954b0fd40f24e4783cbc42e46c7b3e7d9794381f"
+        }
+      ],
+      "output_path": "raw/04.png",
+      "output_sha256": "d4777b7df2417012044c803cec4edfa0a6c9deb0b8febea61f828e161907a804",
+      "runs_file": "runs/R001-page04.webp",
+      "original_return_filename": "media-generation-3-3-5-c-0-8fa36b84-2cd8-4e67-b0c1-0fa971486f39.webp",
+      "time": null,
+      "attempt": "R001",
+      "adopted": true
+    },
+    {
+      "page": 5,
+      "tool": "media.image_gen",
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "prompt": "近方形构图，暖白纸底，细腻彩铅手绘插画，柔和纸纹。第一张参考图是画风参考：彩铅颗粒、暖白色调。本页不要出现人物，不要出现手。\n\n场景：俯拍社区小食堂浅色出餐台面，三张无字图形卡平贴台面、彼此分开：左卡画一口小汤锅图形，中卡画一只盐罐图形，右卡画一块深青色防滑垫图形；卡面只有简单图形，绝对没有文字、字母、数字、伪文字。台面边放一双筷子整齐搁在小碟上和一个空的浅色托盘。所有物体平贴台面、带柔和阴影，不要悬浮。",
+      "input_refs": [
+        {
+          "path": "09_系列/毛选解读_卡通青年/02_资产/人物/CHAR-XIAOHE-CARTOON-V1/reference.png",
+          "sha256": "ef04419f6c26081269bc72eb954b0fd40f24e4783cbc42e46c7b3e7d9794381f"
+        }
+      ],
+      "output_path": "raw/05.png",
+      "output_sha256": "325b7a3fff049ab333a7da869aeda0caa0960c0eea5456d8124bc8635c217ac4",
+      "runs_file": "runs/R001-page05.webp",
+      "original_return_filename": "media-generation-0-d9792ff8-1099-4720-babd-c93fa2c49056.webp",
+      "time": null,
+      "attempt": "R001",
+      "adopted": true
+    },
+    {
+      "page": 6,
+      "tool": "media.image_gen",
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "prompt": "近方形构图，暖白纸底，细腻彩铅手绘插画，柔和纸纹。第一张参考图是主角人物身份与画风参考：同一位约3到3.5头身的短身青年，C形额卷黑色短发、圆眼、圆脸带腮红，穿赭黄色无帽无口袋卫衣和米白内领、深绿色卷边长裤、白色低帮鞋带青绿色鞋头；严格保持他的脸、发型、身材比例和服装配色，不要变成高个子或儿童。所有人物身体完整入镜、双脚平贴地面，带柔和落地阴影；手与物体真实接触；不要悬浮物。画面中绝对不要出现任何文字、字母、数字、伪文字、水印、标志；便签和纸张无字，只有纯色和简单图形。\n\n场景：社区小食堂陶土色留言墙前，墙上贴满无字彩色小便签，中央一张较大的无字方案纸画着小锅、盐罐、防滑垫三个简单图形。赭黄卫衣青年站在墙边，右手轻扶方案纸边缘，左手向两位食客做解释手势，表情真诚。两位食客站在地面上看方案纸：白发老人点头，年轻工人一手指向纸面提问。墙边竹蒸笼冒淡淡热气。",
+      "input_refs": [
+        {
+          "path": "09_系列/毛选解读_卡通青年/02_资产/人物/CHAR-XIAOHE-CARTOON-V1/reference.png",
+          "sha256": "ef04419f6c26081269bc72eb954b0fd40f24e4783cbc42e46c7b3e7d9794381f"
+        }
+      ],
+      "output_path": "raw/06.png",
+      "output_sha256": "d96f16f1e40d4c21feabea761fa2cef69f38637893dc9392f62e629fda09c456",
+      "runs_file": "runs/R001-page06.webp",
+      "original_return_filename": "media-generation-3-3-5-c-0-1ed49829-58ea-4481-8822-8bb20684fc5f.webp",
+      "time": null,
+      "attempt": "R001",
+      "adopted": true
+    },
+    {
+      "page": 7,
+      "tool": "media.image_gen",
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "prompt": "近方形构图，暖白纸底，细腻彩铅手绘插画，柔和纸纹。第一张参考图是主角人物身份与画风参考：同一位约3到3.5头身的短身青年，C形额卷黑色短发、圆眼、圆脸带腮红，穿赭黄色无帽无口袋卫衣和米白内领、深绿色卷边长裤、白色低帮鞋带青绿色鞋头；严格保持他的脸、发型、身材比例和服装配色，不要变成高个子或儿童。所有人物身体完整入镜、双脚平贴地面，带柔和落地阴影；手与物体真实接触；托盘双手端稳；不要悬浮物。画面中绝对不要出现任何文字、字母、数字、伪文字、水印、标志；便签无字只有纯色。\n\n场景：社区小食堂出餐窗口，窗口内台面并排放两口小汤锅冒热气，旁边一排小碗。两位食客站在窗口前排队，各双手端稳托盘，托盘上有一碗饭和一小碗汤。赭黄卫衣青年站在侧边留言墙旁，右手把一张新的无字彩色便签贴到墙上，左手拿着另外两张便签，认真收集新意见。墙上已有几张无字便签。",
+      "input_refs": [
+        {
+          "path": "09_系列/毛选解读_卡通青年/02_资产/人物/CHAR-XIAOHE-CARTOON-V1/reference.png",
+          "sha256": "ef04419f6c26081269bc72eb954b0fd40f24e4783cbc42e46c7b3e7d9794381f"
+        }
+      ],
+      "output_path": "raw/07.png",
+      "output_sha256": "b9e3d0a7fec0e6f41945e195a102b322efaa138c5d93127a375cb2bd7de76361",
+      "runs_file": "runs/R001-page07.webp",
+      "original_return_filename": "media-generation-3-3-5-c-0-78eb649d-9b14-4f39-9623-bcd869fbf595.webp",
+      "time": null,
+      "attempt": "R001",
+      "adopted": true
+    },
+    {
+      "page": 8,
+      "tool": "media.image_gen",
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "prompt": "近方形构图，暖白纸底，细腻彩铅手绘插画，柔和纸纹。第一张参考图是主角人物身份与画风参考：同一位约3到3.5头身的短身青年，C形额卷黑色短发、圆眼、圆脸带腮红，穿赭黄色无帽无口袋卫衣和米白内领、深绿色卷边长裤、白色低帮鞋带青绿色鞋头；严格保持他的脸、发型、身材比例和服装配色，不要变成高个子或儿童。人物身体完整入镜、臀部实坐长凳、双脚平贴地面，带柔和落地阴影；手与书真实接触；不要悬浮物。画面中绝对不要出现任何文字、字母、数字、伪文字、水印、标志；书的封面和内页无字，只有纯色和淡淡色块。\n\n场景：社区小食堂窗边，赭黄卫衣青年坐在木质长凳上，双手捧着一本素色封面的册子认真阅读，视线落在书页上，表情专注。窗外暖光洒入，旁边小圆桌上放一杯水，桌腿完整落地。背景有食堂餐桌一角但无其他人。",
+      "input_refs": [
+        {
+          "path": "09_系列/毛选解读_卡通青年/02_资产/人物/CHAR-XIAOHE-CARTOON-V1/reference.png",
+          "sha256": "ef04419f6c26081269bc72eb954b0fd40f24e4783cbc42e46c7b3e7d9794381f"
+        }
+      ],
+      "output_path": "raw/08.png",
+      "output_sha256": "56fe25787644a1081534c8be7721a19acc10f2520b9c76516bd0e0e345ea8a69",
+      "runs_file": "runs/R001-page08.webp",
+      "original_return_filename": "media-generation-3-3-5-c-0-cca0f3ae-0c8d-4fbb-936c-c794bb40ffee.webp",
+      "time": null,
+      "attempt": "R001",
+      "adopted": true
+    },
+    {
+      "page": 9,
+      "tool": "media.image_gen",
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "prompt": "近方形构图，暖白纸底，细腻彩铅手绘插画，柔和纸纹。第一张参考图是主角人物身份与画风参考：同一位约3到3.5头身的短身青年，C形额卷黑色短发、圆眼、圆脸带腮红，穿赭黄色无帽无口袋卫衣和米白内领、深绿色卷边长裤、白色低帮鞋带青绿色鞋头；严格保持他的脸、发型、身材比例和服装配色，不要变成高个子或儿童。所有人物身体完整入镜、双脚平贴地面或臀部实坐椅面，带柔和落地阴影；手与物体真实接触，托盘双手端稳；不要悬浮物。画面中绝对不要出现任何文字、字母、数字、伪文字、水印、标志；便签和纸张无字，只有纯色和简单图形。\n\n场景：返场社区小食堂。陶土色留言墙上无字彩色便签按三组整齐排列，中央一张较大的无字方案纸画小锅、盐罐、防滑垫图形。赭黄卫衣青年双手端稳托盘微笑着从墙前走过，托盘上有一碗饭和一小碗汤。旁边小餐桌两位食客安心吃饭实坐椅面。画面一侧食堂入口台阶前地面铺着深青色防滑垫。温暖明亮。",
+      "input_refs": [
+        {
+          "path": "09_系列/毛选解读_卡通青年/02_资产/人物/CHAR-XIAOHE-CARTOON-V1/reference.png",
+          "sha256": "ef04419f6c26081269bc72eb954b0fd40f24e4783cbc42e46c7b3e7d9794381f"
+        }
+      ],
+      "output_path": "raw/09.png",
+      "output_sha256": "628c1ad25e7dc8ba3b0500599eb5fb185eadcf6826081ddcc6ca81629a654e0a",
+      "runs_file": "runs/R001-page09.webp",
+      "original_return_filename": "media-generation-3-3-5-c-0-88e10c24-e37b-42fa-8978-1d306b886d82.webp",
+      "time": null,
+      "attempt": "R001",
+      "adopted": true
+    }
+  ]
+}

@@ -1,0 +1,117 @@
+{
+ "status": "passed",
+ "manifest_sha256": "2834ad736daa02a41adf7dde641cfa492297f3e2d3e68482c61abcba25d85d81",
+ "scope": "Actual observations only; not generated from prompts.",
+ "pages": [
+  {
+   "page": 1,
+   "sha256": "c5f6722f3bfcc12b9a3d2e0b6316ea7d68a3d61d02ab63258dc1e2f70295eace",
+   "head_neck": "头颈抬起与躯干协调无扭转。",
+   "shoulders_arms": "双肩自然，一臂举胶带、一臂托书底，无多肢。",
+   "torso_pelvis": "躯干与骨盆同向朝修补桌，重心在双脚之间。",
+   "knees_feet": "双膝自然伸直、双脚平贴地板，鞋头朝前。",
+   "ground_support": "双脚完整落地承重，旧书由手承托，无悬浮。",
+   "hand_object_contact": "一手握透明胶带卷，另一手真实托住旧书底部。",
+   "gaze_object_orientation": "视线落旧书开裂书脊，封面与书脊无字。"
+  },
+  {
+   "page": 2,
+   "sha256": "a45453283d2645c8a42dca0a0ed90d19c06fc666244d28b54d21fc4e7bfbacc0",
+   "head_neck": "头颈低向旧书，与躯干协调。",
+   "shoulders_arms": "双肩自然，双臂前伸双手都可见，无多肢。",
+   "torso_pelvis": "躯干微前倾与骨盆同向朝桌面。",
+   "knees_feet": "双膝自然、双脚平贴地板。",
+   "ground_support": "双脚完整落地，旧书由桌面承托。",
+   "hand_object_contact": "一手按住封面，另一手手指扶住书页侧边。",
+   "gaze_object_orientation": "视线落厚胶带与合不拢的缝隙，封面无字。"
+  },
+  {
+   "page": 3,
+   "sha256": "b78ca6548150f6cdc04a169cbb1f1c2e3d176b26c0bf004dd4e2b68a9c4d1266",
+   "head_neck": "头颈低向旧书，与躯干协调。",
+   "shoulders_arms": "双肩自然，一手托封面、一手手指在书底，无多肢。",
+   "torso_pelvis": "躯干与骨盆同向朝桌面。",
+   "knees_feet": "双膝自然、双脚平贴地板。",
+   "ground_support": "双脚完整落地，旧书由双手承托。",
+   "hand_object_contact": "手掌真实托住旧书，胶带贴在封面上。",
+   "gaze_object_orientation": "视线落合不拢的旧书，桌面胶带卷无字。"
+  },
+  {
+   "page": 4,
+   "sha256": "b085ac2a85df4c779d956f331cf378a9b66b903652177608ee09dc753db827ed",
+   "head_neck": "头颈低向手册，与躯干协调。",
+   "shoulders_arms": "双肩自然，一臂前伸食指指图形、一手扶手册边，无多肢。",
+   "torso_pelvis": "躯干与骨盆同向坐椅面。",
+   "knees_feet": "双膝弯曲、双脚平贴地板。",
+   "ground_support": "椅子四腿落地，双脚完整落地，手册与旧书由桌面承托。",
+   "hand_object_contact": "食指指向手册图形近而不穿模，另一手扶住手册边缘。",
+   "gaze_object_orientation": "视线落手册书脊图形，手册无字只有图形。"
+  },
+  {
+   "page": 5,
+   "sha256": "e76f936281df543edd58a279f2abfe7508dc0975d0b5c73306e43b3a7dc64ba2",
+   "head_neck": "头颈低向废纸，与躯干协调。",
+   "shoulders_arms": "双肩自然，双臂前伸双手压木尺，无多肢。",
+   "torso_pelvis": "躯干微前倾与骨盆同向朝桌面。",
+   "knees_feet": "双膝自然、双脚平贴地板。",
+   "ground_support": "双脚完整落地，废纸与木尺由桌面承托。",
+   "hand_object_contact": "双手手指真实压住木尺与纸带。",
+   "gaze_object_orientation": "视线落木尺对齐的纸带，废纸无字。"
+  },
+  {
+   "page": 6,
+   "sha256": "12c09fff3b12fece98e573bf51bb7448cc5f1fc6f98fa8fdd93f31d8cb4c480f",
+   "head_neck": "头颈低向旧书，与躯干协调。",
+   "shoulders_arms": "双肩自然，一手握毛刷一手扶书边，无多肢。",
+   "torso_pelvis": "躯干与骨盆同向坐椅面。",
+   "knees_feet": "双膝弯曲、双脚平贴地板。",
+   "ground_support": "椅子四腿落地，双脚完整落地，旧书与胶碗由桌面承托。",
+   "hand_object_contact": "毛刷握在手中刷尖真实落封面胶线，另一手扶书边。",
+   "gaze_object_orientation": "视线落刷尖与薄胶线，封面无字。"
+  },
+  {
+   "page": 7,
+   "sha256": "631184d9e61bfae89785557a561171a76147abb065098bb5c0a5de70d1e6ab49",
+   "head_neck": "头颈朝桌面，与躯干协调。",
+   "shoulders_arms": "双肩自然，双臂垂在身侧双手可见，无多肢。",
+   "torso_pelvis": "躯干与骨盆同向朝桌面。",
+   "knees_feet": "双膝自然、双脚平贴地板。",
+   "ground_support": "双脚完整落地，压板压住旧书、由桌面承托，沙漏立桌面。",
+   "hand_object_contact": "双手不碰书，压板与旧书真实接触。",
+   "gaze_object_orientation": "视线落压板下的深蓝旧书与沙漏，沙漏无数字。"
+  },
+  {
+   "page": 8,
+   "sha256": "574bd7350a1180502ee76dc1ee8a9c1638ae7b26a9972e0bd57a033516ab8e96",
+   "head_neck": "头颈低向旧书，与躯干协调。",
+   "shoulders_arms": "双肩自然，一手托书底、一手手指在书侧，无多肢。",
+   "torso_pelvis": "躯干与骨盆同向朝桌面。",
+   "knees_feet": "双膝自然、双脚平贴地板。",
+   "ground_support": "双脚完整落地，旧书由手承托，托盘在桌面。",
+   "hand_object_contact": "手掌真实托住修好合拢的旧书。",
+   "gaze_object_orientation": "视线落旧书，封面无字，工具在托盘内。"
+  },
+  {
+   "page": 9,
+   "sha256": "444ae8bab4932f9f45152ff3f389dbf2c29c0b84f06c1a337e3956333a4302c8",
+   "head_neck": "头颈低向书页，与躯干协调。",
+   "shoulders_arms": "双肩自然，双臂屈肘双手捧书，无多肢。",
+   "torso_pelvis": "躯干与骨盆同向坐椅面。",
+   "knees_feet": "双膝弯曲、双脚平贴地板。",
+   "ground_support": "椅子四腿落地，双脚完整落地，小圆桌承托旧书。",
+   "hand_object_contact": "双手真实捧住深青书两侧。",
+   "gaze_object_orientation": "视线落书页，深青书与深蓝旧书均无字。"
+  },
+  {
+   "page": 10,
+   "sha256": "f8fa80a1e7f6b25c4dc77b761221d58cbe33b4065d34246bf6d1c9e0d0e519ac",
+   "head_neck": "头颈抬向旧书，与躯干协调。",
+   "shoulders_arms": "双肩自然，一臂前伸扶书脊、一臂垂落，无多肢。",
+   "torso_pelvis": "躯干与骨盆同向朝书架。",
+   "knees_feet": "双膝自然、双脚平贴地板。",
+   "ground_support": "双脚完整落地，书架落地，旧书由层板承托。",
+   "hand_object_contact": "手真实扶住深蓝旧书书脊，另一手垂身侧。",
+   "gaze_object_orientation": "视线落深蓝旧书，所有书脊无字。"
+  }
+ ]
+}

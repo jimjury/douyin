@@ -1,0 +1,17 @@
+{
+  "run_id": "R001",
+  "prompt": "Single full-bleed portrait 4:5 environment reference illustration, traditional Japanese-Chinese editorial book colored pencil with warm ivory paper grain, soft layered graphite hatch, quiet muted colors. NO PEOPLE. An alcove inside a community paper-weaving classroom set aside for a quiet face-to-face conversation. Center: one freestanding tall wide curved smoke-blue acoustic felt baffle, concave toward camera, visibly thick with a soft rounded perimeter, solid felt with no horizontal seams. The bottom edge rests in two visible shallow metal shoes on a single flat dark charcoal crescent base, both ends of the base extend outward and lie on the pale gray terrazzo floor. At waist height on the inner left side of baffle is one small shallow warm copper-brown open shelf, supported by two small dark visible L-brackets, fixed to a thin smoked bronze structural upright running down from the baffle edge to the heavy base. Only one small plain warm-grey single rectangular page lies flat on left-middle of shelf, graphic design consists of exactly three tiny evenly spaced short pale charcoal pencil strokes near its upper-left corner, otherwise blank, with one smooth rounded gray oval paperweight on far left corner. Empty center and right side, enough room for two adults standing to converse later. Distant backdrop on both sides simply matte dusty plum plaster wall over pale gray terrazzo, no window visible, no classroom desks, no chairs, no other shelves, no bulletin boards, no lettering, no symbols, logos, screens, pens, bags or human figures. Perspective slightly from right so concavity and brackets are unambiguous. Ground and supports completely visible.",
+  "input_refs": [],
+  "selected": true,
+  "review": "实看弧形毡翼、深灰弧底与两脚固定，左小托架有两只可见支架。单纸与左旁灰石不重叠；采用作空间母版。原提示中纸线不足以辨认，分镜改为只记录答话，不让条纹数承载剧情。",
+  "tool": "built-in ImageGen",
+  "model": null,
+  "seed": null,
+  "task_id": null,
+  "output_sha256": "eef1dd5bfd46c4bf5c3d6a9c476bbcdc32cbac5a3fb99837654df3727ce4ca1f",
+  "time": "2026-12-11T07:52:10.500460+00:00",
+  "tool_return": {
+    "filename": "exec-458ed3b4-35f8-49cc-b616-ae18b5fa6279.png",
+    "image_mime": "image/png"
+  }
+}

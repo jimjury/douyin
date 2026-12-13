@@ -1,0 +1,17 @@
+{
+  "status": "planned",
+  "plan_sha256": "0933462d89ae8cf290af2bba245a6fa5d73794cb649f8635977f390d9356d038",
+  "cloud_compared_ids": [
+    "HXM-CLOUD-DOT-010",
+    "HXM-CLOUD-DOT-011",
+    "HXM-CLOUD-DOT-012",
+    "HXM-CLOUD-DOT-013",
+    "HXM-CLOUD-DOT-014"
+  ],
+  "archive_scope": "实看 DOT-010 至 DOT-014 各 P01/P05 代表图；本篇母版已实看。",
+  "differences": [
+    "半包围的烟蓝声学翼和单页窄托架替代植物架、蓝斜台、透明双兜、三栏活动板和白圆台。",
+    "声学翼不作信息牌；本期只在原稿记录受访者的实际解释，非 012 左右卡对译、014 右版排位移位。",
+    "纸编回想只显示停手，独立玄关以壁灯代线性工作台；两处都不带访谈稿。"
+  ]
+}

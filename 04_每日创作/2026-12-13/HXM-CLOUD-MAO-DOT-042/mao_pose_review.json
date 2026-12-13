@@ -1,0 +1,117 @@
+{
+  "status": "passed",
+  "manifest_sha256": "a856ce7e122fef06a5782b9ce5b1151e187eff8c27ceebf8b50897677ab3d4e7",
+  "scope": "Actual observations only; not generated from prompts.",
+  "pages": [
+    {
+      "page": 1,
+      "sha256": "06695fec74841052837f4c17d3c66baafb68b1ccf89d59390a1c2cf569db8b56",
+      "head_neck": "头颈抬向雨云，与躯干朝向协调无扭转。",
+      "shoulders_arms": "双肩自然，一臂前伸扶支架杆、一臂垂下，无多肢或反关节。",
+      "torso_pelvis": "躯干与骨盆同向，站姿重心在双脚之间。",
+      "knees_feet": "双膝自然伸直、双脚平贴草地，鞋头朝前。",
+      "ground_support": "双脚完整落地承重，带柔和落地阴影，无悬浮。",
+      "hand_object_contact": "一手握住银幕支架杆真实接触，六把折叠椅椅面朝银幕。",
+      "gaze_object_orientation": "视线抬望头顶雨云，银幕朝向观众席。"
+    },
+    {
+      "page": 2,
+      "sha256": "146481d4f774f8d83816b75b897280ea258b85c7ac874d3493d57380a3c84683",
+      "head_neck": "头颈低向投影仪，与躯干朝向协调无扭转。",
+      "shoulders_arms": "双肩自然，双臂前伸压罩，无多肢或反关节。",
+      "torso_pelvis": "躯干微前倾与骨盆同向，重心在双脚之间。",
+      "knees_feet": "双膝自然伸直、双脚平贴湿草地，鞋头朝前。",
+      "ground_support": "双脚完整落地承重，折叠桌四腿落地，无悬浮。",
+      "hand_object_contact": "双手压在透明防雨罩边缘，投影仪在罩内桌面上。",
+      "gaze_object_orientation": "视线落防雨罩与投影仪，镜头朝外可辨。"
+    },
+    {
+      "page": 3,
+      "sha256": "db9b79de38b3155c8af136539f848de84302bc99dd7151641b136b987bf7d144",
+      "head_neck": "头颈转向白板，与躯干朝向协调无扭转。",
+      "shoulders_arms": "双肩自然，一臂抬起点指、一臂扶画架，无多肢或反关节。",
+      "torso_pelvis": "躯干与骨盆同向朝白板，重心在双脚之间。",
+      "knees_feet": "双膝自然伸直、双脚平贴地面，鞋头朝前。",
+      "ground_support": "双脚完整落地承重，画架三脚落地，无悬浮。",
+      "hand_object_contact": "食指指向连廊图形、另一手扶画架边缘，接触真实。",
+      "gaze_object_orientation": "视线落白板连廊图形，三图形无字可读。"
+    },
+    {
+      "page": 4,
+      "sha256": "2682db27ffbebbcc1afa78544b499db9d4b42f0bd9244be99330e32827787986",
+      "head_neck": "头颈抬向连廊，与躯干朝向协调无扭转。",
+      "shoulders_arms": "双肩自然，右臂弯曲贴耳、左臂垂下，无多肢或反关节。",
+      "torso_pelvis": "躯干与骨盆同向，站姿重心在双脚之间。",
+      "knees_feet": "双膝自然伸直、双脚平贴干地面，鞋头朝前。",
+      "ground_support": "双脚完整落地承重，站在檐下干地面，无悬浮。",
+      "hand_object_contact": "右手握手机贴耳、左手捏申请卡上沿，接触真实。",
+      "gaze_object_orientation": "视线望向空连廊，申请卡图形朝外。"
+    },
+    {
+      "page": 5,
+      "sha256": "bbef8da4b2315af674e85b68be731d6e3c2819d3d1c18539be74953895a095c3",
+      "head_neck": "头颈转向连廊深处，与躯干朝向协调无扭转。",
+      "shoulders_arms": "双肩自然，双臂抱提折叠椅，无多肢或反关节。",
+      "torso_pelvis": "躯干与骨盆同向，重心在双脚之间。",
+      "knees_feet": "双膝自然伸直、双脚平贴干地面，鞋头朝前。",
+      "ground_support": "双脚完整落地承重，折叠椅下端近地、支架落地。",
+      "hand_object_contact": "双手分别握椅背上沿与座面侧沿，提握真实。",
+      "gaze_object_orientation": "视线望向连廊深处银幕，椅子朝檐下移动。"
+    },
+    {
+      "page": 6,
+      "sha256": "0ca3055584a088f1255914866aeba8a6dff886fbdb2ee363b32a18a14e679ba6",
+      "head_neck": "头颈转向银幕，与躯干朝向协调无扭转。",
+      "shoulders_arms": "双肩自然，一臂前伸按投影仪、一臂扶桌，无多肢或反关节。",
+      "torso_pelvis": "躯干与骨盆同向，重心在双脚之间。",
+      "knees_feet": "双膝自然伸直、双脚平贴干地面，鞋头朝前。",
+      "ground_support": "双脚完整落地承重，折叠桌四腿落地，无悬浮。",
+      "hand_object_contact": "一手按投影仪顶部按钮处、另一手扶桌沿，线缆沿墙根。",
+      "gaze_object_orientation": "视线落银幕山峦太阳画面，光束指向银幕。"
+    },
+    {
+      "page": 7,
+      "sha256": "547315a50e393a8a615802a5c4982bef1d143e106f1bcc41c5211e56c093fddd",
+      "head_neck": "头颈抬向通知卡，与躯干朝向协调无扭转。",
+      "shoulders_arms": "双肩自然，一臂抬起按卡、一臂捏图钉，无多肢或反关节。",
+      "torso_pelvis": "躯干与骨盆同向朝公告栏，重心在双脚之间。",
+      "knees_feet": "双膝自然伸直、双脚平贴地面，鞋头朝前。",
+      "ground_support": "双脚完整落地承重，公告栏双立柱落地，无悬浮。",
+      "hand_object_contact": "一手掌按通知卡、另一手捏红色图钉，接触真实。",
+      "gaze_object_orientation": "视线落雨伞箭头通知卡，卡面图形朝外无字。"
+    },
+    {
+      "page": 8,
+      "sha256": "5feb3d3d0da8aa9ba4a8d6dc3912f5c13dee8cfb28c363cd920cee89020eafce",
+      "head_neck": "头颈转向银幕，与躯干朝向协调无扭转。",
+      "shoulders_arms": "双肩放松，双臂垂下双手放膝，无多肢或反关节。",
+      "torso_pelvis": "臀部落椅面，躯干与骨盆同向坐稳。",
+      "knees_feet": "双膝弯曲、双脚平贴干地面，鞋头朝银幕侧。",
+      "ground_support": "椅面承重臀部、双脚落地，折叠椅腿完整落地。",
+      "hand_object_contact": "双手平放膝盖，空椅椅背朝右椅面朝银幕。",
+      "gaze_object_orientation": "视线落银幕月亮山峦画面，光束越过头顶投向银幕。"
+    },
+    {
+      "page": 9,
+      "sha256": "b163642ad9f80741ff208344e379aac198c241301c12e06843ba5aa7de970845",
+      "head_neck": "头颈低向书页，与躯干朝向协调无扭转。",
+      "shoulders_arms": "双肩自然，双臂弯曲捧书，无多肢或反关节。",
+      "torso_pelvis": "臀部落椅面，躯干与骨盆同向坐稳。",
+      "knees_feet": "双膝弯曲、双脚平贴地板，鞋头朝前。",
+      "ground_support": "椅面承重臀部、双脚落地，木椅四腿落地。",
+      "hand_object_contact": "双手分别托住书的左右两侧，接触真实。",
+      "gaze_object_orientation": "视线落打开的书页，书朝向使用者。"
+    },
+    {
+      "page": 10,
+      "sha256": "082522948d785472b9a57c10444bd22955c26c4aa4196056a4afa8244f4d2d2c",
+      "head_neck": "头颈转向银幕，与躯干朝向协调无扭转。",
+      "shoulders_arms": "双肩自然，一臂抬起指向、一臂垂下，无多肢或反关节。",
+      "torso_pelvis": "躯干与骨盆同向，站姿重心在双脚之间。",
+      "knees_feet": "双膝自然伸直、双脚平贴地面，鞋头朝前。",
+      "ground_support": "双脚完整落地承重，银幕支架与椅腿落地。",
+      "hand_object_contact": "指向手食指伸向银幕画面，无手物融合。",
+      "gaze_object_orientation": "视线随手指望银幕，六把折叠椅朝向银幕。"
+    }
+  ]
+}

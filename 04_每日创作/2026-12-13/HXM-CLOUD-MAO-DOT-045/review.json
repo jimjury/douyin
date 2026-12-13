@@ -1,0 +1,154 @@
+{
+ "status": "passed",
+ "actual_images_viewed": true,
+ "reviewed_at_utc": "2026-12-13T09:18:25Z",
+ "plan_sha256": "f927697b0aec2cee3e8936746824b1bfa0427b48cb1208e81c4210bafb16aff7",
+ "manifest_sha256": "223637e949e819bdbb2e071e525500ee1f4c8ecfc876493922d248ec903e0df1",
+ "pages": [
+  {
+   "page": 1,
+   "sha256": "73d5923dc25d785450a50dd0410b5e66623644012f1fb8069eddc179a3f4a28b",
+   "observation": "深夜厨房扶一盘五个烤糊面包握拳自豪，面粉袋心形图形与搅拌碗在台面，无可读伪字。",
+   "physical_evidence": "头颈抬起，一手隔热手套扶盘沿、一手握拳胸前，躯干骨盆朝台面，双脚平贴地板，视线偏向上方。"
+  },
+  {
+   "page": 2,
+   "sha256": "f5dd1755676073128144106b0970979da6b531b3a236f8821f1f407f4c772a14",
+   "observation": "指尖指向一盘六个烤糊面包，空纸袋在旁，表情怔住。",
+   "physical_evidence": "头颈低向烤糊盘，双臂前伸一指指向面包，躯干骨盆朝台面，双脚平贴地板，视线落面包。"
+  },
+  {
+   "page": 3,
+   "sha256": "a0cb926043e19782e35c3a1343126142f56b25eb33f865faee797345d6d13107",
+   "observation": "金黄面包篮与一盘五个烤糊面包并排对照，一手掌心向上托向篮子。",
+   "physical_evidence": "头颈转向面包篮，一手掌心向上、一手在柜门边，躯干骨盆朝台面，双脚平贴地板，视线偏向篮子上方。"
+  },
+  {
+   "page": 4,
+   "sha256": "0d98f396ef5c69194e0ffead58749b4375a3b272111c71d0ae3c29534a3facf8",
+   "observation": "双手分整六个生面团在烤盘上，面粉袋麦穗图形与搅拌碗在旁。",
+   "physical_evidence": "头颈低向面团，双手触面团，躯干骨盆朝台面，双脚平贴地板，视线落面团。"
+  },
+  {
+   "page": 5,
+   "sha256": "dc0fec57c6cdcf425bc5e022ebcc07349278d203310fd8288aad630a4fef1cc3",
+   "observation": "双手扶一只烤盘，两盘各六个生面团间隔排开。",
+   "physical_evidence": "头颈低向烤盘，双手扶盘沿，躯干骨盆朝台面，双脚平贴地板，视线落面团。"
+  },
+  {
+   "page": 6,
+   "sha256": "b42ee9c1aeeb2a16d09c4707b5b2a88c4205369d48ce14403c048f0df7f028c0",
+   "observation": "扶一盘七个浅金色试烤面包，无字计时器在旁。",
+   "physical_evidence": "头颈低向试烤盘，一手扶盘沿、一手触面包，躯干骨盆朝台面，双脚平贴地板，视线落面包。"
+  },
+  {
+   "page": 7,
+   "sha256": "8aa90f902a6a5055aa02ea5b46d46e79adcd88f9aa9ea38378ce9d1587c7ec9a",
+   "observation": "坐椅捧浅青水杯，晾凉架上六个金黄面包与无字计时器在台面。",
+   "physical_evidence": "头颈转向台面，双手捧杯，躯干骨盆同向坐椅面，双膝弯曲双脚平贴地板，视线偏向台面上方。"
+  },
+  {
+   "page": 8,
+   "sha256": "e55dd415e98324a378cda21a0277c986d6c34f57211dd03f5a708a4f49bc43cc",
+   "observation": "一手扶纸袋口、一手把金黄面包放进袋中，身后数只装好纸袋。",
+   "physical_evidence": "头颈低向纸袋，双手一扶袋口一持面包，躯干骨盆朝台面，双脚平贴地板，视线落袋口。"
+  },
+  {
+   "page": 9,
+   "sha256": "57db3ca78cb2f147b8f79e61537867eb3f66e7bb47cb5376eabcceeaef1247d9",
+   "observation": "坐椅双手捧无字深青书，小桌上纸袋装面包。",
+   "physical_evidence": "头颈低向书页，双手捧书，躯干骨盆同向坐椅面，双膝弯曲双脚平贴地板，视线落书。"
+  },
+  {
+   "page": 10,
+   "sha256": "7c94cb9b4f8acee5e3021fbf1d5105fdf08c8a6782306684e12ebb7feaf79376",
+   "observation": "义卖摊前一手扶面包篮、一手挥手，纸袋整齐排在摊桌。",
+   "physical_evidence": "头颈抬起微笑，一手扶篮沿、一臂上举挥手，躯干骨盆朝摊桌，双脚平贴地砖，视线偏向画面外上方。"
+  }
+ ],
+ "transitions": [
+  {
+   "from": 1,
+   "to": 2,
+   "observation": "烤糊盘由自豪转怔住，同一深褐面包身份延续。"
+  },
+  {
+   "from": 2,
+   "to": 3,
+   "observation": "烤糊盘与金黄篮对照，区分落地。"
+  },
+  {
+   "from": 3,
+   "to": 4,
+   "observation": "由对照转清晨分面团，时间推进清楚。"
+  },
+  {
+   "from": 4,
+   "to": 5,
+   "observation": "一盘面团分两盘，分批可见。"
+  },
+  {
+   "from": 5,
+   "to": 6,
+   "observation": "生面团转试烤成品与计时器。"
+  },
+  {
+   "from": 6,
+   "to": 7,
+   "observation": "试烤转晾凉休息，计时器延续。"
+  },
+  {
+   "from": 7,
+   "to": 8,
+   "observation": "休息转提前分装，纸袋延续。"
+  },
+  {
+   "from": 8,
+   "to": 9,
+   "observation": "分装转坐读无字书，纸袋在小桌延续。"
+  },
+  {
+   "from": 9,
+   "to": 10,
+   "observation": "读后转义卖摊，面包篮与纸袋兑现。"
+  }
+ ],
+ "criteria": {
+  "depth": {
+   "status": "passed",
+   "evidence": "第2页烤糊帮不到人、第3页价值代价区分、第4-8页准备分批试烤休息分装，证据支撑机制。"
+  },
+  "hook": {
+   "status": "passed",
+   "evidence": "第1页烤糊一盘还觉得更用心，矛盾具体，前3页交付区分。"
+  },
+  "payoff": {
+   "status": "passed",
+   "evidence": "第10页面包送到且没耗坏，兑现首图。"
+  },
+  "anatomy": {
+   "status": "passed",
+   "evidence": "逐页七项身体观察见mao_pose_review，无多肢扭身。"
+  },
+  "physical": {
+   "status": "passed",
+   "evidence": "双脚/椅面承重、手物接触逐页实看，无悬浮穿模。"
+  },
+  "continuity": {
+   "status": "passed",
+   "evidence": "烤糊盘、金黄面包、纸袋、计时器相邻与同物延续核过。"
+  },
+  "typography": {
+   "status": "passed",
+   "evidence": "final逐页文案与plan逐字一致，无伪字。"
+  },
+  "novelty": {
+   "status": "passed",
+   "evidence": "义卖烘焙载体避开近5期，topic_review全库去重。"
+  }
+ },
+ "defects": [],
+ "platform_preview": "pending",
+ "music_audition": "pending",
+ "published": false
+}

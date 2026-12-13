@@ -1,0 +1,106 @@
+{
+  "status": "passed",
+  "manifest_sha256": "6e998514c0848a8812815cea4f30398029485d715ac7eeeb48898aa4bb8c7534",
+  "scope": "Actual observations only; not generated from prompts.",
+  "pages": [
+    {
+      "page": 1,
+      "sha256": "6b3c5f2f3f4e285988ffd6d2c7dcecf7fa2d033e2a778253da4b25c981849b5f",
+      "head_neck": "头微低懊恼脖颈自然",
+      "shoulders_arms": "双臂上举双手抱头，两侧球手摊开双手",
+      "torso_pelvis": "躯干直立，骨盆朝向与双腿一致",
+      "knees_feet": "双腿直立卷裤脚两鞋平贴",
+      "ground_support": "三人双脚平贴木地板承重",
+      "hand_object_contact": "双手真实触头，半翻卡片挂在记分牌上",
+      "gaze_object_orientation": "视线向下，球手看向记分牌"
+    },
+    {
+      "page": 2,
+      "sha256": "03dcb649756a5d1c07becf7fe73a074caeff3baf1c909a36c4377835c90c81f1",
+      "head_neck": "头朝记分牌脖颈自然",
+      "shoulders_arms": "右臂伸出食指指卡片，左臂抱夹板，女球手双臂垂放",
+      "torso_pelvis": "躯干直立微侧骨盆正",
+      "knees_feet": "双腿直立两鞋平贴",
+      "ground_support": "两人双脚平贴木地板",
+      "hand_object_contact": "左手真实抱夹板右手指近卡片",
+      "gaze_object_orientation": "视线落卡片，女球手低头看牌"
+    },
+    {
+      "page": 3,
+      "sha256": "e36cbb386711a7bc6473f42947a97c6a1b32bf2b854b9ec162f5a719c253ba99",
+      "head_neck": "头朝球场脖颈自然",
+      "shoulders_arms": "双手抱夹板，女球手挥拍臂上举对手双手握拍",
+      "torso_pelvis": "躯干直立，骨盆朝向与双腿一致",
+      "knees_feet": "双腿直立两鞋平贴，球手运动步态",
+      "ground_support": "全员脚落木地板承重",
+      "hand_object_contact": "双手抱夹板，球拍真实握持",
+      "gaze_object_orientation": "视线看向隔网比赛"
+    },
+    {
+      "page": 4,
+      "sha256": "8c29afed285ea043f5ffea958e60457ffe28ccc5d7a467c97425c64336ee24af",
+      "head_neck": "头低向记分牌脖颈自然",
+      "shoulders_arms": "右臂前伸指牌左手扶牌顶，女球手双手捧夹板",
+      "torso_pelvis": "躯干直立微倾骨盆正",
+      "knees_feet": "双腿直立两鞋平贴",
+      "ground_support": "两人双脚平贴木地板",
+      "hand_object_contact": "手真实触记分牌与夹板",
+      "gaze_object_orientation": "两人视线落记分牌与记录纸"
+    },
+    {
+      "page": 5,
+      "sha256": "760a46a7765cac1b1ec009c5dde69969a093550e1df5938e5d6f4c111800f26a",
+      "head_neck": "头朝女球手脖颈自然",
+      "shoulders_arms": "一手按胸口一手掌心向外暂停，女球手抱拍于怀",
+      "torso_pelvis": "躯干直立，骨盆朝向与双腿一致",
+      "knees_feet": "双腿直立两鞋平贴",
+      "ground_support": "两人双脚平贴木地板",
+      "hand_object_contact": "手真实触胸口，球拍抱持接触",
+      "gaze_object_orientation": "视线与女球手相对"
+    },
+    {
+      "page": 6,
+      "sha256": "12c985c88871fba50ca2e4642bfa8f3bbba811c9f11ada2459eae8089e2e064d",
+      "head_neck": "头低向桌面卡片脖颈自然",
+      "shoulders_arms": "双手在桌上检查卡片，志愿者一手执笔一手扶卡",
+      "torso_pelvis": "躯干直立微倾骨盆正",
+      "knees_feet": "站立双腿直两鞋平贴，志愿者坐姿膝弯脚平贴",
+      "ground_support": "站立双脚承重，志愿者长椅承重",
+      "hand_object_contact": "双手真实触卡片，笔触小卡",
+      "gaze_object_orientation": "视线落卡片，志愿者低头写卡"
+    },
+    {
+      "page": 7,
+      "sha256": "07fa516a30569b3346d77559f61596937c800ce8cc306fde59eabf656ca76774",
+      "head_neck": "头抬向喊分球手脖颈自然",
+      "shoulders_arms": "一手翻记分卡一手执笔打勾，女球手一手拢嘴一手握拍",
+      "torso_pelvis": "坐姿躯干直立骨盆落椅面",
+      "knees_feet": "膝弯曲双脚平贴木地板",
+      "ground_support": "椅面承重双脚落地，球手双脚平贴",
+      "hand_object_contact": "手真实触卡片与笔，球拍握持",
+      "gaze_object_orientation": "视线与喊分球手相对确认"
+    },
+    {
+      "page": 8,
+      "sha256": "34be858c24f995a1bcb69d07e1c5eb14281e5ba7e201ad7233a91f3749c95abc",
+      "head_neck": "头低向书页脖颈自然",
+      "shoulders_arms": "双臂弯曲双手捧书两侧",
+      "torso_pelvis": "坐姿躯干直立骨盆落长椅",
+      "knees_feet": "膝弯曲卷裤脚两鞋平贴",
+      "ground_support": "长椅承重双脚平贴木地板",
+      "hand_object_contact": "双手真实捧书，球拍靠长椅",
+      "gaze_object_orientation": "视线落书页书朝自己"
+    },
+    {
+      "page": 9,
+      "sha256": "c8cef8640384de60491e38a1882e1aceb0a26f4b11d0d1547b00bcb65796bb0f",
+      "head_neck": "头朝蓝衣球手微笑脖颈自然",
+      "shoulders_arms": "一手扶记分牌一手抱夹板，球手竖拇指握拍，背景隔网握手",
+      "torso_pelvis": "躯干直立，骨盆朝向与双腿一致",
+      "knees_feet": "双腿直立两鞋平贴",
+      "ground_support": "全员双脚平贴木地板承重",
+      "hand_object_contact": "手真实触记分牌夹板与球拍，握手接触",
+      "gaze_object_orientation": "视线看向蓝衣球手"
+    }
+  ]
+}

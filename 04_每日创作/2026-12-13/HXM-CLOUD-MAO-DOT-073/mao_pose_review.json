@@ -1,0 +1,106 @@
+{
+  "status": "passed",
+  "manifest_sha256": "9e8c8b9dd86d306643c857a83ae8c2f882cef2cf3ff87a601c6a161d9db9b344",
+  "pages": [
+    {
+      "page": 1,
+      "sha256": "6215509356baa52030728b8a22207b8d0a709b1370a3d13cc259c9f8067cd814",
+      "head_neck": "头微仰朝向同伴一侧，颈部自然不扭转",
+      "shoulders_arms": "右臂摊开示意左臂垂下，双肩放松朝前",
+      "torso_pelvis": "躯干直立微转，骨盆朝向正前方",
+      "knees_feet": "双膝伸直，双脚朝前分开站立",
+      "ground_support": "双脚平贴泥地承重，站姿稳定",
+      "hand_object_contact": "主角摊手无物，同伴双手托育苗盘底",
+      "gaze_object_orientation": "视线朝向同伴，育苗盘面朝上水平"
+    },
+    {
+      "page": 2,
+      "sha256": "3dc47c6ac9e8fde174aadd5471986c0a62079f5a6fc674dcd5cc74c3e2a80c6d",
+      "head_neck": "头低向桌面芽苗，颈部随俯身前倾",
+      "shoulders_arms": "双臂前伸扶住育苗盘两侧边缘",
+      "torso_pelvis": "躯干俯向长桌，骨盆朝向桌边",
+      "knees_feet": "双膝微屈，双脚朝向长桌站立",
+      "ground_support": "双脚平贴泥地承重站稳",
+      "hand_object_contact": "双手接触盘沿，同伴一手扶土袋",
+      "gaze_object_orientation": "视线落在芽苗盘上，盘面朝上"
+    },
+    {
+      "page": 3,
+      "sha256": "786a69a83f57c51139127d7e4de8820f1b075dd69ffb703bb95caf546fb9825d",
+      "head_neck": "头抬向同伴说话，颈部随转头自然",
+      "shoulders_arms": "一臂伸出指向育苗盘，一臂收在身前",
+      "torso_pelvis": "躯干蹲姿前倾，骨盆下沉朝架",
+      "knees_feet": "双膝弯曲蹲稳，双脚平贴地面",
+      "ground_support": "蹲姿双脚承重，脚跟不离地",
+      "hand_object_contact": "手指指向盘面方向，不触碰芽苗",
+      "gaze_object_orientation": "视线对同伴，育苗盘在架层上"
+    },
+    {
+      "page": 4,
+      "sha256": "21cf46298bb95ff4f4e4726b0ec53083081ed76f0259317e641b3354985f0939",
+      "head_neck": "头低向手中育苗盘，颈部前倾",
+      "shoulders_arms": "双臂端盘向前送上暂存架层",
+      "torso_pelvis": "躯干朝向暂存架，骨盆朝架站立",
+      "knees_feet": "双膝伸直，双脚朝向暂存架",
+      "ground_support": "双脚平贴干地承重站稳",
+      "hand_object_contact": "双手托住盘底，盘沿接触架层",
+      "gaze_object_orientation": "视线落盘面与架层，盘面水平"
+    },
+    {
+      "page": 5,
+      "sha256": "13b4532dfb0a0e397f0184aa7235b57297ac071854437f1305e4458848df1981",
+      "head_neck": "头朝向同伴询问，颈部自然不扭转",
+      "shoulders_arms": "双臂举方案卡至胸前两侧展示",
+      "torso_pelvis": "躯干直立朝同伴，骨盆朝前",
+      "knees_feet": "双膝伸直，双脚朝前分开站立",
+      "ground_support": "双脚平贴干地承重站稳",
+      "hand_object_contact": "双手各握方案卡下沿边缘",
+      "gaze_object_orientation": "视线对同伴，两张卡面朝同伴"
+    },
+    {
+      "page": 6,
+      "sha256": "464f8d5eb057d2b37f1742d3b33c28c5d317b44363cd30e0fabeffbe6f77d54a",
+      "head_neck": "头朝同伴微仰，颈部自然不扭转",
+      "shoulders_arms": "一臂扶遮阴棚柱，一臂举许可卡",
+      "torso_pelvis": "躯干直立朝前，骨盆朝向正前",
+      "knees_feet": "双膝伸直，双脚朝前分开站立",
+      "ground_support": "双脚平贴干地承重站稳",
+      "hand_object_contact": "一手握棚柱，一手握许可卡下沿",
+      "gaze_object_orientation": "视线对同伴，许可卡面朝外展示"
+    },
+    {
+      "page": 7,
+      "sha256": "a764bc3945013c3876b7e3bae35d87dd141d847b9fdf705bffa7c6ce0c895bf7",
+      "head_neck": "头低向桌面芽苗，颈部随俯身前倾",
+      "shoulders_arms": "双臂前伸扶住桌上育苗盘边缘",
+      "torso_pelvis": "躯干朝向小桌，骨盆朝桌站立",
+      "knees_feet": "双膝微屈，双脚朝向小桌站立",
+      "ground_support": "双脚平贴干地承重站稳",
+      "hand_object_contact": "双手接触盘沿，灯条悬挂棚顶",
+      "gaze_object_orientation": "视线落在芽苗上，日历立在桌角"
+    },
+    {
+      "page": 8,
+      "sha256": "cf29d5f6da0fa376095e1e220cf371238f502efbeb91469423847393dffa890f",
+      "head_neck": "头抬向同伴讲述，颈部自然不扭转",
+      "shoulders_arms": "双臂捧深青书于胸前两侧",
+      "torso_pelvis": "躯干坐姿直立，骨盆落在木箱面",
+      "knees_feet": "双膝弯曲，双脚平贴地面朝前",
+      "ground_support": "臀部坐木箱承重，双脚平贴地面",
+      "hand_object_contact": "双手捧住书本两侧边缘",
+      "gaze_object_orientation": "视线对同伴，书页朝向自己"
+    },
+    {
+      "page": 9,
+      "sha256": "ea98af00b49ae29bf6d76d15e659923d0ebfefffd687d46fb67ca49f80ffa697",
+      "head_neck": "头朝向同伴微笑，颈部自然不扭转",
+      "shoulders_arms": "双臂端育苗盘于身前水平",
+      "torso_pelvis": "躯干直立相对站立，骨盆朝同伴",
+      "knees_feet": "双膝伸直，双脚朝前分开站立",
+      "ground_support": "双脚平贴干地承重站稳",
+      "hand_object_contact": "双手托住育苗盘底边缘",
+      "gaze_object_orientation": "视线与同伴相对，盘面朝上水平"
+    }
+  ],
+  "scope": "Actual observations only; not generated from prompts."
+}

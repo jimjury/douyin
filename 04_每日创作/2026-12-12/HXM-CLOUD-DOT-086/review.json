@@ -1,0 +1,144 @@
+{
+  "status": "passed",
+  "actual_images_viewed": true,
+  "plan_sha256": "140133445f4e1bd61039683dc088121ee304abf1331e04a2471cb34bab7afa70",
+  "manifest_sha256": "897152981cd92f7aaefa05b33b5ab47c0c385695951f06c346cbc8f790000611",
+  "pages": [
+    {
+      "page": 1,
+      "sha256": "2f64c9cb18b90fcfb8364727a3636f9841112e0d2b6e2686e668e4665cfb0750",
+      "observation": "年轻人接一只旧栗色琴盒，觉得换蓝色会更好。",
+      "physical_evidence": "后期修正后的原盒完整落灰垫，灰贴位于把手右侧，首脸两眼下干净。"
+    },
+    {
+      "page": 2,
+      "sha256": "a795eb2f6a3001e10ea1468f505761ef982b6bc2e41b1c37a579ca2d9a8e57d1",
+      "observation": "借出人只交代拿去用以及还回来，没有让对方给物品改色。",
+      "physical_evidence": "一张无可读字的借单与同一灰布补贴并列，手指没有碰扣。"
+    },
+    {
+      "page": 3,
+      "sha256": "9d678f3d163eae072e39cda75063e1239f7608a6fec26c6cd17b79e8e88646c6",
+      "observation": "蓝色只在可以更换的纸样上，实际盒子还是原状。",
+      "physical_evidence": "前景蓝样是薄纸，后侧唯一实盒栗色、灰贴固定，纸样无支架假冒实物。"
+    },
+    {
+      "page": 4,
+      "sha256": "00aadb2e1918cffc71031bc932633208e4a8cf43fd2b90462f6884fe7a098420",
+      "observation": "物主说不想换，小严没有实施改变。",
+      "physical_evidence": "除纸条和薄纸样以外没有作业工具，栗色面及补贴完整保留。"
+    },
+    {
+      "page": 5,
+      "sha256": "dad7a3b373444e11752105b251ba76b325594be203c535563280509c9e326ac1",
+      "observation": "物主说明旧补贴和原颜色都是实际用来认盒的。",
+      "physical_evidence": "手指靠右侧的同一实际补贴，琴盒垫在承重台不悬空。"
+    },
+    {
+      "page": 6,
+      "sha256": "6d0c16c56f2bb9a1bb2d76672ec2e7b32e409068973a8a59675782806f351373",
+      "observation": "确认了可撤的保护范围，到了便取下，不额外改物。",
+      "physical_evidence": "折放的米色防雨罩和琴盒分开，没画出危险设备、涂刷或打开的钝扣。"
+    },
+    {
+      "page": 7,
+      "sha256": "6cacee704bf16f9c0037f266e4727ba23e39a39d2c86f19ae6985a777f70e27b",
+      "observation": "交还时还是那一只，原颜色和补贴支持她再次辨认。",
+      "physical_evidence": "小严空手站着，盒落回原灰垫，鼓起薄罩退到一边。"
+    },
+    {
+      "page": 8,
+      "sha256": "ab4052588beb0bc4a4fef8204ab1add59b990e4568ce011775bf890981ba9ac1",
+      "observation": "后来只拿蓝纸样来问谁有决定权，未对原琴盒继续动作。",
+      "physical_evidence": "保留唯一栗色旧盒与一小纸片的体积差别，手势开放、实际纸不挡物主。"
+    }
+  ],
+  "transitions": [
+    {
+      "from": 1,
+      "to": 2,
+      "observation": "从原物的实际样子进入借用约定，近景把借用与可改外表分开。"
+    },
+    {
+      "from": 2,
+      "to": 3,
+      "observation": "借单许可结束才有另外纸样上的想法，绝不先真动原物。"
+    },
+    {
+      "from": 3,
+      "to": 4,
+      "observation": "出现真正的拒绝后颜色不变，提问不是走过场。"
+    },
+    {
+      "from": 4,
+      "to": 5,
+      "observation": "由她说不同意转到她用旧识别点，解释为什么自己的审美无权代选。"
+    },
+    {
+      "from": 5,
+      "to": 6,
+      "observation": "有保护需要后单独确认，浅米外层与栗色盒本体是不同东西。"
+    },
+    {
+      "from": 6,
+      "to": 7,
+      "observation": "经同意的罩可取下，旧补贴证明同一个盒仍在归还台。"
+    },
+    {
+      "from": 7,
+      "to": 8,
+      "observation": "归还实物后回到新的提问，先看可恢复与权限，不把这件新事当已获同意。"
+    }
+  ],
+  "criteria": {
+    "depth": {
+      "status": "passed",
+      "evidence": "用途许可、决定永久改动的权限及临时保护分别处理，物主保留选择。"
+    },
+    "hook": {
+      "status": "passed",
+      "evidence": "旧琴盒和一角蓝色纸形成想改外表的可见动机，不先画成已经做坏。"
+    },
+    "payoff": {
+      "status": "passed",
+      "evidence": "原琴盒按约归还，下一次先问可否及谁能决定。"
+    },
+    "anatomy": {
+      "status": "passed",
+      "evidence": "首脸下眼自然，双手、站姿、薄纸和盖垫的实接点逐页看过。"
+    },
+    "physical": {
+      "status": "passed",
+      "evidence": "钝闭合盒平放、灰垫与布套受支持，不绘制去标签或危险材料操作。"
+    },
+    "continuity": {
+      "status": "passed",
+      "evidence": "栗色外皮、黄铜钝扣、灰补贴、蓝房、琥珀灯与紫围巾人物贯穿。"
+    },
+    "typography": {
+      "status": "passed",
+      "evidence": "实际预览八张手机页，三行一致、可分辨，无图内生成文本或灯位压字。"
+    },
+    "novelty": {
+      "status": "passed",
+      "evidence": "不是借物归还时间或讲别人的故事，而是身体实物的不可逆外观变化另需许可。"
+    }
+  },
+  "defects": [
+    {
+      "status": "closed",
+      "resolution": "首页去除提前操作保护罩的候选；第二页改为借用单和灰贴证据近景。"
+    },
+    {
+      "status": "closed",
+      "resolution": "第四页改文为没有改那只盒子，实际仍可看见未实施的蓝样，不声称纸已收起。"
+    }
+  ],
+  "publication_checks": {
+    "platform_preview": "pending",
+    "ai_disclosure": "pending",
+    "music_license": "pending",
+    "music_audition": "pending"
+  },
+  "published": false
+}

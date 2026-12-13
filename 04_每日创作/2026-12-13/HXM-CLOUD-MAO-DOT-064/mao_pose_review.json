@@ -1,0 +1,117 @@
+{
+  "status": "passed",
+  "manifest_sha256": "cf28aec87c3b8f853495ea2878b24a47e57eec9ab03cbd55e3b27f5e2ee69bff",
+  "scope": "Actual observations only; not generated from prompts.",
+  "pages": [
+    {
+      "page": 1,
+      "sha256": "f07cb13d8496bb1263c202959479dc6033970b9b8d45e59f1fb4b0a26c47af12",
+      "head_neck": "头朝前微偏，实看无误",
+      "shoulders_arms": "双手分举相同牌于两侧",
+      "torso_pelvis": "躯干骨盆正对前方",
+      "knees_feet": "双膝伸直双脚朝前",
+      "ground_support": "双脚平贴干地面有阴影",
+      "hand_object_contact": "两手各捏一牌，实看无误",
+      "gaze_object_orientation": "视线朝观众，两门在身后"
+    },
+    {
+      "page": 2,
+      "sha256": "71eb6a1ce1a6627aa0c5daec73ff79b948b2e891aec7de68391c977216ec0254",
+      "head_neck": "头转向监督，实看无误",
+      "shoulders_arms": "双手扶推车把手，实看无误",
+      "torso_pelvis": "躯干朝右骨盆正对前方",
+      "knees_feet": "双膝微弯双脚朝前",
+      "ground_support": "双脚平贴干地面有阴影",
+      "hand_object_contact": "双手握把手，实看无误",
+      "gaze_object_orientation": "视线落监督与宽门"
+    },
+    {
+      "page": 3,
+      "sha256": "0b6c1e97a3ce45690aba7af4b560a4d4c2a90f110419574f47bf03735bebe81d",
+      "head_neck": "头仰向青绿牌，实看无误",
+      "shoulders_arms": "一手挂牌一手扶墙",
+      "torso_pelvis": "躯干朝左骨盆侧向",
+      "knees_feet": "一膝伸直一膝微弯",
+      "ground_support": "一脚平贴一脚踮起均落地",
+      "hand_object_contact": "手指托牌、掌扶墙面",
+      "gaze_object_orientation": "视线落牌面，牌无字"
+    },
+    {
+      "page": 4,
+      "sha256": "48c60b17d819c678e243fca067a91c4cd389a8ab374e1a3376de28887a6d369a",
+      "head_neck": "头侧向门缝，实看无误",
+      "shoulders_arms": "双手推门，实看无误",
+      "torso_pelvis": "躯干骨盆侧向门，实看无误",
+      "knees_feet": "双膝伸直双脚朝门",
+      "ground_support": "双脚平贴干地面有阴影",
+      "hand_object_contact": "双手压门面与把手",
+      "gaze_object_orientation": "视线落门缝光楔，实看无误"
+    },
+    {
+      "page": 5,
+      "sha256": "c516164c243a7369eb97e93b33bbf9335500f162f2e02e315abe021ece5f12da",
+      "head_neck": "头朝推车前方，实看无误",
+      "shoulders_arms": "双手推车把手，实看无误",
+      "torso_pelvis": "躯干前倾骨盆朝前",
+      "knees_feet": "双腿前后步态膝微弯",
+      "ground_support": "双脚平贴干地面有阴影",
+      "hand_object_contact": "双手握把手，实看无误",
+      "gaze_object_orientation": "视线落红绳与高门"
+    },
+    {
+      "page": 6,
+      "sha256": "8c164ca7c1bb1c126529d75a8c6b5153e8340addb05aec21b412e1f5d556f7d2",
+      "head_neck": "头朝前微偏，实看无误",
+      "shoulders_arms": "双手分示两侧，实看无误",
+      "torso_pelvis": "躯干骨盆正对前方",
+      "knees_feet": "双膝伸直双脚朝前",
+      "ground_support": "双脚平贴干地面有阴影",
+      "hand_object_contact": "双手摊开未触物，实看无误",
+      "gaze_object_orientation": "视线朝观众，实看无误"
+    },
+    {
+      "page": 7,
+      "sha256": "bcabd42d76ba79f2e1759f575899c6d5694359cf40f0558ea4d1e4c30295d282",
+      "head_neck": "头仰向圆牌，实看无误",
+      "shoulders_arms": "一手举圆牌一手垂放",
+      "torso_pelvis": "躯干骨盆正对前方",
+      "knees_feet": "双膝伸直双脚朝前",
+      "ground_support": "双脚平贴干地面有阴影",
+      "hand_object_contact": "手指托圆牌下沿，实看无误",
+      "gaze_object_orientation": "视线落圆牌，实看无误"
+    },
+    {
+      "page": 8,
+      "sha256": "8db2ff570c5a34ae6fa180bdc39f5839d65ed63312b684134e76867f1b37629c",
+      "head_neck": "头转向监督，实看无误",
+      "shoulders_arms": "双手捧书于胸前，实看无误",
+      "torso_pelvis": "躯干朝右骨盆正对前方",
+      "knees_feet": "双膝伸直双脚朝前",
+      "ground_support": "双脚平贴干地面有阴影",
+      "hand_object_contact": "双手捧书两侧，实看无误",
+      "gaze_object_orientation": "视线落监督，书无字"
+    },
+    {
+      "page": 9,
+      "sha256": "29f978156d02050cdb1c452e59ccbe477a7e25fec6965d6e2da8fb060dda3e19",
+      "head_neck": "头转向高窄门，实看无误",
+      "shoulders_arms": "一手扶把手一手垂放",
+      "torso_pelvis": "躯干朝左骨盆正对前方",
+      "knees_feet": "双膝伸直双脚朝前",
+      "ground_support": "双脚平贴干地面有阴影",
+      "hand_object_contact": "手握门把手，实看无误",
+      "gaze_object_orientation": "视线落关严的门，实看无误"
+    },
+    {
+      "page": 10,
+      "sha256": "a3adb0197b6c6829330d51209212c2f424f090f261a792ff6d821a53c51faf3a",
+      "head_neck": "头正对前方，实看无误",
+      "shoulders_arms": "双手分示两门，实看无误",
+      "torso_pelvis": "躯干骨盆正对前方",
+      "knees_feet": "双膝伸直双脚朝前",
+      "ground_support": "双脚平贴干地面有阴影",
+      "hand_object_contact": "双手摊开未触物，实看无误",
+      "gaze_object_orientation": "视线朝观众，实看无误"
+    }
+  ]
+}

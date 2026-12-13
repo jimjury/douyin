@@ -1,0 +1,24 @@
+{
+  "run_id": "R010",
+  "page": 8,
+  "tool": "built-in ImageGen",
+  "model": null,
+  "seed": null,
+  "task_id": null,
+  "prompt": "4:5 portrait colored-pencil and soft graphite warm paper editorial comic, no words, border, numbers, arrows or logos. ONLY original objects. Independent home entrance close oblique shot, canonical 24-year-old Chinese man with original clean under-eyes, teal rolled sleeves open overshirt and cream tee, only partial clean profile and connected forearms if visible. One dark soft brick-red coat with clear fabric collar facing us and its SINGLE sewn pale gray narrow fabric hanging loop at the inside back center. A plain blunt almond colored wooden wall peg on a soft warm white wall. Man's two distinct natural hands hold the coat gently at two sides of collar to expose the previously hidden gray loop and align it over/in front of the peg (small clear air gap okay); he doesn't hold it by the peg or invent a hanger. Loop attachment to collar explicit, coat still supported by his hands. This is showing the location before hanging, not a coat already hanging unsupported. No other pegs, bags, people, hooks or decoration. Soft hand colored pencil textures.",
+  "input_refs": [
+    {
+      "path": "02_资产库/01_人物/CHAR-XIAOYAN-YOUNG-V2/reference.png",
+      "sha256": "1364375cdd9fc646b51b48e05d0726728d47313ea0c7afa97ffa01b7c8252931"
+    }
+  ],
+  "time": "2026-12-11T08:57:40.346164+00:00",
+  "output_path": "runs/R010/08.png",
+  "output_sha256": "84fd9f98995753e150c553ab3c2d073f75fd5f6364a20cc4d8c266aea48c456e",
+  "tool_return": {
+    "filename": "exec-45ad7964-0939-4e36-9f2e-c2166de21671.png",
+    "image_mime": "image/png"
+  },
+  "selected": true,
+  "review": "另景暖墙，一木钝圆钩。青年双手撑开棕红外套领，缝在后领中间的单浅灰布环完整露出，环与钩还隔一点。重量由手托；单侧脸照原图复查眼下干净。"
+}

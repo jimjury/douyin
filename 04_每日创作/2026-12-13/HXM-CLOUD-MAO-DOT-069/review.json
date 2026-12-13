@@ -1,0 +1,159 @@
+{
+  "status": "passed",
+  "actual_images_viewed": true,
+  "reviewed_at_utc": "2026-12-13T10:55:05.455755+00:00",
+  "plan_sha256": "bf5d22749729712008688dce33da51526c19bd7ab2e1fb5eef1d8c0938305968",
+  "manifest_sha256": "f03e8155699764351644315ea0bc075742ef5ed4670810f887705c4da256b35c",
+  "pages": [
+    {
+      "page": 1,
+      "sha256": "1c79b631621b70a773880aa75225acf42d6916fec445f5e5c44a8cb48f3685f8",
+      "observation": "主角扶深青新柜举空白问卷卡得意，同伴抱包裹困惑，旧柜格墙在后。",
+      "physical_evidence": "两人双脚平贴地面，一手扶柜门一手捏卡真实接触。"
+    },
+    {
+      "page": 2,
+      "sha256": "6b94e5d5c1ce1933ac6321a3104e8b2704b52d24fc19f7132b5c90b6c4f91af0",
+      "observation": "主角双手展开只有三种柜子图样的问卷卡，同伴摊手，包裹在脚边。",
+      "physical_evidence": "两人双脚落地，双手捏卡两端真实接触。"
+    },
+    {
+      "page": 3,
+      "sha256": "5c8b06070720a8e1e625d9d4e1e319c8ca2c9b8d9d92cd96eedd9f11cf19c236",
+      "observation": "傍晚柜格墙多格敞开空格，少数格有包裹，主角扶格门意外。",
+      "physical_evidence": "双脚落地，手扶敞开格门真实接触。"
+    },
+    {
+      "page": 4,
+      "sha256": "7be95003a465690482d70d568a07cf2a695d2e3c22e5ee6bdedbce20cbf58cd9",
+      "observation": "卷帘半闭只剩窄缝，同伴抱包裹无奈张望，无数字圆钟在墙上。",
+      "physical_evidence": "两人双脚落地，同伴双手抱包裹真实接触。"
+    },
+    {
+      "page": 5,
+      "sha256": "57c1f25b4bcf26ee8af1aaaccf7986dabf79685429b6f64c8b2e681d0532f8f7",
+      "observation": "主角把问卷卡放桌面摊手倾听，同伴抱包裹讲述，深青柜格在侧。",
+      "physical_evidence": "两人双脚落地，手按桌面卡片真实接触。"
+    },
+    {
+      "page": 6,
+      "sha256": "5b415e5169b6222235f4dfdee58f14462db2903d6d9cc74e5b44296d034e5518",
+      "observation": "两人相对而坐，桌上太阳月亮时间带，主角握笔记录，同伴指月亮端。",
+      "physical_evidence": "坐姿椅子落地双脚平贴，握笔与指带真实接触。"
+    },
+    {
+      "page": 7,
+      "sha256": "44d2697bc899134c2bff97434b91913f95ef5f07dae58de3d99fc6b5d02f700e",
+      "observation": "主角双手捧深青书讲述，同伴点头，时间带垂在小桌边。",
+      "physical_evidence": "两人双脚落地，双手捧书真实接触。"
+    },
+    {
+      "page": 8,
+      "sha256": "eb91183f621baf04a2bd7a886a4ef43e20330558385f4f3594d8c22eeb0d830b",
+      "observation": "主角把锁形卡按上软木板并指向它说明，同伴倾听，深青柜在侧。",
+      "physical_evidence": "两人双脚落地，手按卡片与指向真实。"
+    },
+    {
+      "page": 9,
+      "sha256": "486b90457445dc084a181ff8da55192c16b7f969e57e65b48874d158e5537d92",
+      "observation": "晚间窗口敞开透暖光，同伴从台面接包裹欣喜，罩布新柜在侧。",
+      "physical_evidence": "两人双脚落地，双手托包裹与台面接触。"
+    },
+    {
+      "page": 10,
+      "sha256": "d24f7179802ea922cc0dc501b561db4691f14a9e827e8e2dcb0cf17eb06c4fc4",
+      "observation": "主角俯身在桌上卡片书写，同伴抱包裹微笑，罩布柜与暖光窗口在后。",
+      "physical_evidence": "两人双脚落地，握笔触卡、抱包裹真实接触。"
+    }
+  ],
+  "transitions": [
+    {
+      "from": 1,
+      "to": 2,
+      "observation": "先订柜才问→问卷只问柜型，问题被方案锁死。"
+    },
+    {
+      "from": 2,
+      "to": 3,
+      "observation": "问卷围柜转→柜格晚上空大半，实物否定方案。"
+    },
+    {
+      "from": 3,
+      "to": 4,
+      "observation": "柜格不缺→窗口关太早，真痛点定位。"
+    },
+    {
+      "from": 4,
+      "to": 5,
+      "observation": "时间卡点→答案只能买柜子不算问过，判断转折。"
+    },
+    {
+      "from": 5,
+      "to": 6,
+      "observation": "放下问卷倾听→问何时最不方便，开放问法。"
+    },
+    {
+      "from": 6,
+      "to": 7,
+      "observation": "开放问法→结论在调查之后，来源锚定。"
+    },
+    {
+      "from": 7,
+      "to": 8,
+      "observation": "来源→不能改的约束提前说清，边界立住。"
+    },
+    {
+      "from": 8,
+      "to": 9,
+      "observation": "约束说清→新柜不装晚间窗口试行。"
+    },
+    {
+      "from": 9,
+      "to": 10,
+      "observation": "试行对症→先写下什么会让我不用它，兑现。"
+    }
+  ],
+  "criteria": {
+    "depth": {
+      "status": "passed",
+      "evidence": "先订柜、问卷锁死、柜格空大半、窗口关太早、不算问过、开放问法、约束边界、试行层层推进，非口号。"
+    },
+    "hook": {
+      "status": "passed",
+      "evidence": "首图深青新柜与空白问卷卡同屏、同伴困惑，选定钩子与plan一致。"
+    },
+    "payoff": {
+      "status": "passed",
+      "evidence": "末页俯身写卡、罩布柜在后，先写下什么会让我不用它兑现。"
+    },
+    "anatomy": {
+      "status": "passed",
+      "evidence": "逐页头颈肩臂躯干骨盆膝脚朝向协调，坐姿合理，无扭曲肢体。"
+    },
+    "physical": {
+      "status": "passed",
+      "evidence": "双脚落地、手物真实接触、无悬浮，包裹卡片书均有承托，卷帘与台面关系合理。"
+    },
+    "continuity": {
+      "status": "passed",
+      "evidence": "深青新柜、问卷卡、无字包裹、服务窗口、时间带、罩布柜跨页身份基本一致，小偏差见defects。"
+    },
+    "typography": {
+      "status": "passed",
+      "evidence": "final逐页文案与plan逐字一致，无错字溢出，图内无文字数字。"
+    },
+    "novelty": {
+      "status": "passed",
+      "evidence": "社区共享取件驿站载体避开最近5期，核心机制与近义题已区分。"
+    }
+  },
+  "defects": [
+    {
+      "status": "closed",
+      "resolution": "无返修，10页R001均实看通过。小偏差如实记录：第1页新柜形似衣柜式大柜门、问卷卡空白未见柜型图样；第4页主角表情偏笑非恍然；第5页新柜呈柜格墙形态；第6页背景货架包裹较多、桌面多笔筒书本盆栽；第7页时间带垂落桌边；第9页场景偏室外窗口；第10页同伴发绳粉色、桌面多笔筒。均非硬伤。"
+    }
+  ],
+  "platform_preview": "pending",
+  "music_audition": "pending",
+  "published": false
+}

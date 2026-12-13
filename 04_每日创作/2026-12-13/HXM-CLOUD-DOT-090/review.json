@@ -1,0 +1,164 @@
+{
+  "status": "passed",
+  "actual_images_viewed": true,
+  "plan_sha256": "9cc61a61b9b299b8279aac7c2be2d96118c5288a530d4d999a3d0166b4563e18",
+  "manifest_sha256": "7c6bb9cabb11860118a7c63a3601c7046e9f5fd7c8ce53b83ca2e4ae01b8e48b",
+  "pages": [
+    {
+      "page": 1,
+      "sha256": "9fc5b334a932c7d4ec7aaf961ec3da6f71903bf639eed44537f46d50ca39581c",
+      "observation": "青年掰手指列办法说得起劲，朋友双手捧杯低头沉默，反差一图看清",
+      "physical_evidence": "两人坐椅支撑完整，托盘两杯热饮冒气，小花瓶在桌上，手部朝向正确"
+    },
+    {
+      "page": 2,
+      "sha256": "46274c49727ef7aeb16807c081937a41668aa83180d901ec54849652c3e870d2",
+      "observation": "青年仍在列办法，朋友手在桌面高度微抬、欲言又止，身体后靠",
+      "physical_evidence": "两杯在桌上，朋友那杯未动；椅子与双脚支撑正确，无笔记本手机"
+    },
+    {
+      "page": 3,
+      "sha256": "4e56f2d53aaf3c2756729860e3207b079466d0fa2f04093ad6460ad6252d61f5",
+      "observation": "青年双手放下摊在桌沿闭嘴看向朋友，朋友捧杯疲惫但未躲开",
+      "physical_evidence": "天色与第1页一致，托盘一杯加朋友手中一杯，数量正确"
+    },
+    {
+      "page": 4,
+      "sha256": "a0ddb3bd59a2807ec33d9cc07845dbe44e614482c388cf429f571f1313e0c418",
+      "observation": "青年双手放膝诚恳发问，朋友抬头对视、肩膀放松",
+      "physical_evidence": "横图整幅适配未裁切关键物；两杯在桌上，朋友杯为绿色（小瑕疵），小花瓶在桌"
+    },
+    {
+      "page": 5,
+      "sha256": "0854bdc30563fc4c982af7127ef412205297e524b53dbb62bd022477356386e2",
+      "observation": "朋友捧杯开口说话，青年闭嘴倾听，手机扣在桌边",
+      "physical_evidence": "恰好一部手机平放桌边、两杯热饮、小花瓶与第1/4页一致，手部接触正确"
+    },
+    {
+      "page": 6,
+      "sha256": "b07141d7082a08f7d64c0c99e22db414504e7728c5d31f2ae1e7d4fc1bb8ebf6",
+      "observation": "朋友停下低头看杯若有所思，青年双手放膝安静陪着",
+      "physical_evidence": "手机仍扣在桌边，两杯与小花瓶位置合理，坐姿支撑正确"
+    },
+    {
+      "page": 7,
+      "sha256": "05deffe63f4fc6584c8f07d0704aad8cfe67fd771a8f9ba7dfd337f7f427001a",
+      "observation": "朋友探身发问，青年摊掌平静回应，两人平等商量",
+      "physical_evidence": "两杯在托盘/桌上，手机平放，无花瓶（桌面装饰差异，非叙事物），手势不再掰手指"
+    },
+    {
+      "page": 8,
+      "sha256": "f71227101b48188c50befa7dd974e2513223f25a6dccb5cfa4761fbf1ae351fe",
+      "observation": "热饮自取区旁两人站立，朋友双手握手机准备拨打求助，青年手轻扶其手臂",
+      "physical_evidence": "双脚在干地、栏杆在身后安全距离，无危险场景；服务台水壶杯具支撑正确；小黑板为不可读涂鸦"
+    },
+    {
+      "page": 9,
+      "sha256": "b87e408d2419286f20f9f5017955b9f7c8180d22ab9cece2b8efd368276924e5",
+      "observation": "两人并肩坐长椅各捧一杯望向雨后城市灯光，姿态放松收束",
+      "physical_evidence": "长椅支撑完整，两人均在栏杆内侧，恰好两杯，湿地面反光"
+    }
+  ],
+  "transitions": [
+    {
+      "from": 1,
+      "to": 2,
+      "observation": "同一露台圆桌与两杯热饮延续，朋友由捧杯沉默变为微抬手欲言又止"
+    },
+    {
+      "from": 2,
+      "to": 3,
+      "observation": "青年手势由列办法停为双手放下，朋友仍捧杯，情绪连续"
+    },
+    {
+      "from": 3,
+      "to": 4,
+      "observation": "由停住对视转为双手放膝发问，朋友抬头，关系缓和"
+    },
+    {
+      "from": 4,
+      "to": 5,
+      "observation": "发问后朋友选择先听，手机出现在桌边扣放，动作因果清楚"
+    },
+    {
+      "from": 5,
+      "to": 6,
+      "observation": "朋友由开口说话转为停下看杯，手机与两杯位置延续"
+    },
+    {
+      "from": 6,
+      "to": 7,
+      "observation": "朋友由若有所思转为主动发问，青年才摊掌回应，时机变化可见"
+    },
+    {
+      "from": 7,
+      "to": 8,
+      "observation": "由坐着商量转到自取区站立陪同拨打求助电话，场景同属露台"
+    },
+    {
+      "from": 8,
+      "to": 9,
+      "observation": "由严肃陪同求助转到并肩长椅远景，情绪落点放松"
+    }
+  ],
+  "criteria": {
+    "depth": {
+      "status": "passed",
+      "evidence": "前3页给出倾诉与求助需求不同的判断，中段扣手机倾听带来卡点新信息，第8页危险边界防止把倾听讲成万能"
+    },
+    "hook": {
+      "status": "passed",
+      "evidence": "首图掰手指列十个办法与朋友捧杯沉默同框，好意变压力的矛盾立即成立"
+    },
+    "payoff": {
+      "status": "passed",
+      "evidence": "末页并肩长椅兑现先问需要什么再决定怎么陪，与首图隔桌列办法形成对照"
+    },
+    "anatomy": {
+      "status": "passed",
+      "evidence": "逐页实看脸、手、眼镜与四肢朝向，无多指、融合或错位硬伤"
+    },
+    "physical": {
+      "status": "passed",
+      "evidence": "坐椅、长椅、站立、扶臂与捧杯均有支撑接触，双脚在干地，无靠无栏高边"
+    },
+    "continuity": {
+      "status": "passed",
+      "evidence": "人物衣着发型全篇一致，露台雨棚栏杆湿地面延续；桌面小花瓶与第4页绿杯为非叙事小差异，已记录"
+    },
+    "typography": {
+      "status": "passed",
+      "evidence": "9页文案逐字核对无误，Yozai排字完整无裁切，末行青绿强调"
+    },
+    "novelty": {
+      "status": "passed",
+      "evidence": "雨后露台热饮场景区别于最近5期厨房、阳台园艺、教室与借用间"
+    }
+  },
+  "defects": [
+    {
+      "id": "D1",
+      "page": 4,
+      "description": "朋友杯子变绿且横图下方留白较多",
+      "status": "closed",
+      "resolution": "终审实看：杯色为非叙事物小差异，横图整幅适配未裁切人物与关键物，不影响信息，定性非硬伤"
+    },
+    {
+      "id": "D2",
+      "page": 7,
+      "description": "桌面小花瓶在第1/4/5/6页出现、第2/3/7页缺席",
+      "status": "closed",
+      "resolution": "终审横查：花瓶为露台桌面装饰而非叙事道具，出现与否不改变动作因果，定性非硬伤"
+    },
+    {
+      "id": "D3",
+      "page": 8,
+      "description": "自取区小黑板有涂鸦痕迹",
+      "status": "closed",
+      "resolution": "终审实看为不可读涂鸦、无伪文字信息，不误导读者，定性非硬伤"
+    }
+  ],
+  "platform_preview": "pending",
+  "music_audition": "pending",
+  "published": false
+}

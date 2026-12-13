@@ -1,0 +1,159 @@
+{
+  "plan_sha256": "11876ca45aba6a007946de347ea6d484bc24236bec60abe2545cc93770dfaf07",
+  "files": [
+    {
+      "page": 1,
+      "file": "01.png",
+      "sha256": "77d14a54c7864487835db6f339a10640f27eb443955b7e1641d3a6758aaf8ed0",
+      "raw_sha256": "a72ca95ef4b85ec44fc0d661f13b532c3db6ebc5e4bdc176e53ca6e0251e8ed6",
+      "artwork_bounds": [
+        36,
+        446,
+        1014,
+        760
+      ]
+    },
+    {
+      "page": 2,
+      "file": "02.png",
+      "sha256": "953cebf35aa96ad3cff4abd4954a7dfae2b6f2c691cac5c565cb838294f87100",
+      "raw_sha256": "bed2e0389036ee7d25c1a2c7394b885d9c1c76b3cfc54b09f507d9888db967a8",
+      "artwork_bounds": [
+        36,
+        446,
+        1014,
+        760
+      ]
+    },
+    {
+      "page": 3,
+      "file": "03.png",
+      "sha256": "079edf687cf027c377a508b9059edc3252176d6fe593bf5454305c4b674a6b28",
+      "raw_sha256": "57d34337436e5c3b9d8e5f5b61e11e90e9635debb924a2ba619cd0f198b76c38",
+      "artwork_bounds": [
+        36,
+        446,
+        1014,
+        760
+      ]
+    },
+    {
+      "page": 4,
+      "file": "04.png",
+      "sha256": "881059099410894d69658bbf84a76a6b45ae21f1a9f7852c3ea52b5b414105f9",
+      "raw_sha256": "617f1d644af247fa1f09c23e18f5f6e1fdd44c001331d546f30b95ce439c339a",
+      "artwork_bounds": [
+        95,
+        359,
+        896,
+        672
+      ],
+      "diagram": {
+        "title": "同一轮值，最近 11 班",
+        "rows": [
+          [
+            "前十班",
+            "按时"
+          ],
+          [
+            "第十一班",
+            "未到"
+          ]
+        ],
+        "statuses": [
+          "按时",
+          "按时",
+          "按时",
+          "按时",
+          "按时",
+          "按时",
+          "按时",
+          "按时",
+          "按时",
+          "按时",
+          "未到"
+        ]
+      },
+      "diagram_bounds": [
+        36,
+        1051,
+        1014,
+        270
+      ]
+    },
+    {
+      "page": 5,
+      "file": "05.png",
+      "sha256": "d5b4a34ff5e1b7f2bc2ac94ccc25d01f0973bfabbc28b7fbfdb5a81164375e3e",
+      "raw_sha256": "7e910344a573f5ec950aa9be9e323d01193a7013a278850b2e0dd6850f2071b6",
+      "artwork_bounds": [
+        95,
+        359,
+        896,
+        672
+      ],
+      "diagram": {
+        "title": "分别记录两件事",
+        "rows": [
+          [
+            "这一次",
+            "缺席，交接延迟"
+          ],
+          [
+            "近十一班",
+            "10 班按时，1 班未到"
+          ]
+        ]
+      },
+      "diagram_bounds": [
+        36,
+        1051,
+        1014,
+        270
+      ]
+    },
+    {
+      "page": 6,
+      "file": "06.png",
+      "sha256": "6759af9b205e685184ed2ec1f004d9f3e2799c9ae2a0c843a008890b63a6ed80",
+      "raw_sha256": "93aae8a9fe672e17e1ccf936f9aaf80811d8c221aa4a489a78d51d73bce81ff7",
+      "artwork_bounds": [
+        36,
+        446,
+        1014,
+        760
+      ]
+    },
+    {
+      "page": 7,
+      "file": "07.png",
+      "sha256": "56416e5b71e3b268c378e1245dbad5a81e4999b47dc3132da5b74916759d2ce0",
+      "raw_sha256": "dc7aa517fcdbb7c15a847e3eb0bf8ccb8d840c6123c8fce207ce5fc54601e45a",
+      "artwork_bounds": [
+        36,
+        446,
+        1014,
+        760
+      ]
+    },
+    {
+      "page": 8,
+      "file": "08.png",
+      "sha256": "0e57be189712301e324b202a572ddd097d6afadf692bb62537083f1c19de753d",
+      "raw_sha256": "47e2ba9f2431ef67fd71293ab1bbfc17f6c83aad1aa8f53896ef504b14f2b9ed",
+      "artwork_bounds": [
+        36,
+        446,
+        1014,
+        760
+      ]
+    }
+  ],
+  "layout": {
+    "font_size": 72,
+    "line_step": 92,
+    "frame": 12,
+    "strategy": "fit uncropped landscape artwork; balance caption and image"
+  },
+  "scope": "Layout/file records, not visual approval."
+}

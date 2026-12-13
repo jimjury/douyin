@@ -1,0 +1,145 @@
+{
+  "status": "passed",
+  "actual_images_viewed": true,
+  "reviewed_at_utc": "2026-12-13T08:16:39Z",
+  "plan_sha256": "7fdef8c7e973ad17e01963e2b300e92c739bdce8c2014fb42b3d986e69a3d328",
+  "manifest_sha256": "73b3ce17cca7b0a68aa63c0ce8615a8333fd08be79c5e54edb56619b01346fcb",
+  "pages": [
+    {
+      "page": 1,
+      "sha256": "8ae369ba73b976ef35ecdf6b7176e8115883d7ed84cae579ab504bd56cfbb1c9",
+      "observation": "乙图书角冷光同款书架座椅空无一人，青年站旁挠头困惑双脚平贴，书脊无字。",
+      "physical_evidence": "乙图书角冷光同款书架座椅空无一人，青年站旁挠头困惑双脚平贴，书脊无字。"
+    },
+    {
+      "page": 2,
+      "sha256": "94fed2b6f6cb72cfea7584da7bf12874a888c083620d3e90dcc71405e10e30b2",
+      "observation": "甲图书角暖阳朋友坐椅捧无字绘本两位邻居倾听，青年完整站左侧门口扶门框观察，四人完整入画。",
+      "physical_evidence": "甲图书角暖阳朋友坐椅捧无字绘本两位邻居倾听，青年完整站左侧门口扶门框观察，四人完整入画。"
+    },
+    {
+      "page": 3,
+      "sha256": "cbff3177624035a5d055703effb4b62fbe918a598aa68f8ab62a7cef1b9437d6",
+      "observation": "俯拍书架卡推至左上边缘，太阳时钟椅子人群三条件卡留中部，无人物时钟无数字。",
+      "physical_evidence": "俯拍书架卡推至左上边缘，太阳时钟椅子人群三条件卡留中部，无人物时钟无数字。"
+    },
+    {
+      "page": 4,
+      "sha256": "49a9cab5f44435c91666c343cf7c34684613be2017cf34474044447361af81d9",
+      "observation": "俯拍中央勾选暂定办法卡，太阳时钟卡与椅子卡细线连接，无人物卡面仅图形。",
+      "physical_evidence": "俯拍中央勾选暂定办法卡，太阳时钟卡与椅子卡细线连接，无人物卡面仅图形。"
+    },
+    {
+      "page": 5,
+      "sha256": "2c2960bc1b51de9571a4523fb7ad400b28ae35795b0c153f69c4310ce0ba3373",
+      "observation": "青年蹲乙角座椅旁比划朝向表情恍然，入口门在右后方，走廊无人，双脚落地。",
+      "physical_evidence": "青年蹲乙角座椅旁比划朝向表情恍然，入口门在右后方，走廊无人，双脚落地。"
+    },
+    {
+      "page": 6,
+      "sha256": "c71c4ca02dcf8f473c649ae6df3a2d018c68f661382d3215dc9dd93f73e15e44",
+      "observation": "青年站旁微笑，朋友坐椅试读绘本桌上时钟卡，邻居完整站在入口门内，三人双脚落地。",
+      "physical_evidence": "青年站旁微笑，朋友坐椅试读绘本桌上时钟卡，邻居完整站在入口门内，三人双脚落地。"
+    },
+    {
+      "page": 7,
+      "sha256": "2edeb5d9700b2c21583a78e6b58bd67f2b464ff2621eaafa839ce39bacaf55fd",
+      "observation": "俯拍中央暂定办法卡，太阳时钟椅子人群入口箭头四条件卡细线连图，无人物。",
+      "physical_evidence": "俯拍中央暂定办法卡，太阳时钟椅子人群入口箭头四条件卡细线连图，无人物。"
+    },
+    {
+      "page": 8,
+      "sha256": "3a785a5eca434e15f7ef926695ca547eb28fc7d0969ab0d976469ea295f6e00d",
+      "observation": "实心侧板矮桌整板落地，青年坐圆凳双手扶无字素册，书架在旁，双脚平放。",
+      "physical_evidence": "实心侧板矮桌整板落地，青年坐圆凳双手扶无字素册，书架在旁，双脚平放。"
+    },
+    {
+      "page": 9,
+      "sha256": "51c7725a140fcaa4ff7160cd0c6dac04fc6db0cad0ab50097dbeaa277968f1b1",
+      "observation": "返场乙图书角暖光朋友陪读两位邻居围坐，青年站旁竖拇指，桌上四条件卡整齐，四人完整入画。",
+      "physical_evidence": "返场乙图书角暖光朋友陪读两位邻居围坐，青年站旁竖拇指，桌上四条件卡整齐，四人完整入画。"
+    }
+  ],
+  "transitions": [
+    {
+      "from": 1,
+      "to": 2,
+      "observation": "照搬冷清，回甲角还原条件"
+    },
+    {
+      "from": 2,
+      "to": 3,
+      "observation": "还原阳光陪读，分偶然与关系"
+    },
+    {
+      "from": 3,
+      "to": 4,
+      "observation": "分偶然关系后写暂定办法"
+    },
+    {
+      "from": 4,
+      "to": 5,
+      "observation": "暂定办法后回乙角核条件"
+    },
+    {
+      "from": 5,
+      "to": 6,
+      "observation": "核出缺陪读背对入口，补时段转座位"
+    },
+    {
+      "from": 6,
+      "to": 7,
+      "observation": "修正试读后新经验带回总结"
+    },
+    {
+      "from": 7,
+      "to": 8,
+      "observation": "补入口朝向后回原著核意译"
+    },
+    {
+      "from": 8,
+      "to": 9,
+      "observation": "原著核对后返场乙角热闹兑现"
+    }
+  ],
+  "criteria": {
+    "depth": {
+      "status": "passed",
+      "evidence": "照搬外观推进到提炼条件、暂定办法、异地核对、带回修正，机制完整。"
+    },
+    "hook": {
+      "status": "passed",
+      "evidence": "首图同款书架空座椅与挠头青年，照搬与冷清反差成立。"
+    },
+    "payoff": {
+      "status": "passed",
+      "evidence": "末页返场乙角陪读围坐条件卡整齐，兑现能检验才敢推广。"
+    },
+    "anatomy": {
+      "status": "passed",
+      "evidence": "逐页核赭黄上衣青年朋友邻居站坐蹲手部，无主系列人物。"
+    },
+    "physical": {
+      "status": "passed",
+      "evidence": "双脚椅腿桌腿侧板落地，手与绘本门框接触成立，无悬浮物。"
+    },
+    "continuity": {
+      "status": "passed",
+      "evidence": "同一同款书架甲乙两角与条件卡；冷清到热闹，状态可追踪。"
+    },
+    "typography": {
+      "status": "passed",
+      "evidence": "9页final文字逐字核对与plan一致，图内书脊卡片无伪字。"
+    },
+    "novelty": {
+      "status": "passed",
+      "evidence": "以甲乙图书角与条件卡表现经验往返，不同于中心配套载体。"
+    }
+  },
+  "defects": [],
+  "douyin_preview": "pending",
+  "phone_feed_check": "pending",
+  "audio_listening_and_license": "pending",
+  "ai_label_check": "pending",
+  "published": false
+}

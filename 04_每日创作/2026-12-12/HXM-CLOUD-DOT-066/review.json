@@ -1,0 +1,140 @@
+{
+  "status": "passed",
+  "actual_images_viewed": true,
+  "plan_sha256": "3a2f69be7167f3479a3b2e867012c4566119a97fe3ef2c3685979c79e18410fd",
+  "manifest_sha256": "32325120f68f6d0c7fb09ccf104ea26acb9e958796504cb6e7415e1cfcab34e0",
+  "pages": [
+    {
+      "page": 1,
+      "sha256": "8ed4d815b9aad2b55481e8b33eea6b8877526f2b0687c966394b91a8c087c6fb",
+      "observation": "熟悉问答自然接上，没有照稿读。",
+      "physical_evidence": "粉衣低马尾熟人倾听，青衣主角开口和抬掌，椭圆桌有一张倒扣小卡。"
+    },
+    {
+      "page": 2,
+      "sha256": "4175db8307597c884015b2a1f66d8746ce010075a02e5764cd56b0851b891e2c",
+      "observation": "遇到不一样的现场问题，原来的开场接不上。",
+      "physical_evidence": "陌生紫围巾者指着暖橙弧台上的小图，主角的手停在桌上、有意外表情。"
+    },
+    {
+      "page": 3,
+      "sha256": "f0d17cff46bc8cd7e4cd944488eab8d90058ee52843923088d3b1505a294363c",
+      "observation": "自愿先把地方换到模拟台。",
+      "physical_evidence": "粉衣原搭档返回，两人站在可移动暖橙直台，荧灰房间没有额外人，台上三标的浅纸。"
+    },
+    {
+      "page": 4,
+      "sha256": "e8067737b1f27e8e0694f2f1883e38cb89f12f867a0e79aa8f799b2f8eac6e6f",
+      "observation": "保留台和同伴，这轮只换问题。",
+      "physical_evidence": "同一地图位置、杏色近处标和右竖透明板，粉袖举手发问，主角身体停、听。"
+    },
+    {
+      "page": 5,
+      "sha256": "2fd1020973e23e662be4c417b5ba1c7b4a09740b9a922bba377d0da3e87ed87c",
+      "observation": "实际回答从核对问的入口转向给一个辨认点。",
+      "physical_evidence": "两只不同袖口指向小图中不同的杏标和蓝框图，无文字箭头，图边平放并维持三标。"
+    },
+    {
+      "page": 6,
+      "sha256": "f8327a08caf0e14493e41507d9778966690df8657f3604d5d30c19998893edfc",
+      "observation": "转到小院还能用问清和地标。",
+      "physical_evidence": "同两成人在浅灰步行铺地，相互说话，蓝框窗与橙木凳是实物证据，无稿或车辆。"
+    },
+    {
+      "page": 7,
+      "sha256": "cd53bfb61ba698c390678330de64ffdcfad5a8236db659a03f45f08c5446d54f",
+      "observation": "不要求不适时硬撑。",
+      "physical_evidence": "同蓝窗橙凳只两人都坐稳，男手掌说停，搭档静听未打断。"
+    },
+    {
+      "page": 8,
+      "sha256": "998351241ce7cbd6faa47da4b5ee5430ba70342849d63a8df2a4f79bb354da5d",
+      "observation": "回到原咨询台，用原先没有用起来的回答方式。",
+      "physical_evidence": "原弧面、竖玻璃、蓝框窗和本台地图相同；换为熟人安静一问，主角示向蓝框，没照旧段念。"
+    }
+  ],
+  "transitions": [
+    {
+      "from": 1,
+      "to": 2,
+      "observation": "雾蓝教室到公共弧台，换环境、真实来人这次叠了多变化，不当噪声或能力的单原因。"
+    },
+    {
+      "from": 2,
+      "to": 3,
+      "observation": "回安静模拟台先对照同一搭档和同一个课上问句，只换练位置。"
+    },
+    {
+      "from": 3,
+      "to": 4,
+      "observation": "同场同台同人继续，只改一个咨询对象，从大厅到出口。"
+    },
+    {
+      "from": 4,
+      "to": 5,
+      "observation": "移到两手和地图告知先问清再给地标，不在文字里空讲迁移。"
+    },
+    {
+      "from": 5,
+      "to": 6,
+      "observation": "去室外步行空间使用同一线索，既不借全文又不强加入人群或噪声。"
+    },
+    {
+      "from": 6,
+      "to": 7,
+      "observation": "动作由演练停到橙凳，告诉读者可停或退一步，不把紧张解释成失败。"
+    },
+    {
+      "from": 7,
+      "to": 8,
+      "observation": "回原真实台再做安全熟人练习，呼应开始被出口题卡住，但不承诺陌生拥挤也顺。"
+    }
+  ],
+  "criteria": {
+    "depth": {
+      "status": "passed",
+      "evidence": "场景不同可让原答法不匹配，新一轮只变一条件；先核真实目的再地标，不等于要多背同脚本。"
+    },
+    "hook": {
+      "status": "passed",
+      "evidence": "课堂熟话在首屏“接得上”，第二页同人咨询台回答断开，短对照预先兑现。"
+    },
+    "payoff": {
+      "status": "passed",
+      "evidence": "同一弧台、同类出口提问，末页先问目标后给可认蓝窗，在一场低负担条件下真正说出。"
+    },
+    "anatomy": {
+      "status": "passed",
+      "evidence": "角色首次双颊及下眼区域对参考，P02 正面与尾帧再确认。双手图没有重叠遮住三个需要核验的标。"
+    },
+    "physical": {
+      "status": "passed",
+      "evidence": "教室桌凳、真实台和可移模拟桌皆落地，右挡板在桌缘可信，院落全人行铺地，没有朝车辆或屏幕反向。"
+    },
+    "continuity": {
+      "status": "passed",
+      "evidence": "同粉衫低马尾和青衣，P02/08 真台的地图不同于专用模拟稿但两各自稳定；蓝框窗、橙凳贯穿对应地点。"
+    },
+    "typography": {
+      "status": "passed",
+      "evidence": "各页已排PNG和缩小接触表人工读，修订 P01/03/06/08 后再检视，字不盖证据且图内无可辨字。"
+    },
+    "novelty": {
+      "status": "passed",
+      "evidence": "低语训练室、便携杏台、永久暖橙弧台和蓝窗安静庭院，场地变化是创造叙事，不重复 065 的绳地图。"
+    }
+  },
+  "defects": [
+    {
+      "status": "closed",
+      "resolution": "没有需要重新生图的缺陷；P03 文案细化为‘还是教室里的搭档和问句’，P08 指向具体蓝框窗，并重排。"
+    }
+  ],
+  "publication_checks": {
+    "actual_douyin_mobile_preview": "pending",
+    "ai_disclosure": "pending",
+    "music_license": "pending",
+    "music_audition": "pending",
+    "published": false
+  }
+}

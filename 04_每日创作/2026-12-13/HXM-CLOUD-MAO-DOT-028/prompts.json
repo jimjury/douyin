@@ -1,0 +1,208 @@
+{
+  "scope": "空模板不是生成证据。每个当前采用raw页对应一条，失败/多次尝试留runs目录。",
+  "pages": [
+    {
+      "page": 1,
+      "tool": "media.image_gen",
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "prompt": "Warm white paper background, colored-pencil illustration, near-square composition, soft hand-drawn colored pencil texture, clean and simple. The first reference image shows the main young character's identity and art style: a short-proportioned young man about 3 to 3.5 heads tall, wearing an ochre-yellow top, dark green rolled-cuff pants, and white shoes with teal toe caps. Keep exactly this character design, proportions, outfit and colored-pencil style. His friend has brown hair, a teal-green sweater and grey pants. Scene: the young man and his friend stand on opposite sides of a sea-salt-blue preparation table, facing each other across the table. Each points at one information card on the table: one card shows only a simple left-pointing arrow graphic, the other card shows only a simple right-pointing arrow graphic, the two arrows pointing in opposite directions. Both have surprised expressions and look at each other. Both characters' feet are flat on the ground, full bodies visible, standing firmly, not floating. Cards show only simple graphics, no text. Absolutely no text, no letters, no numbers, no pseudo-writing, no watermark, no symbols floating above anyone's head.",
+      "input_refs": [
+        {
+          "path": "09_系列/毛选解读_卡通青年/02_资产/人物/CHAR-XIAOHE-CARTOON-V1/reference.png",
+          "sha256": "ef04419f6c26081269bc72eb954b0fd40f24e4783cbc42e46c7b3e7d9794381f"
+        }
+      ],
+      "output_path": "raw/01.png",
+      "output_sha256": "4bff429386b5e12ff140d442f9909590b28a4d8c843d05b997ef209c2c36de65",
+      "time": null,
+      "attempt": "R001",
+      "adopted": true
+    },
+    {
+      "page": 2,
+      "tool": "media.image_gen",
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "prompt": "Warm white paper background, colored-pencil illustration, near-square composition, soft hand-drawn colored pencil texture, clean and simple. The first reference image shows the main young character's identity and art style: a short-proportioned young man about 3 to 3.5 heads tall, wearing an ochre-yellow top, dark green rolled-cuff pants, and white shoes with teal toe caps. The second reference image shows the same two characters and the sea-salt-blue preparation table from the previous scene; keep both character designs, outfits, proportions and colored-pencil style consistent with it. His friend has brown hair, a teal-green sweater and grey pants. Scene: standing beside the sea-salt-blue preparation table, the young man holds up one information card showing only a simple eye graphic, while his friend holds up one faded, pale old card with a clearly different simple graphic on it, so the two cards' graphics are visibly different from each other. The young man has a sudden-realization expression, eyes bright and mouth slightly open in understanding. Both characters stand with both feet flat on the ground, full bodies visible, not floating. Cards show only simple graphics, no text. Absolutely no text, no letters, no numbers, no pseudo-writing, no watermark, no symbols floating above anyone's head.",
+      "input_refs": [
+        {
+          "path": "09_系列/毛选解读_卡通青年/02_资产/人物/CHAR-XIAOHE-CARTOON-V1/reference.png",
+          "sha256": "ef04419f6c26081269bc72eb954b0fd40f24e4783cbc42e46c7b3e7d9794381f"
+        },
+        {
+          "path": "04_每日创作/2026-12-13/HXM-CLOUD-MAO-DOT-028/raw/01.png",
+          "sha256": "4bff429386b5e12ff140d442f9909590b28a4d8c843d05b997ef209c2c36de65"
+        }
+      ],
+      "output_path": "raw/02.png",
+      "output_sha256": "85f564b084c73c1181ec1ab2094a7dc441795a1f2fcb6959d79f48846d73d807",
+      "time": null,
+      "attempt": "R001",
+      "adopted": true
+    },
+    {
+      "page": 3,
+      "tool": "media.image_gen",
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "prompt": "Warm white paper background, colored-pencil illustration, near-square composition, soft hand-drawn colored pencil texture, clean and simple. The first reference image and the second reference image are for art style and color palette only: this scene contains no people at all, do not draw any character, face, hand or body. Keep only the same warm white paper, colored-pencil texture and sea-salt-blue color from the references. Scene: a top-down view looking straight down at a sea-salt-blue preparation tabletop filling most of the frame. On the tabletop, several information cards are arranged in one neat single column inside a shared tray, each card showing only a simple graphic such as an eye, a cloud, an arrow or a star. A few extra surplus cards lie outside the tray on the tabletop, clearly separate from the tray. Cards show only simple graphics, no text. Absolutely no people, no hands, no text, no letters, no numbers, no pseudo-writing, no watermark.",
+      "input_refs": [
+        {
+          "path": "09_系列/毛选解读_卡通青年/02_资产/人物/CHAR-XIAOHE-CARTOON-V1/reference.png",
+          "sha256": "ef04419f6c26081269bc72eb954b0fd40f24e4783cbc42e46c7b3e7d9794381f"
+        },
+        {
+          "path": "04_每日创作/2026-12-13/HXM-CLOUD-MAO-DOT-028/raw/01.png",
+          "sha256": "4bff429386b5e12ff140d442f9909590b28a4d8c843d05b997ef209c2c36de65"
+        }
+      ],
+      "output_path": "raw/03.png",
+      "output_sha256": "4ddcea2083c24cb4c244e661ba047ed5c65fe31f012a54475e7e4c78cf1b4be7",
+      "time": null,
+      "attempt": "R001",
+      "adopted": true
+    },
+    {
+      "page": 4,
+      "tool": "media.image_gen",
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "prompt": "Warm white paper background, colored-pencil illustration, near-square composition, soft hand-drawn colored pencil texture, clean and simple. The first reference image and the second reference image are for art style and color palette only: this scene contains no people at all, do not draw any character, face, hand or body. Keep only the same warm white paper, colored-pencil texture and sea-salt-blue color from the references. Scene: a top-down view looking straight down at a sea-salt-blue preparation tabletop filling most of the frame. On the tabletop there are two separate piles of information cards: one pile of cards each showing only a simple eye graphic, and another pile of cards each showing only a simple cloud graphic. A thin straight line drawn on the tabletop separates the two piles down the middle. An empty shared tray sits beside the two piles on the tabletop. Cards show only simple eye or cloud graphics, no other graphics, no text. Absolutely no people, no hands, no text, no letters, no numbers, no pseudo-writing, no watermark.",
+      "input_refs": [
+        {
+          "path": "09_系列/毛选解读_卡通青年/02_资产/人物/CHAR-XIAOHE-CARTOON-V1/reference.png",
+          "sha256": "ef04419f6c26081269bc72eb954b0fd40f24e4783cbc42e46c7b3e7d9794381f"
+        },
+        {
+          "path": "04_每日创作/2026-12-13/HXM-CLOUD-MAO-DOT-028/raw/01.png",
+          "sha256": "4bff429386b5e12ff140d442f9909590b28a4d8c843d05b997ef209c2c36de65"
+        }
+      ],
+      "output_path": "raw/04.png",
+      "output_sha256": "862bd2929c8d3a250a0712cb01eb2d84c99b292d6fdc7c07da61c64fe2e677e3",
+      "time": null,
+      "attempt": "R001",
+      "adopted": true
+    },
+    {
+      "page": 5,
+      "tool": "media.image_gen",
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "prompt": "Warm white paper background, colored-pencil illustration, near-square composition, soft hand-drawn colored pencil texture, clean and simple. The first reference image shows the main young character's identity and art style: a short-proportioned young man about 3 to 3.5 heads tall, wearing an ochre-yellow top, dark green rolled-cuff pants, and white shoes with teal toe caps. The second reference image shows the same two characters and the sea-salt-blue preparation table from the previous scene; keep both character designs, outfits, proportions and colored-pencil style consistent with it. His friend has brown hair, a teal-green sweater and grey pants. Scene: the young man and his friend stand beside the sea-salt-blue preparation table. The young man points with one finger at an arrow information card lying on the table, its single simple arrow graphic now clearly turned to point in a new direction. His friend looks at the card and nods in agreement. To one side on the table lies the old arrow card flipped face down, its blank back facing up, completely blank with no graphic. Both characters stand with both feet flat on the ground, full bodies visible, not floating. Cards show only simple graphics, no text. Absolutely no text, no letters, no numbers, no pseudo-writing, no watermark, no symbols floating above anyone's head.",
+      "input_refs": [
+        {
+          "path": "09_系列/毛选解读_卡通青年/02_资产/人物/CHAR-XIAOHE-CARTOON-V1/reference.png",
+          "sha256": "ef04419f6c26081269bc72eb954b0fd40f24e4783cbc42e46c7b3e7d9794381f"
+        },
+        {
+          "path": "04_每日创作/2026-12-13/HXM-CLOUD-MAO-DOT-028/raw/01.png",
+          "sha256": "4bff429386b5e12ff140d442f9909590b28a4d8c843d05b997ef209c2c36de65"
+        }
+      ],
+      "output_path": "raw/05.png",
+      "output_sha256": "acb98422be0302a87a137f0adf182bf9196b57ce8d7bce7b40f9306564dd3ca1",
+      "time": null,
+      "attempt": "R001",
+      "adopted": true
+    },
+    {
+      "page": 6,
+      "tool": "media.image_gen",
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "prompt": "Warm white paper background, colored-pencil illustration, near-square composition, soft hand-drawn colored pencil texture, clean and simple. The first reference image shows the main young character's identity and art style: a short-proportioned young man about 3 to 3.5 heads tall, wearing an ochre-yellow top, dark green rolled-cuff pants, and white shoes with teal toe caps. The second reference image shows the same two characters and the sea-salt-blue preparation table from the previous scene; keep both character designs, outfits, proportions and colored-pencil style consistent with it. His friend has brown hair, a teal-green sweater and grey pants. Scene: the young man and his friend stand on opposite sides of the sea-salt-blue preparation table, looking directly at each other with their gazes meeting. The friend holds up one information card showing only a simple graphic and appears to be explaining it back aloud, mouth open mid-speech. The young man listens attentively and nods, head tilted slightly down in agreement. A shared tray sits in the middle of the table between them. Both characters stand with both feet flat on the ground, full bodies visible, not floating. Cards show only simple graphics, no text. Absolutely no text, no letters, no numbers, no pseudo-writing, no watermark, no symbols floating above anyone's head.",
+      "input_refs": [
+        {
+          "path": "09_系列/毛选解读_卡通青年/02_资产/人物/CHAR-XIAOHE-CARTOON-V1/reference.png",
+          "sha256": "ef04419f6c26081269bc72eb954b0fd40f24e4783cbc42e46c7b3e7d9794381f"
+        },
+        {
+          "path": "04_每日创作/2026-12-13/HXM-CLOUD-MAO-DOT-028/raw/01.png",
+          "sha256": "4bff429386b5e12ff140d442f9909590b28a4d8c843d05b997ef209c2c36de65"
+        }
+      ],
+      "output_path": "raw/06.png",
+      "output_sha256": "849a41143af0050ecc0eab8f7e33ad4aecd85ca777f464f9222ac81970240039",
+      "time": null,
+      "attempt": "R001",
+      "adopted": true
+    },
+    {
+      "page": 7,
+      "tool": "media.image_gen",
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "prompt": "Warm white paper background, colored-pencil illustration, near-square composition, soft hand-drawn colored pencil texture, clean and simple. The first reference image and the second reference image are for art style and color palette only: this scene contains no people at all, do not draw any character, face, hand or body. Keep only the same warm white paper, colored-pencil texture and sea-salt-blue color from the references. Scene: a top-down view looking straight down at a sea-salt-blue preparation tabletop filling most of the frame. In the center of the tabletop sits a shared tray, and inside the tray lies one new plan card showing only a simple checkmark tick graphic. Beside the tray, at the edge of the tray on the tabletop, lies one cloud card showing only a simple cloud graphic, with a small flag marker pinned on it to show it still needs checking. Only these two cards and the tray are on the tabletop. Cards show only simple graphics, no text. Absolutely no people, no hands, no text, no letters, no numbers, no pseudo-writing, no watermark.",
+      "input_refs": [
+        {
+          "path": "09_系列/毛选解读_卡通青年/02_资产/人物/CHAR-XIAOHE-CARTOON-V1/reference.png",
+          "sha256": "ef04419f6c26081269bc72eb954b0fd40f24e4783cbc42e46c7b3e7d9794381f"
+        },
+        {
+          "path": "04_每日创作/2026-12-13/HXM-CLOUD-MAO-DOT-028/raw/01.png",
+          "sha256": "4bff429386b5e12ff140d442f9909590b28a4d8c843d05b997ef209c2c36de65"
+        }
+      ],
+      "output_path": "raw/07.png",
+      "output_sha256": "5a63304cf0b42c8748c067dd2413f7238d0b1995a0e95402d88268a278c1447f",
+      "time": null,
+      "attempt": "R001",
+      "adopted": true
+    },
+    {
+      "page": 8,
+      "tool": "media.image_gen",
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "prompt": "Warm white paper background, colored-pencil illustration, near-square composition, soft hand-drawn colored pencil texture, clean and simple. The first reference image shows the main young character's identity and art style: a short-proportioned young man about 3 to 3.5 heads tall, wearing an ochre-yellow top, dark green rolled-cuff pants, and white shoes with teal toe caps. The second reference image shows the same character and colored-pencil style; keep his character design, outfit and proportions consistent with both references. Scene: the young man sits on a round stool at a low apricot-colored reading desk. The desk is one solid block-like piece with thick solid side panels that reach all the way down to the floor, with no thin table legs at all, and the whole desk is fully visible inside the frame. An open blank booklet with completely empty, wordless pages lies spread open on the desk; he holds both sides of the booklet with both hands and looks down reading it, head bowed toward the pages. Both of his feet rest flat on the ground. The booklet pages are completely blank. Absolutely no text, no letters, no numbers, no pseudo-writing, no watermark, no symbols floating above his head.",
+      "input_refs": [
+        {
+          "path": "09_系列/毛选解读_卡通青年/02_资产/人物/CHAR-XIAOHE-CARTOON-V1/reference.png",
+          "sha256": "ef04419f6c26081269bc72eb954b0fd40f24e4783cbc42e46c7b3e7d9794381f"
+        },
+        {
+          "path": "04_每日创作/2026-12-13/HXM-CLOUD-MAO-DOT-028/raw/01.png",
+          "sha256": "4bff429386b5e12ff140d442f9909590b28a4d8c843d05b997ef209c2c36de65"
+        }
+      ],
+      "output_path": "raw/08.png",
+      "output_sha256": "9ed5f11c470e10b2977024c98844f7bd608f15891942aede7270ffd51fe875f6",
+      "time": null,
+      "attempt": "R001",
+      "adopted": true
+    },
+    {
+      "page": 9,
+      "tool": "media.image_gen",
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "prompt": "Warm white paper background, colored-pencil illustration, near-square composition, soft hand-drawn colored pencil texture, clean and simple. The first reference image shows the main young character's identity and art style: a short-proportioned young man about 3 to 3.5 heads tall, wearing an ochre-yellow top, dark green rolled-cuff pants, and white shoes with teal toe caps. The second reference image shows the same two characters and the sea-salt-blue preparation table from the previous scene; keep both character designs, outfits, proportions and colored-pencil style consistent with it. His friend has brown hair, a teal-green sweater and grey pants. Scene: returning to the sea-salt-blue preparation table, the young man and his friend stand side by side next to the table. On the table, a shared tray holds information cards arranged neatly in tidy rows. Both characters look together at the same plan card inside the tray, which shows only a simple checkmark tick graphic, and both smile at that card. One of them gives a thumbs-up gesture. Both characters stand with both feet flat on the ground, full bodies visible, not floating. Cards show only simple graphics, no text. Absolutely no text, no letters, no numbers, no pseudo-writing, no watermark, no symbols floating above anyone's head.",
+      "input_refs": [
+        {
+          "path": "09_系列/毛选解读_卡通青年/02_资产/人物/CHAR-XIAOHE-CARTOON-V1/reference.png",
+          "sha256": "ef04419f6c26081269bc72eb954b0fd40f24e4783cbc42e46c7b3e7d9794381f"
+        },
+        {
+          "path": "04_每日创作/2026-12-13/HXM-CLOUD-MAO-DOT-028/raw/01.png",
+          "sha256": "4bff429386b5e12ff140d442f9909590b28a4d8c843d05b997ef209c2c36de65"
+        }
+      ],
+      "output_path": "raw/09.png",
+      "output_sha256": "143b4042270ee2d08c35b4acf56d85a8a71422f3f41194703d6c3ea0d28d1a68",
+      "time": null,
+      "attempt": "R001",
+      "adopted": true
+    }
+  ]
+}

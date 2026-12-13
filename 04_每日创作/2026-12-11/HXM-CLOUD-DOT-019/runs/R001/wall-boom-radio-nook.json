@@ -1,0 +1,19 @@
+{
+  "run_id": "R001",
+  "page": null,
+  "tool": "built-in ImageGen",
+  "model": null,
+  "seed": null,
+  "task_id": null,
+  "prompt": "Draw an original portrait 4:5 colored-pencil editorial comic environment master, no people, no marks or lettering. A small non-luxurious community audio practice booth, pale muted sage-gray walls, warm tactile pencil grain, anchored pale oyster-gray matte worktop attached to back wall with one matching solid vertical end support left and other at right below tabletop (middle knee space clear). At the left wall above worktop, the ONLY microphone: solid deep muted burgundy rounded cylindrical side-address microphone, darker graphite mesh cluster at top, firmly mounted vertically on the end of ONE short matte charcoal horizontal wall boom with a single round wall base plate bolted to left wall and one visible hinge near wall. Only one dark cable follows the underside of that exact same arm before descending neatly down the left wall along it to the flat small charcoal recorder at the far-left end of the worktop. Right of center on pale worktop ONE simple warm-white script sheet blank except faint sparse artistically abstract straight pencil strokes, oriented toward seated person at front. Right end of worktop ONE pair warm gray padded headphones docked on shallow plain rectangular gray cradle; the single earphone wire follows the tabletop back edge toward recorder, no knot. At back RIGHT above worktop inset one narrow tall clear lightly smoked glass rectangular interior view window, charcoal rim; only blank off-white adjacent plausible space beyond, no reflection, no person. A single simple padded stool front right tucked inside the open knee space. It is not an interview set, no curved acoustic screens, stage, stage microphone pedestal, computer screens, other furniture, multiple microphones, extra papers, extra sound equipment, signs, unnecessary objects or decoration. Clear three-quarter view of workspace and wall fixture, comfortable natural proportions and warm natural light from booth ceiling, medium-wide vertical composition held stable for later panels. Subtle graphite and broad soft warm light, realistic supports and attachment points.",
+  "input_refs": [],
+  "time": "2026-12-11T09:13:59.457516+00:00",
+  "output_path": "runs/R001/wall-boom-radio-nook.png",
+  "output_sha256": "134d10a5c290c002031d2333beb5a85b364b796e90efd4d45f1d5cf6ba573b88",
+  "tool_return": {
+    "filename": "exec-6c7a3b0b-4ed6-4ce4-b936-92d86c4dd4b0.png",
+    "image_mime": "image/png"
+  },
+  "selected": true,
+  "review": "单栗红筒麦、灰网头，确实连在左墙单板和短灰臂上，线经固定夹落到左侧扁录音器。右后窄烟窗和暖灰耳机在浅托；中间一张米白无文字稿。双台侧板承重，单四脚灰凳着地。"
+}

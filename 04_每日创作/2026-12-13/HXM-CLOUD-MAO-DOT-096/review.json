@@ -1,0 +1,173 @@
+{
+  "status": "passed",
+  "actual_images_viewed": true,
+  "plan_sha256": "0f013d077aad645aa13b7b8de5bb69edbcfc1d559896cc3f69227d5d81d104b4",
+  "manifest_sha256": "7bbd5288ba1ce0185eb02b398ad43f334aa63a51aa9903640aee036c661c9a4a",
+  "pages": [
+    {
+      "page": 1,
+      "sha256": "91bba9155340a8213d401b916545ce773b747e22fd1794d0e4458ea43317c675",
+      "observation": "主角双手扶大标题深青木牌错愕，桌上三条空白校样与活字盘，标题大正文没动同图，无伪文字。",
+      "physical_evidence": "站立双脚落地，双手扶木牌两侧，视线朝右上木牌。"
+    },
+    {
+      "page": 2,
+      "sha256": "418c788e60414bf1176679547fd1882e359e2d7e748512b58cd4c9e7ad4e1f77",
+      "observation": "主角一手拿小标签木牌移开、一手摊向三条原样校样，活字盘在桌角，删除测试清楚。",
+      "physical_evidence": "站立双脚落地，一手捏小木牌一手摊开，视线朝校样。"
+    },
+    {
+      "page": 3,
+      "sha256": "02d67df33feead0b92681ca78632f55b9d10ef390b77ee283ccac46834d94303",
+      "observation": "主角坐木凳双手捧打开的深青书，桌面一条空白校样与赭黄书签带，背景淡影书架绿植，先读一小段。",
+      "physical_evidence": "坐凳双脚踩地，双手捧书两侧，视线朝书页方向。"
+    },
+    {
+      "page": 4,
+      "sha256": "cacc72bec40313999bcaa69db0ab9a772ee82c11fe96c7b26b5bdf83f3c0f0b1",
+      "observation": "主角一手纸夹夹一条校样到深青书边、一手按书封，另两条校样未夹，只支持一步。",
+      "physical_evidence": "站立双脚落地，一手捏纸夹一手按书，视线朝右上。"
+    },
+    {
+      "page": 5,
+      "sha256": "274fb3bbdefa9b6c338036b13ad794db15f850e56f9933f2e28962798430674f",
+      "observation": "主角双手把两条校样分放两个浅木托盘，左旁深青书右旁绿植，归属分开。",
+      "physical_evidence": "站桌后双脚落地，双手各触一条校样，视线朝托盘。"
+    },
+    {
+      "page": 6,
+      "sha256": "8d9cf37fa35dbb58588340457a5f3c1b746824af442bec19ce55f4b6e7bfb273",
+      "observation": "主角一手红柄剪刀剪长校样、一手扶纸，剪下短段在桌面，深青书在桌角，主动收缩。",
+      "physical_evidence": "站立双脚落地，一手握剪刀一手扶纸，视线朝剪口。"
+    },
+    {
+      "page": 7,
+      "sha256": "7a2852431f1c20a3ae2dc800ab49f69844491d5e9f57542d4f6d1124697ef9ec",
+      "observation": "主角一手纸夹夹校样与深青书、一手按空白纸摞，桌面清爽，一条关系说清。",
+      "physical_evidence": "站立双脚落地，一手捏纸夹一手按纸摞，视线朝右上。"
+    },
+    {
+      "page": 8,
+      "sha256": "db21545501615849bd663f6fe6b7e880aa9eae5bf97da6e5d5b6aee9997cd20c",
+      "observation": "主角双手捧深青书，桌上三条校样一条带纸夹，身后活字盘架，原著落点。",
+      "physical_evidence": "站立双脚落地，双手捧书两侧，视线朝右上。"
+    },
+    {
+      "page": 9,
+      "sha256": "059248cef55188176e02ecb1fd57e40646b06bbb160975d41ba5e9c844cfec8f",
+      "observation": "主角双手扶墙上第一条校样，小深青标签挂在校样旁，另两条校样与桌上深青书，小标签归位兑现。",
+      "physical_evidence": "站立双脚落地，双手扶校样纸，视线朝校样与标签。"
+    }
+  ],
+  "transitions": [
+    {
+      "from": 1,
+      "to": 2,
+      "observation": "大标题木牌转移开小标签校样原样，删除测试成立。"
+    },
+    {
+      "from": 2,
+      "to": 3,
+      "observation": "同一篇转坐下捧书先读一小段，联系从补读开始。"
+    },
+    {
+      "from": 3,
+      "to": 4,
+      "observation": "补读转一条校样夹到书边，只走到能支持的一步。"
+    },
+    {
+      "from": 4,
+      "to": 5,
+      "observation": "只支持一步转两托盘分开，现代创作标明归属。"
+    },
+    {
+      "from": 5,
+      "to": 6,
+      "observation": "标明归属转剪短过长校样，主动收缩主张。"
+    },
+    {
+      "from": 6,
+      "to": 7,
+      "observation": "收缩转一条关系说清推开纸摞，不必堆引文。"
+    },
+    {
+      "from": 7,
+      "to": 8,
+      "observation": "不必堆引文转捧书活字盘架，理论不是招牌落点。"
+    },
+    {
+      "from": 8,
+      "to": 9,
+      "observation": "原著落点转小标签贴回对应校样，末页三问兑现。"
+    }
+  ],
+  "criteria": {
+    "depth": {
+      "status": "passed",
+      "evidence": "第2页删除测试、第4页一条校样夹书、第5页两托盘、第6页剪短校样、第7页一条关系说清，非口号。"
+    },
+    "hook": {
+      "status": "passed",
+      "evidence": "第1页大标题木牌、三条校样、错愕表情，选中钩子A与封面一致。"
+    },
+    "payoff": {
+      "status": "passed",
+      "evidence": "第9页小标签回到对应校样旁，原意一句应用一步不能推出什么，兑现第1页标题大正文没动。"
+    },
+    "anatomy": {
+      "status": "passed",
+      "evidence": "逐页头颈肩臂躯干骨盆膝脚朝向协调，扶木牌、移标签、捧书、夹校样、分托盘、剪纸、推纸摞、扶墙校样均无肢体扭曲或多余肢体。"
+    },
+    "physical": {
+      "status": "passed",
+      "evidence": "双脚落地或坐凳踩地、扶木牌、捏标签、捧书、捏纸夹、触校样、握剪刀、按纸摞等手物接触逐页实看成立。"
+    },
+    "continuity": {
+      "status": "passed",
+      "evidence": "赭黄短身主角、深青书、空白校样长条、深青木牌由大到小、活字盘与木桌跨页延续；纸夹托盘剪刀时序清楚。"
+    },
+    "typography": {
+      "status": "passed",
+      "evidence": "9页文案字号框线统一，末行青绿强调，图内无伪文字数字，公开图无内部人物名。"
+    },
+    "novelty": {
+      "status": "passed",
+      "evidence": "老街活字印刷体验工坊排版校对台区别于最近5期航海模型试水槽、拼布定位夹具、烘焙厨房、自行车维修角、花灯市集筹备间。"
+    }
+  },
+  "defects": [
+    {
+      "page": 1,
+      "status": "closed",
+      "resolution": "远手只露手指扶木牌右缘，近手扶左缘与错愕表情清楚，保留。"
+    },
+    {
+      "page": 2,
+      "status": "closed",
+      "resolution": "小标签木牌较小像深青小块，移开动作与三条原样校样清楚，保留。"
+    },
+    {
+      "page": 3,
+      "status": "closed",
+      "resolution": "R001校样伪文字纹样已淘汰留runs/R001-page03-rejected.webp，R002纸面全空白采用；背景淡影书架绿植为额外陈设，保留。"
+    },
+    {
+      "page": 4,
+      "status": "closed",
+      "resolution": "视线朝右上未看纸夹，夹一条校样与另两条未夹清楚，保留。"
+    },
+    {
+      "page": 7,
+      "status": "closed",
+      "resolution": "空白纸摞带木框像浅托盘，一条校样夹书清楚，保留。"
+    },
+    {
+      "page": 9,
+      "status": "closed",
+      "resolution": "双手扶校样而非捏标签，标签已挂在对应校样旁归位清楚，保留。"
+    }
+  ],
+  "platform_preview": "pending",
+  "music_audition": "pending",
+  "published": false
+}

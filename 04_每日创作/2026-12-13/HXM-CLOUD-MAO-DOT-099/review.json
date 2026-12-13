@@ -1,0 +1,173 @@
+{
+  "status": "passed",
+  "actual_images_viewed": true,
+  "plan_sha256": "73016fa6bf441c308f51954ddd17e49e2ec6141d4014ffb2373bef2576a3ed0b",
+  "manifest_sha256": "1fdbf571f3777f827d6fe63836b5fff7a535ba279f0a7aa2891f380af899b58d",
+  "pages": [
+    {
+      "page": 1,
+      "sha256": "d1860b608c9cc6e495f2ef83763597d5e38884fe08151c98bfc252fdcf0b5f23",
+      "observation": "主角在空白三栏记录板前摊手无奈，小桌一摞空白卡片、百叶箱在右，板上还是空的清楚，无伪文字。",
+      "physical_evidence": "双脚平落地面，一手摊开朝板一手垂落，视线朝右上板面。"
+    },
+    {
+      "page": 2,
+      "sha256": "c2a22e397aac9529d893199f06ad2458f615624eba9d8c1d7d9f046e099752fb",
+      "observation": "主角双手抱一摞空白卡片表情疲惫，小桌另一摞卡片、风向标在后，热闹不等于推进清楚。",
+      "physical_evidence": "双脚平落地面，双手抱卡片两侧，视线朝右下卡片。"
+    },
+    {
+      "page": 3,
+      "sha256": "d464f88864ee99a4a5717695499a59d5fda001a5f398519e812f99395316a2fa",
+      "observation": "主角一手指空白三栏记录板、一手摊开提问，板面完全空白，先问新知道了什么清楚。",
+      "physical_evidence": "双脚平落地面，一臂指向板面一臂摊开，视线朝右上记录板。"
+    },
+    {
+      "page": 4,
+      "sha256": "c7fdb34cb8d993be804b092686ec7ede2f9f2ca7f668bb1c5dfdc3def94ef475",
+      "observation": "主角把一张空白卡放到高高一摞相同卡片顶上，空白记录板在后，同一句话说三遍清楚。",
+      "physical_evidence": "双脚平落地面，一手捏卡片边缘一手垂落，视线朝右下卡片摞。"
+    },
+    {
+      "page": 5,
+      "sha256": "dec1bf24e90bc73ba7f2e708c46d64275a11018db040a6f9debaf68f7a807640",
+      "observation": "主角扶透明雨量筒看蓝色水位无刻度，百叶箱在后，一条新事实清楚。",
+      "physical_evidence": "双脚平落地面，双手扶雨量筒支架环，视线朝右下水位。"
+    },
+    {
+      "page": 6,
+      "sha256": "afb76058bb8218a2cb4475192b559c288c29071b0ee8b74870c3df43b000e577",
+      "observation": "主角双手指向小桌托盘一堆卡片与旁边单独一张卡，分歧变小清楚。",
+      "physical_evidence": "双脚平落地面，双臂前伸指向桌面，视线朝右下卡片。"
+    },
+    {
+      "page": 7,
+      "sha256": "4e03cac8fc0336c65ea356de8f2dd6064609a5e17a35166014a7c938a2a59923",
+      "observation": "主角一手按胸口一手拿单独空白卡，风向标在后，情绪可以说待核也要留清楚。",
+      "physical_evidence": "双脚平落地面，一手按胸口一手捏卡，视线朝右上前方。"
+    },
+    {
+      "page": 8,
+      "sha256": "dcbb95c18f66a274b02fd026ae5db768162778af2154f843064ec45a953bddea",
+      "observation": "主角双手捧无字深青书，空白三栏板与带蓝色水位雨量筒在后，形式空转落点清楚。",
+      "physical_evidence": "双脚平落地面，双手捧书两侧，视线朝右上。"
+    },
+    {
+      "page": 9,
+      "sha256": "ffc8042b26beeefb1e84ca559e3ff154ba6425f42e90b4615b61d0271d498a3d",
+      "observation": "主角一手指三栏各贴一张空白卡的记录板、一手垂落带笑，三项收束兑现清楚。",
+      "physical_evidence": "双脚平落地面，一臂指向记录板一臂垂落，视线朝右上记录板。"
+    }
+  ],
+  "transitions": [
+    {
+      "from": 1,
+      "to": 2,
+      "observation": "空白板前摊手转抱两摞相同卡片，热闹不等于推进。"
+    },
+    {
+      "from": 2,
+      "to": 3,
+      "observation": "抱卡疲惫转指空白三栏板提问，先问新知道了什么。"
+    },
+    {
+      "from": 3,
+      "to": 4,
+      "observation": "提问转往高摞再放一张相同卡，重复立场无增量。"
+    },
+    {
+      "from": 4,
+      "to": 5,
+      "observation": "相同卡片摞转扶雨量筒看水位，一条新事实出现。"
+    },
+    {
+      "from": 5,
+      "to": 6,
+      "observation": "雨量筒水位转卡片归堆一张单独，分歧缩小。"
+    },
+    {
+      "from": 6,
+      "to": 7,
+      "observation": "卡片归堆转按胸口拿单独卡，情绪与待核并存。"
+    },
+    {
+      "from": 7,
+      "to": 8,
+      "observation": "情绪待核转捧书板与雨量筒在后，原著落点。"
+    },
+    {
+      "from": 8,
+      "to": 9,
+      "observation": "原著落点转指三栏各一张卡，末页三项兑现。"
+    }
+  ],
+  "criteria": {
+    "depth": {
+      "status": "passed",
+      "evidence": "第2页抱两摞相同卡片、第4页往高摞再放一张、第5页扶雨量筒看水位、第6页卡片归堆一张单独、第7页按胸口留待核，非口号。"
+    },
+    "hook": {
+      "status": "passed",
+      "evidence": "第1页空白三栏记录板前摊手、小桌一摞卡片，选中钩子A与封面一致。"
+    },
+    "payoff": {
+      "status": "passed",
+      "evidence": "第9页指三栏各一张空白卡，已确认新分歧下一项待核事实，兑现第1页板上还是空的。"
+    },
+    "anatomy": {
+      "status": "passed",
+      "evidence": "逐页头颈肩臂躯干骨盆膝脚朝向协调，摊手、抱卡、指板、放卡、扶雨量筒、指桌面、按胸口、捧书、指三栏均无肢体扭曲或多余肢体。"
+    },
+    "physical": {
+      "status": "passed",
+      "evidence": "双脚平落地面有阴影，抱卡、捏卡、扶雨量筒支架、按胸口拿卡、捧书等支撑与手物接触逐页实看成立，无悬浮物。"
+    },
+    "continuity": {
+      "status": "passed",
+      "evidence": "赭黄短身主角、空白三栏记录板、相同空白卡片、百叶箱、风向标、雨量筒蓝色水位跨页延续；卡片由摞到归堆到三栏时序清楚。"
+    },
+    "typography": {
+      "status": "passed",
+      "evidence": "9页文案字号框线统一，末行青绿强调，图内无伪文字数字，公开图无内部人物名。"
+    },
+    "novelty": {
+      "status": "passed",
+      "evidence": "社区气象观测站小院区别于最近5期自行车打气维修角、花灯市集筹备间、活字印刷校对台、自然观察馆叶片标本整理台、水族馆入口廊。"
+    }
+  },
+  "defects": [
+    {
+      "page": 1,
+      "status": "closed",
+      "resolution": "左缘多一丛小绿植，空白三栏板与卡片摞清楚，保留。"
+    },
+    {
+      "page": 4,
+      "status": "closed",
+      "resolution": "表情偏带笑而非平静，往高摞放相同卡清楚，保留。"
+    },
+    {
+      "page": 5,
+      "status": "closed",
+      "resolution": "左缘多一盆小绿植、一手部分被雨量筒遮挡，蓝色水位清楚，保留。"
+    },
+    {
+      "page": 6,
+      "status": "closed",
+      "resolution": "双手同指卡片堆方向、单独卡未被直指，归堆与单独一张对比清楚，保留。"
+    },
+    {
+      "page": 8,
+      "status": "closed",
+      "resolution": "记录板为壁挂式、雨量筒在小托架上，捧书与板筒在后清楚，保留。"
+    },
+    {
+      "page": 9,
+      "status": "closed",
+      "resolution": "记录板为壁挂横版三栏，三栏各一张空白卡清楚，保留。"
+    }
+  ],
+  "platform_preview": "pending",
+  "music_audition": "pending",
+  "published": false
+}
