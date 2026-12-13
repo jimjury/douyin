@@ -2375,7 +2375,7 @@
       "boundary": "小空间和共同使用需协商，不能侵占他人区域",
       "difference": "以本题的问题→判断关系与全库复核；具体场景只作载体，采用时须记录实际近义对比与新增认识，不以换物或加毛选标签代替去重。",
       "source": "04_主题稿/续批50篇成长主题_吸引力升级.md",
-      "status": "draft_available",
+      "status": "candidate_unpublished",
       "batch_id": "B03-20261211-RETENTION",
       "opening_seed": [
         "工具柜整整齐齐，他却每次都懒得拿最常用的尺",
@@ -2385,7 +2385,9 @@
       "payoff": "收纳后实际做一次取用归还，看哪里仍让人绕远",
       "visual_seed": "模型社挂壁工具间→制作区侧壁→归还空镜",
       "physical_risks": "尺与笔数量固定，重物低放，柜门不夹手",
-      "production_review_status": "not_started"
+      "production_review_status": "not_started",
+      "claimed_by": "muse",
+      "work_id": "HXM-CLOUD-DOT-089"
     },
     {
       "id": "DOT-090",
@@ -4369,6 +4371,36 @@
           "分汤撒盐动作",
           "双锅并排对照",
           "小桌记录收束"
+        ]
+      }
+    },
+    {
+      "id": "HXM-CLOUD-DOT-089",
+      "topic_id": "DOT-089",
+      "title": "为了把东西藏好，我把它们藏到再也不用了",
+      "path": "04_每日创作/2026-12-13/HXM-CLOUD-DOT-089",
+      "status": "candidate_unpublished",
+      "published": false,
+      "visual_world": {
+        "world_key": "balcony-herb-corner-storage",
+        "event_key": "high-frequency-tools-deep-storage",
+        "primary_setting": "小户型阳台园艺角、花架、收纳长凳、晾衣杆、侧墙浅盘",
+        "core_props": [
+          "一盆罗勒",
+          "一只小喷壶",
+          "一把修枝剪",
+          "收纳长凳",
+          "一袋土",
+          "三个空花盆",
+          "侧墙浅木盘"
+        ],
+        "composition_signatures": [
+          "蔫罗勒与空台面对照",
+          "蹲开收纳凳搬三层",
+          "地面两组分拣俯视",
+          "侧墙浅盘归位",
+          "窄道侧身挤过",
+          "傍晚阳台全景收束"
         ]
       }
     }
