@@ -1,0 +1,159 @@
+{
+  "status": "passed",
+  "actual_images_viewed": true,
+  "reviewed_at_utc": "2026-12-13T10:35:30.588900+00:00",
+  "plan_sha256": "9f03cd3e4ef0d7ce4bb98e0de7a1f288c851f238f43637163027d19d5e7f73ac",
+  "manifest_sha256": "cf28aec87c3b8f853495ea2878b24a47e57eec9ab03cbd55e3b27f5e2ee69bff",
+  "pages": [
+    {
+      "page": 1,
+      "sha256": "f07cb13d8496bb1263c202959479dc6033970b9b8d45e59f1fb4b0a26c47af12",
+      "observation": "主角双手各举相同青绿长牌站在宽门与高窄门之间疑惑，宽门内深青座椅。",
+      "physical_evidence": "双脚平贴地面，双手各捏一牌真实接触。"
+    },
+    {
+      "page": 2,
+      "sha256": "71eb6a1ce1a6627aa0c5daec73ff79b948b2e891aec7de68391c977216ec0254",
+      "observation": "监督在宽门旁摊手示意红座椅，主角双手扶蓝布推车站在高窄门旁。",
+      "physical_evidence": "两人双脚落地，双手握推车把手。"
+    },
+    {
+      "page": 3,
+      "sha256": "0b6c1e97a3ce45690aba7af4b560a4d4c2a90f110419574f47bf03735bebe81d",
+      "observation": "主角踮脚挂第二块相同青绿牌，红排队绳横在右门前，监督旁观。",
+      "physical_evidence": "一脚平贴一脚踮起均落地，手扶墙挂牌。"
+    },
+    {
+      "page": 4,
+      "sha256": "48c60b17d819c678e243fca067a91c4cd389a8ab374e1a3376de28887a6d369a",
+      "observation": "主角双手推高窄门关严，光楔漏到深青座椅，监督坐着捂耳皱眉。",
+      "physical_evidence": "双脚落地，双手压门与把手；监督坐姿有座椅支撑。"
+    },
+    {
+      "page": 5,
+      "sha256": "c516164c243a7369eb97e93b33bbf9335500f162f2e02e315abe021ece5f12da",
+      "observation": "主角双手推深蓝箱推车被红绳挡住，监督在旁指着绳。",
+      "physical_evidence": "双脚落地呈推车步态，双手握把。"
+    },
+    {
+      "page": 6,
+      "sha256": "8c164ca7c1bb1c126529d75a8c6b5153e8340addb05aec21b412e1f5d556f7d2",
+      "observation": "主角双手分示宽门红座椅与高窄门旁小推车，红绳卷在脚边。",
+      "physical_evidence": "双脚平贴地面，双手摊开无悬浮。"
+    },
+    {
+      "page": 7,
+      "sha256": "bcabd42d76ba79f2e1759f575899c6d5694359cf40f0558ea4d1e4c30295d282",
+      "observation": "主角举青绿圆牌、监督举赭黄方牌分别挂两门，坡道扶手与绿等候垫、门内推车。",
+      "physical_evidence": "两人双脚落地，手举牌真实接触。"
+    },
+    {
+      "page": 8,
+      "sha256": "8db2ff570c5a34ae6fa180bdc39f5839d65ed63312b684134e76867f1b37629c",
+      "observation": "主角双手捧深青无字书讲述，监督倾听，方牌圆牌分挂两门上方。",
+      "physical_evidence": "两人双脚落地，双手捧书稳定。"
+    },
+    {
+      "page": 9,
+      "sha256": "29f978156d02050cdb1c452e59ccbe477a7e25fec6965d6e2da8fb060dda3e19",
+      "observation": "主角扶关严高窄门把手，监督站在绿等候垫上朝半开宽门张望。",
+      "physical_evidence": "两人双脚落地，手握把手真实。"
+    },
+    {
+      "page": 10,
+      "sha256": "a3adb0197b6c6829330d51209212c2f424f090f261a792ff6d821a53c51faf3a",
+      "observation": "主角双手分示圆牌宽门座椅坡道与方牌高窄门，监督抱夹板微笑。",
+      "physical_evidence": "双脚平贴地面，双手摊开示意。"
+    }
+  ],
+  "transitions": [
+    {
+      "from": 1,
+      "to": 2,
+      "observation": "同名照抄之问→观众宽门器材高窄门对象分清。"
+    },
+    {
+      "from": 2,
+      "to": 3,
+      "observation": "对象分清→同牌同绳统一管法。"
+    },
+    {
+      "from": 3,
+      "to": 4,
+      "observation": "统一管法→开场漏光漏声时刻失败。"
+    },
+    {
+      "from": 4,
+      "to": 5,
+      "observation": "时刻失败→排队绳挡推车路径失败。"
+    },
+    {
+      "from": 5,
+      "to": 6,
+      "observation": "两次失败→谁过怎么过何时过三问。"
+    },
+    {
+      "from": 6,
+      "to": 7,
+      "observation": "三问重分类→圆牌方牌分开规矩。"
+    },
+    {
+      "from": 7,
+      "to": 8,
+      "observation": "分开规矩→《矛盾论》第三部分意译。"
+    },
+    {
+      "from": 8,
+      "to": 9,
+      "observation": "来源提醒→演出开始两门各按规矩验证。"
+    },
+    {
+      "from": 9,
+      "to": 10,
+      "observation": "验证通过→同名只是起点兑现。"
+    }
+  ],
+  "criteria": {
+    "depth": {
+      "status": "passed",
+      "evidence": "同名对照、统一管法、漏光与挡车两次失败、三问重分类、分开规矩、开场验证层层推进，非口号。"
+    },
+    "hook": {
+      "status": "passed",
+      "evidence": "首图两扇门同名与照抄之问、双手相同牌同屏，选定钩子与plan一致。"
+    },
+    "payoff": {
+      "status": "passed",
+      "evidence": "末页圆牌方牌分示两门，同名只是起点先问关系兑现。"
+    },
+    "anatomy": {
+      "status": "passed",
+      "evidence": "逐页头颈肩臂躯干骨盆膝脚朝向协调，无扭曲肢体。"
+    },
+    "physical": {
+      "status": "passed",
+      "evidence": "双脚落地、手物真实接触、无悬浮无水面站人，坐姿有座椅支撑。"
+    },
+    "continuity": {
+      "status": "passed",
+      "evidence": "两扇门、相同牌、圆牌方牌、推车、排队绳、等候垫跨页身份基本一致，小偏差见defects。"
+    },
+    "typography": {
+      "status": "passed",
+      "evidence": "final逐页文案与plan逐字一致，无错字溢出，图内无文字数字。"
+    },
+    "novelty": {
+      "status": "passed",
+      "evidence": "社区小剧场双入口载体避开最近5期，核心机制与近义题已区分。"
+    }
+  },
+  "defects": [
+    {
+      "status": "closed",
+      "resolution": "无返修。小偏差如实记录：第2/6页座椅为红色、第2页监督明显高于主角且多工牌夹板、推车为蓝布覆盖非幕布箱；第3页两门宽窄接近、排队绳只横右门前、多监督旁观；第4页门上提前出现圆方标记；第5页多监督指绳、门上有圆标记；第6页推车变为小置物车；第7页门内推车载纸箱非深蓝箱、坡道较小；第8/9页两门左右位置与前页互换但圆牌始终对应观众门、方牌对应器材门；第10页圆牌在门扇上、监督抱夹板。均非硬伤。"
+    }
+  ],
+  "platform_preview": "pending",
+  "music_audition": "pending",
+  "published": false
+}

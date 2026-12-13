@@ -1,0 +1,426 @@
+{
+ "id": "HXM-CLOUD-MAO-DOT-066",
+ "title": "只追成功那一次，最有用的差别被漏掉了",
+ "source_topic_id": "MAO-DOT-066",
+ "status": "draft",
+ "editorial": {
+  "topic_key": "MAO-DOT-066",
+  "reader_problem": "只研究想解释的结果出现时，无法辨认真正差异",
+  "central_claim": "把结果出现与未出现的可比情形一起观察，寻找值得进一步查的条件",
+  "mechanism": "社区种子站育苗角：主角只问出苗盆怎么照料，答案全是浇水；可没出苗盆也天天浇水，两边都做的事解释不了差别。把两盆并置、同批贴纸保留，逐项排除相同的浇水与光照，差别浮现为种子存放时间不同；这只是新问题不是结论。研究一种结果时同时找一个没发生的可比情形，比较用来缩小解释范围。",
+  "transfer": "研究任何结果时，同时找一个没发生的可比情形并置观察：先排除两边都有的做法，再看剩下的差别，把差别当待查条件而不是现成结论。",
+  "boundary": "不等同正式科学实验，物种和时间因素需专业核验；一组盆不能宣布因果，种子新旧只是待查条件；现代对照说法是编辑应用，不冒充原著原话。",
+  "content_positioning": {
+   "primary_pillar": "阅读与经典启发",
+   "secondary_pillars": [
+    "工作方法",
+    "调查研究"
+   ],
+   "growth_problem": "只研究想解释的结果出现时，无法辨认真正差异。",
+   "reader_change": "从只问成功那一次找秘诀，转到把没发生的可比情形摆到一起、排除共同做法再找差别。",
+   "positive_value_evidence": "第2页没出苗也浇水、第3页共同事解释不了差别、第5页排除浇水光照、第6页种子存放差别、第9页先找没发生的。"
+  },
+  "tag_selection": [
+   {
+    "tag": "毛选",
+    "evidence": "第8页《反对本本主义》意译"
+   },
+   {
+    "tag": "调查研究",
+    "evidence": "两边并置对照全篇"
+   },
+   {
+    "tag": "工作方法",
+    "evidence": "排除相同项、差别作待查条件"
+   }
+  ]
+ },
+ "scenes": [
+  {
+   "id": "A",
+   "types": "社区种子站育苗角",
+   "world": "室内育苗角：低木育苗架与记录台，陶土盆、浇水壶、窗光，干地面无水面。"
+  },
+  {
+   "id": "B",
+   "types": "种子站小桌区",
+   "world": "小桌上新旧两包无字种子袋、放大镜、无字夹板。"
+  }
+ ],
+ "props": [
+  {
+   "id": "partner",
+   "identity": "同伴：栗色低马尾、浅灰蓝衬衫、深灰长裤，短身卡通"
+  },
+  {
+   "id": "sprout_pot",
+   "identity": "出苗陶土盆：两片绿叶，盆身同色圆形贴纸"
+  },
+  {
+   "id": "bare_pot",
+   "identity": "未出苗陶土盆：湿润深色土面无绿芽，盆身同色圆形贴纸"
+  },
+  {
+   "id": "watering_can",
+   "identity": "深青色浇水壶"
+  },
+  {
+   "id": "clipboard",
+   "identity": "无字夹板，只有抽象圆点横线"
+  },
+  {
+   "id": "seed_bags",
+   "identity": "一包崭新饱满无字种子袋与一包褪色卷边旧种子袋"
+  },
+  {
+   "id": "source_book",
+   "identity": "无字深青色书"
+  }
+ ],
+ "pages": [
+  {
+   "page": 1,
+   "lines": [
+    "我只问出苗的那盆，",
+    "答案全是浇水。"
+   ],
+   "scene_id": "A",
+   "scene": "社区种子站育苗角：赭黄卫衣主角蹲在低育苗架前，一手指向一盆冒出两片绿叶的陶土盆，抬头向站着的同伴发问；同伴提着浇水壶点头。恰好两个人、一盆出苗盆、一个浇水壶、无文字无数字。",
+   "reader_gain": "钩子：只问成功那盆、答案全是浇水，读者想知道这答案靠不靠谱。",
+   "next_reason": "没出苗的难道没浇？",
+   "deletion_cost": "删掉失去具体问题与钩子。",
+   "protagonist_visible": true,
+   "props": [
+    "partner",
+    "sprout_pot",
+    "watering_can"
+   ]
+  },
+  {
+   "page": 2,
+   "lines": [
+    "可没出苗的那盆，",
+    "也天天浇水。"
+   ],
+   "scene_id": "A",
+   "scene": "同一育苗角：赭黄卫衣主角双手捧一盆只有湿润深色土面、没有任何绿芽的陶土盆，表情困惑；脚边放浇水壶。恰好一个人、一盆未出苗盆、一个浇水壶、无绿芽、无文字无数字。",
+   "reader_gain": "前3页收获一：没出苗的也浇了，浇水这个答案当场失效。",
+   "next_reason": "那差别到底在哪？",
+   "deletion_cost": "删掉失去对照与答案失效。",
+   "protagonist_visible": true,
+   "props": [
+    "bare_pot",
+    "watering_can"
+   ]
+  },
+  {
+   "page": 3,
+   "lines": [
+    "两边都做的事，",
+    "解释不了差别。"
+   ],
+   "scene_id": "A",
+   "scene": "育苗角记录台前：左边出苗盆、右边未出苗盆并排放在台面，赭黄卫衣主角站在台后双手摊向两盆，浇水壶放在两盆正中间。恰好一个人、两盆、一个浇水壶、无文字无数字。",
+   "reader_gain": "前3页收获二：机制点明，共同做法不能解释结果差别。",
+   "next_reason": "该从哪里找差别？",
+   "deletion_cost": "删掉失去核心判断。",
+   "protagonist_visible": true,
+   "props": [
+    "sprout_pot",
+    "bare_pot",
+    "watering_can"
+   ]
+  },
+  {
+   "page": 4,
+   "lines": [
+    "先把两边摆到",
+    "一起看。"
+   ],
+   "scene_id": "A",
+   "scene": "并列育苗架：赭黄卫衣主角站在两层木架前，把出苗盆与未出苗盆并排放在同一层，两盆盆身都贴同色圆形贴纸，主角一手扶盆一手拿无字夹板。恰好一个人、两盆、一个夹板、无文字无数字。",
+   "reader_gain": "中段增量：方法第一步，可比情形并置、同批标识保留。",
+   "next_reason": "摆一起后先看什么？",
+   "deletion_cost": "删掉失去并置对照的动作。",
+   "protagonist_visible": true,
+   "props": [
+    "sprout_pot",
+    "bare_pot",
+    "clipboard"
+   ]
+  },
+  {
+   "page": 5,
+   "lines": [
+    "浇水一样，",
+    "光照也一样。"
+   ],
+   "scene_id": "A",
+   "scene": "窗边育苗架：出苗盆与未出苗盆并排在同一层，窗外阳光同时照到两盆，赭黄卫衣主角站在架旁一手指向窗光、一手指向两盆。恰好一个人、两盆、一扇窗、无文字无数字。",
+   "reader_gain": "中段增量：逐项排除相同条件，浇水与光照都不是差别。",
+   "next_reason": "还剩下什么不一样？",
+   "deletion_cost": "删掉失去排除相同项的过程。",
+   "protagonist_visible": true,
+   "props": [
+    "sprout_pot",
+    "bare_pot"
+   ]
+  },
+  {
+   "page": 6,
+   "lines": [
+    "不一样的，是种子",
+    "放了多久。"
+   ],
+   "scene_id": "B",
+   "scene": "种子站小桌：赭黄卫衣主角坐在桌前，左手边一包崭新饱满的无字种子袋，右手边一包褪色卷边、封口松开的旧种子袋，主角双手各指一包对比。恰好一个人、一张桌子、两包种子袋、无文字无数字。",
+   "reader_gain": "中段增量：差别浮现，种子存放时间不同，成为待查条件。",
+   "next_reason": "这就能断定是种子的事吗？",
+   "deletion_cost": "删掉失去差别变量的发现。",
+   "protagonist_visible": true,
+   "props": [
+    "seed_bags"
+   ]
+  },
+  {
+   "page": 7,
+   "lines": [
+    "这还不是结论，",
+    "只是新问题。"
+   ],
+   "scene_id": "B",
+   "scene": "种子站小桌：赭黄卫衣主角一手拿放大镜看旧种子袋里的种子，一手在无字夹板上记录，桌上放新种子袋，表情认真不下结论。恰好一个人、两包种子袋、一个放大镜、一个夹板、无文字无数字。",
+   "reader_gain": "中段增量：边界，比较只缩小解释范围，不凭一组盆宣布因果。",
+   "next_reason": "这个看法从哪来？",
+   "deletion_cost": "删掉失去不妄下结论的边界。",
+   "protagonist_visible": true,
+   "props": [
+    "seed_bags",
+    "clipboard"
+   ]
+  },
+  {
+   "page": 8,
+   "lines": [
+    "读《反对本本主义》，",
+    "只听一面易出错。"
+   ],
+   "scene_id": "A",
+   "scene": "育苗角：赭黄卫衣主角双手捧无字深青书向同伴讲述，同伴倾听，背景育苗架上有出苗盆与未出苗盆并排。恰好两个人、一本书、两盆、无文字无数字。",
+   "reader_gain": "来源页：《反对本本主义》调查技术中只凭一面经验容易犯错误的意译。",
+   "next_reason": "用到日常该怎么做？",
+   "deletion_cost": "删掉失去来源锚点。",
+   "protagonist_visible": true,
+   "props": [
+    "partner",
+    "sprout_pot",
+    "bare_pot",
+    "source_book"
+   ]
+  },
+  {
+   "page": 9,
+   "lines": [
+    "下次研究结果，先找",
+    "一个没发生的。"
+   ],
+   "scene_id": "A",
+   "scene": "育苗角记录台：赭黄卫衣主角把出苗盆与未出苗盆并排摆上台面，给两盆贴同色圆形贴纸，旁边放无字夹板。恰好一个人、两盆、一个夹板、无文字无数字。",
+   "reader_gain": "中段增量：可迁移方法，研究结果时先找没发生的可比情形。",
+   "next_reason": "最后差别到底在哪里？",
+   "deletion_cost": "删掉失去可执行的方法。",
+   "protagonist_visible": true,
+   "props": [
+    "sprout_pot",
+    "bare_pot",
+    "clipboard"
+   ]
+  },
+  {
+   "page": 10,
+   "lines": [
+    "差别不在成功那盆里，",
+    "在两盆之间。"
+   ],
+   "scene_id": "A",
+   "scene": "育苗角：赭黄卫衣主角蹲在出苗盆与未出苗盆正中间，左右手各轻扶一盆，抬头微笑看向观众，浇水壶放在一旁。恰好一个人、两盆、一个浇水壶、无文字无数字。",
+   "reader_gain": "末页兑现：差别在两盆之间，回应首图只问成功那盆的问题。",
+   "next_reason": "末页收束，读者带走找没发生情形的行动。",
+   "deletion_cost": "删掉失去兑现与行动收束。",
+   "protagonist_visible": true,
+   "props": [
+    "sprout_pot",
+    "bare_pot",
+    "watering_can"
+   ]
+  }
+ ],
+ "story_review": {
+  "status": "passed",
+  "manual_read": true,
+  "hook_candidates": [
+   {
+    "id": "A",
+    "lines": [
+     "我只问出苗的那盆，",
+     "答案全是浇水。"
+    ],
+    "why": "事件型：只问成功者、答案单一，读者立刻想问没出苗的难道没浇，不剧透对照。"
+   },
+   {
+    "id": "B",
+    "lines": [
+     "出苗的秘诀是浇水？",
+     "没出苗的也浇了。"
+    ],
+    "why": "对照完整但首图说破第2页反转，悬念被提前消耗。"
+   },
+   {
+    "id": "C",
+    "lines": [
+     "成功那盆藏着答案，",
+     "失败那盆只是陪衬。"
+    ],
+    "why": "判断先行像口号，且正是要纠正的错误信念，易误读。"
+   }
+  ],
+  "selected_hook_id": "A",
+  "beats": [
+   {
+    "page": 1,
+    "reader_gain": "钩子：只问成功那盆、答案全是浇水，读者想知道这答案靠不靠谱。",
+    "next_reason": "没出苗的难道没浇？",
+    "deletion_cost": "删掉失去具体问题与钩子。"
+   },
+   {
+    "page": 2,
+    "reader_gain": "前3页收获一：没出苗的也浇了，浇水这个答案当场失效。",
+    "next_reason": "那差别到底在哪？",
+    "deletion_cost": "删掉失去对照与答案失效。"
+   },
+   {
+    "page": 3,
+    "reader_gain": "前3页收获二：机制点明，共同做法不能解释结果差别。",
+    "next_reason": "该从哪里找差别？",
+    "deletion_cost": "删掉失去核心判断。"
+   },
+   {
+    "page": 4,
+    "reader_gain": "中段增量：方法第一步，可比情形并置、同批标识保留。",
+    "next_reason": "摆一起后先看什么？",
+    "deletion_cost": "删掉失去并置对照的动作。"
+   },
+   {
+    "page": 5,
+    "reader_gain": "中段增量：逐项排除相同条件，浇水与光照都不是差别。",
+    "next_reason": "还剩下什么不一样？",
+    "deletion_cost": "删掉失去排除相同项的过程。"
+   },
+   {
+    "page": 6,
+    "reader_gain": "中段增量：差别浮现，种子存放时间不同，成为待查条件。",
+    "next_reason": "这就能断定是种子的事吗？",
+    "deletion_cost": "删掉失去差别变量的发现。"
+   },
+   {
+    "page": 7,
+    "reader_gain": "中段增量：边界，比较只缩小解释范围，不凭一组盆宣布因果。",
+    "next_reason": "这个看法从哪来？",
+    "deletion_cost": "删掉失去不妄下结论的边界。"
+   },
+   {
+    "page": 8,
+    "reader_gain": "来源页：《反对本本主义》调查技术中只凭一面经验容易犯错误的意译。",
+    "next_reason": "用到日常该怎么做？",
+    "deletion_cost": "删掉失去来源锚点。"
+   },
+   {
+    "page": 9,
+    "reader_gain": "中段增量：可迁移方法，研究结果时先找没发生的可比情形。",
+    "next_reason": "最后差别到底在哪里？",
+    "deletion_cost": "删掉失去可执行的方法。"
+   },
+   {
+    "page": 10,
+    "reader_gain": "末页兑现：差别在两盆之间，回应首图只问成功那盆的问题。",
+    "next_reason": "末页收束，读者带走找没发生情形的行动。",
+    "deletion_cost": "删掉失去兑现与行动收束。"
+   }
+  ],
+  "depth_review": {
+   "default_belief": "想知道为什么成功，就只研究成功的那一次，照着它的做法学；没发生的那次没有信息。",
+   "mechanism": "两边都浇水、光照也一样，共同做法在逻辑上解释不了结果差别；只看成功者会把共同点误认成原因。把发生与未发生的可比情形并置，排除相同项，剩下的差别（种子存放时间）才成为值得进一步查的条件；比较缩小解释范围，不直接宣布因果。",
+   "evidence_chain": [
+    {
+     "pages": [
+      1,
+      2,
+      3
+     ],
+     "observation": "只问出苗盆答案全是浇水；没出苗盆也天天浇；两盆并置浇水壶居中。",
+     "inference": "共同做法解释不了差别，单看成功者定位不了原因。"
+    },
+    {
+     "pages": [
+      4,
+      5,
+      6,
+      7,
+      9
+     ],
+     "observation": "两盆同架同贴纸并置；浇水光照相同被排除；种子存放时间不同浮现；放大镜核查不下结论；方法页先找没发生的。",
+     "inference": "并置对照排除相同项、留下待查差别，结论范围诚实。"
+    }
+   ],
+   "transfer_test": {
+    "different_context": "复盘一次活动成功、学习方法有效、店铺某天爆单等只想追成功样本的场合。",
+    "application": "同时找一个没发生的可比情形并置，先划掉两边都有的做法，再查剩下的差别。"
+   },
+   "boundary": "一组对照不等于正式实验，不宣布因果；物种与时间因素需专业核验；差别只是待查条件。"
+  },
+  "page_budget": {
+   "page_count": 10,
+   "why_this_length": "钩子、对照失效、核心判断、并置、排除相同项、差别浮现、边界、来源、方法、兑现各需一页，10页闭合。",
+   "merge_check": "浇水与光照相同合并一页排除；并置与贴标识合并一页，不拆页。",
+   "expansion_check": "再加页只能重复浇水或摆盆动作，无新增认识，故不扩。"
+  },
+  "visual_world_note": "社区种子站育苗角（并列育苗架、陶土盆、浇水壶、新旧种子袋），避开最近5期061租物访谈区、062陶艺取坯架、063自习室汇总长桌、064小剧场双入口门厅、065共享维修角洞洞板工具墙；无水面。"
+ },
+ "published": false,
+ "visual_world": {
+  "world_key": "community_seed_station_seedling_corner_paired_clay_pots",
+  "event_key": "only_asked_sprouted_pot_watering_both_sides_seed_age_difference",
+  "primary_setting": "社区种子站育苗角：只问出苗盆答案全是浇水，没出苗盆也天天浇；两盆并置排除相同浇水光照，种子存放时间差别浮现，差别在两盆之间",
+  "core_props": [
+   "出苗陶土盆",
+   "未出苗陶土盆",
+   "深青浇水壶",
+   "并列育苗架",
+   "新旧种子袋",
+   "无字夹板"
+  ],
+  "composition_signatures": [
+   "蹲架前指出苗盆问同伴",
+   "捧未出苗盆困惑",
+   "站两盆后摊手壶居中",
+   "同层并排两盆贴贴纸",
+   "指窗光两盆同照",
+   "坐桌前对比新旧种子袋",
+   "放大镜看旧种子记录",
+   "捧深青书向同伴讲述",
+   "记录台并排两盆贴纸",
+   "蹲两盆中间各扶一盆"
+  ]
+ },
+ "series_id": "HXM-MAO-CARTOON-V1",
+ "character_id": "CHAR-XIAOHE-CARTOON-V1",
+ "narrative_mode": "multi_scene_explanatory_visual_metaphors",
+ "primary_source": {
+  "id": "S01",
+  "title": "反对本本主义",
+  "url": "https://www.marxists.org/chinese/maozedong/marxist.org-chinese-mao-193005.htm",
+  "volume": 1,
+  "date": "1930-05",
+  "locator": "第七部分调查的技术：讨论式调查、只凭一面经验容易犯错误（总账概括为对调查对象与事实作比较；意译概括，非逐字引文）"
+ }
+}

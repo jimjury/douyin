@@ -1,0 +1,159 @@
+{
+ "status": "passed",
+ "actual_images_viewed": true,
+ "reviewed_at_utc": "2026-12-13T10:43:17.646014+00:00",
+ "plan_sha256": "876ab951417b9081f0e7e26061e075a4875cc08275d7928c158ce210dcdc3b7a",
+ "manifest_sha256": "2b2ca47a2da1ccfb2b60ffb441d308e0ee57038937afc32829c9579fc319c5f6",
+ "pages": [
+  {
+   "page": 1,
+   "sha256": "740222434750d54546aafa072028c14414b796673e085e22787bdb24160321aa",
+   "observation": "主角蹲架前指出苗盆向同伴发问，同伴提浇水壶。",
+   "physical_evidence": "两人双脚平贴地面，手指向盆、双手握壶把真实接触。"
+  },
+  {
+   "page": 2,
+   "sha256": "895200a40827c4828992f16afaab9a98dc7ea1f350c173d4708e808e008888bd",
+   "observation": "主角双手捧未出苗盆困惑，脚边浇水壶，背景育苗架多盆。",
+   "physical_evidence": "双脚平贴地面，双手捧盆两侧。"
+  },
+  {
+   "page": 3,
+   "sha256": "e110ff9282380b15ef5de67b85dc6e24fb233d1d569096386a6b7ba28c246057",
+   "observation": "主角站记录台后双手摊向左右两盆，浇水壶居中。",
+   "physical_evidence": "双脚落地，摊手示意无悬浮。"
+  },
+  {
+   "page": 4,
+   "sha256": "d2fe0c02c1a2a0391af7a0f62bcd5f5e89bf58e877b67ae5a2b00391aca016ed",
+   "observation": "主角扶出苗盆沿拿夹板，两盆同层并排同色圆贴纸。",
+   "physical_evidence": "双脚平贴地面，一手扶盆一手握夹板。"
+  },
+  {
+   "page": 5,
+   "sha256": "4b1da7c94fa061991dc61faf01b7ab1cd7ae6a96df0751f1cf9f6fdca0cce755",
+   "observation": "主角一手指窗光一手指两盆，两盆同架同照阳光。",
+   "physical_evidence": "双脚落地，双手指向明确。"
+  },
+  {
+   "page": 6,
+   "sha256": "b737bc0460498a21bea2fb9cd63f75b18db86f00f6677e64ecc950ada2c5a1bd",
+   "observation": "主角坐桌前指旧种子袋、扶新种子袋对比。",
+   "physical_evidence": "坐姿有椅支撑双脚落地，手触袋身。"
+  },
+  {
+   "page": 7,
+   "sha256": "f98a1aaad03861d36dc4fe25411a49356bb78bce0d98adf72aeb67944ba2a357",
+   "observation": "主角坐桌前放大镜看夹板与种子，新旧种子袋在桌上。",
+   "physical_evidence": "坐凳支撑双脚落地，一手握放大镜一手扶夹板。"
+  },
+  {
+   "page": 8,
+   "sha256": "89af62024179061997cce2508970ddc714c9750f56393e8272fca9763ae630e5",
+   "observation": "主角捧深青书向同伴讲述，背景两盆并排。",
+   "physical_evidence": "两人双脚落地，双手捧书。"
+  },
+  {
+   "page": 9,
+   "sha256": "43d52e46abae080f8496a99ad24ce550d8e436b25340df48d15ceed540572f9a",
+   "observation": "主角拿夹板指未出苗盆贴纸，出苗盆在旁同贴纸。",
+   "physical_evidence": "双脚平贴地面，一手握夹板一手指贴纸。"
+  },
+  {
+   "page": 10,
+   "sha256": "b28260d418a884876593fee274588162ed1eba0e9924aa661b379bf3d2d6f55d",
+   "observation": "主角蹲两盆中间各扶一盆，浇水壶在旁。",
+   "physical_evidence": "蹲姿双脚平贴地面不踩盆，双手扶盆沿。"
+  }
+ ],
+ "transitions": [
+  {
+   "from": 1,
+   "to": 2,
+   "observation": "只问出苗→没出苗也浇水，答案失效。"
+  },
+  {
+   "from": 2,
+   "to": 3,
+   "observation": "对照→共同事解释不了差别。"
+  },
+  {
+   "from": 3,
+   "to": 4,
+   "observation": "判断→两边摆到一起看。"
+  },
+  {
+   "from": 4,
+   "to": 5,
+   "observation": "并置→浇水光照相同排除。"
+  },
+  {
+   "from": 5,
+   "to": 6,
+   "observation": "排除相同项→种子存放差别浮现。"
+  },
+  {
+   "from": 6,
+   "to": 7,
+   "observation": "差别→只是新问题不下结论。"
+  },
+  {
+   "from": 7,
+   "to": 8,
+   "observation": "边界→《反对本本主义》来源。"
+  },
+  {
+   "from": 8,
+   "to": 9,
+   "observation": "来源→先找没发生的方法。"
+  },
+  {
+   "from": 9,
+   "to": 10,
+   "observation": "方法→差别在两盆之间兑现。"
+  }
+ ],
+ "criteria": {
+  "depth": {
+   "status": "passed",
+   "evidence": "浇水答案失效、共同事解释不了差别、并置排除相同项、种子差别、只是新问题层层推进，非口号。"
+  },
+  "hook": {
+   "status": "passed",
+   "evidence": "首图只问出苗盆与同伴提浇水壶同屏，选定钩子与plan一致。"
+  },
+  "payoff": {
+   "status": "passed",
+   "evidence": "末页蹲两盆之间各扶一盆，差别在两盆之间兑现。"
+  },
+  "anatomy": {
+   "status": "passed",
+   "evidence": "逐页头颈肩臂躯干骨盆膝脚朝向协调，无扭曲肢体。"
+  },
+  "physical": {
+   "status": "passed",
+   "evidence": "双脚落地、手物真实接触、无悬浮无水面，蹲坐有支撑，脚不踩土盆。"
+  },
+  "continuity": {
+   "status": "passed",
+   "evidence": "出苗盆、未出苗盆、浇水壶、夹板、新旧种子袋跨页身份基本一致，小偏差见defects。"
+  },
+  "typography": {
+   "status": "passed",
+   "evidence": "final逐页文案与plan逐字一致，无错字溢出，图内无文字数字。"
+  },
+  "novelty": {
+   "status": "passed",
+   "evidence": "社区种子站育苗角载体避开最近5期，核心机制与近义题已区分。"
+  }
+ },
+ "defects": [
+  {
+   "status": "closed",
+   "resolution": "无返修。小偏差如实记录：第1页背景多绿植、主角蹲姿贴低架；第2/4页背景多盆与育苗盘；第6页种子袋偏纸袋感、视线未落袋上；第7页种子袋与夹板多芽形图标；第8页左背景多小盆栽；第9页两盆左右与plan互换。均非硬伤。"
+  }
+ ],
+ "platform_preview": "pending",
+ "music_audition": "pending",
+ "published": false
+}

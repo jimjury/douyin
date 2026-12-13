@@ -2966,7 +2966,7 @@
       "boundary": "观察需获许可，不擅闯限制区域，不替专业认证",
       "difference": "以本题的问题→判断关系与全库复核；具体场景只作载体，采用时须记录实际近义对比与新增认识，不以换物或加毛选标签代替去重。",
       "source": "09_系列/毛选解读_卡通青年/04_主题稿/续批50篇毛选主题_吸引力升级.md",
-      "status": "draft_available",
+      "status": "candidate_unpublished",
       "batch_id": "B03-20261211-RETENTION",
       "opening_seed": [
         "介绍里只要三步，他走到第二步却找不到出口",
@@ -2976,7 +2976,9 @@
       "payoff": "听完流程后请求做一次实际走查，并记下停顿在哪里",
       "visual_seed": "开放展馆取件路线→转角导引区→领取窗口",
       "physical_risks": "路口不临水，不用翻栏跨障碍",
-      "production_review_status": "not_started"
+      "production_review_status": "not_started",
+      "claimed_by": "dot-mao",
+      "work_id": "HXM-CLOUD-MAO-DOT-062"
     },
     {
       "id": "MAO-DOT-063",
@@ -2991,7 +2993,7 @@
       "boundary": "案例为虚构服务调查，不把未访者视为拒绝合作",
       "difference": "以本题的问题→判断关系与全库复核；具体场景只作载体，采用时须记录实际近义对比与新增认识，不以换物或加毛选标签代替去重。",
       "source": "09_系列/毛选解读_卡通青年/04_主题稿/续批50篇毛选主题_吸引力升级.md",
-      "status": "draft_available",
+      "status": "candidate_unpublished",
       "batch_id": "B03-20261211-RETENTION",
       "opening_seed": [
         "表格精美，空格却全被填成了零",
@@ -3001,7 +3003,9 @@
       "payoff": "引用一张表前问：每一类值从哪里来，缺失怎样处理",
       "visual_seed": "社区借阅需求登记窗→原始收集夹→补问投递位",
       "physical_risks": "不露真实个人资料，表格排字且空值零值清楚分开",
-      "production_review_status": "not_started"
+      "production_review_status": "not_started",
+      "claimed_by": "dot-mao",
+      "work_id": "HXM-CLOUD-MAO-DOT-063"
     },
     {
       "id": "MAO-DOT-064",
@@ -3016,7 +3020,7 @@
       "boundary": "现代功能分类不能替代原著社会历史论证",
       "difference": "以本题的问题→判断关系与全库复核；具体场景只作载体，采用时须记录实际近义对比与新增认识，不以换物或加毛选标签代替去重。",
       "source": "09_系列/毛选解读_卡通青年/04_主题稿/续批50篇毛选主题_吸引力升级.md",
-      "status": "draft_available",
+      "status": "candidate_unpublished",
       "batch_id": "B03-20261211-RETENTION",
       "opening_seed": [
         "两扇门都叫入口，一扇供进人，一扇只供器材",
@@ -3026,7 +3030,9 @@
       "payoff": "遇到同类问题先核用途、对象与约束是否真的相同",
       "visual_seed": "微型剧院双入口外→器材通道→观众入口远景",
       "physical_risks": "明确模拟场地，通道不能混画为同一门",
-      "production_review_status": "not_started"
+      "production_review_status": "not_started",
+      "claimed_by": "dot-mao",
+      "work_id": "HXM-CLOUD-MAO-DOT-064"
     },
     {
       "id": "MAO-DOT-065",
@@ -3041,7 +3047,7 @@
       "boundary": "不得偷偷监控，使用知情同意与非侵入性记录",
       "difference": "本批前者看观察介入改变实际行为，后者看关系压力改变口头评价，两者不得都只画匿名反馈。",
       "source": "09_系列/毛选解读_卡通青年/04_主题稿/续批50篇毛选主题_吸引力升级.md",
-      "status": "draft_available",
+      "status": "candidate_unpublished",
       "batch_id": "B03-20261211-RETENTION",
       "opening_seed": [
         "检查那天人人归位，平时却总有人找不到工具",
@@ -3054,7 +3060,9 @@
       "production_review_status": "not_started",
       "nearby_topic_ids": [
         "DOT-080"
-      ]
+      ],
+      "claimed_by": "dot-mao",
+      "work_id": "HXM-CLOUD-MAO-DOT-065"
     },
     {
       "id": "MAO-DOT-066",
@@ -3069,7 +3077,7 @@
       "boundary": "不等同正式科学实验，物种和时间因素需专业核验",
       "difference": "以本题的问题→判断关系与全库复核；具体场景只作载体，采用时须记录实际近义对比与新增认识，不以换物或加毛选标签代替去重。",
       "source": "09_系列/毛选解读_卡通青年/04_主题稿/续批50篇毛选主题_吸引力升级.md",
-      "status": "draft_available",
+      "status": "candidate_unpublished",
       "batch_id": "B03-20261211-RETENTION",
       "opening_seed": [
         "他只问出苗的盆怎么照料，答案全是浇水",
@@ -3079,7 +3087,9 @@
       "payoff": "研究一种结果时，同时找一个没发生的可比情形",
       "visual_seed": "种子科普馆→并列育苗架→记录对照窗",
       "physical_risks": "同批标识保留，生长用时间跳切，脚不踩土盆",
-      "production_review_status": "not_started"
+      "production_review_status": "not_started",
+      "claimed_by": "dot-mao",
+      "work_id": "HXM-CLOUD-MAO-DOT-066"
     },
     {
       "id": "MAO-DOT-067",
@@ -3094,7 +3104,7 @@
       "boundary": "不在未经独立性检验时相乘概率，不把原著说成现代概率理论",
       "difference": "旧翻译稿防可能变确定；本题已改为多必要前提共同成立，不能用单环节把握担保整链。",
       "source": "09_系列/毛选解读_卡通青年/04_主题稿/续批50篇毛选主题_吸引力升级.md",
-      "status": "draft_available",
+      "status": "candidate_unpublished",
       "batch_id": "B03-20261211-RETENTION",
       "opening_seed": [
         "场地说大概能借，器材说大概能到，他却宣布一切确定",
@@ -3107,7 +3117,9 @@
       "production_review_status": "not_started",
       "nearby_topic_ids": [
         "DOT-012"
-      ]
+      ],
+      "claimed_by": "dot-mao",
+      "work_id": "HXM-CLOUD-MAO-DOT-067"
     },
     {
       "id": "MAO-DOT-068",
@@ -3122,7 +3134,7 @@
       "boundary": "深访个案不能代表总体，之后仍需检验适用范围",
       "difference": "以本题的问题→判断关系与全库复核；具体场景只作载体，采用时须记录实际近义对比与新增认识，不以换物或加毛选标签代替去重。",
       "source": "09_系列/毛选解读_卡通青年/04_主题稿/续批50篇毛选主题_吸引力升级.md",
-      "status": "draft_available",
+      "status": "candidate_unpublished",
       "batch_id": "B03-20261211-RETENTION",
       "opening_seed": [
         "他盖满一排到访章，却答不出物品为何总卡在中途",
@@ -3132,7 +3144,9 @@
       "payoff": "选一个关键链条跟完整，再问其他地方是否也成立",
       "visual_seed": "非营利图书流转点→分拣架→领取出口",
       "physical_risks": "书标与数量连续，切换别处用明确新场景",
-      "production_review_status": "not_started"
+      "production_review_status": "not_started",
+      "claimed_by": "dot-mao",
+      "work_id": "HXM-CLOUD-MAO-DOT-068"
     },
     {
       "id": "MAO-DOT-069",
@@ -3147,7 +3161,7 @@
       "boundary": "已有不可更改约束要提前说明，不伪装完全开放",
       "difference": "以本题的问题→判断关系与全库复核；具体场景只作载体，采用时须记录实际近义对比与新增认识，不以换物或加毛选标签代替去重。",
       "source": "09_系列/毛选解读_卡通青年/04_主题稿/续批50篇毛选主题_吸引力升级.md",
-      "status": "draft_available",
+      "status": "candidate_unpublished",
       "batch_id": "B03-20261211-RETENTION",
       "opening_seed": [
         "他先买了展示柜，再问大家需要什么柜",
@@ -3157,7 +3171,9 @@
       "payoff": "带着方案调研时写明：什么需求会使我不采用它",
       "visual_seed": "共享取件驿站→柜体样品区→服务时间试行窗",
       "physical_risks": "不画非法寄递真实包裹，虚构取件号",
-      "production_review_status": "not_started"
+      "production_review_status": "not_started",
+      "claimed_by": "dot-mao",
+      "work_id": "HXM-CLOUD-MAO-DOT-069"
     },
     {
       "id": "MAO-DOT-070",
@@ -3172,7 +3188,7 @@
       "boundary": "现代空间改造需获许可和专业安全评估",
       "difference": "以本题的问题→判断关系与全库复核；具体场景只作载体，采用时须记录实际近义对比与新增认识，不以换物或加毛选标签代替去重。",
       "source": "09_系列/毛选解读_卡通青年/04_主题稿/续批50篇毛选主题_吸引力升级.md",
-      "status": "draft_available",
+      "status": "candidate_unpublished",
       "batch_id": "B03-20261211-RETENTION",
       "opening_seed": [
         "别处的开架书屋很好用，照搬后却挡住这里的通道",
@@ -3182,7 +3198,9 @@
       "payoff": "照搬前列出成功依赖的条件，并逐项核本地具不具备",
       "visual_seed": "宽廊参考小窗→本地窄廊全景→许可后的壁龛方案",
       "physical_risks": "不实际阻塞出口，错误方案仅用模型表示",
-      "production_review_status": "not_started"
+      "production_review_status": "not_started",
+      "claimed_by": "dot-mao",
+      "work_id": "HXM-CLOUD-MAO-DOT-070"
     },
     {
       "id": "MAO-DOT-071",
@@ -3197,7 +3215,7 @@
       "boundary": "不要求忍受暴力或侵权；哲学概念不直接等同私人冲突",
       "difference": "以本题的问题→判断关系与全库复核；具体场景只作载体，采用时须记录实际近义对比与新增认识，不以换物或加毛选标签代替去重。",
       "source": "09_系列/毛选解读_卡通青年/04_主题稿/续批50篇毛选主题_吸引力升级.md",
-      "status": "draft_available",
+      "status": "candidate_unpublished",
       "batch_id": "B03-20261211-RETENTION",
       "opening_seed": [
         "一人想安静读书，一人要排练",
@@ -3207,7 +3225,9 @@
       "payoff": "争执时先问：我们在争资源、解释，还是基本权利",
       "visual_seed": "社区文艺空间外廊→隔开的排练间与阅读角→共同预约壁",
       "physical_risks": "隔音靠空间表达，不画声波变成实体伤害",
-      "production_review_status": "not_started"
+      "production_review_status": "not_started",
+      "claimed_by": "dot-mao",
+      "work_id": "HXM-CLOUD-MAO-DOT-071"
     },
     {
       "id": "MAO-DOT-072",
@@ -6046,6 +6066,359 @@
           "拉拉带扶桌沿打开",
           "捧深青书三人放松",
           "点胸口三色横线记录本"
+        ]
+      },
+      "series_id": "HXM-MAO-CARTOON-V1",
+      "character_id": "CHAR-XIAOHE-CARTOON-V1"
+    },
+    {
+      "id": "HXM-CLOUD-MAO-DOT-062",
+      "topic_id": "MAO-DOT-062",
+      "title": "别人说流程很顺，他为什么还要亲自走一遍",
+      "path": "04_每日创作/2026-12-13/HXM-CLOUD-MAO-DOT-062",
+      "status": "candidate_unpublished",
+      "published": false,
+      "visual_world": {
+        "world_key": "open_pottery_workshop_pickup_shelf_corner_occluded_color_sign_walkthrough",
+        "event_key": "oral_three_steps_vs_walked_route_occluded_sign_record_stops",
+        "primary_setting": "开放陶艺工坊取坯：口述三步很顺，主角第二步停在木架转角，架侧色标被高陶瓶遮挡，征得同意陪走并记录停顿，挪开高瓶断点显形，标记移至可见处试走通过，取到青绿陶碗收尾",
+        "core_props": [
+          "浅木取坯架陶碗陶杯",
+          "无字浅黄取坯单",
+          "三色无字圆片",
+          "陶土色高陶瓶与青绿色标牌",
+          "深青记录本路线圆点"
+        ],
+        "composition_signatures": [
+          "架前停住捏取坯单",
+          "柜台三圆片示意三步",
+          "相似碗前手悬停",
+          "指被挡标牌伙伴掩嘴",
+          "陪走通道入口",
+          "转角记录停顿",
+          "双手挪高瓶露标记",
+          "捧深青书标记可见",
+          "迈步看新标记试走",
+          "托青绿碗抱记录本"
+        ]
+      },
+      "series_id": "HXM-MAO-CARTOON-V1",
+      "character_id": "CHAR-XIAOHE-CARTOON-V1"
+    },
+    {
+      "id": "HXM-CLOUD-MAO-DOT-063",
+      "topic_id": "MAO-DOT-063",
+      "title": "报告写得很认真，我为什么仍要问这张表怎么来的",
+      "path": "04_每日创作/2026-12-13/HXM-CLOUD-MAO-DOT-063",
+      "status": "candidate_unpublished",
+      "published": false,
+      "visual_world": {
+        "world_key": "neighborhood_shared_study_room_timeslot_survey_summary_table_blank_cards",
+        "event_key": "full_grid_report_zero_filled_blanks_unasked_cards_sort_and_reask",
+        "primary_setting": "街区共享自习室时段需求调查：满格汇总表断言清晨没人想来，原始卡却有几张根本没被问到，空格被填成零；三类分拣、结论收窄、补问卡回来清晨需求重现",
+        "core_props": [
+          "浅木汇总夹板抽象网格",
+          "空白原始卡",
+          "贴青绿圆点原始卡",
+          "青绿赭黄浅灰三托盘",
+          "补问投递箱与排班板"
+        ],
+        "composition_signatures": [
+          "捧满格夹板迟疑",
+          "管理员示意汇总表",
+          "捏空白卡细看",
+          "双手举空白与圆点卡对照",
+          "圆环标记将盖空白卡",
+          "三托盘分拣",
+          "示意青绿托盘结论收窄",
+          "捧深青书讲述",
+          "投递箱取补问卡",
+          "捧留空格新表笃定"
+        ]
+      },
+      "series_id": "HXM-MAO-CARTOON-V1",
+      "character_id": "CHAR-XIAOHE-CARTOON-V1"
+    },
+    {
+      "id": "HXM-CLOUD-MAO-DOT-064",
+      "topic_id": "MAO-DOT-064",
+      "title": "叫同一个名字的东西，真的能用同一种办法处理吗",
+      "path": "04_每日创作/2026-12-13/HXM-CLOUD-MAO-DOT-064",
+      "status": "candidate_unpublished",
+      "published": false,
+      "visual_world": {
+        "world_key": "community_mini_theatre_double_entrance_wide_audience_tall_equipment_doors",
+        "event_key": "same_name_entrances_unified_rules_fail_light_leak_rope_blocks_trolley_reclassify_by_relation",
+        "primary_setting": "社区小剧场双入口：观众宽门与器材高窄门同名入口，统一同牌同绳同时刻后开场漏光、推车被绳挡转弯，按谁过怎么过何时过分开规矩，圆牌方牌、等候点与关严验证",
+        "core_props": [
+          "观众宽双开门坡道座椅",
+          "器材高窄单门",
+          "相同青绿长牌与圆牌方牌",
+          "深蓝幕布箱推车",
+          "深红排队绳与青绿等候垫"
+        ],
+        "composition_signatures": [
+          "双手举相同牌站两门间",
+          "监督示意宽门主角扶推车",
+          "挂同牌拉排队绳",
+          "推门关严光楔漏入",
+          "推车被绳挡转弯",
+          "双手分示两门恍然",
+          "挂圆牌方牌分规矩",
+          "捧深青书两门间讲述",
+          "等候垫张望扶门把确认",
+          "双手分示圆牌方牌笃定"
+        ]
+      },
+      "series_id": "HXM-MAO-CARTOON-V1",
+      "character_id": "CHAR-XIAOHE-CARTOON-V1"
+    },
+    {
+      "id": "HXM-CLOUD-MAO-DOT-065",
+      "topic_id": "MAO-DOT-065",
+      "title": "我一站到旁边，他们突然都按流程做了",
+      "path": "04_每日创作/2026-12-13/HXM-CLOUD-MAO-DOT-065",
+      "status": "candidate_unpublished",
+      "published": false,
+      "visual_world": {
+        "world_key": "neighborhood_shared_repair_corner_pegboard_tool_wall_silhouette_slots",
+        "event_key": "observer_present_tools_all_returned_usual_hammer_missing_consent_self_log_multi_timeslot",
+        "primary_setting": "街区共享维修角：主角抱夹板站旁边时工具全归位满墙，平时锤子轮廓格空着翻工具箱；点明观察者在场是新条件，知情自记多时段卡拼日常，结论附谁在场提示过看何时",
+        "core_props": [
+          "浅木洞洞板工具墙轮廓格",
+          "锤子扳手螺丝刀",
+          "敞口深青工具箱",
+          "无字夹板",
+          "自记卡与投卡盒",
+          "三张标记卡"
+        ],
+        "composition_signatures": [
+          "抱夹板站旁两人挂工具满墙",
+          "蹲工具箱翻找空轮廓格",
+          "指自己身后两人归位",
+          "捧夹板站整齐工具墙前",
+          "指太阳云朵月亮时段标记",
+          "摊手说明桌上自记卡投卡盒",
+          "坐桌前并排三张时段卡",
+          "捧深青书向使用者讲述",
+          "指小人气泡时钟标记卡",
+          "低头夹板写小人图标"
+        ]
+      },
+      "series_id": "HXM-MAO-CARTOON-V1",
+      "character_id": "CHAR-XIAOHE-CARTOON-V1"
+    },
+    {
+      "id": "HXM-CLOUD-MAO-DOT-066",
+      "topic_id": "MAO-DOT-066",
+      "title": "只追成功那一次，最有用的差别被漏掉了",
+      "path": "04_每日创作/2026-12-13/HXM-CLOUD-MAO-DOT-066",
+      "status": "candidate_unpublished",
+      "published": false,
+      "visual_world": {
+        "world_key": "community_seed_station_seedling_corner_paired_clay_pots",
+        "event_key": "only_asked_sprouted_pot_watering_both_sides_seed_age_difference",
+        "primary_setting": "社区种子站育苗角：只问出苗盆答案全是浇水，没出苗盆也天天浇；两盆并置排除相同浇水光照，种子存放时间差别浮现，差别在两盆之间",
+        "core_props": [
+          "出苗陶土盆",
+          "未出苗陶土盆",
+          "深青浇水壶",
+          "并列育苗架",
+          "新旧种子袋",
+          "无字夹板"
+        ],
+        "composition_signatures": [
+          "蹲架前指出苗盆问同伴",
+          "捧未出苗盆困惑",
+          "站两盆后摊手壶居中",
+          "同层并排两盆贴贴纸",
+          "指窗光两盆同照",
+          "坐桌前对比新旧种子袋",
+          "放大镜看旧种子记录",
+          "捧深青书向同伴讲述",
+          "记录台并排两盆贴纸",
+          "蹲两盆中间各扶一盆"
+        ]
+      },
+      "series_id": "HXM-MAO-CARTOON-V1",
+      "character_id": "CHAR-XIAOHE-CARTOON-V1"
+    },
+    {
+      "id": "HXM-CLOUD-MAO-DOT-067",
+      "topic_id": "MAO-DOT-067",
+      "title": "每一步都挺有把握，为什么整件事仍不能打包保证",
+      "path": "04_每日创作/2026-12-13/HXM-CLOUD-MAO-DOT-067",
+      "status": "candidate_unpublished",
+      "published": false,
+      "visual_world": {
+        "world_key": "community_touring_paper_shadow_show_assembly_shed_screen_lamp_crate",
+        "event_key": "venue_probably_equipment_probably_announced_certain_split_necessary_conditions_verify_each",
+        "primary_setting": "社区巡回纸影展集结棚：场地大概能借、器材大概能到却宣布一切确定；整场要两边同时成立，影幕无灯投不出影，必要条件逐项分开核，场地确认只算一项，器材到场灯亮影现才敢宣布",
+        "core_props": [
+          "帆布集结棚",
+          "白布影幕木框",
+          "彩色纸影人偶与人偶箱",
+          "深青器材箱影幕灯",
+          "半圆与实心圆无字确认卡",
+          "无字圆形宣布牌"
+        ],
+        "composition_signatures": [
+          "高举宣布牌同伴捏半圆卡",
+          "站空草坪与空垫子中间双臂分指",
+          "举人偶贴影幕却无影",
+          "桌前排开三张条件卡",
+          "接实心圆卡仍捏半圆卡",
+          "蹲空器材垫望小路",
+          "捧深青书向同伴讲述",
+          "指三卡逐项问",
+          "影幕灯亮人偶影现",
+          "双举实心圆卡站影幕旁"
+        ]
+      },
+      "series_id": "HXM-MAO-CARTOON-V1",
+      "character_id": "CHAR-XIAOHE-CARTOON-V1"
+    },
+    {
+      "id": "HXM-CLOUD-MAO-DOT-068",
+      "topic_id": "MAO-DOT-068",
+      "title": "每个地方都看了五分钟，为什么还是说不出门道",
+      "path": "04_每日创作/2026-12-13/HXM-CLOUD-MAO-DOT-068",
+      "status": "candidate_unpublished",
+      "published": false,
+      "visual_world": {
+        "world_key": "nonprofit_book_circulation_point_intake_sorting_shelf_handover_tray",
+        "event_key": "visit_stamps_full_cannot_explain_book_stuck_follow_one_book_handover_wait",
+        "primary_setting": "非营利图书流转点：盖满到访章却答不出书为何卡在中途；跟完一本贴深青圆贴的书，发现进架快、交接处因没人确认停很久；短访只见忙碌，深查追到能解释；一处跟透再到别处核对范围",
+        "core_props": [
+          "浅木回收箱",
+          "浅木分拣架",
+          "浅灰交接托盘",
+          "盖满深青圆章的到访卡",
+          "米白封面深青圆贴书",
+          "无字确认卡"
+        ],
+        "composition_signatures": [
+          "展开盖满章的到访卡",
+          "从回收箱捧起圆贴书",
+          "架前摊手望空托盘",
+          "门口举章快速张望",
+          "隔台指空白确认卡",
+          "蹲托盘边画路径线",
+          "分拣架前捧深青书讲述",
+          "捧书望远处小屋",
+          "别处指托盘与实心圆卡",
+          "出口递书确认卡实心圆"
+        ]
+      },
+      "series_id": "HXM-MAO-CARTOON-V1",
+      "character_id": "CHAR-XIAOHE-CARTOON-V1"
+    },
+    {
+      "id": "HXM-CLOUD-MAO-DOT-069",
+      "topic_id": "MAO-DOT-069",
+      "title": "我只想证明方案有效，后来连问题都改成配合它了",
+      "path": "04_每日创作/2026-12-13/HXM-CLOUD-MAO-DOT-069",
+      "status": "candidate_unpublished",
+      "published": false,
+      "visual_world": {
+        "world_key": "community_shared_pickup_station_new_locker_cabinet_evening_window",
+        "event_key": "cabinet_ordered_before_asking_survey_only_cabinet_types_evening_window_trial",
+        "primary_setting": "社区共享取件驿站：先订新取件柜再问需要什么柜，问卷只问柜型；现有柜格晚上空大半，真卡点是取件窗口关太早；放下方案问何时最不方便，约束提前说清，新柜罩布不装、晚间窗口试行",
+        "core_props": [
+          "高大深青新取件柜",
+          "旧取件柜格墙",
+          "无字问卷卡柜子图样",
+          "带卷帘服务窗口与无数字圆钟",
+          "无字米色包裹",
+          "太阳月亮时间带",
+          "锁形约束卡",
+          "罩布新柜"
+        ],
+        "composition_signatures": [
+          "扶新柜举问卷卡同伴困惑",
+          "展开柜型问卷卡同伴摊手",
+          "扶敞开空格门意外",
+          "半闭卷帘窗口外抱包裹",
+          "放下问卷卡摊手倾听",
+          "相对而坐指时间带月亮端",
+          "捧深青书向同伴讲述",
+          "钉锁形卡指向说明",
+          "窗口接包裹罩布柜在侧",
+          "俯身写卡同伴抱包裹"
+        ]
+      },
+      "series_id": "HXM-MAO-CARTOON-V1",
+      "character_id": "CHAR-XIAOHE-CARTOON-V1"
+    },
+    {
+      "id": "HXM-CLOUD-MAO-DOT-070",
+      "topic_id": "MAO-DOT-070",
+      "title": "这份经验越有名，为什么越不能省掉本地核对",
+      "path": "04_每日创作/2026-12-13/HXM-CLOUD-MAO-DOT-070",
+      "status": "candidate_unpublished",
+      "published": false,
+      "visual_world": {
+        "world_key": "community_canteen_central_island_model_single_door_wall_counter",
+        "event_key": "famous_canteen_island_model_blocks_door_split_conditions_wall_counter_trial",
+        "primary_setting": "社区小食堂借知名食堂中央自助岛台经验：模型里岛台先堵单门；名店靠宽厅双侧通道，本地单门窄厅进出端盘挤一处；拆条件卡逐项量门核人手时段，保留自助选菜改靠墙浅台，许可安全确认后试行",
+        "core_props": [
+          "小食堂平面模型",
+          "深青中央岛台模型块",
+          "异地宽厅中央岛台",
+          "地面胶带轮廓",
+          "浅灰托盘",
+          "三张条件卡",
+          "黄色卷尺",
+          "靠墙选菜浅台",
+          "盾形确认卡"
+        ],
+        "composition_signatures": [
+          "指模型被堵门洞同伴端托盘",
+          "宽厅岛台双侧排队观察",
+          "蹲胶带轮廓边示意窄隙",
+          "双手拿起岛台模型块",
+          "桌上三张条件卡记录",
+          "拉卷尺量单门同伴端盘走过",
+          "捧深青书向同伴讲述",
+          "指模型靠墙台畅通通道",
+          "举盾形卡同伴端盘走通道",
+          "俯身写清单卡同伴端盘"
+        ]
+      },
+      "series_id": "HXM-MAO-CARTOON-V1",
+      "character_id": "CHAR-XIAOHE-CARTOON-V1"
+    },
+    {
+      "id": "HXM-CLOUD-MAO-DOT-071",
+      "topic_id": "MAO-DOT-071",
+      "title": "意见有冲突，就一定要把对方变成对手吗",
+      "path": "04_每日创作/2026-12-13/HXM-CLOUD-MAO-DOT-071",
+      "status": "candidate_unpublished",
+      "published": false,
+      "visual_world": {
+        "world_key": "community_arts_room_reading_vs_singing_rehearsal_partition_booking_wall",
+        "event_key": "same_room_same_time_reading_singing_conflict_stagger_partition_coexist",
+        "primary_setting": "社区文艺活动室静读与练唱同地同刻冲突：定位时段空间重叠，说清出声与安静两种需求，错时预约与移动隔断分区后并存，协商条件并划权利边界",
+        "core_props": [
+          "无字浅青阅读书",
+          "黑色谱架",
+          "无数字圆钟",
+          "预约墙太阳月亮时段块",
+          "两张需求卡",
+          "浅木移动隔断屏风",
+          "盾形边界卡"
+        ],
+        "composition_signatures": [
+          "坐桌捧书皱眉同伴谱架练唱",
+          "指圆钟指地毯讲述同伴抱歌词夹",
+          "扶时段块示意同伴托腮",
+          "扶需求卡对谈",
+          "窗边独坐翻书微笑",
+          "隔断左右读与练",
+          "捧深青书讲述同伴倾听",
+          "两人各放时段块相视笑",
+          "举盾形卡停止手势",
+          "隔断旁合书与扶谱架相视点头"
         ]
       },
       "series_id": "HXM-MAO-CARTOON-V1",

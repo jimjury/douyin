@@ -1,0 +1,163 @@
+{
+ "status": "passed",
+ "actual_images_viewed": true,
+ "reviewed_at_utc": "2026-12-13T10:51:51.942995+00:00",
+ "plan_sha256": "7e76364874d08bc5b04ab9ba53cd1e943703d7984c840aa3baab94deed97893b",
+ "manifest_sha256": "60bf62aad738544e6eada85e11bb14e2e22fce6b02e62ad9f1f6ba3675d83b1e",
+ "pages": [
+  {
+   "page": 1,
+   "sha256": "c7565e792eff8258e91f70ce8896ab2fb96791902ee042ff99d27dd07e3fd2a0",
+   "observation": "主角展开盖满一排深青圆章的到访卡困惑，同伴指向回收箱。",
+   "physical_evidence": "两人双脚平贴地面，双手捏卡真实接触。"
+  },
+  {
+   "page": 2,
+   "sha256": "0a4fd266002d1d58cd8156838e3a66f69484b4e21ba4f3ff0c159adca80818b8",
+   "observation": "主角双手捧贴深青圆贴的米白书，同伴点头，回收箱在脚边。",
+   "physical_evidence": "两人双脚落地，双手托书真实接触。"
+  },
+  {
+   "page": 3,
+   "sha256": "85b95161c199b6af74a021b7ef0ccc57fb5265fbddc8f6bf6c57e011a0bce9d9",
+   "observation": "圆贴书立在分拣架，主角扶架摊手，空托盘在地上。",
+   "physical_evidence": "双脚落地，一手扶架沿一手摊向书。"
+  },
+  {
+   "page": 4,
+   "sha256": "a47f8e680dd1bb56ec1a776ed34bdbcc67e85b7c38002e49883a83e713956c52",
+   "observation": "主角一手捏到访卡一手举圆形印章，背景分拣架回收箱。",
+   "physical_evidence": "双脚落地，双手分别握卡与印章。"
+  },
+  {
+   "page": 5,
+   "sha256": "7ba39bf9ec53a5794f4a95682b952d992cf2199da3036f7f150268061ce28d9e",
+   "observation": "圆贴书躺交接托盘，空白确认卡在旁，主角指卡同伴摊手。",
+   "physical_evidence": "两人站立，手指指向空白卡，托盘置台面。"
+  },
+  {
+   "page": 6,
+   "sha256": "d3754fdd53bbe8ab9bddfa648a010081b93dbb37df0e03c147aa91debcdfd8ed",
+   "observation": "主角蹲交接台旁扶圆贴书，膝上笔记本画折线路径。",
+   "physical_evidence": "蹲姿双脚平贴地面，扶书与握笔真实接触。"
+  },
+  {
+   "page": 7,
+   "sha256": "d18d69a64d1156886c60b1d3350b0f42767ff5e05e0b957ea9566dcd035fa6a0",
+   "observation": "主角双手捧深青书向同伴讲述，分拣架在后。",
+   "physical_evidence": "两人双脚落地，双手捧书真实接触。"
+  },
+  {
+   "page": 8,
+   "sha256": "afcf24340f41de974ed7d80e93f47eb83e9d9fcc9be056b5eb365e38493d671d",
+   "observation": "主角捧圆贴书望门外小屋，同伴抬手示意。",
+   "physical_evidence": "两人双脚落地，双手抱书，视线向门外。"
+  },
+  {
+   "page": 9,
+   "sha256": "bd2a63c659ac0861cf009e3a2bdecb6c78eb77171240855d0055c14c97f261dd",
+   "observation": "浅蓝墙深青架的别处，主角指托盘圆贴书与实心圆确认卡。",
+   "physical_evidence": "两人双脚落地，手指指向书与卡。"
+  },
+  {
+   "page": 10,
+   "sha256": "8d468c16787c6ddbdfb0d2098d09a70d0e29512959c430a27bd36676ce78691b",
+   "observation": "主角把圆贴书递给同伴，实心圆确认卡与托盘在台上。",
+   "physical_evidence": "两人双脚落地，递书双手真实接触。"
+  }
+ ],
+ "transitions": [
+  {
+   "from": 1,
+   "to": 2,
+   "observation": "盖满章答不出→跟完一本书，方法转向。"
+  },
+  {
+   "from": 2,
+   "to": 3,
+   "observation": "跟一本→交接处停很久，卡点定位。"
+  },
+  {
+   "from": 3,
+   "to": 4,
+   "observation": "交接停顿→短访只见忙碌，对照成立。"
+  },
+  {
+   "from": 4,
+   "to": 5,
+   "observation": "短访概貌→没人确认的交接，机制显形。"
+  },
+  {
+   "from": 5,
+   "to": 6,
+   "observation": "机制→深是追到能解释，判断变化。"
+  },
+  {
+   "from": 6,
+   "to": 7,
+   "observation": "深的定义→周密有计划，来源锚定。"
+  },
+  {
+   "from": 7,
+   "to": 8,
+   "observation": "来源→跟透一处不能代表所有，边界立住。"
+  },
+  {
+   "from": 8,
+   "to": 9,
+   "observation": "个案边界→别处核对停顿，范围检验。"
+  },
+  {
+   "from": 9,
+   "to": 10,
+   "observation": "别处核对→关键链跟完整再问别处，兑现。"
+  }
+ ],
+ "criteria": {
+  "depth": {
+   "status": "passed",
+   "evidence": "盖满章、跟一本、交接停顿、短访对照、没人确认、追到能解释、个案边界、别处核对层层推进，非口号。"
+  },
+  "hook": {
+   "status": "passed",
+   "evidence": "首图盖满一排深青圆章的到访卡与困惑表情同屏，选定钩子与plan一致。"
+  },
+  "payoff": {
+   "status": "passed",
+   "evidence": "末页圆贴书顺利递交、确认卡实心圆，关键链跟完整再问别处兑现。"
+  },
+  "anatomy": {
+   "status": "passed",
+   "evidence": "逐页头颈肩臂躯干骨盆膝脚朝向协调，无扭曲肢体。"
+  },
+  "physical": {
+   "status": "passed",
+   "evidence": "双脚落地、手物真实接触、无悬浮无水面，蹲姿有支撑，托盘书卡均有承托。"
+  },
+  "continuity": {
+   "status": "passed",
+   "evidence": "米白封面深青圆贴书、回收箱、分拣架、交接托盘、确认卡跨页身份基本一致，小偏差见defects。"
+  },
+  "typography": {
+   "status": "passed",
+   "evidence": "final逐页文案与plan逐字一致，无错字溢出，图内无文字数字；第7页题名简称见defects。"
+  },
+  "novelty": {
+   "status": "passed",
+   "evidence": "非营利图书流转点载体避开最近5期，核心机制与近义题已区分。"
+  }
+ },
+ "defects": [
+  {
+   "status": "closed",
+   "resolution": "无返修，10页R001均实看通过。小偏差如实记录：第2页背景玻璃门框较显；第4页表情偏笑非匆忙、多小凳叠书；第5页主角一脚被交接台遮挡；第6页笔记本折线路径形似折线符号；第9页别处书为绿色封面浅黄圆贴、架色偏绿。均非硬伤。"
+  },
+  {
+   "status": "closed",
+   "resolution": "第7页全题《〈农村调查〉的序言和跋》超排字宽度，图面简称为《农村调查》序言，全题与意译说明见source_review与发布说明，未缩字。"
+  }
+ ],
+ "platform_preview": "pending",
+ "music_audition": "pending",
+ "published": false
+}
