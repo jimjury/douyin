@@ -1,0 +1,168 @@
+{
+  "status": "passed",
+  "actual_images_viewed": true,
+  "plan_sha256": "4c6ff37084a2636909505cb25a714175c21393fc1b620703f89a3bac2240df77",
+  "manifest_sha256": "29341f5f5bf274b5460f61194be61a61077e86d74206f054f2bcb6bfe3e91f96",
+  "pages": [
+    {
+      "page": 1,
+      "sha256": "2cf1f872c40ab21fc6d559635afaf672cbcb5f998055cce7c8b42bf2ea2953ed",
+      "observation": "主角一手扶排班板、一手摊开错愕，板上三枚深青月亮成列，长桌三只半成品纸灯笼与彩绳卷，无伪文字。",
+      "physical_evidence": "站立双脚落地，一手扶板框一手摊开，视线朝右上。"
+    },
+    {
+      "page": 2,
+      "sha256": "fa5d73d1af2061cf0a19c10c94af0a7cf0cd4d80624d1f0b00eda65bbbeeb142",
+      "observation": "主角一手指三枚月亮、一手摊向三把空椅子，低桌三只灯笼，目标不等于答应同图。",
+      "physical_evidence": "站立双脚落地，一手指板一手摊开，视线朝排班板。"
+    },
+    {
+      "page": 3,
+      "sha256": "3b0e3bd010d7a0543b98293b5d7ec77cb978b0dcd7dd03e735182c550b5e2316",
+      "observation": "主角双手摊开三张图标任务卡（灯笼彩绳纸箱），红灯笼与纸箱在桌两端，摆明负担。",
+      "physical_evidence": "站立长桌后双脚落地，双手触卡片，视线朝右下卡片方向。"
+    },
+    {
+      "page": 4,
+      "sha256": "778c866de1d4d62d60457c567b35c7e374aeb9a9ee09705acbb64e002c97fd40",
+      "observation": "主角一手提灯笼、一手把深青月亮放进小碟，桌上两只月亮星纹灯笼，放回不等于不支持。",
+      "physical_evidence": "站立双脚落地，一手提灯笼柄一手捏月亮，视线朝小碟。"
+    },
+    {
+      "page": 5,
+      "sha256": "79e9fddc41b8b13143c2fb95c0643d444d128f5f08baebd4f50a1ab0a9935748",
+      "observation": "主角一手把星形卡移向回收盒、一手按住叠起的两张卡，彩绳卷与两只花纹灯笼在桌上，删并清楚。",
+      "physical_evidence": "站立双脚落地，一手持卡一手按卡，视线朝右上。"
+    },
+    {
+      "page": 6,
+      "sha256": "67fd0ef473e98a8a8eca88102ae62d0858cbda89e3068663cd03aeb92f26b959",
+      "observation": "主角右手捏一枚深青月亮贴向空白网格排班板，左手垂放，低桌两只灯笼，只报一晚。",
+      "physical_evidence": "站立双脚落地，右手捏月亮左手垂放，视线朝右上。"
+    },
+    {
+      "page": 7,
+      "sha256": "a8a0e50e80ddaa38a60328fe730dee58d7caf49476cad065eee7c1996ec31939",
+      "observation": "主角双手把多余灯笼串放进纸箱，墙上只剩一串灯笼，长桌收空，缩小规模。",
+      "physical_evidence": "站立双脚落地，双手握灯笼串绳，视线朝纸箱。"
+    },
+    {
+      "page": 8,
+      "sha256": "c29405b83e6a71679527f1df21b15c173c9027ec361fad9804a10fb78486ddaf",
+      "observation": "主角双手捧无字深青书，墙上灯笼串，靠墙板一枚月亮，原著落点。",
+      "physical_evidence": "站立双脚落地，双手捧书两侧，视线朝书页方向。"
+    },
+    {
+      "page": 9,
+      "sha256": "375982dc12ee3a1c8f8571792e3bd548976ec45e56cf43fab1fd340399501a6a",
+      "observation": "主角一手扶摊位木架、一手摊开指向一枚月亮的板，灯笼串与两只灯笼，简化摊位兑现。",
+      "physical_evidence": "站立双脚落地，一手握木架一手摊开，视线朝右上。"
+    }
+  ],
+  "transitions": [
+    {
+      "from": 1,
+      "to": 2,
+      "observation": "擅自加三晚转指月亮摊手空椅子，目标与代价拆开。"
+    },
+    {
+      "from": 2,
+      "to": 3,
+      "observation": "没被问过转任务卡摊开，负担先摆明。"
+    },
+    {
+      "from": 3,
+      "to": 4,
+      "observation": "摆明负担转放回月亮仍提灯笼，拆忠诚测试。"
+    },
+    {
+      "from": 4,
+      "to": 5,
+      "observation": "不等于不支持转任务卡删并，先减总量。"
+    },
+    {
+      "from": 5,
+      "to": 6,
+      "observation": "删并转只贴一枚月亮，自愿报量。"
+    },
+    {
+      "from": 6,
+      "to": 7,
+      "observation": "自愿一晚转多余灯笼进纸箱，没人认领缩小规模。"
+    },
+    {
+      "from": 7,
+      "to": 8,
+      "observation": "缩小规模转捧无字深青书，原著互相关心落点。"
+    },
+    {
+      "from": 8,
+      "to": 9,
+      "observation": "原著落点转简化摊位一枚月亮，末页先问谁付出是否真答应。"
+    }
+  ],
+  "criteria": {
+    "depth": {
+      "status": "passed",
+      "evidence": "第2页三把空椅子、第3页任务卡摆明、第5页删并、第6页一枚月亮、第7页收灯笼缩小规模，非口号。"
+    },
+    "hook": {
+      "status": "passed",
+      "evidence": "第1页三枚月亮排班板、三只半成品灯笼、错愕表情，选中钩子A与封面一致。"
+    },
+    "payoff": {
+      "status": "passed",
+      "evidence": "第9页简化摊位一枚月亮，问谁付出是否真答应，兑现第1页擅自加三晚。"
+    },
+    "anatomy": {
+      "status": "passed",
+      "evidence": "逐页头颈肩臂躯干骨盆膝脚朝向协调，扶板、指月亮、摊卡、提灯笼、删卡、贴月亮、收灯笼、捧书、扶摊位均无肢体扭曲或多余肢体。"
+    },
+    "physical": {
+      "status": "passed",
+      "evidence": "双脚落地支撑、扶板框、指月亮、触卡片、提灯笼柄捏月亮、持卡按卡、捏月亮、握灯笼串、捧书、握木架等手物接触逐页实看成立。"
+    },
+    "continuity": {
+      "status": "passed",
+      "evidence": "赭黄短身主角、排班板月亮贴纸三枚到一枚、纸灯笼半成品到灯笼串、浅木长桌跨页延续；空椅子、任务卡、纸箱时序清楚。"
+    },
+    "typography": {
+      "status": "passed",
+      "evidence": "9页文案字号框线统一，末行青绿强调，图内无伪文字数字，公开图无内部人物名。"
+    },
+    "novelty": {
+      "status": "passed",
+      "evidence": "社区花灯公益市集筹备间区别于最近5期展品借还窗口、航海模型试水槽、拼布定位夹具、烘焙厨房、自行车维修角。"
+    }
+  },
+  "defects": [
+    {
+      "page": 2,
+      "status": "closed",
+      "resolution": "排班板挂墙、灯笼在低桌而非长桌，三枚月亮与三把空椅子清楚，保留。"
+    },
+    {
+      "page": 3,
+      "status": "closed",
+      "resolution": "桌上灯笼为红色与他页浅色略异，三张图标卡与纸箱清楚，保留。"
+    },
+    {
+      "page": 5,
+      "status": "closed",
+      "resolution": "任务卡图标为星心花、回收盒带回收符号，长桌透视偏长，删并动作清楚，保留。"
+    },
+    {
+      "page": 6,
+      "status": "closed",
+      "resolution": "月亮捏在手里贴向板面未完全贴上、视线朝右上，只报一枚清楚，保留。"
+    },
+    {
+      "page": 8,
+      "status": "closed",
+      "resolution": "靠墙板无网格只有一枚月亮，捧书与灯笼串清楚，保留。"
+    }
+  ],
+  "platform_preview": "pending",
+  "music_audition": "pending",
+  "published": false
+}

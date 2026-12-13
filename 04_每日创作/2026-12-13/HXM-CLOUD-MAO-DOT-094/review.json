@@ -1,0 +1,189 @@
+{
+  "status": "passed",
+  "actual_images_viewed": true,
+  "plan_sha256": "dc666e0103682c6808454ad96ec051140fba693d8508f3eb712097854b2725dc",
+  "pages": [
+    {
+      "page": 1,
+      "sha256": "300c0c0caf63b99de2c9cfa7c44dd4c696ac3393051bea6dd8d6fde789c43cb4",
+      "observation": "主角双手握泵柄给浅青自行车饱满前轮打气，浅木架上补胎片满盒与链条油，开放日充足同图，无伪文字。",
+      "physical_evidence": "站立双脚落地，双手握泵柄，视线朝右上。"
+    },
+    {
+      "page": 2,
+      "sha256": "b5180633572f5bcc3be0355b94fb22c56dd04137cd673fe8a345e2638fb77b2e",
+      "observation": "主角蹲地一手举倒置空盒、一手捏断裂软管，瘪胎贴地、链条油见底，三周断供同图。",
+      "physical_evidence": "蹲姿双脚平落地面，一手举空盒一手捏软管，视线朝空盒。"
+    },
+    {
+      "page": 3,
+      "sha256": "763a9b84d89e27a5d91b6b0e47412e7fed70f98847633ffd2482300a33f58ac8",
+      "observation": "主角一手摊开指向架上空盒、一手扶打气泵，瘪胎自行车靠架边，脱落软管在地上。",
+      "physical_evidence": "站立双脚落地，一手摊开一手扶泵柄，视线朝右上。"
+    },
+    {
+      "page": 4,
+      "sha256": "5f56eec0cb3177cec91b4cee9a8250db41b7f9eb2df0aaa9932fbf5ab0460841",
+      "observation": "主角一手拿无字图标清单板、一手指架上补胎片盒链条油与盘好的备用管，盘点分类同图。",
+      "physical_evidence": "站立双脚落地，一手握清单板一手指物品，视线朝右上。"
+    },
+    {
+      "page": 5,
+      "sha256": "c810242966f5a621b1eba24159f4feb01a6941d29b4970166d0d4b33c07fcdd5",
+      "observation": "主角踮脚把红色磁贴按进墙上无字轮值表空格，网格彩色头像图标，另一手扶浅木架。",
+      "physical_evidence": "踮脚站立一脚跟抬起，一手按磁贴一手扶架，视线朝轮值表。"
+    },
+    {
+      "page": 6,
+      "sha256": "4b63b40b2042183e9ea8e70e5ebdafbefda7ab76cbfae44fc10239e9f67fe7d1",
+      "observation": "主角双手抱补给箱走向浅木架，箱内新盒与链条油，架上旧盒只剩浅浅一层。",
+      "physical_evidence": "站立双脚落地，双手托补给箱，视线朝右上。"
+    },
+    {
+      "page": 7,
+      "sha256": "000548cac1d4c8ba4ad74cee618b4b89dbbb687cc34a7e01bad51eb8d91c4d0b",
+      "observation": "主角蹲在打气泵旁一手挂红色停用牌、一手拿盘好的备用软管，裂口旧管垂地，工具箱扳手在脚边。",
+      "physical_evidence": "蹲姿双脚平落地面，一手挂牌一手握备用管，视线朝泵柄。"
+    },
+    {
+      "page": 8,
+      "sha256": "a4f71aa406aec9aca5ece5d78ed1087a9d70c57182c47a0c58f8e3af6ba35583",
+      "observation": "主角双手捧无字深青书阅读，浅木架耗材整齐、打气泵软管完好、墙上轮值表网格。",
+      "physical_evidence": "站立双脚落地，双手捧书两侧，视线朝书页方向。"
+    },
+    {
+      "page": 9,
+      "sha256": "95b624772e5a2c76b041dba4752f9af5d5e08926e484dd3cddfec8cfadd6dcb6",
+      "observation": "主角一手扶打气泵、一手摊开指向墙上钥匙扳手交还箭头三张图标卡，饱满车轮与补胎片盒在矮架上。",
+      "physical_evidence": "站立双脚落地，一手扶泵柄一手摊开，视线朝右上。"
+    }
+  ],
+  "transitions": [
+    {
+      "from": 1,
+      "to": 2,
+      "observation": "开放日满盒打气转三周后空盒漏气，充足与断供对照成立。"
+    },
+    {
+      "from": 2,
+      "to": 3,
+      "observation": "断供现场转摊手指空盒扶泵，立建成只解决开始的判断。"
+    },
+    {
+      "from": 3,
+      "to": 4,
+      "observation": "判断转拿清单板盘点耗材与备用件，维持开始拆解。"
+    },
+    {
+      "from": 4,
+      "to": 5,
+      "observation": "盘点分类转磁贴按进轮值表，承担落到具体的人与日子。"
+    },
+    {
+      "from": 5,
+      "to": 6,
+      "observation": "轮值排班转抱补给箱走向只剩浅层的旧盒，补给触发验证。"
+    },
+    {
+      "from": 6,
+      "to": 7,
+      "observation": "补给验证转挂停用牌拿备用管，故障响应独立成页。"
+    },
+    {
+      "from": 7,
+      "to": 8,
+      "observation": "故障响应转捧无字深青书，原著组织与巩固落点。"
+    },
+    {
+      "from": 8,
+      "to": 9,
+      "observation": "原著落点转三张图标卡与饱满车轮，末页三问兑现。"
+    }
+  ],
+  "criteria": {
+    "depth": {
+      "status": "passed",
+      "evidence": "第2页空盒漏气油见底、第4页盘点耗尽与损坏、第5页轮值表、第6页低线补给、第7页停用牌换备用管，非口号。"
+    },
+    "hook": {
+      "status": "passed",
+      "evidence": "第1页补胎片满盒、双手打气、轮胎饱满，选中钩子A与封面一致。"
+    },
+    "payoff": {
+      "status": "passed",
+      "evidence": "第9页钥匙扳手交还箭头三图标卡与饱满车轮，问谁开启谁维护停用怎样交还，兑现第1-2页落差。"
+    },
+    "anatomy": {
+      "status": "passed",
+      "evidence": "逐页头颈肩臂躯干骨盆膝脚朝向协调，打气、蹲捏软管、踮脚按磁贴、抱箱、蹲挂牌、捧书均无肢体扭曲或多余肢体。"
+    },
+    "physical": {
+      "status": "passed",
+      "evidence": "双脚落地或蹲姿支撑、握泵柄、举空盒、拿清单板、按磁贴、抱补给箱、挂停用牌、捧书等手物接触逐页实看成立。"
+    },
+    "continuity": {
+      "status": "passed",
+      "evidence": "赭黄短身主角、深青打气泵、浅青自行车、浅木架、补胎片盒与链条油跨页延续；满盒到空盒再补给、软管裂到换备用时序清楚。"
+    },
+    "typography": {
+      "status": "passed",
+      "evidence": "9页三行文案字号框线统一，末行青绿强调，图内无伪文字数字，公开图无内部人物名。"
+    },
+    "novelty": {
+      "status": "passed",
+      "evidence": "楼道口共享自行车打气维修角区别于最近5期阅读展廊、展品借还、航海模型试水槽、拼布定位夹具、烘焙厨房。"
+    }
+  },
+  "defects": [
+    {
+      "page": 1,
+      "status": "closed",
+      "resolution": "自行车后部被右缘裁切、前轮完整，满盒与打气清楚，保留。"
+    },
+    {
+      "page": 2,
+      "status": "closed",
+      "resolution": "手捏断裂软管而非轮胎、轮圈偏浅青，空盒瘪胎见底油清楚，保留。"
+    },
+    {
+      "page": 3,
+      "status": "closed",
+      "resolution": "脱落软管另成一截在地上、视线朝右上，空盒瘪胎清楚，保留。"
+    },
+    {
+      "page": 4,
+      "status": "closed",
+      "resolution": "备用管盘成内胎状两圈、清单板朝外，点数盘点清楚，保留。"
+    },
+    {
+      "page": 5,
+      "status": "closed",
+      "resolution": "浅木架成高脚凳状，磁贴按进轮值表清楚，保留。"
+    },
+    {
+      "page": 6,
+      "status": "closed",
+      "resolution": "低线标记未显形、旧盒只剩浅层，抱补给箱清楚，保留。"
+    },
+    {
+      "page": 7,
+      "status": "closed",
+      "resolution": "红色停用牌出现两块、泵身多压力表，挂牌与备用管清楚，保留。"
+    },
+    {
+      "page": 8,
+      "status": "closed",
+      "resolution": "轮值表成空网格、架上多链条抹布扳手，捧书与整齐维修角清楚，保留。"
+    },
+    {
+      "page": 9,
+      "status": "closed",
+      "resolution": "自行车只剩饱满车轮立在矮架上，三张图标卡与扶泵清楚，保留。"
+    }
+  ],
+  "platform_preview": "pending",
+  "music_audition": "pending",
+  "ai_label": "pending",
+  "published": false,
+  "manifest_sha256": "99ce196ae212782e40c84e052a5a82ef21173c1fdcc06990738af8de61db375b"
+}

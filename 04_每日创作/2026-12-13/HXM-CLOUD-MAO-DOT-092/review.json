@@ -1,0 +1,179 @@
+{
+  "status": "passed",
+  "actual_images_viewed": true,
+  "plan_sha256": "cc49d97e387c4c2d429c9320935e4b58d02ab0f3b4ef498aec2bab8d4ff401a6",
+  "pages": [
+    {
+      "page": 1,
+      "sha256": "f73addb0a889b40d8305897710a903dc94ca25885786200c1410b7fff1ce8555",
+      "observation": "主角指三张季节图标卡，桌上拼布坐垫边角垂松线头，三年宣称与未完成同图，无伪文字。",
+      "physical_evidence": "站立双脚落地，一手指向季节卡一手扶桌沿，视线朝季节卡。"
+    },
+    {
+      "page": 2,
+      "sha256": "c39f2b99c6c6d384e0321477dfe5c4ba010c8f8bc46a907ecb2db68c75790f59",
+      "observation": "主角扶坐垫拉出拆线，线团在桌旁，年年返工可见。",
+      "physical_evidence": "弯腰站立双脚落地，一手扶坐垫一手拉线，视线朝坐垫。"
+    },
+    {
+      "page": 3,
+      "sha256": "6d24aef80b0185db7ac19eb1a68abd5b8f56eae5330a1d7e546c671f4915cbec",
+      "observation": "主角手按雪花卡、另一手摊向坐垫，时间与积累判断同图。",
+      "physical_evidence": "站立一脚在桌腿旁仍落地，一手按卡一手摊向坐垫，视线朝坐垫方向。"
+    },
+    {
+      "page": 4,
+      "sha256": "8c0df0cf7d0f83551be5e793873bbaa5c6971d51e21de8e2f9c961bea24ec3f8",
+      "observation": "主角打开近乎空的工具盒，盒内只有一个线团，坐垫在旁。",
+      "physical_evidence": "站立双脚落地，双手扶工具盒与盒盖，视线朝盒内。"
+    },
+    {
+      "page": 5,
+      "sha256": "78424316d3c42681fbddc2984b18c7688f758fb2cecac460b16bc618064b6dae",
+      "observation": "主角双手按赭黄与青绿布片，青绿片边角滑歪，浅蓝片散放，无定位框。",
+      "physical_evidence": "站在桌后双脚落地，双手分别按两块布片，视线朝布片。"
+    },
+    {
+      "page": 6,
+      "sha256": "63b47c6b56867e2bed6ebe8d2b8f240b7ae65335d431c46436c0bfe1a7cd0761",
+      "observation": "主角把青绿布片卡进定位夹具框，两根定位销抵住布面，布片叠放与篮在旁。",
+      "physical_evidence": "站立双脚落地，一手扶框边一手触定位销，视线朝夹具框。"
+    },
+    {
+      "page": 7,
+      "sha256": "582217fe230b7be3315ca957c97fb98b0b8ec1dbbec307ed50316808f5057270",
+      "observation": "定位框内方格整齐对齐，整齐坐垫在桌旁，剪刀线轴为额外小物。",
+      "physical_evidence": "站立双脚落地，双手扶定位框边，视线略抬但朝向与身体协调。"
+    },
+    {
+      "page": 8,
+      "sha256": "47c18045a339343ff9337250ee7af84758ac90e76cffee3f0e500a071daffba7",
+      "observation": "主角坐椅休息，双手交叠扶手腕，收纳篮、双人求助卡、水杯与靠桌定位框在旁。",
+      "physical_evidence": "臀部真实坐椅面，双脚平落地面，双手交叠在腿上，视线朝右上。"
+    },
+    {
+      "page": 9,
+      "sha256": "249c04934c2c29b673740b74aea92dd7f3c8cfc255fb2f4f50690802ba5e7c70",
+      "observation": "主角指墙上定位夹具框，整齐坐垫在椅上，太阳卡在桌角，工具架小物较多。",
+      "physical_evidence": "站立双脚落地，一手指向夹具框一手扶椅背，视线朝夹具框。"
+    }
+  ],
+  "transitions": [
+    {
+      "from": 1,
+      "to": 2,
+      "observation": "三年宣称转拉拆线，同一拼布坐垫延续。"
+    },
+    {
+      "from": 2,
+      "to": 3,
+      "observation": "拆线返工转放下雪花卡立判断，坐垫仍在桌上。"
+    },
+    {
+      "from": 3,
+      "to": 4,
+      "observation": "判断转打开空工具盒查可复用物，坐垫延续。"
+    },
+    {
+      "from": 4,
+      "to": 5,
+      "observation": "空工具盒转双手按布片滑歪，解释靠手感重来。"
+    },
+    {
+      "from": 5,
+      "to": 6,
+      "observation": "无框滑歪转布片卡进定位夹具框，条件沉淀。"
+    },
+    {
+      "from": 6,
+      "to": 7,
+      "observation": "做夹具转下一批框内对齐与整齐坐垫验证。"
+    },
+    {
+      "from": 7,
+      "to": 8,
+      "observation": "对齐验证转坐椅休息与双人求助卡，边界独立成页。"
+    },
+    {
+      "from": 8,
+      "to": 9,
+      "observation": "休息找支持转半年回看指墙上夹具，整齐坐垫在椅上兑现。"
+    }
+  ],
+  "criteria": {
+    "depth": {
+      "status": "passed",
+      "evidence": "第2页年年拆线、第4页空工具盒、第5页靠手感重来、第6页定位夹具，非口号。"
+    },
+    "hook": {
+      "status": "passed",
+      "evidence": "第1页三年了称长期主义与松线头坐垫同图，选中钩子A与封面一致。"
+    },
+    "payoff": {
+      "status": "passed",
+      "evidence": "第9页指墙上定位夹具问除了日历新增了什么，兑现第1页三年宣称。"
+    },
+    "anatomy": {
+      "status": "passed",
+      "evidence": "逐页头颈肩臂躯干骨盆膝脚朝向协调，无肢体扭曲或多余肢体。"
+    },
+    "physical": {
+      "status": "passed",
+      "evidence": "双脚落地、指季节卡、拉拆线、按卡、扶工具盒、按布片、触定位销、扶框、坐椅扶手腕等手物接触逐页实看成立。"
+    },
+    "continuity": {
+      "status": "passed",
+      "evidence": "赭黄主角、青绿赭黄浅蓝拼布、季节卡、定位夹具框跨页延续；坐垫由松线头拆线到框内对齐整齐上椅，时序清楚。"
+    },
+    "typography": {
+      "status": "passed",
+      "evidence": "9页三行文案字号框线统一，末行青绿强调，图内无伪文字数字，公开图无内部人物名。"
+    },
+    "novelty": {
+      "status": "passed",
+      "evidence": "手工布艺拼布台加定位夹具休息角区别于最近5期花房盆栽、小剧场布景、阅读展廊、展品借还、航海模型试水槽。"
+    }
+  },
+  "defects": [
+    {
+      "page": 1,
+      "status": "closed",
+      "resolution": "坐垫格子错位不算夸张，边角松线头与未完成感清楚，保留。"
+    },
+    {
+      "page": 2,
+      "status": "closed",
+      "resolution": "坐垫加入米白碎花格、花纹较第1页漂移，拉拆线动作清楚，保留。"
+    },
+    {
+      "page": 3,
+      "status": "closed",
+      "resolution": "表情偏微笑、坐垫较整齐，一脚部分被桌腿遮挡但双脚落地可见，保留。"
+    },
+    {
+      "page": 6,
+      "status": "closed",
+      "resolution": "额外出现布卷篮与四层布片叠放，不遮挡夹具与两根定位销，保留。"
+    },
+    {
+      "page": 7,
+      "status": "closed",
+      "resolution": "额外剪刀线轴碎布、视线略抬，框内对齐与整齐坐垫清楚，保留。"
+    },
+    {
+      "page": 8,
+      "status": "closed",
+      "resolution": "背景拼布桌与篮内粉色布片为额外物，求助卡水杯定位框与坐姿清楚，保留。"
+    },
+    {
+      "page": 9,
+      "status": "closed",
+      "resolution": "工具架小物较多、尺子只有刻度无数字，定位框与整齐坐垫清楚，保留。"
+    }
+  ],
+  "platform_preview": "pending",
+  "music_audition": "pending",
+  "ai_label": "pending",
+  "published": false,
+  "manifest_sha256": "98d21e7fa0ba9b9eb1f5e85caf65774833294e81c55c8b75ab77cd277bd0a7e1"
+}

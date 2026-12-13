@@ -1,0 +1,163 @@
+{
+  "status": "passed",
+  "actual_images_viewed": true,
+  "plan_sha256": "4b179719ad7ab6f9322544a2fa12a1144b31015ee0ed42280ae22372fb62020e",
+  "manifest_sha256": "c6795a543b4e2113b02a0752c46e7784749688e027b55ced8449d200a10b0336",
+  "pages": [
+    {
+      "page": 1,
+      "sha256": "12ac590361aebae5ebf9d6403c6d2e8e12a5c0638845fb6f958f3a3bfa02ffac",
+      "observation": "主角在收不拢的深青手推车旁摊手无奈，坏卡扣垂落、空白牌在墙上，说重视使用者坏卡扣挂两周清楚，无伪文字。",
+      "physical_evidence": "双脚平落地面，一手摊开一手垂落，视线朝右下坏卡扣。"
+    },
+    {
+      "page": 2,
+      "sha256": "39eee46262677b9feedadc19829ddbd2fa496c7cc0ec9ec7eceacbd32f61939e",
+      "observation": "主角双手扶半垂拉杆试图收拢，车身仍张开、空白竖牌在后，表态再多推车收不拢清楚。",
+      "physical_evidence": "双脚平落地面，双手握拉杆，视线朝右下推车。"
+    },
+    {
+      "page": 3,
+      "sha256": "6db21b9f89c79a257f9e0e54037d010927a54b44650b29146bc43217d327530b",
+      "observation": "主角蹲在推车旁一手扶拉杆一手捏卡扣，脚边工具盒里一件备用卡扣，先找能兑现小事清楚。",
+      "physical_evidence": "双脚平落地面蹲姿稳定，一手扶杆一手捏卡扣，视线朝右下卡扣。"
+    },
+    {
+      "page": 4,
+      "sha256": "7e9fba5b64e58f9bd6d79291065066ef6ad803291fb03acd4f2d27df5f7b135c",
+      "observation": "主角双手在收拢立直的推车拉杆上扣紧卡扣，工具盒在小桌上，修好看得见清楚。",
+      "physical_evidence": "双脚平落地面，双手接触卡扣，视线朝右下卡扣。"
+    },
+    {
+      "page": 5,
+      "sha256": "a7ae8571388ac96e5c28b6dca063c8e53b044415ce76c6cd9e08678b502ef414",
+      "observation": "主角双手把浅色反馈箱放到小桌上，空白卡片摞与收拢推车在旁，能反馈的入口清楚。",
+      "physical_evidence": "双脚平落地面，双手扶反馈箱两侧，视线朝右下反馈箱。"
+    },
+    {
+      "page": 6,
+      "sha256": "879dae12051b2ff38513b4f9cb3d831590b3b9eeab9b5075dc04fe79a4598c64",
+      "observation": "主角一手握展开推车拉杆一手摊开带笑，反馈箱与空白卡在小桌上，次日能正常借清楚。",
+      "physical_evidence": "双脚平落地面，一手握拉杆一手摊开，视线朝右上前方。"
+    },
+    {
+      "page": 7,
+      "sha256": "358a08828fa502ef2303416fe85468eabdb9869b59192f694626f885f2068869",
+      "observation": "主角一手指空白大牌一手垂落，收拢推车与反馈箱在旁，小修补抵不了大问题清楚。",
+      "physical_evidence": "双脚平落地面，一臂指向大牌一臂垂落，视线朝右上大牌。"
+    },
+    {
+      "page": 8,
+      "sha256": "f93893a7b7841d03aa2659118ce3526a135fffac3437d4e13fd844dd838449f7",
+      "observation": "主角双手捧无字深青书，收拢推车与反馈箱在后，目的落在有益的事清楚。",
+      "physical_evidence": "双脚平落地面，双手捧书两侧，视线朝右上。"
+    },
+    {
+      "page": 9,
+      "sha256": "1595bf666a22d0324dac79b6dd61bfae9049c4ef4fc7a0b3008eb88f6d481965",
+      "observation": "主角一手握收拢推车拉杆一手把空白卡投进反馈箱，今天兑现一件小事兑现清楚。",
+      "physical_evidence": "双脚平落地面，一手握拉杆一手捏卡投递，视线朝右下反馈箱。"
+    }
+  ],
+  "transitions": [
+    {
+      "from": 1,
+      "to": 2,
+      "observation": "坏卡扣摊手转双手扶拉杆收不拢，表态不等于可用。"
+    },
+    {
+      "from": 2,
+      "to": 3,
+      "observation": "收不拢转蹲看卡扣与备用件，先找能兑现的小事。"
+    },
+    {
+      "from": 3,
+      "to": 4,
+      "observation": "蹲看卡扣转扣紧新卡扣推车收拢，修复可见。"
+    },
+    {
+      "from": 4,
+      "to": 5,
+      "observation": "修复可见转双手放反馈箱，留反馈入口。"
+    },
+    {
+      "from": 5,
+      "to": 6,
+      "observation": "反馈入口转次日握拉杆推车展开，实际借用验证。"
+    },
+    {
+      "from": 6,
+      "to": 7,
+      "observation": "次日能借转指空白大牌，小修补不抵大问题。"
+    },
+    {
+      "from": 7,
+      "to": 8,
+      "observation": "边界转捧书推车反馈箱在后，原著落点。"
+    },
+    {
+      "from": 8,
+      "to": 9,
+      "observation": "原著落点转握拉杆投空白卡，今天兑现一件小事。"
+    }
+  ],
+  "criteria": {
+    "depth": {
+      "status": "passed",
+      "evidence": "第2页扶拉杆收不拢、第4页扣紧卡扣推车收拢、第5页放反馈箱、第6页次日能借、第7页指空白大牌，非口号。"
+    },
+    "hook": {
+      "status": "passed",
+      "evidence": "第1页坏卡扣垂落推车收不拢、空白牌在墙，选中钩子A与封面一致。"
+    },
+    "payoff": {
+      "status": "passed",
+      "evidence": "第9页握拉杆投空白卡进反馈箱，今天先兑现一件小事，兑现第1页坏卡扣挂两周。"
+    },
+    "anatomy": {
+      "status": "passed",
+      "evidence": "逐页头颈肩臂躯干骨盆膝脚朝向协调，摊手、扶杆、蹲看、扣卡扣、放箱、握杆、指牌、捧书、投卡均无肢体扭曲或多余肢体。"
+    },
+    "physical": {
+      "status": "passed",
+      "evidence": "双脚平落地面有阴影，扶拉杆、捏卡扣、扶反馈箱、握拉杆、捧书、投卡等支撑与手物接触逐页实看成立，无悬浮物。"
+    },
+    "continuity": {
+      "status": "passed",
+      "evidence": "赭黄短身主角、深青手推车、空白牌、工具盒、反馈箱、空白卡片跨页延续；推车由收不拢到修复收拢到次日展开时序清楚。"
+    },
+    "typography": {
+      "status": "passed",
+      "evidence": "9页文案字号框线统一，末行青绿强调，图内无伪文字数字，公开图无内部人物名。"
+    },
+    "novelty": {
+      "status": "passed",
+      "evidence": "社区便民服务台共享手推车借用角区别于最近5期花灯市集筹备间、活字印刷校对台、自然观察馆叶片标本整理台、水族馆入口廊、气象观测站小院，并避开051共享伞。"
+    }
+  },
+  "defects": [
+    {
+      "page": 1,
+      "status": "closed",
+      "resolution": "R001表情偏带笑已淘汰保留，R002无奈表情与垂落坏卡扣清楚，采用。"
+    },
+    {
+      "page": 4,
+      "status": "closed",
+      "resolution": "卡扣处多一小片空白牌状物、工具盒内有扳手螺丝刀，推车收拢立直清楚，保留。"
+    },
+    {
+      "page": 7,
+      "status": "closed",
+      "resolution": "推车呈平板收拢面、反馈箱投递缝在正面，指空白大牌清楚，保留。"
+    },
+    {
+      "page": 9,
+      "status": "closed",
+      "resolution": "反馈箱正面与顶部各有一条缝，投卡动作清楚，保留。"
+    }
+  ],
+  "platform_preview": "pending",
+  "music_audition": "pending",
+  "published": false
+}

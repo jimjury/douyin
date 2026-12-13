@@ -1,0 +1,173 @@
+{
+  "status": "passed",
+  "actual_images_viewed": true,
+  "plan_sha256": "600e36acc1630e5e6402a9c5f78e90bc6c54de8cfbaf7d568bc520f087a0a10d",
+  "manifest_sha256": "973cbdac94bb9402994719a51dd90acc552b1c117b79ca3efece84ee4a26b135",
+  "pages": [
+    {
+      "page": 1,
+      "sha256": "c56feedfdfb81dff4d77b740d9e99e60a54c0c9313e49b2b3ed496d96474bf37",
+      "observation": "主角双手分按桌上观察卡，左侧两张贴叶卡叠放、右侧一张与放大镜，暂时用不上的被分开，无伪文字。",
+      "physical_evidence": "站立双脚落地，双手各按一张观察卡，视线朝右下桌面。"
+    },
+    {
+      "page": 2,
+      "sha256": "e4573d9bc42c4b5b0783218bb55c6c519628f774a2122dbebd86d63f0e9db75a",
+      "observation": "主角一手拿放大镜、一手扶大叶观察卡，另两张叶卡在桌上，先学今天的清楚。",
+      "physical_evidence": "站立双脚落地，一手握放大镜柄一手扶卡，视线朝桌面叶卡。"
+    },
+    {
+      "page": 3,
+      "sha256": "e5d389466d86ea6b88735f2eaf863180f19db610899a3af08ac319e3a0656421",
+      "observation": "主角双手各举一张贴叶观察卡望向窗边小树盆栽，桌上一张叶卡与放大镜，现实不只交差。",
+      "physical_evidence": "站立双脚落地，双手捏两卡下缘，视线朝右上小树。"
+    },
+    {
+      "page": 4,
+      "sha256": "2eb7bd550a1367e09957d137a781be102634d6a82aa1db93407ffb2be6db72bd",
+      "observation": "三张观察卡一字排开，椭圆掌状细长三叶差别清楚，主角一手放大镜一手指卡边惊讶。",
+      "physical_evidence": "站立双脚落地，一手握放大镜一手指卡，视线朝右下三叶。"
+    },
+    {
+      "page": 5,
+      "sha256": "dd57b54d1bf95ea407d29875c0a3f126ed4f8ea739829bc395759cf086630e83",
+      "observation": "主角双手举一张贴叶观察卡对窗光细看，桌上另两张叶卡与放大镜，眼睛变了。",
+      "physical_evidence": "站立双脚落地，双手捏卡下缘两侧，视线朝右上叶卡。"
+    },
+    {
+      "page": 6,
+      "sha256": "1e0b893cf983d42143dd0083afdc3debe5d34a7abe27f5cfe0be4f3f369d151c",
+      "observation": "主角坐木凳拿铅笔在速写本画叶轮廓，桌上贴叶观察卡，好奇审美现场。",
+      "physical_evidence": "坐凳双脚踩地，一手握铅笔一手扶本，视线朝右下速写本方向。"
+    },
+    {
+      "page": 7,
+      "sha256": "1e6e102b11ffbeaa852fec74bac5a361a732ad815f9c937c5a919295124455b3",
+      "observation": "主角一手捏系绳无字小吊牌放在桌角、一手按速写本，桌上贴叶卡，不包装成投资。",
+      "physical_evidence": "站立双脚落地，一手捏吊牌绳一手按本，视线朝右下桌面。"
+    },
+    {
+      "page": 8,
+      "sha256": "9d6019f4a8899de021a4dceb7db82047fe6a378a10b7fd3d87755c5c68afbca4",
+      "observation": "主角双手捧无字深青书，桌上三张贴叶卡与放大镜、窗边小树，联系实际落点。",
+      "physical_evidence": "站立双脚落地，双手捧书两侧，视线朝右上。"
+    },
+    {
+      "page": 9,
+      "sha256": "0df336609f42c9e4cd046c5fb8653a841f464763c69d381efcab1072e5357d6f",
+      "observation": "主角双手扶两个浅木托盘，左盘放大镜与叶卡、右盘速写本与两张叶卡，两种理由并置兑现。",
+      "physical_evidence": "站桌后双脚落地，双手各扶一托盘边缘，视线朝右上。"
+    }
+  ],
+  "transitions": [
+    {
+      "from": 1,
+      "to": 2,
+      "observation": "两卡分开转放大镜先看今天的一张，优先级成立。"
+    },
+    {
+      "from": 2,
+      "to": 3,
+      "observation": "先学今天的转捧回两卡望小树，现实不只交差。"
+    },
+    {
+      "from": 3,
+      "to": 4,
+      "observation": "捧回两卡转三叶排开，差别开始显现。"
+    },
+    {
+      "from": 4,
+      "to": 5,
+      "observation": "三叶差别转举卡对光，机制是眼睛变了。"
+    },
+    {
+      "from": 5,
+      "to": 6,
+      "observation": "眼睛变了转坐凳速写叶轮廓，审美独立价值。"
+    },
+    {
+      "from": 6,
+      "to": 7,
+      "observation": "速写转移开小吊牌，不包装成投资。"
+    },
+    {
+      "from": 7,
+      "to": 8,
+      "observation": "移吊牌转捧书三卡在桌，原著落点。"
+    },
+    {
+      "from": 8,
+      "to": 9,
+      "observation": "原著落点转两托盘并置，末页两种理由兑现。"
+    }
+  ],
+  "criteria": {
+    "depth": {
+      "status": "passed",
+      "evidence": "第2页放大镜先学今天的、第4页三叶差别、第5页举卡对光、第6页速写叶轮廓、第7页移开吊牌，非口号。"
+    },
+    "hook": {
+      "status": "passed",
+      "evidence": "第1页两张观察卡分开、放大镜在桌，选中钩子A与封面一致。"
+    },
+    "payoff": {
+      "status": "passed",
+      "evidence": "第9页两托盘并置放大镜与速写本，留两种理由为今天也为长久，兑现第1页全划掉。"
+    },
+    "anatomy": {
+      "status": "passed",
+      "evidence": "逐页头颈肩臂躯干骨盆膝脚朝向协调，分卡、拿放大镜、举卡、指叶、速写、捏吊牌、捧书、扶托盘均无肢体扭曲或多余肢体。"
+    },
+    "physical": {
+      "status": "passed",
+      "evidence": "双脚落地或坐凳踩地、按卡、握放大镜、捏卡、握铅笔、捏吊牌绳、捧书、扶托盘等手物接触逐页实看成立。"
+    },
+    "continuity": {
+      "status": "passed",
+      "evidence": "赭黄短身主角、三张贴叶观察卡、放大镜、木观察桌跨页延续；小树速写本吊牌深青书托盘时序清楚。"
+    },
+    "typography": {
+      "status": "passed",
+      "evidence": "9页文案字号框线统一，末行青绿强调，图内无伪文字数字，公开图无内部人物名。"
+    },
+    "novelty": {
+      "status": "passed",
+      "evidence": "社区自然观察馆叶片标本整理台区别于最近5期拼布定位夹具、烘焙厨房、自行车维修角、花灯市集筹备间、活字印刷校对台。"
+    }
+  },
+  "defects": [
+    {
+      "page": 1,
+      "status": "closed",
+      "resolution": "表情偏微笑而非果断，两卡分开与中央一张清楚，保留。"
+    },
+    {
+      "page": 2,
+      "status": "closed",
+      "resolution": "放大镜未正对叶面而是举在卡旁，先看今天的一张清楚，保留。"
+    },
+    {
+      "page": 4,
+      "status": "closed",
+      "resolution": "手指指向第一张卡而非中间掌状叶，三叶形状差别清楚，保留。"
+    },
+    {
+      "page": 5,
+      "status": "closed",
+      "resolution": "举起的叶为椭圆而非掌状，举卡对光清楚，保留。"
+    },
+    {
+      "page": 6,
+      "status": "closed",
+      "resolution": "视线朝右上未看速写本，铅笔落在本页叶轮廓旁清楚，保留。"
+    },
+    {
+      "page": 9,
+      "status": "closed",
+      "resolution": "右托盘一张叶卡半出盘沿，两托盘并置清楚，保留。"
+    }
+  ],
+  "platform_preview": "pending",
+  "music_audition": "pending",
+  "published": false
+}
