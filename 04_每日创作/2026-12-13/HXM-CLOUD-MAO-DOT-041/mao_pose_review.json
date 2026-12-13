@@ -1,0 +1,117 @@
+{
+  "status": "passed",
+  "manifest_sha256": "a3e0709e0ff6e6fae8fd1ca05316cd60f89a2aa3c53ecb2f8be333827ced642b",
+  "scope": "Actual observations only; not generated from prompts.",
+  "pages": [
+    {
+      "page": 1,
+      "sha256": "eef58866811e57a8e2ef7d097bf5ba6e496c5c27d2da5718369ad8b041360923",
+      "head_neck": "头颈朝向托盘，与躯干朝向协调无扭转。",
+      "shoulders_arms": "双肩自然，双臂动作与当前任务一致，无多肢或反关节。",
+      "torso_pelvis": "躯干与骨盆同向，站姿重心在双脚之间。",
+      "knees_feet": "双膝自然伸直、双脚平贴地面，鞋头朝前。",
+      "ground_support": "双脚完整落地承重，带柔和落地阴影，无悬浮。",
+      "hand_object_contact": "左上角蓝色马赛克拼完、其余墙面淡淡轮廓，青年双手端几乎空的浅木托盘低头惊讶，脚边防尘布散碎瓷片与小铲，无可读伪字。",
+      "gaze_object_orientation": "视线低落盘底仅剩的蓝瓷片，托盘朝向使用者。"
+    },
+    {
+      "page": 2,
+      "sha256": "1db12d15582c08ba97b07fc3af32fb49d31208344bb930f10fd7d222315b8ff7",
+      "head_neck": "头颈转向墙面，与躯干朝向协调无扭转。",
+      "shoulders_arms": "双肩自然，右臂抬起左臂垂下，无多肢或反关节。",
+      "torso_pelvis": "躯干与骨盆同向，站姿重心在双脚之间。",
+      "knees_feet": "双膝自然伸直、双脚平贴地面，鞋头朝前。",
+      "ground_support": "双脚完整落地承重，带柔和落地阴影，无悬浮。",
+      "hand_object_contact": "远景整面墙只有左上一块蓝色完成、大面积空白轮廓，青年前景右手搭凉棚望墙、左手拎空托盘，比例对照清楚。",
+      "gaze_object_orientation": "视线望向整面空白壁画墙，空托盘垂在身侧。"
+    },
+    {
+      "page": 3,
+      "sha256": "76cd1d33c37cee607af86ea76197376f04b0370ac6aabe502c42305b4957173b",
+      "head_neck": "头颈低向托盘，与躯干朝向协调无扭转。",
+      "shoulders_arms": "双肩自然，双臂动作与当前任务一致，无多肢或反关节。",
+      "torso_pelvis": "躯干与骨盆同向，站姿重心在双脚之间。",
+      "knees_feet": "双膝自然伸直、双脚平贴地面，鞋头朝前。",
+      "ground_support": "双脚完整落地承重，带柔和落地阴影，无悬浮。",
+      "hand_object_contact": "长桌四只托盘蓝绿橙白瓷片，青年右手点数、左手扶无字彩色方格计划板，背景墙大面积空白只左上小块蓝色，进度一致。",
+      "gaze_object_orientation": "视线落右手点数的蓝瓷片托盘，计划板朝向使用者。"
+    },
+    {
+      "page": 4,
+      "sha256": "c785061ef2d869e779ecb8ed8c755a22dd7bae179d02b5ec181a9063f38b056c",
+      "head_neck": "头颈低向双手，与躯干朝向协调无扭转。",
+      "shoulders_arms": "双肩自然，双臂动作与当前任务一致，无多肢或反关节。",
+      "torso_pelvis": "躯干与骨盆同向，站姿重心在双脚之间。",
+      "knees_feet": "双膝自然伸直、双脚平贴地面，鞋头朝前。",
+      "ground_support": "双脚完整落地承重，带柔和落地阴影，无悬浮。",
+      "hand_object_contact": "三只分区小木盒蓝绿橙圆点与半开余量盒在长桌，青年双手把蓝瓷片放入蓝点盒，桌上绿橙小堆待分，背景暖白墙无涂鸦。",
+      "gaze_object_orientation": "视线落双手与蓝点盒盒口，分区盒朝向使用者。"
+    },
+    {
+      "page": 5,
+      "sha256": "d899f50c8a4958bf3e16b6f96ea84f623ee0db771a8f11fe55f044e922933469",
+      "head_neck": "头颈转向墙面拼贴处，与躯干朝向协调无扭转。",
+      "shoulders_arms": "双肩自然，双臂动作与当前任务一致，无多肢或反关节。",
+      "torso_pelvis": "躯干与骨盆同向，站姿重心在双脚之间。",
+      "knees_feet": "双膝自然伸直、双脚平贴地面，鞋头朝前。",
+      "ground_support": "双脚完整落地承重，带柔和落地阴影，无悬浮。",
+      "hand_object_contact": "青年右手把蓝瓷片按向墙面河流区空缺，左手腰侧托盛蓝瓷片托盘，墙面蓝色河流成片、房屋太阳仍轮廓。",
+      "gaze_object_orientation": "视线落右手按片的墙面空缺处，托盘在腰侧。"
+    },
+    {
+      "page": 6,
+      "sha256": "262ab8d3c79ac79bf1c001d7bac680493e7454b7645e6febd141b543a292463e",
+      "head_neck": "头颈低向草图，与躯干朝向协调无扭转。",
+      "shoulders_arms": "双肩自然，双臂动作与当前任务一致，无多肢或反关节。",
+      "torso_pelvis": "躯干与骨盆同向，站姿重心在双脚之间。",
+      "knees_feet": "双膝自然伸直、双脚平贴地面，鞋头朝前。",
+      "ground_support": "双脚完整落地承重，带柔和落地阴影，无悬浮。",
+      "hand_object_contact": "青年右手握铅笔描大张无字轮廓草图、左手按纸角，空蓝托盘与绿橙两盘在桌边，背景墙完成约一半、右侧轮廓。",
+      "gaze_object_orientation": "视线落铅笔尖与草图轮廓，草图平摊朝向使用者。"
+    },
+    {
+      "page": 7,
+      "sha256": "863ee7d2be56971073c3968656df23ab3c8bd0f65449153e3f7a3d13ceda47fa",
+      "head_neck": "头颈低向余量盒，与躯干朝向协调无扭转。",
+      "shoulders_arms": "双肩自然，双臂动作与当前任务一致，无多肢或反关节。",
+      "torso_pelvis": "躯干与骨盆同向，站姿重心在双脚之间。",
+      "knees_feet": "双膝自然伸直、双脚平贴地面，鞋头朝前。",
+      "ground_support": "双脚完整落地承重，带柔和落地阴影，无悬浮。",
+      "hand_object_contact": "青年双手捧打开的彩点余量盒低头查看，左手托盒底右手扶盖，背景墙左半河流房屋成形、右半轮廓待拼。",
+      "gaze_object_orientation": "视线落打开的余量盒内瓷片，盒口朝向使用者。"
+    },
+    {
+      "page": 8,
+      "sha256": "47ddadcfb71d0c44f97b4367927891a57cfb4765a4599cd04fe9bbde5a2468d0",
+      "head_neck": "头颈抬向壁画，与躯干朝向协调无扭转。",
+      "shoulders_arms": "双肩自然，双臂动作与当前任务一致，无多肢或反关节。",
+      "torso_pelvis": "臀部落在凳/椅面，躯干骨盆坐稳同向。",
+      "knees_feet": "双膝弯曲、双脚平贴地面，鞋头朝前。",
+      "ground_support": "矮凳/木椅支撑臀部，双脚另行落地承重。",
+      "hand_object_contact": "青年坐矮木凳右手端杯左手搭膝望墙，盖好的彩点余量盒与叠放空托盘在脚边，背景壁画大半完成右缘轮廓。",
+      "gaze_object_orientation": "视线望向完成大半的壁画墙，水杯握在右手。"
+    },
+    {
+      "page": 9,
+      "sha256": "e0ac638ae762bbf49188578ce7b8e77e66c509f9833e571860ee959a3e04ad51",
+      "head_neck": "头颈低向书页，与躯干朝向协调无扭转。",
+      "shoulders_arms": "双肩自然，双臂动作与当前任务一致，无多肢或反关节。",
+      "torso_pelvis": "臀部落在凳/椅面，躯干骨盆坐稳同向。",
+      "knees_feet": "双膝弯曲、双脚平贴地面，鞋头朝前。",
+      "ground_support": "矮凳/木椅支撑臀部，双脚另行落地承重。",
+      "hand_object_contact": "青年坐木椅双手捧无字绿色封面书阅读，窗外马赛克河流房屋，桌上叠书与花瓶，书无可读伪字。",
+      "gaze_object_orientation": "视线落手中无字书书页，书朝向阅读者自己。"
+    },
+    {
+      "page": 10,
+      "sha256": "d8c6aa01e1a1ca61760d4ea1f5febf3ccdecc82d14c5d1d09c74ea5ad6cb2105",
+      "head_neck": "头颈转向壁画，与躯干朝向协调无扭转。",
+      "shoulders_arms": "双肩自然，右臂抬起左臂垂下，无多肢或反关节。",
+      "torso_pelvis": "躯干与骨盆同向，站姿重心在双脚之间。",
+      "knees_feet": "双膝自然伸直、双脚平贴地面，鞋头朝前。",
+      "ground_support": "双脚完整落地承重，带柔和落地阴影，无悬浮。",
+      "hand_object_contact": "整面壁画完成，蓝色河流橙屋顶绿树黄太阳无空白，青年右手指向壁画笑着，脚边空托盘叠放与盖好余量盒。",
+      "gaze_object_orientation": "视线随右手手指望向完成的整面壁画。"
+    }
+  ]
+}

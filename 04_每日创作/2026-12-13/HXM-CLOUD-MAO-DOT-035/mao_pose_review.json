@@ -1,0 +1,106 @@
+{
+  "status": "passed",
+  "manifest_sha256": "ce40f6abde4747d2a0cc7d8d1dd7a78f033c6f180eb435bbe43d5a8434ab5e63",
+  "scope": "Actual observations only; not generated from prompts.",
+  "pages": [
+    {
+      "page": 1,
+      "sha256": "4c5e39735835e07c41246b5d87ed2330254445f087ad448b5f59847b69d6434c",
+      "head_neck": "头朝观众困惑，脖颈自然",
+      "shoulders_arms": "右臂抬起指牌左臂垂放，阿姨一手提壶一手摊开",
+      "torso_pelvis": "躯干直立微侧，衣摆裤腰衔接清楚",
+      "knees_feet": "双腿直立卷裤脚，两鞋平贴",
+      "ground_support": "双脚与公告牌柱共同落地",
+      "hand_object_contact": "右手指近牌面，阿姨手握壶把",
+      "gaze_object_orientation": "青年视线看观众，阿姨看青年，牌面朝外"
+    },
+    {
+      "page": 2,
+      "sha256": "318ab8dcd1fe20c1ed8b0bd67646c5b4321a26dbdc05b5bf99129a31c33899f9",
+      "head_neck": "头低垂左右看，脖颈自然",
+      "shoulders_arms": "双臂下垂双手扶膝，阿姨双手握壶",
+      "torso_pelvis": "蹲姿躯干前倾骨盆下沉方向一致",
+      "knees_feet": "双膝弯曲卷裤脚，两鞋平贴",
+      "ground_support": "双脚与畦边土面共同承重",
+      "hand_object_contact": "双手真实扶膝，阿姨手握壶把",
+      "gaze_object_orientation": "视线落两畦蔫苗，阿姨看青年"
+    },
+    {
+      "page": 3,
+      "sha256": "4e2e17db587edf3a196c8817fb73337674a8aecaea84e052d74183e92ece2164",
+      "head_neck": "头朝前方微低，阿姨回头，脖颈自然",
+      "shoulders_arms": "青年双臂下垂双手提壶，阿姨双手垂放",
+      "torso_pelvis": "行走躯干微前倾骨盆随步态",
+      "knees_feet": "一脚前一脚后卷裤脚，两鞋落地",
+      "ground_support": "双脚交替承重土路",
+      "hand_object_contact": "双手真实握壶把，壶口洒滴",
+      "gaze_object_orientation": "青年看路面，阿姨回看青年，水龙头在远墙"
+    },
+    {
+      "page": 4,
+      "sha256": "e721800a21ec5ebbcb43ac0f3b804846b97debf17ce0f5b510177e7a3b5ba34b",
+      "head_neck": "头抬起看湿土，阿姨头朝青年，脖颈自然",
+      "shoulders_arms": "青年右臂下伸探土左臂举土，阿姨右臂指土",
+      "torso_pelvis": "蹲姿躯干前倾骨盆下沉",
+      "knees_feet": "双膝弯曲，两鞋平贴畦边",
+      "ground_support": "双脚与畦边土面承重",
+      "hand_object_contact": "右指触干土，左手捏湿土，阿姨指近土层",
+      "gaze_object_orientation": "视线落举起的湿土与畦中土层"
+    },
+    {
+      "page": 5,
+      "sha256": "0478d66f716a8c20cef031ed69260ef2e37f77a0b712194c2560c0aa2fd8c7ec",
+      "head_neck": "头低看小牌，阿姨头朝小牌，脖颈自然",
+      "shoulders_arms": "青年双臂下伸扶牌桩，阿姨右臂探土左手扶膝",
+      "torso_pelvis": "蹲姿躯干前倾骨盆下沉",
+      "knees_feet": "双膝弯曲，两鞋平贴",
+      "ground_support": "双脚与牌桩入土共同落地",
+      "hand_object_contact": "双手真实握牌桩，阿姨指触土",
+      "gaze_object_orientation": "视线共同落小牌与土面"
+    },
+    {
+      "page": 6,
+      "sha256": "33953a11e6410f95408c58fa469ea21d6e354df1abf507ed9893344431cf1143",
+      "head_neck": "阿姨头低看菜苗，青年头朝阿姨，脖颈自然",
+      "shoulders_arms": "阿姨右臂提壶浇水左臂垂放，青年双臂垂放",
+      "torso_pelvis": "阿姨站立微前倾，青年直立",
+      "knees_feet": "双腿直立，两鞋平贴土路",
+      "ground_support": "双脚与小牌桩共同落地",
+      "hand_object_contact": "右手握壶把水流落土，青年手空",
+      "gaze_object_orientation": "阿姨视线落菜苗，青年看阿姨浇水"
+    },
+    {
+      "page": 7,
+      "sha256": "b7dbb9d1d33392f19fb30c5b029cc44b7f4e3529304997582d8cd017fb0b40e2",
+      "head_neck": "头仰看挂牌，阿姨头朝新苗，脖颈自然",
+      "shoulders_arms": "青年右臂上举扶牌左手扶牌边，阿姨右臂下指",
+      "torso_pelvis": "站立躯干微侧骨盆正",
+      "knees_feet": "双腿直立卷裤脚，两鞋平贴",
+      "ground_support": "双脚与公告牌柱水壶共同落地",
+      "hand_object_contact": "右手真实触挂牌，阿姨指近新苗",
+      "gaze_object_orientation": "视线落挂牌与新苗，牌面朝外"
+    },
+    {
+      "page": 8,
+      "sha256": "dfdd26296659c178c16eeb83938f355f0b7fc723819c2e70ccbebc55120ecf9e",
+      "head_neck": "头低看书页，脖颈自然",
+      "shoulders_arms": "双臂弯曲双手捧书两侧",
+      "torso_pelvis": "坐姿躯干直立骨盆落椅面",
+      "knees_feet": "双膝弯曲卷裤脚，两鞋平贴地面",
+      "ground_support": "椅面承重臀部，双脚落地，长椅腿落地",
+      "hand_object_contact": "双手真实捧书，书页朝自己",
+      "gaze_object_orientation": "视线落打开的书页，书朝向阅读者自己"
+    },
+    {
+      "page": 9,
+      "sha256": "d3339c10e7954736369dc22604026e6ae5c2973b119a479be1475b278d176ede",
+      "head_neck": "头低看探土手，阿姨头低看土，脖颈自然",
+      "shoulders_arms": "青年右臂提壶左臂垂放，阿姨右臂下伸探土左手扶膝",
+      "torso_pelvis": "青年直立，阿姨弯腰躯干前倾骨盆后移",
+      "knees_feet": "青年双腿直立，阿姨双膝微弯，两鞋平贴",
+      "ground_support": "双脚与公告牌柱共同落地",
+      "hand_object_contact": "右手握壶把，阿姨手套触土",
+      "gaze_object_orientation": "视线共同落探土处，牌面朝外"
+    }
+  ]
+}

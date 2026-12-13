@@ -1,0 +1,143 @@
+{
+  "status": "passed",
+  "actual_images_viewed": true,
+  "reviewed_at_utc": "2026-12-13T08:38:49Z",
+  "plan_sha256": "fe63112d7b1b2e6a22f42661b420ae4c46886442aef6cd442bc72001fa01e475",
+  "manifest_sha256": "eb8c1dca3d66a4a62d23582b9c046b25fd34727b683f607d3272983885c90e63",
+  "pages": [
+    {
+      "page": 1,
+      "sha256": "a302fb678e8b46b1637159aa7e4e0ca019a7fdbda8ae3b9a07ab115fe8e6a641",
+      "observation": "青年舞台边右手指女演员急切，女演员捧提示本低头委屈，戴帽男演员摊手，红幕布木地板全员双脚平贴，书页抽象色块无可读伪字。",
+      "physical_evidence": "青年舞台边右手指女演员急切，女演员捧提示本低头委屈，戴帽男演员摊手，红幕布木地板全员双脚平贴，书页抽象色块无可读伪字。"
+    },
+    {
+      "page": 2,
+      "sha256": "42b43676224e1579a0afbd5b9bdb78a3b80b20b2c1c6941a9f1251ca6f6751fe",
+      "observation": "青年坐桌边指尖压摊开提示本中蓝标签处，黄标签在页边，女演员坐对面探头看，书页朝两人。",
+      "physical_evidence": "青年坐桌边指尖压摊开提示本中蓝标签处，黄标签在页边，女演员坐对面探头看，书页朝两人。"
+    },
+    {
+      "page": 3,
+      "sha256": "fc3176beda0a1bf925315c6ebf0804b2ed0de244e1b890b7800d567987621fca",
+      "observation": "青年站着一手按胸一手举蓝标签旧页，女演员坐椅抬头看，桌上摊开提示本，双脚平贴。",
+      "physical_evidence": "青年站着一手按胸一手举蓝标签旧页，女演员坐椅抬头看，桌上摊开提示本，双脚平贴。"
+    },
+    {
+      "page": 4,
+      "sha256": "318a401533958796f9ba488fcaa2dfe363f61cbd37c7dfa5ca58456e91a070b2",
+      "observation": "桌面合着的提示本、散放旧页、空勾选框卡三样摆开，青年双手扶旧页，女演员指空勾选框。",
+      "physical_evidence": "桌面合着的提示本、散放旧页、空勾选框卡三样摆开，青年双手扶旧页，女演员指空勾选框。"
+    },
+    {
+      "page": 5,
+      "sha256": "a49e9dee4f00908aa69994dcc8308f735770f090eb5a5932ca7bdd947ad475ea",
+      "observation": "青年右手按绿色圆标记到提示本封面左手扶本，女演员双手捧旧页，桌上核对卡已打两勾，回收纸盒在桌边装旧纸。",
+      "physical_evidence": "青年右手按绿色圆标记到提示本封面左手扶本，女演员双手捧旧页，桌上核对卡已打两勾，回收纸盒在桌边装旧纸。"
+    },
+    {
+      "page": 6,
+      "sha256": "8213d2606a279e10d973d978aeec911b0e6cf3439b738c80bff91575739df4ff",
+      "observation": "女演员舞台中央捧绿标记提示本抬头开口念词，青年台边双手垂放微笑听，红幕布木地板双脚平贴。",
+      "physical_evidence": "女演员舞台中央捧绿标记提示本抬头开口念词，青年台边双手垂放微笑听，红幕布木地板双脚平贴。"
+    },
+    {
+      "page": 7,
+      "sha256": "b6e5ffc5343f4ec326fde2960c842616516633f6bb8233acd68890ec8baa1c11",
+      "observation": "青年坐台边椅膝上摊本右手铅笔打勾，背景舞台女演员与戴帽男演员对戏，椅边回收盒装旧页。",
+      "physical_evidence": "青年坐台边椅膝上摊本右手铅笔打勾，背景舞台女演员与戴帽男演员对戏，椅边回收盒装旧页。"
+    },
+    {
+      "page": 8,
+      "sha256": "00e8ce9bf285c56ebfcd7e451d18086b049c4b44dc2c93361951f7e442fc4704",
+      "observation": "青年坐长椅双手捧无字书阅读书页朝自己，双脚平贴，背景红幕布角与叠放椅子。",
+      "physical_evidence": "青年坐长椅双手捧无字书阅读书页朝自己，双脚平贴，背景红幕布角与叠放椅子。"
+    },
+    {
+      "page": 9,
+      "sha256": "ee3f54161e5e7b257eefd2c3e9b8d7ae6128525190d69be0eec009fdaf662b02",
+      "observation": "青年台边左手拿绿标记提示本微笑，女演员与戴帽男演员顺利对戏，小桌回收盒与对勾卡，全员双脚平贴。",
+      "physical_evidence": "青年台边左手拿绿标记提示本微笑，女演员与戴帽男演员顺利对戏，小桌回收盒与对勾卡，全员双脚平贴。"
+    }
+  ],
+  "transitions": [
+    {
+      "from": 1,
+      "to": 2,
+      "observation": "责怪后查混装来处"
+    },
+    {
+      "from": 2,
+      "to": 3,
+      "observation": "查清来处后承认漏抽"
+    },
+    {
+      "from": 3,
+      "to": 4,
+      "observation": "认责任后分流程缺口"
+    },
+    {
+      "from": 4,
+      "to": 5,
+      "observation": "分清缺口后改条件"
+    },
+    {
+      "from": 5,
+      "to": 6,
+      "observation": "改条件后演员重新开口"
+    },
+    {
+      "from": 6,
+      "to": 7,
+      "observation": "重新开口后下一轮检验"
+    },
+    {
+      "from": 7,
+      "to": 8,
+      "observation": "检验后读原著意译"
+    },
+    {
+      "from": 8,
+      "to": 9,
+      "observation": "来源说清后返场兑现"
+    }
+  ],
+  "criteria": {
+    "depth": {
+      "status": "passed",
+      "evidence": "第2页混装来处、第3页认漏抽、第4页流程缺口、第5页改条件、第7页下一轮检验，机制链完整。"
+    },
+    "hook": {
+      "status": "passed",
+      "evidence": "首图台词念错与指人责怪同屏，具体可见。"
+    },
+    "payoff": {
+      "status": "passed",
+      "evidence": "末页顺利对戏加绿标记本回收盒，兑现让错误少一个来处。"
+    },
+    "anatomy": {
+      "status": "passed",
+      "evidence": "逐页七项身体观察见mao_pose_review，头胸髋膝鞋方向一致。"
+    },
+    "physical": {
+      "status": "passed",
+      "evidence": "双脚平贴、坐姿有椅面承重、手物真实接触，无悬浮；第2页女演员下身被桌遮但椅与桌面关系合理。"
+    },
+    "continuity": {
+      "status": "passed",
+      "evidence": "提示本黄蓝标签到绿标记、旧页入回收盒、核对卡空框到打勾延续；配角紫上衣身份延续，下装发型有页间变化但不影响论证识别。"
+    },
+    "typography": {
+      "status": "passed",
+      "evidence": "Yozai大字两至三行，黑字青绿强调，细框与画小漫落款统一，无溢出。"
+    },
+    "novelty": {
+      "status": "passed",
+      "evidence": "载体社区剧团排练台词提示本错版，避开近5期图书角食堂工具屋展览志愿班菜园。"
+    }
+  },
+  "defects": [],
+  "platform_preview": "pending",
+  "music_audition": "pending",
+  "published": false
+}

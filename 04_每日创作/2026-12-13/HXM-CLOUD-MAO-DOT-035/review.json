@@ -1,0 +1,143 @@
+{
+  "status": "passed",
+  "actual_images_viewed": true,
+  "reviewed_at_utc": "2026-12-13T08:35:32Z",
+  "plan_sha256": "65261be2ebe047c291973dca8a2f98e32dd1d42ac4d85326352c04c28488912b",
+  "manifest_sha256": "ce40f6abde4747d2a0cc7d8d1dd7a78f033c6f180eb435bbe43d5a8434ab5e63",
+  "pages": [
+    {
+      "page": 1,
+      "sha256": "4c5e39735835e07c41246b5d87ed2330254445f087ad448b5f59847b69d6434c",
+      "observation": "青年站公告牌旁右手指水滴图形牌面困惑皱眉，前景左畦蔫苗干裂、右畦积水，阿姨提壶摊手，双脚平贴土路。",
+      "physical_evidence": "青年站公告牌旁右手指水滴图形牌面困惑皱眉，前景左畦蔫苗干裂、右畦积水，阿姨提壶摊手，双脚平贴土路。"
+    },
+    {
+      "page": 2,
+      "sha256": "318ab8dcd1fe20c1ed8b0bd67646c5b4321a26dbdc05b5bf99129a31c33899f9",
+      "observation": "青年蹲两畦间土路双手扶膝，左干裂蔫苗右积水蔫苗，阿姨提壶站身后，双脚平贴。",
+      "physical_evidence": "青年蹲两畦间土路双手扶膝，左干裂蔫苗右积水蔫苗，阿姨提壶站身后，双脚平贴。"
+    },
+    {
+      "page": 3,
+      "sha256": "4e2e17db587edf3a196c8817fb73337674a8aecaea84e052d74183e92ece2164",
+      "observation": "青年双手提满水水壶沿长土路走、壶口洒滴，阿姨在前回头，远处墙边水龙头，双脚落地步态自然。",
+      "physical_evidence": "青年双手提满水水壶沿长土路走、壶口洒滴，阿姨在前回头，远处墙边水龙头，双脚落地步态自然。"
+    },
+    {
+      "page": 4,
+      "sha256": "e721800a21ec5ebbcb43ac0f3b804846b97debf17ce0f5b510177e7a3b5ba34b",
+      "observation": "青年蹲畦边右手指探干裂土、左手捏湿土举起对比，阿姨蹲对面指土层，双脚平贴。",
+      "physical_evidence": "青年蹲畦边右手指探干裂土、左手捏湿土举起对比，阿姨蹲对面指土层，双脚平贴。"
+    },
+    {
+      "page": 5,
+      "sha256": "0478d66f716a8c20cef031ed69260ef2e37f77a0b712194c2560c0aa2fd8c7ec",
+      "observation": "青年蹲畦头双手插水滴小牌入土，阿姨蹲旁右手指探土，水壶放土路边，双脚平贴。",
+      "physical_evidence": "青年蹲畦头双手插水滴小牌入土，阿姨蹲旁右手指探土，水壶放土路边，双脚平贴。"
+    },
+    {
+      "page": 6,
+      "sha256": "33953a11e6410f95408c58fa469ea21d6e354df1abf507ed9893344431cf1143",
+      "observation": "阿姨独自提壶浇下一畦水流落土，畦头水滴小牌，青年远处土路边双手垂放观看不插手。",
+      "physical_evidence": "阿姨独自提壶浇下一畦水流落土，畦头水滴小牌，青年远处土路边双手垂放观看不插手。"
+    },
+    {
+      "page": 7,
+      "sha256": "b7dbb9d1d33392f19fb30c5b029cc44b7f4e3529304997582d8cd017fb0b40e2",
+      "observation": "青年右手挂分区水滴牌上公告牌、左手扶牌边，旁挂问号待核牌，阿姨指前景新苗小畦，水壶落地。",
+      "physical_evidence": "青年右手挂分区水滴牌上公告牌、左手扶牌边，旁挂问号待核牌，阿姨指前景新苗小畦，水壶落地。"
+    },
+    {
+      "page": 8,
+      "sha256": "dfdd26296659c178c16eeb83938f355f0b7fc723819c2e70ccbebc55120ecf9e",
+      "observation": "青年坐木长椅双手捧无字书阅读、书页朝自己，双脚平贴，背景菜畦与图形牌。",
+      "physical_evidence": "青年坐木长椅双手捧无字书阅读、书页朝自己，双脚平贴，背景菜畦与图形牌。"
+    },
+    {
+      "page": 9,
+      "sha256": "d3339c10e7954736369dc22604026e6ae5c2973b119a479be1475b278d176ede",
+      "observation": "清晨菜园苗挺立，阿姨弯腰戴手套探土，青年提壶站旁低头看，背景水滴公告牌，双脚平贴土路。",
+      "physical_evidence": "清晨菜园苗挺立，阿姨弯腰戴手套探土，青年提壶站旁低头看，背景水滴公告牌，双脚平贴土路。"
+    }
+  ],
+  "transitions": [
+    {
+      "from": 1,
+      "to": 2,
+      "observation": "指牌困惑，蹲看一干一涝定位"
+    },
+    {
+      "from": 2,
+      "to": 3,
+      "observation": "定位后跟浇一遍看流程"
+    },
+    {
+      "from": 3,
+      "to": 4,
+      "observation": "跟浇见水源远，探土找判断缺口"
+    },
+    {
+      "from": 4,
+      "to": 5,
+      "observation": "判断缺口明确，一畦共同试"
+    },
+    {
+      "from": 5,
+      "to": 6,
+      "observation": "共同试后独立再用"
+    },
+    {
+      "from": 6,
+      "to": 7,
+      "observation": "独立再用后修正公告牌写范围"
+    },
+    {
+      "from": 7,
+      "to": 8,
+      "observation": "范围写清，读原著意译"
+    },
+    {
+      "from": 8,
+      "to": 9,
+      "observation": "来源说清，返场并肩探土兑现"
+    }
+  ],
+  "criteria": {
+    "depth": {
+      "status": "passed",
+      "evidence": "第3页跟浇见水源远、第4页探土定位判断缺口、第5-7页共同试独立再用写范围，机制链完整。"
+    },
+    "hook": {
+      "status": "passed",
+      "evidence": "首图公告牌与蔫苗积水同屏，要求落空具体可见。"
+    },
+    "payoff": {
+      "status": "passed",
+      "evidence": "末页并肩探土返场，兑现提出要求的人走进具体问题。"
+    },
+    "anatomy": {
+      "status": "passed",
+      "evidence": "逐页七项身体观察见mao_pose_review，头胸髋膝鞋方向一致。"
+    },
+    "physical": {
+      "status": "passed",
+      "evidence": "双脚平贴、蹲坐有支撑、手物真实接触、水流落土，无悬浮。"
+    },
+    "continuity": {
+      "status": "passed",
+      "evidence": "公告牌水滴图到分区图加问号牌，水壶与小牌身份延续，菜苗蔫到挺立。"
+    },
+    "typography": {
+      "status": "passed",
+      "evidence": "Yozai大字两至三行，黑字青绿强调，细框与画小漫落款统一，无溢出。"
+    },
+    "novelty": {
+      "status": "passed",
+      "evidence": "载体社区共享菜园浇水，避开近5期纸琴键图书角食堂工具屋展览志愿班。"
+    }
+  },
+  "defects": [],
+  "platform_preview": "pending",
+  "music_audition": "pending",
+  "published": false
+}

@@ -1,0 +1,145 @@
+{
+  "status": "passed",
+  "actual_images_viewed": true,
+  "reviewed_at_utc": "2026-12-13T08:23:46Z",
+  "plan_sha256": "a2f150ed1988adb58238293c72a5195e5551bba9f3ad92ea05d2ed56da6d9e29",
+  "manifest_sha256": "cba83a7afcf7bc8c1646401859caa414917d66b81a90a9a475846499d65c721d",
+  "pages": [
+    {
+      "page": 1,
+      "sha256": "fcfb88c31ad668cfe7225d43b6d7c09ed1ac407f135c39e5862a2c24a130e72f",
+      "observation": "陶土留言墙满墙无字彩色便签，青年右手把大浅黄便签按在最高处，迟疑回望，双脚平贴，蒸笼在墙边。",
+      "physical_evidence": "陶土留言墙满墙无字彩色便签，青年右手把大浅黄便签按在最高处，迟疑回望，双脚平贴，蒸笼在墙边。"
+    },
+    {
+      "page": 2,
+      "sha256": "ffd5e15e53a986a431473e49a4bac1ad809c76a38608802da757634d3214b4c4",
+      "observation": "三张小餐桌三位食客：工人看无数字时钟、老人喝清汤、晚到者皱眉尝收汁菜；青年站前托下巴观察，桌椅腿落地。",
+      "physical_evidence": "三张小餐桌三位食客：工人看无数字时钟、老人喝清汤、晚到者皱眉尝收汁菜；青年站前托下巴观察，桌椅腿落地。"
+    },
+    {
+      "page": 3,
+      "sha256": "dbdbd0587a617b996c7e5dcd7fc6e5f316febc9b40d4fc8e5ecf47ac2c9a7c7a",
+      "observation": "后厨窗口厨师握长勺搅大汤锅，青年指太阳月亮图形记录板核对，时钟无数字，双脚平贴。",
+      "physical_evidence": "后厨窗口厨师握长勺搅大汤锅，青年指太阳月亮图形记录板核对，时钟无数字，双脚平贴。"
+    },
+    {
+      "page": 4,
+      "sha256": "9b43f981b41c66049498b9c15a7a98db35a479af6e285d9194e3ea969883361b",
+      "observation": "入口台阶旁水光地面，青年蹲铺深青防滑垫双手压实，拄拐老人干地等候拐杖落地，墙边两张小便签。",
+      "physical_evidence": "入口台阶旁水光地面，青年蹲铺深青防滑垫双手压实，拄拐老人干地等候拐杖落地，墙边两张小便签。"
+    },
+    {
+      "page": 5,
+      "sha256": "d1f8430c1f1129fdbd6f1dc5a1e1e11dab42087825078a787a5f5947ed39e1f6",
+      "observation": "俯拍三张无字图形卡：小锅、盐罐、防滑垫平贴台面，筷子搁小碟，空托盘在旁，无人物无伪字。",
+      "physical_evidence": "俯拍三张无字图形卡：小锅、盐罐、防滑垫平贴台面，筷子搁小碟，空托盘在旁，无人物无伪字。"
+    },
+    {
+      "page": 6,
+      "sha256": "e1d642399c5bfebc79982f1930c971a3ad76ab2ed39913bb626c2da5d4b4dae9",
+      "observation": "方案纸贴回留言墙三图形，青年扶纸解释，老人点头、工人指纸提问，蒸笼在旁，三人双脚平贴。",
+      "physical_evidence": "方案纸贴回留言墙三图形，青年扶纸解释，老人点头、工人指纸提问，蒸笼在旁，三人双脚平贴。"
+    },
+    {
+      "page": 7,
+      "sha256": "168fcb7d0117f987864d9599200dceccf26e8fe52ea9cdc2e3ff1b9643ad8204",
+      "observation": "出餐台两口小锅冒热气，两食客端托盘排队，青年右手贴新便签左手拿两张便签收集新话。",
+      "physical_evidence": "出餐台两口小锅冒热气，两食客端托盘排队，青年右手贴新便签左手拿两张便签收集新话。"
+    },
+    {
+      "page": 8,
+      "sha256": "38913ebdfe462c58062a04c24cfd1269d075389481c03a78082dbd702b1cae50",
+      "observation": "窗边长凳青年双手捧素色册子阅读，臀部实坐双脚平贴，圆桌水杯落地，书无字。",
+      "physical_evidence": "窗边长凳青年双手捧素色册子阅读，臀部实坐双脚平贴，圆桌水杯落地，书无字。"
+    },
+    {
+      "page": 9,
+      "sha256": "ad9383268aae31cc11d9154d64fa129220f5b37ec0c2cc72ce268427225a335e",
+      "observation": "返场留言墙便签分组整齐方案纸中央，青年端托盘走过，食客安心吃饭，入口防滑垫可见。",
+      "physical_evidence": "返场留言墙便签分组整齐方案纸中央，青年端托盘走过，食客安心吃饭，入口防滑垫可见。"
+    }
+  ],
+  "transitions": [
+    {
+      "from": 1,
+      "to": 2,
+      "observation": "满墙同一句，分三种需要"
+    },
+    {
+      "from": 2,
+      "to": 3,
+      "observation": "分需要后去后厨核事实"
+    },
+    {
+      "from": 3,
+      "to": 4,
+      "observation": "核事实后顾少数安全"
+    },
+    {
+      "from": 4,
+      "to": 5,
+      "observation": "少数安全进入三件方案"
+    },
+    {
+      "from": 5,
+      "to": 6,
+      "observation": "方案贴回留言墙解释"
+    },
+    {
+      "from": 6,
+      "to": 7,
+      "observation": "解释后试行收新话"
+    },
+    {
+      "from": 7,
+      "to": 8,
+      "observation": "试行检验后读原著"
+    },
+    {
+      "from": 8,
+      "to": 9,
+      "observation": "来源意译后返场兑现"
+    }
+  ],
+  "criteria": {
+    "depth": {
+      "status": "passed",
+      "evidence": "计票误操作推进到分需要、核事实、顾少数、方案交回、试行再检验，机制完整。"
+    },
+    "hook": {
+      "status": "passed",
+      "evidence": "首图满墙便签与大便签抄最高、青年迟疑，问题同屏成立。"
+    },
+    "payoff": {
+      "status": "passed",
+      "evidence": "末页返场分组留言墙与防滑垫，兑现研究成方案交回检验。"
+    },
+    "anatomy": {
+      "status": "passed",
+      "evidence": "逐页核赭黄短身青年与食客厨师老人站坐蹲手部，无主系列人物。"
+    },
+    "physical": {
+      "status": "passed",
+      "evidence": "双脚椅腿桌腿拐杖落地，手与便签托盘勺书接触成立，无悬浮物。"
+    },
+    "continuity": {
+      "status": "passed",
+      "evidence": "同一留言墙、方案纸三图形、防滑垫、汤锅分锅，状态可追踪。"
+    },
+    "typography": {
+      "status": "passed",
+      "evidence": "9页final文字逐字核对与plan一致，图内便签卡片记录板无伪字。"
+    },
+    "novelty": {
+      "status": "passed",
+      "evidence": "社区小食堂留言墙与试菜窗口，不同于近5期讨论桌托盘任务板纸琴键图书角。"
+    }
+  },
+  "defects": [],
+  "douyin_preview": "pending",
+  "phone_feed_check": "pending",
+  "audio_listening_and_license": "pending",
+  "ai_label_check": "pending",
+  "published": false
+}

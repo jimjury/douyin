@@ -1,0 +1,20 @@
+{
+  "status": "passed",
+  "manual_read": true,
+  "plan_sha256": "03a2876bcbfa8e450e08b0edb9f9abae5da7b9aa38c841e0b68cee406e392815",
+  "primary_source_id": "S09",
+  "source_url": "https://www.marxists.org/chinese/maozedong/marxist.org-chinese-mao-19420201.htm",
+  "source_locator": "分析问题而非粗暴处理",
+  "original_context_note": "实读原文：1942-02-01中共中央党校开学典礼演说，论学风/党风/文风不正（主观主义、宗派主义、党八股）及其历史根源；提出对问题要根据详细材料具体分析、反对主观片面看问题；结尾两条宗旨为惩前毖后与治病救人，揭发错误要以科学态度分析批判、目的在救人改正，不能鲁莽乱打一顿，对愿意改正者欢迎帮助。语境是党内整风与组织作风。",
+  "paraphrase_note": "第9页分析错误别粗暴、先看清再帮助改正为意译，概括具体分析与结尾两条宗旨之意；义卖三错、不知/疏漏/明知三分、记录判断与对应补救均为现代应用步骤，非原著逐字表达，未用引号冒充原话。",
+  "modern_application_note": "社区义卖烘焙摊、饼干盒标签、找零盘、私自预留等均为原创虚构现代类比，非历史实录；按性质/后果/责任/纠正需要分辨错误是本篇现代延伸。",
+  "limits_note": "原著未规定现代义卖或小组协作的错误分类程序；组织整风语境不等于处理任何私人人际关系的直接命令；分类不降低严重问题的严肃性，不用无心为后果免责。",
+  "quote_mode": "no_direct_quotes",
+  "direct_quotes": [],
+  "checked_sections": [
+    "学风党风文风问题提出",
+    "主观主义片面看问题与具体分析",
+    "结尾两条宗旨：惩前毖后、治病救人"
+  ],
+  "checked_date": "2026-12-13"
+}

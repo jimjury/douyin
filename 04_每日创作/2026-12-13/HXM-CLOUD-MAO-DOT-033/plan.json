@@ -1,0 +1,428 @@
+{
+  "id": "HXM-CLOUD-MAO-DOT-033",
+  "title": "收到了建议，还要让提出的人看见后来怎样了",
+  "source_topic_id": "MAO-DOT-033",
+  "status": "draft",
+  "editorial": {
+    "topic_key": "MAO-DOT-033",
+    "reader_problem": "把收集表格填满当成反馈闭环完成",
+    "central_claim": "说明采用、未采用与待核原因，并让改变接受真实使用检验",
+    "mechanism": "反馈闭环不是把建议收满，而是逐条给出可理解的后来：采用的写清具体动作与时间，未采用的说明当前条件，待核的给出复核期限；改变落地后让提出者真实使用，再回访收集新事实继续回应；不暴露提出者身份。",
+    "transfer": "把工具屋做法用到课程意见征集时，公布采用的调整、未采用的原因与待核项的答复日期，试行后回访学员是否真的改善。",
+    "boundary": "不承诺逐条实现所有建议，也不暴露提出者身份；不能把个人喜好或一次投票等同于原文群众路线。",
+    "content_positioning": {
+      "primary_pillar": "阅读与经典启发",
+      "secondary_pillars": [
+        "独立思考",
+        "协作方法"
+      ],
+      "growth_problem": "把收集表格填满当成反馈闭环完成。",
+      "reader_change": "逐条回应采用、未采用、待核，并让改变接受真实使用检验。",
+      "positive_value_evidence": "第4页采用写清动作，第5页未采用说清条件，第6页待核给期限，第7页试行回访。"
+    },
+    "tag_selection": [
+      {
+        "tag": "毛选",
+        "evidence": "第8页篇名意译"
+      },
+      {
+        "tag": "独立思考",
+        "evidence": "第3页分收集与处理"
+      },
+      {
+        "tag": "协作方法",
+        "evidence": "第4-7页逐条回应与回访"
+      }
+    ]
+  },
+  "scenes": [
+    {
+      "id": "A",
+      "types": "小区共享工具屋门前",
+      "world": "卷帘门、洞洞板工具墙、铝梯、建议箱、太阳图形牌。"
+    },
+    {
+      "id": "B",
+      "types": "工具屋内工作台与上锁工具柜",
+      "world": "工作台、锤子卷尺、电钻柜与挂锁、待核卡。"
+    },
+    {
+      "id": "C",
+      "types": "工具屋外长凳阅读",
+      "world": "长凳、素色册子、工作台与水杯。"
+    }
+  ],
+  "props": [
+    {
+      "id": "box",
+      "identity": "木建议箱一只，塞满无字纸条"
+    },
+    {
+      "id": "shed",
+      "identity": "共享工具屋：卷帘门、洞洞板工具墙（锤子扳手）"
+    },
+    {
+      "id": "ladder",
+      "identity": "铝梯一把，靠墙/被借/归还同一把"
+    },
+    {
+      "id": "notebook",
+      "identity": "无字登记本"
+    },
+    {
+      "id": "table",
+      "identity": "屋内工作台，勾选图形表格纸"
+    },
+    {
+      "id": "cabinet",
+      "identity": "上锁玻璃工具柜，挂大挂锁"
+    },
+    {
+      "id": "drill",
+      "identity": "电钻一把，锁在柜内"
+    },
+    {
+      "id": "card",
+      "identity": "无字回应牌：黄待核卡与三色图形牌"
+    },
+    {
+      "id": "bench",
+      "identity": "屋外长凳与素色册子"
+    }
+  ],
+  "pages": [
+    {
+      "page": 1,
+      "lines": [
+        "建议箱塞满了，",
+        "工具屋还是老样子。",
+        "收满，就算闭环吗？"
+      ],
+      "scene_id": "A",
+      "scene": "小区共享工具屋门前，青年双手抱着一只塞满无字纸条、纸条快溢出来的木建议箱，站在半开的卷帘门前；门内洞洞板上挂着锤子扳手，一把铝梯靠墙，门上挂着大挂锁。青年眉头微皱回头看观众，邻居在旁摊手。",
+      "reader_gain": "收集满与现场没变化的矛盾成立。",
+      "next_reason": "哪一条建议先被核实？",
+      "deletion_cost": "删掉失去具体问题与钩子。",
+      "protagonist_visible": true,
+      "props": [
+        "box",
+        "shed",
+        "ladder"
+      ]
+    },
+    {
+      "page": 2,
+      "lines": [
+        "先挑一条核实的：",
+        "周末想借梯子，",
+        "总在锁门前扑空。"
+      ],
+      "scene_id": "A",
+      "scene": "周六上午阳光下，邻居站在工具屋紧闭的卷帘门前，手扶门把望着门内隐约可见的铝梯，表情失望；青年蹲在门边翻看无字记录本，抬头看邻居，确认扑空是真事。无数字太阳图形小牌挂在门边。",
+      "reader_gain": "一条建议被核实成具体事实与进度起点。",
+      "next_reason": "核实之后，怎样才算处理？",
+      "deletion_cost": "删掉核实，回应只是空话。",
+      "protagonist_visible": true,
+      "props": [
+        "shed",
+        "ladder",
+        "notebook"
+      ]
+    },
+    {
+      "page": 3,
+      "lines": [
+        "收集，是把话收进来；",
+        "处理，是回答后来怎样。",
+        "表格打勾还不够。"
+      ],
+      "scene_id": "B",
+      "scene": "工具屋内工作台特写：青年左手按住一张只有勾选图形、无字的表格纸，右手握笔停在半空；对面邻居双手摊开、摇头看着紧闭的卷帘门方向。台面放锤子与卷尺，青年表情恍然。",
+      "reader_gain": "收集与处理被分开，打勾不等于回应。",
+      "next_reason": "采用的建议怎样落地？",
+      "deletion_cost": "删掉核心区分，闭环概念不清。",
+      "protagonist_visible": true,
+      "props": [
+        "table",
+        "ladder"
+      ]
+    },
+    {
+      "page": 4,
+      "lines": [
+        "采用的，写清动作：",
+        "周六上午试开，",
+        "梯子先登记再借。"
+      ],
+      "scene_id": "A",
+      "scene": "周六上午工具屋卷帘门完全打开，阳光照进洞洞板工具墙；青年站在门口双手扶着铝梯递向邻居，邻居双手接住梯子两侧，门边挂太阳图形牌与无字登记本，气氛明亮。",
+      "reader_gain": "采用项变成具体时间与动作，提出者看得见。",
+      "next_reason": "不能采用的怎么办？",
+      "deletion_cost": "删掉采用动作，闭环没有落点。",
+      "protagonist_visible": true,
+      "props": [
+        "shed",
+        "ladder",
+        "notebook"
+      ]
+    },
+    {
+      "page": 5,
+      "lines": [
+        "暂不采用，也说清：",
+        "全天无人自助借，",
+        "安全和押金还没着落。"
+      ],
+      "scene_id": "B",
+      "scene": "工具屋内，青年站在上锁的玻璃工具柜前，柜内一把电钻，柜门挂大挂锁；青年一手轻扶柜门、一手摊开向邻居解释，邻居点头理解。墙上月亮图形小牌被一条斜线划过（纯图形无字）。",
+      "reader_gain": "未采用有当前条件说明，不是沉默消失。",
+      "next_reason": "还没定的部分呢？",
+      "deletion_cost": "删掉未采用说明，沉默被默认。",
+      "protagonist_visible": true,
+      "props": [
+        "cabinet",
+        "drill"
+      ]
+    },
+    {
+      "page": 6,
+      "lines": [
+        "待核的，给出期限：",
+        "电钻能不能外借，",
+        "两周后回来答复。"
+      ],
+      "scene_id": "B",
+      "scene": "青年把一张无字黄色待核卡别在电钻柜门旁的洞洞板上，卡上只有放大镜图形；旁边挂无数字日历图形牌，两个圆圈被圈出。邻居在旁看着卡片，青年手指轻点卡片说明期限。",
+      "reader_gain": "待核不等于拖延，给出复核时点。",
+      "next_reason": "试行之后效果怎样？",
+      "deletion_cost": "删掉待核期限，拖延无界。",
+      "protagonist_visible": true,
+      "props": [
+        "cabinet",
+        "drill",
+        "card"
+      ]
+    },
+    {
+      "page": 7,
+      "lines": [
+        "试开两周再回访：",
+        "梯子借到了，",
+        "却常有人排队等。"
+      ],
+      "scene_id": "A",
+      "scene": "周六上午工具屋门口，邻居扛着铝梯走出，另两位邻居在门边排队等候、一人看无数字手表图形；青年站在门边拿无字记录本记录，表情认真，卷帘门大开、工具墙可见。",
+      "reader_gain": "改变接受真实使用检验，新问题浮现。",
+      "next_reason": "新问题怎样继续回应？",
+      "deletion_cost": "删掉真实使用检验，改变未经考验。",
+      "protagonist_visible": true,
+      "props": [
+        "shed",
+        "ladder",
+        "notebook"
+      ]
+    },
+    {
+      "page": 8,
+      "lines": [
+        "读《关于领导方法的",
+        "若干问题》，我学到",
+        "意见要回到行动里考验。"
+      ],
+      "scene_id": "C",
+      "scene": "工具屋外长凳上，青年坐着双手捧素色册子认真阅读，脚平放地面；身旁工作台上放一把锤子与一杯水，背景是半开的卷帘门与洞洞板，暖光。",
+      "reader_gain": "原著意译归属与界线说清。",
+      "next_reason": "回到工具屋怎样收尾？",
+      "deletion_cost": "删掉失去来源界线说明。",
+      "protagonist_visible": true,
+      "props": [
+        "bench"
+      ]
+    },
+    {
+      "page": 9,
+      "lines": [
+        "被听见不只是收到，",
+        "是后来有人告诉你：",
+        "改了什么，没改什么。"
+      ],
+      "scene_id": "A",
+      "scene": "返场工具屋卷帘门大开，门边挂三色无字回应牌（绿勾、黄放大镜、灰月亮图形各一张）；邻居把铝梯归还靠墙，青年微笑接过登记本，另一位邻居在洞洞板前选锤子，阳光明亮。",
+      "reader_gain": "末页兑现反馈闭环：采用未采用待核都可见。",
+      "next_reason": "下次收到建议先问后来怎样。",
+      "deletion_cost": "没有返场问题未闭合。",
+      "protagonist_visible": true,
+      "props": [
+        "shed",
+        "ladder",
+        "card"
+      ]
+    }
+  ],
+  "story_review": {
+    "status": "passed",
+    "manual_read": true,
+    "hook_candidates": [
+      {
+        "id": "A",
+        "lines": [
+          "建议箱塞满了，",
+          "工具屋还是老样子。",
+          "收满，就算闭环吗？"
+        ],
+        "why": "建议箱塞满与工具屋老样子同屏，收集满≠闭环的矛盾具体。"
+      },
+      {
+        "id": "B",
+        "lines": [
+          "你的建议被收走了，",
+          "然后呢？"
+        ],
+        "why": "提问直接但无现场载体。"
+      },
+      {
+        "id": "C",
+        "lines": [
+          "反馈闭环要逐条",
+          "说明采用与否。"
+        ],
+        "why": "判断先行少过程与人物。"
+      }
+    ],
+    "selected_hook_id": "A",
+    "beats": [
+      {
+        "page": 1,
+        "reader_gain": "收集满与现场没变化的矛盾成立。",
+        "next_reason": "哪一条建议先被核实？",
+        "deletion_cost": "删掉失去具体问题与钩子。"
+      },
+      {
+        "page": 2,
+        "reader_gain": "一条建议被核实成具体事实与进度起点。",
+        "next_reason": "核实之后，怎样才算处理？",
+        "deletion_cost": "删掉核实，回应只是空话。"
+      },
+      {
+        "page": 3,
+        "reader_gain": "收集与处理被分开，打勾不等于回应。",
+        "next_reason": "采用的建议怎样落地？",
+        "deletion_cost": "删掉核心区分，闭环概念不清。"
+      },
+      {
+        "page": 4,
+        "reader_gain": "采用项变成具体时间与动作，提出者看得见。",
+        "next_reason": "不能采用的怎么办？",
+        "deletion_cost": "删掉采用动作，闭环没有落点。"
+      },
+      {
+        "page": 5,
+        "reader_gain": "未采用有当前条件说明，不是沉默消失。",
+        "next_reason": "还没定的部分呢？",
+        "deletion_cost": "删掉未采用说明，沉默被默认。"
+      },
+      {
+        "page": 6,
+        "reader_gain": "待核不等于拖延，给出复核时点。",
+        "next_reason": "试行之后效果怎样？",
+        "deletion_cost": "删掉待核期限，拖延无界。"
+      },
+      {
+        "page": 7,
+        "reader_gain": "改变接受真实使用检验，新问题浮现。",
+        "next_reason": "新问题怎样继续回应？",
+        "deletion_cost": "删掉真实使用检验，改变未经考验。"
+      },
+      {
+        "page": 8,
+        "reader_gain": "原著意译归属与界线说清。",
+        "next_reason": "回到工具屋怎样收尾？",
+        "deletion_cost": "删掉失去来源界线说明。"
+      },
+      {
+        "page": 9,
+        "reader_gain": "末页兑现反馈闭环：采用未采用待核都可见。",
+        "next_reason": "下次收到建议先问后来怎样。",
+        "deletion_cost": "没有返场问题未闭合。"
+      }
+    ],
+    "depth_review": {
+      "default_belief": "建议收集表填满、打完勾，反馈闭环就完成了。",
+      "mechanism": "反馈闭环不是把建议收满，而是逐条给出可理解的后来：采用的写清具体动作与时间，未采用的说明当前条件，待核的给出复核期限；改变落地后让提出者真实使用，再回访收集新事实继续回应；不暴露提出者身份。",
+      "evidence_chain": [
+        {
+          "pages": [
+            2,
+            3,
+            4
+          ],
+          "observation": "周末借梯扑空被核实；表格打勾与邻居摇头对照；采用项写清周六试开登记借梯。",
+          "inference": "收集与处理不同，回应要落到具体动作。"
+        },
+        {
+          "pages": [
+            5,
+            6,
+            7
+          ],
+          "observation": "全天自助借因安全押金未采用并说明；电钻外借待核给两周期限；试开回访发现排队新问题。",
+          "inference": "未采用与待核也要有可理解的后来，改变经真实使用再修正。"
+        }
+      ],
+      "transfer_test": {
+        "different_context": "课程意见征集与课后调整。",
+        "application": "把工具屋做法用到课程意见征集时，公布采用的调整、未采用的原因与待核项的答复日期，试行后回访学员是否真的改善。"
+      },
+      "boundary": "不承诺逐条实现所有建议，也不暴露提出者身份；不能把个人喜好或一次投票等同于原文群众路线。"
+    },
+    "page_budget": {
+      "page_count": 9,
+      "why_this_length": "箱满矛盾、核实一条、分收集处理、采用、未采用、待核、试行回访、来源、兑现九页，各承担一步。",
+      "merge_check": "未采用与待核相邻但一个是条件说明、一个是期限承诺，合并会混淆，保留。",
+      "expansion_check": "保留核实一条页，避免回应变成泛泛表态。"
+    }
+  },
+  "published": false,
+  "visual_world": {
+    "world_key": "community_tool_shed_ladder_feedback",
+    "event_key": "suggestions_answered_and_retested_in_use",
+    "primary_setting": "小区共享工具屋卷帘门、洞洞板工具墙与上锁电钻柜",
+    "core_props": [
+      "塞满纸条的建议箱",
+      "铝梯",
+      "上锁电钻柜",
+      "三色回应牌"
+    ],
+    "composition_signatures": [
+      "抱满溢建议箱",
+      "锁门前扑空",
+      "表格打勾对照摇头",
+      "周六试开递梯",
+      "电钻柜前解释",
+      "待核卡别洞洞板",
+      "门口排队回访",
+      "返场三色回应牌"
+    ]
+  },
+  "series_id": "HXM-MAO-CARTOON-V1",
+  "character_id": "CHAR-XIAOHE-CARTOON-V1",
+  "narrative_mode": "multi_scene_explanatory_visual_metaphors",
+  "primary_source": {
+    "id": "S07",
+    "title": "关于领导方法的若干问题",
+    "url": "https://www.marxists.org/chinese/maozedong/marxist.org-chinese-mao-19430601.htm",
+    "volume": 3,
+    "date": "1943-06-01",
+    "locator": "意见回到实际并继续检验"
+  },
+  "characters": [
+    {
+      "id": "CHAR-XIAOHE-CARTOON-V1",
+      "lock": "赭黄无帽无口袋卫衣、米白内领、深青卷边长裤、米白深青鞋头低帮鞋，3-3.5头身，C形额卷黑短发圆眼；参考图真实传入每次生图"
+    },
+    {
+      "id": "neighbors",
+      "lock": "普通邻居配角：借梯邻居、排队邻居，不穿赭黄卫衣不抢主角服装"
+    }
+  ]
+}
