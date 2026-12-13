@@ -1,0 +1,117 @@
+{
+  "status": "passed",
+  "manifest_sha256": "4030d0bd862e48b347510c7c3a1ef5f10721fa7ea6a3d00d3e28cf7a51e07d7d",
+  "scope": "Actual observations only; not generated from prompts.",
+  "pages": [
+    {
+      "page": 1,
+      "sha256": "ed57ac0d7f3ead0e6d80c1edcb463d2e1e65ebfafaff1fdb0d655d956bf84e3c",
+      "head_neck": "头颈抬起与躯干协调无扭转。",
+      "shoulders_arms": "双肩自然，双臂屈肘举大卡片，无多肢。",
+      "torso_pelvis": "躯干与骨盆同向朝新桥，重心在双脚之间。",
+      "knees_feet": "双膝自然伸直、双脚平贴干岸草地，鞋头朝前。",
+      "ground_support": "双脚完整落地承重，卡片由双手承托，渡船停泊水面系木桩。",
+      "hand_object_contact": "双手真实握住大卡片两侧。",
+      "gaze_object_orientation": "视线落远处新桥，卡片无字。"
+    },
+    {
+      "page": 2,
+      "sha256": "ace52e32ee94e50d28b8d6885198fcea4e26c964f573f12b780ba8d9723a952e",
+      "head_neck": "头颈低向渡船卡，与躯干协调。",
+      "shoulders_arms": "双肩自然，一臂前伸食指指卡、一臂垂落，无多肢。",
+      "torso_pelvis": "躯干与骨盆同向朝展板。",
+      "knees_feet": "双膝自然、双脚平贴地面。",
+      "ground_support": "双脚完整落地，照片卡别在展板上，展板支架落地。",
+      "hand_object_contact": "食指指向渡船卡近而不穿模，另一手垂身侧。",
+      "gaze_object_orientation": "视线落渡船照片卡，卡片无字只有图形。"
+    },
+    {
+      "page": 3,
+      "sha256": "648641440d97e43e1b310e54dcb2fb1ccdbdb1d96361f4d2db1ee700a303b95e",
+      "head_neck": "头颈低向桌面，与躯干协调。",
+      "shoulders_arms": "双肩自然，双臂前伸各按一摞卡，无多肢。",
+      "torso_pelvis": "躯干微前倾与骨盆同向朝木桌。",
+      "knees_feet": "双膝自然、双脚平贴地面。",
+      "ground_support": "双脚完整落地，两摞卡由桌面承托，桌腿落地。",
+      "hand_object_contact": "双手分别真实按住两摞卡片。",
+      "gaze_object_orientation": "视线落两摞卡，卡面只有简单图形无字。"
+    },
+    {
+      "page": 4,
+      "sha256": "5fdd25c587a350679ca2cb441890ff97eaf4426fa14b9b0b4bd60501775b7c19",
+      "head_neck": "头颈朝三张选项卡，与躯干协调。",
+      "shoulders_arms": "双肩自然，一臂前伸食指指卡、一手扶桌沿，无多肢。",
+      "torso_pelvis": "躯干与骨盆同向朝木桌。",
+      "knees_feet": "双膝自然、双脚平贴地面。",
+      "ground_support": "双脚完整落地，三卡由桌面承托。",
+      "hand_object_contact": "食指指向渡船选项卡，另一手扶桌沿。",
+      "gaze_object_orientation": "视线落三张选项卡，卡面图形无字。"
+    },
+    {
+      "page": 5,
+      "sha256": "cf2434a9e34388f2d63c12cac5e12dc1783a835d0e59df717564c1779b78ac2a",
+      "head_neck": "头颈朝对岸房子，与躯干协调。",
+      "shoulders_arms": "双肩自然，一臂扶木桩、一臂摊开指向对岸，无多肢。",
+      "torso_pelvis": "躯干与骨盆同向朝河面。",
+      "knees_feet": "双膝自然、双脚平贴干岸离水边清晰。",
+      "ground_support": "双脚完整落地，木桩立干岸，渡船停泊水面。",
+      "hand_object_contact": "一手真实扶住粗木桩，另一手摊开不碰物。",
+      "gaze_object_orientation": "视线落对岸小房子。"
+    },
+    {
+      "page": 6,
+      "sha256": "e8edb17d6dbaefd5d3993ced18d7958a0a58a0f2c5df94c1c99010df35ce2f88",
+      "head_neck": "头颈抬向空木料架，与躯干协调。",
+      "shoulders_arms": "双肩自然，双臂摊开双手可见，无多肢。",
+      "torso_pelvis": "躯干与骨盆同向朝木料架。",
+      "knees_feet": "双膝自然、双脚平贴干地面。",
+      "ground_support": "双脚完整落地，木料架四腿落地，木槌在地上。",
+      "hand_object_contact": "双手摊开不碰物，无奈手势清楚。",
+      "gaze_object_orientation": "视线落空木料架与两根木料。"
+    },
+    {
+      "page": 7,
+      "sha256": "1dc3b13d370b290e7f897736a5fda19f4bcc369b09e5d81643b69184deaa709b",
+      "head_neck": "头颈抬向乌云，与躯干协调。",
+      "shoulders_arms": "双肩自然，一手握手机近裤兜、一手轻摆，无多肢。",
+      "torso_pelvis": "躯干与骨盆同向朝河面。",
+      "knees_feet": "双膝自然、双脚平贴干岸。",
+      "ground_support": "双脚完整落地，渡船停泊水面系木桩。",
+      "hand_object_contact": "一手真实握住手机，另一手轻摆不碰物。",
+      "gaze_object_orientation": "视线落天边乌云，手机屏幕无字。"
+    },
+    {
+      "page": 8,
+      "sha256": "e5cf65dca247806ca17d24251935c2175488e7bef51b19fc58f84e62d48421ec",
+      "head_neck": "头颈朝问号卡，与躯干协调。",
+      "shoulders_arms": "双肩自然，双臂前伸扶问号卡，无多肢。",
+      "torso_pelvis": "躯干与骨盆同向朝展板。",
+      "knees_feet": "双膝自然、双脚平贴地面。",
+      "ground_support": "双脚完整落地，问号卡别在展板上，展板支架落地。",
+      "hand_object_contact": "双手真实扶住问号卡两侧。",
+      "gaze_object_orientation": "视线落问号卡，卡面只有问号图形。"
+    },
+    {
+      "page": 9,
+      "sha256": "57f7e3eb61c424de61e0831bbfbae6107a1d37facaaa3d3cbddbf9451338a152",
+      "head_neck": "头颈低向书，与躯干协调。",
+      "shoulders_arms": "双肩自然，双手捧书两侧，无多肢。",
+      "torso_pelvis": "躯干与骨盆同向坐凳面。",
+      "knees_feet": "双膝弯曲、双脚平贴地面。",
+      "ground_support": "圆凳落地，双脚完整落地，书由双手承托。",
+      "hand_object_contact": "双手真实捧住无字深青书。",
+      "gaze_object_orientation": "视线落书页，书与照片卡无字。"
+    },
+    {
+      "page": 10,
+      "sha256": "6b950b2f25da1690563a3babef32334ce04534212fe4afae110abaef5a0cf709",
+      "head_neck": "头颈朝展板选项卡，与躯干协调。",
+      "shoulders_arms": "双肩自然，一臂前伸食指指卡、一臂垂落，无多肢。",
+      "torso_pelvis": "躯干与骨盆同向朝展板。",
+      "knees_feet": "双膝自然、双脚平贴地面。",
+      "ground_support": "双脚完整落地，五张卡别在展板上，展板支架落地。",
+      "hand_object_contact": "食指指向中间选项卡近而不穿模，另一手垂身侧。",
+      "gaze_object_orientation": "视线落中间三张选项卡，卡面图形无字。"
+    }
+  ]
+}

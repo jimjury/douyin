@@ -1,0 +1,154 @@
+{
+  "status": "passed",
+  "actual_images_viewed": true,
+  "reviewed_at_utc": "2026-12-13T09:34:18Z",
+  "plan_sha256": "de5ad405444d7bbe8d9e8b81fcf1c5abd1717b7d9b3428c2a19b57ac85b2a86c",
+  "manifest_sha256": "4030d0bd862e48b347510c7c3a1ef5f10721fa7ea6a3d00d3e28cf7a51e07d7d",
+  "pages": [
+    {
+      "page": 1,
+      "sha256": "ed57ac0d7f3ead0e6d80c1edcb463d2e1e65ebfafaff1fdb0d655d956bf84e3c",
+      "observation": "双手举空白大卡片得意看新桥，左侧旧木渡船系木桩，无可读伪字。",
+      "physical_evidence": "头颈抬向新桥，双手举卡片，躯干骨盆朝新桥，双脚平贴干岸草地，视线落新桥。"
+    },
+    {
+      "page": 2,
+      "sha256": "ace52e32ee94e50d28b8d6885198fcea4e26c964f573f12b780ba8d9723a952e",
+      "observation": "指展板左端渡船照片卡迟疑，右端小桥卡、中间大段空白。",
+      "physical_evidence": "头颈低向渡船卡，一手食指指卡一手垂身侧，躯干骨盆朝展板，双脚平贴地面，视线落渡船卡。"
+    },
+    {
+      "page": 3,
+      "sha256": "648641440d97e43e1b310e54dcb2fb1ccdbdb1d96361f4d2db1ee700a303b95e",
+      "observation": "站木桌前双手分两摞卡片，背景书架盆栽与墙上图卡。",
+      "physical_evidence": "头颈低向桌面，双手各按一摞卡，躯干微前倾骨盆同向，双脚平贴地面，视线落两摞卡。"
+    },
+    {
+      "page": 4,
+      "sha256": "5fdd25c587a350679ca2cb441890ff97eaf4426fa14b9b0b4bd60501775b7c19",
+      "observation": "指桌面横排三张选项卡：渡船、时钟、空码头木桩。",
+      "physical_evidence": "头颈朝三卡，一手食指指渡船卡一手扶桌沿，躯干骨盆朝木桌，双脚平贴地面，视线落选项卡。"
+    },
+    {
+      "page": 5,
+      "sha256": "cf2434a9e34388f2d63c12cac5e12dc1783a835d0e59df717564c1779b78ac2a",
+      "observation": "扶系船木桩为难摊手指向对岸小房子，旧渡船停泊水面。",
+      "physical_evidence": "头颈朝对岸，一手扶木桩一手摊开指向对岸，躯干骨盆朝河面，双脚平贴干岸，视线落对岸房子。"
+    },
+    {
+      "page": 6,
+      "sha256": "e8edb17d6dbaefd5d3993ced18d7958a0a58a0f2c5df94c1c99010df35ce2f88",
+      "observation": "空木料架前双手摊开无奈，架上两根木料，木槌在地上。",
+      "physical_evidence": "头颈抬向空架，双臂摊开双手可见，躯干骨盆朝木料架，双脚平贴干地面，视线落空架。"
+    },
+    {
+      "page": 7,
+      "sha256": "1dc3b13d370b290e7f897736a5fda19f4bcc369b09e5d81643b69184deaa709b",
+      "observation": "干岸上收手机看乌云，左侧旧渡船系木桩。",
+      "physical_evidence": "头颈抬向乌云，一手握手机近裤兜一手轻摆，躯干骨盆朝河面，双脚平贴干岸，视线落乌云。"
+    },
+    {
+      "page": 8,
+      "sha256": "e5cf65dca247806ca17d24251935c2175488e7bef51b19fc58f84e62d48421ec",
+      "observation": "双手把问号卡别进展板，渡船与小桥照片卡在上方。",
+      "physical_evidence": "头颈朝问号卡，双手扶卡两侧，躯干骨盆朝展板，双脚平贴地面，视线落问号卡。"
+    },
+    {
+      "page": 9,
+      "sha256": "57f7e3eb61c424de61e0831bbfbae6107a1d37facaaa3d3cbddbf9451338a152",
+      "observation": "坐圆凳双手捧无字深青书低头读，展板多张照片卡在右侧。",
+      "physical_evidence": "头颈低向书，双手捧书两侧，躯干骨盆同向坐凳面，双膝弯曲双脚平贴地面，视线落书页。"
+    },
+    {
+      "page": 10,
+      "sha256": "6b950b2f25da1690563a3babef32334ce04534212fe4afae110abaef5a0cf709",
+      "observation": "指完成展板中间选项卡微笑，左渡船卡、中间渡船时钟木桩三卡、右小桥卡。",
+      "physical_evidence": "头颈朝展板，一手食指指选项卡一手垂身侧，躯干骨盆朝展板，双脚平贴地面，视线落选项卡。"
+    }
+  ],
+  "transitions": [
+    {
+      "from": 1,
+      "to": 2,
+      "observation": "举卡下结论转指展板渡船卡迟疑，桥还没影成立。"
+    },
+    {
+      "from": 2,
+      "to": 3,
+      "observation": "展板空白转桌上分两摞卡，方法落地。"
+    },
+    {
+      "from": 3,
+      "to": 4,
+      "observation": "分两摞转指三张选项卡，当时清单出现。"
+    },
+    {
+      "from": 4,
+      "to": 5,
+      "observation": "选项卡转河边扶木桩指对岸，代价具体化。"
+    },
+    {
+      "from": 5,
+      "to": 6,
+      "observation": "对岸房子转空木料架，条件限制出现。"
+    },
+    {
+      "from": 6,
+      "to": 7,
+      "observation": "空架转收手机看乌云，不塞现代条件。"
+    },
+    {
+      "from": 7,
+      "to": 8,
+      "observation": "河边转展板别问号卡，边界落地。"
+    },
+    {
+      "from": 8,
+      "to": 9,
+      "observation": "问号卡转坐读无字深青书，来源归属。"
+    },
+    {
+      "from": 9,
+      "to": 10,
+      "observation": "读后指完成展板三选项，兑现首图。"
+    }
+  ],
+  "criteria": {
+    "depth": {
+      "status": "passed",
+      "evidence": "第2页桥还没影、第3页分两摞、第4-8页选项代价条件现代倒填开脱边界，证据支撑机制。"
+    },
+    "hook": {
+      "status": "passed",
+      "evidence": "第1页新桥一通车我就说守渡口的人输了，做法具体，前3页交付分摞方法。"
+    },
+    "payoff": {
+      "status": "passed",
+      "evidence": "第10页不只问后来赢没赢也问当时能选什么，兑现首图。"
+    },
+    "anatomy": {
+      "status": "passed",
+      "evidence": "逐页七项身体观察见mao_pose_review，无多肢扭身；第10页首版选项卡不连续已返修。"
+    },
+    "physical": {
+      "status": "passed",
+      "evidence": "双脚/凳面/桌面/展板支架承重、手物接触逐页实看，无悬浮穿模，河边脚在干岸。"
+    },
+    "continuity": {
+      "status": "passed",
+      "evidence": "渡船照片卡与小桥卡在第2、8、9、10页展板延续；三选项卡第4页桌面到第10页展板图形一致；旧渡船第1、5、7页停泊系桩。"
+    },
+    "typography": {
+      "status": "passed",
+      "evidence": "final逐页文案与plan逐字一致，无伪字。"
+    },
+    "novelty": {
+      "status": "passed",
+      "evidence": "老渡口展板载体避开近5期，topic_review全库去重。"
+    }
+  },
+  "defects": [],
+  "platform_preview": "pending",
+  "music_audition": "pending",
+  "published": false
+}

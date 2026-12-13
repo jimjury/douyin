@@ -1,0 +1,154 @@
+{
+  "status": "passed",
+  "actual_images_viewed": true,
+  "reviewed_at_utc": "2026-12-13T09:42:27Z",
+  "plan_sha256": "512858b2ee0592609d047c6c4925dd5a74dbffec73c50a1af413b65593bdf187",
+  "manifest_sha256": "0a45d83de60a3118923f15227a53bedb924723e70c5fc251a8576ed89405528f",
+  "pages": [
+    {
+      "page": 1,
+      "sha256": "63773a8443fdd08bddb155d60cbe0ea56fa2929c08f6875f4cb6404d4d7a7733",
+      "observation": "总量牌小伞图形密、架上三把深青伞、站外雨幕，皱眉困惑，无可读伪字。",
+      "physical_evidence": "头颈转向右侧雨幕，左手摊向雨幕、右手垂落，躯干骨盆朝观众，双脚平贴干地，视线落站外雨。"
+    },
+    {
+      "page": 2,
+      "sha256": "1398309aa894ce44b1f7f88fd46144f5163c4984d3a78011c9ec189f21b3b300",
+      "observation": "食指点向第三把深青伞，架上恰好三把、其余空位，站外雨线。",
+      "physical_evidence": "头颈转向左侧伞架，一手食指点伞柄、另一手垂落，双脚平贴干地，视线落指尖所指伞柄。"
+    },
+    {
+      "page": 3,
+      "sha256": "3c2c9f936beae1a481d9dd9987d41e983148529fa0ac6099aabba32fc3376e04",
+      "observation": "左指整排空挂钩、右指待修筐两把锈红坏伞，一把伞骨弯折外露。",
+      "physical_evidence": "头颈转向右侧待修筐，双手分指左右两区，躯干骨盆朝观众，双脚平贴干地，视线落待修筐。"
+    },
+    {
+      "page": 4,
+      "sha256": "424d4aff79548c92b0ffee982fb48bee47ae82c8f5f024bcf01bb7550b59654c",
+      "observation": "左侧总量牌图形密、右侧伞架三把深青伞，一手托牌一手指伞对照。",
+      "physical_evidence": "头颈转向右侧伞架，双手分工托牌指伞，双脚平贴干地，视线落伞架。"
+    },
+    {
+      "page": 5,
+      "sha256": "940e4ec0e78769554146f87873709d0b0bd2a36bf2e091b80adb8c6c26be900c",
+      "observation": "挂青绿圆标签，另一手托米色与锈红标签，上层三把深青伞、下层锈红坏伞入筐。",
+      "physical_evidence": "头颈抬向标签挂钩，一手挂标签一手托两枚标签，双脚平贴干地，视线落右手标签。"
+    },
+    {
+      "page": 6,
+      "sha256": "2194a55b44294c329ad6089f91665637191bfb607e0f6e6f61271e9aec757fa6",
+      "observation": "双手握湿伞柄插入归还架，架上三把、桌上平放修好一把，接水盘在架下。",
+      "physical_evidence": "头颈低向双手与架槽，双手真实握伞柄，双脚平贴干地，视线落接触处；水珠落接水盘与裤面。"
+    },
+    {
+      "page": 7,
+      "sha256": "e355ec2598d3a2d32de3da51884a8169f730fd4a10c7bef9525cb355644a3d44",
+      "observation": "一手掌心朝外稍等、一手指架上四把深青伞，站外雨幕、空钩在墙。",
+      "physical_evidence": "头颈转向伞架，双手分工稍等与指认，双脚平贴干地，视线落可用伞。"
+    },
+    {
+      "page": 8,
+      "sha256": "d743073ba3efc3ab2540b25fb2c49198f53f206ed6befb43e3717bbb7e810a13",
+      "observation": "双手摊开耸肩，左一把深青可用伞、右整排空钩与待修筐两把锈红坏伞，图标牌无字。",
+      "physical_evidence": "头颈微歪朝观众，双手摊开，躯干骨盆朝观众，双脚平贴干地，视线朝观众偏右。"
+    },
+    {
+      "page": 9,
+      "sha256": "4c7894bc6e46405f4cf7ceb75272b654bcfb4b5d8f2557102a19a0d4d6e8c855",
+      "observation": "坐圆凳双手捧无字深青书，身后伞架四把深青伞。",
+      "physical_evidence": "头颈低向书页，双手捧书两侧，臀部落凳面、双膝弯曲双脚平贴干地，视线落书页，书朝使用者。"
+    },
+    {
+      "page": 10,
+      "sha256": "29699629a2a2e80cd04f4eeeada6e7ac4aedaa81fd5dba2ef0e50708227c7225",
+      "observation": "一手握深青伞垂身侧、一手指分类架四把深青伞，空钩与锈红待修筐分区，站外雨。",
+      "physical_evidence": "头颈转向分类架，一手握伞柄一手指认，双脚平贴干地，视线落分类架可用伞。"
+    }
+  ],
+  "transitions": [
+    {
+      "from": 1,
+      "to": 2,
+      "observation": "总量牌困惑转亲手点数三把伞，落差落到实数。"
+    },
+    {
+      "from": 2,
+      "to": 3,
+      "observation": "数完可用转空钩与待修筐，缺口两种状态说清。"
+    },
+    {
+      "from": 3,
+      "to": 4,
+      "observation": "状态拆分转总量牌与伞架对照，判断转折。"
+    },
+    {
+      "from": 4,
+      "to": 5,
+      "observation": "对照转挂三色标签，方法落地。"
+    },
+    {
+      "from": 5,
+      "to": 6,
+      "observation": "分状态转归还插入与修好上桌，可用量流动。"
+    },
+    {
+      "from": 6,
+      "to": 7,
+      "observation": "变化转稍等手势指四把可用伞，时点承诺。"
+    },
+    {
+      "from": 7,
+      "to": 8,
+      "observation": "时点核数转摊手面对一把可用与空钩坏伞，边界。"
+    },
+    {
+      "from": 8,
+      "to": 9,
+      "observation": "缺口坦诚转坐读无字书，来源归属。"
+    },
+    {
+      "from": 9,
+      "to": 10,
+      "observation": "读书记忆转握伞指分类架，兑现首图。"
+    }
+  ],
+  "criteria": {
+    "depth": {
+      "status": "passed",
+      "evidence": "第2页亲手数、第3页借出待修、第4页总数与可用对照、第5页三状态、第6页归还修复变化、第8页真缺边界，证据支撑机制。"
+    },
+    "hook": {
+      "status": "passed",
+      "evidence": "第1页仓里写着一百把伞下雨时还是借不到，前3页交付亲手数与两种状态。"
+    },
+    "payoff": {
+      "status": "passed",
+      "evidence": "第10页先核现在能用多少再答应能借多少，兑现首图。"
+    },
+    "anatomy": {
+      "status": "passed",
+      "evidence": "逐页七项身体观察见mao_pose_review，无多肢扭身；第1、2、10页数量表情伞色问题已返修。"
+    },
+    "physical": {
+      "status": "passed",
+      "evidence": "双脚/凳面承重、手物接触、伞尖朝下、雨只在站外逐页实看，无悬浮穿模。"
+    },
+    "continuity": {
+      "status": "passed",
+      "evidence": "深青可用伞第1、2、4、5页三把一致，第6页归还后第7、10页四把；锈红待修伞第3、5、8、10页延续；总量牌第1、4页延续。"
+    },
+    "typography": {
+      "status": "passed",
+      "evidence": "final逐页文案与plan逐字一致，无伪字。"
+    },
+    "novelty": {
+      "status": "passed",
+      "evidence": "有顶共享伞站载体避开近5期，topic_review全库去重，与050机制区分。"
+    }
+  },
+  "defects": [],
+  "platform_preview": "pending",
+  "music_audition": "pending",
+  "published": false
+}

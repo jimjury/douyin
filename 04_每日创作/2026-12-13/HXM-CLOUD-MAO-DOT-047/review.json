@@ -1,0 +1,154 @@
+{
+ "status": "passed",
+ "actual_images_viewed": true,
+ "reviewed_at_utc": "2026-12-13T09:26:50Z",
+ "plan_sha256": "7186ff86507e081a3733fcb5e502f3a83c250ede6b399fbc72ab2379fabe93b5",
+ "manifest_sha256": "2834ad736daa02a41adf7dde641cfa492297f3e2d3e68482c61abcba25d85d81",
+ "pages": [
+  {
+   "page": 1,
+   "sha256": "c5f6722f3bfcc12b9a3d2e0b6316ea7d68a3d61d02ab63258dc1e2f70295eace",
+   "observation": "举透明胶带托深蓝旧书自信看开裂书脊，桌面另有一卷胶带与工具，无可读伪字。",
+   "physical_evidence": "头颈抬向旧书，一手举胶带一手托书底，躯干骨盆朝修补桌，双脚平贴地板，视线落书脊裂口。"
+  },
+  {
+   "page": 2,
+   "sha256": "a45453283d2645c8a42dca0a0ed90d19c06fc666244d28b54d21fc4e7bfbacc0",
+   "observation": "双手按扶深蓝旧书，厚胶带横贴封面、书合不拢露出书页，皱眉看缝隙。",
+   "physical_evidence": "头颈低向旧书，双手一按封面一扶书页侧，躯干微前倾骨盆同向，双脚平贴地板，视线落合不拢处。"
+  },
+  {
+   "page": 3,
+   "sha256": "b78ca6548150f6cdc04a169cbb1f1c2e3d176b26c0bf004dd4e2b68a9c4d1266",
+   "observation": "捧贴了胶带合不拢的深蓝旧书思索，桌面胶带卷与毛刷在右侧。",
+   "physical_evidence": "头颈低向旧书，一手托封面一手手指在书底，躯干骨盆朝桌面，双脚平贴地板，视线落旧书。"
+  },
+  {
+   "page": 4,
+   "sha256": "b085ac2a85df4c779d956f331cf378a9b66b903652177608ee09dc753db827ed",
+   "observation": "坐桌前指无字手册里书脊图形，封面与纸页图形在旁，深蓝旧书裂口在桌面右侧。",
+   "physical_evidence": "头颈低向手册，一手食指指图形一手扶手册边，躯干骨盆同向坐椅面，双膝弯曲双脚平贴地板，视线落手册。"
+  },
+  {
+   "page": 5,
+   "sha256": "e76f936281df543edd58a279f2abfe7508dc0975d0b5c73306e43b3a7dc64ba2",
+   "observation": "站桌前双手压木尺对齐米色废纸，深蓝旧书在桌面右上角未动。",
+   "physical_evidence": "头颈低向废纸，双手分压木尺两段，躯干微前倾骨盆同向，双脚平贴地板，视线落木尺与纸带。"
+  },
+  {
+   "page": 6,
+   "sha256": "12c09fff3b12fece98e573bf51bb7448cc5f1fc6f98fa8fdd93f31d8cb4c480f",
+   "observation": "坐桌前握小毛刷在深蓝旧书封面近书脊处刷薄胶线，胶碗在右侧。",
+   "physical_evidence": "头颈低向旧书，一手握刷刷尖落封面一手扶书边，躯干骨盆同向坐椅面，双膝弯曲双脚平贴地板，视线落刷尖。"
+  },
+  {
+   "page": 7,
+   "sha256": "631184d9e61bfae89785557a561171a76147abb065098bb5c0a5de70d1e6ab49",
+   "observation": "站桌旁双手垂身侧不碰书，深蓝旧书被浅木压板压住，沙漏在旁。",
+   "physical_evidence": "头颈朝桌面，双臂自然垂落双手可见，躯干骨盆朝桌面，双脚平贴地板，视线落压板与旧书。"
+  },
+  {
+   "page": 8,
+   "sha256": "574bd7350a1180502ee76dc1ee8a9c1638ae7b26a9972e0bd57a033516ab8e96",
+   "observation": "捧修好合拢的深蓝旧书微笑检查，工具收在浅木托盘里。",
+   "physical_evidence": "头颈低向旧书，一手托书底一手手指在书侧，躯干骨盆朝桌面，双脚平贴地板，视线落旧书。"
+  },
+  {
+   "page": 9,
+   "sha256": "444ae8bab4932f9f45152ff3f389dbf2c29c0b84f06c1a337e3956333a4302c8",
+   "observation": "坐椅双手捧无字深青书读，小圆桌上修好的深蓝旧书。",
+   "physical_evidence": "头颈低向书页，双手捧书两侧，躯干骨盆同向坐椅面，双膝弯曲双脚平贴地板，视线落书。"
+  },
+  {
+   "page": 10,
+   "sha256": "f8fa80a1e7f6b25c4dc77b761221d58cbe33b4065d34246bf6d1c9e0d0e519ac",
+   "observation": "站书架前一手扶深蓝旧书立着放回彩色书脊之间，另一手垂身侧，微笑。",
+   "physical_evidence": "头颈抬向旧书，一臂前伸扶书脊一臂垂落，躯干骨盆朝书架，双脚平贴地板，视线落深蓝旧书。"
+  }
+ ],
+ "transitions": [
+  {
+   "from": 1,
+   "to": 2,
+   "observation": "举胶带自信转双手按合不拢的书，厚胶带后果成立。"
+  },
+  {
+   "from": 2,
+   "to": 3,
+   "observation": "皱眉按书转捧书思索，热情与技术区分落地。"
+  },
+  {
+   "from": 3,
+   "to": 4,
+   "observation": "捧合不拢旧书转坐看手册分清损坏部位，同一深蓝旧书在桌右。"
+  },
+  {
+   "from": 4,
+   "to": 5,
+   "observation": "手册诊断转废纸木尺练手，旧书在桌角未动。"
+  },
+  {
+   "from": 5,
+   "to": 6,
+   "observation": "废纸练手转坐刷薄胶，同一深蓝旧书回到桌面中央。"
+  },
+  {
+   "from": 6,
+   "to": 7,
+   "observation": "刷胶转压板沙漏等待，双手离开书。"
+  },
+  {
+   "from": 7,
+   "to": 8,
+   "observation": "压平等待转捧修好合拢旧书，工具收进托盘。"
+  },
+  {
+   "from": 8,
+   "to": 9,
+   "observation": "检查修好旧书转坐读无字深青书，旧书在小圆桌延续。"
+  },
+  {
+   "from": 9,
+   "to": 10,
+   "observation": "读后到书架前把深蓝旧书立着放回，兑现首图。"
+  }
+ ],
+ "criteria": {
+  "depth": {
+   "status": "passed",
+   "evidence": "第2页书合不上、第3页热情与技术区分、第4-8页诊断练手控胶等待验收，证据支撑机制。"
+  },
+  "hook": {
+   "status": "passed",
+   "evidence": "第1页补本旧书而已贴上胶带不就行了，轻视具体，前3页交付区分。"
+  },
+  "payoff": {
+   "status": "passed",
+   "evidence": "第10页书能重新被借走就是这门手艺的本事，兑现首图。"
+  },
+  "anatomy": {
+   "status": "passed",
+   "evidence": "逐页七项身体观察见mao_pose_review，无多肢扭身；第2页首版只露一手已返修。"
+  },
+  "physical": {
+   "status": "passed",
+   "evidence": "双脚/椅面/桌面/压板承重、手物接触逐页实看，无悬浮穿模。"
+  },
+  "continuity": {
+   "status": "passed",
+   "evidence": "深蓝旧书由开裂、厚胶带合不拢、压平到修好放回书架，相邻与同物延续核过。"
+  },
+  "typography": {
+   "status": "passed",
+   "evidence": "final逐页文案与plan逐字一致，无伪字。"
+  },
+  "novelty": {
+   "status": "passed",
+   "evidence": "旧书修补台载体避开近5期，topic_review全库去重。"
+  }
+ },
+ "defects": [],
+ "platform_preview": "pending",
+ "music_audition": "pending",
+ "published": false
+}

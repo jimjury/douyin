@@ -1,0 +1,117 @@
+{
+ "status": "passed",
+ "manifest_sha256": "223637e949e819bdbb2e071e525500ee1f4c8ecfc876493922d248ec903e0df1",
+ "scope": "Actual observations only; not generated from prompts.",
+ "pages": [
+  {
+   "page": 1,
+   "sha256": "73d5923dc25d785450a50dd0410b5e66623644012f1fb8069eddc179a3f4a28b",
+   "head_neck": "头颈抬起与躯干协调无扭转。",
+   "shoulders_arms": "双肩自然，一臂前伸手套扶盘、一臂屈肘握拳，无多肢。",
+   "torso_pelvis": "躯干与骨盆同向朝台面，重心在双脚之间。",
+   "knees_feet": "双膝自然伸直、双脚平贴地板，鞋头朝前。",
+   "ground_support": "双脚完整落地承重，柜体落地，无悬浮。",
+   "hand_object_contact": "隔热手套真实托扶盘沿，另一手握拳未碰物。",
+   "gaze_object_orientation": "视线偏向上方未落烤糊盘，为小偏差；面粉袋只有心形图形。"
+  },
+  {
+   "page": 2,
+   "sha256": "f5dd1755676073128144106b0970979da6b531b3a236f8821f1f407f4c772a14",
+   "head_neck": "头颈低向烤糊盘，与躯干协调。",
+   "shoulders_arms": "双肩自然，双臂前伸，一指指向面包，无多肢。",
+   "torso_pelvis": "躯干微前倾与骨盆同向朝台面。",
+   "knees_feet": "双膝自然、双脚平贴地板。",
+   "ground_support": "双脚完整落地，台面柜体落地。",
+   "hand_object_contact": "食指指向烤糊面包近而不穿模，另一手在盘边。",
+   "gaze_object_orientation": "视线落烤糊面包，纸袋无字。"
+  },
+  {
+   "page": 3,
+   "sha256": "a0cb926043e19782e35c3a1343126142f56b25eb33f865faee797345d6d13107",
+   "head_neck": "头颈转向面包篮，与躯干协调。",
+   "shoulders_arms": "双肩自然，一臂前伸掌心向上、一臂下垂，无多肢。",
+   "torso_pelvis": "躯干与骨盆同向朝台面。",
+   "knees_feet": "双膝自然、双脚平贴地板。",
+   "ground_support": "双脚完整落地，柜体与椅子落地。",
+   "hand_object_contact": "掌心朝向面包篮未接触，另一手近柜门把手。",
+   "gaze_object_orientation": "视线偏向篮子上方，金黄与烤糊对照清楚。"
+  },
+  {
+   "page": 4,
+   "sha256": "0d98f396ef5c69194e0ffead58749b4375a3b272111c71d0ae3c29534a3facf8",
+   "head_neck": "头颈低向面团，与躯干协调。",
+   "shoulders_arms": "双肩自然，双臂前伸双手触面团，无多肢。",
+   "torso_pelvis": "躯干微前倾与骨盆同向。",
+   "knees_feet": "双膝自然、双脚平贴地板。",
+   "ground_support": "双脚完整落地，柜体落地。",
+   "hand_object_contact": "双手手指真实触碰生面团。",
+   "gaze_object_orientation": "视线落面团，面粉袋只有麦穗图形。"
+  },
+  {
+   "page": 5,
+   "sha256": "dc0fec57c6cdcf425bc5e022ebcc07349278d203310fd8288aad630a4fef1cc3",
+   "head_neck": "头颈低向烤盘，与躯干协调。",
+   "shoulders_arms": "双肩自然，双臂前伸扶同一烤盘两边，无多肢。",
+   "torso_pelvis": "躯干与骨盆同向朝台面。",
+   "knees_feet": "双膝自然、双脚平贴地板。",
+   "ground_support": "双脚完整落地，柜体落地，烤盘一端搭台面。",
+   "hand_object_contact": "双手真实扶住烤盘边缘。",
+   "gaze_object_orientation": "视线落两盘生面团，间距清楚。"
+  },
+  {
+   "page": 6,
+   "sha256": "b42ee9c1aeeb2a16d09c4707b5b2a88c4205369d48ce14403c048f0df7f028c0",
+   "head_neck": "头颈低向试烤盘，与躯干协调。",
+   "shoulders_arms": "双肩自然，双臂前伸，一手扶盘一手触面包，无多肢。",
+   "torso_pelvis": "躯干与骨盆同向朝台面。",
+   "knees_feet": "双膝自然、双脚平贴地板。",
+   "ground_support": "双脚完整落地，柜体落地。",
+   "hand_object_contact": "一手扶盘沿，另一手手指触面包顶。",
+   "gaze_object_orientation": "视线落试烤面包，计时器只有刻度点与指针。"
+  },
+  {
+   "page": 7,
+   "sha256": "8aa90f902a6a5055aa02ea5b46d46e79adcd88f9aa9ea38378ce9d1587c7ec9a",
+   "head_neck": "头颈转向台面，与躯干协调。",
+   "shoulders_arms": "双肩自然，双臂屈肘双手捧杯，无多肢。",
+   "torso_pelvis": "躯干与骨盆同向坐椅面。",
+   "knees_feet": "双膝弯曲、双脚平贴地板。",
+   "ground_support": "椅子四腿落地，双脚完整落地。",
+   "hand_object_contact": "双手真实捧住水杯两侧。",
+   "gaze_object_orientation": "视线偏向台面上方，面包与计时器在视线方向。"
+  },
+  {
+   "page": 8,
+   "sha256": "e55dd415e98324a378cda21a0277c986d6c34f57211dd03f5a708a4f49bc43cc",
+   "head_neck": "头颈低向纸袋，与躯干协调。",
+   "shoulders_arms": "双肩自然，双臂前伸分工扶袋与持面包，无多肢。",
+   "torso_pelvis": "躯干与骨盆同向朝台面。",
+   "knees_feet": "双膝自然、双脚平贴地板。",
+   "ground_support": "双脚完整落地，柜体落地。",
+   "hand_object_contact": "一手扶袋口边缘，另一手握面包在袋口上方。",
+   "gaze_object_orientation": "视线落纸袋口，纸袋无字。"
+  },
+  {
+   "page": 9,
+   "sha256": "57db3ca78cb2f147b8f79e61537867eb3f66e7bb47cb5376eabcceeaef1247d9",
+   "head_neck": "头颈低向书页，与躯干协调。",
+   "shoulders_arms": "双肩自然，双臂屈肘双手捧书，无多肢。",
+   "torso_pelvis": "躯干与骨盆同向坐椅面。",
+   "knees_feet": "双膝弯曲、双脚平贴地板。",
+   "ground_support": "椅子与小桌腿落地，双脚完整落地。",
+   "hand_object_contact": "双手真实托住书的封底与侧边。",
+   "gaze_object_orientation": "视线落书页方向，书无字朝使用者。"
+  },
+  {
+   "page": 10,
+   "sha256": "7c94cb9b4f8acee5e3021fbf1d5105fdf08c8a6782306684e12ebb7feaf79376",
+   "head_neck": "头颈抬起与躯干协调无扭转。",
+   "shoulders_arms": "双肩自然，一臂前伸扶篮、一臂上举挥手，无多肢。",
+   "torso_pelvis": "躯干与骨盆同向朝摊桌。",
+   "knees_feet": "双膝自然、双脚平贴地砖。",
+   "ground_support": "双脚完整落地，摊桌腿落地。",
+   "hand_object_contact": "一手真实扶住面包篮边缘，另一手空挥。",
+   "gaze_object_orientation": "视线偏向画面外上方，纸袋无字，桌面卡片只有色块图形。"
+  }
+ ]
+}
