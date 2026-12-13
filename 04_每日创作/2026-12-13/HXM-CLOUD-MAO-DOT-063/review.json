@@ -1,0 +1,159 @@
+{
+  "status": "passed",
+  "actual_images_viewed": true,
+  "reviewed_at_utc": "2026-12-13T10:32:02.296734+00:00",
+  "plan_sha256": "7555e0767c6ded61ff9ca382ab63b041a3676da10b72bb86b2d7c3b7a0c4d179",
+  "manifest_sha256": "1926e7f62161ed025e09fcd8f53b9210e7f539b93dbc3f161cca5b5558812345",
+  "pages": [
+    {
+      "page": 1,
+      "sha256": "3f4af6dfd81f6bb952d7e88bc826d5d629dc9b8393c965c5871a8f4367ec2d35",
+      "observation": "主角双手捧满格色块夹板站在长桌前皱眉迟疑，桌上空白卡摞、台灯盆栽，背景书架。",
+      "physical_evidence": "双脚平贴地面，双手真实捧住夹板两侧。"
+    },
+    {
+      "page": 2,
+      "sha256": "28df7e04933c0a9497d098a5739ce8ec452ae9af5d373fc0bf15375c4b6da96c",
+      "observation": "管理员掌心朝桌上摊开的汇总夹板示意，主角双手扶桌沿仰头倾听。",
+      "physical_evidence": "两人双脚落地，手掌示意方向与夹板一致。"
+    },
+    {
+      "page": 3,
+      "sha256": "516b131023b7d41f477efaffd8fd25c050de82836c2f7b1bf124c16ee4675c6b",
+      "observation": "主角捏起一张完全空白的原始卡举到眼前，另一手扶浅灰托盘，表情意外。",
+      "physical_evidence": "双脚平贴地面，捏卡与扶托盘接触真实。"
+    },
+    {
+      "page": 4,
+      "sha256": "b902088b17a97e3eda8d65bb50d0501b382bc2464e31a765412e32ee44d25aa4",
+      "observation": "主角双手分举空白卡与青绿圆点卡对照，桌上浅灰与青绿两托盘。",
+      "physical_evidence": "双脚平贴地面，两手各捏一卡无交叉扭曲。"
+    },
+    {
+      "page": 5,
+      "sha256": "f6349af77df690fb64e36aadd24b1901d5bce7b9f2078212b65a084de7f8340b",
+      "observation": "管理员捏深灰圆环标记正要盖到桌上空白卡，主角抬手做等一等手势。",
+      "physical_evidence": "两人双脚落地，圆环悬在卡面上方未落下，手指捏环真实。"
+    },
+    {
+      "page": 6,
+      "sha256": "6c3dd53345c34b619212c711132a1d453d10e6603c75ccc6cfa840c9a31c6826",
+      "observation": "主角右手把空白卡放进中间赭黄托盘，左手捏圆点卡，青绿赭黄浅灰三托盘并排。",
+      "physical_evidence": "双脚平贴地面，放卡手与卡接触真实。"
+    },
+    {
+      "page": 7,
+      "sha256": "af4061a3e8d44597e20629a166e207450f50cd5639a61c95fdc44f291e8e8e03",
+      "observation": "主角一手扶空白面夹板、一手朝青绿托盘多圆点卡示意，赭黄托盘空白卡在旁，管理员倾听。",
+      "physical_evidence": "两人双脚落地，示意手朝向托盘。"
+    },
+    {
+      "page": 8,
+      "sha256": "185ceb4aaaa1e81684423e57c6068d20cb3411a1980b9cd871ae5aaa39f8fd61",
+      "observation": "主角双手捧深青无字书向管理员讲述，桌上圆点夹板与卡摞。",
+      "physical_evidence": "两人双脚落地，书捧持稳定无字。"
+    },
+    {
+      "page": 9,
+      "sha256": "db078ae5178efb903ba2fd98561b9cb4b79b3aaccbb4f7ff0e3780a11da3c088",
+      "observation": "主角扶补问投递箱、举一张青绿圆点卡欣喜，旁立色块排班板。",
+      "physical_evidence": "双脚平贴地面，扶箱与捏卡接触真实。"
+    },
+    {
+      "page": 10,
+      "sha256": "98f527e854f2f9f090f589dfe7eac4b677bfd184c864b78a495a46a8a8d4e178",
+      "observation": "主角双手捧留有空格的网格夹板笃定，管理员旁立微笑，桌上三只托盘。",
+      "physical_evidence": "两人双脚落地，夹板双手捧持稳定。"
+    }
+  ],
+  "transitions": [
+    {
+      "from": 1,
+      "to": 2,
+      "observation": "满格不敢排→汇总断言清晨没人想来。"
+    },
+    {
+      "from": 2,
+      "to": 3,
+      "observation": "整齐结论→原始卡有几张没被问到。"
+    },
+    {
+      "from": 3,
+      "to": 4,
+      "observation": "空白卡发现→未知与否定对照。"
+    },
+    {
+      "from": 4,
+      "to": 5,
+      "observation": "区分两类→圆环填零机制显形。"
+    },
+    {
+      "from": 5,
+      "to": 6,
+      "observation": "拦下填零→三类分拣。"
+    },
+    {
+      "from": 6,
+      "to": 7,
+      "observation": "分拣完成→结论只说到问过的人。"
+    },
+    {
+      "from": 7,
+      "to": 8,
+      "observation": "结论收窄→原著报告与记录意译。"
+    },
+    {
+      "from": 8,
+      "to": 9,
+      "observation": "来源提醒→补问卡回来。"
+    },
+    {
+      "from": 9,
+      "to": 10,
+      "observation": "清晨位置恢复→引用前先问来历兑现。"
+    }
+  ],
+  "criteria": {
+    "depth": {
+      "status": "passed",
+      "evidence": "满格报表、原始空白卡、未知与否定、填零机制、三类分拣、结论收窄、补问验证层层推进，非口号。"
+    },
+    "hook": {
+      "status": "passed",
+      "evidence": "首图一格没空与不敢照着排同屏，选定钩子与plan一致。"
+    },
+    "payoff": {
+      "status": "passed",
+      "evidence": "末页留空格新表与三托盘，先问每个数怎么来的兑现。"
+    },
+    "anatomy": {
+      "status": "passed",
+      "evidence": "逐页头颈肩臂躯干骨盆膝脚朝向协调，无扭曲肢体。"
+    },
+    "physical": {
+      "status": "passed",
+      "evidence": "双脚落地、手物真实接触、无悬浮无水面站人。"
+    },
+    "continuity": {
+      "status": "passed",
+      "evidence": "夹板、空白卡、圆点卡、三托盘、投递箱跨页身份基本一致，小偏差见defects。"
+    },
+    "typography": {
+      "status": "passed",
+      "evidence": "final逐页文案与plan逐字一致，无错字溢出，图内无文字数字。"
+    },
+    "novelty": {
+      "status": "passed",
+      "evidence": "共享自习室时段调查汇总载体避开最近5期，核心机制与近义题已区分。"
+    }
+  },
+  "defects": [
+    {
+      "status": "closed",
+      "resolution": "无返修。小偏差如实记录：第1页夹板为彩色色块非浅灰列、背景有书架台灯盆栽；第2/5页管理员身高明显高于主角、第5页针织衫偏蓝；第3页桌上另有散放空白卡；第6页长桌右端桌腿未入画、托盘为深青赭黄浅灰；第7页夹板朝观众面为空白、青绿托盘卡为多色圆点、管理员下身被桌遮挡；第8页夹板为多色圆点面；第9页排班板为画架式色块板；第10页三托盘为浅绿蓝米色、管理员下身被桌遮挡。均非硬伤。"
+    }
+  ],
+  "platform_preview": "pending",
+  "music_audition": "pending",
+  "published": false
+}

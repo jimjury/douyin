@@ -1,0 +1,226 @@
+{
+ "scope": "每页采用raw对应一条；10页R001均实看通过，无失败件。工具未返回model/seed/task_id/time，留null。",
+ "pages": [
+  {
+   "page": 1,
+   "tool": "media.image_gen",
+   "model": null,
+   "seed": null,
+   "task_id": null,
+   "prompt": "近方形构图，暖白纸底，细腻彩铅手绘插画，柔和纸纹。第一张参考图是主角人物身份与画风参考：同一位约3到3.5头身的短身青年，C形额卷黑色短发、圆眼、圆脸带腮红，穿赭黄色无帽无口袋卫衣和米白内领、深青色卷边长裤、米白低帮帆布鞋带深青鞋头；严格保持脸、发型、比例和服装，不要变成高个子或儿童，不要背包。同伴是栗色低马尾、浅灰蓝衬衫、深灰长裤的短身卡通人物，与主角明显不同。人物全身入镜、双脚真实支撑地面、柔和落地阴影，手与物体真实接触，无悬浮物。画面中绝对不要出现任何文字、字母、数字、问号或水印。非营利图书流转点入口，暖白墙面：赭黄卫衣主角双手展开一张盖满一排深青圆形到访章的无字白色长卡，表情困惑；同伴站在一旁，一手指向身后装满无字书的浅木回收箱。背景有浅木分拣架。恰好两个人、一张到访卡、一只回收箱、无文字无数字。",
+   "input_refs": [
+    {
+     "path": "09_系列/毛选解读_卡通青年/02_资产/人物/CHAR-XIAOHE-CARTOON-V1/reference.png",
+     "sha256": "ef04419f6c26081269bc72eb954b0fd40f24e4783cbc42e46c7b3e7d9794381f"
+    }
+   ],
+   "output_path": "raw/01.png",
+   "output_sha256": "3b420d1b03e66c387e08c11cc388dd26b574d37c4912813a8ce5d3bbeb9ffde9",
+   "time": null,
+   "attempt": "R001",
+   "adopted": true,
+   "runs_file": "runs/R001-page01.webp",
+   "original_return_filename": "media-generation-3-3-5-c-0-b0964f10-6028-48e1-b089-9dd6ea58dbe3.webp",
+   "protagonist_visible": true
+  },
+  {
+   "page": 2,
+   "tool": "media.image_gen",
+   "model": null,
+   "seed": null,
+   "task_id": null,
+   "prompt": "近方形构图，暖白纸底，细腻彩铅手绘插画，柔和纸纹。第一张参考图是主角人物身份与画风参考：同一位约3到3.5头身的短身青年，C形额卷黑色短发、圆眼、圆脸带腮红，穿赭黄色无帽无口袋卫衣和米白内领、深青色卷边长裤、米白低帮帆布鞋带深青鞋头；严格保持脸、发型、比例和服装，不要变成高个子或儿童，不要背包。同伴是栗色低马尾、浅灰蓝衬衫、深灰长裤的短身卡通人物，与主角明显不同。人物全身入镜、双脚真实支撑地面、柔和落地阴影，手与物体真实接触，无悬浮物。画面中绝对不要出现任何文字、字母、数字、问号或水印。非营利图书流转点入口：赭黄卫衣主角双手从浅木回收箱里捧起一本米白封面的书，封面中央贴一枚深青色圆贴，认真端详；同伴在一旁点头。恰好两个人、一本圆贴书、一只回收箱、无文字无数字。",
+   "input_refs": [
+    {
+     "path": "09_系列/毛选解读_卡通青年/02_资产/人物/CHAR-XIAOHE-CARTOON-V1/reference.png",
+     "sha256": "ef04419f6c26081269bc72eb954b0fd40f24e4783cbc42e46c7b3e7d9794381f"
+    }
+   ],
+   "output_path": "raw/02.png",
+   "output_sha256": "ce058e9f39070a5bd07fc43d1ca963350a780d73b95a0fa969d170881f4c6512",
+   "time": null,
+   "attempt": "R001",
+   "adopted": true,
+   "runs_file": "runs/R001-page02.webp",
+   "original_return_filename": "media-generation-3-3-5-c-0-4e76cf81-bd5e-42e2-86f7-7d592ebc6b5d.webp",
+   "protagonist_visible": true
+  },
+  {
+   "page": 3,
+   "tool": "media.image_gen",
+   "model": null,
+   "seed": null,
+   "task_id": null,
+   "prompt": "近方形构图，暖白纸底，细腻彩铅手绘插画，柔和纸纹。第一张参考图是主角人物身份与画风参考：同一位约3到3.5头身的短身青年，C形额卷黑色短发、圆眼、圆脸带腮红，穿赭黄色无帽无口袋卫衣和米白内领、深青色卷边长裤、米白低帮帆布鞋带深青鞋头；严格保持脸、发型、比例和服装，不要变成高个子或儿童，不要背包。人物全身入镜、双脚真实支撑地面、柔和落地阴影，手与物体真实接触，无悬浮物。画面中绝对不要出现任何文字、字母、数字、问号或水印。浅木图书分拣架前：贴深青圆贴的米白书立在分拣架中间一格，旁边几本无字书整齐排列；赭黄卫衣主角站在架前一手扶架沿、一手摊向那本书，转头望向地上空着的浅灰交接托盘，表情意外。恰好一个人、一架书、一只空托盘、无文字无数字。",
+   "input_refs": [
+    {
+     "path": "09_系列/毛选解读_卡通青年/02_资产/人物/CHAR-XIAOHE-CARTOON-V1/reference.png",
+     "sha256": "ef04419f6c26081269bc72eb954b0fd40f24e4783cbc42e46c7b3e7d9794381f"
+    }
+   ],
+   "output_path": "raw/03.png",
+   "output_sha256": "a066bcaf09e7ba9941361fc72a98abffb84b3d9a1ef9d8282271f895bbfa1424",
+   "time": null,
+   "attempt": "R001",
+   "adopted": true,
+   "runs_file": "runs/R001-page03.webp",
+   "original_return_filename": "media-generation-3-3-5-c-0-2f28ec7f-5e5c-49c6-b70e-c4a77daa220f.webp",
+   "protagonist_visible": true
+  },
+  {
+   "page": 4,
+   "tool": "media.image_gen",
+   "model": null,
+   "seed": null,
+   "task_id": null,
+   "prompt": "近方形构图，暖白纸底，细腻彩铅手绘插画，柔和纸纹。第一张参考图是主角人物身份与画风参考：同一位约3到3.5头身的短身青年，C形额卷黑色短发、圆眼、圆脸带腮红，穿赭黄色无帽无口袋卫衣和米白内领、深青色卷边长裤、米白低帮帆布鞋带深青鞋头；严格保持脸、发型、比例和服装，不要变成高个子或儿童，不要背包。人物全身入镜、双脚真实支撑地面、柔和落地阴影，手与物体真实接触，无悬浮物。画面中绝对不要出现任何文字、字母、数字、问号或水印。非营利图书流转点入口：赭黄卫衣主角站在门口快速张望，一手捏一张无字到访卡、一手举一枚圆形印章正要盖下，神情匆忙；背景浅木回收箱与分拣架，架上整齐立着无字书。恰好一个人、一张到访卡、一枚印章、无文字无数字。",
+   "input_refs": [
+    {
+     "path": "09_系列/毛选解读_卡通青年/02_资产/人物/CHAR-XIAOHE-CARTOON-V1/reference.png",
+     "sha256": "ef04419f6c26081269bc72eb954b0fd40f24e4783cbc42e46c7b3e7d9794381f"
+    }
+   ],
+   "output_path": "raw/04.png",
+   "output_sha256": "db907f8a77b34531d03beea275c3b140d3e28ad202f0b0c1f750d9c584bc476a",
+   "time": null,
+   "attempt": "R001",
+   "adopted": true,
+   "runs_file": "runs/R001-page04.webp",
+   "original_return_filename": "media-generation-3-3-5-c-0-a14f75eb-5735-4035-9e01-1d369f649bf8.webp",
+   "protagonist_visible": true
+  },
+  {
+   "page": 5,
+   "tool": "media.image_gen",
+   "model": null,
+   "seed": null,
+   "task_id": null,
+   "prompt": "近方形构图，暖白纸底，细腻彩铅手绘插画，柔和纸纹。第一张参考图是主角人物身份与画风参考：同一位约3到3.5头身的短身青年，C形额卷黑色短发、圆眼、圆脸带腮红，穿赭黄色无帽无口袋卫衣和米白内领、深青色卷边长裤、米白低帮帆布鞋带深青鞋头；严格保持脸、发型、比例和服装，不要变成高个子或儿童，不要背包。同伴是栗色低马尾、浅灰蓝衬衫、深灰长裤的短身卡通人物，与主角明显不同。人物全身入镜、双脚真实支撑地面、柔和落地阴影，手与物体真实接触，无悬浮物。画面中绝对不要出现任何文字、字母、数字、问号或水印。领取出口浅灰交接台：贴深青圆贴的米白书躺在浅灰交接托盘里，托盘旁放一张空白无字白色确认卡；赭黄卫衣主角与同伴隔台相望，主角一手指着空白确认卡，同伴摊开双手摇头。恰好两个人、一本圆贴书、一只托盘、一张空白卡、无文字无数字。",
+   "input_refs": [
+    {
+     "path": "09_系列/毛选解读_卡通青年/02_资产/人物/CHAR-XIAOHE-CARTOON-V1/reference.png",
+     "sha256": "ef04419f6c26081269bc72eb954b0fd40f24e4783cbc42e46c7b3e7d9794381f"
+    }
+   ],
+   "output_path": "raw/05.png",
+   "output_sha256": "88d6d1e25d22ea83ebeb86d49d2d0fafd16f8aa350c64005581b1a3444d4853e",
+   "time": null,
+   "attempt": "R001",
+   "adopted": true,
+   "runs_file": "runs/R001-page05.webp",
+   "original_return_filename": "media-generation-3-3-5-c-0-021db494-a8dd-4ea8-8dc8-c05e536be4a7.webp",
+   "protagonist_visible": true
+  },
+  {
+   "page": 6,
+   "tool": "media.image_gen",
+   "model": null,
+   "seed": null,
+   "task_id": null,
+   "prompt": "近方形构图，暖白纸底，细腻彩铅手绘插画，柔和纸纹。第一张参考图是主角人物身份与画风参考：同一位约3到3.5头身的短身青年，C形额卷黑色短发、圆眼、圆脸带腮红，穿赭黄色无帽无口袋卫衣和米白内领、深青色卷边长裤、米白低帮帆布鞋带深青鞋头；严格保持脸、发型、比例和服装，不要变成高个子或儿童，不要背包。人物全身入镜、双脚真实支撑地面、柔和落地阴影，手与物体真实接触，无悬浮物。画面中绝对不要出现任何文字、字母、数字、问号或水印。浅灰交接台旁：赭黄卫衣主角蹲在托盘边，一手轻扶托盘里贴深青圆贴的米白书，另一手在膝上无字笔记本上画一条简单的折线路径，神情专注。恰好一个人、一本圆贴书、一本笔记本、无文字无数字。",
+   "input_refs": [
+    {
+     "path": "09_系列/毛选解读_卡通青年/02_资产/人物/CHAR-XIAOHE-CARTOON-V1/reference.png",
+     "sha256": "ef04419f6c26081269bc72eb954b0fd40f24e4783cbc42e46c7b3e7d9794381f"
+    }
+   ],
+   "output_path": "raw/06.png",
+   "output_sha256": "5dbefc4240f6f8c5ae5f699772be87781c7394e89f03da9f98996e8b2ac244f1",
+   "time": null,
+   "attempt": "R001",
+   "adopted": true,
+   "runs_file": "runs/R001-page06.webp",
+   "original_return_filename": "media-generation-3-3-5-c-0-205743d8-f528-4145-8296-4f28e3c185a3.webp",
+   "protagonist_visible": true
+  },
+  {
+   "page": 7,
+   "tool": "media.image_gen",
+   "model": null,
+   "seed": null,
+   "task_id": null,
+   "prompt": "近方形构图，暖白纸底，细腻彩铅手绘插画，柔和纸纹。第一张参考图是主角人物身份与画风参考：同一位约3到3.5头身的短身青年，C形额卷黑色短发、圆眼、圆脸带腮红，穿赭黄色无帽无口袋卫衣和米白内领、深青色卷边长裤、米白低帮帆布鞋带深青鞋头；严格保持脸、发型、比例和服装，不要变成高个子或儿童，不要背包。同伴是栗色低马尾、浅灰蓝衬衫、深灰长裤的短身卡通人物，与主角明显不同。人物全身入镜、双脚真实支撑地面、柔和落地阴影，手与物体真实接触，无悬浮物。画面中绝对不要出现任何文字、字母、数字、问号或水印。浅木图书分拣架前：赭黄卫衣主角双手捧一本无字深青色书向同伴讲述，同伴倾听点头；背景分拣架整齐立着无字书。恰好两个人、一本深青书、一架书、无文字无数字。",
+   "input_refs": [
+    {
+     "path": "09_系列/毛选解读_卡通青年/02_资产/人物/CHAR-XIAOHE-CARTOON-V1/reference.png",
+     "sha256": "ef04419f6c26081269bc72eb954b0fd40f24e4783cbc42e46c7b3e7d9794381f"
+    }
+   ],
+   "output_path": "raw/07.png",
+   "output_sha256": "328ccbd20926e515235d6a54c4d99e98e5b4b57a354ad759b9d224ea64eae887",
+   "time": null,
+   "attempt": "R001",
+   "adopted": true,
+   "runs_file": "runs/R001-page07.webp",
+   "original_return_filename": "media-generation-3-3-5-c-0-db484617-d465-444d-b4c9-14c5a72134f6.webp",
+   "protagonist_visible": true
+  },
+  {
+   "page": 8,
+   "tool": "media.image_gen",
+   "model": null,
+   "seed": null,
+   "task_id": null,
+   "prompt": "近方形构图，暖白纸底，细腻彩铅手绘插画，柔和纸纹。第一张参考图是主角人物身份与画风参考：同一位约3到3.5头身的短身青年，C形额卷黑色短发、圆眼、圆脸带腮红，穿赭黄色无帽无口袋卫衣和米白内领、深青色卷边长裤、米白低帮帆布鞋带深青鞋头；严格保持脸、发型、比例和服装，不要变成高个子或儿童，不要背包。同伴是栗色低马尾、浅灰蓝衬衫、深灰长裤的短身卡通人物，与主角明显不同。人物全身入镜、双脚真实支撑地面、柔和落地阴影，手与物体真实接触，无悬浮物。画面中绝对不要出现任何文字、字母、数字、问号或水印。图书流转点领取出口旁：赭黄卫衣主角双手捧着贴深青圆贴的米白书，望向门外远处另一栋小屋的轮廓，表情谨慎；同伴在一旁抬手示意先别下结论。恰好两个人、一本圆贴书、无文字无数字。",
+   "input_refs": [
+    {
+     "path": "09_系列/毛选解读_卡通青年/02_资产/人物/CHAR-XIAOHE-CARTOON-V1/reference.png",
+     "sha256": "ef04419f6c26081269bc72eb954b0fd40f24e4783cbc42e46c7b3e7d9794381f"
+    }
+   ],
+   "output_path": "raw/08.png",
+   "output_sha256": "c5421027cec4f76a65bdc39af446a4317eb7eda72f0f1c22d1f18f549e01243c",
+   "time": null,
+   "attempt": "R001",
+   "adopted": true,
+   "runs_file": "runs/R001-page08.webp",
+   "original_return_filename": "media-generation-3-3-5-c-0-0e7332cf-30dc-4b63-b0af-ddafd5c1aac1.webp",
+   "protagonist_visible": true
+  },
+  {
+   "page": 9,
+   "tool": "media.image_gen",
+   "model": null,
+   "seed": null,
+   "task_id": null,
+   "prompt": "近方形构图，暖白纸底，细腻彩铅手绘插画，柔和纸纹。第一张参考图是主角人物身份与画风参考：同一位约3到3.5头身的短身青年，C形额卷黑色短发、圆眼、圆脸带腮红，穿赭黄色无帽无口袋卫衣和米白内领、深青色卷边长裤、米白低帮帆布鞋带深青鞋头；严格保持脸、发型、比例和服装，不要变成高个子或儿童，不要背包。同伴是栗色低马尾、浅灰蓝衬衫、深灰长裤的短身卡通人物，与主角明显不同。人物全身入镜、双脚真实支撑地面、柔和落地阴影，手与物体真实接触，无悬浮物。画面中绝对不要出现任何文字、字母、数字、问号或水印。另一处图书流转点，浅蓝墙面、深青色分拣架，与之前场景明显不同：赭黄卫衣主角站在浅灰交接台前，一手指着托盘里一本贴浅黄圆贴的书和旁边一张盖有深青实心圆的无字确认卡，同伴在一旁点头。恰好两个人、一本圆贴书、一张确认卡、无文字无数字。",
+   "input_refs": [
+    {
+     "path": "09_系列/毛选解读_卡通青年/02_资产/人物/CHAR-XIAOHE-CARTOON-V1/reference.png",
+     "sha256": "ef04419f6c26081269bc72eb954b0fd40f24e4783cbc42e46c7b3e7d9794381f"
+    }
+   ],
+   "output_path": "raw/09.png",
+   "output_sha256": "3eb1fd1b3e3488be2b6891049cf43fa500486c6e745362e74724dcec696388b8",
+   "time": null,
+   "attempt": "R001",
+   "adopted": true,
+   "runs_file": "runs/R001-page09.webp",
+   "original_return_filename": "media-generation-3-3-5-c-0-81a536e2-0c8a-4ec9-af6f-c18344e9b94e.webp",
+   "protagonist_visible": true
+  },
+  {
+   "page": 10,
+   "tool": "media.image_gen",
+   "model": null,
+   "seed": null,
+   "task_id": null,
+   "prompt": "近方形构图，暖白纸底，细腻彩铅手绘插画，柔和纸纹。第一张参考图是主角人物身份与画风参考：同一位约3到3.5头身的短身青年，C形额卷黑色短发、圆眼、圆脸带腮红，穿赭黄色无帽无口袋卫衣和米白内领、深青色卷边长裤、米白低帮帆布鞋带深青鞋头；严格保持脸、发型、比例和服装，不要变成高个子或儿童，不要背包。同伴是栗色低马尾、浅灰蓝衬衫、深灰长裤的短身卡通人物，与主角明显不同。人物全身入镜、双脚真实支撑地面、柔和落地阴影，手与物体真实接触，无悬浮物。画面中绝对不要出现任何文字、字母、数字、问号或水印。领取出口浅灰交接台前：赭黄卫衣主角双手把贴深青圆贴的米白书递给同伴，同伴双手接书，两人微笑；台上浅灰托盘旁放一张盖有深青实心圆的无字确认卡。恰好两个人、一本圆贴书、一只托盘、一张确认卡、无文字无数字。",
+   "input_refs": [
+    {
+     "path": "09_系列/毛选解读_卡通青年/02_资产/人物/CHAR-XIAOHE-CARTOON-V1/reference.png",
+     "sha256": "ef04419f6c26081269bc72eb954b0fd40f24e4783cbc42e46c7b3e7d9794381f"
+    }
+   ],
+   "output_path": "raw/10.png",
+   "output_sha256": "5a6dc75f71281fd49d49d0fd0b2c4ed3403000d802464fb729468051195d6714",
+   "time": null,
+   "attempt": "R001",
+   "adopted": true,
+   "runs_file": "runs/R001-page10.webp",
+   "original_return_filename": "media-generation-3-3-5-c-0-f16983d4-87c2-4134-9aad-d9acbf2b771a.webp",
+   "protagonist_visible": true
+  }
+ ],
+ "failed_attempts": []
+}

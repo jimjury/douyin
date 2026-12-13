@@ -1,0 +1,250 @@
+{
+ "scope": "每页采用raw对应一条；第10页R001失败件保留runs并记录。工具未返回model/seed/task_id/time，留null。",
+ "pages": [
+  {
+   "page": 1,
+   "tool": "media.image_gen",
+   "model": null,
+   "seed": null,
+   "task_id": null,
+   "prompt": "近方形构图，暖白纸底，细腻彩铅手绘插画，柔和纸纹。第一张参考图是主角人物身份与画风参考：同一位约3到3.5头身的短身青年，C形额卷黑色短发、圆眼、圆脸带腮红，穿赭黄色无帽无口袋卫衣和米白内领、深青色卷边长裤、米白低帮帆布鞋带深青鞋头；严格保持脸、发型、比例和服装，不要变成高个子或儿童，不要背包。同伴是栗色低马尾、浅灰蓝衬衫、深灰长裤的短身卡通人物，与主角明显不同。人物全身入镜、双脚真实支撑地面、柔和落地阴影，手与物体真实接触，无悬浮物。画面中绝对不要出现任何文字、字母、数字、问号或水印。社区巡回纸影展集结棚前，米白帆布棚顶：赭黄卫衣主角双手高举一块无字浅黄圆形宣布牌，笑容笃定；同伴站在一旁，双手各捏一张只有半圆标记的无字白色确认卡，表情迟疑。背景有浅木纸影人偶箱，箱里露出彩色扁平剪纸人偶。恰好两个人、两张半圆卡、一块宣布牌、一只人偶箱、无文字无数字。",
+   "input_refs": [
+    {
+     "path": "09_系列/毛选解读_卡通青年/02_资产/人物/CHAR-XIAOHE-CARTOON-V1/reference.png",
+     "sha256": "ef04419f6c26081269bc72eb954b0fd40f24e4783cbc42e46c7b3e7d9794381f"
+    }
+   ],
+   "output_path": "raw/01.png",
+   "output_sha256": "f859c99121cf35b7af7ffc4a55af9e9deaa3e734470a389626e8630a50b29501",
+   "time": null,
+   "attempt": "R001",
+   "adopted": true,
+   "runs_file": "runs/R001-page01.webp",
+   "original_return_filename": "media-generation-3-3-5-c-0-44355e08-3deb-4487-9852-d444ba753703.webp",
+   "protagonist_visible": true
+  },
+  {
+   "page": 2,
+   "tool": "media.image_gen",
+   "model": null,
+   "seed": null,
+   "task_id": null,
+   "prompt": "近方形构图，暖白纸底，细腻彩铅手绘插画，柔和纸纹。第一张参考图是主角人物身份与画风参考：同一位约3到3.5头身的短身青年，C形额卷黑色短发、圆眼、圆脸带腮红，穿赭黄色无帽无口袋卫衣和米白内领、深青色卷边长裤、米白低帮帆布鞋带深青鞋头；严格保持脸、发型、比例和服装，不要变成高个子或儿童，不要背包。人物全身入镜、双脚真实支撑地面、柔和落地阴影，手与物体真实接触，无悬浮物。画面中绝对不要出现任何文字、字母、数字、问号或水印。户外草坪：赭黄卫衣主角站在左边青绿绳圈标出的空草坪与右边一张空器材垫正中间，双臂分别指向左右两边，表情认真；脚边放一只浅木纸影人偶箱，箱里露出彩色扁平剪纸人偶。恰好一个人、一只人偶箱、一圈绳子、一张空垫子、无文字无数字。",
+   "input_refs": [
+    {
+     "path": "09_系列/毛选解读_卡通青年/02_资产/人物/CHAR-XIAOHE-CARTOON-V1/reference.png",
+     "sha256": "ef04419f6c26081269bc72eb954b0fd40f24e4783cbc42e46c7b3e7d9794381f"
+    }
+   ],
+   "output_path": "raw/02.png",
+   "output_sha256": "eaeb96f312bb984240b5777ddd26023d6c4dc979e1c5b22d9c5803179a2a7647",
+   "time": null,
+   "attempt": "R001",
+   "adopted": true,
+   "runs_file": "runs/R001-page02.webp",
+   "original_return_filename": "media-generation-3-3-5-c-0-01d918c6-d4c6-4b7e-a57d-45df4675eda7.webp",
+   "protagonist_visible": true
+  },
+  {
+   "page": 3,
+   "tool": "media.image_gen",
+   "model": null,
+   "seed": null,
+   "task_id": null,
+   "prompt": "近方形构图，暖白纸底，细腻彩铅手绘插画，柔和纸纹。第一张参考图是主角人物身份与画风参考：同一位约3到3.5头身的短身青年，C形额卷黑色短发、圆眼、圆脸带腮红，穿赭黄色无帽无口袋卫衣和米白内领、深青色卷边长裤、米白低帮帆布鞋带深青鞋头；严格保持脸、发型、比例和服装，不要变成高个子或儿童，不要背包。人物全身入镜、双脚真实支撑地面、柔和落地阴影，手与物体真实接触，无悬浮物。画面中绝对不要出现任何文字、字母、数字、问号或水印。米白帆布集结棚内：一面白布影幕木框立在草地上，赭黄卫衣主角站在影幕前，手持细杆举着一个彩色扁平剪纸人偶贴近影幕，影幕上完全空白没有任何影子；他回头看向旁边一张空器材垫，表情困惑。恰好一个人、一面影幕、一个剪纸人偶、一张空垫子、无文字无数字。",
+   "input_refs": [
+    {
+     "path": "09_系列/毛选解读_卡通青年/02_资产/人物/CHAR-XIAOHE-CARTOON-V1/reference.png",
+     "sha256": "ef04419f6c26081269bc72eb954b0fd40f24e4783cbc42e46c7b3e7d9794381f"
+    }
+   ],
+   "output_path": "raw/03.png",
+   "output_sha256": "f5b312d03aea3cc5c9007b768d37f72fe1825eca350677ad4c578219ae319c80",
+   "time": null,
+   "attempt": "R001",
+   "adopted": true,
+   "runs_file": "runs/R001-page03.webp",
+   "original_return_filename": "media-generation-3-3-5-c-0-45235d7a-6819-4a40-a28d-86f0dfd933d8.webp",
+   "protagonist_visible": true
+  },
+  {
+   "page": 4,
+   "tool": "media.image_gen",
+   "model": null,
+   "seed": null,
+   "task_id": null,
+   "prompt": "近方形构图，暖白纸底，细腻彩铅手绘插画，柔和纸纹。第一张参考图是主角人物身份与画风参考：同一位约3到3.5头身的短身青年，C形额卷黑色短发、圆眼、圆脸带腮红，穿赭黄色无帽无口袋卫衣和米白内领、深青色卷边长裤、米白低帮帆布鞋带深青鞋头；严格保持脸、发型、比例和服装，不要变成高个子或儿童，不要背包。人物全身入镜、双脚真实支撑地面、柔和落地阴影，手与物体真实接触，无悬浮物。画面中绝对不要出现任何文字、字母、数字、问号或水印。米白帆布集结棚内折叠长桌前：赭黄卫衣主角站在桌后，把三张无字白色卡片在桌面上一字排开，三张卡上分别只有棚形、矩形影幕、圆形灯的简单抽象图案，他一手按住一张卡、一手指着另一张，认真分拣。恰好一个人、一张桌子、三张卡、无文字无数字。",
+   "input_refs": [
+    {
+     "path": "09_系列/毛选解读_卡通青年/02_资产/人物/CHAR-XIAOHE-CARTOON-V1/reference.png",
+     "sha256": "ef04419f6c26081269bc72eb954b0fd40f24e4783cbc42e46c7b3e7d9794381f"
+    }
+   ],
+   "output_path": "raw/04.png",
+   "output_sha256": "92470f5e1f75337a3610cc4374a9f3b86b3e6d61b79699c211f683a96d3708a7",
+   "time": null,
+   "attempt": "R001",
+   "adopted": true,
+   "runs_file": "runs/R001-page04.webp",
+   "original_return_filename": "media-generation-3-3-5-c-0-ed755b65-9c07-49ed-b414-3be03df1bbba.webp",
+   "protagonist_visible": true
+  },
+  {
+   "page": 5,
+   "tool": "media.image_gen",
+   "model": null,
+   "seed": null,
+   "task_id": null,
+   "prompt": "近方形构图，暖白纸底，细腻彩铅手绘插画，柔和纸纹。第一张参考图是主角人物身份与画风参考：同一位约3到3.5头身的短身青年，C形额卷黑色短发、圆眼、圆脸带腮红，穿赭黄色无帽无口袋卫衣和米白内领、深青色卷边长裤、米白低帮帆布鞋带深青鞋头；严格保持脸、发型、比例和服装，不要变成高个子或儿童，不要背包。同伴是栗色低马尾、浅灰蓝衬衫、深灰长裤的短身卡通人物，与主角明显不同。人物全身入镜、双脚真实支撑地面、柔和落地阴影，手与物体真实接触，无悬浮物。画面中绝对不要出现任何文字、字母、数字、问号或水印。户外草坪青绿绳圈旁：同伴把一张带实心圆标记的无字白色确认卡递给赭黄卫衣主角，主角一手接卡、另一手仍捏着一张半圆标记的无字卡，神情谨慎；背景是绳圈标出的空草坪。恰好两个人、两张卡、一圈绳子、无文字无数字。",
+   "input_refs": [
+    {
+     "path": "09_系列/毛选解读_卡通青年/02_资产/人物/CHAR-XIAOHE-CARTOON-V1/reference.png",
+     "sha256": "ef04419f6c26081269bc72eb954b0fd40f24e4783cbc42e46c7b3e7d9794381f"
+    }
+   ],
+   "output_path": "raw/05.png",
+   "output_sha256": "a53884cca3f8554e3edebd2a8ecf09d64b8be6dce1ea36992fa1a44bef6464db",
+   "time": null,
+   "attempt": "R001",
+   "adopted": true,
+   "runs_file": "runs/R001-page05.webp",
+   "original_return_filename": "media-generation-3-3-5-c-0-25707510-3904-449d-a306-bf1785c295f0.webp",
+   "protagonist_visible": true
+  },
+  {
+   "page": 6,
+   "tool": "media.image_gen",
+   "model": null,
+   "seed": null,
+   "task_id": null,
+   "prompt": "近方形构图，暖白纸底，细腻彩铅手绘插画，柔和纸纹。第一张参考图是主角人物身份与画风参考：同一位约3到3.5头身的短身青年，C形额卷黑色短发、圆眼、圆脸带腮红，穿赭黄色无帽无口袋卫衣和米白内领、深青色卷边长裤、米白低帮帆布鞋带深青鞋头；严格保持脸、发型、比例和服装，不要变成高个子或儿童，不要背包。人物全身入镜、双脚真实支撑地面、柔和落地阴影，手与物体真实接触，无悬浮物。画面中绝对不要出现任何文字、字母、数字、问号或水印。米白帆布集结棚边的器材到场位：赭黄卫衣主角蹲在一张空着的浅蓝色器材垫旁，一手扶膝、一手摊向空垫子，扭头望向棚外小路，表情等待；脚边放一只合着盖的浅木纸影人偶箱。垫子上没有任何器材。恰好一个人、一张空垫子、一只人偶箱、无文字无数字。",
+   "input_refs": [
+    {
+     "path": "09_系列/毛选解读_卡通青年/02_资产/人物/CHAR-XIAOHE-CARTOON-V1/reference.png",
+     "sha256": "ef04419f6c26081269bc72eb954b0fd40f24e4783cbc42e46c7b3e7d9794381f"
+    }
+   ],
+   "output_path": "raw/06.png",
+   "output_sha256": "7ae22b94c1795150ecf6a3d9b06a3b2a3fd0adb8ecc649634b28168c7650556b",
+   "time": null,
+   "attempt": "R001",
+   "adopted": true,
+   "runs_file": "runs/R001-page06.webp",
+   "original_return_filename": "media-generation-3-3-5-c-0-44467c27-2662-464d-bffc-26f85e431e86.webp",
+   "protagonist_visible": true
+  },
+  {
+   "page": 7,
+   "tool": "media.image_gen",
+   "model": null,
+   "seed": null,
+   "task_id": null,
+   "prompt": "近方形构图，暖白纸底，细腻彩铅手绘插画，柔和纸纹。第一张参考图是主角人物身份与画风参考：同一位约3到3.5头身的短身青年，C形额卷黑色短发、圆眼、圆脸带腮红，穿赭黄色无帽无口袋卫衣和米白内领、深青色卷边长裤、米白低帮帆布鞋带深青鞋头；严格保持脸、发型、比例和服装，不要变成高个子或儿童，不要背包。同伴是栗色低马尾、浅灰蓝衬衫、深灰长裤的短身卡通人物，与主角明显不同。人物全身入镜、双脚真实支撑地面、柔和落地阴影，手与物体真实接触，无悬浮物。画面中绝对不要出现任何文字、字母、数字、问号或水印。米白帆布集结棚前：赭黄卫衣主角双手捧一本无字深青色书向同伴讲述，同伴倾听点头；背景有一面白布影幕木框和浅木纸影人偶箱。恰好两个人、一本书、一面影幕、一只人偶箱、无文字无数字。",
+   "input_refs": [
+    {
+     "path": "09_系列/毛选解读_卡通青年/02_资产/人物/CHAR-XIAOHE-CARTOON-V1/reference.png",
+     "sha256": "ef04419f6c26081269bc72eb954b0fd40f24e4783cbc42e46c7b3e7d9794381f"
+    }
+   ],
+   "output_path": "raw/07.png",
+   "output_sha256": "feba17fb40748bbd22debc4585e563ba6de61c3f5e6c624daa02b425c4c02f00",
+   "time": null,
+   "attempt": "R001",
+   "adopted": true,
+   "runs_file": "runs/R001-page07.webp",
+   "original_return_filename": "media-generation-3-3-5-c-0-570404a2-32c9-46c2-965e-2a40d4de6dce.webp",
+   "protagonist_visible": true
+  },
+  {
+   "page": 8,
+   "tool": "media.image_gen",
+   "model": null,
+   "seed": null,
+   "task_id": null,
+   "prompt": "近方形构图，暖白纸底，细腻彩铅手绘插画，柔和纸纹。第一张参考图是主角人物身份与画风参考：同一位约3到3.5头身的短身青年，C形额卷黑色短发、圆眼、圆脸带腮红，穿赭黄色无帽无口袋卫衣和米白内领、深青色卷边长裤、米白低帮帆布鞋带深青鞋头；严格保持脸、发型、比例和服装，不要变成高个子或儿童，不要背包。同伴是栗色低马尾、浅灰蓝衬衫、深灰长裤的短身卡通人物，与主角明显不同。人物全身入镜、双脚真实支撑地面、柔和落地阴影，手与物体真实接触，无悬浮物。画面中绝对不要出现任何文字、字母、数字、问号或水印。米白帆布集结棚内折叠长桌旁：赭黄卫衣主角站在桌边，一手指着桌面上排开的三张无字白色卡片，一手扶桌沿，认真发问；同伴站在桌对面低头看卡片。三张卡上分别只有棚形、矩形影幕、圆形灯的简单抽象图案。恰好两个人、一张桌子、三张卡、无文字无数字。",
+   "input_refs": [
+    {
+     "path": "09_系列/毛选解读_卡通青年/02_资产/人物/CHAR-XIAOHE-CARTOON-V1/reference.png",
+     "sha256": "ef04419f6c26081269bc72eb954b0fd40f24e4783cbc42e46c7b3e7d9794381f"
+    }
+   ],
+   "output_path": "raw/08.png",
+   "output_sha256": "11b0a16e748505b9c3bdc154473556f03452eb6235eb074d9a46e4fadbe5e32f",
+   "time": null,
+   "attempt": "R001",
+   "adopted": true,
+   "runs_file": "runs/R001-page08.webp",
+   "original_return_filename": "media-generation-3-3-5-c-0-69911d8d-80d7-4eb5-b7b1-bac78121b390.webp",
+   "protagonist_visible": true
+  },
+  {
+   "page": 9,
+   "tool": "media.image_gen",
+   "model": null,
+   "seed": null,
+   "task_id": null,
+   "prompt": "近方形构图，暖白纸底，细腻彩铅手绘插画，柔和纸纹。第一张参考图是主角人物身份与画风参考：同一位约3到3.5头身的短身青年，C形额卷黑色短发、圆眼、圆脸带腮红，穿赭黄色无帽无口袋卫衣和米白内领、深青色卷边长裤、米白低帮帆布鞋带深青鞋头；严格保持脸、发型、比例和服装，不要变成高个子或儿童，不要背包。人物全身入镜、双脚真实支撑地面、柔和落地阴影，手与物体真实接触，无悬浮物。画面中绝对不要出现任何文字、字母、数字、问号或水印。米白帆布集结棚内影幕前：白布影幕木框被暖光照亮，影幕上投出一个清晰的深色兔子剪纸人偶影子；赭黄卫衣主角站在影幕侧边，手持细杆举着彩色兔子剪纸人偶，露出笑容；脚边放一只打开的深青器材箱，箱里有一盏小灯。恰好一个人、一面影幕、一个剪纸人偶、一只器材箱、无文字无数字。",
+   "input_refs": [
+    {
+     "path": "09_系列/毛选解读_卡通青年/02_资产/人物/CHAR-XIAOHE-CARTOON-V1/reference.png",
+     "sha256": "ef04419f6c26081269bc72eb954b0fd40f24e4783cbc42e46c7b3e7d9794381f"
+    }
+   ],
+   "output_path": "raw/09.png",
+   "output_sha256": "9ee1b7802bfa6ae5138804e8cdad00f937738b9c21b2a14e583ca7076518cb69",
+   "time": null,
+   "attempt": "R001",
+   "adopted": true,
+   "runs_file": "runs/R001-page09.webp",
+   "original_return_filename": "media-generation-3-3-5-c-0-126b3134-9ec9-4368-9f6b-d204197986f6.webp",
+   "protagonist_visible": true
+  },
+  {
+   "page": 10,
+   "tool": "media.image_gen",
+   "model": null,
+   "seed": null,
+   "task_id": null,
+   "prompt": "近方形构图，暖白纸底，细腻彩铅手绘插画，柔和纸纹。第一张参考图是主角人物身份与画风参考：同一位约3到3.5头身的短身青年，C形额卷黑色短发、圆眼、圆脸带腮红，穿赭黄色无帽无口袋卫衣和米白内领、深青色卷边长裤、米白低帮帆布鞋带深青鞋头；严格保持脸、发型、比例和服装，不要变成高个子或儿童，不要背包。同伴是栗色低马尾、浅灰蓝衬衫、深灰长裤的短身卡通人物，与主角明显不同。人物全身入镜、双脚真实支撑地面、柔和落地阴影，手与物体真实接触，无悬浮物。画面中绝对不要出现任何文字、字母、数字、问号或水印。米白帆布集结棚前：赭黄卫衣主角双手各举一张无字白色确认卡，每张卡中央只有一个深青色实心圆标记，绝对不要红色圆点；他站在亮着兔子人偶影子的白布影幕旁，抬头微笑看向观众；同伴在一旁双手鼓掌。恰好两个人、两张深青实心圆卡、一面影幕、无文字无数字。",
+   "input_refs": [
+    {
+     "path": "09_系列/毛选解读_卡通青年/02_资产/人物/CHAR-XIAOHE-CARTOON-V1/reference.png",
+     "sha256": "ef04419f6c26081269bc72eb954b0fd40f24e4783cbc42e46c7b3e7d9794381f"
+    }
+   ],
+   "output_path": "raw/10.png",
+   "output_sha256": "1de30702817009a9c291d0eb42484d3f6fb8f6877755248b1de1a6f7386bec48",
+   "time": null,
+   "attempt": "R002",
+   "adopted": true,
+   "runs_file": "runs/R002-page10.webp",
+   "original_return_filename": "media-generation-3-3-5-c-0-3372f631-3a68-4f95-9902-50d4f05579a8.webp",
+   "protagonist_visible": true
+  }
+ ],
+ "failed_attempts": [
+  {
+   "page": 10,
+   "tool": "media.image_gen",
+   "model": null,
+   "seed": null,
+   "task_id": null,
+   "prompt": "近方形构图，暖白纸底，细腻彩铅手绘插画，柔和纸纹。第一张参考图是主角人物身份与画风参考：同一位约3到3.5头身的短身青年，C形额卷黑色短发、圆眼、圆脸带腮红，穿赭黄色无帽无口袋卫衣和米白内领、深青色卷边长裤、米白低帮帆布鞋带深青鞋头；严格保持脸、发型、比例和服装，不要变成高个子或儿童，不要背包。同伴是栗色低马尾、浅灰蓝衬衫、深灰长裤的短身卡通人物，与主角明显不同。人物全身入镜、双脚真实支撑地面、柔和落地阴影，手与物体真实接触，无悬浮物。画面中绝对不要出现任何文字、字母、数字、问号或水印。米白帆布集结棚前：赭黄卫衣主角双手各举一张带实心圆标记的无字白色确认卡，站在亮着兔子人偶影子的白布影幕旁，抬头微笑看向观众；同伴在一旁双手鼓掌。恰好两个人、两张实心圆卡、一面影幕、无文字无数字。",
+   "input_refs": [
+    {
+     "path": "09_系列/毛选解读_卡通青年/02_资产/人物/CHAR-XIAOHE-CARTOON-V1/reference.png",
+     "sha256": "ef04419f6c26081269bc72eb954b0fd40f24e4783cbc42e46c7b3e7d9794381f"
+    }
+   ],
+   "output_path": null,
+   "output_sha256": null,
+   "time": null,
+   "attempt": "R001",
+   "adopted": false,
+   "runs_file": "runs/R001-page10.webp",
+   "original_return_filename": "media-generation-3-3-5-c-0-a58c031e-8bac-4223-b82f-2b4c53d87d21.webp",
+   "protagonist_visible": true,
+   "failure_note": "实看：两张确认卡圆点为红色，与第5页深青实心圆不一致，返修R002指定深青圆点；失败件保留runs。"
+  }
+ ]
+}

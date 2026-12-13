@@ -1,0 +1,159 @@
+{
+  "status": "passed",
+  "actual_images_viewed": true,
+  "reviewed_at_utc": "2026-12-13T11:03:21.502847+00:00",
+  "plan_sha256": "48b442ed9013e1cb346b70bc745e0a91d6bbe90b5c44f0cbd4b3ed0faf549c9c",
+  "manifest_sha256": "9b226bd25d67bc35a73dbfda9f695ca4ed9eca17e8c7a7e2e5843d1aaf3c46e0",
+  "pages": [
+    {
+      "page": 1,
+      "sha256": "c4c0e7d914d5911b4cbf4bdc719fef692e1bc645bd1524276a395fe60062dc8a",
+      "observation": "主角坐桌前捧浅青书皱眉抬头，同伴谱架后张口练唱扶谱架，同室无隔断。",
+      "physical_evidence": "坐姿双脚平贴地面、椅桌四腿稳立，双手捧书与扶谱架真实接触，同伴双脚落地。"
+    },
+    {
+      "page": 2,
+      "sha256": "881d44a985d8f206193770227c9d5d82238d049b1803ad4e4c5805ae8ca10554",
+      "observation": "主角一手指无数字圆钟一手指地毯讲述，同伴双手抱深灰歌词夹倾听。",
+      "physical_evidence": "两人双脚平贴地毯，指向与抱夹真实，无悬浮。"
+    },
+    {
+      "page": 3,
+      "sha256": "79ce99bc7992ac66c6e97066b3a421dc67381703562b8c08ceae0c62349335ba",
+      "observation": "预约墙太阳月亮时段块，主角双手示意太阳块，同伴托腮思考。",
+      "physical_evidence": "两人双脚落地，手触时段块与托腮真实。"
+    },
+    {
+      "page": 4,
+      "sha256": "a785d405130cf2319486d2298343db1f700ff5cabd1d5d647c68fe9c77c41414",
+      "observation": "桌上翻书卡与歌唱卡，两人各扶一张对谈，背景图样卡墙。",
+      "physical_evidence": "两人双脚落地，四腿桌稳立，手按卡面真实。"
+    },
+    {
+      "page": 5,
+      "sha256": "ae11149e701cd1ee64fe3311a8f751d3ced2934b203727e524240fc66dd685e6",
+      "observation": "主角独坐窗边捧浅青书微笑，墙上时段格太阳图样，无他人无谱架。",
+      "physical_evidence": "坐姿双脚平贴地面、椅桌四腿稳立，双手捧书真实。"
+    },
+    {
+      "page": 6,
+      "sha256": "b62e1a949862e596a30feb66054d1d4a472e9716ed7699e296521a4addc57c33",
+      "observation": "隔断左右分开：左主角坐桌捧书微笑，右同伴谱架后张口练唱。",
+      "physical_evidence": "坐姿与站姿双脚均落地，隔断与谱架三脚稳立，手物接触真实。"
+    },
+    {
+      "page": 7,
+      "sha256": "b44b85fd6f79d93b386f2f2df36dd7192eadadafdaa11634fe84f5155f180ff1",
+      "observation": "主角双手捧深青书讲述，同伴双手相握倾听，桌上两张图样卡。",
+      "physical_evidence": "两人双脚落地，双手捧书真实，四腿桌稳立。"
+    },
+    {
+      "page": 8,
+      "sha256": "e6456000c7f38d2d5c2106e3917eed48900c74a1c9783081704b49304cd72f4d",
+      "observation": "主角举太阳块放上排格，同伴举月亮块放下排格，相视微笑。",
+      "physical_evidence": "两人双脚落地，手持时段块真实接触。"
+    },
+    {
+      "page": 9,
+      "sha256": "589aa950beb058fabc6095315bd2210ac12abf466a83517b55dbbff1273bc827",
+      "observation": "主角一手举盾形卡一手掌心朝外停止手势，同伴认真注视。",
+      "physical_evidence": "两人双脚落地，举卡与停止手势真实，四腿桌稳立。"
+    },
+    {
+      "page": 10,
+      "sha256": "0fdf24fb8b387cf441ed6c349806e084d38cacd9f7487e9d68e3df004a53f6db",
+      "observation": "隔断旁主角坐桌合书微笑回望，同伴扶谱架微笑，背景预约墙太阳月亮块。",
+      "physical_evidence": "坐姿与站姿双脚落地，隔断脚轮与谱架三脚稳立，手物接触真实。"
+    }
+  ],
+  "transitions": [
+    {
+      "from": 1,
+      "to": 2,
+      "observation": "同室冲突→指钟指地毯，冲突定位到时段空间。"
+    },
+    {
+      "from": 2,
+      "to": 3,
+      "observation": "定位条件→预约墙看可调，转向协商。"
+    },
+    {
+      "from": 3,
+      "to": 4,
+      "observation": "看条件→两张需求卡，说清出声与安静。"
+    },
+    {
+      "from": 4,
+      "to": 5,
+      "observation": "说清需求→窗边独读，错时证据。"
+    },
+    {
+      "from": 5,
+      "to": 6,
+      "observation": "错时独读→隔断左右读练，分区并存证据。"
+    },
+    {
+      "from": 6,
+      "to": 7,
+      "observation": "分区并存→捧深青书，来源锚定。"
+    },
+    {
+      "from": 7,
+      "to": 8,
+      "observation": "来源判断→两人放太阳月亮块，协商条件落地。"
+    },
+    {
+      "from": 8,
+      "to": 9,
+      "observation": "协商条件→盾形卡停止手势，权利边界。"
+    },
+    {
+      "from": 9,
+      "to": 10,
+      "observation": "权利边界→隔断旁相视微笑，三问兑现。"
+    }
+  ],
+  "criteria": {
+    "depth": {
+      "status": "passed",
+      "evidence": "同室冲突、定位时段空间、说清需求、错时、分区、来源、协商、权利边界层层推进，非口号。"
+    },
+    "hook": {
+      "status": "passed",
+      "evidence": "首图静读皱眉与谱架练唱同屏，选定钩子与plan一致。"
+    },
+    "payoff": {
+      "status": "passed",
+      "evidence": "末页隔断旁相视微笑、预约墙背景，争资源解释还是权利三问兑现。"
+    },
+    "anatomy": {
+      "status": "passed",
+      "evidence": "逐页头颈肩臂躯干骨盆膝脚朝向协调，坐站姿合理，无扭曲肢体。"
+    },
+    "physical": {
+      "status": "passed",
+      "evidence": "双脚落地、手物真实接触、无悬浮，隔断谱架桌椅支撑合理，声波未画成实体伤害。"
+    },
+    "continuity": {
+      "status": "passed",
+      "evidence": "浅青书、黑谱架、预约墙太阳月亮块、隔断、需求卡跨页身份基本一致，小偏差见defects。"
+    },
+    "typography": {
+      "status": "passed",
+      "evidence": "final逐页文案与plan逐字一致，无错字溢出，图内无文字数字。"
+    },
+    "novelty": {
+      "status": "passed",
+      "evidence": "社区文艺活动室静读练唱载体避开最近5期，核心机制与近义题已区分。"
+    }
+  },
+  "defects": [
+    {
+      "status": "closed",
+      "resolution": "无失败返修，10页R001一次采用。小偏差如实记录：第1页同伴身高略高；第2页圆钟只有一根指针；第4页歌唱需求卡带小音符图样、背景卡墙图样与预约墙不同；第5页桌上多一杯水、窗台另有两本书；第7页深青书打开而非合上、桌上卡为太阳云朵图样；第8页太阳月亮块为立体块、预约格为木格架；第9页主角表情偏笑不够坚定、桌上另有两本书。均非硬伤。"
+    }
+  ],
+  "platform_preview": "pending",
+  "music_audition": "pending",
+  "published": false
+}
