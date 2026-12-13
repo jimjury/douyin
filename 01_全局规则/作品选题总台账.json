@@ -2423,7 +2423,7 @@
       "boundary": "存在胁迫和人身风险时优先安全，不要求当面对抗",
       "difference": "以本题的问题→判断关系与全库复核；具体场景只作载体，采用时须记录实际近义对比与新增认识，不以换物或加毛选标签代替去重。",
       "source": "04_主题稿/续批50篇成长主题_吸引力升级.md",
-      "status": "draft_available",
+      "status": "candidate_unpublished",
       "batch_id": "B03-20261211-RETENTION",
       "opening_seed": [
         "他说身体不舒服，转头又不敢出门",
@@ -2433,7 +2433,9 @@
       "payoff": "准备一句真实、简洁、不攻击对方的拒绝",
       "visual_seed": "周末联谊报名廊→社区步道→安静回应窗",
       "physical_risks": "不把对方画成逼迫反派，不画虚假病症",
-      "production_review_status": "not_started"
+      "production_review_status": "not_started",
+      "claimed_by": "muse",
+      "work_id": "HXM-CLOUD-DOT-091"
     },
     {
       "id": "DOT-092",
@@ -4431,6 +4433,33 @@
           "双手放膝诚恳发问",
           "手机扣桌倾听",
           "并肩长椅远景收束"
+        ]
+      }
+    },
+    {
+      "id": "HXM-CLOUD-DOT-091",
+      "topic_id": "DOT-091",
+      "title": "拒绝一件事，为什么要先编一个更难圆的理由",
+      "path": "04_每日创作/2026-12-13/HXM-CLOUD-DOT-091",
+      "status": "candidate_unpublished",
+      "published": false,
+      "visual_world": {
+        "world_key": "community-signup-corridor-and-path",
+        "event_key": "fabricated-excuse-for-refusal",
+        "primary_setting": "社区活动报名廊、社区步道长椅、便利店门口、窗边小桌",
+        "core_props": [
+          "一部手机",
+          "报名桌与空白报名表",
+          "一瓶水",
+          "窗边水杯"
+        ],
+        "composition_signatures": [
+          "报名桌前摆手推辞与朋友点头",
+          "步道低头看手机挠头",
+          "便利店门口探头缩回",
+          "长椅独坐沉思",
+          "窗边捧手机平静打字",
+          "傍晚提水散步收束"
         ]
       }
     }
