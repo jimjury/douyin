@@ -1,0 +1,224 @@
+{
+  "scope": "每页采用raw对应一条；runs图片用短标准名R001-pageXX.webp（第10页采用R002），original_return_filename记录工具原始返回长文件名对应关系；第10页首版中间三卡为太阳爱心树苗图形、与第4页选项卡不连续，返修R002采用，失败件留runs并记rejected。工具未返回model/seed/task_id/time，均记null。",
+  "pages": [
+    {
+      "page": 1,
+      "tool": "media.image_gen",
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "prompt": "近方形构图，暖白纸底，细腻彩铅手绘插画，柔和纸纹。第一张参考图是主角人物身份与画风参考：同一位约3到3.5头身的短身青年，C形额卷黑色短发、圆眼、圆脸带腮红，穿赭黄色无帽无口袋卫衣和米白内领、深绿色卷边长裤、白色低帮鞋带青绿色鞋头；严格保持他的脸、发型、身材比例和服装配色，不要变成高个子或儿童，不要背包。画面只有这一位主角。人物身体完整入镜、双脚平贴地面，带柔和落地阴影；手与物体真实接触；不要悬浮物。画面中绝对不要出现任何文字、字母、数字、伪文字、水印、标志；纸面卡片全部无字，只有简单图形色块。\n\n场景：河边干岸上，赭黄卫衣青年站在画面左侧，身体朝向右侧远处一座新桥，双手举着一张大大的空白米色卡片在胸前，像要给人下结论，抬头看新桥，表情得意。左侧河面停泊一艘旧木渡船系在木桩上，青年双脚平贴干岸草地承重，卡片由双手承托，无字。",
+      "input_refs": [
+        {
+          "path": "09_系列/毛选解读_卡通青年/02_资产/人物/CHAR-XIAOHE-CARTOON-V1/reference.png",
+          "sha256": "ef04419f6c26081269bc72eb954b0fd40f24e4783cbc42e46c7b3e7d9794381f"
+        }
+      ],
+      "output_path": "raw/01.png",
+      "output_sha256": "b91e247523bc6c1e3a11edb37363aff61c2b7c85b4ceb89e4c13edc861a9c065",
+      "runs_file": "runs/R001-page01.webp",
+      "original_return_filename": "media-generation-3-3-5-c-0-b2b14e94-462d-4175-8226-afae2a242a49.webp",
+      "time": null,
+      "attempt": "R001",
+      "adopted": true
+    },
+    {
+      "page": 2,
+      "tool": "media.image_gen",
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "prompt": "近方形构图，暖白纸底，细腻彩铅手绘插画，柔和纸纹。第一张参考图是主角人物身份与画风参考：同一位约3到3.5头身的短身青年，C形额卷黑色短发、圆眼、圆脸带腮红，穿赭黄色无帽无口袋卫衣和米白内领、深绿色卷边长裤、白色低帮鞋带青绿色鞋头；严格保持他的脸、发型、身材比例和服装配色，不要变成高个子或儿童，不要背包。画面只有这一位主角。人物身体完整入镜、双脚平贴地面，带柔和落地阴影；手与物体真实接触；不要悬浮物。画面中绝对不要出现任何文字、字母、数字、伪文字、水印、标志；纸面卡片全部无字，只有简单图形色块。\n\n场景：社区文化站展板前，赭黄卫衣青年站在画面左侧，身体朝向右侧一块浅木展板，右手食指指向展板左端一张画着小渡船图形的米色照片卡，左手垂在身侧，低头看照片卡，表情迟疑。展板右端一张画着小桥图形的照片卡，中间大段空白。双脚平贴地面，照片卡别在展板上，无字。",
+      "input_refs": [
+        {
+          "path": "09_系列/毛选解读_卡通青年/02_资产/人物/CHAR-XIAOHE-CARTOON-V1/reference.png",
+          "sha256": "ef04419f6c26081269bc72eb954b0fd40f24e4783cbc42e46c7b3e7d9794381f"
+        }
+      ],
+      "output_path": "raw/02.png",
+      "output_sha256": "158e2812031e70598d72fed17eb9ad13ebbe8358b9f353cd77d4e456d944966c",
+      "runs_file": "runs/R001-page02.webp",
+      "original_return_filename": "media-generation-3-3-5-c-0-cc62b784-514f-4709-9a2a-9b000556e450.webp",
+      "time": null,
+      "attempt": "R001",
+      "adopted": true
+    },
+    {
+      "page": 3,
+      "tool": "media.image_gen",
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "prompt": "近方形构图，暖白纸底，细腻彩铅手绘插画，柔和纸纹。第一张参考图是主角人物身份与画风参考：同一位约3到3.5头身的短身青年，C形额卷黑色短发、圆眼、圆脸带腮红，穿赭黄色无帽无口袋卫衣和米白内领、深绿色卷边长裤、白色低帮鞋带青绿色鞋头；严格保持他的脸、发型、身材比例和服装配色，不要变成高个子或儿童，不要背包。画面只有这一位主角。人物身体完整入镜、双脚平贴地面，带柔和落地阴影；手与物体真实接触；不要悬浮物。画面中绝对不要出现任何文字、字母、数字、伪文字、水印、标志；纸面卡片全部无字，只有简单图形色块。\n\n场景：文化站木桌前，赭黄卫衣青年站在画面中央偏左，身体朝向右侧木桌，左手轻按桌面左侧一摞米色卡片，右手把右侧另一摞卡片推远，低头认真看左侧那摞。双脚平贴地面，两摞卡片由桌面承托，卡片无字只有简单图形。",
+      "input_refs": [
+        {
+          "path": "09_系列/毛选解读_卡通青年/02_资产/人物/CHAR-XIAOHE-CARTOON-V1/reference.png",
+          "sha256": "ef04419f6c26081269bc72eb954b0fd40f24e4783cbc42e46c7b3e7d9794381f"
+        }
+      ],
+      "output_path": "raw/03.png",
+      "output_sha256": "958ac980c2fe54d5d9096ec36442bc40874ea56db5ac8a2691196661dd16d4fc",
+      "runs_file": "runs/R001-page03.webp",
+      "original_return_filename": "media-generation-3-3-5-c-0-ae7fb002-e139-402e-aa14-20a2be75651c.webp",
+      "time": null,
+      "attempt": "R001",
+      "adopted": true
+    },
+    {
+      "page": 4,
+      "tool": "media.image_gen",
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "prompt": "近方形构图，暖白纸底，细腻彩铅手绘插画，柔和纸纹。第一张参考图是主角人物身份与画风参考：同一位约3到3.5头身的短身青年，C形额卷黑色短发、圆眼、圆脸带腮红，穿赭黄色无帽无口袋卫衣和米白内领、深绿色卷边长裤、白色低帮鞋带青绿色鞋头；严格保持他的脸、发型、身材比例和服装配色，不要变成高个子或儿童，不要背包。画面只有这一位主角。人物身体完整入镜、双脚平贴地面，带柔和落地阴影；手与物体真实接触；不要悬浮物。画面中绝对不要出现任何文字、字母、数字、伪文字、水印、标志；纸面卡片全部无字，只有简单图形色块。\n\n场景：文化站木桌前，赭黄卫衣青年站在画面左侧，身体朝向右侧桌面，右手食指依次指向桌面上横排的三张米色选项卡，左手扶桌沿，低头看三张卡。三张卡分别只有小渡船、圆形时钟、空码头木桩的简单图形，无字。双脚平贴地面，卡片由桌面承托。",
+      "input_refs": [
+        {
+          "path": "09_系列/毛选解读_卡通青年/02_资产/人物/CHAR-XIAOHE-CARTOON-V1/reference.png",
+          "sha256": "ef04419f6c26081269bc72eb954b0fd40f24e4783cbc42e46c7b3e7d9794381f"
+        }
+      ],
+      "output_path": "raw/04.png",
+      "output_sha256": "960b90b770d7f2503a9c2459905aa387126282dd580fb411ea73e83440bed5ce",
+      "runs_file": "runs/R001-page04.webp",
+      "original_return_filename": "media-generation-3-3-5-c-0-c8779b84-7759-4d77-ba51-29fd40efa21e.webp",
+      "time": null,
+      "attempt": "R001",
+      "adopted": true
+    },
+    {
+      "page": 5,
+      "tool": "media.image_gen",
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "prompt": "近方形构图，暖白纸底，细腻彩铅手绘插画，柔和纸纹。第一张参考图是主角人物身份与画风参考：同一位约3到3.5头身的短身青年，C形额卷黑色短发、圆眼、圆脸带腮红，穿赭黄色无帽无口袋卫衣和米白内领、深绿色卷边长裤、白色低帮鞋带青绿色鞋头；严格保持他的脸、发型、身材比例和服装配色，不要变成高个子或儿童，不要背包。画面只有这一位主角。人物身体完整入镜、双脚平贴地面，带柔和落地阴影；手与物体真实接触；不要悬浮物。画面中绝对不要出现任何文字、字母、数字、伪文字、水印、标志；纸面卡片全部无字，只有简单图形色块。\n\n场景：河边干岸上，赭黄卫衣青年站在画面左侧，身体朝向右侧旧木渡船，右手扶着系船的粗木桩，左手摊开指向河对岸几间小房子，表情为难。渡船停泊水面系在木桩上，青年双脚平贴干岸地面，离水边清晰。",
+      "input_refs": [
+        {
+          "path": "09_系列/毛选解读_卡通青年/02_资产/人物/CHAR-XIAOHE-CARTOON-V1/reference.png",
+          "sha256": "ef04419f6c26081269bc72eb954b0fd40f24e4783cbc42e46c7b3e7d9794381f"
+        }
+      ],
+      "output_path": "raw/05.png",
+      "output_sha256": "40315ac62b5d21e30e9f75ac10f7a256c1e4a96c643380f8e6a4dc83f08061b4",
+      "runs_file": "runs/R001-page05.webp",
+      "original_return_filename": "media-generation-3-3-5-c-0-1f4d7f79-dbb9-4599-8855-23a0735ddd64.webp",
+      "time": null,
+      "attempt": "R001",
+      "adopted": true
+    },
+    {
+      "page": 6,
+      "tool": "media.image_gen",
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "prompt": "近方形构图，暖白纸底，细腻彩铅手绘插画，柔和纸纹。第一张参考图是主角人物身份与画风参考：同一位约3到3.5头身的短身青年，C形额卷黑色短发、圆眼、圆脸带腮红，穿赭黄色无帽无口袋卫衣和米白内领、深绿色卷边长裤、白色低帮鞋带青绿色鞋头；严格保持他的脸、发型、身材比例和服装配色，不要变成高个子或儿童，不要背包。画面只有这一位主角。人物身体完整入镜、双脚平贴地面，带柔和落地阴影；手与物体真实接触；不要悬浮物。画面中绝对不要出现任何文字、字母、数字、伪文字、水印、标志；纸面卡片全部无字，只有简单图形色块。\n\n场景：旧渡口旁空木料架前，赭黄卫衣青年站在画面左侧，身体朝向右侧空着的木料架，双手摊开，抬头看空架子，表情无奈。架子只有两根孤零零的木料，地上放一把木槌。双脚平贴干地面，木料架四腿落地。",
+      "input_refs": [
+        {
+          "path": "09_系列/毛选解读_卡通青年/02_资产/人物/CHAR-XIAOHE-CARTOON-V1/reference.png",
+          "sha256": "ef04419f6c26081269bc72eb954b0fd40f24e4783cbc42e46c7b3e7d9794381f"
+        }
+      ],
+      "output_path": "raw/06.png",
+      "output_sha256": "f030beb53db4ee606df060910333101b97d63be0edf223b7ef7df54b19283e87",
+      "runs_file": "runs/R001-page06.webp",
+      "original_return_filename": "media-generation-3-3-5-c-0-f1a00bf3-7639-47d9-a024-6ff663fd18b5.webp",
+      "time": null,
+      "attempt": "R001",
+      "adopted": true
+    },
+    {
+      "page": 7,
+      "tool": "media.image_gen",
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "prompt": "近方形构图，暖白纸底，细腻彩铅手绘插画，柔和纸纹。第一张参考图是主角人物身份与画风参考：同一位约3到3.5头身的短身青年，C形额卷黑色短发、圆眼、圆脸带腮红，穿赭黄色无帽无口袋卫衣和米白内领、深绿色卷边长裤、白色低帮鞋带青绿色鞋头；严格保持他的脸、发型、身材比例和服装配色，不要变成高个子或儿童，不要背包。画面只有这一位主角。人物身体完整入镜、双脚平贴地面，带柔和落地阴影；手与物体真实接触；不要悬浮物。画面中绝对不要出现任何文字、字母、数字、伪文字、水印、标志；纸面卡片全部无字，只有简单图形色块。\n\n场景：河边干岸上，赭黄卫衣青年站在画面中央，身体朝向左侧旧渡船，右手把一部深灰色手机收向裤兜方向，左手轻摆像在说不，抬头看天边一团乌云，表情认真。旧渡船停泊在左侧水面，青年双脚平贴干岸地面。",
+      "input_refs": [
+        {
+          "path": "09_系列/毛选解读_卡通青年/02_资产/人物/CHAR-XIAOHE-CARTOON-V1/reference.png",
+          "sha256": "ef04419f6c26081269bc72eb954b0fd40f24e4783cbc42e46c7b3e7d9794381f"
+        }
+      ],
+      "output_path": "raw/07.png",
+      "output_sha256": "f534e87c82e359b14784cb66218058cdbe5b1eb2575c75d5fb4c68e02d39cadf",
+      "runs_file": "runs/R001-page07.webp",
+      "original_return_filename": "media-generation-3-3-5-c-0-767275bf-936d-4bc4-bc71-d96645bc5b00.webp",
+      "time": null,
+      "attempt": "R001",
+      "adopted": true
+    },
+    {
+      "page": 8,
+      "tool": "media.image_gen",
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "prompt": "近方形构图，暖白纸底，细腻彩铅手绘插画，柔和纸纹。第一张参考图是主角人物身份与画风参考：同一位约3到3.5头身的短身青年，C形额卷黑色短发、圆眼、圆脸带腮红，穿赭黄色无帽无口袋卫衣和米白内领、深绿色卷边长裤、白色低帮鞋带青绿色鞋头；严格保持他的脸、发型、身材比例和服装配色，不要变成高个子或儿童，不要背包。画面只有这一位主角。人物身体完整入镜、双脚平贴地面，带柔和落地阴影；手与物体真实接触；不要悬浮物。画面中绝对不要出现任何文字、字母、数字、伪文字、水印、标志；纸面卡片全部无字，只有简单图形色块。\n\n场景：社区文化站展板前，赭黄卫衣青年站在画面左侧，身体朝向右侧展板，双手把一张画着问号图形的米色卡片别进展板中间空白处，认真看卡片。展板左端渡船照片卡、右端小桥照片卡。双脚平贴地面，卡片由双手承托，无字只有问号图形。",
+      "input_refs": [
+        {
+          "path": "09_系列/毛选解读_卡通青年/02_资产/人物/CHAR-XIAOHE-CARTOON-V1/reference.png",
+          "sha256": "ef04419f6c26081269bc72eb954b0fd40f24e4783cbc42e46c7b3e7d9794381f"
+        }
+      ],
+      "output_path": "raw/08.png",
+      "output_sha256": "704230445ebf2db1ac2071c4a2d638ece01fba18c9beba2bef75995e96611f52",
+      "runs_file": "runs/R001-page08.webp",
+      "original_return_filename": "media-generation-3-3-5-c-0-734e702e-c540-445c-b564-4bd8575540d0.webp",
+      "time": null,
+      "attempt": "R001",
+      "adopted": true
+    },
+    {
+      "page": 9,
+      "tool": "media.image_gen",
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "prompt": "近方形构图，暖白纸底，细腻彩铅手绘插画，柔和纸纹。第一张参考图是主角人物身份与画风参考：同一位约3到3.5头身的短身青年，C形额卷黑色短发、圆眼、圆脸带腮红，穿赭黄色无帽无口袋卫衣和米白内领、深绿色卷边长裤、白色低帮鞋带青绿色鞋头；严格保持他的脸、发型、身材比例和服装配色，不要变成高个子或儿童，不要背包。画面只有这一位主角。人物身体完整入镜、双脚平贴地面，带柔和落地阴影；手与物体真实接触；不要悬浮物。画面中绝对不要出现任何文字、字母、数字、伪文字、水印、标志；纸面卡片全部无字，只有简单图形色块。\n\n场景：社区文化站展板旁，赭黄卫衣青年坐在浅木圆凳上，身体朝向右侧展板，双手捧着一本无字深青色书在膝前低头阅读。展板上有渡船与小桥照片卡。双脚平贴地面，书由双手承托，圆凳三腿落地。",
+      "input_refs": [
+        {
+          "path": "09_系列/毛选解读_卡通青年/02_资产/人物/CHAR-XIAOHE-CARTOON-V1/reference.png",
+          "sha256": "ef04419f6c26081269bc72eb954b0fd40f24e4783cbc42e46c7b3e7d9794381f"
+        }
+      ],
+      "output_path": "raw/09.png",
+      "output_sha256": "7ae63a9ecf5a1f188d7935338ab89ddba22035210db4ff0545fca0cc52564070",
+      "runs_file": "runs/R001-page09.webp",
+      "original_return_filename": "media-generation-3-3-5-c-0-941f2556-d9d1-4ee4-916c-cf318a5d313a.webp",
+      "time": null,
+      "attempt": "R001",
+      "adopted": true
+    },
+    {
+      "page": 10,
+      "tool": "media.image_gen",
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "prompt": "近方形构图，暖白纸底，细腻彩铅手绘插画，柔和纸纹。第一张参考图是主角人物身份与画风参考：同一位约3到3.5头身的短身青年，C形额卷黑色短发、圆眼、圆脸带腮红，穿赭黄色无帽无口袋卫衣和米白内领、深绿色卷边长裤、白色低帮鞋带青绿色鞋头；严格保持他的脸、发型、身材比例和服装配色，不要变成高个子或儿童，不要背包。画面只有这一位主角。人物身体完整入镜、双脚平贴地面，带柔和落地阴影；手与物体真实接触；不要悬浮物。画面中绝对不要出现任何文字、字母、数字、伪文字、水印、标志；纸面卡片全部无字，只有简单图形色块。\n\n场景：社区文化站完成好的浅木展板前，赭黄卫衣青年站在画面左侧，身体朝向右侧展板，右手食指指向展板中间横排三张米色选项卡的中间一张，左手垂在身侧，微笑看展板。展板从左到右依次别着五张卡：左端一张小木渡船照片卡，中间三张米色选项卡分别只有小木渡船、圆形时钟、空码头木桩的简单图形，右端一张小桥照片卡。不要太阳、爱心、树苗图形。双脚平贴地面，卡片别在展板上，全部无字。",
+      "input_refs": [
+        {
+          "path": "09_系列/毛选解读_卡通青年/02_资产/人物/CHAR-XIAOHE-CARTOON-V1/reference.png",
+          "sha256": "ef04419f6c26081269bc72eb954b0fd40f24e4783cbc42e46c7b3e7d9794381f"
+        }
+      ],
+      "output_path": "raw/10.png",
+      "output_sha256": "53d554ff18f73f89776c600b47bfa23f1c7f76b5fde7b66ebdf4612cbc1e1318",
+      "runs_file": "runs/R002-page10.webp",
+      "original_return_filename": "media-generation-3-3-5-c-0-209f05fe-53ad-4c6c-af45-46976cb3f9e1.webp",
+      "time": null,
+      "attempt": "R002",
+      "adopted": true
+    }
+  ],
+  "rejected": [
+    {
+      "page": 10,
+      "runs_file": "runs/R001-page10.webp",
+      "original_return_filename": "media-generation-3-3-5-c-0-ba282025-e054-429f-bfdd-c07a6a7da6a8.webp",
+      "reason": "展板中间三卡为太阳、爱心、树苗图形，与第4页渡船/时钟/木桩选项卡不连续，且手指指向左端渡船卡，返修R002采用。",
+      "adopted": false
+    }
+  ]
+}

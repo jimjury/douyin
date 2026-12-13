@@ -1,0 +1,165 @@
+{
+  "status": "passed",
+  "actual_images_viewed": true,
+  "reviewed_at_utc": "2026-12-13T09:14:13Z",
+  "plan_sha256": "1e06b8ca5e0e545074ca228c7550e2a479f62d5c55494e167f8dad0c5a9b1512",
+  "manifest_sha256": "e6518ec458ef31ea7740389b72d9ef006fa8fb5235b406300a49a2147701c980",
+  "pages": [
+    {
+      "page": 1,
+      "sha256": "27a1b3f319f73daf229296bd0ab33dc80d383f8c7dcefac8f7edf195dd674c16",
+      "observation": "扶半成品浅木船体、指台边无字日历卡大圆圈，木片剪刀在台面，表情自信，无可读伪字。",
+      "physical_evidence": "头颈抬向日历卡，一手扶船体一臂前伸点指，躯干骨盆朝桌，双脚平贴地板，视线落日历卡。"
+    },
+    {
+      "page": 2,
+      "sha256": "eccce17102f8af102828c24c2358c67d2f0724c7d17d41fd1693bcc87f328209",
+      "observation": "挠后脑勺看摊开无字帆船图纸，半成品船体与帆布卷在台上，表情心虚。",
+      "physical_evidence": "头颈低向图纸，一臂屈肘手到后脑、一臂垂下，躯干骨盆同向，双脚平贴地板，视线落图纸。"
+    },
+    {
+      "page": 3,
+      "sha256": "1d3f0cf2136076f00e6774b48efa7b1562bc1c9a3a6e4dab7140bbbc0862e164",
+      "observation": "双手把木片压到光船体侧面，船无桅杆无帆，胶水与两只夹子在台面。",
+      "physical_evidence": "头颈低向接缝，双臂前伸双手压木片，躯干微前倾与骨盆同向，双脚平贴地板，视线落木片。"
+    },
+    {
+      "page": 4,
+      "sha256": "3a1bf51e40549f6d29d8d114986b75f507858487d8871c405d3452b4a7992990",
+      "observation": "拿起一卷帆布，台面木片、几卷帆布、胶水、桅杆与图纸摆齐，船体在右端。",
+      "physical_evidence": "头颈转向材料，一手握帆布卷一手扶图纸卷边，躯干骨盆朝桌，双脚平贴地板。"
+    },
+    {
+      "page": 5,
+      "sha256": "aea59b9e535fdfa98efd2773b048f440ab5d3865392a3d90d2a3c9da7694c031",
+      "observation": "弯腰指压船体侧面翘起的木片，胶水瓶与夹子在旁，皱眉看翘边。",
+      "physical_evidence": "头颈低向翘边，一臂前伸食指压木片、一手扶台面，躯干微前倾与骨盆同向，双脚平贴地板，视线落翘边。"
+    },
+    {
+      "page": 6,
+      "sha256": "d4278061b9b413d62d6f0a7f4d51a644165996c1d8c5e75e8cff8964a41e419a",
+      "observation": "坐椅上握铅笔在无字方格卡画跨格弧线，水滴图形在卡角，船体在桌角。",
+      "physical_evidence": "头颈低向卡面，一手握铅笔一手扶卡，躯干骨盆同向坐椅面，双膝弯曲双脚平贴地板，视线落弧线。"
+    },
+    {
+      "page": 7,
+      "sha256": "47296b5abea59c17b1367f8a67ac5df087a40f2ac8c36a56e6ee5ed31ee57344",
+      "observation": "扶白帆青条三角帆装到桅杆上，浅木船体在台面支架上，抬头惊喜。",
+      "physical_evidence": "头颈抬向帆面，一手捏帆角一手握帆边杆，躯干骨盆朝船，双脚平贴地板，视线落帆面。"
+    },
+    {
+      "page": 8,
+      "sha256": "9a11bddffd804d7747b3344c40c4bc527191cdf207de525489d8e441c38bfc25",
+      "observation": "蹲水盆边把白帆青条浅木船从盆中捞起，船底滴水，一手扶船一手拿木夹子。",
+      "physical_evidence": "头颈低向船底，双臂前伸一手扶船体一手握夹子，躯干骨盆同向，双膝弯曲双脚平贴地垫，蹲姿承重真实。"
+    },
+    {
+      "page": 9,
+      "sha256": "904d2b7ac014a3df30e96adf1055a643e4c7da9857dc84046a9743f16051dfad",
+      "observation": "坐椅双手捧无字深青书，桌上白帆青条模型船晾干，桅杆顶夹木夹子，胶水在旁。",
+      "physical_evidence": "头颈低向书页，双手捧书两侧，躯干骨盆同向坐椅面，双膝弯曲双脚平贴地板，视线落书页。"
+    },
+    {
+      "page": 10,
+      "sha256": "a7355822f329cea5becd9fcbf5fb303a7a5187dade9632d7e6a736f6de63b164",
+      "observation": "池塘干岸蹲着牵细绳，白帆青条浅木船在水面航行，芦苇荷叶在旁，不涉水。",
+      "physical_evidence": "头颈抬向船，一手握细绳一手扶膝，躯干骨盆朝水面，双膝弯曲双脚平贴干草地，视线落船。"
+    }
+  ],
+  "transitions": [
+    {
+      "from": 1,
+      "to": 2,
+      "observation": "点日历卡定下水日转挠头看图纸，包票无依据落到现场。"
+    },
+    {
+      "from": 2,
+      "to": 3,
+      "observation": "挠头转双手压木片拼船体，从心虚转到信心与日期区分。"
+    },
+    {
+      "from": 3,
+      "to": 4,
+      "observation": "拼船体转摆齐材料图纸，支持条件具体化。"
+    },
+    {
+      "from": 4,
+      "to": 5,
+      "observation": "材料摆齐转指压翘起木片，会变条件出现。"
+    },
+    {
+      "from": 5,
+      "to": 6,
+      "observation": "看翘边转坐画跨格弧线，单日改范围加复评。"
+    },
+    {
+      "from": 6,
+      "to": 7,
+      "observation": "画弧线转装白帆青条，进度顺预期往前修正。"
+    },
+    {
+      "from": 7,
+      "to": 8,
+      "observation": "装帆转水盆捞船滴水，漏水事实让预期往后修正。"
+    },
+    {
+      "from": 8,
+      "to": 9,
+      "observation": "捞船转坐读无字书，来源与边界承接修正。"
+    },
+    {
+      "from": 9,
+      "to": 10,
+      "observation": "读意译转池塘牵绳看船航行，晚四天下水兑现首图。"
+    }
+  ],
+  "criteria": {
+    "depth": {
+      "status": "passed",
+      "evidence": "信心与日期区分、支持条件、会变条件、范围加复评、装帆提前与漏水后退双向修正完整，迁移到新功能上线日期。"
+    },
+    "hook": {
+      "status": "passed",
+      "evidence": "首图船还没拼完我先定了下水日，半成品船体与日历卡大圆圈同屏。"
+    },
+    "payoff": {
+      "status": "passed",
+      "evidence": "末页晚了四天下水船还是稳稳航行，池塘牵绳看白帆青条船兑现首图下水日之问。"
+    },
+    "anatomy": {
+      "status": "passed",
+      "evidence": "逐页七项身体观察见mao_pose_review，无扭曲多肢。"
+    },
+    "physical": {
+      "status": "passed",
+      "evidence": "双脚承重、坐椅、蹲姿、手物接触、桌椅水盆落地、池塘干岸不涉水逐页实看合理。"
+    },
+    "continuity": {
+      "status": "passed",
+      "evidence": "赭黄短身青年、浅木船体、白帆青条、日历图形卡跨页一致；第3页首版带桅杆索具、第8页首版船体变白帆青条消失已重生。可接受小偏差：第3页船体近景比例较第1/2页大、第4页帆布卷为几卷且视线偏向镜头、第7页船体内侧带青色边而其余页为浅木内侧、第9页木夹子夹在桅杆顶而非船体。"
+    },
+    "typography": {
+      "status": "passed",
+      "evidence": "Yozai排字清晰，末行青绿强调，无溢出，图内无可读伪字，文案逐字核对一致。"
+    },
+    "novelty": {
+      "status": "passed",
+      "evidence": "载体室内工作台拼模型帆船试水下水，避开近5期039自行车维修、040绿道徒步、041马赛克壁画、042露天电影、043刷墙渗水。"
+    }
+  },
+  "defects": [
+    {
+      "page": 3,
+      "status": "closed",
+      "resolution": "首版船已带桅杆索具船舱，与装帆进度连续性冲突，保留runs/R001-page03-superseded.webp，采用R002光船体版。"
+    },
+    {
+      "page": 8,
+      "status": "closed",
+      "resolution": "首版船体变白、帆青条消失带船舱，与同船不一致，保留runs/R001-page08-superseded.webp，采用R002浅木白帆青条版。"
+    }
+  ],
+  "platform_preview": "pending",
+  "music_audition": "pending",
+  "published": false
+}

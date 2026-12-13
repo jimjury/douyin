@@ -1,0 +1,117 @@
+{
+ "status": "passed",
+ "manifest_sha256": "108d34794dc9ced1b499e1f039fd4700bbc7610544bffc0820852a9680372b1d",
+ "scope": "Actual observations only; not generated from prompts.",
+ "pages": [
+  {
+   "page": 1,
+   "sha256": "82d7f880a1e4c7bc2c5a3694bdeeaf21663b9eeb0e7b96c9badeb5f0a4e8ac08",
+   "head_neck": "头颈抬起与躯干协调无扭转。",
+   "shoulders_arms": "双肩自然，一臂前伸指向小鸟、一臂屈肘抱记录本，无多肢。",
+   "torso_pelvis": "躯干与骨盆同向朝芦苇，重心在双脚之间。",
+   "knees_feet": "双膝自然伸直、双脚平贴木板，鞋头朝前。",
+   "ground_support": "双脚完整落干木板承重，不涉水，无悬浮。",
+   "hand_object_contact": "左手真实抱住记录本，右手食指指向小鸟未碰物。",
+   "gaze_object_orientation": "视线落小鸟，记录本无字。"
+  },
+  {
+   "page": 2,
+   "sha256": "2406dbec604037e93cbeed8ecfaf7d301fbb806f72e87f90b4e6d3fd5c73bc95",
+   "head_neck": "头颈低向记录本，与躯干协调。",
+   "shoulders_arms": "双肩自然，双臂屈肘双手捧本，无多肢。",
+   "torso_pelvis": "躯干微前倾与骨盆同向朝芦苇。",
+   "knees_feet": "双膝自然、双脚平贴木板。",
+   "ground_support": "双脚完整落干木板，栏杆立柱落栈道。",
+   "hand_object_contact": "双手真实捧住记录本两侧。",
+   "gaze_object_orientation": "视线落速写，灰暗小鸟在右侧芦苇。"
+  },
+  {
+   "page": 3,
+   "sha256": "ed05c76e906a782a20a6c9098f4217997f6ede217017a03f40e37f2ef2f9f5a4",
+   "head_neck": "头颈抬向小鸟，与躯干协调。",
+   "shoulders_arms": "双肩自然，一手握铅笔一手托本，无多肢。",
+   "torso_pelvis": "躯干与骨盆同向朝芦苇。",
+   "knees_feet": "双膝自然、双脚平贴木板。",
+   "ground_support": "双脚完整落干木板，栏杆落地。",
+   "hand_object_contact": "铅笔握在手中停在本上方，另一手托住本底。",
+   "gaze_object_orientation": "视线落芦苇穗上小鸟，记录本无字。"
+  },
+  {
+   "page": 4,
+   "sha256": "a86dc4133a5b801b6994b0eaafc992789aae5ae35f9f4363deee281a033b185b",
+   "head_neck": "头颈低向记录本，与躯干协调。",
+   "shoulders_arms": "双肩自然，双臂前伸分工扶本与握笔，无多肢。",
+   "torso_pelvis": "躯干微前倾与骨盆同向朝栏杆。",
+   "knees_feet": "双膝自然、双脚平贴木板。",
+   "ground_support": "双脚完整落干木板，记录本由栏杆承托。",
+   "hand_object_contact": "一手扶本边缘，铅笔尖真实落纸面。",
+   "gaze_object_orientation": "视线落速写，灰鸟在右侧芦苇。"
+  },
+  {
+   "page": 5,
+   "sha256": "a67e0bcdd6ebf9a5a6cbf1366a9cf24d8bde7290be8440791697150fac9eee36",
+   "head_neck": "头颈微侧向芦苇，与躯干协调。",
+   "shoulders_arms": "双肩自然，双臂屈肘双手握望远镜，无多肢。",
+   "torso_pelvis": "躯干与骨盆同向朝芦苇。",
+   "knees_feet": "双膝自然、双脚平贴木板。",
+   "ground_support": "双脚完整落干木板，不涉水。",
+   "hand_object_contact": "双手真实握住望远镜镜身，挂绳垂在胸前。",
+   "gaze_object_orientation": "眼睛半闭朝芦苇方向听声，隐约小鸟在丛中。"
+  },
+  {
+   "page": 6,
+   "sha256": "24903c0dce9476e5ada80c9c233c3af3ea8abbd003930cb24d03bb0f5ac07df3",
+   "head_neck": "头颈低向图鉴，与躯干协调。",
+   "shoulders_arms": "双肩自然，一臂前伸食指指图、一手托书，无多肢。",
+   "torso_pelvis": "躯干与骨盆同向坐长椅面。",
+   "knees_feet": "双膝弯曲、双脚平贴地面。",
+   "ground_support": "长椅四腿落地，双脚完整落地，图鉴由双腿承托。",
+   "hand_object_contact": "食指指向插图近而不穿模，另一手托住书底。",
+   "gaze_object_orientation": "视线落图鉴插图，图鉴无字。"
+  },
+  {
+   "page": 7,
+   "sha256": "448bcd7f23711f64fd64370f99ac1f7d881cc89f6c0cf3306e5d3026876e97bc",
+   "head_neck": "头颈低向照片卡，与躯干协调。",
+   "shoulders_arms": "双肩自然，双臂前伸各扶一张卡，无多肢。",
+   "torso_pelvis": "躯干微前倾与骨盆同向朝桌面。",
+   "knees_feet": "双膝自然、双脚平贴地板。",
+   "ground_support": "双脚完整落地，桌子四腿落地，照片卡平放桌面。",
+   "hand_object_contact": "双手手指真实扶住照片卡边缘。",
+   "gaze_object_orientation": "视线落照片卡，三张卡无字。"
+  },
+  {
+   "page": 8,
+   "sha256": "9e86f223a3c3af6a9740ea968e0837f03da6cd8a5ec53de61d7a60012af84414",
+   "head_neck": "头颈低向速查卡，与躯干协调。",
+   "shoulders_arms": "双肩自然，一手握笔一手扶卡，无多肢。",
+   "torso_pelvis": "躯干与骨盆同向坐椅面。",
+   "knees_feet": "双膝弯曲、双脚平贴地板。",
+   "ground_support": "椅子与桌子四腿落地，双脚完整落地。",
+   "hand_object_contact": "铅笔尖真实落速查卡，另一手扶卡边。",
+   "gaze_object_orientation": "视线落速查卡，记录本只有小鸟图形。"
+  },
+  {
+   "page": 9,
+   "sha256": "cd081ca70ab52cd532dc094f9314e9a6407ad6e69bd867ad07397a919dc62475",
+   "head_neck": "头颈低向书页，与躯干协调。",
+   "shoulders_arms": "双肩自然，双臂屈肘双手捧书，无多肢。",
+   "torso_pelvis": "躯干与骨盆同向坐椅面。",
+   "knees_feet": "双膝弯曲、双脚平贴地板。",
+   "ground_support": "椅子与小圆桌腿落地，双脚完整落地。",
+   "hand_object_contact": "双手真实捧住书两侧。",
+   "gaze_object_orientation": "视线落书页，书与记录本无字。"
+  },
+  {
+   "page": 10,
+   "sha256": "a1d1ba4af328b8d2d2fe9ec2a657058584840a99e7efb4c36653cda4937f3b0b",
+   "head_neck": "头颈抬向小鸟，与躯干协调。",
+   "shoulders_arms": "双肩自然，双臂上举双手握望远镜，无多肢。",
+   "torso_pelvis": "躯干与骨盆同向朝芦苇。",
+   "knees_feet": "双膝自然、双脚平贴木板。",
+   "ground_support": "双脚完整落干木板，记录本由栏杆承托。",
+   "hand_object_contact": "双手真实握住望远镜贴近眼睛。",
+   "gaze_object_orientation": "视线朝小鸟方向，一只眼睛露在镜旁为小偏差。"
+  }
+ ]
+}
