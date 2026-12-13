@@ -1,0 +1,208 @@
+{
+  "scope": "每页当前采用raw对应一条，原始返回webp留runs/。每页真实传入人物参考；第2-9页另真实传入第1页作配角形象与灯塔设计参考。第2页R001手指指向朋友颈侧、第3页R001空格/R002地面多一座、第4页R001多层空格架、第6页R001交换格已有灯塔总数7/R002架顶缺口，均留runs/未采用，返修版采用。",
+  "pages": [
+    {
+      "page": 1,
+      "tool": "media.image_gen",
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "prompt": "Use the first image as the exact character reference for the protagonist: same 24-year-old Chinese young man, round youthful face, short fluffy black hair with uneven bangs and small upward tuft, no glasses, no beard, muted teal-green open overshirt with rolled sleeves over cream T-shirt, dark indigo jeans, white sneakers. Show him exactly once, exactly two arms and two hands. Hand-drawn colored-pencil comic illustration, fine pencil outlines, visible paper grain, warm muted colors, square composition, no text, no letters, no labels, no watermark, correct anatomy, hands and support. Exactly two people total: the protagonist and one 25-year-old Chinese woman friend with black low ponytail, rust-red long-sleeve top, beige wide-leg trousers, white sneakers, no glasses. Scene: a community souvenir-exchange mini exhibition. Behind them a wooden collection cubby shelf with exactly five square cubbies in one row, each cubby holding exactly one miniature lighthouse, five in the cubbies total, no empty cubby. The protagonist stands in front holding a sixth identical miniature lighthouse with both hands at waist height, offering it with an earnest smile. The woman friend beside him gives an awkward, apologetic smile, one hand raised slightly as if unsure where it could go. Exactly six miniature lighthouses in total. Each miniature lighthouse is identical: small white tapered tower with two red horizontal stripes and a red pointed roof, palm-sized figurine. All feet firmly on the floor.",
+      "input_refs": [
+        {
+          "path": "02_资产库/01_人物/CHAR-XIAOYAN-YOUNG-V2/reference.png",
+          "sha256": "1364375cdd9fc646b51b48e05d0726728d47313ea0c7afa97ffa01b7c8252931"
+        }
+      ],
+      "output_path": "raw/01.png",
+      "output_sha256": "5f15bdb2d79cc2cad5c8b2d6e09ea6731091cee627dbfdc36ca4441bd3783897",
+      "time": "2026-12-13",
+      "attempt": "R001",
+      "adopted": true
+    },
+    {
+      "page": 2,
+      "tool": "media.image_gen",
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "prompt": "Use the first image as the exact character reference for the protagonist: same 24-year-old Chinese young man, round youthful face, short fluffy black hair with uneven bangs and small upward tuft, no glasses, no beard, muted teal-green open overshirt with rolled sleeves over cream T-shirt, dark indigo jeans, white sneakers. Use the second image only as the exact reference for the woman friend's face, low ponytail, rust-red top and beige trousers, and for the miniature lighthouse design. Show the protagonist exactly once, exactly two arms and two hands. Hand-drawn colored-pencil comic illustration, fine pencil outlines, visible paper grain, warm muted colors, square composition, no text, no letters, no labels, no watermark, correct anatomy, hands and support. Exactly two people total. Scene: the wooden collection cubby shelf fills the right half: exactly five square cubbies in ONE single row, no other rows, each cubby holding exactly one miniature lighthouse, five total; the leftmost lighthouse has a faded teal ribbon tied around it. A sixth identical miniature lighthouse stands on the wooden counter below the cubbies. The protagonist stands at the far left, his right arm fully extended to the right with index finger clearly pointing at the leftmost ribbon lighthouse, finger far from any person. The woman friend stands at the far right beside the shelf, hands clasped, nodding with a nostalgic smile, not between the finger and the lighthouse. Exactly six miniature lighthouses in total. Each miniature lighthouse is identical: small white tapered tower with two red horizontal stripes and a red pointed roof, palm-sized figurine. ",
+      "input_refs": [
+        {
+          "path": "02_资产库/01_人物/CHAR-XIAOYAN-YOUNG-V2/reference.png",
+          "sha256": "1364375cdd9fc646b51b48e05d0726728d47313ea0c7afa97ffa01b7c8252931"
+        },
+        {
+          "path": "04_每日创作/2026-12-13/HXM-CLOUD-DOT-098/runs/R001-page01.webp",
+          "sha256": "a0892b8bd2edd1ad734b7c979f35502ec812a763f0763a1e89b08dce4fea9568"
+        }
+      ],
+      "output_path": "raw/02.png",
+      "output_sha256": "2642e6f55fdbc927ad63b6e492a34781374913547eb749cc02ebd129a94a9827",
+      "time": "2026-12-13",
+      "attempt": "R002",
+      "adopted": true
+    },
+    {
+      "page": 3,
+      "tool": "media.image_gen",
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "prompt": "Use the first image as the exact character reference for the protagonist: same 24-year-old Chinese young man, round youthful face, short fluffy black hair with uneven bangs and small upward tuft, no glasses, no beard, muted teal-green open overshirt with rolled sleeves over cream T-shirt, dark indigo jeans, white sneakers. Use the second image only as the exact reference for the woman friend's face, low ponytail, rust-red top and beige trousers, and for the miniature lighthouse design. Show the protagonist exactly once, exactly two arms and two hands. Hand-drawn colored-pencil comic illustration, fine pencil outlines, visible paper grain, warm muted colors, square composition, no text, no letters, no labels, no watermark, correct anatomy, hands and support. Exactly two people total. Scene: the wooden collection cubby shelf on the wall has exactly five square cubbies in ONE single row and no other compartments, every cubby filled with exactly one miniature lighthouse, five total, no empty cubby. Exactly ONE more miniature lighthouse stands on the wooden counter in front, and there is NO lighthouse on the floor and no other lighthouse anywhere. The woman friend stands right of center, right hand spread toward the full cubbies in an apologetic gesture, left hand lightly on her chest. The protagonist stands at the left with both hands loosely clasped, head lowered looking at the counter lighthouse. Exactly six miniature lighthouses in total, five in cubbies and one on the counter. Each miniature lighthouse is identical: small white tapered tower with two red horizontal stripes and a red pointed roof, palm-sized figurine. All feet firmly on the bare floor.",
+      "input_refs": [
+        {
+          "path": "02_资产库/01_人物/CHAR-XIAOYAN-YOUNG-V2/reference.png",
+          "sha256": "1364375cdd9fc646b51b48e05d0726728d47313ea0c7afa97ffa01b7c8252931"
+        },
+        {
+          "path": "04_每日创作/2026-12-13/HXM-CLOUD-DOT-098/runs/R001-page01.webp",
+          "sha256": "a0892b8bd2edd1ad734b7c979f35502ec812a763f0763a1e89b08dce4fea9568"
+        }
+      ],
+      "output_path": "raw/03.png",
+      "output_sha256": "f87bc206ab94cfcad7ad92c6b4ec9f891769f6532538846cd966e09191dd290e",
+      "time": "2026-12-13",
+      "attempt": "R003",
+      "adopted": true
+    },
+    {
+      "page": 4,
+      "tool": "media.image_gen",
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "prompt": "Use the first image as the exact character reference for the protagonist: same 24-year-old Chinese young man, round youthful face, short fluffy black hair with uneven bangs and small upward tuft, no glasses, no beard, muted teal-green open overshirt with rolled sleeves over cream T-shirt, dark indigo jeans, white sneakers. Use the second image only as the exact reference for the woman friend's face, low ponytail, rust-red top and beige trousers, and for the miniature lighthouse design. Show the protagonist exactly once, exactly two arms and two hands. Hand-drawn colored-pencil comic illustration, fine pencil outlines, visible paper grain, warm muted colors, square composition, no text, no letters, no labels, no watermark, correct anatomy, hands and support. Exactly two people total. Scene: the same souvenir-exchange exhibition. In the background the wooden cubby shelf has exactly five square cubbies in ONE single row, no other rows or compartments, each cubby holding exactly one miniature lighthouse, five total. A sixth identical miniature lighthouse stands on the wooden counter between the two people. The protagonist at the left leans slightly toward his friend with both palms open in a sincere asking gesture, looking at her face. The woman friend at the right looks surprised then pleased to be asked, right hand raised ready to answer, left arm relaxed. Exactly six miniature lighthouses in total. Each miniature lighthouse is identical: small white tapered tower with two red horizontal stripes and a red pointed roof, palm-sized figurine. All feet firmly on the floor.",
+      "input_refs": [
+        {
+          "path": "02_资产库/01_人物/CHAR-XIAOYAN-YOUNG-V2/reference.png",
+          "sha256": "1364375cdd9fc646b51b48e05d0726728d47313ea0c7afa97ffa01b7c8252931"
+        },
+        {
+          "path": "04_每日创作/2026-12-13/HXM-CLOUD-DOT-098/runs/R001-page01.webp",
+          "sha256": "a0892b8bd2edd1ad734b7c979f35502ec812a763f0763a1e89b08dce4fea9568"
+        }
+      ],
+      "output_path": "raw/04.png",
+      "output_sha256": "66325516fd3fe6751701496f78bc1d61c82ccecbf7800c073e1022fcc254cdab",
+      "time": "2026-12-13",
+      "attempt": "R002",
+      "adopted": true
+    },
+    {
+      "page": 5,
+      "tool": "media.image_gen",
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "prompt": "Use the first image as the exact character reference for the protagonist: same 24-year-old Chinese young man, round youthful face, short fluffy black hair with uneven bangs and small upward tuft, no glasses, no beard, muted teal-green open overshirt with rolled sleeves over cream T-shirt, dark indigo jeans, white sneakers. Use the second image only as the exact reference for the woman friend's face, low ponytail, rust-red top and beige trousers, and for the miniature lighthouse design. Show the protagonist exactly once, exactly two arms and two hands. Hand-drawn colored-pencil comic illustration, fine pencil outlines, visible paper grain, warm muted colors, square composition, no text, no letters, no labels, no watermark, correct anatomy, hands and support. Exactly two people total. Scene: the same souvenir-exchange exhibition. On the left a wooden counter with exactly one miniature lighthouse standing on it. The woman friend in the center points her right hand toward a pottery experience zone visible on the right side with two pottery wheels and lumps of clay, while her left hand makes a gentle no-more-objects waving gesture. The protagonist stands at the left turning his head to follow her pointing hand toward the pottery wheels, listening with interest. Each miniature lighthouse is identical: small white tapered tower with two red horizontal stripes and a red pointed roof, palm-sized figurine. All feet firmly on the floor.",
+      "input_refs": [
+        {
+          "path": "02_资产库/01_人物/CHAR-XIAOYAN-YOUNG-V2/reference.png",
+          "sha256": "1364375cdd9fc646b51b48e05d0726728d47313ea0c7afa97ffa01b7c8252931"
+        },
+        {
+          "path": "04_每日创作/2026-12-13/HXM-CLOUD-DOT-098/runs/R001-page01.webp",
+          "sha256": "a0892b8bd2edd1ad734b7c979f35502ec812a763f0763a1e89b08dce4fea9568"
+        }
+      ],
+      "output_path": "raw/05.png",
+      "output_sha256": "68ac5887589c1f5294b90bfd3c22dae22b2a955a41b4d17ed6d70026fb8dc630",
+      "time": "2026-12-13",
+      "attempt": "R001",
+      "adopted": true
+    },
+    {
+      "page": 6,
+      "tool": "media.image_gen",
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "prompt": "Use the first image as the exact character reference for the protagonist: same 24-year-old Chinese young man, round youthful face, short fluffy black hair with uneven bangs and small upward tuft, no glasses, no beard, muted teal-green open overshirt with rolled sleeves over cream T-shirt, dark indigo jeans, white sneakers. Use the second image only as the exact reference for the woman friend's face, low ponytail, rust-red top and beige trousers, and for the miniature lighthouse design. Show the protagonist exactly once, exactly two arms and two hands. Hand-drawn colored-pencil comic illustration, fine pencil outlines, visible paper grain, warm muted colors, square composition, no text, no letters, no labels, no watermark, correct anatomy, hands and support. Exactly two people total. Scene: a wall-mounted wooden exchange cubby shelf at chest height with exactly four square cubbies in one row, front-facing, solid top board and solid bottom board. Three cubbies are completely empty. The protagonist stands in front of the shelf and places exactly one miniature lighthouse with both hands into the second cubby from the left; the lighthouse stands upright with its base resting on that cubby's floor, his hands at the cubby opening steadying it. The woman friend stands beside him watching with a warm smile, hands clasped. Exactly ONE miniature lighthouse in the whole image. Each miniature lighthouse is identical: small white tapered tower with two red horizontal stripes and a red pointed roof, palm-sized figurine. All feet firmly on the floor.",
+      "input_refs": [
+        {
+          "path": "02_资产库/01_人物/CHAR-XIAOYAN-YOUNG-V2/reference.png",
+          "sha256": "1364375cdd9fc646b51b48e05d0726728d47313ea0c7afa97ffa01b7c8252931"
+        },
+        {
+          "path": "04_每日创作/2026-12-13/HXM-CLOUD-DOT-098/runs/R001-page01.webp",
+          "sha256": "a0892b8bd2edd1ad734b7c979f35502ec812a763f0763a1e89b08dce4fea9568"
+        }
+      ],
+      "output_path": "raw/06.png",
+      "output_sha256": "11a382d503339a66726ee6971339baaa460b4c906044a5d86347d676af408f3a",
+      "time": "2026-12-13",
+      "attempt": "R003",
+      "adopted": true
+    },
+    {
+      "page": 7,
+      "tool": "media.image_gen",
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "prompt": "Use the first image as the exact character reference for the protagonist: same 24-year-old Chinese young man, round youthful face, short fluffy black hair with uneven bangs and small upward tuft, no glasses, no beard, muted teal-green open overshirt with rolled sleeves over cream T-shirt, dark indigo jeans, white sneakers. Use the second image only as the exact reference for the woman friend's face, low ponytail, rust-red top and beige trousers, and for the miniature lighthouse design. Show the protagonist exactly once, exactly two arms and two hands. Hand-drawn colored-pencil comic illustration, fine pencil outlines, visible paper grain, warm muted colors, square composition, no text, no letters, no labels, no watermark, correct anatomy, hands and support. Exactly two people total. Scene: a pottery experience zone with pottery wheels and lumps of clay in the background. The woman friend holds up a small flat ceramic sample tile painted with blue ocean waves, holding it with both hands at chest height, eyes bright with delight. The protagonist stands beside her looking at the wave tile and at her happy face, understanding she still loves the sea. No lighthouse in this scene. All feet firmly on the floor.",
+      "input_refs": [
+        {
+          "path": "02_资产库/01_人物/CHAR-XIAOYAN-YOUNG-V2/reference.png",
+          "sha256": "1364375cdd9fc646b51b48e05d0726728d47313ea0c7afa97ffa01b7c8252931"
+        },
+        {
+          "path": "04_每日创作/2026-12-13/HXM-CLOUD-DOT-098/runs/R001-page01.webp",
+          "sha256": "a0892b8bd2edd1ad734b7c979f35502ec812a763f0763a1e89b08dce4fea9568"
+        }
+      ],
+      "output_path": "raw/07.png",
+      "output_sha256": "e610270ea9eccec6999d49d346ae6da2ace01a679e7399a8d8132af2ec832a0d",
+      "time": "2026-12-13",
+      "attempt": "R001",
+      "adopted": true
+    },
+    {
+      "page": 8,
+      "tool": "media.image_gen",
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "prompt": "Use the first image as the exact character reference for the protagonist: same 24-year-old Chinese young man, round youthful face, short fluffy black hair with uneven bangs and small upward tuft, no glasses, no beard, muted teal-green open overshirt with rolled sleeves over cream T-shirt, dark indigo jeans, white sneakers. Use the second image only as the exact reference for the woman friend's face, low ponytail, rust-red top and beige trousers, and for the miniature lighthouse design. Show the protagonist exactly once, exactly two arms and two hands. Hand-drawn colored-pencil comic illustration, fine pencil outlines, visible paper grain, warm muted colors, square composition, no text, no letters, no labels, no watermark, correct anatomy, hands and support. Exactly two people total. Scene: a pottery experience zone with exactly two pottery wheels side by side on a sturdy table. The woman friend sits on a stool at the left wheel, both hands gently shaping a lump of wet clay centered on her wheel. The protagonist sits on a stool at the right wheel, both hands shaping his own lump of clay, turning his head to look at her choice first with a smile. Both seated with feet flat on the floor, stools fully supporting them, clay supported by the wheels. No lighthouse in this scene.",
+      "input_refs": [
+        {
+          "path": "02_资产库/01_人物/CHAR-XIAOYAN-YOUNG-V2/reference.png",
+          "sha256": "1364375cdd9fc646b51b48e05d0726728d47313ea0c7afa97ffa01b7c8252931"
+        },
+        {
+          "path": "04_每日创作/2026-12-13/HXM-CLOUD-DOT-098/runs/R001-page01.webp",
+          "sha256": "a0892b8bd2edd1ad734b7c979f35502ec812a763f0763a1e89b08dce4fea9568"
+        }
+      ],
+      "output_path": "raw/08.png",
+      "output_sha256": "c6f1f4c7243a8594cbd2201e4ef6d0df058a7d27298897b8e8e36fd4b270d10d",
+      "time": "2026-12-13",
+      "attempt": "R001",
+      "adopted": true
+    },
+    {
+      "page": 9,
+      "tool": "media.image_gen",
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "prompt": "Use the first image as the exact character reference for the protagonist: same 24-year-old Chinese young man, round youthful face, short fluffy black hair with uneven bangs and small upward tuft, no glasses, no beard, muted teal-green open overshirt with rolled sleeves over cream T-shirt, dark indigo jeans, white sneakers. Use the second image only as the exact reference for the woman friend's face, low ponytail, rust-red top and beige trousers, and for the miniature lighthouse design. Show the protagonist exactly once, exactly two arms and two hands. Hand-drawn colored-pencil comic illustration, fine pencil outlines, visible paper grain, warm muted colors, square composition, no text, no letters, no labels, no watermark, correct anatomy, hands and support. Exactly two people total. Scene: warm light at the exit of the souvenir-exchange exhibition. The protagonist and the woman friend stand side by side, each holding exactly one small blue-and-white ocean-wave patterned ceramic bowl with both hands at waist height, smiling at each other. Behind them, a wooden exchange cubby shelf holds exactly one miniature lighthouse upright in one cubby. Exactly two bowls and one miniature lighthouse in total. Each miniature lighthouse is identical: small white tapered tower with two red horizontal stripes and a red pointed roof, palm-sized figurine. All feet firmly on the floor.",
+      "input_refs": [
+        {
+          "path": "02_资产库/01_人物/CHAR-XIAOYAN-YOUNG-V2/reference.png",
+          "sha256": "1364375cdd9fc646b51b48e05d0726728d47313ea0c7afa97ffa01b7c8252931"
+        },
+        {
+          "path": "04_每日创作/2026-12-13/HXM-CLOUD-DOT-098/runs/R001-page01.webp",
+          "sha256": "a0892b8bd2edd1ad734b7c979f35502ec812a763f0763a1e89b08dce4fea9568"
+        }
+      ],
+      "output_path": "raw/09.png",
+      "output_sha256": "3f01892d1d6a7ef7962fd32e447f037c1c8c2f61a1581b1c65db6eb682a2d66d",
+      "time": "2026-12-13",
+      "attempt": "R001",
+      "adopted": true
+    }
+  ]
+}

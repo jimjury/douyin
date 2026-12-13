@@ -1,0 +1,178 @@
+{
+  "status": "passed",
+  "actual_images_viewed": true,
+  "plan_sha256": "070d17db468a397706f7037e26c467ace1d63100521b87691f918944329f37d4",
+  "manifest_sha256": "1d8d71f745832f295256fabbf5cb05b5567b08085506d0610b3b3bc53130cbe8",
+  "pages": [
+    {
+      "page": 1,
+      "sha256": "71abd657a42cdc43cde6dfb43f9bf012b20695ff3aef6b1f41abcf54032e393e",
+      "observation": "青年双手捧第六座小灯塔，收藏格五格摆满五座（第四座被朋友头部部分遮挡、红顶可见），朋友摊手为难，第六座无处可放可见。",
+      "physical_evidence": "双脚落地，双手托住灯塔底座，五座在格内底座落格板，恰好六座实物，墙上海报为图中图不计实物。"
+    },
+    {
+      "page": 2,
+      "sha256": "82d799b71153099a4a041c97d4f5cf7a2dcea92e98c506c3bb23f16f5dd16345",
+      "observation": "青年伸臂食指明确指向系青绿丝带的第一座小灯塔，朋友在右侧交握双手怀念地笑，第六座在台面上。",
+      "physical_evidence": "手指远离人物指向丝带灯塔，收藏格五座加台面一座共六座，台面支撑正常。"
+    },
+    {
+      "page": 3,
+      "sha256": "b76dcde7d6fa625a29bf00e0a689657ab15ebe086a027e9a16ec043f367bd089",
+      "observation": "朋友一手摊向摆满的收藏格、一手按胸歉意解释，青年低头双手交握看台面第六座，没更新可见。",
+      "physical_evidence": "五格全满无空格，台面仅一座第六座，地面无多余灯塔，双脚落地。"
+    },
+    {
+      "page": 4,
+      "sha256": "bb731be660bc22237dae1e046d45c07c7960e091e25c4a5b9fd9962736688dbb",
+      "observation": "青年双掌摊开前倾真诚发问，朋友抬手惊讶又高兴准备回答，第六座在两人之间台面上。",
+      "physical_evidence": "收藏格单排五座，台面一座共六座，视线相对，手势无穿模。"
+    },
+    {
+      "page": 5,
+      "sha256": "5456c8c27b44d6854dd1db63c286f4ba0296d8f9cb41b19b3abf58617a82cbd7",
+      "observation": "朋友一手指陶艺体验区双转盘、一手摆手示意不再添物，青年转头顺指看去，灯塔在左侧台面。",
+      "physical_evidence": "两台转盘在桌上支撑正常，指向与视线一致，双脚落地。"
+    },
+    {
+      "page": 6,
+      "sha256": "1a14d05f56c3c2efdbab0d7bd91afffa7d0ecde198578d0ee665e5ae5e4c63de",
+      "observation": "青年双手把小灯塔放进墙面交换格空格，朋友交握双手微笑看着，其余交换格为空。",
+      "physical_evidence": "仅一座灯塔，双手在格口扶住、底座朝格板，交换格顶底板完整。"
+    },
+    {
+      "page": 7,
+      "sha256": "1c3ecf460d149f4e4a6695f89781623c00ac15636ca05ba7f2c14e39f7656f97",
+      "observation": "朋友双手捧蓝白波浪陶片眼睛发亮张口惊喜，青年在旁看着她，仍爱海只是不再收藏可见。",
+      "physical_evidence": "陶片双手捧持朝向两人，转盘陶土在背景桌上支撑正常。"
+    },
+    {
+      "page": 8,
+      "sha256": "d61f71f27a299fe02eb7bc4039b03fcf605b2c9c3fbc5c6e9991e0cc718dd42f",
+      "observation": "两人各坐一台陶艺转盘双手扶陶土，朋友专注塑形，青年转头笑着看她先选。",
+      "physical_evidence": "凳子承重、双脚落地，陶土在转盘中心，双手接触陶土无穿模，恰好两台转盘。"
+    },
+    {
+      "page": 9,
+      "sha256": "58be46246282a2fe0cb8b80637990cc407fa96517de41553f26e6a3f80ba8c2d",
+      "observation": "两人各双手捧一只蓝白波浪陶碗相视而笑，背景交换格里一座小灯塔安放，兑现更新了解。",
+      "physical_evidence": "恰好两只碗一座灯塔，碗双手托持，灯塔底座落格板，双脚落地。"
+    }
+  ],
+  "transitions": [
+    {
+      "from": 1,
+      "to": 2,
+      "observation": "满排对第六座转指系丝带第一座：旧话来源。 相邻页人物衣着与灯塔数量延续一致。"
+    },
+    {
+      "from": 2,
+      "to": 3,
+      "observation": "回忆转满格解释：生活变了没更新。 相邻页人物衣着与灯塔数量延续一致。"
+    },
+    {
+      "from": 3,
+      "to": 4,
+      "observation": "没更新转摊手发问：先问现在。 相邻页人物衣着与灯塔数量延续一致。"
+    },
+    {
+      "from": 4,
+      "to": 5,
+      "observation": "发问转指体验区：新偏好是共同做点什么。 相邻页人物衣着与灯塔数量延续一致。"
+    },
+    {
+      "from": 5,
+      "to": 6,
+      "observation": "新偏好转放进交换区：旧物留给还喜欢的人。 相邻页人物衣着与灯塔数量延续一致。"
+    },
+    {
+      "from": 6,
+      "to": 7,
+      "observation": "交换转捧波浪陶片：仍爱海的稳定喜欢。 相邻页人物衣着与灯塔数量延续一致。"
+    },
+    {
+      "from": 7,
+      "to": 8,
+      "observation": "波浪陶片转双转盘：共同挑选让他先选。 相邻页人物衣着与灯塔数量延续一致。"
+    },
+    {
+      "from": 8,
+      "to": 9,
+      "observation": "陶艺下午转各捧波浪碗：换成你现在还喜欢什么兑现。 相邻页人物衣着与灯塔数量延续一致。"
+    }
+  ],
+  "criteria": {
+    "depth": {
+      "status": "passed",
+      "evidence": "旧话成标准答案、架子满没更新、先问现在、更想要一起做、仍爱海只是不再收藏在正文和画面均可见。"
+    },
+    "hook": {
+      "status": "passed",
+      "evidence": "首图捧第六座对摆满一排五座，重复送礼矛盾具体可见。"
+    },
+    "payoff": {
+      "status": "passed",
+      "evidence": "末页各捧波浪陶碗、交换格灯塔在后，把我知道你喜欢换成你现在还喜欢什么由第4-8页支撑。"
+    },
+    "anatomy": {
+      "status": "passed",
+      "evidence": "逐页脸手正常，无多手多指，站姿坐姿承重与视线指向合理。"
+    },
+    "physical": {
+      "status": "passed",
+      "evidence": "灯塔托持与格板台面支撑合理，陶土在转盘、陶碗双手托持，无悬空穿模。"
+    },
+    "continuity": {
+      "status": "passed",
+      "evidence": "青绿开襟青年与锈红上衣低马尾朋友全篇一致；灯塔收藏格五座加第六座，交换后末页一座在交换格。"
+    },
+    "typography": {
+      "status": "passed",
+      "evidence": "9页文案逐字无误，横图整幅适配未裁切关键物，无内部人物名。"
+    },
+    "novelty": {
+      "status": "passed",
+      "evidence": "纪念品交换小展、旧收藏格五座小灯塔、交换格与陶艺体验区双转盘载体与最近5期不同。"
+    }
+  },
+  "defects": [
+    {
+      "id": "D1",
+      "page": 2,
+      "description": "R001手指指向朋友颈侧，指向对象不清。",
+      "status": "closed",
+      "resolution": "未采用，R002伸臂明确指向系丝带第一座实看通过，R001留runs/。"
+    },
+    {
+      "id": "D2",
+      "page": 3,
+      "description": "R001收藏格疑似多一空格；R002地面多出一座灯塔总数7。",
+      "status": "closed",
+      "resolution": "均未采用，R003五格全满加台面一座共六座实看通过，失败件留runs/。"
+    },
+    {
+      "id": "D3",
+      "page": 4,
+      "description": "R001收藏架变成多层空格架，与满架连续性冲突。",
+      "status": "closed",
+      "resolution": "未采用，R002单排五格全满实看通过，R001留runs/。"
+    },
+    {
+      "id": "D4",
+      "page": 6,
+      "description": "R001交换格已有灯塔总数7；R002交换架顶板缺口怪异。",
+      "status": "closed",
+      "resolution": "均未采用，R003墙面交换格双手放入一座实看通过，失败件留runs/。"
+    },
+    {
+      "id": "D5",
+      "page": 1,
+      "description": "墙上海报含灯塔图案、第四座收藏被头部部分遮挡。",
+      "status": "closed",
+      "resolution": "实看海报为图中图不计实物，第四座红顶与格位可见，六座计数成立，保留并记录。"
+    }
+  ],
+  "platform_preview": "pending",
+  "music_audition": "pending",
+  "published": false
+}

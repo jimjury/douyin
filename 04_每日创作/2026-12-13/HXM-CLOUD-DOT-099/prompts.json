@@ -1,0 +1,204 @@
+{
+  "scope": "每页当前采用raw对应一条，原始返回webp留runs/。每页真实传入人物参考；第2-3页R002另真实传入第1页作标本区四框顺序场景参考（R001第2-3页叶形顺序与第1页不一致，未采用留runs/）；第5-7页另传入第4页作拼色托盘/托特包参考，第9页另传入第8页晒台与第7页托盘参考。",
+  "pages": [
+    {
+      "page": 1,
+      "tool": "media.image_gen",
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "prompt": "Use the first image as the exact character reference for the protagonist: same 24-year-old Chinese young man, round youthful face, short fluffy black hair with uneven bangs and small upward tuft, no glasses, no beard, muted teal-green open overshirt with rolled sleeves over cream T-shirt, dark indigo jeans, white sneakers. Show him exactly once, exactly one person in the whole image, exactly two arms and two hands. Hand-drawn colored-pencil comic illustration, fine pencil outlines, visible paper grain, warm muted colors, square composition, no text, no letters, no labels, no watermark, correct anatomy, hands and support. Scene: an indoor plant-specimen viewing area. On the warm white wall behind him, exactly four wooden frames in one row, each frame holding one pressed leaf specimen of a different leaf shape, no readable text. Below the frames a light wooden bench. The young man is pacing restlessly around the bench, one foot forward one foot back, both feet on the floor. His right hand hangs down holding one dark grey smartphone with a completely dark switched-off screen. His left hand is reaching toward his jeans pocket. Bored, restless expression, looking down. Exactly one smartphone.",
+      "input_refs": [
+        {
+          "path": "02_资产库/01_人物/CHAR-XIAOYAN-YOUNG-V2/reference.png",
+          "sha256": "1364375cdd9fc646b51b48e05d0726728d47313ea0c7afa97ffa01b7c8252931"
+        }
+      ],
+      "output_path": "raw/01.png",
+      "output_sha256": "980be92a112bd82894f9ee7f7fdc8416300c1569f9964ff0a13e040e4788111d",
+      "time": "2026-12-13",
+      "attempt": "R001",
+      "adopted": true
+    },
+    {
+      "page": 2,
+      "tool": "media.image_gen",
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "prompt": "Use the first image as the exact character reference for the protagonist: same 24-year-old Chinese young man, round youthful face, short fluffy black hair with uneven bangs and small upward tuft, no glasses, no beard, muted teal-green open overshirt with rolled sleeves over cream T-shirt, dark indigo jeans, white sneakers. Use the second image as the exact scene reference: same indoor plant-specimen viewing area, same warm white wall with exactly four wooden frames in one row in this exact left-to-right order: red maple leaf, green oval leaf, green fern frond, yellow ginkgo leaf; same light wooden bench below the frames. Show him exactly once, exactly one person in the whole image, exactly two arms and two hands. Hand-drawn colored-pencil comic illustration, fine pencil outlines, visible paper grain, warm muted colors, square composition, no text, no letters, no labels, no watermark, correct anatomy, hands and support. New pose: the young man has stopped pacing and stands still in front of the bench, both feet on the floor, facing slightly left. His right hand holds one dark grey smartphone with a completely dark switched-off screen raised only halfway to waist height, paused mid-motion. His left arm hangs relaxed at his side. He looks down at the dark phone with a thoughtful, slightly helpless expression. Exactly one smartphone, exactly four specimen frames in the stated order.",
+      "input_refs": [
+        {
+          "path": "02_资产库/01_人物/CHAR-XIAOYAN-YOUNG-V2/reference.png",
+          "sha256": "1364375cdd9fc646b51b48e05d0726728d47313ea0c7afa97ffa01b7c8252931"
+        },
+        {
+          "path": "04_每日创作/2026-12-13/HXM-CLOUD-DOT-099/runs/R001-page01.webp",
+          "sha256": "7d6aaac32109c5487de43b02d88327db7f4f502e6a41a9fc0e1c66f4e7555116"
+        }
+      ],
+      "output_path": "raw/02.png",
+      "output_sha256": "97618080561d6c7322e7f3cce6305568d7a9fbc65331ca51ced1acc9de3e99ce",
+      "time": "2026-12-13",
+      "attempt": "R002",
+      "adopted": true
+    },
+    {
+      "page": 3,
+      "tool": "media.image_gen",
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "prompt": "Use the first image as the exact character reference for the protagonist: same 24-year-old Chinese young man, round youthful face, short fluffy black hair with uneven bangs and small upward tuft, no glasses, no beard, muted teal-green open overshirt with rolled sleeves over cream T-shirt, dark indigo jeans, white sneakers. Use the second image as the exact scene reference: same indoor plant-specimen viewing area, same warm white wall with exactly four wooden frames in one row in this exact left-to-right order: red maple leaf, green oval leaf, green fern frond, yellow ginkgo leaf; same light wooden bench below the frames. Show him exactly once, exactly one person in the whole image, exactly two arms and two hands. Hand-drawn colored-pencil comic illustration, fine pencil outlines, visible paper grain, warm muted colors, square composition, no text, no letters, no labels, no watermark, correct anatomy, hands and support. New pose: the young man sits on the front edge of the light wooden bench, leaning forward with both hands resting between his knees, one foot flat on the floor and the other heel lifted with toes tapping restlessly. One dark grey smartphone lies face down on the bench seat to his right, screen not visible. He gazes blankly upward toward the specimen frames, unable to settle. Exactly one smartphone, exactly four specimen frames in the stated order, bench legs firmly on the floor.",
+      "input_refs": [
+        {
+          "path": "02_资产库/01_人物/CHAR-XIAOYAN-YOUNG-V2/reference.png",
+          "sha256": "1364375cdd9fc646b51b48e05d0726728d47313ea0c7afa97ffa01b7c8252931"
+        },
+        {
+          "path": "04_每日创作/2026-12-13/HXM-CLOUD-DOT-099/runs/R001-page01.webp",
+          "sha256": "7d6aaac32109c5487de43b02d88327db7f4f502e6a41a9fc0e1c66f4e7555116"
+        }
+      ],
+      "output_path": "raw/03.png",
+      "output_sha256": "0ee35c061a0043567bc90f5534123df9196b31e967e47eb4d2193034c755dc76",
+      "time": "2026-12-13",
+      "attempt": "R002",
+      "adopted": true
+    },
+    {
+      "page": 4,
+      "tool": "media.image_gen",
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "prompt": "Use the first image as the exact character reference for the protagonist: same 24-year-old Chinese young man, round youthful face, short fluffy black hair with uneven bangs and small upward tuft, no glasses, no beard, muted teal-green open overshirt with rolled sleeves over cream T-shirt, dark indigo jeans, white sneakers. Show him exactly once, exactly one person in the whole image, exactly two arms and two hands. Hand-drawn colored-pencil comic illustration, fine pencil outlines, visible paper grain, warm muted colors, square composition, no text, no letters, no labels, no watermark, correct anatomy, hands and support. Scene: a relaxed color-tile table area indoors. A light wooden long table with a round stool beside it; on the table one wooden tray filled with small square wooden tiles in four colors: teal green, mustard yellow, terracotta red and cream white. The young man stands beside the table with a beige canvas tote bag hanging on his left shoulder; his left hand is putting one dark grey smartphone with dark screen down into the open tote bag, and his right hand reaches toward the tray of color tiles. Hopeful, deciding expression. Exactly one smartphone, both feet on the floor.",
+      "input_refs": [
+        {
+          "path": "02_资产库/01_人物/CHAR-XIAOYAN-YOUNG-V2/reference.png",
+          "sha256": "1364375cdd9fc646b51b48e05d0726728d47313ea0c7afa97ffa01b7c8252931"
+        }
+      ],
+      "output_path": "raw/04.png",
+      "output_sha256": "69ebf3cd5384109b5f22180273dd7050287ab105e3b7da846a203e98d0f0dd83",
+      "time": "2026-12-13",
+      "attempt": "R001",
+      "adopted": true
+    },
+    {
+      "page": 5,
+      "tool": "media.image_gen",
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "prompt": "Use the first image as the exact character reference for the protagonist: same 24-year-old Chinese young man, round youthful face, short fluffy black hair with uneven bangs and small upward tuft, no glasses, no beard, muted teal-green open overshirt with rolled sleeves over cream T-shirt, dark indigo jeans, white sneakers. Use the second image only as the exact reference for the wooden tray of four-color square wooden tiles, the light wooden table and the beige canvas tote bag. Show him exactly once, exactly one person in the whole image, exactly two arms and two hands. Hand-drawn colored-pencil comic illustration, fine pencil outlines, visible paper grain, warm muted colors, square composition, no text, no letters, no labels, no watermark, correct anatomy, hands and support. Scene: close view at the color-tile table. The young man sits on a round wooden stool at the light wooden table, both feet on the floor, sorting small square wooden tiles in teal green, mustard yellow, terracotta red and cream white into small color piles on the table with both hands, the wooden tray beside the piles. The beige canvas tote bag rests on the floor by his feet, closed, no phone visible anywhere. Relaxed, unhurried expression looking down at the tiles. No clock, no timer, no score sheet.",
+      "input_refs": [
+        {
+          "path": "02_资产库/01_人物/CHAR-XIAOYAN-YOUNG-V2/reference.png",
+          "sha256": "1364375cdd9fc646b51b48e05d0726728d47313ea0c7afa97ffa01b7c8252931"
+        },
+        {
+          "path": "04_每日创作/2026-12-13/HXM-CLOUD-DOT-099/runs/R001-page04.webp",
+          "sha256": "58303b09218aa03d261dfa441c36e0087737677448ff769f7b4eb5266ffcb93a"
+        }
+      ],
+      "output_path": "raw/05.png",
+      "output_sha256": "a3b325515a5cfdcda02212a9ff5f11f029f1df63faba8bc17e5b38474cd9ff62",
+      "time": "2026-12-13",
+      "attempt": "R001",
+      "adopted": true
+    },
+    {
+      "page": 6,
+      "tool": "media.image_gen",
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "prompt": "Use the first image as the exact character reference for the protagonist: same 24-year-old Chinese young man, round youthful face, short fluffy black hair with uneven bangs and small upward tuft, no glasses, no beard, muted teal-green open overshirt with rolled sleeves over cream T-shirt, dark indigo jeans, white sneakers. Use the second image only as the exact reference for the wooden tray of four-color square wooden tiles and the light wooden table. Show him exactly once, exactly one person in the whole image, exactly two arms and two hands. Hand-drawn colored-pencil comic illustration, fine pencil outlines, visible paper grain, warm muted colors, square composition, no text, no letters, no labels, no watermark, correct anatomy, hands and support. Scene: over-the-shoulder close view at the color-tile table. On the light wooden table, the wooden tray holds small square wooden tiles in teal green, mustard yellow, terracotta red and cream white arranged into a mostly finished leaf shape pattern. The young man's right hand pinches one teal green tile and is placing it into the leaf pattern; his left hand rests on the tray edge holding it steady. His face in profile looks focused and calm. No phone visible anywhere.",
+      "input_refs": [
+        {
+          "path": "02_资产库/01_人物/CHAR-XIAOYAN-YOUNG-V2/reference.png",
+          "sha256": "1364375cdd9fc646b51b48e05d0726728d47313ea0c7afa97ffa01b7c8252931"
+        },
+        {
+          "path": "04_每日创作/2026-12-13/HXM-CLOUD-DOT-099/runs/R001-page04.webp",
+          "sha256": "58303b09218aa03d261dfa441c36e0087737677448ff769f7b4eb5266ffcb93a"
+        }
+      ],
+      "output_path": "raw/06.png",
+      "output_sha256": "c945aaa3ce8586879b1c1ecbff24859d45c76d9c3d0cd8a33f79316fb182a958",
+      "time": "2026-12-13",
+      "attempt": "R001",
+      "adopted": true
+    },
+    {
+      "page": 7,
+      "tool": "media.image_gen",
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "prompt": "Use the first image as the exact character reference for the protagonist: same 24-year-old Chinese young man, round youthful face, short fluffy black hair with uneven bangs and small upward tuft, no glasses, no beard, muted teal-green open overshirt with rolled sleeves over cream T-shirt, dark indigo jeans, white sneakers. Use the second image only as the exact reference for the wooden tray of four-color square wooden tiles, the light wooden table and the beige canvas tote bag. Show him exactly once, exactly one person in the whole image, exactly two arms and two hands. Hand-drawn colored-pencil comic illustration, fine pencil outlines, visible paper grain, warm muted colors, square composition, no text, no letters, no labels, no watermark, correct anatomy, hands and support. Scene: medium shot at the color-tile table. The young man sits on a round wooden stool, both feet on the floor, leaning back slightly with both hands resting flat on the table edge away from the tray, smiling with amused acceptance. On the table the wooden tray holds a finished leaf shape pattern made of small square tiles in teal green, mustard yellow, terracotta red and cream white, with exactly one terracotta red tile clearly crooked and out of alignment. He is not fixing it. The beige canvas tote bag rests on the floor by his feet, no phone visible anywhere.",
+      "input_refs": [
+        {
+          "path": "02_资产库/01_人物/CHAR-XIAOYAN-YOUNG-V2/reference.png",
+          "sha256": "1364375cdd9fc646b51b48e05d0726728d47313ea0c7afa97ffa01b7c8252931"
+        },
+        {
+          "path": "04_每日创作/2026-12-13/HXM-CLOUD-DOT-099/runs/R001-page04.webp",
+          "sha256": "58303b09218aa03d261dfa441c36e0087737677448ff769f7b4eb5266ffcb93a"
+        }
+      ],
+      "output_path": "raw/07.png",
+      "output_sha256": "2816bdceedad0d12f093c0ab896151a4ba681586eaa8800a36ad9b8f67ff3cd9",
+      "time": "2026-12-13",
+      "attempt": "R001",
+      "adopted": true
+    },
+    {
+      "page": 8,
+      "tool": "media.image_gen",
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "prompt": "Use the first image as the exact character reference for the protagonist: same 24-year-old Chinese young man, round youthful face, short fluffy black hair with uneven bangs and small upward tuft, no glasses, no beard, muted teal-green open overshirt with rolled sleeves over cream T-shirt, dark indigo jeans, white sneakers. Show him exactly once, exactly one person in the whole image, exactly two arms and two hands. Hand-drawn colored-pencil comic illustration, fine pencil outlines, visible paper grain, warm muted colors, square composition, no text, no letters, no labels, no watermark, correct anatomy, hands and support. Scene: a covered sun terrace with a wooden slat pergola roof overhead casting striped sunlight shadows. The young man reclines on a lounge chair with a striped cushion under his head, eyes closed, both hands folded resting on his stomach, legs extended and supported by the lounge chair, white sneakers on. A beige canvas tote bag sits on the terrace floor beside the lounge chair, no phone visible anywhere. Beyond the pergola, soft green tree canopy and pale sky. No vegetable beds, no planter boxes, no gardening tools. Peaceful resting expression.",
+      "input_refs": [
+        {
+          "path": "02_资产库/01_人物/CHAR-XIAOYAN-YOUNG-V2/reference.png",
+          "sha256": "1364375cdd9fc646b51b48e05d0726728d47313ea0c7afa97ffa01b7c8252931"
+        }
+      ],
+      "output_path": "raw/08.png",
+      "output_sha256": "f0fa0bad7204d6a7dc3d0d6ae65359b1eae78bdbca69528153105427734d5ffb",
+      "time": "2026-12-13",
+      "attempt": "R001",
+      "adopted": true
+    },
+    {
+      "page": 9,
+      "tool": "media.image_gen",
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "prompt": "Use the first image as the exact character reference for the protagonist: same 24-year-old Chinese young man, round youthful face, short fluffy black hair with uneven bangs and small upward tuft, no glasses, no beard, muted teal-green open overshirt with rolled sleeves over cream T-shirt, dark indigo jeans, white sneakers. Use the second image only as the exact reference for the covered sun terrace: wooden slat pergola roof, lounge chair with striped cushion, beige canvas tote bag. Use the third image only as the exact reference for the wooden tray of four-color square tiles with one crooked terracotta red tile. Show him exactly once, exactly one person in the whole image, exactly two arms and two hands. Hand-drawn colored-pencil comic illustration, fine pencil outlines, visible paper grain, warm muted colors, square composition, no text, no letters, no labels, no watermark, correct anatomy, hands and support. Scene: wide view of the covered sun terrace under the wooden slat pergola with striped sunlight shadows. The young man now sits upright on the lounge chair, feet on the terrace floor, eyes open gazing relaxed toward the green tree canopy beyond, gentle smile, both hands resting on his knees. On a small side table beside him sits the wooden tray of finished four-color tiles with the one crooked red tile still crooked. The beige canvas tote bag rests on the floor by his feet, no phone visible anywhere. No vegetable beds, no planter boxes.",
+      "input_refs": [
+        {
+          "path": "02_资产库/01_人物/CHAR-XIAOYAN-YOUNG-V2/reference.png",
+          "sha256": "1364375cdd9fc646b51b48e05d0726728d47313ea0c7afa97ffa01b7c8252931"
+        },
+        {
+          "path": "04_每日创作/2026-12-13/HXM-CLOUD-DOT-099/runs/R001-page08.webp",
+          "sha256": "dea34e1ec3fee76a4fa71de1d0347207af8dc03276b0b22721920c3291702846"
+        },
+        {
+          "path": "04_每日创作/2026-12-13/HXM-CLOUD-DOT-099/runs/R001-page07.webp",
+          "sha256": "6586ab38a21b37d01b1755f28f8de4f77ec914c3c2aab9a2cca936313507ccb7"
+        }
+      ],
+      "output_path": "raw/09.png",
+      "output_sha256": "599530156a5ada39ccb7afa4835b0974b22fc00af006534c95005047ee1ec812",
+      "time": "2026-12-13",
+      "attempt": "R001",
+      "adopted": true
+    }
+  ]
+}

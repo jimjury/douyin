@@ -1,0 +1,196 @@
+{
+  "scope": "每页当前采用raw对应一条，原始返回webp留runs/。第2、3页R001生成后实看互换采用，prompt为该输出实际使用的提示词。",
+  "pages": [
+    {
+      "page": 1,
+      "tool": "media.image_gen",
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "prompt": "Use the first image as the exact character reference for the protagonist: same 24-year-old Chinese young man, round youthful face, short fluffy black hair with uneven bangs and small upward tuft, no glasses, no beard, muted teal-green open overshirt with rolled sleeves over cream T-shirt, dark indigo jeans, white sneakers. Show him exactly once, exactly two arms and two hands. Hand-drawn colored-pencil comic illustration, fine pencil outlines, visible paper grain, warm muted colors, square composition, no text, no labels, no watermark, correct anatomy, hands and support. Scene: community rooftop vegetable garden harvest area with raised planting beds of tomato vines on both sides and a clear walkway. A 27-year-old friend wearing a straw hat, olive-green work shirt and beige trousers holds a woven basket full of red tomatoes with both hands, excited to share good news. The protagonist beside him has turned sideways and is gesturing with both hands, eagerly telling his own story instead. The friend's smile is fading, looking a little deflated. Neither stands on the planting beds.",
+      "input_refs": [
+        {
+          "path": "02_资产库/01_人物/CHAR-XIAOYAN-YOUNG-V2/reference.png",
+          "sha256": "1364375cdd9fc646b51b48e05d0726728d47313ea0c7afa97ffa01b7c8252931"
+        }
+      ],
+      "output_path": "raw/01.png",
+      "output_sha256": "9738c9255a2b5ed30b037627b20408418ffe9b005cd6d92faf5aedb52d5f2e7c",
+      "time": "2026-12-13",
+      "attempt": "R001",
+      "adopted": true
+    },
+    {
+      "page": 2,
+      "tool": "media.image_gen",
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "prompt": "Use the first image as the exact character reference for the protagonist: same 24-year-old Chinese young man, round youthful face, short fluffy black hair with uneven bangs and small upward tuft, no glasses, no beard, muted teal-green open overshirt with rolled sleeves over cream T-shirt, dark indigo jeans, white sneakers. Show him exactly once, exactly two arms and two hands. Hand-drawn colored-pencil comic illustration, fine pencil outlines, visible paper grain, warm muted colors, square composition, no text, no labels, no watermark, correct anatomy, hands and support. Scene: community rooftop vegetable garden beside raised tomato planting beds. The protagonist gently holds one hand near his own mouth to stop himself talking, looking apologetically and attentively at his friend. The 27-year-old friend in a straw hat, olive-green work shirt and beige trousers holds a woven basket of red tomatoes against his waist with both hands, a little disappointed but calm. Neither stands on the planting beds.",
+      "input_refs": [
+        {
+          "path": "02_资产库/01_人物/CHAR-XIAOYAN-YOUNG-V2/reference.png",
+          "sha256": "1364375cdd9fc646b51b48e05d0726728d47313ea0c7afa97ffa01b7c8252931"
+        }
+      ],
+      "output_path": "raw/02.png",
+      "output_sha256": "be6a93cb12ae3547b99b7fa824fa2f02eab88b572ba5568a19348a60966e3261",
+      "time": "2026-12-13",
+      "attempt": "R001",
+      "adopted": true
+    },
+    {
+      "page": 3,
+      "tool": "media.image_gen",
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "prompt": "Use the first image as the exact character reference for the protagonist: same 24-year-old Chinese young man, round youthful face, short fluffy black hair with uneven bangs and small upward tuft, no glasses, no beard, muted teal-green open overshirt with rolled sleeves over cream T-shirt, dark indigo jeans, white sneakers. Show him exactly once, exactly two arms and two hands. Hand-drawn colored-pencil comic illustration, fine pencil outlines, visible paper grain, warm muted colors, square composition, no text, no labels, no watermark, correct anatomy, hands and support. Scene: walkway in a community rooftop vegetable garden, raised tomato planting beds on both sides. A 27-year-old friend in a straw hat, olive-green work shirt and beige trousers lowers a woven basket of red tomatoes, mouth slightly open as if words were cut off, looking down quietly. The protagonist beside him stops mid-sentence, one hand raised then faltering, suddenly noticing the friend has gone silent. Neither stands on the planting beds.",
+      "input_refs": [
+        {
+          "path": "02_资产库/01_人物/CHAR-XIAOYAN-YOUNG-V2/reference.png",
+          "sha256": "1364375cdd9fc646b51b48e05d0726728d47313ea0c7afa97ffa01b7c8252931"
+        }
+      ],
+      "output_path": "raw/03.png",
+      "output_sha256": "9c304f26aac1ad94d09f0db3f4b784b82055bbc981ece089c8de16d6a69866d7",
+      "time": "2026-12-13",
+      "attempt": "R001",
+      "adopted": true
+    },
+    {
+      "page": 4,
+      "tool": "media.image_gen",
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "prompt": "Use the first image as the exact character reference for the protagonist: same 24-year-old Chinese young man, round youthful face, short fluffy black hair with uneven bangs and small upward tuft, no glasses, no beard, muted teal-green open overshirt with rolled sleeves over cream T-shirt, dark indigo jeans, white sneakers. Show him exactly once, exactly two arms and two hands. Hand-drawn colored-pencil comic illustration, fine pencil outlines, visible paper grain, warm muted colors, square composition, no text, no labels, no watermark, correct anatomy, hands and support. Scene: community rooftop vegetable garden walkway beside raised tomato planting beds. The protagonist leans slightly toward his friend with hands resting calmly, sincerely asking a question and listening. The 27-year-old friend in a straw hat, olive-green work shirt and beige trousers looks up surprised and touched; a woven basket of red tomatoes sits on the ground by his feet. Neither stands on the planting beds.",
+      "input_refs": [
+        {
+          "path": "02_资产库/01_人物/CHAR-XIAOYAN-YOUNG-V2/reference.png",
+          "sha256": "1364375cdd9fc646b51b48e05d0726728d47313ea0c7afa97ffa01b7c8252931"
+        }
+      ],
+      "output_path": "raw/04.png",
+      "output_sha256": "79d6980bf695abb2e95049bccb4b8dc88d3184d4ec268a22aaff5b3d153d09c5",
+      "time": "2026-12-13",
+      "attempt": "R001",
+      "adopted": true
+    },
+    {
+      "page": 5,
+      "tool": "media.image_gen",
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "prompt": "Use the first image as the exact character reference for the protagonist: same 24-year-old Chinese young man, round youthful face, short fluffy black hair, teal-green open overshirt with rolled sleeves over cream T-shirt, dark indigo jeans, white sneakers. Use the second image as scene and friend reference: same rooftop garden, same 27-year-old friend in straw hat, olive-green work shirt and beige trousers, same woven basket of red tomatoes. Hand-drawn colored-pencil comic illustration, fine pencil outlines, visible paper grain, warm muted colors, square composition, no text, no labels, no watermark, correct anatomy, hands and support. Scene: the friend crouches beside a raised tomato planting bed, pointing with one finger at the narrow drainage channel and damp dark soil along the bed edge while telling his story. The protagonist crouches beside him on the walkway, listening quietly with hands on his knees. Tomato vines grow inside the bed; neither kneels or stands on the planting bed.",
+      "input_refs": [
+        {
+          "path": "02_资产库/01_人物/CHAR-XIAOYAN-YOUNG-V2/reference.png",
+          "sha256": "1364375cdd9fc646b51b48e05d0726728d47313ea0c7afa97ffa01b7c8252931"
+        },
+        {
+          "path": "04_每日创作/2026-12-13/HXM-CLOUD-DOT-094/raw/01.png",
+          "sha256": "9738c9255a2b5ed30b037627b20408418ffe9b005cd6d92faf5aedb52d5f2e7c"
+        }
+      ],
+      "output_path": "raw/05.png",
+      "output_sha256": "307ac3fb8364fc17ee1fc83d3e1c1a8fdd6549ee2f2112ca484c44233fb85931",
+      "time": "2026-12-13",
+      "attempt": "R001",
+      "adopted": true
+    },
+    {
+      "page": 6,
+      "tool": "media.image_gen",
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "prompt": "Use the first image as the exact character reference for the protagonist: same 24-year-old Chinese young man, round youthful face, short fluffy black hair, teal-green open overshirt with rolled sleeves over cream T-shirt, dark indigo jeans, white sneakers. Use the second image as scene and friend reference: same rooftop garden, same 27-year-old friend in straw hat, olive-green work shirt and beige trousers, same woven basket of red tomatoes. Hand-drawn colored-pencil comic illustration, fine pencil outlines, visible paper grain, warm muted colors, square composition, no text, no labels, no watermark, correct anatomy, hands and support. Scene: the friend stands beside a raised tomato planting bed gently holding a tomato vine stem with ripe red tomatoes, looking at it with quiet pride. The protagonist stands beside him nodding with a dawning, appreciative expression. The woven basket of red tomatoes sits on the walkway by their feet. Neither stands on the planting bed.",
+      "input_refs": [
+        {
+          "path": "02_资产库/01_人物/CHAR-XIAOYAN-YOUNG-V2/reference.png",
+          "sha256": "1364375cdd9fc646b51b48e05d0726728d47313ea0c7afa97ffa01b7c8252931"
+        },
+        {
+          "path": "04_每日创作/2026-12-13/HXM-CLOUD-DOT-094/raw/01.png",
+          "sha256": "9738c9255a2b5ed30b037627b20408418ffe9b005cd6d92faf5aedb52d5f2e7c"
+        }
+      ],
+      "output_path": "raw/06.png",
+      "output_sha256": "324785319f5dc05946abc20c1001d17cd5e2b8a077e2f4520b0e00780ba82a9c",
+      "time": "2026-12-13",
+      "attempt": "R001",
+      "adopted": true
+    },
+    {
+      "page": 7,
+      "tool": "media.image_gen",
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "prompt": "Use the first image as the exact character reference for the protagonist: same 24-year-old Chinese young man, round youthful face, short fluffy black hair, teal-green open overshirt with rolled sleeves over cream T-shirt, dark indigo jeans, white sneakers. Use the second image as scene and friend reference: same rooftop garden, same 27-year-old friend in straw hat, olive-green work shirt and beige trousers, same woven basket of red tomatoes. Hand-drawn colored-pencil comic illustration, fine pencil outlines, visible paper grain, warm muted colors, square composition, no text, no labels, no watermark, correct anatomy, hands and support. Scene: both sit facing each other on low wooden crates at the edge of the rooftop garden walkway, the woven basket of red tomatoes on the ground between them. The protagonist tells his own story with a small modest hand gesture; the friend listens relaxed, nodding and smiling. Raised tomato beds behind them.",
+      "input_refs": [
+        {
+          "path": "02_资产库/01_人物/CHAR-XIAOYAN-YOUNG-V2/reference.png",
+          "sha256": "1364375cdd9fc646b51b48e05d0726728d47313ea0c7afa97ffa01b7c8252931"
+        },
+        {
+          "path": "04_每日创作/2026-12-13/HXM-CLOUD-DOT-094/raw/01.png",
+          "sha256": "9738c9255a2b5ed30b037627b20408418ffe9b005cd6d92faf5aedb52d5f2e7c"
+        }
+      ],
+      "output_path": "raw/07.png",
+      "output_sha256": "c2d4c9e290e51155bbb3ad53713a1f5a164124bfec92415575280277efb87fe3",
+      "time": "2026-12-13",
+      "attempt": "R001",
+      "adopted": true
+    },
+    {
+      "page": 8,
+      "tool": "media.image_gen",
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "prompt": "Use the first image as the exact character reference for the protagonist: same 24-year-old Chinese young man, round youthful face, short fluffy black hair, teal-green open overshirt with rolled sleeves over cream T-shirt, dark indigo jeans, white sneakers. Use the second image as scene and friend reference: same 27-year-old friend in straw hat, olive-green work shirt and beige trousers, same woven basket of red tomatoes. Hand-drawn colored-pencil comic illustration, fine pencil outlines, visible paper grain, warm muted colors, square composition, no text, no labels, no watermark, correct anatomy, hands and support. Scene: outdoor wash sink at the edge of the rooftop garden. Both stand side by side rinsing red tomatoes under a gentle stream of water from a faucet into a metal colander in the sink, chatting and laughing together. The woven basket sits on the counter beside the sink. Water falls only onto the tomatoes in the colander.",
+      "input_refs": [
+        {
+          "path": "02_资产库/01_人物/CHAR-XIAOYAN-YOUNG-V2/reference.png",
+          "sha256": "1364375cdd9fc646b51b48e05d0726728d47313ea0c7afa97ffa01b7c8252931"
+        },
+        {
+          "path": "04_每日创作/2026-12-13/HXM-CLOUD-DOT-094/raw/01.png",
+          "sha256": "9738c9255a2b5ed30b037627b20408418ffe9b005cd6d92faf5aedb52d5f2e7c"
+        }
+      ],
+      "output_path": "raw/08.png",
+      "output_sha256": "596874e8c071cd3bb4af06835641e0123cd78525b761a3277a0a5d9c04e69cea",
+      "time": "2026-12-13",
+      "attempt": "R001",
+      "adopted": true
+    },
+    {
+      "page": 9,
+      "tool": "media.image_gen",
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "prompt": "Use the first image as the exact character reference for the protagonist: same 24-year-old Chinese young man, round youthful face, short fluffy black hair, teal-green open overshirt with rolled sleeves over cream T-shirt, dark indigo jeans, white sneakers. Use the second image as scene and friend reference: same 27-year-old friend in straw hat, olive-green work shirt and beige trousers, same woven basket of red tomatoes. Hand-drawn colored-pencil comic illustration, fine pencil outlines, visible paper grain, warm muted colors, square composition, no text, no labels, no watermark, correct anatomy, hands and support. Scene: early evening porch steps beside the rooftop garden, warm sunset light. Both sit side by side on the steps sharing and eating red tomatoes, each holding one tomato, the woven basket of tomatoes beside them on the step. Relaxed, content expressions, looking toward the warm sky. Peaceful closing scene.",
+      "input_refs": [
+        {
+          "path": "02_资产库/01_人物/CHAR-XIAOYAN-YOUNG-V2/reference.png",
+          "sha256": "1364375cdd9fc646b51b48e05d0726728d47313ea0c7afa97ffa01b7c8252931"
+        },
+        {
+          "path": "04_每日创作/2026-12-13/HXM-CLOUD-DOT-094/raw/01.png",
+          "sha256": "9738c9255a2b5ed30b037627b20408418ffe9b005cd6d92faf5aedb52d5f2e7c"
+        }
+      ],
+      "output_path": "raw/09.png",
+      "output_sha256": "5e8fd12a3d52f7cf8448e038c8fa43d3b3fff4cb47e1ac6c8e977e5901ce8e10",
+      "time": "2026-12-13",
+      "attempt": "R001",
+      "adopted": true
+    }
+  ]
+}

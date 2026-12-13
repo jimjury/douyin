@@ -1,0 +1,164 @@
+{
+  "status": "passed",
+  "actual_images_viewed": true,
+  "plan_sha256": "02eab0dd6c8d2a7362f6704f33127eed97c06041ae4a0a4543752732ea1592b1",
+  "manifest_sha256": "5f8aa14c042c2e45cd8f178f820b6aec0fb256bed3aa0a6790e5d608ba50b050",
+  "pages": [
+    {
+      "page": 1,
+      "sha256": "8a9179430326bf28b5d7dda40c4b45d31c13da83a2a75cfe330d797b79590f64",
+      "observation": "青年绕长椅踱步，右手垂握熄屏手机、左手伸进口袋，墙面四框依次红枫、绿叶、蕨、银杏，绕圈无处安放可见。",
+      "physical_evidence": "双脚一前一后落地，手机单手握持，恰好一部手机四只标本框，长椅腿落地。"
+    },
+    {
+      "page": 2,
+      "sha256": "f653cb03c5921156467a1a20e8dd0ce816692281c5f4db9a885ede4073e24711",
+      "observation": "青年停在长椅前，右手半抬熄屏手机停住低头看，左手垂放，四框顺序与第1页一致，空白没去处可见。",
+      "physical_evidence": "双脚落地，手机握持正常，四框红枫绿叶蕨银杏顺序延续，空长椅在后。"
+    },
+    {
+      "page": 3,
+      "sha256": "adc1a41e01c7c4b95ee741b06e519849439cfa4c476f58941f101b0fb78bb211",
+      "observation": "青年坐长椅边缘双手垂在两膝之间，一脚跟抬起脚尖点地，熄屏手机面朝下放左侧椅面，茫然望向标本框。",
+      "physical_evidence": "坐面承重正常，手机平放椅面，恰好一部手机，四框顺序与前两页一致。"
+    },
+    {
+      "page": 4,
+      "sha256": "bc178334f4dde09d58028ac94494c888cf0240ff73bf38dc2936ef1cbe983aca",
+      "observation": "青年站拼色台前，左手把手机放进肩上托特包，右手触向四色方片托盘，准备替代活动可见。",
+      "physical_evidence": "双脚落地，手机半入包口，托盘平放台面，圆凳在旁支撑正常。"
+    },
+    {
+      "page": 5,
+      "sha256": "bdca7b81112bedf1baa0f6a4cb8f3f718a8293745f369092bf4c89fee9c8981d",
+      "observation": "青年坐圆凳双手把四色方片分堆，托特包放脚边地面，无计时无评分物，入口低可见。",
+      "physical_evidence": "凳子承重双脚落地，方片平放台面分四堆，托盘在台面右侧。"
+    },
+    {
+      "page": 6,
+      "sha256": "a7ea10ecaf9dee5c2affd2f605eeadd09ececb112813567cfb716f38058e66eb",
+      "observation": "过肩近景青年右手捏青绿方片放入托盘拼色面，左手扶托盘边，专注放松，颜色一块块对上可见。",
+      "physical_evidence": "手指捏片无穿模，托盘平放台面，四色方片在托盘内。"
+    },
+    {
+      "page": 7,
+      "sha256": "4d68c07716f71d0167773575fa3735b6107b34e29c6f0490af8ba919c9958576",
+      "observation": "青年双手离开托盘搭台边笑着看拼色面，其中一片陶土红方片明显拼歪未重拼，托特包在脚边。",
+      "physical_evidence": "双脚落地坐姿承重，歪片在托盘内，双手与托盘无接触。"
+    },
+    {
+      "page": 8,
+      "sha256": "31f75f0183aff8a16309d5d05ba2a463103763b480fd662f3d7f429c5845e79e",
+      "observation": "青年躺靠躺椅闭眼双手交叠腹部，条纹靠垫在头后，木格凉棚条纹光影，托特包在躺椅旁地面。",
+      "physical_evidence": "躺椅承重全身，腿伸直由椅面支撑，凉棚顶在上方，无菜圃种植箱。"
+    },
+    {
+      "page": 9,
+      "sha256": "c577d87a6ec96795921f627cee1063802c54b5431bfdab8a0395b2f92f5ca342",
+      "observation": "青年坐躺椅睁眼望树冠微笑，双手放膝上，拼色托盘在身旁小几上歪片仍在，托特包脚边手机未拿出。",
+      "physical_evidence": "双脚落地坐姿承重，托盘平放小几，凉棚与条纹靠垫与第8页一致。"
+    }
+  ],
+  "transitions": [
+    {
+      "from": 1,
+      "to": 2,
+      "observation": "绕圈踱步转停步半抬手机：空白没准备去处。人物衣着、四框顺序与手机延续一致。"
+    },
+    {
+      "from": 2,
+      "to": 3,
+      "observation": "半抬手机转坐长椅抖脚：只禁止不等于学会休息。手机由手持转面朝下放椅面，四框顺序一致。"
+    },
+    {
+      "from": 3,
+      "to": 4,
+      "observation": "标本区转拼色台：手机入包、伸手拿托盘，准备替代活动。跨景因果明确。"
+    },
+    {
+      "from": 4,
+      "to": 5,
+      "observation": "站台前准备转坐下分色：入口够低。托特包由肩上转脚边地面，托盘延续。"
+    },
+    {
+      "from": 5,
+      "to": 6,
+      "observation": "分色转过肩拼面：颜色一块块对上。同一托盘同一四色方片。"
+    },
+    {
+      "from": 6,
+      "to": 7,
+      "observation": "拼面转双手离台看歪片：休息不是考核。同一托盘，歪片保留。"
+    },
+    {
+      "from": 7,
+      "to": 8,
+      "observation": "拼色台转有顶晒台躺椅闭眼：什么也不完成。托特包随身到晒台，手机仍在包内。"
+    },
+    {
+      "from": 8,
+      "to": 9,
+      "observation": "闭眼躺靠转坐起望树冠：给空白留喜欢的去处。同一凉棚躺椅，托盘到小几歪片仍在。"
+    }
+  ],
+  "criteria": {
+    "depth": {
+      "status": "passed",
+      "evidence": "空白没准备去处、十分钟能开始不用交成绩、拼歪不重来、晒台什么也不完成在正文和画面均可见。"
+    },
+    "hook": {
+      "status": "passed",
+      "evidence": "首图绕长椅踱步手伸口袋加熄屏手机，放下后无处安放具体可见。"
+    },
+    "payoff": {
+      "status": "passed",
+      "evidence": "末页坐晒台望树冠、拼色托盘在旁歪片仍在，先给空白留喜欢的去处由第4-8页支撑。"
+    },
+    "anatomy": {
+      "status": "passed",
+      "evidence": "逐页脸手正常，无多手多指，站姿坐姿躺姿承重与视线指向合理。"
+    },
+    "physical": {
+      "status": "passed",
+      "evidence": "手机握持入包平放合理，方片托盘台面支撑，躺椅承重，无悬空穿模，无饮水盆当坐凳。"
+    },
+    "continuity": {
+      "status": "passed",
+      "evidence": "青绿开襟青年单人全篇一致；标本四框红枫绿叶蕨银杏顺序第1-3页一致；手机第4页入包后不再露出；托盘歪片第7与第9页延续。"
+    },
+    "typography": {
+      "status": "passed",
+      "evidence": "9页文案逐字无误，横图方图整幅适配未裁切关键物，无内部人物名。"
+    },
+    "novelty": {
+      "status": "passed",
+      "evidence": "植物标本观赏区、拼色台四色方片、有顶晒台凉棚躺椅载体与最近5期屋顶菜圃故事墙排演区手鼓圆场纪念品展不同。"
+    }
+  },
+  "defects": [
+    {
+      "id": "D1",
+      "page": 2,
+      "description": "R001标本四框叶形顺序与第1页不一致（银杏蕨绿叶圆叶）。",
+      "status": "closed",
+      "resolution": "未采用，R002传入第1页场景参考锁定红枫绿叶蕨银杏顺序实看通过，R001留runs/。"
+    },
+    {
+      "id": "D2",
+      "page": 3,
+      "description": "R001标本四框叶形与第1页不一致（蕨绿叶圆叶柳叶）。",
+      "status": "closed",
+      "resolution": "未采用，R002四框顺序与第1页一致实看通过，R001留runs/。"
+    },
+    {
+      "id": "D3",
+      "page": 6,
+      "description": "拼色面为方格拼色而非原策划叶片形图案。",
+      "status": "closed",
+      "resolution": "实看方格拼色与文案颜色一块块对上相符，plan场景描述已据实改为方格拼色面后重渲染复审。"
+    }
+  ],
+  "platform_preview": "pending",
+  "music_audition": "pending",
+  "published": false
+}
