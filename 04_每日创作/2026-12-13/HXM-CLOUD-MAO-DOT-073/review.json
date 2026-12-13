@@ -1,0 +1,142 @@
+{
+  "status": "passed",
+  "actual_images_viewed": true,
+  "plan_sha256": "6a0aeb68f82e25b3e4304c5fec81932ae2b9ec9d33af009f4d85387bb37d9855",
+  "pages": [
+    {
+      "page": 1,
+      "sha256": "6215509356baa52030728b8a22207b8d0a709b1370a3d13cc259c9f8067cd814",
+      "observation": "大棚门紧闭挂空白牌、主角摊手轻松、同伴抱芽苗盘眼圈发红，钩子与文案一致。",
+      "physical_evidence": "主角一手摊开一手垂下双脚落泥地；同伴双手托盘底、低头望盘。"
+    },
+    {
+      "page": 2,
+      "sha256": "3dc47c6ac9e8fde174aadd5471986c0a62079f5a6fc674dcd5cc74c3e2a80c6d",
+      "observation": "长桌上嫩绿芽苗盘与土袋、两人神情认真难过，损失具体可见。",
+      "physical_evidence": "主角双手扶盘两侧俯身；同伴一手扶土袋一手垂下，双脚支撑。"
+    },
+    {
+      "page": 3,
+      "sha256": "786a69a83f57c51139127d7e4de8820f1b075dd69ffb703bb95caf546fb9825d",
+      "observation": "蹲暂存架前指嫩绿与枯黄两盘讲述、同伴双手相握倾听，判断落地。",
+      "physical_evidence": "蹲姿双脚平贴地面、膝髋协调；手指指向育苗盘，视线对同伴。"
+    },
+    {
+      "page": 4,
+      "sha256": "21cf46298bb95ff4f4e4726b0ec53083081ed76f0259317e641b3354985f0939",
+      "observation": "嫩绿盘放上暂存架、枯黄盘端向堆肥桶、浇水壶在架边，补救与承认同屏。",
+      "physical_evidence": "两人双手端盘、盘面水平；双脚落干地，视线各落手中盘。"
+    },
+    {
+      "page": 5,
+      "sha256": "13b4532dfb0a0e397f0184aa7235b57297ac071854437f1305e4458848df1981",
+      "observation": "双手举大棚与小桌两张方案卡、同伴托腮指小桌卡，征得同意可见。",
+      "physical_evidence": "双手各握卡下沿、卡面朝同伴；同伴一手托腮一手指卡。"
+    },
+    {
+      "page": 6,
+      "sha256": "464f8d5eb057d2b37f1742d3b33c28c5d317b44363cd30e0fabeffbe6f77d54a",
+      "observation": "扶棚柱举深青实心圆许可卡、同伴抱育苗灯条、桌上两只空盘，许可资源齐备。",
+      "physical_evidence": "一手握棚柱一手举卡；同伴双手握灯条，空盘叠放桌上。"
+    },
+    {
+      "page": 7,
+      "sha256": "a764bc3945013c3876b7e3bae35d87dd141d847b9fdf705bffa7c6ce0c895bf7",
+      "observation": "遮阴棚小桌两盘长高芽苗、棚顶灯条、桌角太阳日历，一周后小课成立。",
+      "physical_evidence": "两人分站桌侧扶盘、双脚落干地；灯条双绳悬挂棚顶。"
+    },
+    {
+      "page": 8,
+      "sha256": "cf29d5f6da0fa376095e1e220cf371238f502efbeb91469423847393dffa890f",
+      "observation": "坐木箱捧深青书讲述、同伴倾听，背景暂存架长高芽苗，来源意译页。",
+      "physical_evidence": "坐姿臀落木箱双脚平贴地面；双手捧书，视线对同伴。"
+    },
+    {
+      "page": 9,
+      "sha256": "ea98af00b49ae29bf6d76d15e659923d0ebfefffd687d46fb67ca49f80ffa697",
+      "observation": "端长高嫩绿盘与端枯黄盘相对、堆肥桶在侧、两人释然，边界兑现同屏。",
+      "physical_evidence": "两人双手托盘相对站立、双脚支撑；视线彼此相对。"
+    }
+  ],
+  "transitions": [
+    {
+      "from": 1,
+      "to": 2,
+      "observation": "取消现场转长桌细看芽苗与土袋，情绪由轻松转认真。"
+    },
+    {
+      "from": 2,
+      "to": 3,
+      "observation": "损失具体化转蹲架前分清能救与不能救。"
+    },
+    {
+      "from": 3,
+      "to": 4,
+      "observation": "判断转行动：嫩绿上架、枯黄向堆肥桶。"
+    },
+    {
+      "from": 4,
+      "to": 5,
+      "observation": "处理损失转举方案卡征得同意。"
+    },
+    {
+      "from": 5,
+      "to": 6,
+      "observation": "同意转许可卡、灯条与新盘补齐。"
+    },
+    {
+      "from": 6,
+      "to": 7,
+      "observation": "条件齐备转一周后遮阴棚小课，灯条已挂棚顶。"
+    },
+    {
+      "from": 7,
+      "to": 8,
+      "observation": "小课结果转坐箱讲述来源，芽苗长高延续。"
+    },
+    {
+      "from": 8,
+      "to": 9,
+      "observation": "来源判断转端嫩绿与枯黄两盘相对收束。"
+    }
+  ],
+  "criteria": {
+    "depth": {
+      "status": "passed",
+      "evidence": "第2页损失具体化、第4页救苗与枯盘对照、第5页同意、第6页许可资源、第7页一周后结果，机制由画面证据支撑。"
+    },
+    "hook": {
+      "status": "passed",
+      "evidence": "首图育苗日取消我说说不定是好事、同伴抱盘难过，事件与代价同屏，与选定钩子A一致。"
+    },
+    "payoff": {
+      "status": "passed",
+      "evidence": "末页有些损失补不回、先说清损失再问什么条件能让它转向，兑现首图那句好事。"
+    },
+    "anatomy": {
+      "status": "passed",
+      "evidence": "逐页头颈肩臂躯干骨盆膝脚朝向协调，蹲姿坐姿支撑合理，详见mao_pose_review七项。"
+    },
+    "physical": {
+      "status": "passed",
+      "evidence": "双脚支撑、手物接触、盘面水平、灯条悬挂、木箱承坐均合理，无穿模悬浮。"
+    },
+    "continuity": {
+      "status": "passed",
+      "evidence": "浅灰育苗盘嫩绿与枯黄两状态贯穿3/4/9，土袋1/2、暂存架3/4/8/9、灯条6/7、遮阴棚5/6/7身份一致；时间由第7页一周后与日历标明，未获许可场地未开放。"
+    },
+    "typography": {
+      "status": "passed",
+      "evidence": "9页文字逐字核对与plan一致，Yozai72号、末行青绿、细框与画小漫落款统一，无内部人物名，图内无文字数字。"
+    },
+    "novelty": {
+      "status": "passed",
+      "evidence": "社区苗圃育苗取消、暂存架救苗、遮阴棚小课动作链，避开最近5期图书流转点、取件驿站、小食堂岛台、文艺空间分区、市集帆船展与导向牌。"
+    }
+  },
+  "defects": [],
+  "platform_preview": "pending",
+  "music_audition": "pending",
+  "published": false,
+  "manifest_sha256": "9e8c8b9dd86d306643c857a83ae8c2f882cef2cf3ff87a601c6a161d9db9b344"
+}
