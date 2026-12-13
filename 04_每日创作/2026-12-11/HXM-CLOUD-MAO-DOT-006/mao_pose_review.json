@@ -1,0 +1,95 @@
+{
+  "status": "passed",
+  "manifest_sha256": "5d9e7bdfdc04a1b8fa27a75cf98b57ab3031ec1a6b6e6610eb8ce080c876f48a",
+  "pages": [
+    {
+      "page": 1,
+      "sha256": "1092bfe5492e8cde9841c39090a9391f50822bf7b51238470dd35b83ff90dd05",
+      "head_neck": "向托盘方向略低头，肩颈没有反转",
+      "shoulders_arms": "双肩和两垂臂自然相接，腕下有间隙",
+      "torso_pelvis": "胸和骨盆同向偏桌，双腿支撑重心",
+      "knees_feet": "两膝伸直但不反弯，鞋尖分别向前和向桌",
+      "ground_support": "鞋底和桌脚均贴灰水磨地",
+      "hand_object_contact": "双手空置、放在腿侧未与桌相接",
+      "gaze_object_orientation": "眼睛朝桌和空盘，不朝窗外"
+    },
+    {
+      "page": 2,
+      "sha256": "4a2bc3f81ed4a4265ee3d327f2c34dd00f516cd2c4f6b99079ea97c61067dcfb",
+      "head_neck": "两人坐姿互相略转头，颈肩接合",
+      "shoulders_arms": "同伴一前臂抬开，另一落自己腿；青年上臂自然垂",
+      "torso_pelvis": "两人胯有圆凳托，躯干略相向",
+      "knees_feet": "四膝分别屈曲，内外鞋尖随各自腿向",
+      "ground_support": "四鞋平触同一块干地，两个凳子都有脚",
+      "hand_object_contact": "同伴掌心朝上作叙述而不递卡，其余手落本人腿",
+      "gaze_object_orientation": "双人对视，未伸手去拿空盘"
+    },
+    {
+      "page": 3,
+      "sha256": "966068592b0bf9918feab95a5831bfecba9a813121c6f8344140f010192e5993",
+      "head_neck": "本页是静物图，没有人体可供检查",
+      "shoulders_arms": "本页是静物图，没有人体可供检查",
+      "torso_pelvis": "本页是静物图，没有人体可供检查",
+      "knees_feet": "本页是静物图，没有人体可供检查",
+      "ground_support": "闭蓝黑册、带孔盒、两片布样都有沿底投影",
+      "hand_object_contact": "无人手，样片平铺且不叠入盒内",
+      "gaze_object_orientation": "左册右盒，下方两个相邻样色凸显类别差异"
+    },
+    {
+      "page": 4,
+      "sha256": "e03125df9cacf2d743092f28d01dabc026e845c622710fe11f9b7626547f00fa",
+      "head_neck": "本页是静物图，没有人体可供检查",
+      "shoulders_arms": "本页是静物图，没有人体可供检查",
+      "torso_pelvis": "本页是静物图，没有人体可供检查",
+      "knees_feet": "本页是静物图，没有人体可供检查",
+      "ground_support": "票纸与压条均落同一木面",
+      "hand_object_contact": "无人手；压条压上边，两图标不相碰",
+      "gaze_object_orientation": "册和盒的图标分别画在各自纸条，不画名签"
+    },
+    {
+      "page": 5,
+      "sha256": "af9b6d4bfe27aceb63b1a6d5a92bdffac015ea50c0b561b0c3c0a0ff61f27fd2",
+      "head_neck": "本页是静物图，没有人体可供检查",
+      "shoulders_arms": "本页是静物图，没有人体可供检查",
+      "torso_pelvis": "本页是静物图，没有人体可供检查",
+      "knees_feet": "本页是静物图，没有人体可供检查",
+      "ground_support": "册和托盘落木面，牌贴盒底、盒盖有铰位",
+      "hand_object_contact": "无人手；两张浅橙卡彼此分开",
+      "gaze_object_orientation": "册在左闭合，打开的盒在右，盖起向后"
+    },
+    {
+      "page": 6,
+      "sha256": "5cdd9af1511f8bfc3e81f71d90232e8908dcb60cd8ba2ed9b79ea736ddc092d2",
+      "head_neck": "青年低头向册、同伴正面偏左，颈部转度与肩相合",
+      "shoulders_arms": "青年一臂伸到纸页而另一掌撑边；同伴双肘弯承盒",
+      "torso_pelvis": "青年在桌左边微前俯，女同伴胯在桌外直立",
+      "knees_feet": "青年后鞋与靠前腿中间有桌腿遮挡，鞋头与后跟可辨；另一鞋和同伴双鞋鞋底全见",
+      "ground_support": "四脚落干地，桌脚独立承台，盒重由两手承担",
+      "hand_object_contact": "青年手掌分压纸页、桌边；同伴左右手分别托盒底两侧，不穿盒壁",
+      "gaze_object_orientation": "青年垂目朝册，开本正对使用者；同伴侧视交流，托盘仍空"
+    },
+    {
+      "page": 7,
+      "sha256": "b339c53a7fe086617d8f8ae7902618ffc218760d28f928c0a40683f154e72b1e",
+      "head_neck": "本页是静物图，没有人体可供检查",
+      "shoulders_arms": "本页是静物图，没有人体可供检查",
+      "torso_pelvis": "本页是静物图，没有人体可供检查",
+      "knees_feet": "本页是静物图，没有人体可供检查",
+      "ground_support": "书封与纸夹各自靠蓝布，页脊自然展开",
+      "hand_object_contact": "无人的手，夹子未夹到不存在的纸",
+      "gaze_object_orientation": "空白打开的书不代替原著扫描件"
+    },
+    {
+      "page": 8,
+      "sha256": "06d2e31d41b6f20c9dbda55612850cf69d9c63f5a9e71a14c0b12b32ed97a7dd",
+      "head_neck": "本页是静物图，没有人体可供检查",
+      "shoulders_arms": "本页是静物图，没有人体可供检查",
+      "torso_pelvis": "本页是静物图，没有人体可供检查",
+      "knees_feet": "本页是静物图，没有人体可供检查",
+      "ground_support": "绿箱和低凳均受干水磨地支持，书落箱底",
+      "hand_object_contact": "无人手，单张预约卡完整放灰凳台面",
+      "gaze_object_orientation": "三种书脊在一只竖纹绿箱，灰凳与绿箱不触碰"
+    }
+  ],
+  "scope": "逐页看实际最终成图，静物据实注明。"
+}

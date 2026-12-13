@@ -1,0 +1,29 @@
+{
+  "page": 5,
+  "attempt": "R001",
+  "tool": "image_gen.imagegen",
+  "prompt": "Exactly SQUARE 1:1, authentic colored-pencil paint on paper, cool slate gray-blue worktop and light buff wood, quiet mauve lavender folded paper. Entirely unlettered, no digits or brand. Exactly THREE open mauve envelopes from image 1, now visibly sorted. In one shallow pale gray-blue wooden tray, placed left side, exactly TWO small same-size envelopes with clearly OPEN flaps side by side, no seals. In another separate shallow dusty bone tray to right, exactly ONE large envelope with OPEN flap, no seals. Keep the two trays separate with a small diagonal gap and held on the gray-blue table. Protagonist's one ochre sleeve and one natural adult cartoon hand coming from upper edge near the outer lip (not blocking envelopes), lifting nothing; this girl's shape is only standardized main adult hand from exact character reference 2, no extra people or body parts. Wood lips under groups and different sizes easy to distinguish. No other objects, finished output board of two is outside crop. Count must be 2 and 1, total 3, and all open.",
+  "input_refs": [
+    {
+      "path": "04_每日创作/2026-12-11/HXM-CLOUD-MAO-DOT-018/runs/R001/01-output.png",
+      "sha256": "34b0edd7d140d2a08a3e78b11e8ffe285130e0ce86e0a1803f85d8a01e89fcd5"
+    },
+    {
+      "path": "09_系列/毛选解读_卡通青年/02_资产/人物/CHAR-XIAOHE-CARTOON-V1/reference.png",
+      "sha256": "ef04419f6c26081269bc72eb954b0fd40f24e4783cbc42e46c7b3e7d9794381f"
+    }
+  ],
+  "model": null,
+  "seed": null,
+  "task_id": null,
+  "called_at_utc": "2026-12-12T08:51:05.655Z",
+  "adopted": true,
+  "result": "output_received",
+  "output_path": "runs/R001/05-output.png",
+  "output_sha256": "2d84580340d7c9ce93d0316ecbc6f3647de6f6ed6f1bb85b877eeab742f1f15e",
+  "output_pixel_size": [
+    1254,
+    1254
+  ],
+  "first_preview_observation": "灰浅托两小开、浅木托一大开。黄色袖只用一手扶托唇，尺寸由视觉区分不是靠数字标。"
+}

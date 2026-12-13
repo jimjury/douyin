@@ -1,0 +1,343 @@
+{
+  "id": "HXM-CLOUD-MAO-DOT-007",
+  "title": "开始试之前，我先写下什么会让我改变判断",
+  "source_topic_id": "MAO-DOT-007",
+  "status": "draft",
+  "editorial": {
+    "topic_key": "MAO-DOT-007",
+    "reader_problem": "用事后解释回避真正改判断。",
+    "central_claim": "试前定下可观察的反例和判断规则，得到结果之后对照原规则。",
+    "mechanism": "当结果出来后才挑说法，无论弯不弯都可解释成有利。提前确定两纸片和绿线这两个可核条件，保留失败证据并为下一轮另设预期。",
+    "transfer": "选复习办法之前拿出两组难度接近的小题，先写下如果同类错题增多就换方法；测试后按原指标，而非按熟悉感选择。",
+    "boundary": "纸桥和纸片只为原创虚构的低风险桌面展示，不指导承重，也不由一次生活试验推广为一般结论。",
+    "content_positioning": {
+      "primary_pillar": "阅读与经典启发",
+      "growth_problem": "两个相反结果都被说成支持，露出判断没法被推翻的问题。",
+      "reader_change": "试前定下可观察的反例和判断规则，得到结果之后对照原规则。",
+      "positive_value_evidence": "旧记载不动，折过的样纸走另一轮。"
+    },
+    "tag_selection": [
+      {
+        "tag": "毛选",
+        "evidence": "第7页明确原创应用和出处。"
+      },
+      {
+        "tag": "做事方法",
+        "evidence": "第5、6页保留反例和独立新轮。"
+      }
+    ]
+  },
+  "scenes": [
+    {
+      "id": "A",
+      "world": "橘砖工艺台、乳白洞洞板、橄榄边，重复用两靛紫座、绿线板和一张纸桥。"
+    },
+    {
+      "id": "B",
+      "world": "无人的虚线假设截面，不作为实测。"
+    },
+    {
+      "id": "C",
+      "world": "米灰布面上的中性书源，不是实际史料。"
+    },
+    {
+      "id": "D",
+      "world": "暮蓝的学习角、两组题卡和一张事前记录纸。"
+    }
+  ],
+  "props": [
+    {
+      "id": "paper",
+      "identity": "单张象牙纸，跨两座"
+    },
+    {
+      "id": "support",
+      "identity": "两颗靛紫方座"
+    },
+    {
+      "id": "criterion",
+      "identity": "独立乳白板上的唯一绿色横带"
+    },
+    {
+      "id": "loading",
+      "identity": "两个超轻橙色纸圆片"
+    },
+    {
+      "id": "revision",
+      "identity": "夹住旧黄边、打开独立新笔记"
+    },
+    {
+      "id": "book",
+      "identity": "空气感中性书源无字开本"
+    },
+    {
+      "id": "transfer",
+      "identity": "两组不同颜色复习卡，一张空白记录纸"
+    }
+  ],
+  "pages": [
+    {
+      "page": 1,
+      "lines": [
+        "桥弯了，我说它有弹性。",
+        "没弯，我又说它真结实。",
+        "怎样才算我猜错？"
+      ],
+      "scene_id": "A",
+      "scene": "A 工作台低侧：人物站左，两脚落橘地砖，伸左手的掌在台边停住，右手自然放侧；按恰好越线的纸弧给出问题，旁边无多余纸桥。",
+      "protagonist_visible": true,
+      "reader_gain": "两个相反结果都被说成支持，露出判断没法被推翻的问题。",
+      "next_reason": "何时承认这一轮不支持？",
+      "deletion_cost": "只剩抽象劝人客观。"
+    },
+    {
+      "page": 2,
+      "lines": [
+        "试之前，我写的是：",
+        "放上两片纸圆片，",
+        "纸桥的中间不低过绿线。"
+      ],
+      "scene_id": "A",
+      "scene": "A 俯近台面：只见绿基准带、两只靛紫方块、未受力的一张平纸桥和待用两圆片。绿带在后竖展板上可读，两片均由浅托盘承托，不承诺纸桥强度。",
+      "protagonist_visible": false,
+      "reader_gain": "试前定两片同样的轻纸圆片，纸桥中线不低过绿带。",
+      "next_reason": "什么情形算这次不支持？",
+      "deletion_cost": "无法知道判据是否试后才想。"
+    },
+    {
+      "page": 3,
+      "lines": [
+        "只要低过那条线，",
+        "这次就不支持",
+        "我原来那个判断。"
+      ],
+      "scene_id": "B",
+      "scene": "B 一图示意：一个侧向假设截面，虚线绘出垂下片的临时影像，实线只一条浅绿；不用文字、箭头或其他纸圆片冒充试验结果。",
+      "protagonist_visible": false,
+      "reader_gain": "虚线预演中点越线的反例。",
+      "next_reason": "照原样放两片，避免临时改条件。",
+      "deletion_cost": "看不懂哪种具体结果可推翻。"
+    },
+    {
+      "page": 4,
+      "lines": [
+        "方座没换，距离也没动。",
+        "两片还放在正中，",
+        "只看原先那条线。"
+      ],
+      "scene_id": "A",
+      "scene": "A 人物主观近看：赭黄左袖，左手在放下第二片后离开，右手不入镜；绿基准带和两相同方块位置不变。保持台面独立受撑。",
+      "protagonist_visible": true,
+      "reader_gain": "同方座、原间距，放在正中。",
+      "next_reason": "到侧面看中点是否越过同一条线。",
+      "deletion_cost": "桥低了也可能只是临时换座。"
+    },
+    {
+      "page": 5,
+      "lines": [
+        "纸桥中间低过绿线了。",
+        "我留下这一笔，",
+        "不把它改写成“有弹性”。"
+      ],
+      "scene_id": "A",
+      "scene": "A 侧向证据：两方座之间的象牙纸条弯曲，其中心低过后方绿带，两片橘纸圆片彼此靠近且受纸面承托，不漂浮。",
+      "protagonist_visible": false,
+      "reader_gain": "纸弧中点低过绿线，结果写下来不改词。",
+      "next_reason": "旧预期落空，如何试下一版？",
+      "deletion_cost": "无法看到真正的反证和承认反例。"
+    },
+    {
+      "page": 6,
+      "lines": [
+        "我原本低估了弯曲。",
+        "想试折过的纸，",
+        "就另写一条新的预期。"
+      ],
+      "scene_id": "A",
+      "scene": "A 桌边夹页近景：旧记录黄边夹在原处，另有一张薄折纸和一页新单，人物右手翻新页但不压掉原页，不画修改了哪道物理承重公式。",
+      "protagonist_visible": true,
+      "reader_gain": "旧记载不动，折过的样纸走另一轮。",
+      "next_reason": "区分这套现代方法来自哪里。",
+      "deletion_cost": "结论停在气馁，没有下一步。"
+    },
+    {
+      "page": 7,
+      "lines": [
+        "《实践论》谈到，",
+        "预想要回到实践中检验。",
+        "画绿线是这个故事的做法。"
+      ],
+      "scene_id": "C",
+      "scene": "C 原著出处：灰米布上一本无正文的开本草稿，手不入镜，远离台面纸桥，避免像发现原著术语。",
+      "protagonist_visible": false,
+      "reader_gain": "原著处理认识与实践，绿线是本作例子。",
+      "next_reason": "带出足够明确的跨场景用法。",
+      "deletion_cost": "现代判据会被错认成原文。"
+    },
+    {
+      "page": 8,
+      "lines": [
+        "换成挑复习方法也一样：",
+        "先说哪种表现会让我改主意，",
+        "再做那一次小试。"
+      ],
+      "scene_id": "D",
+      "scene": "D 学习一角：两套单独封好的虚构回忆题卡和暮蓝窗光，画一张试前记录托在侧桌；不出现原场景靛紫桥座。",
+      "protagonist_visible": false,
+      "reader_gain": "选复习办法也先定怎样会改主意。",
+      "next_reason": "回答首屏的怎样才算猜错。",
+      "deletion_cost": "读者无法把方法用到自己身上。"
+    }
+  ],
+  "story_review": {
+    "status": "passed",
+    "manual_read": true,
+    "hook_candidates": [
+      {
+        "id": "A",
+        "lines": [
+          "桥弯了，我说它有弹性。",
+          "没弯，我又说它真结实。",
+          "怎样才算我猜错？"
+        ],
+        "why": "首屏把相反结果说成支持的做法具体演出来。"
+      },
+      {
+        "id": "B",
+        "lines": [
+          "试完才画那条线，",
+          "我当然能让结果",
+          "永远刚好过关。"
+        ],
+        "why": "直讲事后标准的漏洞，但没有把两套话放在一起。"
+      },
+      {
+        "id": "C",
+        "lines": [
+          "如果结果跟我想的相反，",
+          "我现在能说出",
+          "哪种表现算数吗？"
+        ],
+        "why": "反问可迁到许多情景，现场矛盾没有首选强。"
+      }
+    ],
+    "selected_hook_id": "A",
+    "beats": [
+      {
+        "page": 1,
+        "reader_gain": "两个相反结果都被说成支持，露出判断没法被推翻的问题。",
+        "next_reason": "何时承认这一轮不支持？",
+        "deletion_cost": "只剩抽象劝人客观。"
+      },
+      {
+        "page": 2,
+        "reader_gain": "试前定两片同样的轻纸圆片，纸桥中线不低过绿带。",
+        "next_reason": "什么情形算这次不支持？",
+        "deletion_cost": "无法知道判据是否试后才想。"
+      },
+      {
+        "page": 3,
+        "reader_gain": "虚线预演中点越线的反例。",
+        "next_reason": "照原样放两片，避免临时改条件。",
+        "deletion_cost": "看不懂哪种具体结果可推翻。"
+      },
+      {
+        "page": 4,
+        "reader_gain": "同方座、原间距，放在正中。",
+        "next_reason": "到侧面看中点是否越过同一条线。",
+        "deletion_cost": "桥低了也可能只是临时换座。"
+      },
+      {
+        "page": 5,
+        "reader_gain": "纸弧中点低过绿线，结果写下来不改词。",
+        "next_reason": "旧预期落空，如何试下一版？",
+        "deletion_cost": "无法看到真正的反证和承认反例。"
+      },
+      {
+        "page": 6,
+        "reader_gain": "旧记载不动，折过的样纸走另一轮。",
+        "next_reason": "区分这套现代方法来自哪里。",
+        "deletion_cost": "结论停在气馁，没有下一步。"
+      },
+      {
+        "page": 7,
+        "reader_gain": "原著处理认识与实践，绿线是本作例子。",
+        "next_reason": "带出足够明确的跨场景用法。",
+        "deletion_cost": "现代判据会被错认成原文。"
+      },
+      {
+        "page": 8,
+        "reader_gain": "选复习办法也先定怎样会改主意。",
+        "next_reason": "回答首屏的怎样才算猜错。",
+        "deletion_cost": "读者无法把方法用到自己身上。"
+      }
+    ],
+    "depth_review": {
+      "default_belief": "可靠的办法一定经得住试，但结果都可以用新解释圆回去。",
+      "mechanism": "当结果出来后才挑说法，无论弯不弯都可解释成有利。提前确定两纸片和绿线这两个可核条件，保留失败证据并为下一轮另设预期。",
+      "evidence_chain": [
+        {
+          "pages": [
+            2,
+            3,
+            4
+          ],
+          "observation": "规定同样的两纸片和绿线，说明越线是假设反例，放片时不移动方座。",
+          "inference": "在结果之前留下可重复的判断条件，看到不同结果才不取别的解释。"
+        },
+        {
+          "pages": [
+            5,
+            6
+          ],
+          "observation": "纸弧中央落线下，黄边卡保留，下一轮新开本。",
+          "inference": "只修掉原预期，不夸张地证明折纸方法有效。"
+        }
+      ],
+      "transfer_test": {
+        "different_context": "比较复习方法与一组新题",
+        "application": "选复习办法之前拿出两组难度接近的小题，先写下如果同类错题增多就换方法；测试后按原指标，而非按熟悉感选择。"
+      },
+      "boundary": "纸桥和纸片只为原创虚构的低风险桌面展示，不指导承重，也不由一次生活试验推广为一般结论。"
+    },
+    "page_budget": {
+      "page_count": 8,
+      "why_this_length": "一页挑战、两页固定假设检验、两页可读操作和反证、一页后续、一页出处和一页迁移。",
+      "merge_check": "把反证和保存放一页，把承认和设下一轮放另一页。",
+      "expansion_check": "不加纸桥教程、重复摆纸、更多题材或重复收束。"
+    }
+  },
+  "published": false,
+  "visual_world": {
+    "world_key": "ORANGE_CRAFT_WALL_AND_MINT_PAPER_BRIDGE",
+    "event_key": "PREDECLARE_EVIDENCE_THAT_CHANGES_JUDGMENT",
+    "primary_setting": "橘砖工艺台、乳白洞洞板、橄榄边，重复用两靛紫座、绿线板和一张纸桥。",
+    "core_props": [
+      "单张象牙纸，跨两座",
+      "两颗靛紫方座",
+      "独立乳白板上的唯一绿色横带",
+      "两个超轻橙色纸圆片"
+    ],
+    "composition_signatures": [
+      "A 工作台低侧",
+      "A 俯近台面",
+      "B 一图示意",
+      "A 人物主观近看",
+      "A 侧向证据",
+      "A 桌边夹页近景",
+      "C 原著出处",
+      "D 学习一角"
+    ]
+  },
+  "series_id": "HXM-MAO-CARTOON-V1",
+  "character_id": "CHAR-XIAOHE-CARTOON-V1",
+  "narrative_mode": "multi_scene_explanatory_visual_metaphors",
+  "primary_source": {
+    "id": "S02",
+    "title": "实践论",
+    "url": "https://www.marxists.org/chinese/maozedong/marxist.org-chinese-mao-193707.htm",
+    "volume": 1,
+    "date": "1937-07",
+    "locator": "预想与实践结果的比较"
+  }
+}

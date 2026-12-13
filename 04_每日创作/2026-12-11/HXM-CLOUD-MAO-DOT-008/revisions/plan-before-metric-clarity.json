@@ -1,0 +1,339 @@
+{
+  "id": "HXM-CLOUD-MAO-DOT-008",
+  "title": "检验一个办法时，别顺手把目标也换掉",
+  "source_topic_id": "MAO-DOT-008",
+  "status": "draft",
+  "editorial": {
+    "topic_key": "MAO-DOT-008",
+    "reader_problem": "看到整齐成果就忘了原任务是让人更快找到资料。",
+    "central_claim": "检验时把原目标留在账上；新目标另开一轮，不能替原问题交卷。",
+    "mechanism": "摆齐很容易先被看到，却不缩短读者找到资料的路径。两人所找题相近，开头先落错区；按题型重排，复查看能否先到正确区域。即使照片变整齐也不能改写原检索记录。",
+    "transfer": "做菜单时先看读者能不能找到指定类别，想让图片更好看可再做另一轮；保留第一次找错的记录。",
+    "boundary": "索引、题卡和两人排练均为虚构。第二次先找对分区尚未量总耗时，重复试可能让人更熟，不能推断普遍提速。审美可以另设有效目标。",
+    "content_positioning": {
+      "primary_pillar": "阅读与经典启发",
+      "growth_problem": "漂亮的摆放并未让我第一下找对。",
+      "reader_change": "检验时把原目标留在账上；新目标另开一轮，不能替原问题交卷。",
+      "positive_value_evidence": "复试先找对分区，仅支持这次好找，没量总用时。"
+    },
+    "tag_selection": [
+      {
+        "tag": "毛选",
+        "evidence": "第7页区分原著启发与生活举例。"
+      },
+      {
+        "tag": "做事方法",
+        "evidence": "第5、6页看原任务结果、另列好看目标。"
+      }
+    ]
+  },
+  "scenes": [
+    {
+      "id": "A",
+      "world": "灰黄格纹墙，墨绿低沙发，浅灰木桌，四册和丁香计时器。"
+    },
+    {
+      "id": "B",
+      "world": "原来的木桌，新旧目标分别记录，两个独立封套。"
+    },
+    {
+      "id": "C",
+      "world": "象灰书架上无字的来源示意。"
+    },
+    {
+      "id": "D",
+      "world": "新雾灰菜单打样间，两份不同任务手稿。"
+    }
+  ],
+  "props": [
+    {
+      "id": "folders",
+      "identity": "锈红、淡黄、灰绿、深蓝四薄夹"
+    },
+    {
+      "id": "timer",
+      "identity": "同丁香外壳计时器，不展示秒数"
+    },
+    {
+      "id": "card",
+      "identity": "杏色单图形任务卡"
+    },
+    {
+      "id": "goal",
+      "identity": "原检索记录和外观目标分别封套"
+    },
+    {
+      "id": "book",
+      "identity": "中性无字来源册"
+    },
+    {
+      "id": "menu",
+      "identity": "找菜类别与美感两个无字菜单样张"
+    }
+  ],
+  "pages": [
+    {
+      "page": 1,
+      "lines": [
+        "一排讲义终于齐了。",
+        "要找的那张，",
+        "我还是翻到最后。"
+      ],
+      "scene_id": "A",
+      "scene": "A 半身桌边：人物坐墨绿沙发边缘，两鞋踩地；右手掀末端深蓝夹前页，左掌压桌边。夹子背齐，不能预先放出要找的散页。",
+      "protagonist_visible": true,
+      "reader_gain": "漂亮的摆放并未让我第一下找对。",
+      "next_reason": "原本到底要改善什么？",
+      "deletion_cost": "不好区分只是不好看和真找不到。"
+    },
+    {
+      "page": 2,
+      "lines": [
+        "我原先要改的是：",
+        "接到题目以后，",
+        "多久能找到对应资料。"
+      ],
+      "scene_id": "A",
+      "scene": "A 顶视：一个杏色题卡置于计时器左前，四册讲义夹横排；两种无字任务图标只有对照作用，不画虚假的秒数。",
+      "protagonist_visible": false,
+      "reader_gain": "发给一道题后，找准资料才是原任务。",
+      "next_reason": "让不熟悉顺序的人试一次。",
+      "deletion_cost": "没有第一目标，后面会无从选择证据。"
+    },
+    {
+      "page": 3,
+      "lines": [
+        "同一类题，先换人试找。",
+        "夹子按颜色排得很齐，",
+        "两个人都翻错了分区。"
+      ],
+      "scene_id": "A",
+      "scene": "A 两位独立试者的对照插图：上下两帧各同起点和同桌，每帧只一人，两套不同题卡同难度的模拟，第一帧仅手边拿叉纹错夹，第二帧错拿点纹；不画同一人重复学习。",
+      "protagonist_visible": false,
+      "reader_gain": "两位从颜色排好的四夹先翻错区。",
+      "next_reason": "按检索入口重组同材料。",
+      "deletion_cost": "缺少失败观察，只听主角抱怨。"
+    },
+    {
+      "page": 4,
+      "lines": [
+        "我改成按题型分区。",
+        "背脊没那么齐了，",
+        "入口却按问题来分。"
+      ],
+      "scene_id": "A",
+      "scene": "A 空镜：同四种颜色的夹子保留基本同数，通过隔板分两功能区域。挂放标记都不是文字符号。",
+      "protagonist_visible": false,
+      "reader_gain": "同样四个夹换以题型做分区；颜色不必整齐。",
+      "next_reason": "用新的同类题看先找哪里。",
+      "deletion_cost": "没看到新的入口怎样解决问题。"
+    },
+    {
+      "page": 5,
+      "lines": [
+        "两人各换一套相近的题。",
+        "这次先找对了分区。",
+        "我只记这里更容易找。"
+      ],
+      "scene_id": "A",
+      "scene": "A 紧镜：两张相互独立的小纸条做对比；一张是开始试过的错区，另一张指向明确的分区；不声称统计或普遍变快。",
+      "protagonist_visible": false,
+      "reader_gain": "复试先找对分区，仅支持这次好找，没量总用时。",
+      "next_reason": "把另一个审美目标也放对位置。",
+      "deletion_cost": "只有摆放变化没有核验。"
+    },
+    {
+      "page": 6,
+      "lines": [
+        "想让书架也好看，",
+        "可以另开一项。",
+        "不能用它抹掉旧结果。"
+      ],
+      "scene_id": "B",
+      "scene": "B 手部夹页：原任务夹在前一页，新选项另分丁香色封套，前页字迹不用可读；右手托新套，左手压纸夹，不合并两本。",
+      "protagonist_visible": true,
+      "reader_gain": "保存原成绩；另记如何做到好看。",
+      "next_reason": "区分古典文本的启发与故事办法。",
+      "deletion_cost": "把外观价值错当没价值，或错当能补偿。"
+    },
+    {
+      "page": 7,
+      "lines": [
+        "《实践论》谈预想与结果。",
+        "今天的整理试验，",
+        "只回答最初那一个问题。"
+      ],
+      "scene_id": "C",
+      "scene": "C 独立书源页：原著在象灰书架上的侧书页轮廓，不画引用；桌面计时器不跨场。",
+      "protagonist_visible": false,
+      "reader_gain": "原著关于在实践核验预想，不规定如何编资料。",
+      "next_reason": "在自己的两个目标上重复这种区分。",
+      "deletion_cost": "误以为原著谈讲义交付。"
+    },
+    {
+      "page": 8,
+      "lines": [
+        "下次换了试验目标，",
+        "我就把它写成新一轮。",
+        "旧问题答坏了，也留着。"
+      ],
+      "scene_id": "D",
+      "scene": "D 迁移另一世界：深雾灰室内的一份双封面菜单样张，一本试好找菜类、一份选图美感，不展示任何价格或店名。光从右侧打入。",
+      "protagonist_visible": false,
+      "reader_gain": "在菜单把阅读找菜与图片审美分开。",
+      "next_reason": "回扣旧轮失败不能由整齐注销。",
+      "deletion_cost": "缺一个新的操作场景。"
+    }
+  ],
+  "story_review": {
+    "status": "passed",
+    "manual_read": true,
+    "hook_candidates": [
+      {
+        "id": "A",
+        "lines": [
+          "我要的是找得快。",
+          "没找快，",
+          "我却拿摆得齐当成绩。"
+        ],
+        "why": "直接说明偷换证据，但少最后夹的具体动作。"
+      },
+      {
+        "id": "B",
+        "lines": [
+          "一排讲义终于齐了。",
+          "要找的那张，",
+          "我还是翻到最后。"
+        ],
+        "why": "整齐桌面与翻到末位冲突，第一眼有实物。"
+      },
+      {
+        "id": "C",
+        "lines": [
+          "你做整理，",
+          "是要人看得舒服，",
+          "还是让人找得到？"
+        ],
+        "why": "可讨论，未先证明有简单检索失败。"
+      }
+    ],
+    "selected_hook_id": "B",
+    "beats": [
+      {
+        "page": 1,
+        "reader_gain": "漂亮的摆放并未让我第一下找对。",
+        "next_reason": "原本到底要改善什么？",
+        "deletion_cost": "不好区分只是不好看和真找不到。"
+      },
+      {
+        "page": 2,
+        "reader_gain": "发给一道题后，找准资料才是原任务。",
+        "next_reason": "让不熟悉顺序的人试一次。",
+        "deletion_cost": "没有第一目标，后面会无从选择证据。"
+      },
+      {
+        "page": 3,
+        "reader_gain": "两位从颜色排好的四夹先翻错区。",
+        "next_reason": "按检索入口重组同材料。",
+        "deletion_cost": "缺少失败观察，只听主角抱怨。"
+      },
+      {
+        "page": 4,
+        "reader_gain": "同样四个夹换以题型做分区；颜色不必整齐。",
+        "next_reason": "用新的同类题看先找哪里。",
+        "deletion_cost": "没看到新的入口怎样解决问题。"
+      },
+      {
+        "page": 5,
+        "reader_gain": "复试先找对分区，仅支持这次好找，没量总用时。",
+        "next_reason": "把另一个审美目标也放对位置。",
+        "deletion_cost": "只有摆放变化没有核验。"
+      },
+      {
+        "page": 6,
+        "reader_gain": "保存原成绩；另记如何做到好看。",
+        "next_reason": "区分古典文本的启发与故事办法。",
+        "deletion_cost": "把外观价值错当没价值，或错当能补偿。"
+      },
+      {
+        "page": 7,
+        "reader_gain": "原著关于在实践核验预想，不规定如何编资料。",
+        "next_reason": "在自己的两个目标上重复这种区分。",
+        "deletion_cost": "误以为原著谈讲义交付。"
+      },
+      {
+        "page": 8,
+        "reader_gain": "在菜单把阅读找菜与图片审美分开。",
+        "next_reason": "回扣旧轮失败不能由整齐注销。",
+        "deletion_cost": "缺一个新的操作场景。"
+      }
+    ],
+    "depth_review": {
+      "default_belief": "看起来整齐便说明整理带来的效果全都实现。",
+      "mechanism": "摆齐很容易先被看到，却不缩短读者找到资料的路径。两人所找题相近，开头先落错区；按题型重排，复查看能否先到正确区域。即使照片变整齐也不能改写原检索记录。",
+      "evidence_chain": [
+        {
+          "pages": [
+            2,
+            3,
+            4
+          ],
+          "observation": "最初目的为定位相应资料，两人先翻错颜色分组，把同四册改按题种。",
+          "inference": "颜色齐是另一种合理目标，不能说明入口为问题而设。"
+        },
+        {
+          "pages": [
+            5,
+            6
+          ],
+          "observation": "新题先到对应分区；记录不声称总耗时变化，另外开外观记录。",
+          "inference": "一次找对改善了一个可观察环节，不能外推速度或把外观作为原题成绩。"
+        }
+      ],
+      "transfer_test": {
+        "different_context": "菜单的找菜类别与图片设计",
+        "application": "做菜单时先看读者能不能找到指定类别，想让图片更好看可再做另一轮；保留第一次找错的记录。"
+      },
+      "boundary": "索引、题卡和两人排练均为虚构。第二次先找对分区尚未量总耗时，重复试可能让人更熟，不能推断普遍提速。审美可以另设有效目标。"
+    },
+    "page_budget": {
+      "page_count": 8,
+      "why_this_length": "冲突、原问题、实际错误、新分组、复试、分开两个目标、出处、迁移均有独立阅读功能。",
+      "merge_check": "两位试者合入一屏，同类题只记实际分区，不逐张展示计时。",
+      "expansion_check": "不加审美审判、不加证明全员提速的虚构页。"
+    }
+  },
+  "published": false,
+  "visual_world": {
+    "world_key": "MUSTARD_GRID_LIVING_ROOM_HANDOUTS",
+    "event_key": "FIND_DOCUMENTS_VS_TIDY_ORDER",
+    "primary_setting": "灰黄格纹墙，墨绿低沙发，浅灰木桌，四册和丁香计时器。",
+    "core_props": [
+      "锈红、淡黄、灰绿、深蓝四薄夹",
+      "同丁香外壳计时器，不展示秒数",
+      "杏色单图形任务卡",
+      "原检索记录和外观目标分别封套"
+    ],
+    "composition_signatures": [
+      "A 半身桌边",
+      "A 顶视",
+      "A 两位独立试者的对照插图",
+      "A 空镜",
+      "A 紧镜",
+      "B 手部夹页",
+      "C 独立书源页",
+      "D 迁移另一世界"
+    ]
+  },
+  "series_id": "HXM-MAO-CARTOON-V1",
+  "character_id": "CHAR-XIAOHE-CARTOON-V1",
+  "narrative_mode": "multi_scene_explanatory_visual_metaphors",
+  "primary_source": {
+    "id": "S02",
+    "title": "实践论",
+    "url": "https://www.marxists.org/chinese/maozedong/marxist.org-chinese-mao-193707.htm",
+    "volume": 1,
+    "date": "1937-07",
+    "locator": "认识与实践之间的反馈"
+  }
+}

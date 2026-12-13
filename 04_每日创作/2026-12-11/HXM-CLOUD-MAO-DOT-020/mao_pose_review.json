@@ -1,0 +1,95 @@
+{
+  "status": "passed",
+  "manifest_sha256": "cb1dd2f8d4ce74bc80bfbd226525f3df8ed690e743fff34f46a3c265cbc64ae0",
+  "pages": [
+    {
+      "page": 1,
+      "sha256": "1747210d4e57c7eb6877a3d5bad8ae0cadeba856050d20007cf6427941ac90cb",
+      "head_neck": "两人颈部随着不同视线略低或右转，无断头。",
+      "shoulders_arms": "橄榄人两臂从各肩伸，一手触布一手在台缘；左人手不相交。",
+      "torso_pelvis": "两腰各自站在桌后，不进入布或桌。",
+      "knees_feet": "终图的腿足在桌后裁掉，不列作可验证。",
+      "ground_support": "厚布、实板、后柜都各有地或台支，人物下半未看见。",
+      "hand_object_contact": "右手轻贴布，另一只手落台沿；主角手只在自己左端。",
+      "gaze_object_orientation": "绿袖脸对布，左人看访客行为而非镜头。"
+    },
+    {
+      "page": 2,
+      "sha256": "b81affbd91982c0399bee72ab3f1b0afa23fe8d9cec7c5b3c052c2ce23119d6a",
+      "head_neck": "这一屏仅看手和绿袖，人的头颈不在范围内。",
+      "shoulders_arms": "一前臂从右下进镜，袖口卷褶整齐。",
+      "torso_pelvis": "裁幅只取手肘外端，不辨躯干。",
+      "knees_feet": "没有在画的膝足，无法判落脚姿势。",
+      "ground_support": "布和板都支在橙台，只审看得到的支撑。",
+      "hand_object_contact": "五指松开按在布面，没有手指穿布或出现第二只手。",
+      "gaze_object_orientation": "无面部视线，图用手尖探索方向说明目标。"
+    },
+    {
+      "page": 3,
+      "sha256": "9b2973385810634f6146bedb47fbadbe7b878ffb60eeff72e54f22a5159c1b79",
+      "head_neck": "两格都是匿名手部，没有头颈。",
+      "shoulders_arms": "绿与砖各一独立袖腕，未叠为同一个人多臂。",
+      "torso_pelvis": "没有躯干裁入，也未作承重动作。",
+      "knees_feet": "不拍脚，不能声称站位可见。",
+      "ground_support": "每格棉垫和板浅前沿都落在同样实木桌。",
+      "hand_object_contact": "左手指尖轻搭可见，右手一掌在布中，不露凸线。",
+      "gaze_object_orientation": "视线不入图，仅两个动作的接触位置区别先后。"
+    },
+    {
+      "page": 4,
+      "sha256": "524e175e838086777a33bf716152bc41c35160c88ab2aa4ae5677052353abc1d",
+      "head_neck": "双方头朝彼此，颈与衣领连贯。",
+      "shoulders_arms": "老师抬近板一掌，另手触木边；左人前臂自然下垂。",
+      "torso_pelvis": "两个站位保持中间出入口，身体与板无穿过关系。",
+      "knees_feet": "桌挡膝足，不把不可见部位判断为落地。",
+      "ground_support": "板和布都落桌，后柜脚触地，未擅动柜。",
+      "hand_object_contact": "老师示意而不伸手触样，左人只听，不移动封闭件。",
+      "gaze_object_orientation": "左人看问话老师，老师视线向左、掌向允许的复制件。"
+    },
+    {
+      "page": 5,
+      "sha256": "8783c4bfb3ff5ca1b30e32760518f2ddb0215d30ef2b1ba5dcbfcd3c3cf04ab6",
+      "head_neck": "核露线复制件的无人镜不见人物头颈。",
+      "shoulders_arms": "核露线复制件的无人镜没有肩臂和身体动作。",
+      "torso_pelvis": "核露线复制件的无人镜没有人体负重。",
+      "knees_feet": "核露线复制件的无人镜没有入镜的膝脚。",
+      "ground_support": "橙台承棉与青板，后柜脚接底地面。",
+      "hand_object_contact": "凸条和同板实连，棉垫只有一块并完全在下。",
+      "gaze_object_orientation": "拐上和拐下都能数，背景隔离仍在。"
+    },
+    {
+      "page": 6,
+      "sha256": "c06fcd985a87dcf3813e78c4f2031a2e1a90469397422f6ddbc963b86fa4e985",
+      "head_neck": "两格匿名局部没有任何头部或身份证明。",
+      "shoulders_arms": "各自仅一条可辨袖臂，手腕顺前臂。",
+      "torso_pelvis": "无需假定身材或躯干状态，不曾拍入。",
+      "knees_feet": "本页不拍脚膝，观察仅限动作。",
+      "ground_support": "两幅都有台、垫及板真实承托，柜仍落远地。",
+      "hand_object_contact": "每格手单独触其弯点；手指不重叠彼此、不穿凸脊。",
+      "gaze_object_orientation": "接触点对准转弯，镜头不指认任何真实个人。"
+    },
+    {
+      "page": 7,
+      "sha256": "d065716577169b8ac06c9061139983e3afe971fd0215bad1b29392d371930b08",
+      "head_neck": "原著讨论过渡的静物不见人物头颈。",
+      "shoulders_arms": "原著讨论过渡的静物没有肩臂和身体动作。",
+      "torso_pelvis": "原著讨论过渡的静物没有人体负重。",
+      "knees_feet": "原著讨论过渡的静物没有入镜的膝脚。",
+      "ground_support": "棕册底叠在布垫，布垫平落石灰桌。",
+      "hand_object_contact": "边缝两处线和书页整齐，没有与桌面穿插。",
+      "gaze_object_orientation": "目光朝实际纸书脊，未伪造题名。"
+    },
+    {
+      "page": 8,
+      "sha256": "ed839414f286496d9193be7f0175e43275eaa22960a6cfd9d1bb4cee946f4322",
+      "head_neck": "新场景练讲台不见人物头颈。",
+      "shoulders_arms": "新场景练讲台没有肩臂和身体动作。",
+      "torso_pelvis": "新场景练讲台没有人体负重。",
+      "knees_feet": "新场景练讲台没有入镜的膝脚。",
+      "ground_support": "木架落台，椅背在后侧，桌面完整。",
+      "hand_object_contact": "提示卡一张且无字，不刻画真实讲稿。",
+      "gaze_object_orientation": "两蓝块只示意展示布局，物件对动作的可用性留给使用者检验。"
+    }
+  ],
+  "scope": "按当前最终PNG实际逐张查验；局部和静物明确标注。"
+}

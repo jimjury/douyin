@@ -1,0 +1,147 @@
+{
+  "status": "passed",
+  "actual_images_viewed": true,
+  "reviewed_at_utc": "2026-12-12T08:20:57.800160+00:00",
+  "plan_sha256": "e7c0b1f93bc636a6fa023248a291e2d26d44bf27dc75bb868c16fca7f3a3bd23",
+  "manifest_sha256": "9ea947e870ecebb898bee26360de6fdb4fb0a58d37be2d39a1ed938042678604",
+  "pages": [
+    {
+      "page": 1,
+      "sha256": "94010675fbddd07e8dccda3d0ab25e34b1b97db2219ed612f10639d41eec7c12",
+      "observation": "三行先说远认形、近辨脉，字行完整。单一象牙稿的右弯暗蓝轮廓醒目，右中内线处有明显深墨带。",
+      "physical_evidence": "象牙页放平在木纹桌，笔帽装在唯一粗笔上，笔身和纸面都与台面接触。"
+    },
+    {
+      "page": 2,
+      "sha256": "01184719a3fd6a799dbfe50d32387fdec95a8df26ef20f851f7b5d27cd876cda",
+      "observation": "人物只看桌上的一张叶稿，背后壁夹为空。字行在上，未遮足或桌沿。",
+      "physical_evidence": "两脚各稳在同一浅色地毯面，右侧桌腿有接地阴影，纸与粗笔都未悬出。"
+    },
+    {
+      "page": 3,
+      "sha256": "9fb690b254bedd7aacdbed902cf50722e156a51c103efbb673c5a86b2f270942",
+      "observation": "门框作为距离参照，壁板只夹一张；远处仍看得到向右拐的叶形，深线不混入文字。",
+      "physical_evidence": "夹体盖在纸上沿中部，木板平靠墙，桌边退到画幅右缘之外。"
+    },
+    {
+      "page": 4,
+      "sha256": "323c4a2a924cfd034e8106db34320293530187339528a59b7c3d73b25188b4fe",
+      "observation": "裁出右中叶片，内线中段形成粗墨连带，两个方向的末端仍分开；右边同一软木板留下窄边。",
+      "physical_evidence": "叶纹是纸上的墨线而不是浮起实物，靠右的纸面与软木有可识别边界。"
+    },
+    {
+      "page": 5,
+      "sha256": "557b035a5832785d383243a1ad2358f717a1269a3ac60d257249e71b0d3e8637",
+      "observation": "粗笔与笔帽搁桌，主角另握象牙细笔，右中双线间画留金黄纸隙。字和细节不重叠。",
+      "physical_evidence": "细笔点及靠近叶片根部的位置，右中两道细线可完整看到，纸左下和右上仍平贴桌。"
+    },
+    {
+      "page": 6,
+      "sha256": "b4cf698f5b72d9da618192a90e5f22b605099d4bb26b4decd6a0a29aee50a682",
+      "observation": "左侧同门口辨识同向叶形；右侧同叶片的两条纤细深蓝线分离。文字完整解释先远后近。",
+      "physical_evidence": "细白图缝只是裁分不同机位；左壁夹承担稿纸，右是同稿叶片放大而非另挂一张。"
+    },
+    {
+      "page": 7,
+      "sha256": "bc6ae51365f6734fb19885c0c824b3ba912a4cd885fee74b2c85351b25aa2f5a",
+      "observation": "独立暖灰台面上的栗褐薄册和赤陶止挡，书面无字。三行区分原文与虚构用途。",
+      "physical_evidence": "书底与赤陶挡在同一木台，陶挡贴书。左侧无字卡片前端落台，后倚墙面，能看到斜撑。"
+    },
+    {
+      "page": 8,
+      "sha256": "c537d584ba349699181b1515266e4a1aed62f1ddf72653bd459f9c368bcb73e1",
+      "observation": "另一个圆桌，绿色圆和黄色三角引向蓝方，独立三点小签在下；迁移到说明选项。",
+      "physical_evidence": "纸签和概念图都平放，后侧绿色椅不穿入桌面，图中没有可读个人资料。"
+    }
+  ],
+  "transitions": [
+    {
+      "from": 1,
+      "to": 2,
+      "observation": "近俯角的单张叶稿与右侧藏蓝粗笔移到有人的桌角，轮廓和位置关系稳定。"
+    },
+    {
+      "from": 2,
+      "to": 3,
+      "observation": "人物桌上的唯一纸稿下一屏夹上同一壁板，空夹变为承纸，门框带出远观察位置。"
+    },
+    {
+      "from": 3,
+      "to": 4,
+      "observation": "从墙板远景进到右中墨团，深色外缘、右弯叶向和纸靠软木让两帧是同张。"
+    },
+    {
+      "from": 4,
+      "to": 5,
+      "observation": "维持叶宽轮廓；笔由粗换成象牙细头，墨带变为可分两线，属于叙事声明后的重画。"
+    },
+    {
+      "from": 5,
+      "to": 6,
+      "observation": "同一修订稿从桌上回墙板：保留叶尖和色系，按原门口及近叶位置复检，两线留底色。"
+    },
+    {
+      "from": 6,
+      "to": 7,
+      "observation": "远近检查后进入无字书册场，视觉断开告知这一条是出处阐释，不声称原著给过画法。"
+    },
+    {
+      "from": 7,
+      "to": 8,
+      "observation": "书册界限后换成圆会议桌的两个选择，保留问题结构而不复用 fern 道具或笔。"
+    }
+  ],
+  "criteria": {
+    "depth": {
+      "status": "passed",
+      "evidence": "起初已明示两个真实用途，同一宽线的收益和损失有反例和复验。"
+    },
+    "hook": {
+      "status": "passed",
+      "evidence": "开头远认轮廓、近辨细脉显示矛盾，第二屏人物实际查看，不停留在选择笔。"
+    },
+    "payoff": {
+      "status": "passed",
+      "evidence": "保粗缘并细分内纹后，按同一门口与同一纸前再验。"
+    },
+    "anatomy": {
+      "status": "passed",
+      "evidence": "两个人物页已有实际姿态和物体接触，桌面半身页没有虚报足部。"
+    },
+    "physical": {
+      "status": "passed",
+      "evidence": "纸、桌、夹和书挡都有接触依据，远近切换没有凭空出现第二画稿。"
+    },
+    "continuity": {
+      "status": "passed",
+      "evidence": "同一纸的色、叶尖右弯、深蓝外缘和关键局部贯穿；明确重画时点。"
+    },
+    "typography": {
+      "status": "passed",
+      "evidence": "八张最终图三行与签名都实际实看，无碰边、溢字或出格遮挡。"
+    },
+    "novelty": {
+      "status": "passed",
+      "evidence": "预先同时设两个明确目标，同一线宽两种作用；不复述第八篇换目标或第十一篇不同物件。"
+    }
+  },
+  "defects": [
+    {
+      "page": 5,
+      "status": "closed",
+      "problem": "第一候选的右中两条细脉仍形成深蓝粗带，画面不能对应重画后的文案。",
+      "resolution": "保留原图记录；局部修订R003保留粗外缘，分离右中两条细线；终图实看。"
+    },
+    {
+      "page": 1,
+      "status": "closed",
+      "problem": "初稿静物为无参考图独立生成，不符合系列成片的参考记录门槛。",
+      "resolution": "采用实际初图作输入生成R003，保持右弯叶、粗外缘及墨桥。第7、8页也各以实图参考重做并逐张验看；其余五页终图字节未变。"
+    }
+  ],
+  "douyin_preview": "pending",
+  "phone_feed_check": "pending",
+  "audio_listening_and_license": "pending",
+  "ai_label_check": "pending",
+  "published": false
+}

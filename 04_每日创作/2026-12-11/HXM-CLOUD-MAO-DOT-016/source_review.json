@@ -1,0 +1,14 @@
+{
+  "status": "passed",
+  "manual_read": true,
+  "plan_sha256": "fa6de359a852e14717cad703e212f779b11e4f0559f7336af39952c7881fdaae",
+  "primary_source_id": "S03",
+  "source_url": "https://www.marxists.org/chinese/maozedong/marxist.org-chinese-mao-193708.htm",
+  "source_locator": "《毛泽东选集》第1卷《矛盾论》第三节，中段讨论性质不同需要不同方法。",
+  "original_context_note": "1937年哲学文稿对矛盾特殊性及按具体性质采取不同处理方法的论述；原著例子包含其历史、政治与社会情境。",
+  "paraphrase_note": "不同性质或阶段的问题不能直接套用同一做法。本篇只借这一点，不改编原著历史事例。",
+  "modern_application_note": "剧团四种卡点是原创情节，仅表现常见的不同缺口与可以重叠的范围。",
+  "limits_note": "四种排练卡点是虚构示意，不是穷尽或互斥框架，也不是原著所列四类；不把所有冲突归给某个人的努力。",
+  "quote_mode": "no_direct_quotes",
+  "direct_quotes": []
+}

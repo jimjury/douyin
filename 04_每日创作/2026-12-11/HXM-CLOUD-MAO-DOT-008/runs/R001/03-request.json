@@ -1,0 +1,25 @@
+{
+  "page": 3,
+  "attempt": "R001",
+  "tool": "image_gen.imagegen",
+  "prompt": "A NEW single square 1:1 full-bleed editorial color-pencil illustration, warm tactile grain, strong soft contours and believable shadows, no readable text, names, numerals, border or logo. Two stacked horizontal vignettes in this square image separated by a thin cream gap, two different volunteers shown by only one hand in each: navy sleeve above, pale mauve below. Each frame same four closed colored folders in identical order: rust, pale amber, sage, deep blue, and one lavender blank timer. Each trial's cream task slip shows one triangle. In top frame hand opens only the rust folder, shows one zigzag shape on its inner page. Bottom frame hand opens sage folder only, shows one circle shape. Hands pinch a corner with thumb over edge, files and cards contact actual tabletop. No face, no extra hands, no names or numbers; clear sensible geometry.",
+  "input_refs": [
+    {
+      "path": "04_每日创作/2026-12-11/HXM-CLOUD-MAO-DOT-008/runs/R001/01-output.png",
+      "sha256": "04ebb430f3c0687db4027882776cf41c9719bc5a6bf238da7be3d471d3919bf5"
+    }
+  ],
+  "model": null,
+  "seed": null,
+  "task_id": null,
+  "called_at_utc": "2026-12-12T03:05:15.264Z",
+  "adopted": false,
+  "result": "output_received",
+  "output_path": "runs/R001/03-output.png",
+  "output_sha256": "e859c47fbc4a37408287c9edf89534161906927f7ba6a9f060172e892710f49f",
+  "output_pixel_size": [
+    1254,
+    1254
+  ],
+  "first_preview_observation": "初版的两次查错没有各自目标三角卡，单看不能判读。"
+}

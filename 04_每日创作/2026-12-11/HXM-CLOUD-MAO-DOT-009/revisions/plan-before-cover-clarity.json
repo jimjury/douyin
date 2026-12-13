@@ -1,0 +1,365 @@
+{
+  "id": "HXM-CLOUD-MAO-DOT-009",
+  "title": "失败的结果，也要问计划到底有没有被实行",
+  "source_topic_id": "MAO-DOT-009",
+  "status": "draft",
+  "editorial": {
+    "topic_key": "MAO-DOT-009",
+    "reader_problem": "见失败就给整个计划下结论，或反过来用没执行好无限为计划开脱。",
+    "central_claim": "用记录区分实际发生的版本，验证补过的方案，并说明什么时候要改方案。",
+    "mechanism": "偏离方案的尝试只能说明实际那一轮怎么样；要比较原方案，先用证据定位哪里没按做，再在其余条件相同的情形补那一步，离手后看表现。",
+    "transfer": "读书讨论进展不顺，检查事前准备环节是否发生，比如是否提前把材料发到组内；若照做效果仍差，就改讨论方法。",
+    "boundary": "本篇是微型纸样虚构，不涉及真实结构安全，也不证明补一步能普遍成功。完整执行而相近条件下仍失败，应重新评估方案，不能无限怪执行。",
+    "content_positioning": {
+      "primary_pillar": "阅读与经典启发",
+      "growth_problem": "纸牌倒是真结果，照片里还有一处没被查看。",
+      "reader_change": "无夹那轮失败真实，但没有试到原版。",
+      "positive_value_evidence": "补后站住一次；完整照做仍倒便改原规。"
+    },
+    "tag_selection": [
+      {
+        "tag": "毛选",
+        "evidence": "第8页交代原著与现代提供的具体步骤。"
+      },
+      {
+        "tag": "做事方法",
+        "evidence": "第5、6页单步补齐、保留反证。"
+      }
+    ]
+  },
+  "scenes": [
+    {
+      "id": "A",
+      "world": "浅葡萄紫课堂打样角，圆端雾灰小台，同一米白纸牌、薄灰底板、深红小纸夹。"
+    },
+    {
+      "id": "B",
+      "world": "步骤和变量说明格，不作现场照片。"
+    },
+    {
+      "id": "C",
+      "world": "两轮可视例的照片卡正放"
+    },
+    {
+      "id": "D",
+      "world": "独立中性原著出处示意，不当档案。"
+    },
+    {
+      "id": "E",
+      "world": "虚构阅读活动室的三椅和未盖的席位草样。"
+    }
+  ],
+  "props": [
+    {
+      "id": "sign",
+      "identity": "单个米白纸折形牌，纯课堂纸模"
+    },
+    {
+      "id": "base",
+      "identity": "一张浅灰底板"
+    },
+    {
+      "id": "clip",
+      "identity": "唯一的深红纸夹，失败时平放板右"
+    },
+    {
+      "id": "photo",
+      "identity": "两张分别记录未夹和夹上的模拟照片"
+    },
+    {
+      "id": "source",
+      "identity": "独立原著出处页背景"
+    },
+    {
+      "id": "group",
+      "identity": "三把独立空椅和讨论前材料图示"
+    }
+  ],
+  "pages": [
+    {
+      "page": 1,
+      "lines": [
+        "小样一打开就垮。",
+        "我说这套做法不行。",
+        "可我的照片少了一件东西。"
+      ],
+      "scene_id": "A",
+      "scene": "A 桌面全景：人物坐低凳靠左，脚踩地，双手离塌下的小纸牌；台上只一袭灰板和折下的纸架，不给失败规模夸大。",
+      "protagonist_visible": true,
+      "reader_gain": "纸牌倒是真结果，照片里还有一处没被查看。",
+      "next_reason": "回到原方案的具体两步。",
+      "deletion_cost": "不能分清不是否认失败，而是检查测了什么。"
+    },
+    {
+      "page": 2,
+      "lines": [
+        "计划上写的是：",
+        "先夹住折边，",
+        "再立起这张纸牌。"
+      ],
+      "scene_id": "B",
+      "scene": "B 步骤图：两格只演示夹边与立起，深红纸夹可见且方向明确，说明图不声称是实际照片。只画纸件，不给可外用的结构尺寸。",
+      "protagonist_visible": false,
+      "reader_gain": "计划明确先夹纸折边，再立起来。",
+      "next_reason": "检查当时执行的动作。",
+      "deletion_cost": "缺失步骤会被误当事后补的要求。"
+    },
+    {
+      "page": 3,
+      "lines": [
+        "我翻回当时的照片。",
+        "夹子还躺在灰底板上，",
+        "那一步并没发生。"
+      ],
+      "scene_id": "A",
+      "scene": "A 证据主观近景：两手拿的浅边模拟照片，内有塌下的米纸形，深红夹平躺在灰板右边；画外不出现第二个夹子，两拇指夹照片两侧。",
+      "protagonist_visible": true,
+      "reader_gain": "同一张照片上，红片平躺没夹，和实物倒下分开。",
+      "next_reason": "到底可以否定哪个具体版本？",
+      "deletion_cost": "没有证据追溯实际未落实。"
+    },
+    {
+      "page": 4,
+      "lines": [
+        "这轮确实失败。",
+        "但它检验的是没夹的做法，",
+        "还没检验原来那套。"
+      ],
+      "scene_id": "B",
+      "scene": "B 变量对照：同物两种状态的独立并排纸模简像，左缺纸夹，右有；右暂只示意不用抬起后的所谓成功。",
+      "protagonist_visible": false,
+      "reader_gain": "无夹那轮失败真实，但没有试到原版。",
+      "next_reason": "只补缺少的步骤重试。",
+      "deletion_cost": "把换人的推责误当控制变量。"
+    },
+    {
+      "page": 5,
+      "lines": [
+        "我只补回那一步。",
+        "同一张纸、同一块板，",
+        "再做一次。"
+      ],
+      "scene_id": "A",
+      "scene": "A 桌边近景：人物右手扣住深红夹，左掌在远侧托纸折边，两手不相交；灰底板接住前景薄纸。退场后完整放手再观察。",
+      "protagonist_visible": true,
+      "reader_gain": "同纸同板，只添步骤。",
+      "next_reason": "离手后观察结果，不算靠人撑住。",
+      "deletion_cost": "没有实际回到原方案。"
+    },
+    {
+      "page": 6,
+      "lines": [
+        "这回纸牌站住了。",
+        "如果照做还倒，",
+        "就得改原方案，不再赖步骤。"
+      ],
+      "scene_id": "A",
+      "scene": "A 空镜：纸牌在同板上，深红夹留在同一侧固定，底边接触。没有手在背后偷偷撑，不断言增加了真实安全性。",
+      "protagonist_visible": false,
+      "reader_gain": "补后站住一次；完整照做仍倒便改原规。",
+      "next_reason": "两轮结果都能留下来核。",
+      "deletion_cost": "没限制拿执行当习惯性借口。"
+    },
+    {
+      "page": 7,
+      "lines": [
+        "我并排留着两次记录。",
+        "差的是那一步，",
+        "不是哪一次更能给我撑腰。"
+      ],
+      "scene_id": "C",
+      "scene": "C 整理：一张失败照片和一张复试照片并列于台缘，同物标志保留，一个圆铁纸镇独立放，不遮图。",
+      "protagonist_visible": false,
+      "reader_gain": "两张记录并留，可回看少了哪一步。",
+      "next_reason": "区分原著的观点和一张纸的例子。",
+      "deletion_cost": "可能只留对自己有利的一条。"
+    },
+    {
+      "page": 8,
+      "lines": [
+        "《实践论》把认识带回实践。",
+        "这篇小样要先说明，",
+        "实际带回去的是哪套做法。"
+      ],
+      "scene_id": "D",
+      "scene": "D 原著：纸面空白开本，淡青桌布，与展台隔离。",
+      "protagonist_visible": false,
+      "reader_gain": "出处说认识在实践中继续受检验。",
+      "next_reason": "把追踪执行的做法带到另一些事。",
+      "deletion_cost": "可能把道具动作写成原著主张。"
+    },
+    {
+      "page": 9,
+      "lines": [
+        "换成读书讨论也一样：",
+        "先核材料有没有提前发，",
+        "再评这种讨论法。"
+      ],
+      "scene_id": "E",
+      "scene": "E 独立迁移：一张座位计划圆图和三只空椅，在没有人脸的虚构社区教室；例子只指记录是否提前发出，不提供虚构达成证据。",
+      "protagonist_visible": false,
+      "reader_gain": "跨情境先核讨论前读材是否真的发。",
+      "next_reason": "回扣初次失败只归已经做过的那一轮。",
+      "deletion_cost": "停留在个案纸牌，不会用到现实。"
+    }
+  ],
+  "story_review": {
+    "status": "passed",
+    "manual_read": true,
+    "hook_candidates": [
+      {
+        "id": "A",
+        "lines": [
+          "小样一打开就垮。",
+          "我说这套做法不行。",
+          "可我的照片少了一件东西。"
+        ],
+        "why": "照片少一件和倒塌一前一后，让读者想找那一步。"
+      },
+      {
+        "id": "B",
+        "lines": [
+          "反对前，我只查一张照片。",
+          "不是找借口，",
+          "是看我有没有按方案做。"
+        ],
+        "why": "开门见山但证据所在画面不鲜明。"
+      },
+      {
+        "id": "C",
+        "lines": [
+          "没做过的方案，",
+          "能用“失败过”",
+          "来评价吗？"
+        ],
+        "why": "抽象判断强，缺少一次实际看走的细节。"
+      }
+    ],
+    "selected_hook_id": "A",
+    "beats": [
+      {
+        "page": 1,
+        "reader_gain": "纸牌倒是真结果，照片里还有一处没被查看。",
+        "next_reason": "回到原方案的具体两步。",
+        "deletion_cost": "不能分清不是否认失败，而是检查测了什么。"
+      },
+      {
+        "page": 2,
+        "reader_gain": "计划明确先夹纸折边，再立起来。",
+        "next_reason": "检查当时执行的动作。",
+        "deletion_cost": "缺失步骤会被误当事后补的要求。"
+      },
+      {
+        "page": 3,
+        "reader_gain": "同一张照片上，红片平躺没夹，和实物倒下分开。",
+        "next_reason": "到底可以否定哪个具体版本？",
+        "deletion_cost": "没有证据追溯实际未落实。"
+      },
+      {
+        "page": 4,
+        "reader_gain": "无夹那轮失败真实，但没有试到原版。",
+        "next_reason": "只补缺少的步骤重试。",
+        "deletion_cost": "把换人的推责误当控制变量。"
+      },
+      {
+        "page": 5,
+        "reader_gain": "同纸同板，只添步骤。",
+        "next_reason": "离手后观察结果，不算靠人撑住。",
+        "deletion_cost": "没有实际回到原方案。"
+      },
+      {
+        "page": 6,
+        "reader_gain": "补后站住一次；完整照做仍倒便改原规。",
+        "next_reason": "两轮结果都能留下来核。",
+        "deletion_cost": "没限制拿执行当习惯性借口。"
+      },
+      {
+        "page": 7,
+        "reader_gain": "两张记录并留，可回看少了哪一步。",
+        "next_reason": "区分原著的观点和一张纸的例子。",
+        "deletion_cost": "可能只留对自己有利的一条。"
+      },
+      {
+        "page": 8,
+        "reader_gain": "出处说认识在实践中继续受检验。",
+        "next_reason": "把追踪执行的做法带到另一些事。",
+        "deletion_cost": "可能把道具动作写成原著主张。"
+      },
+      {
+        "page": 9,
+        "reader_gain": "跨情境先核讨论前读材是否真的发。",
+        "next_reason": "回扣初次失败只归已经做过的那一轮。",
+        "deletion_cost": "停留在个案纸牌，不会用到现实。"
+      }
+    ],
+    "depth_review": {
+      "default_belief": "一次坏结果就代表完整方案，或者什么失败都可怪执行。",
+      "mechanism": "偏离方案的尝试只能说明实际那一轮怎么样；要比较原方案，先用证据定位哪里没按做，再在其余条件相同的情形补那一步，离手后看表现。",
+      "evidence_chain": [
+        {
+          "pages": [
+            2,
+            3,
+            4
+          ],
+          "observation": "纸折和夹顺序写明，塌下的照片却见夹子没用。",
+          "inference": "原失败证据仅支持无夹那一版，不把缺失步骤当作做了。"
+        },
+        {
+          "pages": [
+            5,
+            6,
+            7
+          ],
+          "observation": "同纸同板只补步骤，离手站住，两图保留。",
+          "inference": "新的证据只是同一条件下另一次，不免除未来完整版本的失败可能。"
+        }
+      ],
+      "transfer_test": {
+        "different_context": "在社区办小型读书讨论",
+        "application": "读书讨论进展不顺，检查事前准备环节是否发生，比如是否提前把材料发到组内；若照做效果仍差，就改讨论方法。"
+      },
+      "boundary": "本篇是微型纸样虚构，不涉及真实结构安全，也不证明补一步能普遍成功。完整执行而相近条件下仍失败，应重新评估方案，不能无限怪执行。"
+    },
+    "page_budget": {
+      "page_count": 9,
+      "why_this_length": "开因、原方案、当时照片、结论范围、验证、反证条件、原记录保留、出处及迁移各解决一个不同问题。",
+      "merge_check": "一个画面交代补一步与继续观察，不把两个动作各凑一页。",
+      "expansion_check": "不加做纸牌教程，不写尺寸，不复述两个照片当作重复故事。"
+    }
+  },
+  "published": false,
+  "visual_world": {
+    "world_key": "LILAC_CLASSROOM_MINI_PAPER_SIGN",
+    "event_key": "CHECK_WHETHER_PLANNED_STEP_ACTUALLY_HAPPENED",
+    "primary_setting": "浅葡萄紫课堂打样角，圆端雾灰小台，同一米白纸牌、薄灰底板、深红小纸夹。",
+    "core_props": [
+      "单个米白纸折形牌，纯课堂纸模",
+      "一张浅灰底板",
+      "唯一的深红纸夹，失败时平放板右",
+      "两张分别记录未夹和夹上的模拟照片"
+    ],
+    "composition_signatures": [
+      "A 桌面全景",
+      "B 步骤图",
+      "A 证据主观近景",
+      "B 变量对照",
+      "A 桌边近景",
+      "A 空镜",
+      "C 整理",
+      "D 原著",
+      "E 独立迁移"
+    ]
+  },
+  "series_id": "HXM-MAO-CARTOON-V1",
+  "character_id": "CHAR-XIAOHE-CARTOON-V1",
+  "narrative_mode": "multi_scene_explanatory_visual_metaphors",
+  "primary_source": {
+    "id": "S02",
+    "title": "实践论",
+    "url": "https://www.marxists.org/chinese/maozedong/marxist.org-chinese-mao-193707.htm",
+    "volume": 1,
+    "date": "1937-07",
+    "locator": "实践检验与认识发展的条件"
+  }
+}

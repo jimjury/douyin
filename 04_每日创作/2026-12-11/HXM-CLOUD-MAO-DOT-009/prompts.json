@@ -1,0 +1,250 @@
+{
+  "format": "adopted_native_imagegen_calls",
+  "pages": [
+    {
+      "page": 1,
+      "attempt": "R002",
+      "tool": "image_gen.imagegen",
+      "prompt": "Square 1:1 colored-pencil matte print panels, clean visible textures, no text, no symbols that look like numbers, no watermark or border. Edit second reference only two changes with identity from first. Keep same camera, position, expression, seating, all feet, hands and table. First the folded ivory cardstock sign must be clearly COLLAPSED and nearly FLAT on the pale square gray board, not tenting and not upright anywhere. The two sides now overlap and rest on the board, one crumpled fold line visible; no upright triangular opening. Second move the single burgundy binder clip ONTO the pale square gray board, flat at right, with air gap from the paper. No second clip, no text. Finish 1:1 square.",
+      "input_refs": [
+        {
+          "path": "09_系列/毛选解读_卡通青年/02_资产/人物/CHAR-XIAOHE-CARTOON-V1/reference.png",
+          "sha256": "ef04419f6c26081269bc72eb954b0fd40f24e4783cbc42e46c7b3e7d9794381f"
+        },
+        {
+          "path": "04_每日创作/2026-12-11/HXM-CLOUD-MAO-DOT-009/runs/R001/01-output.png",
+          "sha256": "5346d9cd1208f39e0045ee6a69377932b9b9438d5f3e54bd21be93e09eb1370f"
+        }
+      ],
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "called_at_utc": "2026-12-12T03:13:42.326Z",
+      "adopted": true,
+      "result": "output_received",
+      "output_path": "runs/R002/01-output.png",
+      "output_sha256": "6ea72ab8a162daebadee3258c1abf7dac01c734ea158823636b3cf9e7456c866",
+      "output_pixel_size": [
+        1254,
+        1254
+      ],
+      "first_preview_observation": "铺平折牌在灰板上，红夹也回到灰板右，青年双手落膝，不再是仍架住的纸帐。"
+    },
+    {
+      "page": 2,
+      "attempt": "R001",
+      "tool": "image_gen.imagegen",
+      "prompt": "New 1:1 square editorial warm colored-pencil illustration, tactile paper, readable image emphasis, no lettering or brand. New single image with two simple separate stacked colored-pencil panels (narrow cream separator); no people or hands. Same gray tabletop, pale gray square sheet, ivory folded paper display sign and small red wire-loop clasp as reference. Top panel shows close view of one red binder clip already gripping two touching ivory bottom tabs of the folded paper while still partly lowered. Lower panel shows one same ivory paper tent raised into its intended stand, the matching red clasp still grips the right-hand fold, no other clasp. These are independent step diagrams, not an actual success photo. Zero arrows, words, letters, numerals or through-object contacts. Carefully make the clip jaws and paper edges readable.",
+      "input_refs": [
+        {
+          "path": "04_每日创作/2026-12-11/HXM-CLOUD-MAO-DOT-009/runs/R002/01-output.png",
+          "sha256": "6ea72ab8a162daebadee3258c1abf7dac01c734ea158823636b3cf9e7456c866"
+        }
+      ],
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "called_at_utc": "2026-12-12T03:15:47.285Z",
+      "adopted": true,
+      "result": "output_received",
+      "output_path": "runs/R001/02-output.png",
+      "output_sha256": "64c1b25d635a61b482ac4b43b66701e1cd59fa2a83c914041958465f7b8d5227",
+      "output_pixel_size": [
+        1254,
+        1254
+      ],
+      "first_preview_observation": "上下两格夹在纸折最右低处，分别表示先夹和后立，工具数量均一。"
+    },
+    {
+      "page": 3,
+      "attempt": "R001",
+      "tool": "image_gen.imagegen",
+      "prompt": "New 1:1 square editorial warm colored-pencil illustration, tactile paper, readable image emphasis, no lettering or brand. Oblique over-the-shoulder first-person close-up only two ochre-cuffed hands in the adult reference, no person or face. Both hands hold an outer unlettered printed picture card lightly at its extreme left and right margins, no fingers obscure the picture. The SINGLE subject visible INSIDE border of printed picture is the same pale square gray board with the collapsed nearly-flat ivory paper sign on its left and that same ONE burgundy binder clip clearly lying unattached ON the board at right. Prefer neutral paper and no tools surrounding the real photo; room beyond soft fog grey and lavender. Not an actual photo. No extra clip or paper model outside the picture and no scribbles.",
+      "input_refs": [
+        {
+          "path": "09_系列/毛选解读_卡通青年/02_资产/人物/CHAR-XIAOHE-CARTOON-V1/reference.png",
+          "sha256": "ef04419f6c26081269bc72eb954b0fd40f24e4783cbc42e46c7b3e7d9794381f"
+        },
+        {
+          "path": "04_每日创作/2026-12-11/HXM-CLOUD-MAO-DOT-009/runs/R002/01-output.png",
+          "sha256": "6ea72ab8a162daebadee3258c1abf7dac01c734ea158823636b3cf9e7456c866"
+        }
+      ],
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "called_at_utc": "2026-12-12T03:15:47.286Z",
+      "adopted": true,
+      "result": "output_received",
+      "output_path": "runs/R001/03-output.png",
+      "output_sha256": "8c52e5591f7298f0dc0b5e2e5037cdeb095107a6933fa3e7a3338938e7d1f8cf",
+      "output_pixel_size": [
+        1254,
+        1254
+      ],
+      "first_preview_observation": "从照片两侧捏住边缘，照片内灰板纸和红夹分离，画外没有另一个纸夹。"
+    },
+    {
+      "page": 4,
+      "attempt": "R001",
+      "tool": "image_gen.imagegen",
+      "prompt": "New 1:1 square editorial warm colored-pencil illustration, tactile paper, readable image emphasis, no lettering or brand. A clear square side-by-side colored-pencil comparison on neutral lilac background with narrow light vertical separator. On left an opaque illustrative still life: a single ivory folded paper sample lying flat on pale gray board, one burgundy clip lying loose next to it ON the board. On right the matching single paper sheet and clip only shown as pale muted dotted graphite schematic contours: red clip grips the folded flap while whole sign remains halfway down, this is proposed state not a measured success. No people, no hands, no checkmark, numbers, labels, arrow, title or fake data. Use only these items, realistic support in left half and sparse abstraction in right.",
+      "input_refs": [
+        {
+          "path": "04_每日创作/2026-12-11/HXM-CLOUD-MAO-DOT-009/runs/R002/01-output.png",
+          "sha256": "6ea72ab8a162daebadee3258c1abf7dac01c734ea158823636b3cf9e7456c866"
+        }
+      ],
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "called_at_utc": "2026-12-12T03:15:47.286Z",
+      "adopted": true,
+      "result": "output_received",
+      "output_path": "runs/R001/04-output.png",
+      "output_sha256": "ec2a9ca2d37bfb288fd1440ca5e2787e4d5eb283b8d4c51b087cb83e9c98ed34",
+      "output_pixel_size": [
+        1254,
+        1254
+      ],
+      "first_preview_observation": "左实际未夹版本，右只有虚线原方案，没有偷画已完成的成功。"
+    },
+    {
+      "page": 5,
+      "attempt": "R001",
+      "tool": "image_gen.imagegen",
+      "prompt": "New 1:1 square editorial warm colored-pencil illustration, tactile paper, readable image emphasis, no lettering or brand. New close oblique tabletop colored-pencil illustration in same lilac arched room. This exact grey board, one folded ivory paper model, and one small burgundy binder clip. Only two clearly separated hands attached to ochre ribbed cuffs from first image; natural adult joint anatomy. LEFT flattens and steadies the near folded edge of the partly raised paper tent, palm gently meeting the paper edge; RIGHT holds the two little silver wire handles of the one burgundy binder clip at right edge so the two jaws clearly grip the narrow ivory folded paper tab there. Show clip depth and single identity. Hands and clip do not intersect each other, no extra sheet, hands, body or clipboard. Gray board is on gray stable tabletop. No text.",
+      "input_refs": [
+        {
+          "path": "09_系列/毛选解读_卡通青年/02_资产/人物/CHAR-XIAOHE-CARTOON-V1/reference.png",
+          "sha256": "ef04419f6c26081269bc72eb954b0fd40f24e4783cbc42e46c7b3e7d9794381f"
+        },
+        {
+          "path": "04_每日创作/2026-12-11/HXM-CLOUD-MAO-DOT-009/runs/R002/01-output.png",
+          "sha256": "6ea72ab8a162daebadee3258c1abf7dac01c734ea158823636b3cf9e7456c866"
+        }
+      ],
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "called_at_utc": "2026-12-12T03:15:47.286Z",
+      "adopted": true,
+      "result": "output_received",
+      "output_path": "runs/R001/05-output.png",
+      "output_sha256": "b6730d11d9c5ff9dd5ef3d40f0019f3d345a79750f2676ad874c535e8ad0299c",
+      "output_pixel_size": [
+        1254,
+        1254
+      ],
+      "first_preview_observation": "两手分工，一手稳同张纸、另一手捏金属环，夹低右折片，灰板落在桌面上。"
+    },
+    {
+      "page": 6,
+      "attempt": "R002",
+      "tool": "image_gen.imagegen",
+      "prompt": "Minimal 1:1 square EDIT of FIRST image. Keep all of room, table, pale base board, and standing cream tent sign intact. Remove the current misplaced burgundy clip high up the right-hand edge. Put ONE matching burgundy binder clip in the position shown in SECOND image: gripping the tiny folded tab at the LOW right-hand corner next to the gray board itself. No hands or people, let the clip's silver wire loops be neatly lowered to the side across the gray board. The sign is steady open on its own, right triangle joins the tab at the clip's jaws and lower edges sit on the same baseboard. Keep all contact shadows and textured colors. Do not copy the arms or camera from the second image. No extra objects or text.",
+      "input_refs": [
+        {
+          "path": "04_每日创作/2026-12-11/HXM-CLOUD-MAO-DOT-009/runs/R001/06-output.png",
+          "sha256": "b05e8163f6cac4cb53a0fda5164e6a0987708033839ceaff130fc01203441d9d"
+        },
+        {
+          "path": "04_每日创作/2026-12-11/HXM-CLOUD-MAO-DOT-009/runs/R001/05-output.png",
+          "sha256": "b6730d11d9c5ff9dd5ef3d40f0019f3d345a79750f2676ad874c535e8ad0299c"
+        }
+      ],
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "called_at_utc": "2026-12-12T03:17:53.391Z",
+      "adopted": true,
+      "result": "output_received",
+      "output_path": "runs/R002/06-output.png",
+      "output_sha256": "385ae6a439dac41887c825ba96d3731181c61381d515f2cbbb53f676db3d8956",
+      "output_pixel_size": [
+        1254,
+        1254
+      ],
+      "first_preview_observation": "右低折角红夹固定住，银环向侧放在灰板，完全离手，纸牌稳定站立。"
+    },
+    {
+      "page": 7,
+      "attempt": "R003",
+      "tool": "image_gen.imagegen",
+      "prompt": "Very small correction to first square colored-pencil image. Keep ALL of it unchanged EXCEPT the content inside bottom-right white-bordered snapshot. In that snapshot reconstruct the actual exact low right clip as in SECOND image, with the visible RED BODY drawn as ONE unsegmented simple solid burgundy trapezoid, ONE silver loop coming out to the right. Do NOT make a stack of red facets/blocks or three small red squares. The singular clip grips the tiny right-low folded tab of the standing pale cream paper sign on gray board. Keep the whole actual clip inside the photo. The upper-left older collapsed and loose clip picture and round dark weight unchanged. Square 1:1, no readable text or watermarks, nobody present. Avoid adding anything.",
+      "input_refs": [
+        {
+          "path": "04_每日创作/2026-12-11/HXM-CLOUD-MAO-DOT-009/runs/R001/07-output.png",
+          "sha256": "6fcb4e57fdc514b22335f1196da73239708177b3186b7a831faf9c10dcd6812b"
+        },
+        {
+          "path": "04_每日创作/2026-12-11/HXM-CLOUD-MAO-DOT-009/runs/R002/06-output.png",
+          "sha256": "385ae6a439dac41887c825ba96d3731181c61381d515f2cbbb53f676db3d8956"
+        }
+      ],
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "called_at_utc": "2026-12-12T03:19:38.056Z",
+      "adopted": true,
+      "result": "output_received",
+      "output_path": "runs/R003/07-output.png",
+      "output_sha256": "b95516599b448fbf6e0a0b03cd16504e7b3f76100ce1dbf7a4ecf04a27874225",
+      "output_pixel_size": [
+        1254,
+        1254
+      ],
+      "first_preview_observation": "右照片只剩一个整体红夹体和一个银环，正是第6页同低右折片；两张印片边和压纸落桌。"
+    },
+    {
+      "page": 8,
+      "attempt": "R001",
+      "tool": "image_gen.imagegen",
+      "prompt": "Square 1:1 colored-pencil matte print panels, clean visible textures, no text, no symbols that look like numbers, no watermark or border. Completely separate calm source scene, no people. Shallow side light crosses pale moss-green cloth on a modest pale ash table; one small completely blank paper booklet open at an oblique angle; visible shadow and edges under both covers; several subtly lit cream pages. Actual reference merely for soft colored pencil grain, no gray sheet, burgundy clip, room furniture or visible marks from it. Sparse digital drawing with tactile visible paper, not facsimile or old photo; use muted neutrals with a little green.",
+      "input_refs": [
+        {
+          "path": "04_每日创作/2026-12-11/HXM-CLOUD-MAO-DOT-009/runs/R001/01-output.png",
+          "sha256": "5346d9cd1208f39e0045ee6a69377932b9b9438d5f3e54bd21be93e09eb1370f"
+        }
+      ],
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "called_at_utc": "2026-12-12T03:13:42.326Z",
+      "adopted": true,
+      "result": "output_received",
+      "output_path": "runs/R001/08-output.png",
+      "output_sha256": "3317564823a79ca93214b116db67d71377376d2d20487c32cd8bd9b2243e725c",
+      "output_pixel_size": [
+        1254,
+        1254
+      ],
+      "first_preview_observation": "淡青布上一册打开无字书，纸和布有依托。"
+    },
+    {
+      "page": 9,
+      "attempt": "R001",
+      "tool": "image_gen.imagegen",
+      "prompt": "Square 1:1 colored-pencil matte print panels, clean visible textures, no text, no symbols that look like numbers, no watermark or border. Independent quiet community book discussion room, no characters. Three clearly separate gray-blue chairs form a modest short semicircle facing one tiny light beige low meeting table. On table one slim teal-covered generic reading folder not yet handed out rests flat next to ONE simple seating plan with only three tiny pale abstract dots, no lettering. Soft light from a high rounded window, warm graphite grain, modern understated room, ground contact visible and no clutter. This is a preparatory moment, not a claim of actual attendance or outcome. No signage, gray base, red clip or existing table from reference.",
+      "input_refs": [
+        {
+          "path": "04_每日创作/2026-12-11/HXM-CLOUD-MAO-DOT-009/runs/R001/01-output.png",
+          "sha256": "5346d9cd1208f39e0045ee6a69377932b9b9438d5f3e54bd21be93e09eb1370f"
+        }
+      ],
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "called_at_utc": "2026-12-12T03:13:42.326Z",
+      "adopted": true,
+      "result": "output_received",
+      "output_path": "runs/R001/09-output.png",
+      "output_sha256": "5110ce65ab9ad9800ec8c0813d77f0dff241f3f50edb94eb28c8ef6f6abee862",
+      "output_pixel_size": [
+        1254,
+        1254
+      ],
+      "first_preview_observation": "三把空椅、未分发单册和三点安排相互区分，桌腿着地，无原纸夹或灰板。"
+    }
+  ]
+}
