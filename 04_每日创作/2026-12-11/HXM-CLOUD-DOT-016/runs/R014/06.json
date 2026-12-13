@@ -1,0 +1,28 @@
+{
+  "run_id": "R014",
+  "page": 6,
+  "tool": "built-in ImageGen",
+  "model": null,
+  "seed": null,
+  "task_id": null,
+  "prompt": "4:5 portrait colored-pencil single-panel comic, no lettering or border. Same salmon pink flat-top hexagonal museum tactile stand and amber and olive room, same mauve overshirt adult East Asian female visitor as first reference. She is now TRYING BY HERSELF: both hands gently hold narrow left and right sides of the one wooden rectangle with exactly three long ochre parallel raised ridges facing UP. The rear starts to settle evenly across two separate fixed ivory parallel pads. The near SHORT edge is 1 cm before the low single charcoal cross-stop; clear thin gap, near edge aligned, not touching stop and not resting on it. Compare second reference for object proportions and tabletop; pads remain fixed with subtle left/right tips visible and sufficient spacing; no extra pads or wood blocks. Female fingers are anatomically natural with two separate hands, one each side. Frame chest to knees and whole top of support, emphasizing both hands and ridged face. She looks down naturally, no heroic pose. No other character, no writing, no additional exhibits; the sealed case may be cropped. Same warm paper and soft graphite shading as both references.",
+  "input_refs": [
+    {
+      "path": "04_每日创作/2026-12-11/HXM-CLOUD-DOT-016/raw/01.png",
+      "sha256": "0f4d2760be8af2a0061b95f48c7cca21b2460fdab99cdcb48fe3362f39cdd9e1"
+    },
+    {
+      "path": "04_每日创作/2026-12-11/HXM-CLOUD-DOT-016/raw/07.png",
+      "sha256": "3ea5a1098d4c39cfa5f7b3aaa82032f8c6aba6dbeb6481a963c53fdb22c5164e"
+    }
+  ],
+  "time": "2026-12-11T08:22:48.355396+00:00",
+  "output_path": "runs/R014/06.png",
+  "output_sha256": "db405cab00fa4df3bd485efe658c625f84cffcadadace22cc71da2f2df2d8e10",
+  "tool_return": {
+    "filename": "exec-ba13cd29-9e34-4bde-aaff-abfbd891eb6a.png",
+    "image_mime": "image/png"
+  },
+  "selected": true,
+  "review": "访客两手分别托木件长边，平行三凸纹朝上，木件端部到单挡之间有小间隙；两浅垫分别露出侧边。双脚在同一地面，左后封罩被左画框裁去一部分，未动。"
+}

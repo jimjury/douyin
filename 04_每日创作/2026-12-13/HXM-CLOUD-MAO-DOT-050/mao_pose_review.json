@@ -1,0 +1,117 @@
+{
+  "status": "passed",
+  "manifest_sha256": "35357c105674241555eb556c651ade35364fde7d7e5f25c3aaced86ccb658e0b",
+  "scope": "Actual observations only; not generated from prompts.",
+  "pages": [
+    {
+      "page": 1,
+      "sha256": "9c0ca96a49760d3ea61e7f7a4a33979d7957f50cf6ac65502f613e6072959344",
+      "head_neck": "头颈抬向高举胶片带，与躯干协调。",
+      "shoulders_arms": "双肩自然，一臂高举一臂低垂各握胶片带，无多肢。",
+      "torso_pelvis": "躯干与骨盆同向朝观众，重心在双脚之间。",
+      "knees_feet": "双膝自然伸直、双脚平贴地面，鞋头朝前。",
+      "ground_support": "双脚完整落地承重，两条胶片带由双手握住垂落，桌椅落地。",
+      "hand_object_contact": "双手真实握住两条胶片带上端。",
+      "gaze_object_orientation": "视线落高举胶片带，格内只有菜摊图形无字。"
+    },
+    {
+      "page": 2,
+      "sha256": "87ea5f400662366f59b35140523d2646948a090780f9e1661f6222584cacdc55",
+      "head_neck": "头颈低向胶片带，与躯干协调。",
+      "shoulders_arms": "双肩自然，一臂前伸食指挑格、一手按空白卡，无多肢。",
+      "torso_pelvis": "躯干微前倾与骨盆同向朝桌。",
+      "knees_feet": "双膝自然、双脚平贴地面。",
+      "ground_support": "双脚完整落地，空白卡与胶片带由桌面承托。",
+      "hand_object_contact": "一手按住空白卡，食指指向胶片格近而不穿模。",
+      "gaze_object_orientation": "视线落胶片格，屏幕只有彩色横条无字。"
+    },
+    {
+      "page": 3,
+      "sha256": "a4e0b0a44d62f919a3273bfdc7aa5fbc94979c30c854bc64aec89214cb7cd7e8",
+      "head_neck": "头颈朝菜摊卡，与躯干协调。",
+      "shoulders_arms": "双肩自然，双臂屈肘各举一卡，无多肢。",
+      "torso_pelvis": "躯干与骨盆同向朝观众。",
+      "knees_feet": "双膝自然、双脚平贴地面。",
+      "ground_support": "双脚完整落地，两卡由双手握住，桌椅落地。",
+      "hand_object_contact": "双手真实握住两卡边缘。",
+      "gaze_object_orientation": "视线落菜摊卡，卡面只有人像与菜摊图形无字。"
+    },
+    {
+      "page": 4,
+      "sha256": "50db395cf79204a73369ef6f8207166c9d09418328853a54a1f2985621c646b4",
+      "head_neck": "头颈低向雨云格，与躯干协调。",
+      "shoulders_arms": "双肩自然，一臂前伸食指指格、一手扶膝，无多肢。",
+      "torso_pelvis": "躯干前倾与骨盆同向朝胶片带。",
+      "knees_feet": "双膝弯曲蹲姿、双脚平贴地面。",
+      "ground_support": "双脚完整落地承重，胶片带平铺地面。",
+      "hand_object_contact": "食指指向雨云格近而不穿模，另一手扶膝。",
+      "gaze_object_orientation": "视线落雨云格，格内只有图形无字。"
+    },
+    {
+      "page": 5,
+      "sha256": "4a35cb8b4f490377cc7a9fec433a2058fd7dd52f5cabcf500b13db46a1290245",
+      "head_neck": "头颈朝三把椅子，与躯干协调。",
+      "shoulders_arms": "双肩自然，一臂扶麦克风架、一臂前伸食指指椅，无多肢。",
+      "torso_pelvis": "躯干与骨盆同向朝椅子。",
+      "knees_feet": "双膝自然、双脚平贴地面。",
+      "ground_support": "双脚完整落地，三把椅子四腿落地，麦克风架圆底落地。",
+      "hand_object_contact": "一手真实扶住麦克风架，食指指向椅子。",
+      "gaze_object_orientation": "视线落三把椅子，墙上照片只有菜摊图形无字。"
+    },
+    {
+      "page": 6,
+      "sha256": "fd0ee0a2a3d1843d6382eaf2faa4e676b56ea87a56ae433034292ad38885c961",
+      "head_neck": "头颈抬向照片框，与躯干协调。",
+      "shoulders_arms": "双肩自然，一臂托框沿、一臂摊开，无多肢。",
+      "torso_pelvis": "躯干与骨盆同向朝墙面。",
+      "knees_feet": "双膝自然、双脚平贴地面。",
+      "ground_support": "双脚完整落地，画框挂墙由一手轻托。",
+      "hand_object_contact": "一手真实托住画框下沿，另一手摊开不碰物。",
+      "gaze_object_orientation": "视线落老菜市场照片，照片无字。"
+    },
+    {
+      "page": 7,
+      "sha256": "7e5cf0987f49e48e2df33472779789ffc373cbd06e0296794b1b3257da54a54f",
+      "head_neck": "头颈低向时间线，与躯干协调。",
+      "shoulders_arms": "双肩自然，双臂前伸捏胶片段，无多肢。",
+      "torso_pelvis": "躯干微前倾与骨盆同向，臀部坐凳面。",
+      "knees_feet": "双膝弯曲、双脚平贴地面。",
+      "ground_support": "凳面承重臀部、双脚落地，时间线由桌面承托。",
+      "hand_object_contact": "双手真实捏住胶片段放入空位。",
+      "gaze_object_orientation": "视线落时间线空位，屏幕只有彩色格无字。"
+    },
+    {
+      "page": 8,
+      "sha256": "535127d4f03c3f250ee76c342c4383a6602b1b907091dd87d2fc5ef528002b8c",
+      "head_neck": "头颈朝特写框，与躯干协调。",
+      "shoulders_arms": "双肩自然，双臂屈肘各握一框，无多肢。",
+      "torso_pelvis": "躯干与骨盆同向朝观众。",
+      "knees_feet": "双膝自然、双脚平贴地面。",
+      "ground_support": "双脚完整落地，两框由双手握住。",
+      "hand_object_contact": "双手真实握住两框边缘。",
+      "gaze_object_orientation": "视线落蔬菜特写框，两框只有菜摊图形无字。"
+    },
+    {
+      "page": 9,
+      "sha256": "fac205c48a8409b6fe58959a7af6582f206347954ff2156fc36c82e5e7a4b4d8",
+      "head_neck": "头颈低向书，与躯干协调。",
+      "shoulders_arms": "双肩自然，双臂屈肘捧书，无多肢。",
+      "torso_pelvis": "躯干与骨盆同向，臀部坐凳面。",
+      "knees_feet": "双膝弯曲、双脚平贴地面。",
+      "ground_support": "凳面承重臀部、双脚落地，胶片带由桌面承托。",
+      "hand_object_contact": "双手真实捧住书两侧。",
+      "gaze_object_orientation": "视线落书页，书页朝读者且无字。"
+    },
+    {
+      "page": 10,
+      "sha256": "b684af39ab65f28b16f804218b5fd3e2ae9a407cf8514afea49fcbe2054cd2c3",
+      "head_neck": "头颈朝时间线，与躯干协调。",
+      "shoulders_arms": "双肩自然，一臂举菜摊卡、一臂前伸食指指时间线，无多肢。",
+      "torso_pelvis": "躯干与骨盆同向朝桌。",
+      "knees_feet": "双膝自然、双脚平贴地面。",
+      "ground_support": "双脚完整落地，时间线立于桌面，卡片由一手握住。",
+      "hand_object_contact": "一手握菜摊卡，食指指向时间线近而不穿模。",
+      "gaze_object_orientation": "视线落完整时间线，格内只有图形无字，屏幕色块无字。"
+    }
+  ]
+}

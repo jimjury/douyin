@@ -1,0 +1,145 @@
+{
+  "status": "passed",
+  "actual_images_viewed": true,
+  "reviewed_at_utc": "2026-12-13T08:04:49Z",
+  "plan_sha256": "6c24151faa75022104a29efe3ada64b8d06d939e22ab7919dd3055cc1d05ed49",
+  "manifest_sha256": "57e88b2375e36041e8efd12513f569a609a429ba8e09546a798ffe94c01b428f",
+  "pages": [
+    {
+      "page": 1,
+      "sha256": "e69d35d31843fb0a891b34afbb29f9ead83292c3645b8972e6cab705c70e8645",
+      "observation": "三人围暖杏圆桌坐椅微笑，头顶盒子勾选时钟图形气泡，青年居中，椅腿双脚落地。",
+      "physical_evidence": "三人围暖杏圆桌坐椅微笑，头顶盒子勾选时钟图形气泡，青年居中，椅腿双脚落地。"
+    },
+    {
+      "page": 2,
+      "sha256": "1a562d629c13ae43e801615009605125c130a0c745a0c9aab61347397f9e032e",
+      "observation": "三人站圆桌旁各举盒子时钟勾选卡，青年另一手摊开惊讶，无悬浮物双脚平贴。",
+      "physical_evidence": "三人站圆桌旁各举盒子时钟勾选卡，青年另一手摊开惊讶，无悬浮物双脚平贴。"
+    },
+    {
+      "page": 3,
+      "sha256": "da009309ae4fe00e7831d9f7a2f3b718b3565e36f71e693fe47cc6322815b372",
+      "observation": "俯拍暖杏桌面时钟卡空白卡盒子卡分开平贴，无人物无伪字。",
+      "physical_evidence": "俯拍暖杏桌面时钟卡空白卡盒子卡分开平贴，无人物无伪字。"
+    },
+    {
+      "page": 4,
+      "sha256": "343558cda8eb1d4dc84112a8765415e5f24e49b0ad132869c1a437bb730161da",
+      "observation": "青年指低位任务板上方，朋友托腮恍然微笑，任务板三格盒子时钟勾选，双脚平贴。",
+      "physical_evidence": "青年指低位任务板上方，朋友托腮恍然微笑，任务板三格盒子时钟勾选，双脚平贴。"
+    },
+    {
+      "page": 5,
+      "sha256": "95cd9261abdfff8444207164f12f97641bc652e0f9dcee8ecaba86ce478dcc25",
+      "observation": "俯拍暖杏桌面盒子时钟勾选三卡箭头依次连接成链，勾选在末端，无人物。",
+      "physical_evidence": "俯拍暖杏桌面盒子时钟勾选三卡箭头依次连接成链，勾选在末端，无人物。"
+    },
+    {
+      "page": 6,
+      "sha256": "7e659326e17f413ef0b5d02a10229937e19c339d422196b92e28bc4cbeb1e2db",
+      "observation": "三人站低位任务板后三卡图钉贴齐，朋友高举手补充，青年微笑，双脚落地。",
+      "physical_evidence": "三人站低位任务板后三卡图钉贴齐，朋友高举手补充，青年微笑，双脚落地。"
+    },
+    {
+      "page": 7,
+      "sha256": "56adafc7c445e4cfe17841d0bc89f026ea46a15d714cf363df56dea039df569e",
+      "observation": "青年指圆桌上盒子，朋友扶桌沿低头看，低位任务板三卡在旁，双脚落地。",
+      "physical_evidence": "青年指圆桌上盒子，朋友扶桌沿低头看，低位任务板三卡在旁，双脚落地。"
+    },
+    {
+      "page": 8,
+      "sha256": "0bd52e6dbac9f5893b17a8ba309b80ff5f9fd65e98e9fbee8bd2b6a149196f40",
+      "observation": "杏色实心侧板矮桌整板落地，青年坐圆凳双手扶无字素册阅读，双脚平放。",
+      "physical_evidence": "杏色实心侧板矮桌整板落地，青年坐圆凳双手扶无字素册阅读，双脚平放。"
+    },
+    {
+      "page": 9,
+      "sha256": "1dcab0bf7053a3260a9934ea4478250d7dfd0b2157045d92c1b06cea23a363c5",
+      "observation": "返场三人围圆桌站立微笑青年竖拇指，右侧低位任务板三卡整齐，双脚平贴。",
+      "physical_evidence": "返场三人围圆桌站立微笑青年竖拇指，右侧低位任务板三卡整齐，双脚平贴。"
+    }
+  ],
+  "transitions": [
+    {
+      "from": 1,
+      "to": 2,
+      "observation": "点头一致，各说下一步分叉"
+    },
+    {
+      "from": 2,
+      "to": 3,
+      "observation": "下一步分叉源于时间交付差异"
+    },
+    {
+      "from": 3,
+      "to": 4,
+      "observation": "差异具体后回看决定歧义"
+    },
+    {
+      "from": 4,
+      "to": 5,
+      "observation": "歧义定位后补清交界验收"
+    },
+    {
+      "from": 5,
+      "to": 6,
+      "observation": "交界补清后定共同版保留分歧"
+    },
+    {
+      "from": 6,
+      "to": 7,
+      "observation": "共同版定下后执行对照"
+    },
+    {
+      "from": 7,
+      "to": 8,
+      "observation": "对照后回原著核意译"
+    },
+    {
+      "from": 8,
+      "to": 9,
+      "observation": "原著核对后返场任务板整齐兑现"
+    }
+  ],
+  "criteria": {
+    "depth": {
+      "status": "passed",
+      "evidence": "口头一致掩盖交付差异，推进到下一步核对、歧义、交界、对照，机制完整。"
+    },
+    "hook": {
+      "status": "passed",
+      "evidence": "首图三人点头头顶不同图形气泡，一致与差异同框。"
+    },
+    "payoff": {
+      "status": "passed",
+      "evidence": "末页返场任务板三卡整齐青年竖拇指，兑现一致落到行动。"
+    },
+    "anatomy": {
+      "status": "passed",
+      "evidence": "逐页核赭黄上衣青年与同伴坐站手部，无主系列人物。"
+    },
+    "physical": {
+      "status": "passed",
+      "evidence": "双脚椅腿桌柱板腿落地，手与卡片接触成立，无悬浮物。"
+    },
+    "continuity": {
+      "status": "passed",
+      "evidence": "同一暖杏圆桌三人与盒子时钟勾选三卡，状态可追踪。"
+    },
+    "typography": {
+      "status": "passed",
+      "evidence": "9页final文字逐字核对与plan一致，图内无伪字数字水印。"
+    },
+    "novelty": {
+      "status": "passed",
+      "evidence": "以头顶气泡与任务板表现交付想象差异，不同于会前准备载体。"
+    }
+  },
+  "defects": [],
+  "douyin_preview": "pending",
+  "phone_feed_check": "pending",
+  "audio_listening_and_license": "pending",
+  "ai_label_check": "pending",
+  "published": false
+}

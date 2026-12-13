@@ -1,0 +1,19 @@
+{
+  "status": "passed",
+  "manual_read": true,
+  "plan_sha256": "9f5612a8627ef4559ff6587963e0746ac66191e046e55388444076ad03846a84",
+  "primary_source_id": "S05",
+  "source_url": "https://www.marxists.org/chinese/maozedong/marxist.org-chinese-mao-19420208.htm",
+  "source_locator": "反对空洞表达并非一味求短",
+  "original_context_note": "实读公开转录全文。1942年延安干部会讲演，批评空话连篇的文章演说，处在战争与整风语境。",
+  "paraphrase_note": "第一条罪状反对空而长，也明说不是任何东西都以短为好，要看情形、要有内容；第8页为意译。",
+  "modern_application_note": "长纸卷、短卡与三色纸带是原创虚构的现代改稿案例。",
+  "limits_note": "原著未给出字数比例或现代短文案模板；复述检验是本篇应用。",
+  "quote_mode": "no_direct_quotes",
+  "direct_quotes": [],
+  "checked_sections": [
+    "第一条罪状：空话连篇，言之无物",
+    "鲁迅写文章规则第四条一段"
+  ],
+  "checked_date": "2026-12-13"
+}

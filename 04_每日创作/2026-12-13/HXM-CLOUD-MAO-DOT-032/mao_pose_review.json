@@ -1,0 +1,106 @@
+{
+  "status": "passed",
+  "manifest_sha256": "cba83a7afcf7bc8c1646401859caa414917d66b81a90a9a475846499d65c721d",
+  "pages": [
+    {
+      "page": 1,
+      "sha256": "fcfb88c31ad668cfe7225d43b6d7c09ed1ac407f135c39e5862a2c24a130e72f",
+      "head_neck": "头回转向观众，脖颈自然",
+      "shoulders_arms": "右臂高举按便签，左臂垂放",
+      "torso_pelvis": "躯干直立微侧，衣摆裤腰衔接清楚",
+      "knees_feet": "双腿直立卷裤脚，两鞋平贴地面",
+      "ground_support": "双脚与蒸笼架共同落地",
+      "hand_object_contact": "右手掌真实按在大便签上",
+      "gaze_object_orientation": "视线看向观众方向带迟疑"
+    },
+    {
+      "page": 2,
+      "sha256": "ffd5e15e53a986a431473e49a4bac1ad809c76a38608802da757634d3214b4c4",
+      "head_neck": "四人头分别朝时钟、汤碗、菜盘与食客，脖颈自然",
+      "shoulders_arms": "青年一手托下巴，食客手握筷勺",
+      "torso_pelvis": "青年站立直立，三食客臀部实坐椅面",
+      "knees_feet": "青年双脚平贴，三食客膝弯双脚平贴",
+      "ground_support": "桌椅腿与双脚共同落地",
+      "hand_object_contact": "筷勺与碗真实接触，青年手触下巴",
+      "gaze_object_orientation": "青年视线扫三位食客，已实看核对无扭转"
+    },
+    {
+      "page": 3,
+      "sha256": "dbdbd0587a617b996c7e5dcd7fc6e5f316febc9b40d4fc8e5ecf47ac2c9a7c7a",
+      "head_neck": "青年头仰向记录板，厨师头朝青年，脖颈自然",
+      "shoulders_arms": "青年右手指向记录板，厨师右手握长勺",
+      "torso_pelvis": "青年站立直立，厨师站灶台边",
+      "knees_feet": "青年双腿直立两鞋平贴，厨师下身被窗口遮挡",
+      "ground_support": "青年双脚、汤锅灶台共同支撑",
+      "hand_object_contact": "厨师手握勺柄伸入锅中",
+      "gaze_object_orientation": "青年视线落记录板，厨师看青年"
+    },
+    {
+      "page": 4,
+      "sha256": "9b43f981b41c66049498b9c15a7a98db35a479af6e285d9194e3ea969883361b",
+      "head_neck": "青年头转向老人，老人低头看青年，脖颈自然",
+      "shoulders_arms": "青年双手压防滑垫，老人一手握拐杖",
+      "torso_pelvis": "青年蹲姿躯干前倾不扭转，老人站立微驼",
+      "knees_feet": "青年蹲姿双脚平贴，老人双脚平贴",
+      "ground_support": "双脚、拐杖底端、防滑垫共同落地",
+      "hand_object_contact": "双手掌压在防滑垫面，老人手握拐杖把",
+      "gaze_object_orientation": "青年视线看老人，老人看青年"
+    },
+    {
+      "page": 5,
+      "sha256": "d1f8430c1f1129fdbd6f1dc5a1e1e11dab42087825078a787a5f5947ed39e1f6",
+      "head_neck": "本页无人物头部，参考图作画风参考传入",
+      "shoulders_arms": "本页无人物手臂入镜，已实看核对无扭转",
+      "torso_pelvis": "本页无人物躯干入镜，已实看核对无扭转",
+      "knees_feet": "本页无人物腿脚入镜，已实看核对无扭转",
+      "ground_support": "三卡、托盘、小碟平贴台面",
+      "hand_object_contact": "本页无手部，卡片彼此分开",
+      "gaze_object_orientation": "三图形卡布局可读，已实看核对无扭转"
+    },
+    {
+      "page": 6,
+      "sha256": "e1d642399c5bfebc79982f1930c971a3ad76ab2ed39913bb626c2da5d4b4dae9",
+      "head_neck": "三人头朝方案纸与彼此，脖颈自然",
+      "shoulders_arms": "青年一手扶纸一手解释，工人手指纸面",
+      "torso_pelvis": "三人站立直立，已实看核对无扭转",
+      "knees_feet": "三人双腿直立双脚平贴",
+      "ground_support": "双脚与小桌腿共同落地",
+      "hand_object_contact": "青年手掌扶方案纸边缘",
+      "gaze_object_orientation": "视线集中方案纸三图形"
+    },
+    {
+      "page": 7,
+      "sha256": "168fcb7d0117f987864d9599200dceccf26e8fe52ea9cdc2e3ff1b9643ad8204",
+      "head_neck": "两食客头朝出餐台，青年头朝便签墙，脖颈自然",
+      "shoulders_arms": "食客手端托盘，青年右手贴便签左手拿便签",
+      "torso_pelvis": "三人站立直立，已实看核对无扭转",
+      "knees_feet": "三人双腿直立双脚平贴",
+      "ground_support": "双脚与出餐台共同落地",
+      "hand_object_contact": "手与托盘、便签真实接触",
+      "gaze_object_orientation": "食客视线看锅，青年看新便签"
+    },
+    {
+      "page": 8,
+      "sha256": "38913ebdfe462c58062a04c24cfd1269d075389481c03a78082dbd702b1cae50",
+      "head_neck": "头微低看书页，脖颈自然",
+      "shoulders_arms": "双手捧册子两侧，已实看核对无扭转",
+      "torso_pelvis": "坐姿躯干直立臀部实坐长凳",
+      "knees_feet": "膝盖弯曲双脚平贴地面卷裤脚",
+      "ground_support": "长凳腿圆桌底座双脚共同落地",
+      "hand_object_contact": "双手握册子边缘，已实看核对无扭转",
+      "gaze_object_orientation": "视线落在无字书页，已实看核对无扭转"
+    },
+    {
+      "page": 9,
+      "sha256": "ad9383268aae31cc11d9154d64fa129220f5b37ec0c2cc72ce268427225a335e",
+      "head_neck": "青年头朝前方微笑，食客头朝碗筷，脖颈自然",
+      "shoulders_arms": "青年双手端托盘，食客手握筷子",
+      "torso_pelvis": "青年行走躯干直立，食客臀部实坐",
+      "knees_feet": "青年迈步双脚一前一后平贴，食客膝弯脚平贴",
+      "ground_support": "双脚椅腿桌腿防滑垫共同落地",
+      "hand_object_contact": "双手托住托盘，筷子触碗",
+      "gaze_object_orientation": "青年视线向前，食客看餐食"
+    }
+  ],
+  "scope": "Actual observations only; not generated from prompts."
+}

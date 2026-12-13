@@ -1,0 +1,106 @@
+{
+  "status": "passed",
+  "manifest_sha256": "96719142d4ba4a7d1714419849d4a97706b9414b8a1c825155395dec4a385f2d",
+  "pages": [
+    {
+      "page": 1,
+      "sha256": "45942320ad23ae964d89dc61cf740cac78fb0a65a94aab9bdb0130fdec1e9455",
+      "head_neck": "头转向师傅期待，颈部自然",
+      "shoulders_arms": "双臂前屈捧回信卡",
+      "torso_pelvis": "躯干直立朝受理台，骨盆朝前",
+      "knees_feet": "双膝伸直，双脚分开",
+      "ground_support": "双脚平贴地面承重",
+      "hand_object_contact": "双手捧回信卡，师傅一手扶灯座一手摊开",
+      "gaze_object_orientation": "视线看师傅，师傅看主角"
+    },
+    {
+      "page": 2,
+      "sha256": "6cadf895b1ae88b1f41ec6fca6998cc7c3968afdecaf2bd02d0b3f55be5275d2",
+      "head_neck": "头低向回信卡思考，颈部自然",
+      "shoulders_arms": "一手扶卡一手指卡面",
+      "torso_pelvis": "躯干直立，骨盆朝前",
+      "knees_feet": "双膝伸直，双脚朝前",
+      "ground_support": "双脚平贴地面承重",
+      "hand_object_contact": "一手扶卡一手指色块",
+      "gaze_object_orientation": "视线落回信卡面色块处"
+    },
+    {
+      "page": 3,
+      "sha256": "9c4eb01c1caf06d336f650baf2ea7ac994dfee80ba66921119d758b9401f8fe0",
+      "head_neck": "头转向师傅困惑，颈部自然",
+      "shoulders_arms": "一臂上伸指空挂钩一手摊开",
+      "torso_pelvis": "躯干直立朝标识架，骨盆朝前",
+      "knees_feet": "双膝伸直，双脚分开",
+      "ground_support": "双脚平贴地面承重",
+      "hand_object_contact": "一手指空挂钩，师傅双手摊开",
+      "gaze_object_orientation": "视线对师傅，师傅看主角"
+    },
+    {
+      "page": 4,
+      "sha256": "41feff70ceac80728dd231d1b9f4237fb2e822f69bbcb510187655f528b58ee1",
+      "head_neck": "头转向图示牌讲述，颈部自然",
+      "shoulders_arms": "一臂伸指问号牌一手摊开",
+      "torso_pelvis": "躯干直立，骨盆朝前",
+      "knees_feet": "双膝伸直，双脚分开",
+      "ground_support": "双脚平贴地面承重",
+      "hand_object_contact": "一手指图示牌未抓物",
+      "gaze_object_orientation": "视线落四块图示牌方向"
+    },
+    {
+      "page": 5,
+      "sha256": "8c5e8843fd2abfaea3ceeee7af6e9ec510135bb7a8b431fdd9970a11dc01210a",
+      "head_neck": "头转向师傅认真，颈部自然",
+      "shoulders_arms": "双臂前屈捧四色块卡",
+      "torso_pelvis": "躯干直立朝工作台，骨盆朝前",
+      "knees_feet": "双膝伸直，双脚朝前",
+      "ground_support": "双脚平贴地面承重",
+      "hand_object_contact": "双手捧卡，师傅一手扶灯座一手系标识",
+      "gaze_object_orientation": "视线对师傅，师傅看台灯"
+    },
+    {
+      "page": 6,
+      "sha256": "25704f50d9ca239b98f35309585d557b11cd157f589d7d45701768774bae7c40",
+      "head_neck": "头转向标识架放心，颈部自然",
+      "shoulders_arms": "一手指标识牌一手竖拇指",
+      "torso_pelvis": "躯干直立，骨盆朝前",
+      "knees_feet": "双膝伸直，双脚分开",
+      "ground_support": "双脚平贴地面承重",
+      "hand_object_contact": "指标识与竖拇指，师傅双手扶台灯",
+      "gaze_object_orientation": "视线看标识架，师傅看台灯"
+    },
+    {
+      "page": 7,
+      "sha256": "a92df895f5e3e9cadebf60f104770486311ba5cb93351c714ef4ab6ee10cb483",
+      "head_neck": "头转向师傅惊喜，颈部自然",
+      "shoulders_arms": "一臂抬起招呼一手垂身侧",
+      "torso_pelvis": "躯干直立朝入口，骨盆朝前",
+      "knees_feet": "双膝伸直，双脚分开",
+      "ground_support": "双脚平贴门外地面承重",
+      "hand_object_contact": "招呼手未抓物，师傅扶门框捧卡",
+      "gaze_object_orientation": "视线对师傅，师傅看主角"
+    },
+    {
+      "page": 8,
+      "sha256": "5e8ff6595fb2ff0e998e5d80948f2572a72b58b268f85962b5bc4de5f3878d56",
+      "head_neck": "头转向师傅倾听，颈部自然",
+      "shoulders_arms": "双臂下垂双手交叠",
+      "torso_pelvis": "躯干直立，骨盆朝前",
+      "knees_feet": "双膝伸直，双脚朝前",
+      "ground_support": "双脚平贴地面承重",
+      "hand_object_contact": "双手交叠，师傅指空零件盒摊手",
+      "gaze_object_orientation": "视线对师傅，师傅看主角"
+    },
+    {
+      "page": 9,
+      "sha256": "91af924eb9ff8fa2211cceeeb4ed0b9d57e7c024de9efa880295b9e3f0280121",
+      "head_neck": "头微仰讲述，颈部自然",
+      "shoulders_arms": "双臂前屈捧深青书",
+      "torso_pelvis": "躯干直立，骨盆朝前",
+      "knees_feet": "双膝伸直，双脚分开",
+      "ground_support": "双脚平贴地面承重",
+      "hand_object_contact": "双手捧书，师傅双手交叠",
+      "gaze_object_orientation": "视线朝前方讲述，师傅看主角"
+    }
+  ],
+  "scope": "Actual observations only; not generated from prompts."
+}

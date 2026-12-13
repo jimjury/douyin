@@ -1,0 +1,144 @@
+{
+  "status": "passed",
+  "actual_images_viewed": true,
+  "plan_sha256": "b20a40e62c57e8c0dcd62a089e99eb9f053e36701a959621d8eb36ea04f2fa47",
+  "manifest_sha256": "a9f02ac84faddd92c5644d7dd98f3ea42901e0327530c9f5085471e4eeb03c10",
+  "pages": [
+    {
+      "page": 1,
+      "sha256": "0dcd41b1d78ad0fa494a0aa0e34ce6975ac63968d251ff669932ec50d5fb3d5b",
+      "observation": "主角摸的是未递出的用量稿，四段写成三千米为真实情境反差。",
+      "physical_evidence": "双足与原三角梯形台脚有承托，米稿和酒红折布都在工作面，右卷架有接地。"
+    },
+    {
+      "page": 2,
+      "sha256": "8c062e0b0de495777696c8bdec1ec8f0cfbad6cba4ecbe2e567ae98329cbca05",
+      "observation": "草稿的纯数字算对，写错的是单位；实物样布在同画面。",
+      "physical_evidence": "手稳住纸，无可读私人内容；木杆粉橡皮铅笔独立平放，不悬。"
+    },
+    {
+      "page": 3,
+      "sha256": "98f5c63424ee89f29acf477aedaeb5f1c35f53dda9411ddbf8dc9e57c5656b9d",
+      "observation": "字幕给出3000毫米=3米的清楚换算，画面用有场地尺度的布卷。",
+      "physical_evidence": "同一酒红卷绕过黄铜轴，两侧低架和木台各自有地面承托。"
+    },
+    {
+      "page": 4,
+      "sha256": "bd4f9611f2306f21a35e9d54508ca0d4e93289cf052ebdaaf62b44d68e0c2071",
+      "observation": "同长窄样接近一米尺的第三条等分线，余一格清晰可辨。",
+      "physical_evidence": "尺与窄布同起点、并排均平放；三条线均为近乎等距，窄布末端略短于三格，与‘大约’一致。"
+    },
+    {
+      "page": 5,
+      "sha256": "ae78b86aaa1c88c86e588fe5bdba5938d853c68dc11ec9daa36363896c032466",
+      "observation": "四条酒红布都可数，合起来仍落在一张长工作台。",
+      "physical_evidence": "三条细间隔分出四段，近大远小符合透视，四片未叠也没从台面垂落。"
+    },
+    {
+      "page": 6,
+      "sha256": "b0ad9cace3c96f79526180b3edf20cd24ccb636d828d20c51f38088171a66bd0",
+      "observation": "以同一支木笔改回3米净长，未表示已算缝边。",
+      "physical_evidence": "一手轻压纸一手握原棕笔，笔尖接纸；两眼下方与角色参考放大对照均无孤立标记。"
+    },
+    {
+      "page": 7,
+      "sha256": "c7f83bfc8249dc6f1e8706422a7d0d2e0aab4a9000c6f659774c91e565f56a0a",
+      "observation": "一升壶内装750毫升的量级，读者能看见水位不到壶口。",
+      "physical_evidence": "玻璃壶底在新石台，有一只附两处手柄，手指轻触上沿，不冒充带精密刻度的量杯。"
+    },
+    {
+      "page": 8,
+      "sha256": "ab49910aab55e7240144aa504480de247b3f3ddeb7efaf4438f7de59e616fe8a",
+      "observation": "折布、未寄空信封和原草稿同桌，结束在核对而不是已采购。",
+      "physical_evidence": "手分别碰纸边和折布，所有物件在墨蓝长板上，画面不出现真实单据编号或签名。"
+    }
+  ],
+  "transitions": [
+    {
+      "from": 1,
+      "to": 2,
+      "observation": "同长台，主角右侧衣袖保持，放大近桌物品；红布折件、纸和支腿位置一致。"
+    },
+    {
+      "from": 2,
+      "to": 3,
+      "observation": "由纸面数转到实际布卷的环境尺度，低黄铜架与右柜相对位置未换，未误画三千米卷。"
+    },
+    {
+      "from": 3,
+      "to": 4,
+      "observation": "转为尺旁局部，仅校长度的红窄样，有四等分符号，无现实尺刻误导。"
+    },
+    {
+      "from": 4,
+      "to": 5,
+      "observation": "窄条单样转四片同长度大布幅；镜头从局部切向长台纵深，近大远小不是长度差。"
+    },
+    {
+      "from": 5,
+      "to": 6,
+      "observation": "由总量对照回到纸稿更正；同一木笔从桌上换到手中，原砖红抽柜与卷不变。"
+    },
+    {
+      "from": 6,
+      "to": 7,
+      "observation": "转日常体积例子，水壶和石台是独立场景，不拿来证明布的实际长度。"
+    },
+    {
+      "from": 7,
+      "to": 8,
+      "observation": "回原缝补室，保留年轻人物和酒红布；信封单只仍空，不表示发送或付款。"
+    }
+  ],
+  "criteria": {
+    "depth": {
+      "status": "passed",
+      "evidence": "题卡原来的厘米/米只有百倍，这里严格用毫米/米给千倍，P04/P05先单件后总量独立检查，P06再区分缝边。"
+    },
+    "hook": {
+      "status": "passed",
+      "evidence": "P01提出四段错成三千米，P02交代误写，P03直接给精确换算；手机缩放不混读3000与3。"
+    },
+    "payoff": {
+      "status": "passed",
+      "evidence": "P08回原草稿与样布，没寄错单；已写正确单位、已核现实尺度且仍留缝边另算。"
+    },
+    "anatomy": {
+      "status": "passed",
+      "evidence": "P01全身落地、P06落笔双手与眼下、P07杯柄指接触、P08扶稿压布全幅核对。"
+    },
+    "physical": {
+      "status": "passed",
+      "evidence": "卷轴各侧支撑、红布各片与尺真实平铺，容器不漏水平面有重力方向。尺寸示意不代替精尺。"
+    },
+    "continuity": {
+      "status": "passed",
+      "evidence": "长墨蓝工作台、砖红抽柜、两侧黄铜卷架、酒红素布和P02/P06棕笔修回一致，另景水壶不强行贯穿。"
+    },
+    "typography": {
+      "status": "passed",
+      "evidence": "八幅1086×1448大图及348像素预览；阿拉伯数、米、毫米、毫升、升可辨。正式平台端未核。"
+    },
+    "novelty": {
+      "status": "passed",
+      "evidence": "对比051–055代表页，长窄天窗缝补房、布卷与尺的现实尺度对照不沿用上一期小模型。"
+    }
+  },
+  "defects": [
+    {
+      "status": "closed",
+      "resolution": "R004尺和样在全台铺太满，R005用局部视角与均匀等分线，后面四片同长大布幅能够同时铺开。"
+    },
+    {
+      "status": "closed",
+      "resolution": "R007银色笔和P02出入，R008改木杆、铜箍、暗粉橡皮，复核笔尖和纸接触。"
+    }
+  ],
+  "publication_checks": {
+    "actual_douyin_mobile_preview": "pending",
+    "ai_disclosure": "pending",
+    "music_license": "pending",
+    "music_audition": "pending",
+    "published": false
+  }
+}

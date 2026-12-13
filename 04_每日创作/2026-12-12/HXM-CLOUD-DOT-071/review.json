@@ -1,0 +1,140 @@
+{
+  "status": "passed",
+  "actual_images_viewed": true,
+  "plan_sha256": "f24fbda6944db2412f43e30258dac859723fa9814673d2f49fb88f7adafd7f89",
+  "manifest_sha256": "7aab759d66dcb14cf4adf8bbb06327df7ad8b508800d6d1e005dcd7d32ae092e",
+  "pages": [
+    {
+      "page": 1,
+      "sha256": "177b0f1b0e023a52661b51d8dac6345fe90c2a6d6ea151b3253f454034d21e6b",
+      "observation": "主角说前面都懂，但手上还不是完整状态。",
+      "physical_evidence": "女老师指自己的终段图，小彦桌上的青线一根有固定，杏线确实还平放未接。"
+    },
+    {
+      "page": 2,
+      "sha256": "9a09148762173abb3d81cb7538369450c0bfeeb0573412f529160019b1a4a769",
+      "observation": "从收尾讲离当前需要太远。",
+      "physical_evidence": "俯视可看到杏线端与圆木杆的分隔、两灰脚和图示所指靠右；持杏的一手没在收紧。"
+    },
+    {
+      "page": 3,
+      "sha256": "639a61729f10ed1e6eb9f780e09c522bf303bcd8c3a24197328530303eb9f211",
+      "observation": "学员说出自己做到什么、哪里没有跟上。",
+      "physical_evidence": "导师把卡片放到米托里，学员指着桌上的青处，杏线没有独立地变为完成。"
+    },
+    {
+      "page": 4,
+      "sha256": "c737988ffe87f281032fc30b8701b7be7a15b24e762bcbd2fa103bc383629aff",
+      "observation": "‘试过从另一边’是一个能让人定位的事实。",
+      "physical_evidence": "一手提右边的杏线端，短线身依扶板、仍离杆；无在身上示范的圈。"
+    },
+    {
+      "page": 5,
+      "sha256": "ed6df8544c9dd943020fdae57f1f49c7ad9b94dcaa57e411ba5e54388e73f64e",
+      "observation": "老师可只示范这项，原作仍是他自己的。",
+      "physical_evidence": "物理隔着两只小杆，左青已接杏未接，右另示范一小处，手没有越过原作。"
+    },
+    {
+      "page": 6,
+      "sha256": "34a29756436a29b4fa89ddb72e41147680399345e7d9b06e87b1c61bef1760e8",
+      "observation": "回独立位，把两根都接到了同一支短杆。",
+      "physical_evidence": "同只原杆两灰固定端和青杏两短材都在位，只一只手试确认，不拿台外器具。"
+    },
+    {
+      "page": 7,
+      "sha256": "88007b934d08fc5b0edc539230f86c295a493887db800fc864424f29a2f39e40",
+      "observation": "急事不等全部试完，平时也能早说。",
+      "physical_evidence": "不同银蓝工作人员接待位，只有挥起的空手和倾听，安静停放小车，不画危险机制。"
+    },
+    {
+      "page": 8,
+      "sha256": "d295436976420b5430d4b6ef3211e8fcf1bcdb4cfb5a0f27f2c092cdd4a15dc7",
+      "observation": "下一次明确说两根都到、杏松、换过一边。",
+      "physical_evidence": "回原一只短杆的实际状态，松弯的杏尾保留，小彦指那里而不是笼统说最后一点。"
+    }
+  ],
+  "transitions": [
+    {
+      "from": 1,
+      "to": 2,
+      "observation": "从成品解释与半作同时入画，变成俯拍前后难点不一致的物证。"
+    },
+    {
+      "from": 2,
+      "to": 3,
+      "observation": "在板上指出普通的第一处，导师必须放下原终图重新听，不当学生没努力。"
+    },
+    {
+      "from": 3,
+      "to": 4,
+      "observation": "减小到杏料只试一次的可见动作，具体说给老师而非要求对方继续讲末尾。"
+    },
+    {
+      "from": 4,
+      "to": 5,
+      "observation": "由于真实断点已知，老师只用独立另架指出局部，避免他误当整项重新完成。"
+    },
+    {
+      "from": 5,
+      "to": 6,
+      "observation": "离开第二只示范物，在自己的小杆明确复做结果，即使未保证以后每一回都紧。"
+    },
+    {
+      "from": 6,
+      "to": 7,
+      "observation": "转到通用原则的边界，有急事可以直接寻求支持，无需完成所有试错。"
+    },
+    {
+      "from": 7,
+      "to": 8,
+      "observation": "回同一纸条短杆，不等于全部懂，实际用三件可定位信息向同一人提问。"
+    }
+  ],
+  "criteria": {
+    "depth": {
+      "status": "passed",
+      "evidence": "求助者的自我包装让对方起点过高；真实做法、卡点、尝试三部分给出不同信息，对方改从基础解释；不劝人把每种方案试完。"
+    },
+    "hook": {
+      "status": "passed",
+      "evidence": "‘前面都懂’与杏线未接、老师指末端一幅画同时成立，读者看到冲突。"
+    },
+    "payoff": {
+      "status": "passed",
+      "evidence": "P05独立局部示范、P06自己复做、P08实际口头说出当前有效问题，首图的笼统话被替代。"
+    },
+    "anatomy": {
+      "status": "passed",
+      "evidence": "首处脸和P03、P06两眼下比对角色，手支撑清楚且没把线绕手身体，不出现多手或不合姿态。"
+    },
+    "physical": {
+      "status": "passed",
+      "evidence": "低桦杆实落双脚并压底板，仅装装饰短绳无拉力测试；示范两套有净距，米托下有承托。"
+    },
+    "continuity": {
+      "status": "passed",
+      "evidence": "同一浅杆、灰双脚、青先在与杏后到，墙三挂绳饰只作背景。P08真实仍双线但杏更松，服饰不换，急事另空间。"
+    },
+    "typography": {
+      "status": "passed",
+      "evidence": "检查全部实际最终PNG和348像素连页，尾页确切表达做到、卡点、试过，不出现图中文字或数字。"
+    },
+    "novelty": {
+      "status": "passed",
+      "evidence": "鹅黄色结绳角、双杆分开指出本人和示范、两短线状态与求助对齐，不是过去的纸偶支架或活动讲稿。"
+    }
+  },
+  "defects": [
+    {
+      "status": "closed",
+      "resolution": "不需重生图。将尾页从概括三条改成主角真正说出来的具体问句，成品保留进度与杏线松。"
+    }
+  ],
+  "publication_checks": {
+    "actual_douyin_mobile_preview": "pending",
+    "ai_disclosure": "pending",
+    "music_license": "pending",
+    "music_audition": "pending",
+    "published": false
+  }
+}

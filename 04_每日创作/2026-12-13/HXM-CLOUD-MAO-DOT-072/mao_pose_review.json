@@ -1,0 +1,106 @@
+{
+  "status": "passed",
+  "manifest_sha256": "ca266bb91e1c1f6d72defe6a64528e4620b59a06b0a2b1fa507e231c4fd4d6f6",
+  "pages": [
+    {
+      "page": 1,
+      "sha256": "0464b85e0c599f40b6c9375f7e4b461316c6e91fb440b710e985c09787ad747d",
+      "head_neck": "头低向台面牌面，颈随俯身前倾",
+      "shoulders_arms": "双肩朝工作台，右臂握笔左臂按牌",
+      "torso_pelvis": "躯干前倾，骨盆朝向工作台",
+      "knees_feet": "双膝微屈，双脚朝前落草地",
+      "ground_support": "双脚平贴草地承重站稳",
+      "hand_object_contact": "左手按住牌面，右手握细笔尖触花边",
+      "gaze_object_orientation": "视线落牌面花边，牌朝上平放台面"
+    },
+    {
+      "page": 2,
+      "sha256": "8bcd9ed31e8feb249ee74079b4833c18c3d4e4084661a222926f6894ee31166c",
+      "head_neck": "头朝帆船模型，颈部正直",
+      "shoulders_arms": "双肩朝展台，一臂扶架一臂擦拭",
+      "torso_pelvis": "躯干直立微前倾，骨盆朝展台",
+      "knees_feet": "双膝伸直，双脚朝前，实看无悬空",
+      "ground_support": "双脚平贴地面承重，实看无悬空",
+      "hand_object_contact": "左手扶模型支架，右手软布贴船身",
+      "gaze_object_orientation": "视线对船身，模型帆面完整朝外"
+    },
+    {
+      "page": 3,
+      "sha256": "b4b1eb89e469ac025e2af935fcd3592fccdc346077e831f2212da944de78050c",
+      "head_neck": "头朝同伴方向微抬，颈正",
+      "shoulders_arms": "双肩朝前，双臂上抬举牌",
+      "torso_pelvis": "躯干直立，骨盆朝岔路",
+      "knees_feet": "双膝伸直，双脚朝前，实看无悬空",
+      "ground_support": "双脚落草地边承重，实看无悬空",
+      "hand_object_contact": "双手握住牌两侧边缘举起",
+      "gaze_object_orientation": "视线望同伴，牌面朝向同伴"
+    },
+    {
+      "page": 4,
+      "sha256": "812cd87b835d5cd86f0dff3aeae0ac05cdb81eea9655d60e20fccf0e307f92ba",
+      "head_neck": "头朝笔筒与同伴，颈微转",
+      "shoulders_arms": "双肩朝工作台，双臂交叉换笔",
+      "torso_pelvis": "躯干微前倾，骨盆朝台",
+      "knees_feet": "双膝伸直，双脚朝工作台",
+      "ground_support": "双脚落草地承重站稳，实看无悬空",
+      "hand_object_contact": "一手细笔放回笔筒一手握粗笔",
+      "gaze_object_orientation": "视线对笔与同伴，花边牌平放朝上"
+    },
+    {
+      "page": 5,
+      "sha256": "25ce19eabb452e5054452377f30bb87741dd5549caa9292aa766bc0ae9d42afa",
+      "head_neck": "头低向台面牌面，颈前倾",
+      "shoulders_arms": "双肩朝工作台，一臂按牌一臂画",
+      "torso_pelvis": "躯干前倾，骨盆朝工作台",
+      "knees_feet": "双膝微屈，双脚朝工作台",
+      "ground_support": "双脚落草地承重，实看无悬空",
+      "hand_object_contact": "左手按住牌角，右手粗笔尖触箭头尾",
+      "gaze_object_orientation": "视线落粗大箭头，箭头指向右"
+    },
+    {
+      "page": 6,
+      "sha256": "80eff8ed4cac55d3d4b226c7b15486754802d2271013fad8859e42ffd3ddb472",
+      "head_neck": "头朝沿路同伴，颈微转",
+      "shoulders_arms": "双肩放松，双臂垂于体侧",
+      "torso_pelvis": "躯干直立，骨盆朝岔路",
+      "knees_feet": "双膝伸直，双脚朝前，实看无悬空",
+      "ground_support": "双脚落碎石路承重，实看无悬空",
+      "hand_object_contact": "双手空置垂侧，导向牌独立立桩",
+      "gaze_object_orientation": "视线望沿右路同伴，箭头指向右"
+    },
+    {
+      "page": 7,
+      "sha256": "bfa22b7b09259f22976e9ef79be543107592f2d111512e3885a8508624def9a5",
+      "head_neck": "头侧向导向牌面，颈正",
+      "shoulders_arms": "双肩朝牌，双臂上抬扶牌上沿",
+      "torso_pelvis": "躯干侧立微前倾，骨盆朝牌",
+      "knees_feet": "双膝伸直，双脚分开朝牌",
+      "ground_support": "双脚分开站稳草地承重",
+      "hand_object_contact": "双手扶住牌上沿轻轻推测",
+      "gaze_object_orientation": "视线对牌面，箭头向右不挡路"
+    },
+    {
+      "page": 8,
+      "sha256": "2aa3ee5933a538d7d9d25a7f40f77b815c049aa44628b44cf6960bec13df8fb7",
+      "head_neck": "头朝对面同伴，颈正直",
+      "shoulders_arms": "双肩朝前，双臂弯曲捧书",
+      "torso_pelvis": "坐姿躯干直立，骨盆落木箱",
+      "knees_feet": "双膝弯曲，双脚朝前平贴",
+      "ground_support": "臀部落木箱，双脚平贴草地",
+      "hand_object_contact": "双手捧住深青书两侧边缘",
+      "gaze_object_orientation": "视线对同伴，书封朝外无字"
+    },
+    {
+      "page": 9,
+      "sha256": "cffcd7d2e4b4d80143a76e84e4d1b2f4ea5d8a4a5cba1b630e6a8b62fddd6e11",
+      "head_neck": "头朝抱旧牌同伴，颈微转",
+      "shoulders_arms": "一肩抬臂扶牌，一臂垂体侧",
+      "torso_pelvis": "躯干直立，骨盆朝岔路",
+      "knees_feet": "双膝伸直，双脚朝前，实看无悬空",
+      "ground_support": "双脚落碎石路边承重，实看无悬空",
+      "hand_object_contact": "左手扶住正式牌侧边，实看无悬空",
+      "gaze_object_orientation": "视线对同伴，正式牌箭头指向右"
+    }
+  ],
+  "scope": "Actual observations only; not generated from prompts."
+}

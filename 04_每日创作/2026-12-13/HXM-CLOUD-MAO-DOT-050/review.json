@@ -1,0 +1,154 @@
+{
+  "status": "passed",
+  "actual_images_viewed": true,
+  "reviewed_at_utc": "2026-12-13T09:37:35Z",
+  "plan_sha256": "3782e82bdad1eceb722bf2a99ba6326d8f44dab156e99ba0113aaa7660ba576f",
+  "manifest_sha256": "35357c105674241555eb556c651ade35364fde7d7e5f25c3aaced86ccb658e0b",
+  "pages": [
+    {
+      "page": 1,
+      "sha256": "9c0ca96a49760d3ea61e7f7a4a33979d7957f50cf6ac65502f613e6072959344",
+      "observation": "一高一低举两条菜摊胶片带惊讶，桌上笔记本电脑彩色横条，无可读伪字。",
+      "physical_evidence": "头颈抬向高举胶片带，双手各握一条，躯干骨盆朝观众，双脚平贴地面，视线落高举胶片带。"
+    },
+    {
+      "page": 2,
+      "sha256": "87ea5f400662366f59b35140523d2646948a090780f9e1661f6222584cacdc55",
+      "observation": "按大空白卡在桌前、食指挑胶片格心虚，桌上剪刀胶带盆栽杯子。",
+      "physical_evidence": "头颈低向胶片带，一手按空白卡一手食指挑格，躯干骨盆朝桌，双脚平贴地面，视线落胶片格。"
+    },
+    {
+      "page": 3,
+      "sha256": "a4e0b0a44d62f919a3273bfdc7aa5fbc94979c30c854bc64aec89214cb7cd7e8",
+      "observation": "双手举人像卡与菜摊卡认真，桌上胶片带、显示器键盘耳机。",
+      "physical_evidence": "头颈朝菜摊卡，双手各举一卡，躯干骨盆朝观众，双脚平贴地面，视线落菜摊卡。"
+    },
+    {
+      "page": 4,
+      "sha256": "50db395cf79204a73369ef6f8207166c9d09418328853a54a1f2985621c646b4",
+      "observation": "蹲在地面长胶片带旁指雨云格警觉，格内蔬菜番茄图形。",
+      "physical_evidence": "头颈低向雨云格，一手食指指格一手扶膝，躯干骨盆朝胶片带，双膝弯曲双脚平贴地面，视线落雨云格。"
+    },
+    {
+      "page": 5,
+      "sha256": "4a35cb8b4f490377cc7a9fec433a2058fd7dd52f5cabcf500b13db46a1290245",
+      "observation": "扶麦克风支架、食指指三把浅木椅子，墙上菜摊照片框。",
+      "physical_evidence": "头颈朝三把椅子，一手扶麦克风架一手食指指椅，躯干骨盆朝椅子，双脚平贴地面，视线落椅子。"
+    },
+    {
+      "page": 6,
+      "sha256": "fd0ee0a2a3d1843d6382eaf2faa4e676b56ea87a56ae433034292ad38885c961",
+      "observation": "托墙上老菜市场照片框下沿、另一手摊开耸肩无奈。",
+      "physical_evidence": "头颈抬向照片框，一手托框沿一手摊开，躯干骨盆朝墙面，双脚平贴地面，视线落照片。"
+    },
+    {
+      "page": 7,
+      "sha256": "7e5cf0987f49e48e2df33472779789ffc373cbd06e0296794b1b3257da54a54f",
+      "observation": "坐圆凳双手把胶片段放回桌面时间线空位专注，笔记本电脑彩色格。",
+      "physical_evidence": "头颈低向时间线，双手捏胶片段，躯干骨盆同向坐凳面，双膝弯曲双脚平贴地面，视线落空位。"
+    },
+    {
+      "page": 8,
+      "sha256": "535127d4f03c3f250ee76c342c4383a6602b1b907091dd87d2fc5ef528002b8c",
+      "observation": "双手举同一菜摊全景框与蔬菜特写框微笑坚定。",
+      "physical_evidence": "头颈朝特写框，双手各握一框，躯干骨盆朝观众，双脚平贴地面，视线落特写框。"
+    },
+    {
+      "page": 9,
+      "sha256": "fac205c48a8409b6fe58959a7af6582f206347954ff2156fc36c82e5e7a4b4d8",
+      "observation": "坐圆凳双手捧无字深青书低头读，桌上胶片带与书堆剪刀。",
+      "physical_evidence": "头颈低向书，双手捧书两侧，躯干骨盆同向坐凳面，双膝弯曲双脚平贴地面，视线落书页。"
+    },
+    {
+      "page": 10,
+      "sha256": "b684af39ab65f28b16f804218b5fd3e2ae9a407cf8514afea49fcbe2054cd2c3",
+      "observation": "举菜摊卡指完整时间线微笑，格内菜摊雨云人像太阳房子，桌上显示器。",
+      "physical_evidence": "头颈朝时间线，一手举菜摊卡一手食指指时间线，躯干骨盆朝桌，双脚平贴地面，视线落时间线。"
+    }
+  ],
+  "transitions": [
+    {
+      "from": 1,
+      "to": 2,
+      "observation": "两条胶片带惊讶转按结论卡挑格，顺序倒置说清。"
+    },
+    {
+      "from": 2,
+      "to": 3,
+      "observation": "挑格转双手举两张问题卡，换问题合法。"
+    },
+    {
+      "from": 3,
+      "to": 4,
+      "observation": "问题卡转蹲指雨云格，限定不能剪。"
+    },
+    {
+      "from": 4,
+      "to": 5,
+      "observation": "雨云格转指三把椅子，覆盖范围。"
+    },
+    {
+      "from": 5,
+      "to": 6,
+      "observation": "三把椅子转托老照片框，装饰与作证。"
+    },
+    {
+      "from": 6,
+      "to": 7,
+      "observation": "老照片转放胶片段回时间线，反向检验。"
+    },
+    {
+      "from": 7,
+      "to": 8,
+      "observation": "时间线空位转举两裁切画框，事实边界。"
+    },
+    {
+      "from": 8,
+      "to": 9,
+      "observation": "两画框转坐读无字深青书，来源归属。"
+    },
+    {
+      "from": 9,
+      "to": 10,
+      "observation": "读后指完整时间线，兑现首图。"
+    }
+  ],
+  "criteria": {
+    "depth": {
+      "status": "passed",
+      "evidence": "第2页先结论后挑句、第3页换问题合法、第4-8页限定覆盖装饰反向事实边界，证据支撑机制。"
+    },
+    "hook": {
+      "status": "passed",
+      "evidence": "第1页同一段采访我剪出两个相反的结论，做法具体，前3页交付顺序与换问题区分。"
+    },
+    "payoff": {
+      "status": "passed",
+      "evidence": "第10页可以换问题不能把材料剪成想要的答案，兑现首图。"
+    },
+    "anatomy": {
+      "status": "passed",
+      "evidence": "逐页七项身体观察见mao_pose_review，无多肢扭身；第5页首版两根手指计数冲突已返修R002。"
+    },
+    "physical": {
+      "status": "passed",
+      "evidence": "双脚/凳面/桌面承重、手物接触逐页实看，无悬浮穿模。"
+    },
+    "continuity": {
+      "status": "passed",
+      "evidence": "菜摊图形在第1、3、5、6、8、10页延续；雨云格第4页地面胶片与第10页时间线一致；胶片时间线第7页空位到第10页完整。"
+    },
+    "typography": {
+      "status": "passed",
+      "evidence": "final逐页文案与plan逐字一致，无伪字。"
+    },
+    "novelty": {
+      "status": "passed",
+      "evidence": "老菜市场口述采访剪辑台载体避开近5期，topic_review全库去重，与049机制区分。"
+    }
+  },
+  "defects": [],
+  "platform_preview": "pending",
+  "music_audition": "pending",
+  "published": false
+}

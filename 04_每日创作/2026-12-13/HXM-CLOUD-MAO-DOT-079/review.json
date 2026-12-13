@@ -1,0 +1,154 @@
+{
+  "status": "passed",
+  "actual_images_viewed": true,
+  "plan_sha256": "faac637c941bff7d3c5c9db79e558a188c784e950c8a25d997e02d70b45d573a",
+  "pages": [
+    {
+      "page": 1,
+      "sha256": "c409d1bc76ec629c880573203ec119bd774b7044dfb110605940315dd3524dc4",
+      "observation": "主角双手举满章服务卡得意展示，同伴摊手追问，满章只说好玩钩子成立；图内无文字。",
+      "physical_evidence": "两人双脚平贴石径；双手持卡，同伴一手摊开，工具屋落地。"
+    },
+    {
+      "page": 2,
+      "sha256": "e1ebca4a33c456a03ad47fb6146d255aacdb2dfe765fd911b1b0148ebf083e77",
+      "observation": "长桌摊满章卡与两个空框，主角挠头指印章困惑，同伴扶桌沿看卡，章记次数没记差别可见。",
+      "physical_evidence": "双脚承重；一手挠头一手指卡，同伴双手扶桌沿，长桌四腿落地。"
+    },
+    {
+      "page": 3,
+      "sha256": "f61f8f69089bdbd28674bf14dc7dd193e1d23f0925366f20e84f997dbf285f74",
+      "observation": "双云朵花边回忆小窗并排（左排队等水管、右分区浇水），主角双手分别指两窗对照，同伴旁看。",
+      "physical_evidence": "双脚平贴地面；双臂伸展指向两窗，同伴双手交叠。"
+    },
+    {
+      "page": 4,
+      "sha256": "b83dfe23387f2d4e3a0f67358b72a657bdad89e39e3d2d13262c904dc24f61bd",
+      "observation": "云朵花边回忆画面：两人抱空水桶在工具屋前等待同一根盘地水管，边角灌木发浅漏浇。",
+      "physical_evidence": "双脚承重；双手提桶把手，水管盘地，工具屋与灌木落地。"
+    },
+    {
+      "page": 5,
+      "sha256": "f193962d00740db36274070de3aca28e73f6b8e0035f239af38c843dcc55dce4",
+      "observation": "云朵花边回忆画面：彩旗分区，主角扶水管浇左区、同伴提桶浇右区，灌木均匀鲜绿。",
+      "physical_evidence": "双脚平贴草地；双手扶水管喷头，同伴双手提桶倾倒，旗杆插地。"
+    },
+    {
+      "page": 6,
+      "sha256": "abb45238daee124bec2d1df5fb63c801ee3d03ff5df330906e21f24ddaf5165c",
+      "observation": "分区地块现在时，主角摊手讲述暂定判断，同伴交手倾听，旁有黄旗、水桶与盘好水管。",
+      "physical_evidence": "双脚承重；一手指地一手摊开，同伴双手交叠，旗杆与水桶落地。"
+    },
+    {
+      "page": 7,
+      "sha256": "20b0922a4c7eee4b25942a49d342602ade553b765f78832995b4ad7c2c5ab6d5",
+      "observation": "现场轮值主角双手扶水管浇边角灌木并转头观察，同伴双手持勾选板记录，分区小旗在后。",
+      "physical_evidence": "双脚平贴草地；双手握水管，水流落灌木根部，同伴双手持板。"
+    },
+    {
+      "page": 8,
+      "sha256": "1ce0ad0b7020269c2f1f11028b035c5421819da8debbb1f91f52f055465fc9ef",
+      "observation": "主角双手举三张卡（眼睛、连接箭头、问号图示），同伴指问号卡，留三样payoff可见。",
+      "physical_evidence": "双脚承重；双手持三卡，同伴一手指卡一手垂落。"
+    },
+    {
+      "page": 9,
+      "sha256": "4343c460e31594c57418487febfe7eb25189781effa8b72d77f013aacb3bfee1",
+      "observation": "两人并排坐低石阶晒太阳，主角闭眼仰脸双手撑石阶，同伴双手扶膝，休闲边界成立。",
+      "physical_evidence": "臀部落石阶面、双脚平贴地面；双手撑石阶，同伴双手扶膝。"
+    },
+    {
+      "page": 10,
+      "sha256": "207d1ae0cd922a43143144f4d123801368ec8db250f493968178cccc40b0d6ca",
+      "observation": "黄昏灌木区旁主角双手捧无字深青书讲述，同伴交手倾听，工具屋在后，来源兑现收束。",
+      "physical_evidence": "双脚平贴石径；双手捧书，同伴双手交叠，工具屋落地。"
+    }
+  ],
+  "transitions": [
+    {
+      "from": 1,
+      "to": 2,
+      "observation": "满章得意转长桌摊卡挠头，服务卡与工具屋延续。"
+    },
+    {
+      "from": 2,
+      "to": 3,
+      "observation": "章没记差别转双回忆小窗对照，挑两次相同任务。"
+    },
+    {
+      "from": 3,
+      "to": 4,
+      "observation": "双窗对照转回忆甲全景，排队等水管边角漏浇。"
+    },
+    {
+      "from": 4,
+      "to": 5,
+      "observation": "回忆甲集中等待转回忆乙分区预置，云朵边框与浇水任务延续、条件对照。"
+    },
+    {
+      "from": 5,
+      "to": 6,
+      "observation": "回忆对照转现在时分区地块，暂定判断形成。"
+    },
+    {
+      "from": 6,
+      "to": 7,
+      "observation": "暂定判断转现场轮值再看，勾选板记录验证。"
+    },
+    {
+      "from": 7,
+      "to": 8,
+      "observation": "现场观察转三卡图解，留观察解释待核问题。"
+    },
+    {
+      "from": 8,
+      "to": 9,
+      "observation": "三样payoff转石阶晒太阳，休闲边界。"
+    },
+    {
+      "from": 9,
+      "to": 10,
+      "observation": "休闲边界转黄昏捧书，来源意译与兑现收束。"
+    }
+  ],
+  "criteria": {
+    "depth": {
+      "status": "passed",
+      "evidence": "第1页满章只说好玩、第2页章记次数没记差别、第3页挑两次相同任务只比安排、第4-5页回忆对照排队漏浇与分区预置、第6页暂定判断、第7页现场再看、第8页留三样，参与量≠认识深化链完整。"
+    },
+    "hook": {
+      "status": "passed",
+      "evidence": "首图服务卡盖满章这一季跑得最忙、问哪种更稳只说好玩，与举满章卡同伴追问同屏，前3页交付参与量≠比较过的判断。"
+    },
+    "payoff": {
+      "status": "passed",
+      "evidence": "第8页一条观察一种解释一个待核问题、第10页片段印象整理成认识判断回现场核，兑现首图满章说不出哪种更稳；第9页休闲好玩就够边界明确。"
+    },
+    "anatomy": {
+      "status": "passed",
+      "evidence": "逐页头颈肩臂躯干骨盆膝脚朝向协调，无扭身与多肢；第9页坐姿臀部落石阶双脚落地，第5/7页浇水双手扶管。"
+    },
+    "physical": {
+      "status": "passed",
+      "evidence": "工具屋、长桌、服务卡、水管水桶、分区小旗、勾选板、石阶支撑落地，手物接触真实；回忆画面云朵边框标示。"
+    },
+    "continuity": {
+      "status": "passed",
+      "evidence": "服务卡、工具屋、水管水桶、分区小旗、灌木跨页延续；轻微差异：第1页印章橙色第2页绿色、第4页排队以两人等待呈现、第5页水桶三只、第6页手指未正对工具、第7页勾选板带横线、同伴个别页外套带帽兜，不影响辨认与论证。"
+    },
+    "typography": {
+      "status": "passed",
+      "evidence": "Yozai字号统一，末行青绿强调，图内卡面勾选板只用图形图示无伪文字，公开图无内部人物名。"
+    },
+    "novelty": {
+      "status": "passed",
+      "evidence": "城市绿地维护志愿轮值工具屋、满章服务卡、双回忆小窗对照浇水、分区小旗与三卡图解，区别于074合唱厅、075天文夜、076编绳台、077纸浆档案室、078山地步道。 "
+    }
+  },
+  "defects": [],
+  "platform_preview": "pending",
+  "music_audition": "pending",
+  "ai_label": "pending",
+  "published": false,
+  "manifest_sha256": "2597e92284f172b57b8d673e05f34535ca046703e0507f5a587f2e91967ec040"
+}

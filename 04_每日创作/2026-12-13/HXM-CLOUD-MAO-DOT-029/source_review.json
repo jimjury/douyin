@@ -1,0 +1,19 @@
+{
+  "status": "passed",
+  "manual_read": true,
+  "plan_sha256": "6c24151faa75022104a29efe3ada64b8d06d939e22ab7919dd3055cc1d05ed49",
+  "primary_source_id": "S06",
+  "source_url": "https://www.marxists.org/chinese/maozedong/marxist.org-chinese-mao-19490313.htm",
+  "source_locator": "讨论、协调与工作落实",
+  "original_context_note": "实读全文，1949年党委工作方法。",
+  "paraphrase_note": "第二条把问题摆到桌面讨论、第十条团结不同意见为意译；现代验收步骤为应用。",
+  "modern_application_note": "讨论桌任务板为原创虚构现代类比。",
+  "limits_note": "原著未规定现代任务板验收法；不移用组织纪律要求。",
+  "quote_mode": "no_direct_quotes",
+  "direct_quotes": [],
+  "checked_sections": [
+    "二、要把问题摆到桌面上来",
+    "十、注意团结那些和自己意见不同的同志一道工作"
+  ],
+  "checked_date": "2026-12-13"
+}

@@ -1,0 +1,32 @@
+{
+  "run_id": "R005",
+  "page": 1,
+  "tool": "built-in ImageGen",
+  "model": null,
+  "seed": null,
+  "task_id": null,
+  "prompt": "Correct only the wall-mounted microphone mount of first image. The entire young man's posture, skin, paper, hands, left recorder, gray stool, cables laid on the walls, sage room, white counter, headlights, far right tray and other woman behind narrow window stay exactly as they were. Match the physical microphone mount in second reference EXACTLY, above the counter. From the round wall plate at LEFT to the single burgundy cylindrical mic on right there is ONE straight horizontal rectangular matte charcoal arm. The RIGHT TIP OF THE ONE BAR connects DIRECTLY to the SIDE of the burgundy mic body with a round pivot cap; do not put a second elbow, vertical drop, L-shape, hook, step, bracket, or short downward extension. Tip and mic side attachment share the same height all along the straight bar. The mic itself remains vertical, with dark charcoal mesh at top and same size. Keep the line running flush under this one straight horizontal bar, down along left wall to original recorder. Exact invariant from second reference. No border or writing, preserve original pencil texture, face, actor, perspective and objects. Maintain youthful face with both eye areas clear like third reference.",
+  "input_refs": [
+    {
+      "path": "04_每日创作/2026-12-11/HXM-CLOUD-DOT-019/runs/R002/01.png",
+      "sha256": "917d730469919196b9d81810da331f76c0b2f8b78890f5c71df139eac3df3268"
+    },
+    {
+      "path": "04_每日创作/2026-12-11/HXM-CLOUD-DOT-019/refs/wall-boom-radio-nook.png",
+      "sha256": "134d10a5c290c002031d2333beb5a85b364b796e90efd4d45f1d5cf6ba573b88"
+    },
+    {
+      "path": "02_资产库/01_人物/CHAR-XIAOYAN-YOUNG-V2/reference.png",
+      "sha256": "1364375cdd9fc646b51b48e05d0726728d47313ea0c7afa97ffa01b7c8252931"
+    }
+  ],
+  "time": "2026-12-11T09:20:24.241322+00:00",
+  "output_path": "runs/R005/01.png",
+  "output_sha256": "a085ea3ad5c4e7ac3fd92130f43c195655533ca7446378480463ed134024c3ab",
+  "tool_return": {
+    "filename": "exec-fca98093-d558-44ba-a72e-c633369efcb5.png",
+    "image_mime": "image/png"
+  },
+  "selected": true,
+  "review": "首深侧面实对原角色，两眼下与露出的面颊无孤点。人坐实灰凳、鞋落地，一手托头一手持单稿。墙圆座之后只一直短臂直接侧接栗筒，额外转接已去；录音器左、暖灰耳机托右、同一棕黄色旁听人隔窄窗。"
+}

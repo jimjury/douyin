@@ -1,0 +1,105 @@
+{
+  "status": "file_and_record_checks_passed",
+  "scope": "Evidence structure and hashes only; not automatic semantic/visual proof, platform or music approval",
+  "plan_sha256": "7235058b214a3e59bfff08353f0c62e9fe4b487f37b099d7381d75f60a749d7e",
+  "manifest_sha256": "ad8053b827ab43941d61dca712a36ee63c34f7dc9ccfdeb54072e74880f28851",
+  "pages": [
+    {
+      "page": 1,
+      "file": "01.png",
+      "sha256": "8e2cc070410fb635f80f582085ec8c1323a788e568b99681f27c81c67845d48c",
+      "raw_sha256": "4e7c16cbf67ee68d0370a8018d78dc52969f46c6bb868359bc01397add4a52b9",
+      "artwork_bounds": [
+        36,
+        446,
+        1014,
+        760
+      ]
+    },
+    {
+      "page": 2,
+      "file": "02.png",
+      "sha256": "69809124ca906fb6ed1fcd69f125067cc724c8420117024bd3863ad9865c8a58",
+      "raw_sha256": "06527cb2bde0d3ac96509d30caf0010eeb8a0294c1710f63da1551455db1ed22",
+      "artwork_bounds": [
+        36,
+        446,
+        1014,
+        760
+      ]
+    },
+    {
+      "page": 3,
+      "file": "03.png",
+      "sha256": "62b771d8cf0309f20b387a43d586534baf579247a3bf776909adf5d409dd2297",
+      "raw_sha256": "8cd510c2862fe75772bb5d3f9f5eb9b934124343565ddcf6071b38fd81fd6e5d",
+      "artwork_bounds": [
+        36,
+        446,
+        1014,
+        760
+      ]
+    },
+    {
+      "page": 4,
+      "file": "04.png",
+      "sha256": "f41411c823f42d40b36522a444cad71a940bafd39239aff055ae35e701a6abe1",
+      "raw_sha256": "6f7d22517130282d8b3983c1837c70afced85d27ccc1d0f5d7c989ca72e2442b",
+      "artwork_bounds": [
+        36,
+        446,
+        1014,
+        760
+      ]
+    },
+    {
+      "page": 5,
+      "file": "05.png",
+      "sha256": "087e6e2699ed895b206832811d30e8198f4558fb8e33a2aa38368a1f9afc811a",
+      "raw_sha256": "75e04f9a28e26e917cd43c88898f7fe9ef677619bea6b361ab93591444c6b97a",
+      "artwork_bounds": [
+        36,
+        446,
+        1014,
+        760
+      ]
+    },
+    {
+      "page": 6,
+      "file": "06.png",
+      "sha256": "22eb75513f5ea08b09afb0fc102472f359b5dcb03ee5180de5a1336d93b37edf",
+      "raw_sha256": "2d16aa18000e0e41d41f7dcd0412425ffd535dd8e65815f03686189525d36b38",
+      "artwork_bounds": [
+        36,
+        446,
+        1014,
+        760
+      ]
+    },
+    {
+      "page": 7,
+      "file": "07.png",
+      "sha256": "a5eabbbc1b04456b49e3c6026bc89b8df923a026b67aca4d54f853dea4251c83",
+      "raw_sha256": "29e9e173a6276101662c65ce32d55bd2e81443c49bacbe187d6737f0cf9bb763",
+      "artwork_bounds": [
+        36,
+        446,
+        1014,
+        760
+      ]
+    },
+    {
+      "page": 8,
+      "file": "08.png",
+      "sha256": "9e6764955a55612a0d321c3511b2891b6856b8616c89b69945d0e756518a8f40",
+      "raw_sha256": "01ce204695a91c9a86c4a68f04637265b4b202cfc31fd39c07ade4a958e06a6a",
+      "artwork_bounds": [
+        36,
+        446,
+        1014,
+        760
+      ]
+    }
+  ],
+  "published": false
+}

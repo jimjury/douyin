@@ -1,0 +1,19 @@
+{
+  "status": "passed",
+  "actual_images_viewed": true,
+  "plan_sha256": "e7c173671e1753c341a3be165a9828b1b24a06fd730580b6c1adce606c57bcc2",
+  "manifest_sha256": "442e8169a6b693649e4679abb0b1a4aab51abf253d400bc04bff3324f66b0d5a",
+  "cloud_compared_ids": [
+    "HXM-CLOUD-DOT-009",
+    "HXM-CLOUD-DOT-010",
+    "HXM-CLOUD-DOT-011",
+    "HXM-CLOUD-DOT-012",
+    "HXM-CLOUD-DOT-013"
+  ],
+  "archive_scope": "近五期 P01/P05 作对照；本期九张逐页打开，不把对照图当重审历史成稿。",
+  "observations": [
+    "实看 DOT-009 至 013 的 P01/P05 对照图。白圆台双平纸与平视/正上交替，区别于楼层、植物架、斜钴台、竖壁卡兜和三栏板。",
+    "同版横查，浅杏两粗段不变，深靛三浅段及顶部银夹保持，唯一青片 P01–05 右下，P06–07、09 首段。",
+    "P08 借书角可见书架，但动作为试装和提带，主场景不做借阅索引或查空架；布袋不回流 P09。"
+  ]
+}

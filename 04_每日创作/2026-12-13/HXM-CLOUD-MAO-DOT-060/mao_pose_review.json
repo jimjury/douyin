@@ -1,0 +1,117 @@
+{
+ "status": "passed",
+ "manifest_sha256": "258d1766609054da8c0c7e7c58b498a815c0cdd1ba393549e091113bf2ab39dc",
+ "scope": "Actual observations only; not generated from prompts. final逐页大图与相邻同物横查后填写，小偏差如实记录。",
+ "pages": [
+  {
+   "page": 1,
+   "sha256": "f30faacf81ccb0d26853418cd60e4d0390a449854d7dda5d3cdb4cb9b3e38b17",
+   "head_neck": "头颈转向伙伴，与躯干协调",
+   "shoulders_arms": "右臂前伸指牌左臂垂落，伙伴双臂抱书",
+   "torso_pelvis": "躯干朝伙伴偏右，骨盆正对前方",
+   "knees_feet": "双膝伸直双脚朝前，伙伴迈步落地",
+   "ground_support": "双脚平贴干地面有阴影",
+   "hand_object_contact": "伙伴双手托三本书，主角手指不接触物",
+   "gaze_object_orientation": "视线落伙伴与短牌，牌面朝观众"
+  },
+  {
+   "page": 2,
+   "sha256": "cde6724e9ff35991585dbc6969c3cd1ee75eb8ed46e43c591eef0f0a6832c872",
+   "head_neck": "头颈转向长说明牌",
+   "shoulders_arms": "右臂前伸指彩条左臂垂落",
+   "torso_pelvis": "躯干朝观众偏右骨盆正对前方",
+   "knees_feet": "双膝伸直双脚落地",
+   "ground_support": "双脚平贴石地，有柔和落地阴影",
+   "hand_object_contact": "手指指向彩条不穿模",
+   "gaze_object_orientation": "视线落三条彩条，牌面朝观众"
+  },
+  {
+   "page": 3,
+   "sha256": "b1bd7d97b4e713494c1a0832b8900ff04329d187d549bbfe21d117a12aea8978",
+   "head_neck": "头颈朝观众，与躯干朝向协调",
+   "shoulders_arms": "右手掌心向上左手扶桌沿",
+   "torso_pelvis": "躯干朝观众骨盆在桌后",
+   "knees_feet": "双腿桌下伸直双脚落地",
+   "ground_support": "双脚平贴木地面，有柔和落地阴影",
+   "hand_object_contact": "左手扶桌沿，书沙漏落桌面",
+   "gaze_object_orientation": "视线朝观众，三物朝观众排列"
+  },
+  {
+   "page": 4,
+   "sha256": "332fe553ea08ec3f8e14744e2d4b91c3593c01fb7cd34e6c5ea49966c6f4a60a",
+   "head_neck": "头低向纸篓颈部自然",
+   "shoulders_arms": "右手捏红条左手扶牌沿",
+   "torso_pelvis": "躯干朝桌子前倾，骨盆朝向合理",
+   "knees_feet": "双膝伸直双脚落地",
+   "ground_support": "双脚平贴地面，有柔和落地阴影",
+   "hand_object_contact": "右手捏纸条左手触牌沿",
+   "gaze_object_orientation": "视线落纸篓，说明牌朝上"
+  },
+  {
+   "page": 5,
+   "sha256": "6a3df6ded27ddb3d0b50cca5c62f8704dd370523ecfac38b7873b7f6de989b40",
+   "head_neck": "头颈转向伙伴，与躯干朝向协调",
+   "shoulders_arms": "双手掌心向上摊开，伙伴双手托书",
+   "torso_pelvis": "躯干朝伙伴骨盆正对前方",
+   "knees_feet": "双脚落地，伙伴迈步",
+   "ground_support": "双脚平贴干地面，有柔和落地阴影",
+   "hand_object_contact": "伙伴双手托三本书",
+   "gaze_object_orientation": "视线落伙伴，短牌朝观众"
+  },
+  {
+   "page": 6,
+   "sha256": "88b5ab6323debc24b1dfb00dc7ec99c53372159fdd291f6b06a31837b69f1c2c",
+   "head_neck": "头颈转向彩条板，与躯干朝向协调",
+   "shoulders_arms": "右手指彩条左手触桌面灰条",
+   "torso_pelvis": "躯干朝观众偏左，桌后站立",
+   "knees_feet": "双腿桌下伸直双脚落地",
+   "ground_support": "双脚平贴地面，有柔和落地阴影",
+   "hand_object_contact": "左手触灰条，彩条图钉固定",
+   "gaze_object_orientation": "视线落三条彩条，板面朝观众"
+  },
+  {
+   "page": 7,
+   "sha256": "fbb4055c6f6695947265b445bde2421a7b2f19cb004c88639fdbd42a6c930283",
+   "head_neck": "头低向牌面，与躯干朝向协调",
+   "shoulders_arms": "右手压红条左手捏灰条",
+   "torso_pelvis": "躯干朝桌子前倾，骨盆朝向合理",
+   "knees_feet": "双膝伸直双脚落地",
+   "ground_support": "双脚平贴地面，有柔和落地阴影",
+   "hand_object_contact": "双手分别接触彩条与灰条",
+   "gaze_object_orientation": "视线落牌面三彩条，牌面朝上"
+  },
+  {
+   "page": 8,
+   "sha256": "0b5fee42aef4ca8883f9ddc8827638c9717df1de0bf5f4e2cc1a25edf94cc6c1",
+   "head_neck": "头颈转向伙伴，伙伴头转向书架",
+   "shoulders_arms": "右手拇指朝上左手垂落，伙伴右手放书左臂夹书",
+   "torso_pelvis": "两人躯干朝向协调",
+   "knees_feet": "双脚平贴干地面，双脚完整落地",
+   "ground_support": "双脚落地有阴影，有柔和落地阴影",
+   "hand_object_contact": "伙伴手与两本书真实接触",
+   "gaze_object_orientation": "视线落伙伴，新牌三彩条朝观众"
+  },
+  {
+   "page": 9,
+   "sha256": "2b4f620a2a95848a03ec284dc9a2cc5eb83d771f97fa92a3d8ec911eb30ad42c",
+   "head_neck": "头颈转向说明牌，与躯干朝向协调",
+   "shoulders_arms": "双手胸前捧深青书",
+   "torso_pelvis": "躯干朝观众偏右骨盆正对前方",
+   "knees_feet": "双膝伸直双脚落地",
+   "ground_support": "双脚平贴地面，有柔和落地阴影",
+   "hand_object_contact": "双手捧书真实接触",
+   "gaze_object_orientation": "视线落三彩条牌，牌面朝观众"
+  },
+  {
+   "page": 10,
+   "sha256": "aef2f071d69bb0f8dc344c76360acf070a65db36538762d1dd2347fa2109c500",
+   "head_neck": "两人头颈转向说明牌",
+   "shoulders_arms": "主角一手捏灰条一手指彩条，伙伴一手指牌一手夹书",
+   "torso_pelvis": "两人躯干朝牌子协调",
+   "knees_feet": "双脚平贴干地面，双脚完整落地",
+   "ground_support": "双脚落地，纸篓落地面",
+   "hand_object_contact": "手与纸条书真实接触",
+   "gaze_object_orientation": "视线共同落三彩条短牌，牌面朝观众"
+  }
+ ]
+}

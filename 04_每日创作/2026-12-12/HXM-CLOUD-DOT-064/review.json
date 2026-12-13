@@ -1,0 +1,148 @@
+{
+  "status": "passed",
+  "actual_images_viewed": true,
+  "plan_sha256": "16a6a6270bf8346f820251a1f3f433cfb2e37e8c11c45e4c492f0464308e4c2e",
+  "manifest_sha256": "3304b280010d34add2f715b43b5f847d3dfef9b66638dbd2e04867b1f89470cf",
+  "pages": [
+    {
+      "page": 1,
+      "sha256": "ff379e44f9340bb9d0233230232e018992d107ede2f3fe44dfb698ba1286d04a",
+      "observation": "喜欢整体蓝色但实际小门拉不动。",
+      "physical_evidence": "唯一正面钴门上右拉环真接触指尖，左边两铰，纸盒落在奶油台。"
+    },
+    {
+      "page": 2,
+      "sha256": "8fd93e5281e317e26d9b4476f5aa00abb1a63fde8ab03d7a72994621becb5e3f",
+      "observation": "交件的用途事先说明是自取卡。",
+      "physical_evidence": "原约定两幅无字草图都在手指所指的纸上，台上原盒仍闭。"
+    },
+    {
+      "page": 3,
+      "sha256": "a439e29f7c7305c41d97be135cfc5ad8126820c4ff4f7166a4ed0fa0fcc16f3a",
+      "observation": "偏好可以挑，功能得自己核验。",
+      "physical_evidence": "主角手上的钴/金/珊瑚三小色卡与独放台基上的闭门实体有物理区分。"
+    },
+    {
+      "page": 4,
+      "sha256": "02671d47a73353301a534c4d55da462c9de753382946d57dcc14c5ac0456a958",
+      "observation": "障碍不是整个箱子不好看，是一处横饰超出。",
+      "physical_evidence": "金色饰带伸到突出珊瑚边下面，缝余部分仍暗空；单个右环独立于饰条。"
+    },
+    {
+      "page": 5,
+      "sha256": "a1990343ea48f1298e65f57ae6eb356935aeeb7318011ecb5e0c8c26f2bb2c4b",
+      "observation": "修时保留主体，只处理右端。",
+      "physical_evidence": "两枚原铰、单右环、盒色与奶油座照旧；横饰右边到框留明显蓝色净边。"
+    },
+    {
+      "page": 6,
+      "sha256": "0e412a57ee8710df33568bf4a819c09291f5b07c3726d82849bbe9997b5c0fd7",
+      "observation": "重新试能开且能取。",
+      "physical_evidence": "左摆的原门只一扇，两枚左铰在位，人物青袖手从右捏卡远离铰，端部在门上。"
+    },
+    {
+      "page": 7,
+      "sha256": "831c15ca282acdca6454ac1854497077321a1001af319079b0eee65715df7126",
+      "observation": "迁移到真正能打开的稿件与必需信息。",
+      "physical_evidence": "独立米绿阅览角和设备内抽象的已展开两组，不用实际账号或报名内容。"
+    },
+    {
+      "page": 8,
+      "sha256": "7f33731b79339a82e09cd8a7291c89dc0368a6913aabfa5b8225a4935236849c",
+      "observation": "正式由访客自行拿到故事卡。",
+      "physical_evidence": "同行放手站左，米衣访客从右取出暖白卡，原蓝门向左开着，脚垫在台上。"
+    }
+  ],
+  "transitions": [
+    {
+      "from": 1,
+      "to": 2,
+      "observation": "从首图拉不开，回溯为什么打开不是额外条件，而是先前约定。"
+    },
+    {
+      "from": 2,
+      "to": 3,
+      "observation": "看清台上的闭门，与手中选择的色卡分区而不是互相打分抵掉。"
+    },
+    {
+      "from": 3,
+      "to": 4,
+      "observation": "视点放大右边末端、沿口和环，先找开门碰撞而不是推翻配色。"
+    },
+    {
+      "from": 4,
+      "to": 5,
+      "observation": "只有金饰端部退回，其他位置相同；第二次测试可以对比。"
+    },
+    {
+      "from": 5,
+      "to": 6,
+      "observation": "同一原蓝门独立左开后，卡真的从未铰侧出来。"
+    },
+    {
+      "from": 6,
+      "to": 7,
+      "observation": "从纸件功能测试换作文件可打开且内容必要，漂亮边框不替代。"
+    },
+    {
+      "from": 7,
+      "to": 8,
+      "observation": "回到原盒和卡，让非制作者实际完成约定动作，而不是旁白说可交。"
+    }
+  ],
+  "criteria": {
+    "depth": {
+      "status": "passed",
+      "evidence": "同一个作品可有受欢迎的颜色和不可交付的失败；必须先明确用途条件并单独验，再谈可权衡项目。"
+    },
+    "hook": {
+      "status": "passed",
+      "evidence": "第一屏颜色肯定与不能拿卡同场，手位改到唯一有效环。"
+    },
+    "payoff": {
+      "status": "passed",
+      "evidence": "修前末端露出阻碍、修后有净边，P06主角和P08访客真正能取卡，呼应首图。"
+    },
+    "anatomy": {
+      "status": "passed",
+      "evidence": "首图露出两眼下区域与近脸页复核；手指拉环轻接触，P06 大特写指腹自然上扣卡片并不穿门、P08 双手撑卡。"
+    },
+    "physical": {
+      "status": "passed",
+      "evidence": "纸展盒不用于人通行或承重，双铰、单门、右框的薄翘沿和小脚可追踪。P04 末端藏于边沿，P05 有间隔。"
+    },
+    "continuity": {
+      "status": "passed",
+      "evidence": "只同一珊瑚盒，钴蓝门机构带金饰和一拉环；卡正面一处浅绘，访客拿起可反看，末幅无可辨字。"
+    },
+    "typography": {
+      "status": "passed",
+      "evidence": "8页PNG实际排版和手机接触表串检，P05/P07改字后重新看终图，仍未进行抖音实机预览。"
+    },
+    "novelty": {
+      "status": "passed",
+      "evidence": "珊瑚纸盒、钴蓝单门及金饰卡缝，配色和独立功能作为证据组合，和近五篇的拓染、公盘、纸偶、桥、乐器借还不同。"
+    }
+  },
+  "defects": [
+    {
+      "status": "closed",
+      "resolution": "R001 手触铰侧多出小件，R002 移位正确拉环并去第三件。"
+    },
+    {
+      "status": "closed",
+      "resolution": "R005 特写采用多格，R010 单一独立局部保留叠压。"
+    },
+    {
+      "status": "closed",
+      "resolution": "R007 取物臂因从左侧绕而被遮，R011 在右方有连续可见手臂和两处合页。"
+    }
+  ],
+  "publication_checks": {
+    "actual_douyin_mobile_preview": "pending",
+    "ai_disclosure": "pending",
+    "music_license": "pending",
+    "music_audition": "pending",
+    "published": false
+  }
+}

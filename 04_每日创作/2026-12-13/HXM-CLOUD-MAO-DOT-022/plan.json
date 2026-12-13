@@ -1,0 +1,384 @@
+{
+  "id": "HXM-CLOUD-MAO-DOT-022",
+  "title": "如果一篇文案只剩两种人，先检查是不是把世界压扁了",
+  "source_topic_id": "MAO-DOT-022",
+  "status": "draft",
+  "editorial": {
+    "topic_key": "MAO-DOT-022",
+    "reader_problem": "为了强钩子把复杂处境写成非黑即白的人群标签",
+    "central_claim": "检验二分标准是否成立，给真实条件与中间状态留下位置",
+    "mechanism": "二分标签把行为、资源与暂时结果压成身份判断；逐项拆开后，中间状态与真实条件重新可见，钩子仍可保留具体矛盾。",
+    "transfer": "评价一次活动参与率时，不把人分成积极与冷漠，先分开时间冲突、信息未达与确实不感兴趣，再决定改通知还是改内容。",
+    "boundary": "不能用复杂为理由逃避必要的是非判断，证据和底线仍要清楚",
+    "content_positioning": {
+      "primary_pillar": "阅读与经典启发",
+      "secondary_pillars": [
+        "独立思考"
+      ],
+      "growth_problem": "为强钩子把复杂处境写成非黑即白的人群标签。",
+      "reader_change": "先检验二分标准与漏掉的条件，再决定怎样表达判断。",
+      "positive_value_evidence": "第5页撕下标签换具体处境，第7页保留必要判断与底线。"
+    },
+    "tag_selection": [
+      {
+        "tag": "毛选",
+        "evidence": "第8页明确篇名与意译"
+      },
+      {
+        "tag": "独立思考",
+        "evidence": "第3-4页拆行为资源结果并检验分类标准"
+      },
+      {
+        "tag": "写作方法",
+        "evidence": "第5-6页重写钩子并补判断依据"
+      }
+    ]
+  },
+  "scenes": [
+    {
+      "id": "A",
+      "types": "改稿现场与返场",
+      "world": "社区公告栏旁的改稿角；雾蓝公告板、两块大立牌、浅木长桌、暖灰干地。"
+    },
+    {
+      "id": "B",
+      "types": "条件卡说明桌",
+      "world": "同一长桌俯拍；三组条件卡与空白中间格，卡面只有简单图形无伪文字。"
+    },
+    {
+      "id": "C",
+      "types": "原著阅读说明",
+      "world": "杏色阅读台与未印字素册；不画历史人物。"
+    }
+  ],
+  "props": [
+    {
+      "id": "twocards",
+      "identity": "两块大立牌：一块金色太阳图形，一块灰色乌云图形，无文字"
+    },
+    {
+      "id": "condcards",
+      "identity": "三组小卡：时钟、工具箱、台阶图形，各一张"
+    },
+    {
+      "id": "draft",
+      "identity": "一张改稿纸，旧标签被撕下留白边"
+    },
+    {
+      "id": "book",
+      "identity": "一本打开的原色素册，无伪引文"
+    }
+  ],
+  "pages": [
+    {
+      "page": 1,
+      "lines": [
+        "我把人分成两种，",
+        "成功者和懒惰者。",
+        "钩子很响，世界变小了。"
+      ],
+      "scene_id": "A",
+      "scene": "全景。青年站在两块大立牌中间，左金色太阳图形、右灰色乌云图形，公告板在后；双手各扶一块立牌边，表情得意又心虚，两脚平贴干地。",
+      "reader_gain": "二分标签与世界变小的代价同屏出现。",
+      "next_reason": "被分的人里，有不符合这条线的人吗？",
+      "deletion_cost": "删掉就失去本篇要检验的具体写法。",
+      "protagonist_visible": true,
+      "props": [
+        "twocards"
+      ]
+    },
+    {
+      "page": 2,
+      "lines": [
+        "可有人刚换工作，",
+        "有人在照顾家人，",
+        "他们被塞进哪一边？"
+      ],
+      "scene_id": "A",
+      "scene": "中景。青年蹲在立牌前，面前地面三张小卡：时钟、工具箱、台阶图形；右手悬在两立牌之间犹豫，左手撑膝，视线看卡。",
+      "reader_gain": "反例立刻出现，分类开始站不住。",
+      "next_reason": "问题出在人，还是出在这条分类线？",
+      "deletion_cost": "没有反例，后面拆分就只是口号。",
+      "protagonist_visible": true,
+      "props": [
+        "twocards",
+        "condcards"
+      ]
+    },
+    {
+      "page": 3,
+      "lines": [
+        "一次没做到，",
+        "不等于一直做不到。",
+        "行为、资源、结果要分开。"
+      ],
+      "scene_id": "B",
+      "scene": "俯拍长桌：三组条件卡分开摆，时钟卡、工具箱卡、台阶卡各一张，中间留空白格；无手入镜，卡平贴桌面有触影。",
+      "reader_gain": "把身份判断拆成可核对的三件事。",
+      "next_reason": "拆开之后，原来的二分还剩什么？",
+      "deletion_cost": "删掉就无法说明中间状态从哪里来。",
+      "protagonist_visible": false,
+      "props": [
+        "condcards"
+      ]
+    },
+    {
+      "page": 4,
+      "lines": [
+        "先问这条线，",
+        "到底按什么分的。",
+        "分完以后，又漏了谁？"
+      ],
+      "scene_id": "A",
+      "scene": "青年站起，手持一根细绳横在两立牌之间作分界，绳明显下垂；他皱眉看绳，另一手叉腰，两脚分开站稳。",
+      "reader_gain": "给出可迁移的检验动作：查标准、查遗漏。",
+      "next_reason": "标准不成立，钩子要怎样重写？",
+      "deletion_cost": "没有检验动作，读者只得到别片面的劝告。",
+      "protagonist_visible": true,
+      "props": [
+        "twocards"
+      ]
+    },
+    {
+      "page": 5,
+      "lines": [
+        "我把标签撕下来，",
+        "换成具体处境。",
+        "矛盾还在，羞辱少了。"
+      ],
+      "scene_id": "A",
+      "scene": "近景。青年双手把改稿纸上两块色块标签撕下，纸平放桌面，撕口留白边；桌边放三张条件卡，动作清楚。",
+      "reader_gain": "重写不等于变温吞，具体矛盾仍保留。",
+      "next_reason": "换成处境后，判断依据在哪里？",
+      "deletion_cost": "删掉就看不见改法，只剩态度。",
+      "protagonist_visible": true,
+      "props": [
+        "draft",
+        "condcards"
+      ]
+    },
+    {
+      "page": 6,
+      "lines": [
+        "正文再给出依据：",
+        "什么条件帮了忙，",
+        "什么阻碍还没解决。"
+      ],
+      "scene_id": "B",
+      "scene": "俯拍：改稿纸居中，左右各放条件卡，时钟卡在左、台阶卡在右，工具箱卡在上方；纸面只有色块与线条无伪文字。",
+      "reader_gain": "判断回到条件与证据，不靠标签定性。",
+      "next_reason": "这样写，会不会什么都不敢判断？",
+      "deletion_cost": "没有依据页，复杂容易变成含糊。",
+      "protagonist_visible": false,
+      "props": [
+        "draft",
+        "condcards"
+      ]
+    },
+    {
+      "page": 7,
+      "lines": [
+        "但复杂不是借口。",
+        "该判断的仍要判断，",
+        "证据和底线不能含糊。"
+      ],
+      "scene_id": "A",
+      "scene": "青年把一枚红色图钉按进公告板上的一张空白卡，动作坚定；两立牌已靠墙放倒一侧，他站直看向观众方向。",
+      "reader_gain": "边界页：拒绝二分不等于拒绝是非判断。",
+      "next_reason": "这个分寸，原著里怎样提醒表达者？",
+      "deletion_cost": "删掉会把本篇误读成和稀泥。",
+      "protagonist_visible": true,
+      "props": [
+        "twocards"
+      ]
+    },
+    {
+      "page": 8,
+      "lines": [
+        "读《反对党八股》，",
+        "我学到的是先分析，",
+        "不拿片面说法压人。"
+      ],
+      "scene_id": "C",
+      "scene": "阅读台。青年坐凳上双手扶打开的素册两边，书朝自己，脚平放地面；表情认真，背景杏色墙。",
+      "reader_gain": "标明意译来源，不冒充逐字引文。",
+      "next_reason": "回到那两块立牌，现在怎样收尾？",
+      "deletion_cost": "删掉就失去原著与现代应用的归属界线。",
+      "protagonist_visible": true,
+      "props": [
+        "book"
+      ]
+    },
+    {
+      "page": 9,
+      "lines": [
+        "吸引人可以，",
+        "先别把人写扁。",
+        "把条件写回来。"
+      ],
+      "scene_id": "A",
+      "scene": "返场全景。两立牌之间多了一块空白中间立牌，青年站在中间格旁单手轻扶，神情放松；公告板与长桌同前。",
+      "reader_gain": "末页兑现：钩子保留，世界恢复立体。",
+      "next_reason": "下次写分类时，先查标准和遗漏。",
+      "deletion_cost": "没有返场，首图的两分法没有被改掉。",
+      "protagonist_visible": true,
+      "props": [
+        "twocards"
+      ]
+    }
+  ],
+  "story_review": {
+    "status": "passed",
+    "manual_read": true,
+    "hook_candidates": [
+      {
+        "id": "A",
+        "lines": [
+          "我把人分成两种，",
+          "成功者和懒惰者。",
+          "钩子很响，世界变小了。"
+        ],
+        "why": "标签与代价同屏，具体矛盾立刻成立。"
+      },
+      {
+        "id": "B",
+        "lines": [
+          "有人刚换工作，",
+          "有人在照顾家人，",
+          "他们算哪一种人？"
+        ],
+        "why": "用反例提问，清楚但少了作者自省的推进。"
+      },
+      {
+        "id": "C",
+        "lines": [
+          "写文案前先检查：",
+          "你的分类漏了谁？"
+        ],
+        "why": "使用价值先行，但没有具体事件承载。"
+      }
+    ],
+    "selected_hook_id": "A",
+    "beats": [
+      {
+        "page": 1,
+        "reader_gain": "二分标签与世界变小的代价同屏出现。",
+        "next_reason": "被分的人里，有不符合这条线的人吗？",
+        "deletion_cost": "删掉就失去本篇要检验的具体写法。"
+      },
+      {
+        "page": 2,
+        "reader_gain": "反例立刻出现，分类开始站不住。",
+        "next_reason": "问题出在人，还是出在这条分类线？",
+        "deletion_cost": "没有反例，后面拆分就只是口号。"
+      },
+      {
+        "page": 3,
+        "reader_gain": "把身份判断拆成可核对的三件事。",
+        "next_reason": "拆开之后，原来的二分还剩什么？",
+        "deletion_cost": "删掉就无法说明中间状态从哪里来。"
+      },
+      {
+        "page": 4,
+        "reader_gain": "给出可迁移的检验动作：查标准、查遗漏。",
+        "next_reason": "标准不成立，钩子要怎样重写？",
+        "deletion_cost": "没有检验动作，读者只得到别片面的劝告。"
+      },
+      {
+        "page": 5,
+        "reader_gain": "重写不等于变温吞，具体矛盾仍保留。",
+        "next_reason": "换成处境后，判断依据在哪里？",
+        "deletion_cost": "删掉就看不见改法，只剩态度。"
+      },
+      {
+        "page": 6,
+        "reader_gain": "判断回到条件与证据，不靠标签定性。",
+        "next_reason": "这样写，会不会什么都不敢判断？",
+        "deletion_cost": "没有依据页，复杂容易变成含糊。"
+      },
+      {
+        "page": 7,
+        "reader_gain": "边界页：拒绝二分不等于拒绝是非判断。",
+        "next_reason": "这个分寸，原著里怎样提醒表达者？",
+        "deletion_cost": "删掉会把本篇误读成和稀泥。"
+      },
+      {
+        "page": 8,
+        "reader_gain": "标明意译来源，不冒充逐字引文。",
+        "next_reason": "回到那两块立牌，现在怎样收尾？",
+        "deletion_cost": "删掉就失去原著与现代应用的归属界线。"
+      },
+      {
+        "page": 9,
+        "reader_gain": "末页兑现：钩子保留，世界恢复立体。",
+        "next_reason": "下次写分类时，先查标准和遗漏。",
+        "deletion_cost": "没有返场，首图的两分法没有被改掉。"
+      }
+    ],
+    "depth_review": {
+      "default_belief": "把人分成两种，观点就更鲜明、更吸引人。",
+      "mechanism": "二分标签把行为、资源与暂时结果压成身份判断；逐项拆开后，中间状态与真实条件重新可见，钩子仍可保留具体矛盾。",
+      "evidence_chain": [
+        {
+          "pages": [
+            2,
+            3,
+            4
+          ],
+          "observation": "换工作、照顾家人等处境不符合成功/懒惰二分，行为资源结果可分别核对。",
+          "inference": "分类标准不成立时，标签只是在压扁世界。"
+        },
+        {
+          "pages": [
+            5,
+            6,
+            7
+          ],
+          "observation": "撕下标签换具体处境后矛盾仍在，且仍可作有依据的判断。",
+          "inference": "吸引力来自具体矛盾，不必来自羞辱性定性。"
+        }
+      ],
+      "transfer_test": {
+        "different_context": "活动参与率低时把人分成积极与冷漠。",
+        "application": "评价一次活动参与率时，不把人分成积极与冷漠，先分开时间冲突、信息未达与确实不感兴趣，再决定改通知还是改内容。"
+      },
+      "boundary": "不能用复杂逃避必要是非判断；证据与底线仍要清楚，虚构案例不证明所有二分都错。"
+    },
+    "page_budget": {
+      "page_count": 9,
+      "why_this_length": "钩子、反例、拆分、检验、重写、依据、边界、来源、兑现各一页，共九页。",
+      "merge_check": "行为资源结果合并一页俯拍，不拆三页凑数。",
+      "expansion_check": "保留边界与来源页，避免把意译冒充引文或把复杂写成含糊。"
+    }
+  },
+  "published": false,
+  "visual_world": {
+    "world_key": "community_noticeboard_two_placards_rewrite_corner",
+    "event_key": "binary_label_replaced_by_conditions",
+    "primary_setting": "社区公告栏改稿角，雾蓝公告板、两块图形立牌、浅木长桌",
+    "core_props": [
+      "太阳立牌",
+      "乌云立牌",
+      "三组条件卡",
+      "改稿纸"
+    ],
+    "composition_signatures": [
+      "两立牌夹小青年",
+      "条件卡俯拍三组",
+      "撕标签特写",
+      "阅读台意译页",
+      "返场立牌间留中间格"
+    ]
+  },
+  "series_id": "HXM-MAO-CARTOON-V1",
+  "character_id": "CHAR-XIAOHE-CARTOON-V1",
+  "narrative_mode": "multi_scene_explanatory_visual_metaphors",
+  "primary_source": {
+    "id": "S05",
+    "title": "反对党八股",
+    "url": "https://www.marxists.org/chinese/maozedong/marxist.org-chinese-mao-19420208.htm",
+    "volume": 3,
+    "date": "1942-02-08",
+    "locator": "论证与片面武断的表达问题"
+  }
+}

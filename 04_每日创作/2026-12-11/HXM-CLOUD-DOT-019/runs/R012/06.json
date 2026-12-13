@@ -1,0 +1,28 @@
+{
+  "run_id": "R012",
+  "page": 6,
+  "tool": "built-in ImageGen",
+  "model": null,
+  "seed": null,
+  "task_id": null,
+  "prompt": "Change ONLY THE GRAPHITE MARKS on the single cream sheet held by the young man in first image, keeping exactly the same seated pose, fingers, face and clean cheeks, warm color pencil marks, desk and unchanged burgundy microphone and exact one straight direct-mounted charcoal wall arm. The sheet should now copy the second image's simplistic proof marks: EXACTLY FOUR thin plain graphite lines divided into THREE widely separated groups. TOP has exactly TWO plain lines, the longest ones, with normal small spacing between the two. MIDDLE has exactly ONE short line by itself. LOWER has exactly ONE somewhat longer line by itself. Count visually 2 / 1 / 1, separated by blank paper, perspectival horizontal across the slanted paper. No extra weak lines, decorations, letters, markings, standard ruled paper or numbers. Do not add/change any object outside the sheet. Keep 4:5 aspect, warm paper and character's closed mouth in a natural speaking pause.",
+  "input_refs": [
+    {
+      "path": "04_每日创作/2026-12-11/HXM-CLOUD-DOT-019/runs/R008/06.png",
+      "sha256": "36e6cdea23fcd9a7905c60ec87da0f29a91b365090d7419e2f049e3085debdb3"
+    },
+    {
+      "path": "04_每日创作/2026-12-11/HXM-CLOUD-DOT-019/raw/05.png",
+      "sha256": "2442be7834679bcecba3e69227c3b03d056d62424247462b28dafb28de0c9544"
+    }
+  ],
+  "time": "2026-12-11T09:24:16.669217+00:00",
+  "output_path": "runs/R012/06.png",
+  "output_sha256": "d89ab2dc9e4699d6e1f898e77593f8844410f62f9c93109f6fc150b71eb1163e",
+  "tool_return": {
+    "filename": "exec-2859b73d-2d72-44ff-9c3e-0f231b18a991.png",
+    "image_mime": "image/png"
+  },
+  "selected": true,
+  "review": "修后稿的直灰线按顶二、中短一、下略长一分组，明白对应 P05。闭嘴微停、眼下干净，左墙直接连接原麦，视距正常，双手及桌沿支撑未改。"
+}

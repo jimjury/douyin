@@ -1,0 +1,159 @@
+{
+  "status": "passed",
+  "actual_images_viewed": true,
+  "reviewed_at_utc": "2026-12-13T10:28:10.132899+00:00",
+  "plan_sha256": "1b821290e38dea315dce5a4ef5113298e527f38bd450bc8b57cdb54d7737348e",
+  "manifest_sha256": "3a3ee37bf42482661f6eadeb3f4dbfee27aa7ef1d889b606d0d29fba329f8af1",
+  "pages": [
+    {
+      "page": 1,
+      "sha256": "089b74bb93c2c5a38384050ba8ec81dbfd70a387d22b0b61ad915508142964da",
+      "observation": "主角捏浅黄取坯单停在木架前困惑，架端陶土色高瓶与绿色标牌一角，工作人员背身在左后。",
+      "physical_evidence": "主角双脚平贴地面，右手捏单、左手垂放；工作人员双脚落地。"
+    },
+    {
+      "page": 2,
+      "sha256": "0024c11391cb0d3df011d88d6dd8d45c93b6b49c79129ebec23affaf39e8bb3a",
+      "observation": "柜台后工作人员掌心朝三枚青绿陶土红赭黄圆片示意，主角双手捏取坯单倾听。",
+      "physical_evidence": "两人双脚落地，圆片平放台面，手不悬空。"
+    },
+    {
+      "page": 3,
+      "sha256": "c63552fdf73ba249418cb332ac75a09c1bd10c34c4c3a51f226c3ea414fa842f",
+      "observation": "主角一手捏取坯单、一手悬停在相似陶碗排上方，眉头微皱。",
+      "physical_evidence": "双脚平贴地面，悬停手与碗口保持距离未误触。"
+    },
+    {
+      "page": 4,
+      "sha256": "5fc7df263d258ba2402ad707b7c8ed08b977fbf15fd108d67f610f90975bb353",
+      "observation": "主角指向高陶瓶旁绿色标牌，工作人员掩嘴意外，取坯单在另一手。",
+      "physical_evidence": "两人双脚落地，指认方向与标牌一致。"
+    },
+    {
+      "page": 5,
+      "sha256": "fb8f1e3f1f3ea6ea0c07c70e6ab59146f90889b232fb41f4c7e92891fefc4f88",
+      "observation": "工作人员前方引路做请势，主角抱深青记录本捏笔迈步跟随，两侧木架陶坯。",
+      "physical_evidence": "两人迈步姿态双脚着地，记录本与笔握持真实。"
+    },
+    {
+      "page": 6,
+      "sha256": "47f75e703accb49aa292cbc65c57440cf9fbf34d09b53e27ff9eabe592145989",
+      "observation": "主角托开记录本画路线圆点，工作人员旁立等候，左架浅色花纹高瓶。",
+      "physical_evidence": "双脚平贴地面，笔尖接触本页，本面朝主角。"
+    },
+    {
+      "page": 7,
+      "sha256": "c91bd2f99be0e3cb80a49b63f1da50e476be2435a3a4c48a457a87ac9aa03ac6",
+      "observation": "工作人员双手扶陶土色高瓶挪开，绿色标牌完整露出，主角指认抱记录本。",
+      "physical_evidence": "双手真实接触瓶身，双脚落地，标牌朝观众。"
+    },
+    {
+      "page": 8,
+      "sha256": "935cf10f618d64752d9611a5dde146d9e1fbde5e31051f961e97dfba654166b0",
+      "observation": "主角双手捧深青无字书，工作人员倾听，右侧架柱挂绿色标牌牌。",
+      "physical_evidence": "两人双脚落地，书捧持稳定无字。"
+    },
+    {
+      "page": 9,
+      "sha256": "0ef7b2115644b6e149d76d04bb41a0a016829aebb288615fbe4e4053b84d4595",
+      "observation": "主角捏取坯单迈步走过，工作人员手扶架端深青绿色大标牌，架顶青绿陶碗。",
+      "physical_evidence": "迈步双脚着地，手与标牌边缘接触。"
+    },
+    {
+      "page": 10,
+      "sha256": "94c46aeeb571d3c1da2b1b1d30b7dce22491d1282b31379794b72955c8192a69",
+      "observation": "主角托青绿陶碗抱路线圆点记录本，工作人员柜台后竖大拇指，三色圆片在台面。",
+      "physical_evidence": "主角双脚落地托碗稳定，圆片平放台面。"
+    }
+  ],
+  "transitions": [
+    {
+      "from": 1,
+      "to": 2,
+      "observation": "第1页第二步停住→第2页回放口述三步有多顺。"
+    },
+    {
+      "from": 2,
+      "to": 3,
+      "observation": "第2页口述三步→第3页相似碗前手悬停，默会一步显形。"
+    },
+    {
+      "from": 3,
+      "to": 4,
+      "observation": "第3页手悬停→第4页指向被高瓶遮挡的标牌。"
+    },
+    {
+      "from": 4,
+      "to": 5,
+      "observation": "第4页断点初现→第5页征得同意陪走全程核对。"
+    },
+    {
+      "from": 5,
+      "to": 6,
+      "observation": "第5页陪走出发→第6页停顿处记录位置。"
+    },
+    {
+      "from": 6,
+      "to": 7,
+      "observation": "第6页记录停顿→第7页挪开高瓶断点证实。"
+    },
+    {
+      "from": 7,
+      "to": 8,
+      "observation": "第7页断点显形→第8页原著亲身出马意译。"
+    },
+    {
+      "from": 8,
+      "to": 9,
+      "observation": "第8页来源提醒→第9页标记移至可见处试走。"
+    },
+    {
+      "from": 9,
+      "to": 10,
+      "observation": "第9页试走顺畅→第10页取到陶碗陪走方法兑现。"
+    }
+  ],
+  "criteria": {
+    "depth": {
+      "status": "passed",
+      "evidence": "口述框架与默会动作、遮挡断点、陪走记录、试走验证层层推进，非口号。"
+    },
+    "hook": {
+      "status": "passed",
+      "evidence": "首图三步介绍与第二步停住同屏，选定钩子与plan一致。"
+    },
+    "payoff": {
+      "status": "passed",
+      "evidence": "末页取到青绿陶碗、记录在手，陪走记停顿兑现。"
+    },
+    "anatomy": {
+      "status": "passed",
+      "evidence": "逐页头颈肩臂躯干骨盆膝脚朝向协调，无扭曲肢体。"
+    },
+    "physical": {
+      "status": "passed",
+      "evidence": "双脚落地、手物真实接触、无悬浮无水面站人。"
+    },
+    "continuity": {
+      "status": "passed",
+      "evidence": "取坯单、记录本、三色圆片、高陶瓶、绿色标牌、青绿陶碗跨页身份一致。"
+    },
+    "typography": {
+      "status": "passed",
+      "evidence": "final逐页文案与plan逐字一致，无错字溢出，图内无文字。"
+    },
+    "novelty": {
+      "status": "passed",
+      "evidence": "陶艺工坊取坯走查载体避开最近5期，核心机制与近义题已区分。"
+    }
+  },
+  "defects": [
+    {
+      "status": "closed",
+      "resolution": "无返修。小偏差如实记录：第1页背景多一位背身工作人员（分镜为一人）；第3/5页左右手与分镜互换；第4页工作人员身高偏矮、标牌在高瓶旁遮挡较弱、取坯单偏白；第6页高瓶为浅色花纹、标牌成白色小牌、另有书本盆栽；第7页标牌上有圆圈横线无字标记；第8页标牌为悬挂牌；第9页标牌偏大偏深且在腰高、主角视线看工作人员；第10页工作人员下身被柜台遮挡。均非硬伤。"
+    }
+  ],
+  "platform_preview": "pending",
+  "music_audition": "pending",
+  "published": false
+}

@@ -1,0 +1,17 @@
+{
+  "run_id": "R001",
+  "prompt": "Single full-bleed 4:5 portrait environment master for a hand-drawn colored-pencil editorial comic on warm ivory paper with fine hatching. No people, no text. Distinct community tactile pattern exhibit, abstract simple background: high matte old warm ochre wall meeting dark muted olive-gray cork floor. Big low freestanding salmon-coral wedge-shaped demonstration plinth taking most of lower right frame, sturdy flat base physically grounded with visible contact shadow. Its shallow sloping work surface has precisely two parallel pale ivory flexible elongated rectangular support pads about one short hand span long, running away from viewer. A single low horizontal dark charcoal-soft rubber stop strip crosses outer (near-camera downhill) edge, fixed firmly to the work surface, leaving the two pale pads visible above it. No object on the two pads in this environment master. In far left back there is a separate small low charcoal-gray block pedestal with a sealed clear square glass case protecting one non-identical forest-teal round sample disc. The case does not overlap the wedge plinth, show a walkway of floor between their bases, no glass case on wedge. Smooth objects rounded, no clutter, no tabletop, no blue acoustic baffle, no book display, delicate paper and graphite. Composition medium wide and raised enough to show both sloped surface pads and two physically grounded support objects. No placard, letters, icons, charts, digits, signboards, borders or watermarks.",
+  "input_refs": [],
+  "selected": false,
+  "review": "细部两垫与一挡可见，但斜台轮廓容易重复 DOT-011 的近五期蓝斜台；不采用，把轮廓改平顶六边厚台。",
+  "tool": "built-in ImageGen",
+  "model": null,
+  "seed": null,
+  "task_id": null,
+  "output_sha256": "fd362b609ff2da29b4b90d3556c131564897a1964d22c19dc779410df3f6cec4",
+  "time": "2026-12-11T08:12:15.651676+00:00",
+  "tool_return": {
+    "filename": "exec-27e65c84-ce05-4ab6-9e30-8393f11fc6f1.png",
+    "image_mime": "image/png"
+  }
+}

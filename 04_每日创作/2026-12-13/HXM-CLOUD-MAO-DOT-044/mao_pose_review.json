@@ -1,0 +1,117 @@
+{
+  "status": "passed",
+  "manifest_sha256": "e6518ec458ef31ea7740389b72d9ef006fa8fb5235b406300a49a2147701c980",
+  "scope": "Actual observations only; not generated from prompts.",
+  "pages": [
+    {
+      "page": 1,
+      "sha256": "27a1b3f319f73daf229296bd0ab33dc80d383f8c7dcefac8f7edf195dd674c16",
+      "head_neck": "头颈抬向日历卡，与躯干朝向协调无扭转。",
+      "shoulders_arms": "双肩自然，一手扶船体、一臂前伸食指点卡，无多肢或反关节。",
+      "torso_pelvis": "躯干与骨盆同向朝桌，重心在双脚之间。",
+      "knees_feet": "双膝自然伸直、双脚平贴地板，鞋头朝前。",
+      "ground_support": "双脚完整落地承重，工作台腿落地，无悬浮。",
+      "hand_object_contact": "一手掌扶住船体侧面，另一手食指指向日历卡大圆圈。",
+      "gaze_object_orientation": "视线落向日历卡，卡面只有方格与圆圈图形。"
+    },
+    {
+      "page": 2,
+      "sha256": "eccce17102f8af102828c24c2358c67d2f0724c7d17d41fd1693bcc87f328209",
+      "head_neck": "头颈低向图纸，与躯干朝向协调无扭转。",
+      "shoulders_arms": "双肩自然，一臂屈肘手到后脑勺、一臂垂在身侧，无多肢。",
+      "torso_pelvis": "躯干与骨盆同向，重心在双脚之间。",
+      "knees_feet": "双膝自然伸直、双脚平贴地板，鞋头朝前。",
+      "ground_support": "双脚完整落地承重，桌腿与凳腿落地，无悬浮。",
+      "hand_object_contact": "一手触后脑头发，另一手垂下近桌沿，图纸平放台面。",
+      "gaze_object_orientation": "视线落无字帆船图纸，图纸朝使用者。"
+    },
+    {
+      "page": 3,
+      "sha256": "1d3f0cf2136076f00e6774b48efa7b1562bc1c9a3a6e4dab7140bbbc0862e164",
+      "head_neck": "头颈低向木片接缝，与躯干朝向协调无扭转。",
+      "shoulders_arms": "双肩自然，双臂前伸双手压木片，无多肢或反关节。",
+      "torso_pelvis": "躯干微前倾与骨盆同向朝船，重心在双脚之间。",
+      "knees_feet": "双膝自然伸直、双脚平贴地板，鞋头朝桌。",
+      "ground_support": "双脚完整落地承重，船体支在台面木块上，无悬浮。",
+      "hand_object_contact": "双手手指真实压住木片贴船体侧面，胶水夹子平放台面。",
+      "gaze_object_orientation": "视线落木片与船体接缝，光船体无桅杆无帆。"
+    },
+    {
+      "page": 4,
+      "sha256": "3a1bf51e40549f6d29d8d114986b75f507858487d8871c405d3452b4a7992990",
+      "head_neck": "头颈转向台面材料，与躯干朝向协调无扭转。",
+      "shoulders_arms": "双肩自然，一手握帆布卷、一手扶图纸卷边，无多肢。",
+      "torso_pelvis": "躯干与骨盆同向朝桌，重心在双脚之间。",
+      "knees_feet": "双膝自然伸直、双脚平贴地板，鞋头朝前。",
+      "ground_support": "双脚完整落地承重，桌腿落地，无悬浮。",
+      "hand_object_contact": "一手握住帆布卷，另一手掌扶图纸边缘，材料平放台面。",
+      "gaze_object_orientation": "视线偏向镜头与材料之间，图纸帆船图形朝使用者。"
+    },
+    {
+      "page": 5,
+      "sha256": "aea59b9e535fdfa98efd2773b048f440ab5d3865392a3d90d2a3c9da7694c031",
+      "head_neck": "头颈低向翘起木片，与躯干朝向协调无扭转。",
+      "shoulders_arms": "双肩自然，一臂前伸食指压木片、一手扶台面，无多肢。",
+      "torso_pelvis": "躯干微前倾与骨盆同向，重心在双脚之间。",
+      "knees_feet": "双膝自然微弯、双脚平贴地板，鞋头朝桌。",
+      "ground_support": "双脚完整落地承重，船体与胶水瓶在台面，无悬浮。",
+      "hand_object_contact": "食指压住翘起木片边缘，另一手扶台面，接触真实。",
+      "gaze_object_orientation": "视线落翘边与船体侧面，胶水瓶无字。"
+    },
+    {
+      "page": 6,
+      "sha256": "d4278061b9b413d62d6f0a7f4d51a644165996c1d8c5e75e8cff8964a41e419a",
+      "head_neck": "头颈低向方格卡，与躯干朝向协调无扭转。",
+      "shoulders_arms": "双肩自然，一手握铅笔、一手扶卡面，无多肢或反关节。",
+      "torso_pelvis": "躯干与骨盆同向，臀部真实坐在椅面上。",
+      "knees_feet": "双膝弯曲自然、双脚平贴地板，鞋头朝前。",
+      "ground_support": "双脚与椅腿桌腿完整落地承重，无悬浮。",
+      "hand_object_contact": "一手握铅笔尖触卡面弧线，另一手扶卡边缘。",
+      "gaze_object_orientation": "视线落跨格弧线与水滴图形，卡面无字朝使用者。"
+    },
+    {
+      "page": 7,
+      "sha256": "47296b5abea59c17b1367f8a67ac5df087a40f2ac8c36a56e6ee5ed31ee57344",
+      "head_neck": "头颈抬向帆面，与躯干朝向协调无扭转。",
+      "shoulders_arms": "双肩自然，一臂上举捏帆角、一手握帆边杆，无多肢。",
+      "torso_pelvis": "躯干与骨盆同向朝船，重心在双脚之间。",
+      "knees_feet": "双膝自然伸直、双脚平贴地板，鞋头朝前。",
+      "ground_support": "双脚完整落地承重，船体支架与桌腿落地，无悬浮。",
+      "hand_object_contact": "一手捏住帆角，另一手握住帆边木杆，帆面真实受力。",
+      "gaze_object_orientation": "视线抬望白帆青条，帆面朝向人物。"
+    },
+    {
+      "page": 8,
+      "sha256": "9a11bddffd804d7747b3344c40c4bc527191cdf207de525489d8e441c38bfc25",
+      "head_neck": "头颈低向船底水珠，与躯干朝向协调无扭转。",
+      "shoulders_arms": "双肩自然，双臂前伸一手扶船一手握夹子，无多肢。",
+      "torso_pelvis": "躯干微前倾与骨盆同向，蹲姿重心在双脚之间。",
+      "knees_feet": "双膝弯曲自然、双脚脚掌平贴地垫，鞋头朝盆。",
+      "ground_support": "双脚完整落地承重，水盆完整落地，无悬浮。",
+      "hand_object_contact": "一手掌扶浅木船体，另一手握木夹子近船底，船底滴水。",
+      "gaze_object_orientation": "视线落船底与水盆水面，白帆青条朝上。"
+    },
+    {
+      "page": 9,
+      "sha256": "904d2b7ac014a3df30e96adf1055a643e4c7da9857dc84046a9743f16051dfad",
+      "head_neck": "头颈低向书页，与躯干朝向协调无扭转。",
+      "shoulders_arms": "双肩自然，双手捧书两侧，无多肢或反关节。",
+      "torso_pelvis": "躯干与骨盆同向，臀部真实坐在椅面上。",
+      "knees_feet": "双膝弯曲自然、双脚平贴地板，鞋头朝前。",
+      "ground_support": "双脚与椅腿桌腿完整落地承重，无悬浮。",
+      "hand_object_contact": "双手握住书的左右两侧，模型船平放桌面。",
+      "gaze_object_orientation": "视线落书页，书封无字，船帆青条可见。"
+    },
+    {
+      "page": 10,
+      "sha256": "a7355822f329cea5becd9fcbf5fb303a7a5187dade9632d7e6a736f6de63b164",
+      "head_neck": "头颈抬向水面模型船，与躯干朝向协调无扭转。",
+      "shoulders_arms": "双肩自然，一臂前伸握细绳、一手扶膝，无多肢。",
+      "torso_pelvis": "躯干微前倾与骨盆同向朝水面，蹲姿重心在双脚之间。",
+      "knees_feet": "双膝弯曲自然、双脚脚掌平贴干草地，鞋头朝水。",
+      "ground_support": "双脚完整落在干岸承重，不涉水，船浮水面。",
+      "hand_object_contact": "一手握住连到船体的细绳，另一手扶膝，绳线真实连接。",
+      "gaze_object_orientation": "视线落白帆青条模型船，船在平静水面航行。"
+    }
+  ]
+}

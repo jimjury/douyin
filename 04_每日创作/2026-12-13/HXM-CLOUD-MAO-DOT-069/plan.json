@@ -1,0 +1,468 @@
+{
+  "id": "HXM-CLOUD-MAO-DOT-069",
+  "title": "我只想证明方案有效，后来连问题都改成配合它了",
+  "source_topic_id": "MAO-DOT-069",
+  "status": "draft",
+  "editorial": {
+    "topic_key": "MAO-DOT-069",
+    "reader_problem": "先绑定偏好方案，再挑与方案相容的需求解释",
+    "central_claim": "调查应允许方案被需求否定，避免把人改写成既定答案的道具",
+    "mechanism": "社区共享取件驿站：他先订了新取件柜，才问大家需要什么柜；问卷只问柜型，答案当然围着柜转。可现有柜格到了晚上还空着一大半，真正卡住的是取件窗口关得太早、下班后取不到件。如果答案只能是买柜子，就不算真正问过。先放下方案问人一天里何时最不方便，需求便否定了新增柜体；不能改的约束提前说清，新柜先不装、晚间窗口先试行。",
+    "transfer": "带着方案去调研时，先写明什么需求会使我不采用它，让问题保持原样、允许方案被需求否定；不可更改的约束提前声明。",
+    "boundary": "已有不可更改约束要提前说明，不伪装完全开放；先有设想本身不是错，错在只许答案配合设想；取件驿站案例是现代应用，不是原著指定的调查程序。",
+    "content_positioning": {
+      "primary_pillar": "阅读与经典启发",
+      "secondary_pillars": [
+        "工作方法",
+        "调查研究"
+      ],
+      "growth_problem": "先绑定偏好方案，再挑与方案相容的需求解释。",
+      "reader_change": "从先订柜再问柜型，转到先写下什么需求会使我不用它、允许方案被需求否定。",
+      "positive_value_evidence": "第2页问卷锁死答案、第3页柜格空大半、第4页窗口关太早、第5页不算真正问过、第6页问何时最不方便、第8页约束提前说清、第9页晚间窗口试行、第10页先写下不用它的条件。"
+    },
+    "tag_selection": [
+      {
+        "tag": "毛选",
+        "evidence": "第7页《反对本本主义》意译"
+      },
+      {
+        "tag": "工作方法",
+        "evidence": "方案与问题关系全篇"
+      },
+      {
+        "tag": "调查研究",
+        "evidence": "放下方案重新问需求"
+      }
+    ]
+  },
+  "scenes": [
+    {
+      "id": "A",
+      "types": "社区共享取件驿站大厅",
+      "world": "暖白墙面、旧取件柜格墙、服务窗口与小桌，新深青取件柜立在一侧。"
+    },
+    {
+      "id": "B",
+      "types": "傍晚柜格墙",
+      "world": "旧取件柜格多扇敞开露出空格，傍晚暖光。"
+    },
+    {
+      "id": "C",
+      "types": "服务窗口",
+      "world": "带卷帘的取件服务窗口，旁挂无数字圆钟，窗外天色可转暗。"
+    },
+    {
+      "id": "D",
+      "types": "驿站休息角",
+      "world": "小桌两椅，桌上无字时间带，背景柜格虚化。"
+    }
+  ],
+  "props": [
+    {
+      "id": "partner",
+      "identity": "同伴：栗色低马尾、浅灰蓝衬衫、深灰长裤，短身卡通"
+    },
+    {
+      "id": "new_cabinet",
+      "identity": "刚送到的高大深青取件柜，格门闭合，无字"
+    },
+    {
+      "id": "covered_cabinet",
+      "identity": "被浅色布罩住的新取件柜"
+    },
+    {
+      "id": "old_cabinets",
+      "identity": "旧取件柜格墙，多格敞开空格"
+    },
+    {
+      "id": "parcel",
+      "identity": "无字米色纸包裹，虚构件"
+    },
+    {
+      "id": "survey_card",
+      "identity": "无字问卷卡，只有柜子形状图样"
+    },
+    {
+      "id": "service_window",
+      "identity": "带卷帘的服务窗口"
+    },
+    {
+      "id": "clock",
+      "identity": "无数字圆钟，只有指针"
+    },
+    {
+      "id": "time_strip",
+      "identity": "无字长时间带，太阳与月亮图样"
+    },
+    {
+      "id": "source_book",
+      "identity": "无字深青色书"
+    },
+    {
+      "id": "constraint_card",
+      "identity": "带锁形图样的无字卡片"
+    },
+    {
+      "id": "write_card",
+      "identity": "桌上无字书写卡"
+    }
+  ],
+  "pages": [
+    {
+      "page": 1,
+      "lines": [
+        "他先订了新取件柜，",
+        "才问大家需要什么柜。"
+      ],
+      "scene_id": "A",
+      "scene": "社区共享取件驿站：赭黄卫衣主角站在刚送到的高大深青取件柜旁，一手扶柜门、一手举着无字问卷卡，得意地看向同伴；同伴抱着一个无字纸包裹，表情困惑。背景是旧取件柜格与服务窗口。恰好两个人、一台新柜、一个包裹、无文字无数字。",
+      "reader_gain": "钩子：柜先订好才问需要什么柜，方案跑在问题前面，读者立刻想问问出的答案还算数吗。",
+      "next_reason": "这样问，答案会变成什么样？",
+      "deletion_cost": "删掉失去具体问题与钩子。",
+      "protagonist_visible": true,
+      "props": [
+        "partner",
+        "new_cabinet",
+        "parcel",
+        "survey_card"
+      ]
+    },
+    {
+      "page": 2,
+      "lines": [
+        "问卷只问要哪种柜，",
+        "答案当然围着柜转。"
+      ],
+      "scene_id": "A",
+      "scene": "取件驿站桌前：赭黄卫衣主角双手展开一张大问卷卡，卡上只有三种柜子形状的简单图样；同伴站在一旁摊手，脚边放着无字包裹。恰好两个人、一张问卷卡、一个包裹、无文字无数字。",
+      "reader_gain": "前3页收获一：看清问法本身把答案范围锁死在柜子上。",
+      "next_reason": "大家真正缺的是柜吗？",
+      "deletion_cost": "删掉失去问题被方案改写的证据。",
+      "protagonist_visible": true,
+      "props": [
+        "partner",
+        "survey_card",
+        "parcel"
+      ]
+    },
+    {
+      "page": 3,
+      "lines": [
+        "可现有柜格到了晚上，",
+        "还空着一大半。"
+      ],
+      "scene_id": "B",
+      "scene": "傍晚的取件驿站柜格墙：旧取件柜许多格门敞开、格内空空，只有少数格里放着包裹；赭黄卫衣主角站在柜墙前一手扶着一扇敞开的格门，表情意外。恰好一个人、一面柜格墙、无文字无数字。",
+      "reader_gain": "前3页收获二：柜格并不缺，新增柜体解决不了真问题。",
+      "next_reason": "那大家卡在哪里？",
+      "deletion_cost": "删掉失去否定方案的实物证据。",
+      "protagonist_visible": true,
+      "props": [
+        "old_cabinets"
+      ]
+    },
+    {
+      "page": 4,
+      "lines": [
+        "真正卡住的，是取件窗口",
+        "关得太早。"
+      ],
+      "scene_id": "C",
+      "scene": "傍晚服务窗口前：窗口卷帘已拉下一大半，同伴抱着无字包裹站在窗口外无奈张望，墙上挂一面无数字的圆钟，窗外天色转暗；赭黄卫衣主角站在一旁看着同伴，恍然。恰好两个人、一扇半闭窗口、一面圆钟、一个包裹、无文字无数字。",
+      "reader_gain": "中段增量：真痛点是时间，不是柜格数量。",
+      "next_reason": "为什么之前没问出来？",
+      "deletion_cost": "删掉失去时间痛点的定位。",
+      "protagonist_visible": true,
+      "props": [
+        "partner",
+        "service_window",
+        "clock",
+        "parcel"
+      ]
+    },
+    {
+      "page": 5,
+      "lines": [
+        "如果答案只能是买柜子，",
+        "就不算真正问过。"
+      ],
+      "scene_id": "A",
+      "scene": "取件驿站内：赭黄卫衣主角把问卷卡轻轻放回桌面、双手摊开，转向同伴认真倾听；新取件柜在背景一侧。同伴抱着包裹开始讲述。恰好两个人、一张问卷卡、一台新柜、一个包裹、无文字无数字。",
+      "reader_gain": "中段增量：判断变化，调查要允许方案被需求否定。",
+      "next_reason": "那该怎样重新问？",
+      "deletion_cost": "删掉失去判断转折。",
+      "protagonist_visible": true,
+      "props": [
+        "partner",
+        "survey_card",
+        "new_cabinet",
+        "parcel"
+      ]
+    },
+    {
+      "page": 6,
+      "lines": [
+        "先放下方案，问人一天里",
+        "何时最不方便。"
+      ],
+      "scene_id": "D",
+      "scene": "驿站休息角小桌旁：赭黄卫衣主角与同伴相对而坐，桌上摊开一条长长的无字时间带，带上画着太阳与月亮的简单图样；主角一手扶时间带、一手握笔记录，同伴指着月亮一端讲述。恰好两个人、一条时间带、无文字无数字。",
+      "reader_gain": "中段增量：开放问法从人的日常出发，不预设答案形状。",
+      "next_reason": "这和原著有什么关系？",
+      "deletion_cost": "删掉失去重新调查的方法页。",
+      "protagonist_visible": true,
+      "props": [
+        "partner",
+        "time_strip"
+      ]
+    },
+    {
+      "page": 7,
+      "lines": [
+        "读《反对本本主义》，",
+        "结论要在调查之后。"
+      ],
+      "scene_id": "D",
+      "scene": "驿站休息角：赭黄卫衣主角双手捧一本无字深青色书向同伴讲述，同伴点头倾听；桌上时间带一角入镜。恰好两个人、一本书、无文字无数字。",
+      "reader_gain": "来源页：《反对本本主义》第二部分结论产生于调查末尾的意译。",
+      "next_reason": "是不是什么都能推翻重来？",
+      "deletion_cost": "删掉失去来源锚定。",
+      "protagonist_visible": true,
+      "props": [
+        "partner",
+        "source_book",
+        "time_strip"
+      ]
+    },
+    {
+      "page": 8,
+      "lines": [
+        "不能改的约束，",
+        "也要提前说清。"
+      ],
+      "scene_id": "A",
+      "scene": "取件驿站墙边：赭黄卫衣主角一手把一张带锁形图样的无字卡片钉在墙面软木板上、一手指向卡片，向同伴说明；同伴点头。背景新取件柜一角。恰好两个人、一张锁形卡、一台新柜、无文字无数字。",
+      "reader_gain": "边界：不可更改的约束提前声明，不伪装完全开放。",
+      "next_reason": "说清之后，方案怎么办？",
+      "deletion_cost": "删掉失去边界页。",
+      "protagonist_visible": true,
+      "props": [
+        "partner",
+        "constraint_card",
+        "new_cabinet"
+      ]
+    },
+    {
+      "page": 9,
+      "lines": [
+        "新柜先不装，晚间窗口",
+        "先试行一周。"
+      ],
+      "scene_id": "C",
+      "scene": "傍晚服务窗口：卷帘完全升起、窗口内暖光，同伴双手从窗口接过一个无字包裹，表情欣喜；赭黄卫衣主角站在一旁微笑，背景一侧新取件柜被浅色布罩住。恰好两个人、一扇敞开窗口、一个包裹、一台罩布新柜、无文字无数字。",
+      "reader_gain": "兑现推进：需求否定方案后，先试行真正对症的改法。",
+      "next_reason": "下次带着方案去问，先做什么？",
+      "deletion_cost": "删掉失去试行验证。",
+      "protagonist_visible": true,
+      "props": [
+        "partner",
+        "service_window",
+        "parcel",
+        "covered_cabinet"
+      ]
+    },
+    {
+      "page": 10,
+      "lines": [
+        "带方案去问，先写下什么",
+        "会让我不用它。"
+      ],
+      "scene_id": "A",
+      "scene": "取件驿站桌前：赭黄卫衣主角俯身在桌上一张无字卡片上认真书写，卡片旁放着问卷卡；同伴抱着包裹站在一旁微笑，背景罩布新柜与敞开的服务窗口。恰好两个人、一张书写卡、一个包裹、一台罩布新柜、无文字无数字。",
+      "reader_gain": "末页兑现：带着方案调研时先写明什么需求会使我不采用它。",
+      "next_reason": "回扣首图：问题不再配合方案。",
+      "deletion_cost": "删掉失去结尾兑现。",
+      "protagonist_visible": true,
+      "props": [
+        "partner",
+        "write_card",
+        "survey_card",
+        "parcel",
+        "covered_cabinet"
+      ]
+    }
+  ],
+  "story_review": {
+    "status": "passed",
+    "manual_read": true,
+    "hook_candidates": [
+      {
+        "id": "A",
+        "lines": [
+          "他先订了新取件柜，",
+          "才问大家需要什么柜。"
+        ],
+        "why": "事件型：柜已订好才问需要什么柜，方案跑在问题前面的荒诞同屏可见，不剧透时间痛点。"
+      },
+      {
+        "id": "B",
+        "lines": [
+          "大家缺的不是柜格，",
+          "是取件的时间。"
+        ],
+        "why": "结论先行，提前说破中段发现，首图无事件张力。"
+      },
+      {
+        "id": "C",
+        "lines": [
+          "如果答案只能是买柜子，",
+          "就不算真正问过。"
+        ],
+        "why": "判断句是中段转折，提前说破且像口号。"
+      }
+    ],
+    "selected_hook_id": "A",
+    "beats": [
+      {
+        "page": 1,
+        "reader_gain": "钩子：柜先订好才问需要什么柜，方案跑在问题前面，读者立刻想问问出的答案还算数吗。",
+        "next_reason": "这样问，答案会变成什么样？",
+        "deletion_cost": "删掉失去具体问题与钩子。"
+      },
+      {
+        "page": 2,
+        "reader_gain": "前3页收获一：看清问法本身把答案范围锁死在柜子上。",
+        "next_reason": "大家真正缺的是柜吗？",
+        "deletion_cost": "删掉失去问题被方案改写的证据。"
+      },
+      {
+        "page": 3,
+        "reader_gain": "前3页收获二：柜格并不缺，新增柜体解决不了真问题。",
+        "next_reason": "那大家卡在哪里？",
+        "deletion_cost": "删掉失去否定方案的实物证据。"
+      },
+      {
+        "page": 4,
+        "reader_gain": "中段增量：真痛点是时间，不是柜格数量。",
+        "next_reason": "为什么之前没问出来？",
+        "deletion_cost": "删掉失去时间痛点的定位。"
+      },
+      {
+        "page": 5,
+        "reader_gain": "中段增量：判断变化，调查要允许方案被需求否定。",
+        "next_reason": "那该怎样重新问？",
+        "deletion_cost": "删掉失去判断转折。"
+      },
+      {
+        "page": 6,
+        "reader_gain": "中段增量：开放问法从人的日常出发，不预设答案形状。",
+        "next_reason": "这和原著有什么关系？",
+        "deletion_cost": "删掉失去重新调查的方法页。"
+      },
+      {
+        "page": 7,
+        "reader_gain": "来源页：《反对本本主义》第二部分结论产生于调查末尾的意译。",
+        "next_reason": "是不是什么都能推翻重来？",
+        "deletion_cost": "删掉失去来源锚定。"
+      },
+      {
+        "page": 8,
+        "reader_gain": "边界：不可更改的约束提前声明，不伪装完全开放。",
+        "next_reason": "说清之后，方案怎么办？",
+        "deletion_cost": "删掉失去边界页。"
+      },
+      {
+        "page": 9,
+        "reader_gain": "兑现推进：需求否定方案后，先试行真正对症的改法。",
+        "next_reason": "下次带着方案去问，先做什么？",
+        "deletion_cost": "删掉失去试行验证。"
+      },
+      {
+        "page": 10,
+        "reader_gain": "末页兑现：带着方案调研时先写明什么需求会使我不采用它。",
+        "next_reason": "回扣首图：问题不再配合方案。",
+        "deletion_cost": "删掉失去结尾兑现。"
+      }
+    ],
+    "depth_review": {
+      "default_belief": "带着方案去问、大家也回答了，就等于做过需求调查。",
+      "mechanism": "问法预设了答案的形状：只问要哪种柜，时间痛点根本没有入口，问题被改写成配合方案，人成了既定答案的道具；开放了解后发现无需新增柜体。",
+      "evidence_chain": [
+        {
+          "pages": [
+            2,
+            3
+          ],
+          "observation": "问卷只问柜型，而现有柜格晚上空着一大半。",
+          "inference": "柜格不缺，方案要解决的问题并不存在。"
+        },
+        {
+          "pages": [
+            4,
+            6
+          ],
+          "observation": "窗口关太早才是卡点，放下方案问何时最不方便才问得出来。",
+          "inference": "真需求在时间维度，被方案导向问法挡在门外。"
+        },
+        {
+          "pages": [
+            8,
+            9
+          ],
+          "observation": "约束提前说清后，新柜不装、晚间窗口试行。",
+          "inference": "允许方案被否定，改法才对症。"
+        }
+      ],
+      "transfer_test": {
+        "different_context": "给团队引入新工具前先做访谈。",
+        "application": "先写下什么使用情形会让我不用它，访谈不只问想要哪种功能。"
+      },
+      "boundary": "不可更改约束提前声明，不伪装完全开放；先有设想不是错，只许答案配合设想才是。"
+    },
+    "page_budget": {
+      "page_count": 10,
+      "why_this_length": "钩子、问法锁死、柜格证据、时间痛点、判断转折、开放问法、来源、约束边界、试行、兑现各一页，共10页。",
+      "merge_check": "并第2、3页会丢掉问法与实物证据的对照；并第8、9页会丢边界与试行的先后。",
+      "expansion_check": "再扩会重复问答场景，不增加新认识。"
+    }
+  },
+  "published": false,
+  "visual_world": {
+    "world_key": "community_shared_pickup_station_new_locker_cabinet_evening_window",
+    "event_key": "cabinet_ordered_before_asking_survey_only_cabinet_types_evening_window_trial",
+    "primary_setting": "社区共享取件驿站：先订新取件柜再问需要什么柜，问卷只问柜型；现有柜格晚上空大半，真卡点是取件窗口关太早；放下方案问何时最不方便，约束提前说清，新柜罩布不装、晚间窗口试行",
+    "core_props": [
+      "高大深青新取件柜",
+      "旧取件柜格墙",
+      "无字问卷卡柜子图样",
+      "带卷帘服务窗口与无数字圆钟",
+      "无字米色包裹",
+      "太阳月亮时间带",
+      "锁形约束卡",
+      "罩布新柜"
+    ],
+    "composition_signatures": [
+      "扶新柜举问卷卡同伴困惑",
+      "展开柜型问卷卡同伴摊手",
+      "扶敞开空格门意外",
+      "半闭卷帘窗口外抱包裹",
+      "放下问卷卡摊手倾听",
+      "相对而坐指时间带月亮端",
+      "捧深青书向同伴讲述",
+      "钉锁形卡指向说明",
+      "窗口接包裹罩布柜在侧",
+      "俯身写卡同伴抱包裹"
+    ]
+  },
+  "series_id": "HXM-MAO-CARTOON-V1",
+  "character_id": "CHAR-XIAOHE-CARTOON-V1",
+  "narrative_mode": "multi_scene_explanatory_visual_metaphors",
+  "primary_source": {
+    "id": "S01",
+    "title": "反对本本主义",
+    "url": "https://www.marxists.org/chinese/maozedong/marxist.org-chinese-mao-193005.htm",
+    "volume": 1,
+    "date": "1930-05",
+    "locator": "第二部分：调查在前、结论在后"
+  }
+}

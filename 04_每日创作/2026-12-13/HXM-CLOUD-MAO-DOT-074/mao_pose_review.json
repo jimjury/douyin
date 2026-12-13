@@ -1,0 +1,106 @@
+{
+  "status": "passed",
+  "manifest_sha256": "966ee881e740fc3316f37ab075e126b8bb479db1fed10d18bf8f755048e0e360",
+  "pages": [
+    {
+      "page": 1,
+      "sha256": "d58ebc83d8cef9d9a81a05fbaf2b1a406245a772dc4513e0c849daccd9de22c7",
+      "head_neck": "头转向花架同伴，颈部随转头自然",
+      "shoulders_arms": "双臂前伸双手握空轮椅推把",
+      "torso_pelvis": "躯干直立朝通道，骨盆朝前",
+      "knees_feet": "双膝伸直，双脚朝前分开",
+      "ground_support": "双脚平贴木地板承重",
+      "hand_object_contact": "双手握推把，同伴一手扶花架边框",
+      "gaze_object_orientation": "视线朝花架与同伴，轮椅正对窄缝"
+    },
+    {
+      "page": 2,
+      "sha256": "de4b2fa1232ff746c7945364066c1321d0a6dd84df25a38a2252c0bd5940e4fa",
+      "head_neck": "头朝同伴倾听，颈部自然",
+      "shoulders_arms": "一臂指向花架花盆，一臂垂向轮椅侧",
+      "torso_pelvis": "躯干直立微转，骨盆朝前",
+      "knees_feet": "双膝伸直，双脚朝前站立",
+      "ground_support": "双脚平贴木地板承重",
+      "hand_object_contact": "手指指向花盆方向，同伴手扶边框",
+      "gaze_object_orientation": "视线对同伴，胶带线标通道"
+    },
+    {
+      "page": 3,
+      "sha256": "a54635bc1cdac1adf1bb7e252181b78d658d5c7052fd7c0b00989ed7f12f07a0",
+      "head_neck": "头低向窄空隙，颈部前倾",
+      "shoulders_arms": "双臂前伸双手握推把",
+      "torso_pelvis": "躯干微前倾朝轮椅，骨盆朝前",
+      "knees_feet": "双膝微屈，双脚分开站立",
+      "ground_support": "双脚平贴木地板承重",
+      "hand_object_contact": "双手握推把，同伴双手相握",
+      "gaze_object_orientation": "视线落花架与空隙，轮椅被挡"
+    },
+    {
+      "page": 4,
+      "sha256": "45e0969e88eff13654985e45e7996f46ecaa28221199b5acb9bd4acc7caf42c6",
+      "head_neck": "头抬向同伴提问，颈部自然",
+      "shoulders_arms": "双臂分开一手指地面一手指花架",
+      "torso_pelvis": "躯干直立朝同伴，骨盆朝前",
+      "knees_feet": "双膝伸直，双脚朝前分开",
+      "ground_support": "双脚平贴木地板承重",
+      "hand_object_contact": "双手指向目标不抓握，同伴手托腮",
+      "gaze_object_orientation": "视线对同伴，胶带线与花架分两侧"
+    },
+    {
+      "page": 5,
+      "sha256": "055ff38147913a711f718f4a66f68e36900eda883552a8cecd3281eb305ccde5",
+      "head_neck": "头朝同伴讲述，颈部自然",
+      "shoulders_arms": "双臂向两侧水平展开比宽",
+      "torso_pelvis": "躯干直立，骨盆朝正前",
+      "knees_feet": "双膝伸直，双脚朝前分开",
+      "ground_support": "双脚落胶带线内承重",
+      "hand_object_contact": "双手展开无物，同伴双手握推把",
+      "gaze_object_orientation": "视线对同伴，胶带线标净宽"
+    },
+    {
+      "page": 6,
+      "sha256": "1b914b28107327c47ddb653f88fbb3b686c66a6d4847ba69705da2337be281fc",
+      "head_neck": "头朝凹位方向，颈部随身体转",
+      "shoulders_arms": "双臂前伸双手扶花架边框推行",
+      "torso_pelvis": "躯干朝凹位前倾，骨盆随步伐转",
+      "knees_feet": "双膝微屈迈步，一脚前一脚后",
+      "ground_support": "双脚交替承重推行",
+      "hand_object_contact": "双手接触花架两侧边框",
+      "gaze_object_orientation": "视线朝凹位，花架脚轮落地"
+    },
+    {
+      "page": 7,
+      "sha256": "f99730c57a2399958e36c52991a5d63c458d147240b91283b9e3cd5b5c472b7d",
+      "head_neck": "头朝前方微笑，颈部自然",
+      "shoulders_arms": "双臂前伸双手握推把推行",
+      "torso_pelvis": "躯干朝通道前方，骨盆随步伐",
+      "knees_feet": "双膝微屈迈步，一脚前一脚后",
+      "ground_support": "双脚交替承重，轮椅四轮落地",
+      "hand_object_contact": "双手握推把，同伴一手挥起",
+      "gaze_object_orientation": "视线朝前方通道，花架靠侧墙"
+    },
+    {
+      "page": 8,
+      "sha256": "10b23b17585ac8dfddcd5a0d41c9f5eb3c394e82c8187096b5838c68bd68bdb6",
+      "head_neck": "头朝同伴讲述，颈部自然",
+      "shoulders_arms": "双臂收拢双手捧合上的书",
+      "torso_pelvis": "躯干坐姿直立，骨盆落凳面",
+      "knees_feet": "双膝弯曲，双脚平贴地面",
+      "ground_support": "臀落凳面双脚承重",
+      "hand_object_contact": "双手捧深青书，同伴双手相握",
+      "gaze_object_orientation": "视线对同伴，书封朝外无字"
+    },
+    {
+      "page": 9,
+      "sha256": "dd0b3300ccb9425e414ba84ad3fe40dab1561c3e9bf4d0d0cdf7331ccf72aa6f",
+      "head_neck": "头朝同伴提问，颈部自然",
+      "shoulders_arms": "一臂指向通道，一臂摊开",
+      "torso_pelvis": "躯干直立朝同伴，骨盆朝前",
+      "knees_feet": "双膝伸直，双脚朝前分开",
+      "ground_support": "双脚平贴木地板承重",
+      "hand_object_contact": "一手指向通道，同伴手扶花架竖拇指",
+      "gaze_object_orientation": "视线对同伴，通道全开无遮挡"
+    }
+  ],
+  "scope": "Actual observations only; not generated from prompts."
+}

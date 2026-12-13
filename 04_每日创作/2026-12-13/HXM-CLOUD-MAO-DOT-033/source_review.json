@@ -1,0 +1,19 @@
+{
+  "status": "passed",
+  "manual_read": true,
+  "plan_sha256": "27e10af7aa30995fd245712b857363dd6554f976242c4db74eb1588a05db85b4",
+  "primary_source_id": "S07",
+  "source_url": "https://www.marxists.org/chinese/maozedong/marxist.org-chinese-mao-19430601.htm",
+  "source_locator": "意见回到实际并继续检验",
+  "original_context_note": "实读原文第四节：1943年为中共中央所写决定，论将群众分散无系统的意见集中、经研究化为集中的系统的意见，再到群众中宣传解释、见之于行动并在群众行动中考验是否正确，循环往复；语境是领导方法与群众路线，第六节补充拿一般意见到个别单位考验、集中新经验。",
+  "paraphrase_note": "第8页意见要回到行动里考验为意译；采用写清动作、未采用说清条件、待核给期限、试开回访为现代应用步骤，非原著逐字表达。",
+  "modern_application_note": "共享工具屋、建议箱、周六试开借梯、电钻待核与排队回访均为原创虚构现代类比。",
+  "limits_note": "原著未规定现代建议箱或逐条告知程序；不承诺逐条实现所有建议，不暴露提出者身份，不把个人喜好或一次投票等同原文群众路线。",
+  "quote_mode": "no_direct_quotes",
+  "direct_quotes": [],
+  "checked_sections": [
+    "从群众中来，到群众中去（第四节）",
+    "一般意见到个别单位考验（第六节）"
+  ],
+  "checked_date": "2026-12-13"
+}

@@ -1,0 +1,106 @@
+{
+  "status": "passed",
+  "manifest_sha256": "73b3ce17cca7b0a68aa63c0ce8615a8333fd08be79c5e54edb56619b01346fcb",
+  "pages": [
+    {
+      "page": 1,
+      "sha256": "8ae369ba73b976ef35ecdf6b7176e8115883d7ed84cae579ab504bd56cfbb1c9",
+      "head_neck": "头转向空座椅方向，脖颈自然",
+      "shoulders_arms": "一手挠头，另一臂垂放身侧",
+      "torso_pelvis": "躯干直立，衣摆裤腰衔接清楚",
+      "knees_feet": "双腿直立裤脚卷起，两鞋平贴地面",
+      "ground_support": "双脚书架椅腿共同落地",
+      "hand_object_contact": "手掌触在头发上，已实看核对",
+      "gaze_object_orientation": "视线看向空座椅与圆桌"
+    },
+    {
+      "page": 2,
+      "sha256": "94fed2b6f6cb72cfea7584da7bf12874a888c083620d3e90dcc71405e10e30b2",
+      "head_neck": "四人头朝向绘本与彼此，脖颈自然",
+      "shoulders_arms": "青年一手扶门框，朋友手捧绘本，邻居手放膝上",
+      "torso_pelvis": "青年站立直立，三人坐姿直立臀部在椅面",
+      "knees_feet": "青年双脚平贴，三人膝盖弯曲双脚平贴",
+      "ground_support": "椅腿书架与双脚共同落地",
+      "hand_object_contact": "青年手掌扶门框，朋友手握绘本边缘",
+      "gaze_object_orientation": "青年视线看陪读三人，三人视线落绘本"
+    },
+    {
+      "page": 3,
+      "sha256": "cbff3177624035a5d055703effb4b62fbe918a598aa68f8ab62a7cef1b9437d6",
+      "head_neck": "本页无人物头部，参考图作画风参考传入",
+      "shoulders_arms": "本页无人物手臂入镜",
+      "torso_pelvis": "本页无人物躯干入镜",
+      "knees_feet": "本页无人物腿脚入镜",
+      "ground_support": "条件卡平贴木桌面，已实看核对",
+      "hand_object_contact": "本页无手部，卡片彼此分开",
+      "gaze_object_orientation": "条件卡布局可读，细线连接"
+    },
+    {
+      "page": 4,
+      "sha256": "49a9cab5f44435c91666c343cf7c34684613be2017cf34474044447361af81d9",
+      "head_neck": "本页无人物头部，参考图作画风参考传入",
+      "shoulders_arms": "本页无人物手臂入镜",
+      "torso_pelvis": "本页无人物躯干入镜",
+      "knees_feet": "本页无人物腿脚入镜",
+      "ground_support": "条件卡平贴木桌面，已实看核对",
+      "hand_object_contact": "本页无手部，卡片彼此分开",
+      "gaze_object_orientation": "条件卡布局可读，细线连接"
+    },
+    {
+      "page": 5,
+      "sha256": "2c2960bc1b51de9571a4523fb7ad400b28ae35795b0c153f69c4310ce0ba3373",
+      "head_neck": "头仰起看向入口方向，脖颈自然",
+      "shoulders_arms": "一手伸向座椅比划，另一手扶膝",
+      "torso_pelvis": "蹲姿躯干前倾不扭转",
+      "knees_feet": "蹲姿双脚平贴地面裤脚卷起",
+      "ground_support": "双脚书架椅腿共同落地",
+      "hand_object_contact": "手掌悬在座椅旁比划朝向",
+      "gaze_object_orientation": "视线看向入口门方向"
+    },
+    {
+      "page": 6,
+      "sha256": "c71c4ca02dcf8f473c649ae6df3a2d018c68f661382d3215dc9dd93f73e15e44",
+      "head_neck": "三人头朝向彼此与绘本，脖颈自然",
+      "shoulders_arms": "青年双手垂放，朋友双手捧绘本，邻居双手垂放",
+      "torso_pelvis": "青年邻居站立直立，朋友坐姿直立",
+      "knees_feet": "双脚平贴地面，朋友膝盖弯曲双脚平贴",
+      "ground_support": "椅腿桌腿书架与双脚共同落地",
+      "hand_object_contact": "朋友双手握绘本两侧边缘",
+      "gaze_object_orientation": "青年邻居视线相对，朋友视线落绘本"
+    },
+    {
+      "page": 7,
+      "sha256": "2edeb5d9700b2c21583a78e6b58bd67f2b464ff2621eaafa839ce39bacaf55fd",
+      "head_neck": "本页无人物头部，参考图作画风参考传入",
+      "shoulders_arms": "本页无人物手臂入镜",
+      "torso_pelvis": "本页无人物躯干入镜",
+      "knees_feet": "本页无人物腿脚入镜",
+      "ground_support": "条件卡平贴木桌面，已实看核对",
+      "hand_object_contact": "本页无手部，卡片彼此分开",
+      "gaze_object_orientation": "条件卡布局可读，细线连接"
+    },
+    {
+      "page": 8,
+      "sha256": "3a785a5eca434e15f7ef926695ca547eb28fc7d0969ab0d976469ea295f6e00d",
+      "head_neck": "头微低看向书页方向，脖颈自然",
+      "shoulders_arms": "双臂前伸双手扶书两侧",
+      "torso_pelvis": "坐姿躯干直立，臀部在圆凳面",
+      "knees_feet": "膝盖弯曲、双脚平贴地面",
+      "ground_support": "侧板底边凳腿书架与双脚共同落地",
+      "hand_object_contact": "双手分别扶在素册左右边缘",
+      "gaze_object_orientation": "视线偏向素册页面方向"
+    },
+    {
+      "page": 9,
+      "sha256": "51c7725a140fcaa4ff7160cd0c6dac04fc6db0cad0ab50097dbeaa277968f1b1",
+      "head_neck": "四人头朝向彼此与绘本，脖颈自然",
+      "shoulders_arms": "青年一手竖拇指，朋友手捧绘本，邻居手放膝上",
+      "torso_pelvis": "青年站立直立，三人坐姿直立臀部在椅面",
+      "knees_feet": "青年双脚平贴，三人膝盖弯曲双脚平贴",
+      "ground_support": "椅腿桌腿书架与双脚共同落地",
+      "hand_object_contact": "朋友手握绘本边缘，青年拇指竖起",
+      "gaze_object_orientation": "三人视线落绘本，青年视线看三人"
+    }
+  ],
+  "scope": "Actual observations only; not generated from prompts."
+}

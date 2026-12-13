@@ -1,0 +1,154 @@
+{
+ "status": "passed",
+ "actual_images_viewed": true,
+ "reviewed_at_utc": "2026-12-13T10:04:01.134067+00:00",
+ "plan_sha256": "fc76430e1ac695a563f3b721d35d65107e8b1adf03c207c6de5402c734bcbf5d",
+ "manifest_sha256": "d2f725c1b54b9529e83997138d6f1ab846912dfbacbce356db82764f2f269454",
+ "pages": [
+  {
+   "page": 1,
+   "sha256": "af1bba3fa604b65e0414f3f4f48bb973453e259c0b9e6b7864d744afa699959b",
+   "observation": "三栏记录板纸飞机/风旋/眼睛图形，主角皱眉抿嘴指板、左手捏纸飞机，伙伴交握双手看板；指尖落在眼睛栏旁而非风旋栏，锥筒五个、画架左腿贴边。",
+   "physical_evidence": "头颈转向记录板，右臂伸指、左手捏飞机，伙伴双手交握，两人双脚平贴地面，视线落记录板。"
+  },
+  {
+   "page": 2,
+   "sha256": "09ede3995b0f3aba496cdc4c47bd30b087180fb483b0599b6e27fb626a2cca98",
+   "observation": "两根方案柱直行/斜行箭头牌，主角摆手微笑、伙伴双手摊开，隔离绳在后；主角表情偏笑。",
+   "physical_evidence": "头颈转向伙伴，左掌摆手右手垂落，伙伴双臂摊开，两人双脚落地，视线互落。"
+  },
+  {
+   "page": 3,
+   "sha256": "4d2ce2bfde0788aba444a6c8f3540a1993c62dce3f95563e1602ad5a582223c8",
+   "observation": "主角屈膝俯身指侧线，观察旗为矩形带纸飞机图形，伙伴抱纸飞机，三锥筒沿侧线；空中虚线弧。",
+   "physical_evidence": "头颈低向侧线，右指侧线左手近膝，伙伴双手抱飞机，双脚平贴地面不跪，视线落侧线。"
+  },
+  {
+   "page": 4,
+   "sha256": "134e8b6cd5b5ad24511b5c0af6c44ca869909fdccb6d9032d889c69ddaec403d",
+   "observation": "两方案柱左柱青绿圆标记，主角双手分指方案柱与横飘橙色风筒，伙伴身形偏小站右侧。",
+   "physical_evidence": "头颈转向风筒，双臂左右分指，躯干朝观众，双脚落地，视线落风筒。"
+  },
+  {
+   "page": 5,
+   "sha256": "69843c16b354a74c10a64ac6edd8e0a911e5d36248b9df436ee94377787be0c3",
+   "observation": "三栏记录板图形与无字横线清楚，主角握粗笔触中栏横线、左手扶板边，伙伴指眼睛栏；左栏虚线小圈。",
+   "physical_evidence": "头颈转向板面，右手握笔左手扶边，伙伴右指板面，双脚落地，视线落板面。"
+  },
+  {
+   "page": 6,
+   "sha256": "f16b862e112a7204263f213bde6959ad01c8ed9b99554dde6f00746147309366",
+   "observation": "伙伴左侧伸臂指空中纸飞机，主角观察旗旁举指计数，三锥筒沿侧线，隔离绳在右后；伙伴呈指向而非投掷瞬间。",
+   "physical_evidence": "头颈抬向纸飞机，右臂举指左手垂落，伙伴侧身伸臂，两人双脚落地，视线落空中飞机。"
+  },
+  {
+   "page": 7,
+   "sha256": "0882edd57c5abf0c0eb485d69631b0f373d784d866b92d7d107528838b75a09c",
+   "observation": "一架纸飞机落侧线外、一架落内侧，伙伴抱第三架停住，主角停下手势指左下，橙色风筒横飘，三锥筒。",
+   "physical_evidence": "头颈转向伙伴，左掌停下右指地面飞机，伙伴双手抱飞机，两人双脚落地不跨线，视线互落。"
+  },
+  {
+   "page": 8,
+   "sha256": "6ecbbfc2118aac15a4a3867bef261f7cb35ce0d557bb0b4ff8986e03e62044c8",
+   "observation": "主角严肃扶青绿隔离绳、另一掌守住手势，伙伴左侧看他，两锥筒两矮桩；左右手与分镜互换。",
+   "physical_evidence": "头颈转向伙伴，一手握绳一掌向外，伙伴双手垂落，双脚落地，视线互落。"
+  },
+  {
+   "page": 9,
+   "sha256": "a7aa8b0e8c02df17a2455b7311abed8481f694ff5ae69c5ff7af948fde0a5fd4",
+   "observation": "主角双手捧打开的深青无字书，伙伴倾听，右后三栏记录板栏下为彩色色块，两锥筒左侧。",
+   "physical_evidence": "头颈低向书页，双手捧书两侧，伙伴双手垂落，双脚落地，视线落书与主角。"
+  },
+  {
+   "page": 10,
+   "sha256": "f082ec1ff287f706df9805f60e0c29e776da952445404a00a226c54a6d4df106",
+   "observation": "三栏记录板对勾、右栏眼睛变靶心图形，纸飞机沿道飞行，伙伴伸臂指向，主角指板微笑；锥筒四个。",
+   "physical_evidence": "头颈转向纸飞机，右指记录板左手垂落，伙伴侧身伸臂，两人双脚落地，视线落纸飞机。"
+  }
+ ],
+ "transitions": [
+  {
+   "from": 1,
+   "to": 2,
+   "observation": "担心写进记录，转不逼改口说完全同意。"
+  },
+  {
+   "from": 2,
+   "to": 3,
+   "observation": "保留判断转约好越过侧线就复核。"
+  },
+  {
+   "from": 3,
+   "to": 4,
+   "observation": "复核条件转多数决定与横风担心的具体内容。"
+  },
+  {
+   "from": 4,
+   "to": 5,
+   "observation": "决定与担心转三栏记录方法。"
+  },
+  {
+   "from": 5,
+   "to": 6,
+   "observation": "三栏写清转观察点计数试飞。"
+  },
+  {
+   "from": 6,
+   "to": 7,
+   "observation": "计数转第二架越线触发停下调整。"
+  },
+  {
+   "from": 7,
+   "to": 8,
+   "observation": "触发调整转多数不能取消安全线边界。"
+  },
+  {
+   "from": 8,
+   "to": 9,
+   "observation": "安全边界转原著意译归属。"
+  },
+  {
+   "from": 9,
+   "to": 10,
+   "observation": "来源意译转三栏写清试飞继续兑现。"
+  }
+ ],
+ "criteria": {
+  "depth": {
+   "status": "passed",
+   "evidence": "第2页不逼改口、第3页越线复核、第5页三栏记录、第7页越线触发调整、第8页安全线边界，证据支撑机制。"
+  },
+  "hook": {
+   "status": "passed",
+   "evidence": "第1页方案定下担心被写进记录，前3页交付不伪造赞同与可观察复核条件。"
+  },
+  "payoff": {
+   "status": "passed",
+   "evidence": "第10页决定担心复核点写清、纸飞机沿道飞行，兑现首图。"
+  },
+  "anatomy": {
+   "status": "passed",
+   "evidence": "逐页七项身体观察见mao_pose_review，伙伴栗色齐肩发浅蓝上衣固定辨识，无多肢扭身。"
+  },
+  "physical": {
+   "status": "passed",
+   "evidence": "双脚落地承重、手物接触真实，仅轻纸飞机且隔离绳与投掷方向分开，逐页实看无悬浮穿模。"
+  },
+  "continuity": {
+   "status": "passed",
+   "evidence": "三栏记录板、纸飞机青绿条纹、锥筒侧线、伙伴衣着各页一致；小偏差：第1页指眼睛栏锥筒五个、第3页矩形观察旗虚线弧、第4页伙伴偏小风筒代风带、第6页伙伴指向代投掷、第8页左右手互换、第9页栏下色块、第10页靶心图形锥筒四个，均如实记录。"
+  },
+  "typography": {
+   "status": "passed",
+   "evidence": "final逐页文案与plan逐字一致，图内无可读伪字（记录板图形、箭头牌、书页无字）。"
+  },
+  "novelty": {
+   "status": "passed",
+   "evidence": "纸飞机科普活动试飞场选择方案柱复核观察点载体避开近5期051至055，topic_review全库去重，与029、054、055机制区分。"
+  }
+ },
+ "defects": [],
+ "platform_preview": "pending",
+ "music_audition": "pending",
+ "published": false
+}

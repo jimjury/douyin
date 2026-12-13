@@ -1,0 +1,28 @@
+{
+  "run_id": "R013",
+  "page": 9,
+  "tool": "built-in ImageGen",
+  "model": null,
+  "seed": null,
+  "task_id": null,
+  "prompt": "Only replace the little abstract markings on the flat cream script sheet in the first reference with the exact ordered pattern from the second. Preserve its outline, orientation, angle, shadows and location physically on tabletop, preserve every other part of the first pencil painting including exactly the same wall-mount boom and cables, recorder, headset on right tray, stool, empty window and light. The sheet has exactly four plain straight small charcoal strokes with spacing 2 / 1 / 1 along the LONG direction of sheet. TOP (far edge) two parallel straight medium lines together; MIDDLE one shorter straight line alone; BOTTOM (near edge) one somewhat longer straight line alone. All four parallel to short top edge in perspective, no arc, diagonal crossing, X, glyph, words, caption or arrow. These 3 abstract small clusters remain recognizable. Crop and entire natural warm colored-pencil environment remain precisely as first reference. No people.",
+  "input_refs": [
+    {
+      "path": "04_每日创作/2026-12-11/HXM-CLOUD-DOT-019/runs/R011/09.png",
+      "sha256": "8685664e1401dbecd09db029df02a96dbc4deec546c153b1979a2dcbed18cda1"
+    },
+    {
+      "path": "04_每日创作/2026-12-11/HXM-CLOUD-DOT-019/raw/05.png",
+      "sha256": "2442be7834679bcecba3e69227c3b03d056d62424247462b28dafb28de0c9544"
+    }
+  ],
+  "time": "2026-12-11T09:24:27.805211+00:00",
+  "output_path": "runs/R013/09.png",
+  "output_sha256": "a83d61276d77cda661207a57b0e47679d1c3676f2619101162ac9ad4dd54adc8",
+  "tool_return": {
+    "filename": "exec-70b9947f-726a-43b2-9ecc-8ce0451b6737.png",
+    "image_mime": "image/png"
+  },
+  "selected": true,
+  "review": "返场复核空窗、一墙座直臂至单栗筒和沿壁线，一扁录音器，灰耳机回右托。稿上无交叉/弧，不增字，清楚 2／1／1，凳与台承重和原母版相合。"
+}

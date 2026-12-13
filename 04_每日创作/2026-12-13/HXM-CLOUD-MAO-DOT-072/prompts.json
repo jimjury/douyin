@@ -1,0 +1,203 @@
+{
+  "scope": "每页采用图真实提示词与参考记录；淘汰件 runs/R001-page03-rejected.webp（箭头偏大削弱可读失败证据）、runs/R001-page08-rejected.webp（导向牌变整块绿色箭头板、同物身份不一致）。工具未返回 model/seed/task_id，留 null。",
+  "pages": [
+    {
+      "page": 1,
+      "tool": "media.image_gen",
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "prompt": "近方形构图，暖白纸底，细腻彩铅手绘插画，柔和纸纹。第一张参考图是主角人物身份与画风参考：同一位约3到3.5头身的短身青年，C形额卷黑色短发、圆眼、圆脸带腮红，穿赭黄色无帽无口袋卫衣和米白内领、深青色卷边长裤、米白低帮帆布鞋带深青鞋头；严格保持脸、发型、比例和服装，不要变成高个子或儿童，不要背包。同伴是黑色短发、浅蓝衬衫、深灰长裤的短身卡通人物，与主角明显不同。人物全身入镜、双脚真实支撑地面、柔和落地阴影，手与物体真实接触，无悬浮物。画面中绝对不要出现任何文字、字母、数字或水印。露天手作市集岔路口：赭黄卫衣主角站在浅木工作台前俯身，一手按住台面上的浅木临时导向牌、一手用细描笔给牌边描繁复花边，牌面中央只有一个小深青右箭头；同伴站在工作台侧边双手扶着一根竖直的浅木木桩，扭头望向浅色碎石岔路和远处米白市集棚顶，表情着急。草地地面。恰好两个人、一块牌、一支细描笔、一根木桩、无文字无数字。",
+      "input_refs": [
+        {
+          "path": "09_系列/毛选解读_卡通青年/02_资产/人物/CHAR-XIAOHE-CARTOON-V1/reference.png",
+          "sha256": "ef04419f6c26081269bc72eb954b0fd40f24e4783cbc42e46c7b3e7d9794381f"
+        }
+      ],
+      "time": null,
+      "attempt": "R001",
+      "adopted": true,
+      "runs_file": "runs/R001-page01.webp",
+      "original_return_filename": "media-generation-3-3-5-c-0-857d2a9e-a1d4-41ad-b185-7aa18aee45a6.webp",
+      "protagonist_visible": true,
+      "output_path": "raw/01.png",
+      "output_sha256": "f3258816b3e599711753e3d2d8abb61af313aad0e68268d55964e2bd8f456e74"
+    },
+    {
+      "page": 2,
+      "tool": "media.image_gen",
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "prompt": "近方形构图，暖白纸底，细腻彩铅手绘插画，柔和纸纹。第一张参考图是主角人物身份与画风参考：同一位约3到3.5头身的短身青年，C形额卷黑色短发、圆眼、圆脸带腮红，穿赭黄色无帽无口袋卫衣和米白内领、深青色卷边长裤、米白低帮帆布鞋带深青鞋头；严格保持脸、发型、比例和服装，不要变成高个子或儿童，不要背包。同伴是黑色短发、浅蓝衬衫、深灰长裤的短身卡通人物，与主角明显不同。人物全身入镜、双脚真实支撑地面、柔和落地阴影，手与物体真实接触，无悬浮物。画面中绝对不要出现任何文字、字母、数字或水印。帆船模型展陈棚内：赭黄卫衣主角站在浅木展台前，一手扶住木质帆船模型的浅木支架、一手拿软布擦拭棕色船身，模型有完整的米白三角帆；同伴站在展台另一侧竖起大拇指微笑看着模型。背景米白棚布。恰好两个人、一艘帆船模型、一块软布、无文字无数字。",
+      "input_refs": [
+        {
+          "path": "09_系列/毛选解读_卡通青年/02_资产/人物/CHAR-XIAOHE-CARTOON-V1/reference.png",
+          "sha256": "ef04419f6c26081269bc72eb954b0fd40f24e4783cbc42e46c7b3e7d9794381f"
+        }
+      ],
+      "time": null,
+      "attempt": "R001",
+      "adopted": true,
+      "runs_file": "runs/R001-page02.webp",
+      "original_return_filename": "media-generation-3-3-5-c-0-a419ce3c-640d-42e9-869d-ca79b142dc0a.webp",
+      "protagonist_visible": true,
+      "output_path": "raw/02.png",
+      "output_sha256": "d950ea8e8f255ce642a73435afc329922ca6231ca0982c05febe9915c40b4189"
+    },
+    {
+      "page": 3,
+      "tool": "media.image_gen",
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "prompt": "近方形构图，暖白纸底，细腻彩铅手绘插画，柔和纸纹。第一张参考图是主角人物身份与画风参考：同一位约3到3.5头身的短身青年，C形额卷黑色短发、圆眼、圆脸带腮红，穿赭黄色无帽无口袋卫衣和米白内领、深青色卷边长裤、米白低帮帆布鞋带深青鞋头；严格保持脸、发型、比例和服装，不要变成高个子或儿童，不要背包。同伴是黑色短发、浅蓝衬衫、深灰长裤的短身卡通人物，与主角明显不同。人物全身入镜、双脚真实支撑地面、柔和落地阴影，手与物体真实接触，无悬浮物。画面中绝对不要出现任何文字、字母、数字或水印。露天市集浅色碎石岔路口：赭黄卫衣主角站在路口一侧草地边，双手举着一块四边描满繁复花藤花边的浅木临时导向牌，牌面正中央只有一个非常细小、几乎被花边淹没的深青右箭头，箭头明显比牌面小很多；同伴站在几步外的岔路中间眯着眼双手摊开，仍分不清方向。远处米白市集棚顶。恰好两个人、一块临时牌、无文字无数字。",
+      "input_refs": [
+        {
+          "path": "09_系列/毛选解读_卡通青年/02_资产/人物/CHAR-XIAOHE-CARTOON-V1/reference.png",
+          "sha256": "ef04419f6c26081269bc72eb954b0fd40f24e4783cbc42e46c7b3e7d9794381f"
+        }
+      ],
+      "time": null,
+      "attempt": "R002",
+      "adopted": true,
+      "runs_file": "runs/R002-page03.webp",
+      "original_return_filename": "media-generation-3-3-5-c-0-40f0e130-2ffc-4e19-bf69-ca55ef87a883.webp",
+      "protagonist_visible": true,
+      "output_path": "raw/03.png",
+      "output_sha256": "92144b7d8388cc514eebe640822522a85ac0b533970269bf817846b66813221d"
+    },
+    {
+      "page": 4,
+      "tool": "media.image_gen",
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "prompt": "近方形构图，暖白纸底，细腻彩铅手绘插画，柔和纸纹。第一张参考图是主角人物身份与画风参考：同一位约3到3.5头身的短身青年，C形额卷黑色短发、圆眼、圆脸带腮红，穿赭黄色无帽无口袋卫衣和米白内领、深青色卷边长裤、米白低帮帆布鞋带深青鞋头；严格保持脸、发型、比例和服装，不要变成高个子或儿童，不要背包。同伴是黑色短发、浅蓝衬衫、深灰长裤的短身卡通人物，与主角明显不同。人物全身入镜、双脚真实支撑地面、柔和落地阴影，手与物体真实接触，无悬浮物。画面中绝对不要出现任何文字、字母、数字或水印。岔路口户外浅木工作台前：赭黄卫衣主角站在台前，一手把细描笔放回台面上的笔筒、一手拿起一支粗头深青记号笔，描满花边的浅木临时牌平放在台面上；同伴站在台侧点头看着他。背景草地和米白市集棚顶一角。恰好两个人、一块临时牌、一支细描笔、一支粗记号笔、一个笔筒、无文字无数字。",
+      "input_refs": [
+        {
+          "path": "09_系列/毛选解读_卡通青年/02_资产/人物/CHAR-XIAOHE-CARTOON-V1/reference.png",
+          "sha256": "ef04419f6c26081269bc72eb954b0fd40f24e4783cbc42e46c7b3e7d9794381f"
+        }
+      ],
+      "time": null,
+      "attempt": "R001",
+      "adopted": true,
+      "runs_file": "runs/R001-page04.webp",
+      "original_return_filename": "media-generation-3-3-5-c-0-0df5a0af-c152-44b9-95c8-d30125403dfe.webp",
+      "protagonist_visible": true,
+      "output_path": "raw/04.png",
+      "output_sha256": "bef6d710e2ed46fc9f19cfa8c4588629c5c7911a666784595c353bd3a90ff46e"
+    },
+    {
+      "page": 5,
+      "tool": "media.image_gen",
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "prompt": "近方形构图，暖白纸底，细腻彩铅手绘插画，柔和纸纹。第一张参考图是主角人物身份与画风参考：同一位约3到3.5头身的短身青年，C形额卷黑色短发、圆眼、圆脸带腮红，穿赭黄色无帽无口袋卫衣和米白内领、深青色卷边长裤、米白低帮帆布鞋带深青鞋头；严格保持脸、发型、比例和服装，不要变成高个子或儿童，不要背包。同伴是黑色短发、浅蓝衬衫、深灰长裤的短身卡通人物，与主角明显不同。人物全身入镜、双脚真实支撑地面、柔和落地阴影，手与物体真实接触，无悬浮物。画面中绝对不要出现任何文字、字母、数字或水印。户外浅木工作台前：台面上平放一块无花边的浅木导向牌，牌面中央已经画好一个粗大醒目的深青右箭头；赭黄卫衣主角俯身一手按住牌角、一手握粗头深青记号笔在箭头尾端收笔；同伴站在工作台另一侧双手扶住牌的远边保持稳定。背景草地。恰好两个人、一块牌、一支粗记号笔、无文字无数字。",
+      "input_refs": [
+        {
+          "path": "09_系列/毛选解读_卡通青年/02_资产/人物/CHAR-XIAOHE-CARTOON-V1/reference.png",
+          "sha256": "ef04419f6c26081269bc72eb954b0fd40f24e4783cbc42e46c7b3e7d9794381f"
+        }
+      ],
+      "time": null,
+      "attempt": "R001",
+      "adopted": true,
+      "runs_file": "runs/R001-page05.webp",
+      "original_return_filename": "media-generation-3-3-5-c-0-8979f55a-3bd0-48f4-bd88-cc7403335405.webp",
+      "protagonist_visible": true,
+      "output_path": "raw/05.png",
+      "output_sha256": "a337d932d0212a3f43179504e165c54455b24bc77932a06308d87e045aeb9a86"
+    },
+    {
+      "page": 6,
+      "tool": "media.image_gen",
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "prompt": "近方形构图，暖白纸底，细腻彩铅手绘插画，柔和纸纹。第一张参考图是主角人物身份与画风参考：同一位约3到3.5头身的短身青年，C形额卷黑色短发、圆眼、圆脸带腮红，穿赭黄色无帽无口袋卫衣和米白内领、深青色卷边长裤、米白低帮帆布鞋带深青鞋头；严格保持脸、发型、比例和服装，不要变成高个子或儿童，不要背包。同伴是黑色短发、浅蓝衬衫、深灰长裤的短身卡通人物，与主角明显不同。人物全身入镜、双脚真实支撑地面、柔和落地阴影，手与物体真实接触，无悬浮物。画面中绝对不要出现任何文字、字母、数字或水印。露天市集浅色碎石岔路口全景：无花边浅木导向牌立在木桩上位于路口右侧草地边，牌面中央是粗大醒目的深青右箭头；同伴沿右侧小路走出几步、回头竖起大拇指；赭黄卫衣主角站在导向牌旁望向同伴微笑。远处米白市集棚顶。恰好两个人、一块导向牌、一根木桩、无文字无数字。",
+      "input_refs": [
+        {
+          "path": "09_系列/毛选解读_卡通青年/02_资产/人物/CHAR-XIAOHE-CARTOON-V1/reference.png",
+          "sha256": "ef04419f6c26081269bc72eb954b0fd40f24e4783cbc42e46c7b3e7d9794381f"
+        }
+      ],
+      "time": null,
+      "attempt": "R001",
+      "adopted": true,
+      "runs_file": "runs/R001-page06.webp",
+      "original_return_filename": "media-generation-3-3-5-c-0-56640b98-c237-4c10-9fd1-7ad280087fd6.webp",
+      "protagonist_visible": true,
+      "output_path": "raw/06.png",
+      "output_sha256": "81c1097e62f6f2bc00bf206d6125ff86038c12390884851dee8c42f71185db00"
+    },
+    {
+      "page": 7,
+      "tool": "media.image_gen",
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "prompt": "近方形构图，暖白纸底，细腻彩铅手绘插画，柔和纸纹。第一张参考图是主角人物身份与画风参考：同一位约3到3.5头身的短身青年，C形额卷黑色短发、圆眼、圆脸带腮红，穿赭黄色无帽无口袋卫衣和米白内领、深青色卷边长裤、米白低帮帆布鞋带深青鞋头；严格保持脸、发型、比例和服装，不要变成高个子或儿童，不要背包。同伴是黑色短发、浅蓝衬衫、深灰长裤的短身卡通人物，与主角明显不同。人物全身入镜、双脚真实支撑地面、柔和落地阴影，手与物体真实接触，无悬浮物。画面中绝对不要出现任何文字、字母、数字或水印。露天市集碎石岔路口草地边：无花边浅木导向牌立在木桩上，牌面中央是粗大深青右箭头，牌完全位于草地上不挡碎石路；赭黄卫衣主角站在牌前双脚分开站稳、双手扶住导向牌上沿轻轻推测稳定性，身体朝向牌面；同伴蹲在木桩旁一手扶住桩基检查、另一手撑膝。恰好两个人、一块导向牌、一根木桩、无文字无数字。",
+      "input_refs": [
+        {
+          "path": "09_系列/毛选解读_卡通青年/02_资产/人物/CHAR-XIAOHE-CARTOON-V1/reference.png",
+          "sha256": "ef04419f6c26081269bc72eb954b0fd40f24e4783cbc42e46c7b3e7d9794381f"
+        }
+      ],
+      "time": null,
+      "attempt": "R001",
+      "adopted": true,
+      "runs_file": "runs/R001-page07.webp",
+      "original_return_filename": "media-generation-3-3-5-c-0-7507af54-661b-4763-ba49-7e6cda08c4ff.webp",
+      "protagonist_visible": true,
+      "output_path": "raw/07.png",
+      "output_sha256": "acef833a1f4599fbd3f3ff30da8e93d51738ec020ec3de0810a40bc88ce9f235"
+    },
+    {
+      "page": 8,
+      "tool": "media.image_gen",
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "prompt": "近方形构图，暖白纸底，细腻彩铅手绘插画，柔和纸纹。第一张参考图是主角人物身份与画风参考：同一位约3到3.5头身的短身青年，C形额卷黑色短发、圆眼、圆脸带腮红，穿赭黄色无帽无口袋卫衣和米白内领、深青色卷边长裤、米白低帮帆布鞋带深青鞋头；严格保持脸、发型、比例和服装，不要变成高个子或儿童，不要背包。同伴是黑色短发、浅蓝衬衫、深灰长裤的短身卡通人物，与主角明显不同。人物全身入镜、双脚真实支撑地面，坐姿时双脚平贴地面、木箱稳立、柔和落地阴影，手与物体真实接触，无悬浮物。画面中绝对不要出现任何文字、字母、数字或水印。户外工作台旁草地：赭黄卫衣主角坐在浅木木箱上双手捧一本无字深青色书向同伴讲述；同伴站在对面双手相握倾听点头。背景一侧立着一块长方形浅木色导向牌，牌面是木色底、中央画着粗大深青右箭头，牌子立在木桩上，不要把整块牌做成绿色箭头形状。恰好两个人、一本书、一块浅木导向牌、一个木箱、无文字无数字。",
+      "input_refs": [
+        {
+          "path": "09_系列/毛选解读_卡通青年/02_资产/人物/CHAR-XIAOHE-CARTOON-V1/reference.png",
+          "sha256": "ef04419f6c26081269bc72eb954b0fd40f24e4783cbc42e46c7b3e7d9794381f"
+        }
+      ],
+      "time": null,
+      "attempt": "R002",
+      "adopted": true,
+      "runs_file": "runs/R002-page08.webp",
+      "original_return_filename": "media-generation-3-3-5-c-0-8d84fd8f-7c70-4089-8730-c3ac6df1c569.webp",
+      "protagonist_visible": true,
+      "output_path": "raw/08.png",
+      "output_sha256": "9289dfc2baaf0331d2b43aa06257dae573aa4c3223446d4e2e00912151e8ab6e"
+    },
+    {
+      "page": 9,
+      "tool": "media.image_gen",
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "prompt": "近方形构图，暖白纸底，细腻彩铅手绘插画，柔和纸纹。第一张参考图是主角人物身份与画风参考：同一位约3到3.5头身的短身青年，C形额卷黑色短发、圆眼、圆脸带腮红，穿赭黄色无帽无口袋卫衣和米白内领、深青色卷边长裤、米白低帮帆布鞋带深青鞋头；严格保持脸、发型、比例和服装，不要变成高个子或儿童，不要背包。同伴是黑色短发、浅蓝衬衫、深灰长裤的短身卡通人物，与主角明显不同。人物全身入镜、双脚真实支撑地面、柔和落地阴影，手与物体真实接触，无悬浮物。画面中绝对不要出现任何文字、字母、数字或水印。露天市集碎石岔路口：浅木正式导向牌立在木桩上位于路口右侧草地边，牌面有整齐细边框和中央粗大深青右箭头；赭黄卫衣主角站在牌旁一手扶牌边、微笑看向同伴；同伴双手抱着一块描满繁复花边的旧浅木临时牌站在另一侧微笑。远处米白市集棚顶与草地。恰好两个人、一块正式牌、一块旧临时牌、一根木桩、无文字无数字。",
+      "input_refs": [
+        {
+          "path": "09_系列/毛选解读_卡通青年/02_资产/人物/CHAR-XIAOHE-CARTOON-V1/reference.png",
+          "sha256": "ef04419f6c26081269bc72eb954b0fd40f24e4783cbc42e46c7b3e7d9794381f"
+        }
+      ],
+      "time": null,
+      "attempt": "R001",
+      "adopted": true,
+      "runs_file": "runs/R001-page09.webp",
+      "original_return_filename": "media-generation-3-3-5-c-0-4b203848-9ffc-41e1-8a71-88502e0e6741.webp",
+      "protagonist_visible": true,
+      "output_path": "raw/09.png",
+      "output_sha256": "3b119e2a01b37aee72987a6daf0a19c6363daf53edbc5ba77669f82d7a8b75ba"
+    }
+  ]
+}

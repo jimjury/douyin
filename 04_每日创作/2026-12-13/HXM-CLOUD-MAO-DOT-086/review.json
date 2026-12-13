@@ -1,0 +1,169 @@
+{
+  "status": "passed",
+  "actual_images_viewed": true,
+  "plan_sha256": "db23127fa58212205726355cc1cfd814b48e689f005f7a86e31108718ce2734c",
+  "pages": [
+    {
+      "page": 1,
+      "sha256": "95c8c849782f7e15521c807b0dac82f00807a5999dde9e206a8672e8a48e6f19",
+      "observation": "主角摊手展示翻页机，接手者手悬护罩上方表情为难，精巧与不敢碰对照成立；洞洞板工具剪影、一台翻页机，无伪文字。",
+      "physical_evidence": "两人全身站立双脚落地，主角摊手、接手者悬手未触机，视线相对与朝机。"
+    },
+    {
+      "page": 2,
+      "sha256": "cfc4d145b6b383a0ba4532a30bcd14b196c9f28cd38f244c3e5b2312ba31470b",
+      "observation": "主角摊开双手恍然，接手者双手收身前低头看机，归因翻转成立，无伪文字。",
+      "physical_evidence": "双脚落地，主角双手摊开、接手者双手交叠身前，头颈朝向彼此与机器。"
+    },
+    {
+      "page": 3,
+      "sha256": "0ca54c7e6d9924739ff23c756ad30ad2af4534d1437a32e2db8c746cca501312",
+      "observation": "三张图标吊牌（手柄/停手/扳手）下空灰圈，主角指吊牌、接手者抬头看，缺口三件事可读，无伪文字。",
+      "physical_evidence": "双脚落地，主角右手食指指向吊牌，接手者双手收胸前，视线朝吊牌。"
+    },
+    {
+      "page": 4,
+      "sha256": "8d3e7c0e4ae6855d98b374a3a6fde0cd96203ebd619dabbf8d313360429804df",
+      "observation": "主角右手握手柄摇动、左手扶机身，窗内纸页翻起带芽苗图，接手者前倾看，示范成立。",
+      "physical_evidence": "手柄握持真实，左手触机身，两人双脚落地，视线朝手柄与纸页。"
+    },
+    {
+      "page": 5,
+      "sha256": "c47903d5e5e6bc1f29b6e8b90098a7677279b0eacfa27c5a6e5e230f1411e624",
+      "observation": "主角一手停手示意、一手指深青维护盖，护罩完整，接手者手停半空，边界与维护入口可读。",
+      "physical_evidence": "双脚落地，停手掌心朝外、指尖触维护盖，视线朝对方与机器。"
+    },
+    {
+      "page": 6,
+      "sha256": "4789edacabf67fbfb6d7ea4f5c9b4398d0b72968ccf9bf8ec8549ac66aee020d",
+      "observation": "图标说明条（环形箭头/停手/扳手）贴机身正面，主角双手扶条、接手者指条，适量说明贴手边成立。",
+      "physical_evidence": "双脚落地，双手扶说明条边缘，接手者指尖近条面，视线朝说明条。"
+    },
+    {
+      "page": 7,
+      "sha256": "d78bafc3e0f8a0e67c3a7a2c0ab2ba9420e5c994ed5bf638ae397f68f33e1290",
+      "observation": "窗边接手者独自握手柄摇动、纸页翻起，主角退开一步双手垂侧只观察，独立试成立。",
+      "physical_evidence": "接手者握柄真实、另一手扶护罩边，主角双手垂侧，两人双脚落地。"
+    },
+    {
+      "page": 8,
+      "sha256": "111d49227789b9e52a63cc7b66102a8082407b5b78696e53359d234bc63fd9d2",
+      "observation": "接手者手停手柄表情困惑，纸页卡角，主角指说明条空白格、另一手拿星形图标贴纸，补提醒成立。",
+      "physical_evidence": "双脚落地，主角指尖朝说明条、贴纸在手，接手者握柄停住，视线相对。"
+    },
+    {
+      "page": 9,
+      "sha256": "cffd2f2c017eb34f3930c037193f082e11ba0be92b95361405c6d2df7a4563c8",
+      "observation": "接手者流畅摇柄、窗内与护罩下纸页成扇，主角竖拇指，独立用起来兑现首图不敢碰。",
+      "physical_evidence": "握柄真实，主角拇指竖起另一手垂侧，两人双脚落地，视线朝机器与对方。"
+    }
+  ],
+  "transitions": [
+    {
+      "from": 1,
+      "to": 2,
+      "observation": "不敢碰转归因翻转，同一展示台与翻页机延续。"
+    },
+    {
+      "from": 2,
+      "to": 3,
+      "observation": "归因转三张图标吊牌缺口清单。"
+    },
+    {
+      "from": 3,
+      "to": 4,
+      "observation": "缺口清单转示范摇手柄，人物左右换位合理。"
+    },
+    {
+      "from": 4,
+      "to": 5,
+      "observation": "示范转停手示意指维护盖，边界接续。"
+    },
+    {
+      "from": 5,
+      "to": 6,
+      "observation": "边界转贴图标说明条，说明落到手边。"
+    },
+    {
+      "from": 6,
+      "to": 7,
+      "observation": "贴说明转窗边独立试，场景切换清楚。"
+    },
+    {
+      "from": 7,
+      "to": 8,
+      "observation": "独立试转卡住补贴纸，同一窗边桌与说明条延续。"
+    },
+    {
+      "from": 8,
+      "to": 9,
+      "observation": "补提醒转独立流畅摇动纸页成扇，兑现闭环。"
+    }
+  ],
+  "criteria": {
+    "depth": {
+      "status": "passed",
+      "evidence": "第2页归因翻转、第3页三缺口、第8页卡住是说明缺口，非口号。"
+    },
+    "hook": {
+      "status": "passed",
+      "evidence": "第1页装置精巧对领取者不敢碰，选中钩子A与封面一致。"
+    },
+    "payoff": {
+      "status": "passed",
+      "evidence": "第9页独立流畅摇动纸页成扇，兑现第1页不敢碰。"
+    },
+    "anatomy": {
+      "status": "passed",
+      "evidence": "逐页头颈肩臂躯干骨盆膝脚朝向协调，无肢体扭曲或多余肢体。"
+    },
+    "physical": {
+      "status": "passed",
+      "evidence": "双脚落地、手柄握持、扶机身、指吊牌维护盖说明条等手物接触逐页实看成立，护罩完整未拆。"
+    },
+    "continuity": {
+      "status": "passed",
+      "evidence": "赭黄主角、珊瑚红接手者、浅木翻页机深青手柄透明护罩跨页延续；展示台到窗边试用桌时序清楚。"
+    },
+    "typography": {
+      "status": "passed",
+      "evidence": "9页三行文案字号框线统一，末行青绿强调，图内无伪文字数字，公开图无内部人物名。"
+    },
+    "novelty": {
+      "status": "passed",
+      "evidence": "手摇翻页机展示台区别于最近5期081修补服务窗、082竹编展、083风筝工坊、084羽毛球晨练、085星空观测夜；机制默会未外化区别于026/060/083。"
+    }
+  },
+  "defects": [
+    {
+      "page": 1,
+      "status": "closed",
+      "resolution": "主角摊手朝外而非朝机器、观察窗纸页有细小涂鸦纹理，不影响不敢碰对照，保留并如实记录。"
+    },
+    {
+      "page": 3,
+      "status": "closed",
+      "resolution": "翻页机朝向与他页略异、接手者鞋色偏白，机器身份（浅木箱/深青柄/护罩）仍一致，保留。"
+    },
+    {
+      "page": 7,
+      "status": "closed",
+      "resolution": "说明条图标与第6页不完全相同（书本/环形箭头/停手），仍为图形说明无伪文字，保留。"
+    },
+    {
+      "page": 8,
+      "status": "closed",
+      "resolution": "说明条图标增多、贴纸为星形而非步骤图标，补提醒动作仍可读，保留。"
+    },
+    {
+      "page": 9,
+      "status": "closed",
+      "resolution": "接手者多一枚红色发夹、纸页扇形同时出现在观察窗与护罩下，小偏差不影响兑现，保留。"
+    }
+  ],
+  "platform_preview": "pending",
+  "music_audition": "pending",
+  "ai_label": "pending",
+  "published": false,
+  "manifest_sha256": "1127964986486d1261d2ab89f16301c96a3e02da719ff483d710e2f1b1aeb9ac"
+}

@@ -1,0 +1,117 @@
+{
+  "status": "passed",
+  "manifest_sha256": "5f19b737731cd91447c9d6c74bca5594ebf40a5cfc6ec334d356996564108df0",
+  "scope": "Actual observations only; not generated from prompts.",
+  "pages": [
+    {
+      "page": 1,
+      "sha256": "7c1bbb68544ddf062e47911c59987b2258aa41fe2166e64d0975290410b78ef7",
+      "head_neck": "头颈抬起与躯干协调无扭转。",
+      "shoulders_arms": "双肩自然，双臂屈肘抱纸卷，无多肢。",
+      "torso_pelvis": "躯干与骨盆同向朝望远镜，重心在双脚之间。",
+      "knees_feet": "双膝自然伸直、双脚平贴石板，鞋头朝前。",
+      "ground_support": "双脚完整落地承重，纸卷由双手承托，望远镜三脚架落地。",
+      "hand_object_contact": "双手真实抱住厚纸卷。",
+      "gaze_object_orientation": "视线落望远镜筒身指向的星空，纸卷与星图无字。"
+    },
+    {
+      "page": 2,
+      "sha256": "d63842fa28ea81170d3794bd43a7e3db2599bda1b0fbb223d8e0719fe9c766cf",
+      "head_neck": "头颈低向空凳，与躯干协调。",
+      "shoulders_arms": "双肩自然，一臂前伸扶纸卷、一臂垂落，无多肢。",
+      "torso_pelvis": "躯干与骨盆同向朝小桌。",
+      "knees_feet": "双膝自然、双脚平贴地面。",
+      "ground_support": "双脚完整落地，纸卷与日志本由桌面承托，圆凳落地。",
+      "hand_object_contact": "一手真实扶住纸卷，另一手垂在身侧。",
+      "gaze_object_orientation": "视线落空圆凳，纸卷与日志本无字。"
+    },
+    {
+      "page": 3,
+      "sha256": "d9d5cc39ed489ea51d5b433d2c13e4b004c0a91a4df79d45700ddcf500b3782c",
+      "head_neck": "头颈低向日志本，与躯干协调。",
+      "shoulders_arms": "双肩自然，一臂前伸食指指页、一手按页，无多肢。",
+      "torso_pelvis": "躯干微前倾与骨盆同向朝小桌。",
+      "knees_feet": "双膝自然、双脚平贴地面。",
+      "ground_support": "双脚完整落地，日志本星图卡纸卷由桌面承托。",
+      "hand_object_contact": "食指指向内页近而不穿模，另一手按住书页。",
+      "gaze_object_orientation": "视线落日志本内页，内页与星图卡无字只有图形。"
+    },
+    {
+      "page": 4,
+      "sha256": "e407e1047265a52d74b343a6adeb918e50518d7d31b0dcc20b8256c6a73e2831",
+      "head_neck": "头颈低向日志本，与躯干协调。",
+      "shoulders_arms": "双肩自然，一手握笔一手扶页边，无多肢。",
+      "torso_pelvis": "躯干与骨盆同向坐凳面。",
+      "knees_feet": "双膝弯曲、双脚平贴地面。",
+      "ground_support": "圆凳落地，双脚完整落地，日志本由桌面承托。",
+      "hand_object_contact": "铅笔握在手中笔尖落云图形旁，另一手扶页边。",
+      "gaze_object_orientation": "视线落云图形，内页只有月亮星星云图形无字。"
+    },
+    {
+      "page": 5,
+      "sha256": "d50d7482ef2367d343e7633be8b24bb9b945ec2333cd6212e1e504235ed8e853",
+      "head_neck": "头颈抬向星空，与躯干协调。",
+      "shoulders_arms": "双肩自然，一臂握筒身一臂扶架腿，无多肢。",
+      "torso_pelvis": "躯干与骨盆同向朝望远镜。",
+      "knees_feet": "双膝自然、双脚平贴石板。",
+      "ground_support": "双脚完整落地，望远镜由三脚架三腿承托。",
+      "hand_object_contact": "一手握筒身中部，另一手扶住三脚架腿。",
+      "gaze_object_orientation": "视线顺筒身斜指星空。"
+    },
+    {
+      "page": 6,
+      "sha256": "2eec3447bff356cabe0738edd32831930187eaf6cac8d111fa01dc4f2ecf2cee",
+      "head_neck": "头颈朝路灯微皱眉，与躯干协调。",
+      "shoulders_arms": "双肩自然，一臂抬起挡额前、一臂垂落，无多肢。",
+      "torso_pelvis": "躯干与骨盆同向朝路灯。",
+      "knees_feet": "双膝自然、双脚平贴地面。",
+      "ground_support": "双脚完整落地，望远镜三脚架落地，路灯杆落地。",
+      "hand_object_contact": "一手挡在额前遮光，另一手垂在身侧不碰物。",
+      "gaze_object_orientation": "视线落路灯暖黄光晕。"
+    },
+    {
+      "page": 7,
+      "sha256": "f1e2c92cc13791d39370d0a563d76795e8accf25c2a5f2fc11a760da17addbc9",
+      "head_neck": "头颈朝空凳方向，与躯干协调。",
+      "shoulders_arms": "双肩自然，双臂摊开双手可见，无多肢。",
+      "torso_pelvis": "躯干与骨盆同向朝圆桌。",
+      "knees_feet": "双膝自然、双脚平贴地面。",
+      "ground_support": "双脚完整落地，日志本星图卡由桌面承托，圆凳落地。",
+      "hand_object_contact": "双手摊开不碰物，请便手势清楚。",
+      "gaze_object_orientation": "视线落空圆凳与桌面，日志内页只有月亮星星图形。"
+    },
+    {
+      "page": 8,
+      "sha256": "61dadfaf3c3297a6992c8eaa644326f7cd0794f1972a1f6b9e4e157e7fcadebf",
+      "head_neck": "头颈抬向空凳方向，与躯干协调。",
+      "shoulders_arms": "双肩自然，一臂前伸推卡一手扶桌沿，无多肢。",
+      "torso_pelvis": "躯干与骨盆同向坐凳面。",
+      "knees_feet": "双膝弯曲、双脚平贴地面。",
+      "ground_support": "圆凳落地，双脚完整落地，空白卡星图卡由桌面承托。",
+      "hand_object_contact": "一手手指真实捏住空白卡边缘，另一手扶桌沿。",
+      "gaze_object_orientation": "视线落空圆凳方向，空白卡与星图卡无字。"
+    },
+    {
+      "page": 9,
+      "sha256": "e1d9d6c5694aebf24f1f8d3501a352531ebaee019711d3d535ad6c7221e6a423",
+      "head_neck": "头颈低向书，与躯干协调。",
+      "shoulders_arms": "双肩自然，双臂屈肘双手捧书，无多肢。",
+      "torso_pelvis": "躯干与骨盆同向坐凳面。",
+      "knees_feet": "双膝弯曲、双脚平贴地面。",
+      "ground_support": "圆凳落地，双脚完整落地，望远镜三脚架落地。",
+      "hand_object_contact": "双手真实捧住深青书两侧。",
+      "gaze_object_orientation": "视线落书，封面无字。"
+    },
+    {
+      "page": 10,
+      "sha256": "6533d35582efb486448a6a3340abd575439e49c5babed05e3c7c02e2b96ee3d6",
+      "head_neck": "头颈抬向星空，与躯干协调。",
+      "shoulders_arms": "双肩自然，一臂扶三脚架一臂垂落，无多肢。",
+      "torso_pelvis": "躯干与骨盆同向朝观测角。",
+      "knees_feet": "双膝自然、双脚平贴踏步石旁地面。",
+      "ground_support": "双脚完整落地，望远镜三脚架落地，日志本由桌面承托。",
+      "hand_object_contact": "一手真实扶住三脚架腿，另一手垂在身侧。",
+      "gaze_object_orientation": "视线落星空与桌面，日志本与星图卡无字。"
+    }
+  ]
+}

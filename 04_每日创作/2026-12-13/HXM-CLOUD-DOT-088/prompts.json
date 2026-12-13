@@ -1,0 +1,249 @@
+{
+  "pages": [
+    {
+      "page": 1,
+      "tool": "media.image_gen",
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "prompt": "Use character reference first image; hand-drawn colored-pencil comic, no text. Scene: 社区厨房灶边尝番茄汤，惊喜又困惑，锅在灶上冒蒸汽，番茄碗在旁",
+      "input_refs": [
+        {
+          "path": "02_资产库/01_人物/CHAR-XIAOYAN-YOUNG-V2/reference.png",
+          "sha256": "1364375cdd9fc646b51b48e05d0726728d47313ea0c7afa97ffa01b7c8252931"
+        }
+      ],
+      "output_path": "raw/01.png",
+      "output_sha256": "18108919cbc71b137954dc4edcecf870dbe1eb1fccf4bec4f15ccd6c151755aa",
+      "time": "2026-12-13T14:25:00+08:00",
+      "attempt": "R001",
+      "adopted": true,
+      "sample_review": "viewed in sample review"
+    },
+    {
+      "page": 2,
+      "tool": "media.image_gen",
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "prompt": "Use character reference first image; hand-drawn colored-pencil comic, no text. Scene: 台面四物清点：盐碟、计时器、番茄碗、锅盖，青年双手撑台边低头看",
+      "input_refs": [
+        {
+          "path": "02_资产库/01_人物/CHAR-XIAOYAN-YOUNG-V2/reference.png",
+          "sha256": "1364375cdd9fc646b51b48e05d0726728d47313ea0c7afa97ffa01b7c8252931"
+        }
+      ],
+      "output_path": "raw/02.png",
+      "output_sha256": "14b7e6eaa9ad1facf4098f51e87b3fdbb9fd59efcacf27bbbbd77749833c110b",
+      "time": "2026-12-13T14:25:00+08:00",
+      "attempt": "R001",
+      "adopted": true,
+      "sample_review": "viewed in sample review"
+    },
+    {
+      "page": 3,
+      "tool": "media.image_gen",
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "prompt": "Use the first image as the exact character reference: one single 24-year-old young man, same face and messy dark hair, teal-green open button-up shirt with rolled sleeves over a cream-white T-shirt, dark indigo jeans. Warm hand-drawn colored-pencil comic illustration, bright community kitchen, square composition, no text, no letters, no numbers, no logos, no watermark. Scene page 3 revision, clarity is the priority: in the foreground exactly two identical small white bowls of red tomato soup sit side by side with a clear gap between them, each bowl centered on its own round woven heat mat on a light wooden counter. The young man stands behind the counter in three-quarter view facing toward the bowls. His right hand is positioned directly above the center of the RIGHT-hand bowl only, thumb and index finger pinching, with a narrow clearly visible vertical stream of white salt grains falling straight down into the right bowl's soup and nowhere else. Absolutely no salt grains above, on, or near the left bowl, and no salt on his other hand or wrist. His left hand rests flat on the counter edge far to the left, away from both bowls. Anatomically correct hands with five fingers each. A small dish of salt sits far left on the counter. He looks down at the right bowl with focused expression.",
+      "input_refs": [
+        {
+          "path": "02_资产库/01_人物/CHAR-XIAOYAN-YOUNG-V2/reference.png",
+          "sha256": "1364375cdd9fc646b51b48e05d0726728d47313ea0c7afa97ffa01b7c8252931"
+        }
+      ],
+      "output_path": "raw/03.png",
+      "output_sha256": "70afa03461d3d31e514ef3ed875a1cc452dd026917fe87ef86c62f4fddf8fd43",
+      "returned_original": "runs/R002-page03.webp",
+      "returned_original_sha256": "58d0c4fb7e3b1bcb47f3bf39fc4c18e47f95227c6b9e3308ee35959101fb1217",
+      "returned_size": [
+        1920,
+        1280
+      ],
+      "time": "2026-12-13T14:25:47+08:00",
+      "attempt": "R002",
+      "adopted": true,
+      "sample_review": "viewed: two identical bowls on woven heat mats; narrow salt stream falls clearly into the right bowl only, left bowl clean, other hand flat on counter far left, hands anatomically correct. Note: sprinkling hand reads as his left hand although plan scene said right hand; salt target clarity achieved. Tool returned 1920x1280 landscape despite square request; raw PNG is a format conversion of the full returned image, uncropped."
+    },
+    {
+      "page": 4,
+      "tool": "media.image_gen",
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "prompt": "Use character reference first image; hand-drawn colored-pencil comic, no text. Scene: 左手垫布端一碗尝汤，表情明显惊讶，另一碗留在台面隔热垫上",
+      "input_refs": [
+        {
+          "path": "02_资产库/01_人物/CHAR-XIAOYAN-YOUNG-V2/reference.png",
+          "sha256": "1364375cdd9fc646b51b48e05d0726728d47313ea0c7afa97ffa01b7c8252931"
+        }
+      ],
+      "output_path": "raw/04.png",
+      "output_sha256": "e54d551dc0422e4759d63aa73dc2a9ffa0d3f279d994496db584895c27625f24",
+      "time": "2026-12-13T14:25:00+08:00",
+      "attempt": "R001",
+      "adopted": true,
+      "sample_review": "viewed in sample review"
+    },
+    {
+      "page": 5,
+      "tool": "media.image_gen",
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "prompt": "Use the first image as the exact character reference: one single 24-year-old young man, same face and messy dark hair, teal-green open button-up shirt with rolled sleeves over a cream-white T-shirt, dark indigo jeans. Warm hand-drawn colored-pencil comic illustration, bright community kitchen, square composition, no text, no letters, no numbers, no logos, no watermark. Scene page 5: exactly two identical small cooking pots sit side by side on two separate burners of the same stovetop, both containing the same red tomato soup at the same level. The LEFT pot's lid is fully closed. The RIGHT pot's lid is half-open and tilted, with gentle steam rising only from the right pot. The young man stands to the side of the stove, not touching either pot, holding a simple round kitchen timer with a blank dial (dots only, no numbers) in his left hand at waist height and looking at it; his right hand rests on the counter edge away from the burners. Anatomically correct hands with five fingers each. No bowls on the stove.",
+      "input_refs": [
+        {
+          "path": "02_资产库/01_人物/CHAR-XIAOYAN-YOUNG-V2/reference.png",
+          "sha256": "1364375cdd9fc646b51b48e05d0726728d47313ea0c7afa97ffa01b7c8252931"
+        }
+      ],
+      "output_path": "raw/05.png",
+      "output_sha256": "c26c46a5f4ae16955853e29ad78ebe70b9fe12f89798805abad2a6df0f092924",
+      "returned_original": "runs/R002-page05.webp",
+      "returned_original_sha256": "09604c2154329e1d1f170a30b6c2e3c08101a8fa389f24a8879d09a519688e7d",
+      "returned_size": [
+        1920,
+        1280
+      ],
+      "time": "2026-12-13T14:25:47+08:00",
+      "attempt": "R002",
+      "adopted": true,
+      "sample_review": "viewed: two identical saucepans on two burners, left lid fully closed, right lid half-open tilted with steam rising from right pot only; blank-dial timer in left hand, right hand on counter, no contact with pots. Usable. Tool returned 1920x1280 landscape; raw PNG is full-frame format conversion, uncropped."
+    },
+    {
+      "page": 6,
+      "tool": "media.image_gen",
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "prompt": "Use the first image as the exact character reference: one single 24-year-old young man, same face and messy dark hair, teal-green open button-up shirt with rolled sleeves over a cream-white T-shirt, dark indigo jeans. Use the second image only as the exact scene and pot reference: same bright community kitchen, same stovetop, and exactly the same two stainless-steel long-single-handle saucepans, each with one long handle pointing to the right, no side handles, no two-handled pots. Warm hand-drawn colored-pencil comic illustration, vertical portrait composition taller than wide, all key subjects safely inside the central area, no text, no letters, no numbers, no logos, no watermark. Scene page 6 revision, spatial accuracy is the priority: exactly two identical long-handle saucepans sit side by side on two separate burners in the lower half, lids completely removed and out of frame, both interiors clearly visible from a slightly high angle. The LEFT saucepan contains thinner red tomato soup with a clearly higher soup level near the rim. The RIGHT saucepan contains thicker, richer, chunkier red tomato soup with a clearly lower soup level well below the rim. The young man stands behind and slightly to the right of the stove. His right hand holds one ladle whose bowl is directly above the exact center of the RIGHT saucepan only; a thick vertical stream of soup drips straight down from the ladle into the right saucepan and nowhere else. There is absolutely no ladle, spoon, hand, or dripping soup above the left saucepan. His left hand rests on the counter edge far from the hot pots. Anatomically correct hands with five fingers each. He looks thoughtfully at the ladle over the right pot.",
+      "input_refs": [
+        {
+          "path": "02_资产库/01_人物/CHAR-XIAOYAN-YOUNG-V2/reference.png",
+          "sha256": "1364375cdd9fc646b51b48e05d0726728d47313ea0c7afa97ffa01b7c8252931"
+        },
+        {
+          "path": "04_每日创作/2026-12-13/HXM-CLOUD-DOT-088/raw/05.png",
+          "sha256": "c26c46a5f4ae16955853e29ad78ebe70b9fe12f89798805abad2a6df0f092924",
+          "role": "scene and long-handle saucepan reference from page 5"
+        }
+      ],
+      "output_path": "raw/06.png",
+      "output_sha256": "3d0dd50c8c824513152417dea9d482fea77cecf8a56fc405b62acff428bee9d4",
+      "returned_original": "runs/R003-page06.webp",
+      "returned_original_sha256": "fa643f5c05c1348a3149d679af303b36ce8bf2615749dca1e10e22d3dfc74f3e",
+      "returned_size": [
+        1086,
+        1448
+      ],
+      "time": "2026-12-13T14:27:03+08:00",
+      "attempt": "R003",
+      "adopted": true,
+      "sample_review": "viewed: two long-handle saucepans on two burners matching page 5 pot type; left soup higher and smoother/thinner, right soup lower and chunkier/thicker; ladle bowl directly above right pot with thick stream dripping only into right pot; left hand on counter away from pots; hands anatomically correct. Supersedes R002 page 6, preserved at runs/R002-page06.webp and runs/R002-page06-before-revision.png."
+    },
+    {
+      "page": 7,
+      "tool": "media.image_gen",
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "prompt": "Use the first image as the exact character reference: one single 24-year-old young man, same face and messy dark hair, teal-green open button-up shirt with rolled sleeves over a cream-white T-shirt, dark indigo jeans. Warm hand-drawn colored-pencil comic illustration, bright community kitchen, square composition, no text, no letters, no numbers, no logos, no watermark. Scene page 7: the young man sits properly on a chair at a small wooden kitchen table, body supported by the chair, looking down thoughtfully at an open notebook lying flat on the table in front of him, notebook pages facing up toward him and readable in orientation to the viewer. On the notebook pages there are only two simple columns of hand-drawn empty circles connected by plain lines, absolutely no readable writing. His right hand holds a pen drawing one circle; his left hand gently holds the edge of the notebook page. Anatomically correct hands with five fingers each. Two small white bowls of tomato soup sit on the table to one side. In the softly blurred background are the stovetop and one soup pot.",
+      "input_refs": [
+        {
+          "path": "02_资产库/01_人物/CHAR-XIAOYAN-YOUNG-V2/reference.png",
+          "sha256": "1364375cdd9fc646b51b48e05d0726728d47313ea0c7afa97ffa01b7c8252931"
+        }
+      ],
+      "output_path": "raw/07.png",
+      "output_sha256": "5a478bf303571180db8519e4090045223b9d307860082253af54ae461441eb4c",
+      "returned_original": "runs/R002-page07.webp",
+      "returned_original_sha256": "9cd029e767f7171a36c89ff31161a5ae4a4a21705672974f5e4746465708ab79",
+      "returned_size": [
+        1920,
+        1280
+      ],
+      "time": "2026-12-13T14:25:47+08:00",
+      "attempt": "R002",
+      "adopted": true,
+      "sample_review": "viewed: seated on chair at small table, open notebook with only circles and connecting lines, no readable text; pen in right hand, left hand on page edge, two soup bowls on table, blurred stove and pot behind. Usable. Tool returned 1920x1280 landscape; raw PNG is full-frame format conversion, uncropped."
+    },
+    {
+      "page": 8,
+      "tool": "media.image_gen",
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "prompt": "Use the first image as the exact character reference: one single 24-year-old young man, same face and messy dark hair, teal-green open button-up shirt with rolled sleeves over a cream-white T-shirt, dark indigo jeans. Warm hand-drawn colored-pencil comic illustration, bright community kitchen with warm window light, vertical portrait composition taller than wide, all key subjects safely inside the central area, no text, no letters, no numbers, no logos, no watermark. Scene page 8, calm closing image: the young man has just placed one small white bowl of red tomato soup onto a round woven heat mat on a small wooden kitchen table and is gently withdrawing both hands from the bowl's sides, hands not touching the hot soup, bowl fully supported by the table. Beside the bowl on the table lies one closed plain notebook with a teal-green cover, fully closed, no writing visible. He stands beside the table with a grounded, quietly satisfied gentle smile, looking at the bowl. A healthy green potted plant sits on the windowsill behind him near bright window light. Anatomically correct hands with five fingers each. Exactly one soup bowl and exactly one closed notebook on the table.",
+      "input_refs": [
+        {
+          "path": "02_资产库/01_人物/CHAR-XIAOYAN-YOUNG-V2/reference.png",
+          "sha256": "1364375cdd9fc646b51b48e05d0726728d47313ea0c7afa97ffa01b7c8252931"
+        }
+      ],
+      "output_path": "raw/08.png",
+      "output_sha256": "ce3a76c0d5767dfabc8b61bdacc1f1d905d27a761028ff5183d854f2f73fa9c5",
+      "returned_original": "runs/R003-page08.webp",
+      "returned_original_sha256": "9dd6d991ed4a877f01b299c8f8ebaa7f8792967aabe22e77f724050903218010",
+      "returned_size": [
+        1086,
+        1448
+      ],
+      "time": "2026-12-13T14:27:03+08:00",
+      "attempt": "R003",
+      "adopted": true,
+      "sample_review": "viewed: one soup bowl on woven heat mat on small round wooden table, both hands withdrawing from bowl sides without touching soup, closed teal notebook beside bowl with no writing, grounded gentle smile, green potted plant on windowsill in warm window light. Usable."
+    }
+  ],
+  "note": "pages lists the adopted generation record for each of pages 1-8 in order (engine check requirement); rejected_attempts preserves superseded R001 page 3 and R002 page 6 records, old images kept in runs/. R003: page 6 revised with character reference plus raw/05.png as scene/pot reference, page 8 generated; both viewed and adopted. Page 3 plan scene corrected to match image (left hand sprinkles into right bowl, right hand flat on counter). Full prompts recorded verbatim; model/seed/task_id not returned, left null.",
+  "rejected_attempts": [
+    {
+      "page": 3,
+      "tool": "media.image_gen",
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "prompt": "Use character reference first image; hand-drawn colored-pencil comic, no text. Scene: 两只相同小碗番茄汤在隔热垫上，右手往一碗上方撒盐（盐落点偏左手附近，待复核/可能返修）",
+      "input_refs": [
+        {
+          "path": "02_资产库/01_人物/CHAR-XIAOYAN-YOUNG-V2/reference.png",
+          "sha256": "1364375cdd9fc646b51b48e05d0726728d47313ea0c7afa97ffa01b7c8252931"
+        }
+      ],
+      "output_path": "raw/03.png",
+      "output_sha256": "efc48d9863b2966ca92665a5ef3350dbc0395dddc964983c984452fa9313958d",
+      "time": "2026-12-13T14:25:00+08:00",
+      "attempt": "R001",
+      "adopted": false,
+      "sample_review": "viewed; page3 salt landing ambiguous. Superseded by R002 revision; prior adopted PNG preserved at runs/R001-page03-before-revision.png (sha256 efc48d9863b2966ca92665a5ef3350dbc0395dddc964983c984452fa9313958d).",
+      "superseded_by": "R002"
+    },
+    {
+      "page": 6,
+      "tool": "media.image_gen",
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "prompt": "Use the first image as the exact character reference: one single 24-year-old young man, same face and messy dark hair, teal-green open button-up shirt with rolled sleeves over a cream-white T-shirt, dark indigo jeans. Warm hand-drawn colored-pencil comic illustration, bright community kitchen, square composition, no text, no letters, no numbers, no logos, no watermark. Scene page 6: exactly two identical small cooking pots sit side by side on two separate burners of the same stovetop, both lids removed and not in frame, both pot interiors clearly visible from a slightly high angle. The LEFT pot has a noticeably higher soup level and thinner red tomato soup. The RIGHT pot has a noticeably lower soup level and thicker, richer red tomato soup. The young man stands beside the stove and lifts a ladle of thick soup with his right hand, the ladle held directly above the center of the RIGHT pot only, thick soup dripping straight back down into the right pot. His left hand rests on the counter edge away from the hot pots, touching nothing hot. Anatomically correct hands with five fingers each. He looks at the ladle with a thoughtful expression.",
+      "input_refs": [
+        {
+          "path": "02_资产库/01_人物/CHAR-XIAOYAN-YOUNG-V2/reference.png",
+          "sha256": "1364375cdd9fc646b51b48e05d0726728d47313ea0c7afa97ffa01b7c8252931"
+        }
+      ],
+      "output_path": "raw/06.png",
+      "output_sha256": "ad0ef22b5bbe753f10ce02c05a2fa5943321b7600ec1a125862ee66f4a7bc2e0",
+      "returned_original": "runs/R002-page06.webp",
+      "returned_original_sha256": "4d563461261170e5b3cc9392bd08bab4a501661de40e7c1f853fb3d4917bcf8f",
+      "returned_size": [
+        1920,
+        1280
+      ],
+      "time": "2026-12-13T14:25:47+08:00",
+      "attempt": "R002",
+      "adopted": false,
+      "sample_review": "viewed NEEDS REVISION: right pot soup is lower and thicker and left pot higher/thinner as planned, but the ladle drips back into the LEFT pot, not above the right pot as the scene requires. Also pots changed from long-handle saucepans (page 5) to two-handled pots. Keep as raw/06.png record only, revise next batch before candidate. Tool returned 1920x1280 landscape; raw PNG is full-frame format conversion, uncropped."
+    }
+  ]
+}

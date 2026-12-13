@@ -1,0 +1,216 @@
+{
+ "scope": "每页采用raw对应一条；runs图片用短标准名R001-pageXX.webp，original_return_filename记录工具原始返回长文件名对应关系；十页首版均采用，无返修失败件。工具未返回model/seed/task_id/time，均记null。",
+ "pages": [
+  {
+   "page": 1,
+   "tool": "media.image_gen",
+   "model": null,
+   "seed": null,
+   "task_id": null,
+   "prompt": "近方形构图，暖白纸底，细腻彩铅手绘插画，柔和纸纹。第一张参考图是主角人物身份与画风参考：同一位约3到3.5头身的短身青年，C形额卷黑色短发、圆眼、圆脸带腮红，穿赭黄色无帽无口袋卫衣和米白内领、深绿色卷边长裤、白色低帮鞋带青绿色鞋头；严格保持他的脸、发型、身材比例和服装配色，不要变成高个子或儿童，不要背包。画面只有这一位主角。人物身体完整入镜、双脚平贴地面，带柔和落地阴影；手与物体真实接触；不要悬浮物。画面中绝对不要出现任何文字、字母、数字、伪文字、水印、标志；纸面卡片全部无字，只有简单图形色块。\n\n场景：深夜厨房，赭黄卫衣青年站在画面左侧，身体朝向右侧台面，戴着一只米白隔热手套的左手扶着台上一盘烤糊的深褐色小面包（盘中六个），右手握拳举在胸前，抬头看向烤糊面包，表情疲惫却自豪。台面有无字面粉袋和浅青色搅拌碗，窗外深蓝夜色。双脚平贴地板承重，台面柜体落地。",
+   "input_refs": [
+    {
+     "path": "09_系列/毛选解读_卡通青年/02_资产/人物/CHAR-XIAOHE-CARTOON-V1/reference.png",
+     "sha256": "ef04419f6c26081269bc72eb954b0fd40f24e4783cbc42e46c7b3e7d9794381f"
+    }
+   ],
+   "output_path": "raw/01.png",
+   "output_sha256": "b5b7eae5bc1fd3a885f71a0ab849b7b45dd7bd6bb59f9482b2ae93f8b0e97841",
+   "runs_file": "runs/R001-page01.webp",
+   "original_return_filename": "media-generation-3-3-5-c-0-bb66b137-02e9-4d14-a387-e832effe8ce3.webp",
+   "time": null,
+   "attempt": "R001",
+   "adopted": true
+  },
+  {
+   "page": 2,
+   "tool": "media.image_gen",
+   "model": null,
+   "seed": null,
+   "task_id": null,
+   "prompt": "近方形构图，暖白纸底，细腻彩铅手绘插画，柔和纸纹。第一张参考图是主角人物身份与画风参考：同一位约3到3.5头身的短身青年，C形额卷黑色短发、圆眼、圆脸带腮红，穿赭黄色无帽无口袋卫衣和米白内领、深绿色卷边长裤、白色低帮鞋带青绿色鞋头；严格保持他的脸、发型、身材比例和服装配色，不要变成高个子或儿童，不要背包。画面只有这一位主角。人物身体完整入镜、双脚平贴地面，带柔和落地阴影；手与物体真实接触；不要悬浮物。画面中绝对不要出现任何文字、字母、数字、伪文字、水印、标志；纸面卡片全部无字，只有简单图形色块。\n\n场景：同一厨房台面前，赭黄卫衣青年站在画面中央，身体朝向台面，低头看着台上一盘六个深褐色烤糊小面包，右手食指轻轻碰了碰其中一个的硬壳，左手垂在身侧，表情怔住。旁边放着一只空的无字浅色纸袋。双脚平贴地板承重。",
+   "input_refs": [
+    {
+     "path": "09_系列/毛选解读_卡通青年/02_资产/人物/CHAR-XIAOHE-CARTOON-V1/reference.png",
+     "sha256": "ef04419f6c26081269bc72eb954b0fd40f24e4783cbc42e46c7b3e7d9794381f"
+    }
+   ],
+   "output_path": "raw/02.png",
+   "output_sha256": "8ca9397f62f3f977729aaa2fdb666b21bcdf5b8d1fa6b4d9c6a935eb3d1779f6",
+   "runs_file": "runs/R001-page02.webp",
+   "original_return_filename": "media-generation-3-3-5-c-0-d096b5fc-3e27-4b6f-822a-e18f6d55b848.webp",
+   "time": null,
+   "attempt": "R001",
+   "adopted": true
+  },
+  {
+   "page": 3,
+   "tool": "media.image_gen",
+   "model": null,
+   "seed": null,
+   "task_id": null,
+   "prompt": "近方形构图，暖白纸底，细腻彩铅手绘插画，柔和纸纹。第一张参考图是主角人物身份与画风参考：同一位约3到3.5头身的短身青年，C形额卷黑色短发、圆眼、圆脸带腮红，穿赭黄色无帽无口袋卫衣和米白内领、深绿色卷边长裤、白色低帮鞋带青绿色鞋头；严格保持他的脸、发型、身材比例和服装配色，不要变成高个子或儿童，不要背包。画面只有这一位主角。人物身体完整入镜、双脚平贴地面，带柔和落地阴影；手与物体真实接触；不要悬浮物。画面中绝对不要出现任何文字、字母、数字、伪文字、水印、标志；纸面卡片全部无字，只有简单图形色块。\n\n场景：同一厨房，赭黄卫衣青年站在台面左侧，身体朝向右侧，左手掌心向上托向台上一篮金黄完好的小面包，右手掌心向下压向旁边一盘六个深褐色烤糊小面包，两者并排在台面上形成对照，目光看向金黄面包，表情想通了。双脚平贴地板承重。",
+   "input_refs": [
+    {
+     "path": "09_系列/毛选解读_卡通青年/02_资产/人物/CHAR-XIAOHE-CARTOON-V1/reference.png",
+     "sha256": "ef04419f6c26081269bc72eb954b0fd40f24e4783cbc42e46c7b3e7d9794381f"
+    }
+   ],
+   "output_path": "raw/03.png",
+   "output_sha256": "151a1f5e09b10673b48683b9bef1b1ca2806ae5ead060a0099060a19883ef64a",
+   "runs_file": "runs/R001-page03.webp",
+   "original_return_filename": "media-generation-3-3-5-c-0-16a2c822-db76-404d-be94-9427e7c0e2b2.webp",
+   "time": null,
+   "attempt": "R001",
+   "adopted": true
+  },
+  {
+   "page": 4,
+   "tool": "media.image_gen",
+   "model": null,
+   "seed": null,
+   "task_id": null,
+   "prompt": "近方形构图，暖白纸底，细腻彩铅手绘插画，柔和纸纹。第一张参考图是主角人物身份与画风参考：同一位约3到3.5头身的短身青年，C形额卷黑色短发、圆眼、圆脸带腮红，穿赭黄色无帽无口袋卫衣和米白内领、深绿色卷边长裤、白色低帮鞋带青绿色鞋头；严格保持他的脸、发型、身材比例和服装配色，不要变成高个子或儿童，不要背包。画面只有这一位主角。人物身体完整入镜、双脚平贴地面，带柔和落地阴影；手与物体真实接触；不要悬浮物。画面中绝对不要出现任何文字、字母、数字、伪文字、水印、标志；纸面卡片全部无字，只有简单图形色块。\n\n场景：清晨厨房台面前，赭黄卫衣青年站在画面中央偏左，身体朝向台面，双手把一大团浅色面团分成六个小面团整齐排在烤盘上，低头专注看面团，表情认真。台面有无字面粉袋和浅青色搅拌碗，窗外浅亮。双脚平贴地板承重。",
+   "input_refs": [
+    {
+     "path": "09_系列/毛选解读_卡通青年/02_资产/人物/CHAR-XIAOHE-CARTOON-V1/reference.png",
+     "sha256": "ef04419f6c26081269bc72eb954b0fd40f24e4783cbc42e46c7b3e7d9794381f"
+    }
+   ],
+   "output_path": "raw/04.png",
+   "output_sha256": "19f31bec2f2e2a31c1d96fceb3a42d10f0a9ff350fea5dd8e79022c8e29a3745",
+   "runs_file": "runs/R001-page04.webp",
+   "original_return_filename": "media-generation-3-3-5-c-0-df6162d4-3203-43f7-890c-1f862938cbc6.webp",
+   "time": null,
+   "attempt": "R001",
+   "adopted": true
+  },
+  {
+   "page": 5,
+   "tool": "media.image_gen",
+   "model": null,
+   "seed": null,
+   "task_id": null,
+   "prompt": "近方形构图，暖白纸底，细腻彩铅手绘插画，柔和纸纹。第一张参考图是主角人物身份与画风参考：同一位约3到3.5头身的短身青年，C形额卷黑色短发、圆眼、圆脸带腮红，穿赭黄色无帽无口袋卫衣和米白内领、深绿色卷边长裤、白色低帮鞋带青绿色鞋头；严格保持他的脸、发型、身材比例和服装配色，不要变成高个子或儿童，不要背包。画面只有这一位主角。人物身体完整入镜、双脚平贴地面，带柔和落地阴影；手与物体真实接触；不要悬浮物。画面中绝对不要出现任何文字、字母、数字、伪文字、水印、标志；纸面卡片全部无字，只有简单图形色块。\n\n场景：同一厨房，赭黄卫衣青年站在台面左侧，身体朝向右侧，双手各扶一只小烤盘的边缘，台面上两只烤盘并排、每盘六个浅色生面团小球间隔排开，低头看两盘间距，表情清醒。双脚平贴地板承重。",
+   "input_refs": [
+    {
+     "path": "09_系列/毛选解读_卡通青年/02_资产/人物/CHAR-XIAOHE-CARTOON-V1/reference.png",
+     "sha256": "ef04419f6c26081269bc72eb954b0fd40f24e4783cbc42e46c7b3e7d9794381f"
+    }
+   ],
+   "output_path": "raw/05.png",
+   "output_sha256": "9440afe2da6c73b018f439659a7826e81af6de363a32c13cc2eb4bc4249ac348",
+   "runs_file": "runs/R001-page05.webp",
+   "original_return_filename": "media-generation-3-3-5-c-0-2a530776-da98-4a7b-b04e-7f0121783f28.webp",
+   "time": null,
+   "attempt": "R001",
+   "adopted": true
+  },
+  {
+   "page": 6,
+   "tool": "media.image_gen",
+   "model": null,
+   "seed": null,
+   "task_id": null,
+   "prompt": "近方形构图，暖白纸底，细腻彩铅手绘插画，柔和纸纹。第一张参考图是主角人物身份与画风参考：同一位约3到3.5头身的短身青年，C形额卷黑色短发、圆眼、圆脸带腮红，穿赭黄色无帽无口袋卫衣和米白内领、深绿色卷边长裤、白色低帮鞋带青绿色鞋头；严格保持他的脸、发型、身材比例和服装配色，不要变成高个子或儿童，不要背包。画面只有这一位主角。人物身体完整入镜、双脚平贴地面，带柔和落地阴影；手与物体真实接触；不要悬浮物。画面中绝对不要出现任何文字、字母、数字、伪文字、水印、标志；纸面卡片全部无字，只有简单图形色块。\n\n场景：同一厨房，赭黄卫衣青年站在台面左侧，身体朝向右侧台面，右手扶着台上一盘六个刚出炉的浅金色小面包的盘沿，左手扶着一只无字圆形计时器（只有刻度点和指针，没有数字），低头对比面包颜色，表情专注。双脚平贴地板承重。",
+   "input_refs": [
+    {
+     "path": "09_系列/毛选解读_卡通青年/02_资产/人物/CHAR-XIAOHE-CARTOON-V1/reference.png",
+     "sha256": "ef04419f6c26081269bc72eb954b0fd40f24e4783cbc42e46c7b3e7d9794381f"
+    }
+   ],
+   "output_path": "raw/06.png",
+   "output_sha256": "f2799622c2e34c62e030747a9298abecc10ba9c76da227746057afeace391905",
+   "runs_file": "runs/R001-page06.webp",
+   "original_return_filename": "media-generation-3-3-5-c-0-9fb570f6-e73f-4713-8abf-3c39e4349946.webp",
+   "time": null,
+   "attempt": "R001",
+   "adopted": true
+  },
+  {
+   "page": 7,
+   "tool": "media.image_gen",
+   "model": null,
+   "seed": null,
+   "task_id": null,
+   "prompt": "近方形构图，暖白纸底，细腻彩铅手绘插画，柔和纸纹。第一张参考图是主角人物身份与画风参考：同一位约3到3.5头身的短身青年，C形额卷黑色短发、圆眼、圆脸带腮红，穿赭黄色无帽无口袋卫衣和米白内领、深绿色卷边长裤、白色低帮鞋带青绿色鞋头；严格保持他的脸、发型、身材比例和服装配色，不要变成高个子或儿童，不要背包。画面只有这一位主角。人物身体完整入镜、双脚平贴地面，带柔和落地阴影；手与物体真实接触；不要悬浮物。画面中绝对不要出现任何文字、字母、数字、伪文字、水印、标志；纸面卡片全部无字，只有简单图形色块。\n\n场景：同一厨房，赭黄卫衣青年坐在台面旁的浅木椅子上，身体朝向右侧台面，双手捧着一只浅青色水杯，目光看向台面晾凉架上六个金黄小面包和旁边的无字圆形计时器，表情放松。双脚平贴地板承重，椅子四腿落地。",
+   "input_refs": [
+    {
+     "path": "09_系列/毛选解读_卡通青年/02_资产/人物/CHAR-XIAOHE-CARTOON-V1/reference.png",
+     "sha256": "ef04419f6c26081269bc72eb954b0fd40f24e4783cbc42e46c7b3e7d9794381f"
+    }
+   ],
+   "output_path": "raw/07.png",
+   "output_sha256": "8a23194375ae2bedd8860a3cf367bfc49c98f0990e2c7b951e87c0d90d094dca",
+   "runs_file": "runs/R001-page07.webp",
+   "original_return_filename": "media-generation-3-3-5-c-0-146edc2e-082b-4d3e-8c53-cfbbfc67897a.webp",
+   "time": null,
+   "attempt": "R001",
+   "adopted": true
+  },
+  {
+   "page": 8,
+   "tool": "media.image_gen",
+   "model": null,
+   "seed": null,
+   "task_id": null,
+   "prompt": "近方形构图，暖白纸底，细腻彩铅手绘插画，柔和纸纹。第一张参考图是主角人物身份与画风参考：同一位约3到3.5头身的短身青年，C形额卷黑色短发、圆眼、圆脸带腮红，穿赭黄色无帽无口袋卫衣和米白内领、深绿色卷边长裤、白色低帮鞋带青绿色鞋头；严格保持他的脸、发型、身材比例和服装配色，不要变成高个子或儿童，不要背包。画面只有这一位主角。人物身体完整入镜、双脚平贴地面，带柔和落地阴影；手与物体真实接触；不要悬浮物。画面中绝对不要出现任何文字、字母、数字、伪文字、水印、标志；纸面卡片全部无字，只有简单图形色块。\n\n场景：同一厨房台面前，赭黄卫衣青年站在画面中央，身体朝向台面，左手扶着一只无字浅色纸袋的袋口，右手把一个金黄小面包轻轻放进袋中，台面整齐排着四只已装好的无字浅色纸袋，低头看袋口，表情从容。双脚平贴地板承重。",
+   "input_refs": [
+    {
+     "path": "09_系列/毛选解读_卡通青年/02_资产/人物/CHAR-XIAOHE-CARTOON-V1/reference.png",
+     "sha256": "ef04419f6c26081269bc72eb954b0fd40f24e4783cbc42e46c7b3e7d9794381f"
+    }
+   ],
+   "output_path": "raw/08.png",
+   "output_sha256": "804cee662b36347df4f7cfd61354f997bc36ab0a84eb5243c4f9ad4d83bcbc4b",
+   "runs_file": "runs/R001-page08.webp",
+   "original_return_filename": "media-generation-3-3-5-c-0-176da3e5-5682-46f9-be0b-0f5a57007e05.webp",
+   "time": null,
+   "attempt": "R001",
+   "adopted": true
+  },
+  {
+   "page": 9,
+   "tool": "media.image_gen",
+   "model": null,
+   "seed": null,
+   "task_id": null,
+   "prompt": "近方形构图，暖白纸底，细腻彩铅手绘插画，柔和纸纹。第一张参考图是主角人物身份与画风参考：同一位约3到3.5头身的短身青年，C形额卷黑色短发、圆眼、圆脸带腮红，穿赭黄色无帽无口袋卫衣和米白内领、深绿色卷边长裤、白色低帮鞋带青绿色鞋头；严格保持他的脸、发型、身材比例和服装配色，不要变成高个子或儿童，不要背包。画面只有这一位主角。人物身体完整入镜、双脚平贴地面，带柔和落地阴影；手与物体真实接触；不要悬浮物。画面中绝对不要出现任何文字、字母、数字、伪文字、水印、标志；纸面卡片全部无字，只有简单图形色块。\n\n场景：安静室内，赭黄卫衣青年坐在浅木椅子上，身体朝向画面右侧，双手捧着一本无字深青色封面书放在膝上，低头看书页，表情沉静。身旁小桌上放着一只装好面包的无字浅色纸袋。双脚平贴地板承重，椅子和小桌腿落地。",
+   "input_refs": [
+    {
+     "path": "09_系列/毛选解读_卡通青年/02_资产/人物/CHAR-XIAOHE-CARTOON-V1/reference.png",
+     "sha256": "ef04419f6c26081269bc72eb954b0fd40f24e4783cbc42e46c7b3e7d9794381f"
+    }
+   ],
+   "output_path": "raw/09.png",
+   "output_sha256": "c558e292639112ef093368b2edd625ce3a269a2616aac14fd3aef6961d099233",
+   "runs_file": "runs/R001-page09.webp",
+   "original_return_filename": "media-generation-3-3-5-c-0-a19ae95d-a639-4e2b-ae6b-88bd8bc66f27.webp",
+   "time": null,
+   "attempt": "R001",
+   "adopted": true
+  },
+  {
+   "page": 10,
+   "tool": "media.image_gen",
+   "model": null,
+   "seed": null,
+   "task_id": null,
+   "prompt": "近方形构图，暖白纸底，细腻彩铅手绘插画，柔和纸纹。第一张参考图是主角人物身份与画风参考：同一位约3到3.5头身的短身青年，C形额卷黑色短发、圆眼、圆脸带腮红，穿赭黄色无帽无口袋卫衣和米白内领、深绿色卷边长裤、白色低帮鞋带青绿色鞋头；严格保持他的脸、发型、身材比例和服装配色，不要变成高个子或儿童，不要背包。画面只有这一位主角。人物身体完整入镜、双脚平贴地面，带柔和落地阴影；手与物体真实接触；不要悬浮物。画面中绝对不要出现任何文字、字母、数字、伪文字、水印、标志；纸面卡片全部无字，只有简单图形色块。\n\n场景：白天社区义卖摊前，赭黄卫衣青年站在画面左侧，身体朝向右侧摊桌，左手扶着桌上一篮金黄小面包的篮沿，右手向画面外轻轻挥手，抬头微笑，精神饱满。摊桌上整齐排着无字浅色纸袋，桌后是浅色遮阳棚，地面是干爽的浅色地砖。双脚平贴地面承重，摊桌四腿落地。",
+   "input_refs": [
+    {
+     "path": "09_系列/毛选解读_卡通青年/02_资产/人物/CHAR-XIAOHE-CARTOON-V1/reference.png",
+     "sha256": "ef04419f6c26081269bc72eb954b0fd40f24e4783cbc42e46c7b3e7d9794381f"
+    }
+   ],
+   "output_path": "raw/10.png",
+   "output_sha256": "10eb2b0aa571408a568d54c21cb6e855863c53479ef9fe991b48cdc9f5c77ef0",
+   "runs_file": "runs/R001-page10.webp",
+   "original_return_filename": "media-generation-3-3-5-c-0-c4df7402-2469-4680-9c24-1f5aedc38086.webp",
+   "time": null,
+   "attempt": "R001",
+   "adopted": true
+  }
+ ],
+ "rejected": []
+}

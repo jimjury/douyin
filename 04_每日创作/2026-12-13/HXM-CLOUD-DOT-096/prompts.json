@@ -1,0 +1,196 @@
+{
+  "scope": "每页当前采用raw对应一条，原始返回webp留runs/。第5/6/8页真实传入人物参考与第1页朋友参考，第7/9页真实传入人物参考与第6页听众参考。",
+  "pages": [
+    {
+      "page": 1,
+      "tool": "media.image_gen",
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "prompt": "Use the first image as the exact character reference for the protagonist: same 24-year-old Chinese young man, round youthful face, short fluffy black hair with uneven bangs and small upward tuft, no glasses, no beard, muted teal-green open overshirt with rolled sleeves over cream T-shirt, dark indigo jeans, white sneakers. Show him exactly once, exactly two arms and two hands. Hand-drawn colored-pencil comic illustration, fine pencil outlines, visible paper grain, warm muted colors, square composition, no text, no letters, no labels, no watermark, correct anatomy, hands and support. Scene: an open-air story rehearsal area on grass. The protagonist stands on a low wooden platform with both arms spread wide, delivering a borrowed grand ending with an over-earnest expression. Below the platform stands exactly one friend: a 28-year-old Chinese man with short curly black hair, rust-red short-sleeve shirt, dark gray trousers, white sneakers, no glasses, arms crossed and head tilted in confusion. Behind the protagonist is only a lone golden finish curtain on two poles; the grass between viewer and platform is empty, no path, showing the missing middle process. Both feet of each person firmly supported.",
+      "input_refs": [
+        {
+          "path": "02_资产库/01_人物/CHAR-XIAOYAN-YOUNG-V2/reference.png",
+          "sha256": "1364375cdd9fc646b51b48e05d0726728d47313ea0c7afa97ffa01b7c8252931"
+        }
+      ],
+      "output_path": "raw/01.png",
+      "output_sha256": "16aa630bbba0fc821648cf72687c1d63a4a2e87bbc247f702361c6ceb80335cc",
+      "time": "2026-12-13",
+      "attempt": "R001",
+      "adopted": true
+    },
+    {
+      "page": 2,
+      "tool": "media.image_gen",
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "prompt": "Use the first image as the exact character reference for the protagonist: same 24-year-old Chinese young man, round youthful face, short fluffy black hair with uneven bangs and small upward tuft, no glasses, no beard, muted teal-green open overshirt with rolled sleeves over cream T-shirt, dark indigo jeans, white sneakers. Show him exactly once, exactly two arms and two hands. Hand-drawn colored-pencil comic illustration, fine pencil outlines, visible paper grain, warm muted colors, square composition, no text, no letters, no labels, no watermark, correct anatomy, hands and support. Scene: same open-air story rehearsal area on grass with a low wooden platform. Exactly one friend stands on the grass: a 28-year-old Chinese man with short curly black hair, rust-red short-sleeve shirt, dark gray trousers, white sneakers, no glasses, raising one hand to ask a question, other arm lowered. The protagonist stands frozen on the platform, one hand still half-raised, other hand lowered, smile fading, unable to answer. On the grass are exactly two flat stepping stones, one near the friend and one near the platform, with a large empty gap of grass between them. Both feet of each person firmly supported.",
+      "input_refs": [
+        {
+          "path": "02_资产库/01_人物/CHAR-XIAOYAN-YOUNG-V2/reference.png",
+          "sha256": "1364375cdd9fc646b51b48e05d0726728d47313ea0c7afa97ffa01b7c8252931"
+        }
+      ],
+      "output_path": "raw/02.png",
+      "output_sha256": "fe1429bc1e2d7bf61470082597446ef96058e8f8c5f0c091f19e16092ff23280",
+      "time": "2026-12-13",
+      "attempt": "R001",
+      "adopted": true
+    },
+    {
+      "page": 3,
+      "tool": "media.image_gen",
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "prompt": "Use the first image as the exact character reference for the protagonist: same 24-year-old Chinese young man, round youthful face, short fluffy black hair with uneven bangs and small upward tuft, no glasses, no beard, muted teal-green open overshirt with rolled sleeves over cream T-shirt, dark indigo jeans, white sneakers. Show him exactly once, exactly two arms and two hands. Hand-drawn colored-pencil comic illustration, fine pencil outlines, visible paper grain, warm muted colors, square composition, no text, no letters, no labels, no watermark, correct anatomy, hands and support. Scene: open-air rehearsal grass. The protagonist crouches beside a large empty gap of grass between exactly two flat stepping stones, one stone near him and one far away, both forearms resting on his knees, looking thoughtfully at the empty gap. Exactly one friend stands beside him: a 28-year-old Chinese man with short curly black hair, rust-red short-sleeve shirt, dark gray trousers, white sneakers, no glasses, pointing one hand toward the empty gap, other arm lowered. Low wooden platform edge visible in background. Crouch support and standing feet physically correct.",
+      "input_refs": [
+        {
+          "path": "02_资产库/01_人物/CHAR-XIAOYAN-YOUNG-V2/reference.png",
+          "sha256": "1364375cdd9fc646b51b48e05d0726728d47313ea0c7afa97ffa01b7c8252931"
+        }
+      ],
+      "output_path": "raw/03.png",
+      "output_sha256": "6f22551883210e5df92937102c5ce1ba8396bf157cd36b6bb4c32b8e61f8cd2e",
+      "time": "2026-12-13",
+      "attempt": "R001",
+      "adopted": true
+    },
+    {
+      "page": 4,
+      "tool": "media.image_gen",
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "prompt": "Use the first image as the exact character reference for the protagonist: same 24-year-old Chinese young man, round youthful face, short fluffy black hair with uneven bangs and small upward tuft, no glasses, no beard, muted teal-green open overshirt with rolled sleeves over cream T-shirt, dark indigo jeans, white sneakers. Show him exactly once, exactly two arms and two hands. Hand-drawn colored-pencil comic illustration, fine pencil outlines, visible paper grain, warm muted colors, square composition, no text, no letters, no labels, no watermark, correct anatomy, hands and support. Scene: an outdoor editing-style picture wall. On the wall are exactly four large wordless mural panels in a row showing simple scenes: a foggy fork in a path, two doors, a person carrying a heavy load uphill, and an open window with sunrise. The protagonist stands with both feet on a sturdy low step stool in front of the third panel, pressing a short strip of teal-green tape below that panel with his right hand, left hand lightly touching the wall for balance, studying the panels with focused expression. Grass at the base of the wall.",
+      "input_refs": [
+        {
+          "path": "02_资产库/01_人物/CHAR-XIAOYAN-YOUNG-V2/reference.png",
+          "sha256": "1364375cdd9fc646b51b48e05d0726728d47313ea0c7afa97ffa01b7c8252931"
+        }
+      ],
+      "output_path": "raw/04.png",
+      "output_sha256": "ad5f41b39a7dbd09f034744dd9558b97737da1b36d89fd2f19d2e798f3efeca8",
+      "time": "2026-12-13",
+      "attempt": "R001",
+      "adopted": true
+    },
+    {
+      "page": 5,
+      "tool": "media.image_gen",
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "prompt": "Use the first image as the exact character reference for the protagonist: same 24-year-old Chinese young man, round youthful face, short fluffy black hair with uneven bangs and small upward tuft, no glasses, no beard, muted teal-green open overshirt with rolled sleeves over cream T-shirt, dark indigo jeans, white sneakers. Use the second image only as reference for the friend's identity and clothing: 28-year-old Chinese man, short curly black hair, rust-red short-sleeve shirt, dark gray trousers, white sneakers, no glasses. Show each person exactly once, exactly two arms and two hands each. Hand-drawn colored-pencil comic illustration, fine pencil outlines, visible paper grain, warm muted colors, square composition, no text, no letters, no labels, no watermark, correct anatomy, hands and support. Scene: open-air rehearsal grass path. A row of flat stepping stones leads across the grass toward a low wooden platform in the background. The protagonist bends at the waist placing one flat wooden stepping block with a simple fork-in-path pictogram into the middle gap of the stone path with both hands. The friend stands beside the path holding one more flat stepping block with both hands, waiting to place it. Both persons' feet firmly on grass, blocks supported by hands or ground.",
+      "input_refs": [
+        {
+          "path": "02_资产库/01_人物/CHAR-XIAOYAN-YOUNG-V2/reference.png",
+          "sha256": "1364375cdd9fc646b51b48e05d0726728d47313ea0c7afa97ffa01b7c8252931"
+        },
+        {
+          "path": "04_每日创作/2026-12-13/HXM-CLOUD-DOT-096/runs/R001-page01.webp",
+          "sha256": "bdeeb4cf7a9a0f7095c9f5bab4c3e912d25e415f4a8639eb1abd8546b1c8f36d"
+        }
+      ],
+      "output_path": "raw/05.png",
+      "output_sha256": "120856b084516ad0460c405f0d53bf8b62194fa5c18e4bb4013af489d8eabc08",
+      "time": "2026-12-13",
+      "attempt": "R001",
+      "adopted": true
+    },
+    {
+      "page": 6,
+      "tool": "media.image_gen",
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "prompt": "Use the first image as the exact character reference for the protagonist: same 24-year-old Chinese young man, round youthful face, short fluffy black hair with uneven bangs and small upward tuft, no glasses, no beard, muted teal-green open overshirt with rolled sleeves over cream T-shirt, dark indigo jeans, white sneakers. Use the second image only as reference for the friend's identity and clothing: 28-year-old Chinese man, short curly black hair, rust-red short-sleeve shirt, dark gray trousers, white sneakers, no glasses. Show each person exactly once, exactly two arms and two hands each. Hand-drawn colored-pencil comic illustration, fine pencil outlines, visible paper grain, warm muted colors, square composition, no text, no letters, no labels, no watermark, correct anatomy, hands and support. Scene: a memory of an outdoor sharing circle on grass. The protagonist stands beside a blank flip-chart easel with a plain empty sheet, holding a thick closed lecture notebook against his chest with both hands, talking earnestly. Facing him, exactly two listeners sit on low wooden stools with feet on grass, both silent and looking down: the rust-red-shirt friend with hands on knees, and a 26-year-old Chinese woman with black ponytail, light blue short-sleeve top, beige trousers, white sneakers, no glasses, hands folded. Awkward silence, nobody speaking.",
+      "input_refs": [
+        {
+          "path": "02_资产库/01_人物/CHAR-XIAOYAN-YOUNG-V2/reference.png",
+          "sha256": "1364375cdd9fc646b51b48e05d0726728d47313ea0c7afa97ffa01b7c8252931"
+        },
+        {
+          "path": "04_每日创作/2026-12-13/HXM-CLOUD-DOT-096/runs/R001-page01.webp",
+          "sha256": "bdeeb4cf7a9a0f7095c9f5bab4c3e912d25e415f4a8639eb1abd8546b1c8f36d"
+        }
+      ],
+      "output_path": "raw/06.png",
+      "output_sha256": "00d328e03ee99ae2660761b22193f48cd11aa1f3ff81068b0d5e8c38d047676e",
+      "time": "2026-12-13",
+      "attempt": "R001",
+      "adopted": true
+    },
+    {
+      "page": 7,
+      "tool": "media.image_gen",
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "prompt": "Use the first image as the exact character reference for the protagonist: same 24-year-old Chinese young man, round youthful face, short fluffy black hair with uneven bangs and small upward tuft, no glasses, no beard, muted teal-green open overshirt with rolled sleeves over cream T-shirt, dark indigo jeans, white sneakers. Use the second image only as reference for the two listeners' identities and clothing: a 28-year-old Chinese man with short curly black hair, rust-red short-sleeve shirt, dark gray trousers, white sneakers; and a 26-year-old Chinese woman with black ponytail, light blue short-sleeve top, beige trousers, white sneakers; neither wears glasses. Show each person exactly once, exactly two arms and two hands each. Hand-drawn colored-pencil comic illustration, fine pencil outlines, visible paper grain, warm muted colors, square composition, no text, no letters, no labels, no watermark, correct anatomy, hands and support. Scene: same outdoor sharing circle on grass, moments later. The protagonist now sits on a low wooden stool at the same height as the listeners, leaning forward listening with both hands resting on his knees; his thick closed lecture notebook lies on the grass beside his stool. The rust-red-shirt friend sits on a low stool speaking with both hands gesturing openly. The ponytail woman sits on a low stool turned toward the friend, listening with hands folded. All feet on grass, stools fully supported.",
+      "input_refs": [
+        {
+          "path": "02_资产库/01_人物/CHAR-XIAOYAN-YOUNG-V2/reference.png",
+          "sha256": "1364375cdd9fc646b51b48e05d0726728d47313ea0c7afa97ffa01b7c8252931"
+        },
+        {
+          "path": "04_每日创作/2026-12-13/HXM-CLOUD-DOT-096/runs/R001-page06.webp",
+          "sha256": "b04c13afddf3d8d9685edbbae23db6bb9bbb848fa05f3a35e808302b01f63092"
+        }
+      ],
+      "output_path": "raw/07.png",
+      "output_sha256": "da285e9805a92ff816ccd1fd2d8174929bc5b0410f733034ebdfcc98f13dad5a",
+      "time": "2026-12-13",
+      "attempt": "R001",
+      "adopted": true
+    },
+    {
+      "page": 8,
+      "tool": "media.image_gen",
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "prompt": "Use the first image as the exact character reference for the protagonist: same 24-year-old Chinese young man, round youthful face, short fluffy black hair with uneven bangs and small upward tuft, no glasses, no beard, muted teal-green open overshirt with rolled sleeves over cream T-shirt, dark indigo jeans, white sneakers. Use the second image only as reference for the friend's identity and clothing: 28-year-old Chinese man, short curly black hair, rust-red short-sleeve shirt, dark gray trousers, white sneakers, no glasses. Show each person exactly once, exactly two arms and two hands each. Hand-drawn colored-pencil comic illustration, fine pencil outlines, visible paper grain, warm muted colors, square composition, no text, no letters, no labels, no watermark, correct anatomy, hands and support. Scene: edge of the open-air rehearsal area, a wooden bench on grass. On the bench lies exactly one closed dark-blue hardcover book with plain cover. The protagonist stands beside the bench gently laying a golden ribbon bookmark across the book cover with both hands, expression relieved and respectful, returning the borrowed ending. The friend stands on the other side of the bench nodding with arms relaxed. Both persons' feet firmly on grass.",
+      "input_refs": [
+        {
+          "path": "02_资产库/01_人物/CHAR-XIAOYAN-YOUNG-V2/reference.png",
+          "sha256": "1364375cdd9fc646b51b48e05d0726728d47313ea0c7afa97ffa01b7c8252931"
+        },
+        {
+          "path": "04_每日创作/2026-12-13/HXM-CLOUD-DOT-096/runs/R001-page01.webp",
+          "sha256": "bdeeb4cf7a9a0f7095c9f5bab4c3e912d25e415f4a8639eb1abd8546b1c8f36d"
+        }
+      ],
+      "output_path": "raw/08.png",
+      "output_sha256": "8ad32526728d221de4e7056895e81a1d28005bd96073c2f206df89f88243fcba",
+      "time": "2026-12-13",
+      "attempt": "R001",
+      "adopted": true
+    },
+    {
+      "page": 9,
+      "tool": "media.image_gen",
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "prompt": "Use the first image as the exact character reference for the protagonist: same 24-year-old Chinese young man, round youthful face, short fluffy black hair with uneven bangs and small upward tuft, no glasses, no beard, muted teal-green open overshirt with rolled sleeves over cream T-shirt, dark indigo jeans, white sneakers. Use the second image only as reference for the two listeners' identities and clothing: a 28-year-old Chinese man with short curly black hair, rust-red short-sleeve shirt, dark gray trousers, white sneakers; and a 26-year-old Chinese woman with black ponytail, light blue short-sleeve top, beige trousers, white sneakers; neither wears glasses. Show each person exactly once, exactly two arms and two hands each. Hand-drawn colored-pencil comic illustration, fine pencil outlines, visible paper grain, warm muted colors, square composition, no text, no letters, no labels, no watermark, correct anatomy, hands and support. Scene: open-air rehearsal area, independent telling stage. The protagonist stands calmly on a low wooden platform, one hand raised in a natural speaking gesture, other hand relaxed, telling his own ending with a quiet confident smile. On the grass below, the rust-red-shirt friend and the ponytail woman sit side by side on low wooden stools looking up and nodding, hands resting on knees. A complete connected row of flat stepping stones leads across the grass to the platform, no gaps. All feet and stools firmly supported.",
+      "input_refs": [
+        {
+          "path": "02_资产库/01_人物/CHAR-XIAOYAN-YOUNG-V2/reference.png",
+          "sha256": "1364375cdd9fc646b51b48e05d0726728d47313ea0c7afa97ffa01b7c8252931"
+        },
+        {
+          "path": "04_每日创作/2026-12-13/HXM-CLOUD-DOT-096/runs/R001-page06.webp",
+          "sha256": "b04c13afddf3d8d9685edbbae23db6bb9bbb848fa05f3a35e808302b01f63092"
+        }
+      ],
+      "output_path": "raw/09.png",
+      "output_sha256": "d7f42d4c00c4959afb2705374751baf917ac8c59afcf13e95b249bc052df4569",
+      "time": "2026-12-13",
+      "attempt": "R001",
+      "adopted": true
+    }
+  ]
+}

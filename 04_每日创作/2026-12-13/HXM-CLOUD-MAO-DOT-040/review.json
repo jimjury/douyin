@@ -1,0 +1,165 @@
+{
+  "status": "passed",
+  "actual_images_viewed": true,
+  "reviewed_at_utc": "2026-12-13T08:55:06Z",
+  "plan_sha256": "cd35173c8b07957dcd7cb56302eedc371189bbf856baa6f873c82f4d3a7c3109",
+  "manifest_sha256": "5a3e72d32c549db7ec98c12e5ad4d8e9d75d06eb9220f7a1ef730fddd1bf21e4",
+  "pages": [
+    {
+      "page": 1,
+      "sha256": "b99d67870e99c127c1d3faef71ac4e3f694fcdcc7b58565f820a8580497a591d",
+      "observation": "青年双手持无字地图站在橙色围栏前神情为难，同伴指围栏，远处红白灯塔与禁行图形牌同屏，全员双脚平贴，无可读伪字。",
+      "physical_evidence": "青年双手持无字地图站在橙色围栏前神情为难，同伴指围栏，远处红白灯塔与禁行图形牌同屏，全员双脚平贴，无可读伪字。"
+    },
+    {
+      "page": 2,
+      "sha256": "30916577198cf755711d6282b130292931af1f99c84754ca5008a34e51ae146e",
+      "observation": "同伴抱臂闭眼摇头，青年双手展开地图低头看，背景围栏与河面，两人双脚平贴。",
+      "physical_evidence": "同伴抱臂闭眼摇头，青年双手展开地图低头看，背景围栏与河面，两人双脚平贴。"
+    },
+    {
+      "page": 3,
+      "sha256": "a3fabb0fd468fcfa04fddbf67f5bb2144dae62bfe217148ee6b1a333d3b09ef3",
+      "observation": "青年在石桌上排无字彩色卡片，右手放卡左手扶桌，同伴俯身扶地图，桌后双脚落地自然。",
+      "physical_evidence": "青年在石桌上排无字彩色卡片，右手放卡左手扶桌，同伴俯身扶地图，桌后双脚落地自然。"
+    },
+    {
+      "page": 4,
+      "sha256": "f8d56e88a8983d0c8616371cf31425171b4a03e2ab2355bad2b4a02c04adba87",
+      "observation": "青年右手指向远处灯塔左手持卷起地图，同伴搭凉棚同望，两人双脚平贴。",
+      "physical_evidence": "青年右手指向远处灯塔左手持卷起地图，同伴搭凉棚同望，两人双脚平贴。"
+    },
+    {
+      "page": 5,
+      "sha256": "2a80c3c262ea965b91630b50a0a933bd15ede3c9effcc256e654f51d00bb5b81",
+      "observation": "青年蹲在围栏外一手扶膝一手指向施工木板，同伴双手持无字图形牌，蹲姿脚掌落地。",
+      "physical_evidence": "青年蹲在围栏外一手扶膝一手指向施工木板，同伴双手持无字图形牌，蹲姿脚掌落地。"
+    },
+    {
+      "page": 6,
+      "sha256": "57d23650ae38dbf8d50289653a752f3dcfe6577a702fc8ffb12b5e76e7c20454",
+      "observation": "青年双臂分指陡石阶与平坦沿河路，木路标居中，同伴坐石凳双手交握，双脚落地。",
+      "physical_evidence": "青年双臂分指陡石阶与平坦沿河路，木路标居中，同伴坐石凳双手交握，双脚落地。"
+    },
+    {
+      "page": 7,
+      "sha256": "8a62b08ee79460244e2a5d5f41c7063a3e18ae966832d831e9d9498cd01ebef5",
+      "observation": "两人沿河步道前行，青年双手持地图，同伴抬头望前方灯塔，步态自然脚掌落地。",
+      "physical_evidence": "两人沿河步道前行，青年双手持地图，同伴抬头望前方灯塔，步态自然脚掌落地。"
+    },
+    {
+      "page": 8,
+      "sha256": "a020c95a55ac4b617b10d9fd697058a3a5a0fe5790d4b5ac5a28def700e59131",
+      "observation": "青年右手食指描地图新路线左手扶桌，同伴竖拇指确认，桌上三色卡片堆，两人双脚平贴。",
+      "physical_evidence": "青年右手食指描地图新路线左手扶桌，同伴竖拇指确认，桌上三色卡片堆，两人双脚平贴。"
+    },
+    {
+      "page": 9,
+      "sha256": "79584fe779c8d8231c1489c986f69491a646add69d7c469d7cbcd7e9629ce9e6",
+      "observation": "青年坐长椅双手捧无字书阅读，椅面承重双脚平贴，旁桌卷起地图，背景灯塔。",
+      "physical_evidence": "青年坐长椅双手捧无字书阅读，椅面承重双脚平贴，旁桌卷起地图，背景灯塔。"
+    },
+    {
+      "page": 10,
+      "sha256": "fc54bf2fa8776aae3c9eca449d5f6d68ed2d8e0f6fd991bc51661401feccf617",
+      "observation": "青年持地图指向近处灯塔，同伴举拳庆祝，栏杆与江面在后，两人双脚平贴。",
+      "physical_evidence": "青年持地图指向近处灯塔，同伴举拳庆祝，栏杆与江面在后，两人双脚平贴。"
+    }
+  ],
+  "transitions": [
+    {
+      "from": 1,
+      "to": 2,
+      "observation": "封路现场转到改路即放弃的误解，围栏与地图延续。"
+    },
+    {
+      "from": 2,
+      "to": 3,
+      "observation": "误解转到休息亭分三层，场景切换理由明确。"
+    },
+    {
+      "from": 3,
+      "to": 4,
+      "observation": "三层方法转到远眺灯塔确认目的地。"
+    },
+    {
+      "from": 4,
+      "to": 5,
+      "observation": "目的地确认转回围栏核实施工条件。"
+    },
+    {
+      "from": 5,
+      "to": 6,
+      "observation": "阶段任务转到岔路口比较两条绕行。"
+    },
+    {
+      "from": 6,
+      "to": 7,
+      "observation": "比较转到沿平远路前行核对方向。"
+    },
+    {
+      "from": 7,
+      "to": 8,
+      "observation": "前行核对转到休息亭描新路线确认理由。"
+    },
+    {
+      "from": 8,
+      "to": 9,
+      "observation": "边界确认转到观景台读原著意译。"
+    },
+    {
+      "from": 9,
+      "to": 10,
+      "observation": "来源页转到灯塔下兑现，灯塔由远及近。"
+    }
+  ],
+  "criteria": {
+    "depth": {
+      "status": "passed",
+      "evidence": "三层分离与条件依据、核对方向、灵活非妄动边界完整，迁移到学语言。"
+    },
+    "hook": {
+      "status": "passed",
+      "evidence": "首图桥封了还非走原路不可，围栏灯塔地图同屏。"
+    },
+    "payoff": {
+      "status": "passed",
+      "evidence": "末页方向没变路是新走出来的，灯塔下兑现首图问题。"
+    },
+    "anatomy": {
+      "status": "passed",
+      "evidence": "逐页七项身体观察见mao_pose_review，无扭曲多肢。"
+    },
+    "physical": {
+      "status": "passed",
+      "evidence": "双脚承重、手物接触、蹲坐支撑逐页实看合理。"
+    },
+    "continuity": {
+      "status": "passed",
+      "evidence": "赭黄青年、同伴米白连帽衫、红白灯塔、无字地图与围栏跨页一致；第3、4页首版同伴不一致已重生。"
+    },
+    "typography": {
+      "status": "passed",
+      "evidence": "Yozai排字清晰，末行青绿强调，无溢出。"
+    },
+    "novelty": {
+      "status": "passed",
+      "evidence": "载体城市绿道桥封绕行，避开近5期菜园剧团羽毛球义卖自行车。"
+    }
+  },
+  "defects": [
+    {
+      "page": 3,
+      "status": "closed",
+      "resolution": "首版同伴形象与前页不一致，保留runs/R001-page03.webp，采用R002重生版。"
+    },
+    {
+      "page": 4,
+      "status": "closed",
+      "resolution": "首版同伴形象与前页不一致，保留runs/R001-page04.webp，采用R002重生版。"
+    }
+  ],
+  "platform_preview": "pending",
+  "music_audition": "pending",
+  "published": false
+}

@@ -1,0 +1,106 @@
+{
+  "status": "passed",
+  "manifest_sha256": "bfd3bfe02abd07e0e4123293a2988ef7d793be2b10d933a924dc705ce0e96b12",
+  "pages": [
+    {
+      "page": 1,
+      "sha256": "db43d9e1166219f57e5ed9e88d07a6297e7bc566b9b9923648701ab2f95a974e",
+      "head_neck": "两人头朝向彼此，脖颈自然",
+      "shoulders_arms": "两人手部动作与文案对应",
+      "torso_pelvis": "两人躯干直立不扭转",
+      "knees_feet": "双腿直立裤脚卷起，两鞋平贴地面",
+      "ground_support": "双脚与桌腿共同落地",
+      "hand_object_contact": "手与卡片接触或指向成立",
+      "gaze_object_orientation": "两人视线相对或落在卡片"
+    },
+    {
+      "page": 2,
+      "sha256": "0725fd155574192e631d1df3d7a6d69746cfa9d2e4a07e0222e336bdab6808f1",
+      "head_neck": "两人头朝向彼此，脖颈自然",
+      "shoulders_arms": "两人手部动作与文案对应",
+      "torso_pelvis": "两人躯干直立不扭转",
+      "knees_feet": "双腿直立裤脚卷起，两鞋平贴地面",
+      "ground_support": "双脚与桌腿共同落地",
+      "hand_object_contact": "手与卡片接触或指向成立",
+      "gaze_object_orientation": "两人视线相对或落在卡片"
+    },
+    {
+      "page": 3,
+      "sha256": "93281642395f6f5e2adaff88fb2e833c11050d15b34ff01a3bc0f374f65402aa",
+      "head_neck": "本页无人物头部，参考图作画风参考传入",
+      "shoulders_arms": "本页无人物手臂入镜",
+      "torso_pelvis": "本页无人物躯干入镜",
+      "knees_feet": "本页无人物腿脚入镜",
+      "ground_support": "卡片与托盘平贴海盐蓝桌面",
+      "hand_object_contact": "本页无手部，卡片彼此分开",
+      "gaze_object_orientation": "卡片与托盘布局可读"
+    },
+    {
+      "page": 4,
+      "sha256": "42f702c9baa46efbed891c7d6e5fe3002fa64faed4b19f1a956f7c528171fbaf",
+      "head_neck": "本页无人物头部，参考图作画风参考传入",
+      "shoulders_arms": "本页无人物手臂入镜",
+      "torso_pelvis": "本页无人物躯干入镜",
+      "knees_feet": "本页无人物腿脚入镜",
+      "ground_support": "卡片与托盘平贴海盐蓝桌面",
+      "hand_object_contact": "本页无手部，卡片彼此分开",
+      "gaze_object_orientation": "卡片与托盘布局可读"
+    },
+    {
+      "page": 5,
+      "sha256": "c75d973b5ba7734b98ab248b85d9be10dc7090edaa07433a91d10f542930128f",
+      "head_neck": "两人头朝向彼此，脖颈自然",
+      "shoulders_arms": "两人手部动作与文案对应",
+      "torso_pelvis": "两人躯干直立不扭转",
+      "knees_feet": "双腿直立裤脚卷起，两鞋平贴地面",
+      "ground_support": "双脚与桌腿共同落地",
+      "hand_object_contact": "手与卡片接触或指向成立",
+      "gaze_object_orientation": "两人视线相对或落在卡片"
+    },
+    {
+      "page": 6,
+      "sha256": "e8102ef58c91dd1fa25923b92ed3512b3269fd176a427342405e6d107fca3ada",
+      "head_neck": "两人头朝向彼此，脖颈自然",
+      "shoulders_arms": "两人手部动作与文案对应",
+      "torso_pelvis": "两人躯干直立不扭转",
+      "knees_feet": "双腿直立裤脚卷起，两鞋平贴地面",
+      "ground_support": "双脚与桌腿共同落地",
+      "hand_object_contact": "手与卡片接触或指向成立",
+      "gaze_object_orientation": "两人视线相对或落在卡片"
+    },
+    {
+      "page": 7,
+      "sha256": "6815f50d1dea197e7c42bafbf001be52c2eaf2c0351d5fc0fad2f885b02c6078",
+      "head_neck": "本页无人物头部，参考图作画风参考传入",
+      "shoulders_arms": "本页无人物手臂入镜",
+      "torso_pelvis": "本页无人物躯干入镜",
+      "knees_feet": "本页无人物腿脚入镜",
+      "ground_support": "卡片与托盘平贴海盐蓝桌面",
+      "hand_object_contact": "本页无手部，卡片彼此分开",
+      "gaze_object_orientation": "卡片与托盘布局可读"
+    },
+    {
+      "page": 8,
+      "sha256": "509e3b828ca226c49392d3103b1185a854ee89379e1106e6e5939c3f3a1fb25f",
+      "head_neck": "头微低看向书页，脖颈自然",
+      "shoulders_arms": "双臂前伸双手扶书两侧",
+      "torso_pelvis": "坐姿躯干直立，臀部在圆凳面",
+      "knees_feet": "膝盖弯曲、双脚平贴地面",
+      "ground_support": "侧板底边凳腿与双脚共同落地",
+      "hand_object_contact": "双手分别扶在素册左右边缘",
+      "gaze_object_orientation": "视线落在摊开的素册页面"
+    },
+    {
+      "page": 9,
+      "sha256": "2b8f2c0a41461f28021c4fe3ff58eaa713b92281fbc8088d5738d8f0e3c8846d",
+      "head_neck": "两人头朝向彼此，脖颈自然",
+      "shoulders_arms": "两人手部动作与文案对应",
+      "torso_pelvis": "两人躯干直立不扭转",
+      "knees_feet": "双腿直立裤脚卷起，两鞋平贴地面",
+      "ground_support": "双脚与桌腿共同落地",
+      "hand_object_contact": "手与卡片接触或指向成立",
+      "gaze_object_orientation": "两人视线相对或落在卡片"
+    }
+  ],
+  "scope": "Actual observations only; not generated from prompts."
+}

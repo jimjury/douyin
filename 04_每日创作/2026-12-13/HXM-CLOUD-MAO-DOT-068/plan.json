@@ -1,0 +1,434 @@
+{
+ "id": "HXM-CLOUD-MAO-DOT-068",
+ "title": "每个地方都看了五分钟，为什么还是说不出门道",
+ "source_topic_id": "MAO-DOT-068",
+ "status": "draft",
+ "editorial": {
+  "topic_key": "MAO-DOT-068",
+  "reader_problem": "走访覆盖很广，却未在关键关系上持续追问与验证",
+  "central_claim": "围绕一个必要关系作足够细的调查，再用其他地点检查范围",
+  "mechanism": "非营利图书流转点：他盖满一排到访章，却答不出书为何总卡在中途。五分钟短访只看得到表面忙碌；这次先跟完一本贴深青圆贴的书的完整流转，发现书进分拣架很快，却在交接处停了很久——停住的不是书，是没人确认的交接。深不是多记细节，是追到足以解释卡点的关系。跟透一处还不能代表所有地方，再到别处核对停顿是否同样出现。",
+  "transfer": "调查先选一个关键链条跟完整，追到能解释问题的关系，再用其他地点检验适用范围；不以到访数量代替理解深度。",
+  "boundary": "深访个案不能代表总体，之后仍需检验适用范围；跟完一本书是现代应用，不是原著指定的固定步骤；原著的社会调查阶级与历史语境不能抹去。",
+  "content_positioning": {
+   "primary_pillar": "阅读与经典启发",
+   "secondary_pillars": [
+    "工作方法",
+    "调查研究"
+   ],
+   "growth_problem": "走访覆盖很广，却未在关键关系上持续追问与验证。",
+   "reader_change": "从跑遍地点盖满到访章，转到先跟完一条关键链、再用别处检验范围。",
+   "positive_value_evidence": "第2页跟完一本书、第3页交接处停很久、第4页短访只见忙碌、第5页没人确认的交接、第6页追到能解释、第8页不能代表所有地方、第9页别处核对、第10页关键链跟完整。"
+  },
+  "tag_selection": [
+   {
+    "tag": "毛选",
+    "evidence": "第7页《〈农村调查〉的序言和跋》意译"
+   },
+   {
+    "tag": "工作方法",
+    "evidence": "跟完关键链再检验范围全篇"
+   },
+   {
+    "tag": "调查研究",
+    "evidence": "周密调查、短访与深查对照"
+   }
+  ]
+ },
+ "scenes": [
+  {
+   "id": "A",
+   "types": "非营利图书流转点入口",
+   "world": "入口回收箱区：浅木回收箱装满无字书，背景浅木分拣架，暖白墙面。"
+  },
+  {
+   "id": "B",
+   "types": "图书分拣架",
+   "world": "浅木分拣架多格整齐立书，架前空地。"
+  },
+  {
+   "id": "C",
+   "types": "领取出口交接台",
+   "world": "浅灰交接台与托盘，旁放无字确认卡，出口门框。"
+  },
+  {
+   "id": "D",
+   "types": "另一处图书流转点",
+   "world": "明确新场景：浅蓝墙面、深青色分拣架，与前处明显不同。"
+  }
+ ],
+ "props": [
+  {
+   "id": "partner",
+   "identity": "同伴：栗色低马尾、浅灰蓝衬衫、深灰长裤，短身卡通"
+  },
+  {
+   "id": "stamp_card",
+   "identity": "无字到访长卡，盖一排深青圆形章"
+  },
+  {
+   "id": "tracked_book",
+   "identity": "被跟的书：米白封面，封面中央一枚深青圆贴，无字"
+  },
+  {
+   "id": "intake_crate",
+   "identity": "浅木回收箱，装无字书"
+  },
+  {
+   "id": "sorting_shelf",
+   "identity": "浅木分拣架（第9页另一处为深青架）"
+  },
+  {
+   "id": "handover_tray",
+   "identity": "浅灰交接托盘与无字确认卡"
+  },
+  {
+   "id": "source_book",
+   "identity": "无字深青色书"
+  }
+ ],
+ "pages": [
+  {
+   "page": 1,
+   "lines": [
+    "他盖满一排到访章，",
+    "却答不出书为何卡在中途。"
+   ],
+   "scene_id": "A",
+   "scene": "非营利图书流转点入口：赭黄卫衣主角双手展开一张盖满一排深青圆形到访章的无字长卡，表情困惑；同伴站在一旁指向身后装满书的回收箱与分拣架。恰好两个人、一张到访卡、一只回收箱、无文字无数字。",
+   "reader_gain": "钩子：到访章盖满却答不出书为何卡住，覆盖广不等于懂门道。",
+   "next_reason": "为什么看了很多地方还是不懂？",
+   "deletion_cost": "删掉失去具体问题与钩子。",
+   "protagonist_visible": true,
+   "props": [
+    "partner",
+    "stamp_card",
+    "intake_crate"
+   ]
+  },
+  {
+   "page": 2,
+   "lines": [
+    "这次先跟完一本书的",
+    "完整流转。"
+   ],
+   "scene_id": "A",
+   "scene": "流转点入口回收箱前：赭黄卫衣主角双手从浅木回收箱里捧起一本米白封面、封面中央贴一枚深青圆贴的书，认真端详；同伴在一旁点头。恰好两个人、一本书、一只回收箱、无文字无数字。",
+   "reader_gain": "前3页收获一：方法转向，不再多跑地点，先跟完一本书全程。",
+   "next_reason": "跟下去会看到什么？",
+   "deletion_cost": "删掉失去转向深查的动作。",
+   "protagonist_visible": true,
+   "props": [
+    "partner",
+    "tracked_book",
+    "intake_crate"
+   ]
+  },
+  {
+   "page": 3,
+   "lines": [
+    "书进架很快，却在交接处",
+    "停了很久。"
+   ],
+   "scene_id": "B",
+   "scene": "分拣架前：贴深青圆贴的米白书已立在浅木分拣架中间一格，旁边几本书整齐排列；赭黄卫衣主角站在架前一手扶架沿、一手摊向那本书，望向空着的交接托盘，表情意外。恰好一个人、一架书、一只空托盘、无文字无数字。",
+   "reader_gain": "前3页收获二：书并非处处慢，卡点集中在交接处等待。",
+   "next_reason": "为什么偏偏停在这里？",
+   "deletion_cost": "删掉失去卡点定位的证据。",
+   "protagonist_visible": true,
+   "props": [
+    "tracked_book",
+    "sorting_shelf",
+    "handover_tray"
+   ]
+  },
+  {
+   "page": 4,
+   "lines": [
+    "五分钟短访，只看得到",
+    "表面忙碌。"
+   ],
+   "scene_id": "A",
+   "scene": "流转点入口：赭黄卫衣主角站在门口快速张望，一手捏到访卡一手举着印章正要盖下；背景回收箱与分拣架前人影忙碌搬书，画面热闹。恰好一个人、一张到访卡、一枚印章、无文字无数字。",
+   "reader_gain": "中段增量：短访只能看到忙碌概貌，看不见等待发生在哪一步。",
+   "next_reason": "那要怎样才看得见？",
+   "deletion_cost": "删掉失去短访局限的对照。",
+   "protagonist_visible": true,
+   "props": [
+    "stamp_card"
+   ]
+  },
+  {
+   "page": 5,
+   "lines": [
+    "停住的不是书，是没人",
+    "确认的交接。"
+   ],
+   "scene_id": "C",
+   "scene": "领取出口交接台：贴深青圆贴的米白书躺在浅灰交接托盘里，托盘旁放一张空白无字确认卡；赭黄卫衣主角与同伴隔台相望，主角指着空白确认卡，同伴摊手摇头。恰好两个人、一本书、一只托盘、一张空白卡、无文字无数字。",
+   "reader_gain": "中段增量：机制显形，书停住是因为交接没人确认，不是书本身有问题。",
+   "next_reason": "深查到底深在哪里？",
+   "deletion_cost": "删掉失去机制解释。",
+   "protagonist_visible": true,
+   "props": [
+    "partner",
+    "tracked_book",
+    "handover_tray"
+   ]
+  },
+  {
+   "page": 6,
+   "lines": [
+    "深，不是多记细节，",
+    "是追到能解释。"
+   ],
+   "scene_id": "C",
+   "scene": "交接台旁：赭黄卫衣主角蹲在托盘边，一手轻扶贴深青圆贴的米白书，一手在无字笔记本上画一条从回收箱到分拣架再到托盘的简单路径线，神情专注。恰好一个人、一本书、一本笔记本、无文字无数字。",
+   "reader_gain": "中段增量：判断变化，深是追到足以解释卡点的关系，不是堆细节。",
+   "next_reason": "这和原著有什么关系？",
+   "deletion_cost": "删掉失去深的定义。",
+   "protagonist_visible": true,
+   "props": [
+    "tracked_book"
+   ]
+  },
+  {
+   "page": 7,
+   "lines": [
+    "读《农村调查》序言，",
+    "调查要周密、有计划。"
+   ],
+   "scene_id": "B",
+   "scene": "分拣架前：赭黄卫衣主角双手捧无字深青色书向同伴讲述，同伴倾听点头；背景浅木分拣架与整齐的书。恰好两个人、一本书、一架书、无文字无数字。",
+   "reader_gain": "来源页：《〈农村调查〉的序言和跋》序言有计划地作周密调查的意译。",
+   "next_reason": "跟透一处就够了吗？",
+   "deletion_cost": "删掉失去来源锚点。",
+   "protagonist_visible": true,
+   "props": [
+    "partner",
+    "source_book",
+    "sorting_shelf"
+   ]
+  },
+  {
+   "page": 8,
+   "lines": [
+    "跟透一处，还不能",
+    "代表所有地方。"
+   ],
+   "scene_id": "C",
+   "scene": "领取出口：赭黄卫衣主角双手捧着贴深青圆贴的米白书站在出口旁，望向门外远处另一栋小屋轮廓，表情谨慎；同伴在一旁摆手示意先别下结论。恰好两个人、一本书、无文字无数字。",
+   "reader_gain": "中段增量：边界，一处深查的结论不能直接代表所有地方。",
+   "next_reason": "那该怎么检验范围？",
+   "deletion_cost": "删掉失去个案边界。",
+   "protagonist_visible": true,
+   "props": [
+    "partner",
+    "tracked_book"
+   ]
+  },
+  {
+   "page": 9,
+   "lines": [
+    "再到别处核对，停顿是否",
+    "同样出现。"
+   ],
+   "scene_id": "D",
+   "scene": "另一处图书流转点（明确新场景：浅蓝墙面、深青色分拣架）：赭黄卫衣主角站在交接台前，指着托盘里一本贴浅黄圆贴的书与旁边已盖实心圆的确认卡，同伴点头记录。恰好两个人、一本书、一张确认卡、无文字无数字。",
+   "reader_gain": "中段增量：用其他地点检查同一停顿是否出现，确认顺畅处交接有人确认。",
+   "next_reason": "最后该记住什么？",
+   "deletion_cost": "删掉失去范围检验。",
+   "protagonist_visible": true,
+   "props": [
+    "partner",
+    "handover_tray"
+   ]
+  },
+  {
+   "page": 10,
+   "lines": [
+    "选一条关键链跟完整，",
+    "再问别处是否也成立。"
+   ],
+   "scene_id": "C",
+   "scene": "领取出口：赭黄卫衣主角双手把贴深青圆贴的米白书递给同伴，同伴双手接书，托盘旁确认卡上已有深青实心圆；两人微笑。恰好两个人、一本书、一只托盘、一张确认卡、无文字无数字。",
+   "reader_gain": "末页兑现：关键链跟完整、交接确认、书顺利交出，回应首图答不出为何卡住。",
+   "next_reason": "末页收束，读者带走先跟完整一条链再检验范围的行动。",
+   "deletion_cost": "删掉失去兑现与行动收束。",
+   "protagonist_visible": true,
+   "props": [
+    "partner",
+    "tracked_book",
+    "handover_tray"
+   ]
+  }
+ ],
+ "story_review": {
+  "status": "passed",
+  "manual_read": true,
+  "hook_candidates": [
+   {
+    "id": "A",
+    "lines": [
+     "他盖满一排到访章，",
+     "却答不出书为何卡在中途。"
+    ],
+    "why": "事件型：到访章盖满与答不出卡点的反差同屏，读者立刻想问为什么，不剧透交接等待。"
+   },
+   {
+    "id": "B",
+    "lines": [
+     "每个地方都看了五分钟，",
+     "为什么还是不懂？"
+    ],
+    "why": "抽象提问，无具体物证，首图画面撑不起来。"
+   },
+   {
+    "id": "C",
+    "lines": [
+     "深不是多记细节，",
+     "是追到能解释。"
+    ],
+    "why": "判断先行正是中段增量句，提前说破且像口号。"
+   }
+  ],
+  "selected_hook_id": "A",
+  "beats": [
+   {
+    "page": 1,
+    "reader_gain": "钩子：到访章盖满却答不出书为何卡住，覆盖广不等于懂门道。",
+    "next_reason": "为什么看了很多地方还是不懂？",
+    "deletion_cost": "删掉失去具体问题与钩子。"
+   },
+   {
+    "page": 2,
+    "reader_gain": "前3页收获一：方法转向，不再多跑地点，先跟完一本书全程。",
+    "next_reason": "跟下去会看到什么？",
+    "deletion_cost": "删掉失去转向深查的动作。"
+   },
+   {
+    "page": 3,
+    "reader_gain": "前3页收获二：书并非处处慢，卡点集中在交接处等待。",
+    "next_reason": "为什么偏偏停在这里？",
+    "deletion_cost": "删掉失去卡点定位的证据。"
+   },
+   {
+    "page": 4,
+    "reader_gain": "中段增量：短访只能看到忙碌概貌，看不见等待发生在哪一步。",
+    "next_reason": "那要怎样才看得见？",
+    "deletion_cost": "删掉失去短访局限的对照。"
+   },
+   {
+    "page": 5,
+    "reader_gain": "中段增量：机制显形，书停住是因为交接没人确认，不是书本身有问题。",
+    "next_reason": "深查到底深在哪里？",
+    "deletion_cost": "删掉失去机制解释。"
+   },
+   {
+    "page": 6,
+    "reader_gain": "中段增量：判断变化，深是追到足以解释卡点的关系，不是堆细节。",
+    "next_reason": "这和原著有什么关系？",
+    "deletion_cost": "删掉失去深的定义。"
+   },
+   {
+    "page": 7,
+    "reader_gain": "来源页：《〈农村调查〉的序言和跋》序言有计划地作周密调查的意译。",
+    "next_reason": "跟透一处就够了吗？",
+    "deletion_cost": "删掉失去来源锚点。"
+   },
+   {
+    "page": 8,
+    "reader_gain": "中段增量：边界，一处深查的结论不能直接代表所有地方。",
+    "next_reason": "那该怎么检验范围？",
+    "deletion_cost": "删掉失去个案边界。"
+   },
+   {
+    "page": 9,
+    "reader_gain": "中段增量：用其他地点检查同一停顿是否出现，确认顺畅处交接有人确认。",
+    "next_reason": "最后该记住什么？",
+    "deletion_cost": "删掉失去范围检验。"
+   },
+   {
+    "page": 10,
+    "reader_gain": "末页兑现：关键链跟完整、交接确认、书顺利交出，回应首图答不出为何卡住。",
+    "next_reason": "末页收束，读者带走先跟完整一条链再检验范围的行动。",
+    "deletion_cost": "删掉失去兑现与行动收束。"
+   }
+  ],
+  "depth_review": {
+   "default_belief": "每个地方都看过、到访章盖满，就等于了解了情况。",
+   "mechanism": "短访只得忙碌概貌；跟完一本书的完整流转发现书进架很快、却在交接处因没人确认停很久。深是追到足以解释卡点的关系；一处跟透后还要到别处核对停顿是否同样出现，检验范围。",
+   "evidence_chain": [
+    {
+     "pages": [
+      1,
+      2,
+      3
+     ],
+     "observation": "到访卡盖满一排章；捧起贴深青圆贴的书；书立在分拣架、交接托盘空着。",
+     "inference": "覆盖广答不出卡点，跟完一本才定位到交接等待。"
+    },
+    {
+     "pages": [
+      4,
+      5,
+      6,
+      8,
+      9
+     ],
+     "observation": "短访举章张望；空白确认卡旁书停托盘；画路径线；望向另一栋小屋；别处确认卡已有实心圆。",
+     "inference": "深查解释机制，个案结论须再用别处检验范围。"
+    }
+   ],
+   "transfer_test": {
+    "different_context": "走访门店、调研流程、了解一个团队的实际运转等覆盖广却说不出门道的场合。",
+    "application": "选一条关键链跟完整，追到能解释问题的关系，再到其他地点核对是否同样成立。"
+   },
+   "boundary": "一处深查不能代表总体；跟书流转是现代应用非原著步骤；原著阶级与历史语境不抹去。"
+  },
+  "page_budget": {
+   "page_count": 10,
+   "why_this_length": "钩子、跟一本、交接停顿、短访对照、机制、深的定义、来源、个案边界、别处核对、兑现各需一页，10页闭合。",
+   "merge_check": "交接停顿与空托盘合并一页；别处核对与确认卡实心圆合并一页，不拆页。",
+   "expansion_check": "再加页只能重复搬书或盖章动作，无新增认识，故不扩。"
+  },
+  "visual_world_note": "非营利图书流转点（回收箱、分拣架、交接托盘、到访章卡、深青圆贴书），避开最近5期063自习室汇总长桌、064小剧场双入口门厅、065共享维修角洞洞板、066种子站育苗角、067巡回纸影展集结棚；无水面、无门厅。"
+ },
+ "published": false,
+ "visual_world": {
+  "world_key": "nonprofit_book_circulation_point_intake_sorting_shelf_handover_tray",
+  "event_key": "visit_stamps_full_cannot_explain_book_stuck_follow_one_book_handover_wait",
+  "primary_setting": "非营利图书流转点：盖满到访章却答不出书为何卡在中途；跟完一本贴深青圆贴的书，发现进架快、交接处因没人确认停很久；短访只见忙碌，深查追到能解释；一处跟透再到别处核对范围",
+  "core_props": [
+   "浅木回收箱",
+   "浅木分拣架",
+   "浅灰交接托盘",
+   "盖满深青圆章的到访卡",
+   "米白封面深青圆贴书",
+   "无字确认卡"
+  ],
+  "composition_signatures": [
+   "展开盖满章的到访卡",
+   "从回收箱捧起圆贴书",
+   "架前摊手望空托盘",
+   "门口举章快速张望",
+   "隔台指空白确认卡",
+   "蹲托盘边画路径线",
+   "分拣架前捧深青书讲述",
+   "捧书望远处小屋",
+   "别处指托盘与实心圆卡",
+   "出口递书确认卡实心圆"
+  ]
+ },
+ "series_id": "HXM-MAO-CARTOON-V1",
+ "character_id": "CHAR-XIAOHE-CARTOON-V1",
+ "narrative_mode": "multi_scene_explanatory_visual_metaphors",
+ "primary_source": {
+  "id": "S08",
+  "title": "《农村调查》的序言和跋",
+  "url": "https://www.marxists.org/chinese/maozedong/marxist.org-chinese-mao-194134.htm",
+  "volume": 3,
+  "date": "1941-03/04",
+  "locator": "序：有计划地作周密调查"
+ }
+}

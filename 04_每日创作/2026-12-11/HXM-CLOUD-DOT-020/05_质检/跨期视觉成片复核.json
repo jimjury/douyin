@@ -1,0 +1,13 @@
+{
+  "status": "passed",
+  "actual_images_viewed": true,
+  "plan_sha256": "be0ad99837a93b2897f930073d328e5b761bb5746a361a7491c2256ee575dba6",
+  "manifest_sha256": "461153cf92522161de7bf207e165dc918fb4b2ea40e0021affff67fffe296b38",
+  "archive_scope": "近五期各 P01/P05 作实际视觉参考；本期九张逐页打开。",
+  "observations": [
+    "实对近五期 P01/P05，主题物证为低档柜的可开合右抽屉、左单夹竖屏和两个不同版角签，不用弧翼、展墩、地毡、木工长台或墙麦。",
+    "灰蓝柜、琥珀抽屉、一个固定屏、正确正反方向和左右两种角签均一致；黄昏备料旁页不混进旧稿。",
+    "备料厨房独立迁移，不带档案柜或展讯护页。"
+  ],
+  "reviewed_recent_count": 5
+}

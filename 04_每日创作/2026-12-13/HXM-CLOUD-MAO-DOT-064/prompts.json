@@ -1,0 +1,225 @@
+{
+  "scope": "每页采用raw对应一条；runs图片用短标准名R001-pageXX.webp，original_return_filename记录工具原始返回长文件名对应关系。工具未返回model/seed/task_id/time，均记null。每页生图均真实传入毛选赭黄短身参考图。先关键样图1/4/5/7实看通过，再整套2/3/6/9与8/10；每批不超过4次。无返修。",
+  "pages": [
+    {
+      "page": 1,
+      "tool": "media.image_gen",
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "prompt": "近方形构图，暖白纸底，细腻彩铅手绘插画，柔和纸纹。第一张参考图是主角人物身份与画风参考：同一位约3到3.5头身的短身青年，C形额卷黑色短发、圆眼、圆脸带腮红，穿赭黄色无帽无口袋卫衣和米白内领、深青色卷边长裤、米白低帮帆布鞋带深青鞋头；严格保持脸、发型、比例和服装，不要变成高个子或儿童，不要背包。舞台监督是栗色低马尾、浅灰蓝衬衫、深灰长裤的短身卡通人物，与主角明显不同。人物全身入镜、双脚平贴地面、柔和落地阴影，手与物体真实接触，无悬浮物。画面中绝对不要出现任何文字、字母、数字、问号或水印，门牌、书本全部无字，色块圆牌方牌只是无字标记。社区小剧场门厅：赭黄卫衣主角站在两扇门之间，左手右手各举一块相同的青绿长方形无字牌，身体朝前、双脚平贴地面，表情疑惑看向观众。左侧是宽双开门、门内可见成排深青座椅；右侧是高窄单门。两扇门宽高明显不同。恰好一个人、两扇不同的门、两块相同无字牌、无文字无数字。",
+      "input_refs": [
+        {
+          "path": "09_系列/毛选解读_卡通青年/02_资产/人物/CHAR-XIAOHE-CARTOON-V1/reference.png",
+          "sha256": "ef04419f6c26081269bc72eb954b0fd40f24e4783cbc42e46c7b3e7d9794381f"
+        }
+      ],
+      "output_path": "raw/01.png",
+      "output_sha256": "33f67fa59e2dc286c10194aff7926f008b81fc54efc3d1d29db7a70382fec1f7",
+      "time": null,
+      "attempt": "R001",
+      "adopted": true,
+      "runs_file": "runs/R001-page01.webp",
+      "original_return_filename": "media-generation-3-3-5-c-0-080f6dcf-71b9-4809-8d90-45f966d68bbb.webp",
+      "protagonist_visible": true
+    },
+    {
+      "page": 2,
+      "tool": "media.image_gen",
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "prompt": "近方形构图，暖白纸底，细腻彩铅手绘插画，柔和纸纹。第一张参考图是主角人物身份与画风参考：同一位约3到3.5头身的短身青年，C形额卷黑色短发、圆眼、圆脸带腮红，穿赭黄色无帽无口袋卫衣和米白内领、深青色卷边长裤、米白低帮帆布鞋带深青鞋头；严格保持脸、发型、比例和服装，不要变成高个子或儿童，不要背包。舞台监督是栗色低马尾、浅灰蓝衬衫、深灰长裤的短身卡通人物，与主角明显不同。人物全身入镜、双脚平贴地面、柔和落地阴影，手与物体真实接触，无悬浮物。画面中绝对不要出现任何文字、字母、数字、问号或水印，门牌、书本全部无字，色块圆牌方牌只是无字标记。小剧场门厅：栗色低马尾、浅灰蓝衬衫的舞台监督站在宽门旁，右手掌心朝宽门内成排座椅示意；赭黄卫衣主角站在高窄门旁，双手扶住载深蓝幕布箱的四轮推车把手。两人双脚平贴地面，宽门与高窄门左右分明。恰好两个人、两扇不同的门、一辆推车一只箱、无文字无数字。",
+      "input_refs": [
+        {
+          "path": "09_系列/毛选解读_卡通青年/02_资产/人物/CHAR-XIAOHE-CARTOON-V1/reference.png",
+          "sha256": "ef04419f6c26081269bc72eb954b0fd40f24e4783cbc42e46c7b3e7d9794381f"
+        }
+      ],
+      "output_path": "raw/02.png",
+      "output_sha256": "cef5586b4df3d3cfe8f26664572986aeb038cbd3f52db3597b3efa590add9c25",
+      "time": null,
+      "attempt": "R001",
+      "adopted": true,
+      "runs_file": "runs/R001-page02.webp",
+      "original_return_filename": "media-generation-3-3-5-c-0-0f8bd6cf-e4c4-464d-8fa2-04cfd0e1ef5d.webp",
+      "protagonist_visible": true
+    },
+    {
+      "page": 3,
+      "tool": "media.image_gen",
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "prompt": "近方形构图，暖白纸底，细腻彩铅手绘插画，柔和纸纹。第一张参考图是主角人物身份与画风参考：同一位约3到3.5头身的短身青年，C形额卷黑色短发、圆眼、圆脸带腮红，穿赭黄色无帽无口袋卫衣和米白内领、深青色卷边长裤、米白低帮帆布鞋带深青鞋头；严格保持脸、发型、比例和服装，不要变成高个子或儿童，不要背包。舞台监督是栗色低马尾、浅灰蓝衬衫、深灰长裤的短身卡通人物，与主角明显不同。人物全身入镜、双脚平贴地面、柔和落地阴影，手与物体真实接触，无悬浮物。画面中绝对不要出现任何文字、字母、数字、问号或水印，门牌、书本全部无字，色块圆牌方牌只是无字标记。小剧场门厅：赭黄卫衣主角踮脚把第二块相同青绿长方形无字牌挂到高窄门上方，左手扶门框、右手挂牌；宽门上方已挂一块相同牌。门厅中央拉起两根立柱间的深红排队绳，横贯两扇门前。双脚一脚平贴一脚踮起但都落地。恰好一个人、两扇门、两块相同牌、一条排队绳、无文字无数字。",
+      "input_refs": [
+        {
+          "path": "09_系列/毛选解读_卡通青年/02_资产/人物/CHAR-XIAOHE-CARTOON-V1/reference.png",
+          "sha256": "ef04419f6c26081269bc72eb954b0fd40f24e4783cbc42e46c7b3e7d9794381f"
+        }
+      ],
+      "output_path": "raw/03.png",
+      "output_sha256": "791d4495d8a4af664f4f294facccd8909fc540ef4fd4367cfbb18c8c3fc8c252",
+      "time": null,
+      "attempt": "R001",
+      "adopted": true,
+      "runs_file": "runs/R001-page03.webp",
+      "original_return_filename": "media-generation-3-3-5-c-0-9cad27dd-5c98-4e18-828a-f43d0cfd4471.webp",
+      "protagonist_visible": true
+    },
+    {
+      "page": 4,
+      "tool": "media.image_gen",
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "prompt": "近方形构图，暖白纸底，细腻彩铅手绘插画，柔和纸纹。第一张参考图是主角人物身份与画风参考：同一位约3到3.5头身的短身青年，C形额卷黑色短发、圆眼、圆脸带腮红，穿赭黄色无帽无口袋卫衣和米白内领、深青色卷边长裤、米白低帮帆布鞋带深青鞋头；严格保持脸、发型、比例和服装，不要变成高个子或儿童，不要背包。舞台监督是栗色低马尾、浅灰蓝衬衫、深灰长裤的短身卡通人物，与主角明显不同。人物全身入镜、双脚平贴地面、柔和落地阴影，手与物体真实接触，无悬浮物。画面中绝对不要出现任何文字、字母、数字、问号或水印，门牌、书本全部无字，色块圆牌方牌只是无字标记。观众席侧：赭黄卫衣主角在高窄门内侧双手推门正要关严，门缝漏进一道暖黄光楔落在成排深青座椅上；栗色低马尾舞台监督坐在最近座椅上回头皱眉，一手捂耳。主角双脚平贴地面、身体朝门。恰好两个人、一扇高窄门、成排座椅、一道光楔、无文字无数字。",
+      "input_refs": [
+        {
+          "path": "09_系列/毛选解读_卡通青年/02_资产/人物/CHAR-XIAOHE-CARTOON-V1/reference.png",
+          "sha256": "ef04419f6c26081269bc72eb954b0fd40f24e4783cbc42e46c7b3e7d9794381f"
+        }
+      ],
+      "output_path": "raw/04.png",
+      "output_sha256": "ffa3d8cd5d0d661c9713cff27bba35e4a1960cb275206ab2ec4530ecc80fcf07",
+      "time": null,
+      "attempt": "R001",
+      "adopted": true,
+      "runs_file": "runs/R001-page04.webp",
+      "original_return_filename": "media-generation-3-3-5-c-0-f001b04c-4f82-4511-9940-2e26ee4bf6fc.webp",
+      "protagonist_visible": true
+    },
+    {
+      "page": 5,
+      "tool": "media.image_gen",
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "prompt": "近方形构图，暖白纸底，细腻彩铅手绘插画，柔和纸纹。第一张参考图是主角人物身份与画风参考：同一位约3到3.5头身的短身青年，C形额卷黑色短发、圆眼、圆脸带腮红，穿赭黄色无帽无口袋卫衣和米白内领、深青色卷边长裤、米白低帮帆布鞋带深青鞋头；严格保持脸、发型、比例和服装，不要变成高个子或儿童，不要背包。舞台监督是栗色低马尾、浅灰蓝衬衫、深灰长裤的短身卡通人物，与主角明显不同。人物全身入镜、双脚平贴地面、柔和落地阴影，手与物体真实接触，无悬浮物。画面中绝对不要出现任何文字、字母、数字、问号或水印，门牌、书本全部无字，色块圆牌方牌只是无字标记。器材通道高窄门前：赭黄卫衣主角双手推载深蓝幕布箱的四轮推车，车头被横贯门前的深红排队绳挡住、车身斜卡在转弯处，表情吃力；排队绳两端立柱稳固。双脚平贴地面、身体朝推车。恰好一个人、一辆推车一只箱、一条排队绳两根立柱、无文字无数字。",
+      "input_refs": [
+        {
+          "path": "09_系列/毛选解读_卡通青年/02_资产/人物/CHAR-XIAOHE-CARTOON-V1/reference.png",
+          "sha256": "ef04419f6c26081269bc72eb954b0fd40f24e4783cbc42e46c7b3e7d9794381f"
+        }
+      ],
+      "output_path": "raw/05.png",
+      "output_sha256": "19a896aaf376c0dbfec3e85f8178fa1170299f57894f43f729e7a5a19108ffae",
+      "time": null,
+      "attempt": "R001",
+      "adopted": true,
+      "runs_file": "runs/R001-page05.webp",
+      "original_return_filename": "media-generation-3-3-5-c-0-26cf9702-1d59-4737-94cc-97a5958ec2d2.webp",
+      "protagonist_visible": true
+    },
+    {
+      "page": 6,
+      "tool": "media.image_gen",
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "prompt": "近方形构图，暖白纸底，细腻彩铅手绘插画，柔和纸纹。第一张参考图是主角人物身份与画风参考：同一位约3到3.5头身的短身青年，C形额卷黑色短发、圆眼、圆脸带腮红，穿赭黄色无帽无口袋卫衣和米白内领、深青色卷边长裤、米白低帮帆布鞋带深青鞋头；严格保持脸、发型、比例和服装，不要变成高个子或儿童，不要背包。舞台监督是栗色低马尾、浅灰蓝衬衫、深灰长裤的短身卡通人物，与主角明显不同。人物全身入镜、双脚平贴地面、柔和落地阴影，手与物体真实接触，无悬浮物。画面中绝对不要出现任何文字、字母、数字、问号或水印，门牌、书本全部无字，色块圆牌方牌只是无字标记。小剧场门厅：赭黄卫衣主角站在两扇门之间，左手掌心朝宽门内座椅、右手掌心朝高窄门旁推车，身体朝前双脚平贴地面，表情恍然；排队绳已被卷起放在脚边。宽门与高窄门左右分明。恰好一个人、两扇门、一辆推车、一卷排队绳、无文字无数字。",
+      "input_refs": [
+        {
+          "path": "09_系列/毛选解读_卡通青年/02_资产/人物/CHAR-XIAOHE-CARTOON-V1/reference.png",
+          "sha256": "ef04419f6c26081269bc72eb954b0fd40f24e4783cbc42e46c7b3e7d9794381f"
+        }
+      ],
+      "output_path": "raw/06.png",
+      "output_sha256": "e141d172e892f4f594b23d989d113c1a1736abe41d859c9d0bfbf1c935ad144f",
+      "time": null,
+      "attempt": "R001",
+      "adopted": true,
+      "runs_file": "runs/R001-page06.webp",
+      "original_return_filename": "media-generation-3-3-5-c-0-f214d8dd-4374-464c-a713-044d3aa86c16.webp",
+      "protagonist_visible": true
+    },
+    {
+      "page": 7,
+      "tool": "media.image_gen",
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "prompt": "近方形构图，暖白纸底，细腻彩铅手绘插画，柔和纸纹。第一张参考图是主角人物身份与画风参考：同一位约3到3.5头身的短身青年，C形额卷黑色短发、圆眼、圆脸带腮红，穿赭黄色无帽无口袋卫衣和米白内领、深青色卷边长裤、米白低帮帆布鞋带深青鞋头；严格保持脸、发型、比例和服装，不要变成高个子或儿童，不要背包。舞台监督是栗色低马尾、浅灰蓝衬衫、深灰长裤的短身卡通人物，与主角明显不同。人物全身入镜、双脚平贴地面、柔和落地阴影，手与物体真实接触，无悬浮物。画面中绝对不要出现任何文字、字母、数字、问号或水印，门牌、书本全部无字，色块圆牌方牌只是无字标记。小剧场门厅：赭黄卫衣主角把青绿圆形无字牌挂到宽门上方，宽门前浅坡道扶手与地面青绿圆形等候垫清楚；栗色低马尾舞台监督在高窄门旁把赭黄方形无字牌挂上，推车已停在高窄门内侧。两人双脚平贴地面。恰好两个人、两扇门、一块圆牌一块方牌、一辆推车、无文字无数字。",
+      "input_refs": [
+        {
+          "path": "09_系列/毛选解读_卡通青年/02_资产/人物/CHAR-XIAOHE-CARTOON-V1/reference.png",
+          "sha256": "ef04419f6c26081269bc72eb954b0fd40f24e4783cbc42e46c7b3e7d9794381f"
+        }
+      ],
+      "output_path": "raw/07.png",
+      "output_sha256": "cf3c068e5ade5cf5e5156e98394192856aa5063b2be5a11fd8cd0bac71db0126",
+      "time": null,
+      "attempt": "R001",
+      "adopted": true,
+      "runs_file": "runs/R001-page07.webp",
+      "original_return_filename": "media-generation-3-3-5-c-0-78879d92-5051-46ce-b670-47d6e244e716.webp",
+      "protagonist_visible": true
+    },
+    {
+      "page": 8,
+      "tool": "media.image_gen",
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "prompt": "近方形构图，暖白纸底，细腻彩铅手绘插画，柔和纸纹。第一张参考图是主角人物身份与画风参考：同一位约3到3.5头身的短身青年，C形额卷黑色短发、圆眼、圆脸带腮红，穿赭黄色无帽无口袋卫衣和米白内领、深青色卷边长裤、米白低帮帆布鞋带深青鞋头；严格保持脸、发型、比例和服装，不要变成高个子或儿童，不要背包。舞台监督是栗色低马尾、浅灰蓝衬衫、深灰长裤的短身卡通人物，与主角明显不同。人物全身入镜、双脚平贴地面、柔和落地阴影，手与物体真实接触，无悬浮物。画面中绝对不要出现任何文字、字母、数字、问号或水印，门牌、书本全部无字，色块圆牌方牌只是无字标记。小剧场门厅：赭黄卫衣主角双手捧无字深青书站在两扇门之间向舞台监督讲述，舞台监督站在宽门旁倾听点头；宽门上方青绿圆牌、高窄门上方赭黄方牌。两人双脚平贴地面。恰好两个人、一本书、两扇门、圆牌方牌各一、无文字无数字。",
+      "input_refs": [
+        {
+          "path": "09_系列/毛选解读_卡通青年/02_资产/人物/CHAR-XIAOHE-CARTOON-V1/reference.png",
+          "sha256": "ef04419f6c26081269bc72eb954b0fd40f24e4783cbc42e46c7b3e7d9794381f"
+        }
+      ],
+      "output_path": "raw/08.png",
+      "output_sha256": "694cf03e88e78f9b767fa672303f5aef8b65100e765b86673b03ae6d9448935c",
+      "time": null,
+      "attempt": "R001",
+      "adopted": true,
+      "runs_file": "runs/R001-page08.webp",
+      "original_return_filename": "media-generation-3-3-5-c-0-7a628f5e-591f-47ec-830e-e3108490dd2e.webp",
+      "protagonist_visible": true
+    },
+    {
+      "page": 9,
+      "tool": "media.image_gen",
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "prompt": "近方形构图，暖白纸底，细腻彩铅手绘插画，柔和纸纹。第一张参考图是主角人物身份与画风参考：同一位约3到3.5头身的短身青年，C形额卷黑色短发、圆眼、圆脸带腮红，穿赭黄色无帽无口袋卫衣和米白内领、深青色卷边长裤、米白低帮帆布鞋带深青鞋头；严格保持脸、发型、比例和服装，不要变成高个子或儿童，不要背包。舞台监督是栗色低马尾、浅灰蓝衬衫、深灰长裤的短身卡通人物，与主角明显不同。人物全身入镜、双脚平贴地面、柔和落地阴影，手与物体真实接触，无悬浮物。画面中绝对不要出现任何文字、字母、数字、问号或水印，门牌、书本全部无字，色块圆牌方牌只是无字标记。小剧场门厅演出时：高窄门关严、赭黄方牌在上方；宽门半开，栗色低马尾舞台监督站在青绿圆形等候垫上朝宽门内张望等待入场时机，赭黄卫衣主角站在两门之间一手扶高窄门把手确认关严。两人双脚平贴地面。恰好两个人、两扇门、圆牌方牌、等候垫、无文字无数字。",
+      "input_refs": [
+        {
+          "path": "09_系列/毛选解读_卡通青年/02_资产/人物/CHAR-XIAOHE-CARTOON-V1/reference.png",
+          "sha256": "ef04419f6c26081269bc72eb954b0fd40f24e4783cbc42e46c7b3e7d9794381f"
+        }
+      ],
+      "output_path": "raw/09.png",
+      "output_sha256": "a3b549b59b7da283e27fa780ae198dcf3bfbc723b072be4796d024c07739d9fd",
+      "time": null,
+      "attempt": "R001",
+      "adopted": true,
+      "runs_file": "runs/R001-page09.webp",
+      "original_return_filename": "media-generation-3-3-5-c-0-da79c771-c427-4a4e-be06-3dbe401b4b02.webp",
+      "protagonist_visible": true
+    },
+    {
+      "page": 10,
+      "tool": "media.image_gen",
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "prompt": "近方形构图，暖白纸底，细腻彩铅手绘插画，柔和纸纹。第一张参考图是主角人物身份与画风参考：同一位约3到3.5头身的短身青年，C形额卷黑色短发、圆眼、圆脸带腮红，穿赭黄色无帽无口袋卫衣和米白内领、深青色卷边长裤、米白低帮帆布鞋带深青鞋头；严格保持脸、发型、比例和服装，不要变成高个子或儿童，不要背包。舞台监督是栗色低马尾、浅灰蓝衬衫、深灰长裤的短身卡通人物，与主角明显不同。人物全身入镜、双脚平贴地面、柔和落地阴影，手与物体真实接触，无悬浮物。画面中绝对不要出现任何文字、字母、数字、问号或水印，门牌、书本全部无字，色块圆牌方牌只是无字标记。小剧场门厅：赭黄卫衣主角站在两扇门之间身体朝前、双脚平贴地面，左手示意宽门与青绿圆牌、右手示意高窄门与赭黄方牌，表情笃定看向观众；舞台监督在旁微笑。宽门内座椅与坡道、高窄门关严。恰好两个人、两扇不同的门、圆牌方牌各一、无文字无数字。",
+      "input_refs": [
+        {
+          "path": "09_系列/毛选解读_卡通青年/02_资产/人物/CHAR-XIAOHE-CARTOON-V1/reference.png",
+          "sha256": "ef04419f6c26081269bc72eb954b0fd40f24e4783cbc42e46c7b3e7d9794381f"
+        }
+      ],
+      "output_path": "raw/10.png",
+      "output_sha256": "363e648d2dc90e274f4d2acbb04030292b76ca15a7acca2d3bd50d3293f2542c",
+      "time": null,
+      "attempt": "R001",
+      "adopted": true,
+      "runs_file": "runs/R001-page10.webp",
+      "original_return_filename": "media-generation-3-3-5-c-0-a65863c7-9637-4ca8-b323-8f269bac7759.webp",
+      "protagonist_visible": true
+    }
+  ]
+}

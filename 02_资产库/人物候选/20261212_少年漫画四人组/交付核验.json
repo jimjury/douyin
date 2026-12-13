@@ -1,0 +1,15 @@
+{
+  "date": "2026-12-12",
+  "checks": {
+    "age_limit_20": true,
+    "unique_ids": true,
+    "ready_exactly_3": true,
+    "draft_not_claimed_as_ready": true,
+    "original_hashes_match": true,
+    "no_production_adoption": true
+  },
+  "tool": "内置image_gen.imagegen",
+  "rendered_images": 3,
+  "unavailable_drafts": 1,
+  "limits": "此核验不代表未来图文、复杂交互或传播效果已通过。"
+}

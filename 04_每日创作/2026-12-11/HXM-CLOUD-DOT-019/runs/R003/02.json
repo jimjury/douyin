@@ -1,0 +1,28 @@
+{
+  "run_id": "R003",
+  "page": 2,
+  "tool": "built-in ImageGen",
+  "model": null,
+  "seed": null,
+  "task_id": null,
+  "prompt": "ONE continuous portrait 4:5 Chinese editorial comic picture, soft colored-pencil and graphite warm paper. No border, text, letters, branding, captions or extra panels. Close profile camera from the far opposite side of microphone pedestal in the same booth. Canonical 24-year-old Chinese man in open sage rolled-sleeve overshirt and cream shirt, his profile youth and both visible under-eye/cheek skin free of spots. He briefly reads a long dense line from the only cream script angled toward him on fixed off-white desk, lips slightly parted, eyes not looking at us. Foreground left the SAME burgundy upright cylindrical MIC with dark mesh head, connected to horizontal matte charcoal arm that visibly extends to wall left or cleanly goes out of frame. Direct stable cable along its arm; no desk stand, no handheld new microphone. Mic grille about a palm-width in front of his mouth, unobstructed. Paper only curved-free abstract gray strokes, no readable words. Warm lit muted sage wall in background; no person behind the actor needed in this close view. No headphones on head: left untouched on right tray out of shot.",
+  "input_refs": [
+    {
+      "path": "04_每日创作/2026-12-11/HXM-CLOUD-DOT-019/refs/wall-boom-radio-nook.png",
+      "sha256": "134d10a5c290c002031d2333beb5a85b364b796e90efd4d45f1d5cf6ba573b88"
+    },
+    {
+      "path": "02_资产库/01_人物/CHAR-XIAOYAN-YOUNG-V2/reference.png",
+      "sha256": "1364375cdd9fc646b51b48e05d0726728d47313ea0c7afa97ffa01b7c8252931"
+    }
+  ],
+  "time": "2026-12-11T09:17:57.909411+00:00",
+  "output_path": "runs/R003/02.png",
+  "output_sha256": "5b063b44d79e1f9ece3a1dae7a0f569f1dfa11e14d10bc6300c500a086462004",
+  "tool_return": {
+    "filename": "exec-f3148abc-4f4e-4ced-a684-4d0cff2026da.png",
+    "image_mime": "image/png"
+  },
+  "selected": true,
+  "review": "左端壁臂接单栗红筒身和原暗网头，线贴臂下，未手持。青年侧视嘴自然打开，双手把单张密灰线稿斜举到朝自己可看，腕在台上。近脸可见眼下与面颊和原参考同为干净笔触。"
+}

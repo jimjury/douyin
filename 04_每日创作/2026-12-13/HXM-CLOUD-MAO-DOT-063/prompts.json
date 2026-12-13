@@ -1,0 +1,225 @@
+{
+  "scope": "每页采用raw对应一条；runs图片用短标准名R001-pageXX.webp，original_return_filename记录工具原始返回长文件名对应关系。工具未返回model/seed/task_id/time，均记null。每页生图均真实传入毛选赭黄短身参考图。先关键样图1/3/6/9实看通过，再整套2/4/5/7与8/10；每批不超过4次。无返修。",
+  "pages": [
+    {
+      "page": 1,
+      "tool": "media.image_gen",
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "prompt": "近方形构图，暖白纸底，细腻彩铅手绘插画，柔和纸纹。第一张参考图是主角人物身份与画风参考：同一位约3到3.5头身的短身青年，C形额卷黑色短发、圆眼、圆脸带腮红，穿赭黄色无帽无口袋卫衣和米白内领、深青色卷边长裤、米白低帮帆布鞋带深青鞋头；严格保持脸、发型、比例和服装，不要变成高个子或儿童，不要背包。管理员是深棕丸子头、浅青针织衫、米白长裤的短身卡通人物，与主角明显不同。人物全身入镜、双脚平贴地面、柔和落地阴影，手与物体真实接触，无悬浮物。画面中绝对不要出现任何文字、字母、数字、问号或水印，夹板、卡片、排班板和书本全部无字，网格色块圆点只是无字标记。共享自习室汇总长桌旁：赭黄卫衣主角双手捧浅木汇总夹板站在长桌前，身体朝右、双脚平贴地面，低头盯着夹板纸面整齐的抽象网格与一列浅灰色块，眉头微皱、表情迟疑。桌上放一摞空白米白卡。恰好一个人、一块夹板、一摞空白卡、无文字无数字。",
+      "input_refs": [
+        {
+          "path": "09_系列/毛选解读_卡通青年/02_资产/人物/CHAR-XIAOHE-CARTOON-V1/reference.png",
+          "sha256": "ef04419f6c26081269bc72eb954b0fd40f24e4783cbc42e46c7b3e7d9794381f"
+        }
+      ],
+      "output_path": "raw/01.png",
+      "output_sha256": "99ad9fa7784687089816284b20c657a5b712310246d3a0c630918062ecb588f6",
+      "time": null,
+      "attempt": "R001",
+      "adopted": true,
+      "runs_file": "runs/R001-page01.webp",
+      "original_return_filename": "media-generation-3-3-5-c-0-be724bb3-8186-4731-8660-ea1e4974869b.webp",
+      "protagonist_visible": true
+    },
+    {
+      "page": 2,
+      "tool": "media.image_gen",
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "prompt": "近方形构图，暖白纸底，细腻彩铅手绘插画，柔和纸纹。第一张参考图是主角人物身份与画风参考：同一位约3到3.5头身的短身青年，C形额卷黑色短发、圆眼、圆脸带腮红，穿赭黄色无帽无口袋卫衣和米白内领、深青色卷边长裤、米白低帮帆布鞋带深青鞋头；严格保持脸、发型、比例和服装，不要变成高个子或儿童，不要背包。管理员是深棕丸子头、浅青针织衫、米白长裤的短身卡通人物，与主角明显不同。人物全身入镜、双脚平贴地面、柔和落地阴影，手与物体真实接触，无悬浮物。画面中绝对不要出现任何文字、字母、数字、问号或水印，夹板、卡片、排班板和书本全部无字，网格色块圆点只是无字标记。自习室长桌旁：深棕丸子头、浅青针织衫的管理员站在长桌一侧，右手掌心朝桌上摊开的汇总夹板示意，左手垂放；赭黄卫衣主角站在对侧双手扶桌沿倾听，头转向管理员。两人双脚平贴地面。夹板纸面只有抽象网格与整齐色块。恰好两个人、一块夹板、无文字无数字。",
+      "input_refs": [
+        {
+          "path": "09_系列/毛选解读_卡通青年/02_资产/人物/CHAR-XIAOHE-CARTOON-V1/reference.png",
+          "sha256": "ef04419f6c26081269bc72eb954b0fd40f24e4783cbc42e46c7b3e7d9794381f"
+        }
+      ],
+      "output_path": "raw/02.png",
+      "output_sha256": "c558e7c5697ce95950b371584cdd5be455b48b1367a3cfd4606d991c8cd06c53",
+      "time": null,
+      "attempt": "R001",
+      "adopted": true,
+      "runs_file": "runs/R001-page02.webp",
+      "original_return_filename": "media-generation-3-3-5-c-0-5cb6a61e-1b59-4c9f-86aa-6660ef674444.webp",
+      "protagonist_visible": true
+    },
+    {
+      "page": 3,
+      "tool": "media.image_gen",
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "prompt": "近方形构图，暖白纸底，细腻彩铅手绘插画，柔和纸纹。第一张参考图是主角人物身份与画风参考：同一位约3到3.5头身的短身青年，C形额卷黑色短发、圆眼、圆脸带腮红，穿赭黄色无帽无口袋卫衣和米白内领、深青色卷边长裤、米白低帮帆布鞋带深青鞋头；严格保持脸、发型、比例和服装，不要变成高个子或儿童，不要背包。管理员是深棕丸子头、浅青针织衫、米白长裤的短身卡通人物，与主角明显不同。人物全身入镜、双脚平贴地面、柔和落地阴影，手与物体真实接触，无悬浮物。画面中绝对不要出现任何文字、字母、数字、问号或水印，夹板、卡片、排班板和书本全部无字，网格色块圆点只是无字标记。分拣台近景：赭黄卫衣主角站在长桌前，身体朝右、双脚平贴地面，右手捏起一张完全空白的米白原始卡举到眼前细看，左手扶着桌上一只浅灰托盘边缘，托盘里还有几张空白卡，表情意外。恰好一个人、一只浅灰托盘、数张空白卡、无文字。",
+      "input_refs": [
+        {
+          "path": "09_系列/毛选解读_卡通青年/02_资产/人物/CHAR-XIAOHE-CARTOON-V1/reference.png",
+          "sha256": "ef04419f6c26081269bc72eb954b0fd40f24e4783cbc42e46c7b3e7d9794381f"
+        }
+      ],
+      "output_path": "raw/03.png",
+      "output_sha256": "73241147a39753105b775a36674e9054ad4f80daaf842fa2b4a0ef804b229c5f",
+      "time": null,
+      "attempt": "R001",
+      "adopted": true,
+      "runs_file": "runs/R001-page03.webp",
+      "original_return_filename": "media-generation-3-3-5-c-0-521b6abe-0ab2-44c9-8ff8-a1d412bded98.webp",
+      "protagonist_visible": true
+    },
+    {
+      "page": 4,
+      "tool": "media.image_gen",
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "prompt": "近方形构图，暖白纸底，细腻彩铅手绘插画，柔和纸纹。第一张参考图是主角人物身份与画风参考：同一位约3到3.5头身的短身青年，C形额卷黑色短发、圆眼、圆脸带腮红，穿赭黄色无帽无口袋卫衣和米白内领、深青色卷边长裤、米白低帮帆布鞋带深青鞋头；严格保持脸、发型、比例和服装，不要变成高个子或儿童，不要背包。管理员是深棕丸子头、浅青针织衫、米白长裤的短身卡通人物，与主角明显不同。人物全身入镜、双脚平贴地面、柔和落地阴影，手与物体真实接触，无悬浮物。画面中绝对不要出现任何文字、字母、数字、问号或水印，夹板、卡片、排班板和书本全部无字，网格色块圆点只是无字标记。分拣台前：赭黄卫衣主角站在长桌中央，身体朝前、双脚平贴地面，左手举一张空白米白卡，右手举一张贴青绿圆点贴纸的米白卡，两卡分开举在身体两侧对照，目光在两卡之间，表情认真。桌上两只托盘（浅灰与青绿）。恰好一个人、两张卡、两只托盘、无文字。",
+      "input_refs": [
+        {
+          "path": "09_系列/毛选解读_卡通青年/02_资产/人物/CHAR-XIAOHE-CARTOON-V1/reference.png",
+          "sha256": "ef04419f6c26081269bc72eb954b0fd40f24e4783cbc42e46c7b3e7d9794381f"
+        }
+      ],
+      "output_path": "raw/04.png",
+      "output_sha256": "2624cea590b9002cf13e6b1af5597034f107b3cb5f295102c466d63a49b4fd63",
+      "time": null,
+      "attempt": "R001",
+      "adopted": true,
+      "runs_file": "runs/R001-page04.webp",
+      "original_return_filename": "media-generation-3-3-5-c-0-286e8473-5b9c-4547-91aa-d981da55b76d.webp",
+      "protagonist_visible": true
+    },
+    {
+      "page": 5,
+      "tool": "media.image_gen",
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "prompt": "近方形构图，暖白纸底，细腻彩铅手绘插画，柔和纸纹。第一张参考图是主角人物身份与画风参考：同一位约3到3.5头身的短身青年，C形额卷黑色短发、圆眼、圆脸带腮红，穿赭黄色无帽无口袋卫衣和米白内领、深青色卷边长裤、米白低帮帆布鞋带深青鞋头；严格保持脸、发型、比例和服装，不要变成高个子或儿童，不要背包。管理员是深棕丸子头、浅青针织衫、米白长裤的短身卡通人物，与主角明显不同。人物全身入镜、双脚平贴地面、柔和落地阴影，手与物体真实接触，无悬浮物。画面中绝对不要出现任何文字、字母、数字、问号或水印，夹板、卡片、排班板和书本全部无字，网格色块圆点只是无字标记。分拣台前：管理员站在长桌一侧，右手捏一枚深灰圆环标记物，正要盖到桌上一张空白米白卡上，左手扶桌沿；赭黄卫衣主角站在旁侧，右手轻轻抬起做等一等的手势，头转向那张空白卡。两人双脚平贴地面。恰好两个人、一张空白卡、一枚圆环标记、无文字无数字。",
+      "input_refs": [
+        {
+          "path": "09_系列/毛选解读_卡通青年/02_资产/人物/CHAR-XIAOHE-CARTOON-V1/reference.png",
+          "sha256": "ef04419f6c26081269bc72eb954b0fd40f24e4783cbc42e46c7b3e7d9794381f"
+        }
+      ],
+      "output_path": "raw/05.png",
+      "output_sha256": "8ae7c512e595382a76c0e9cc068e9fef177308f9efd3567f176f01022ffce8db",
+      "time": null,
+      "attempt": "R001",
+      "adopted": true,
+      "runs_file": "runs/R001-page05.webp",
+      "original_return_filename": "media-generation-3-3-5-c-0-bb6f3cbd-2ee8-4788-b8b0-6946eb75c0f9.webp",
+      "protagonist_visible": true
+    },
+    {
+      "page": 6,
+      "tool": "media.image_gen",
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "prompt": "近方形构图，暖白纸底，细腻彩铅手绘插画，柔和纸纹。第一张参考图是主角人物身份与画风参考：同一位约3到3.5头身的短身青年，C形额卷黑色短发、圆眼、圆脸带腮红，穿赭黄色无帽无口袋卫衣和米白内领、深青色卷边长裤、米白低帮帆布鞋带深青鞋头；严格保持脸、发型、比例和服装，不要变成高个子或儿童，不要背包。管理员是深棕丸子头、浅青针织衫、米白长裤的短身卡通人物，与主角明显不同。人物全身入镜、双脚平贴地面、柔和落地阴影，手与物体真实接触，无悬浮物。画面中绝对不要出现任何文字、字母、数字、问号或水印，夹板、卡片、排班板和书本全部无字，网格色块圆点只是无字标记。分拣台前：赭黄卫衣主角站在长桌前，身体朝前、双脚平贴地面，右手正把一张空白卡放进中间赭黄托盘，左手捏一张贴青绿圆点的卡；桌上青绿、赭黄、浅灰三只托盘并排，青绿托盘里已有圆点卡，浅灰托盘空着待放。表情专注。恰好一个人、三只托盘、数张卡、无文字。",
+      "input_refs": [
+        {
+          "path": "09_系列/毛选解读_卡通青年/02_资产/人物/CHAR-XIAOHE-CARTOON-V1/reference.png",
+          "sha256": "ef04419f6c26081269bc72eb954b0fd40f24e4783cbc42e46c7b3e7d9794381f"
+        }
+      ],
+      "output_path": "raw/06.png",
+      "output_sha256": "035cd2608a791473e5441c06277ce3a5fbf74e2e8c8f1ed7cbefaf2cf899c87a",
+      "time": null,
+      "attempt": "R001",
+      "adopted": true,
+      "runs_file": "runs/R001-page06.webp",
+      "original_return_filename": "media-generation-3-3-5-c-0-00a437e5-4993-470d-9af7-96919673858c.webp",
+      "protagonist_visible": true
+    },
+    {
+      "page": 7,
+      "tool": "media.image_gen",
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "prompt": "近方形构图，暖白纸底，细腻彩铅手绘插画，柔和纸纹。第一张参考图是主角人物身份与画风参考：同一位约3到3.5头身的短身青年，C形额卷黑色短发、圆眼、圆脸带腮红，穿赭黄色无帽无口袋卫衣和米白内领、深青色卷边长裤、米白低帮帆布鞋带深青鞋头；严格保持脸、发型、比例和服装，不要变成高个子或儿童，不要背包。管理员是深棕丸子头、浅青针织衫、米白长裤的短身卡通人物，与主角明显不同。人物全身入镜、双脚平贴地面、柔和落地阴影，手与物体真实接触，无悬浮物。画面中绝对不要出现任何文字、字母、数字、问号或水印，夹板、卡片、排班板和书本全部无字，网格色块圆点只是无字标记。自习室长桌旁：赭黄卫衣主角站在长桌前，身体朝右、双脚平贴地面，右手扶着汇总夹板，左手掌心朝桌上青绿托盘里的圆点卡示意；旁边赭黄托盘里的空白卡与夹板之间留着明显空位，管理员站在对侧点头倾听。恰好两个人、一块夹板、两只托盘、无文字无数字。",
+      "input_refs": [
+        {
+          "path": "09_系列/毛选解读_卡通青年/02_资产/人物/CHAR-XIAOHE-CARTOON-V1/reference.png",
+          "sha256": "ef04419f6c26081269bc72eb954b0fd40f24e4783cbc42e46c7b3e7d9794381f"
+        }
+      ],
+      "output_path": "raw/07.png",
+      "output_sha256": "63c712e5efc14cc1fdb69fd3d338d37b0807555c5d3160e78c51eea202ed14cb",
+      "time": null,
+      "attempt": "R001",
+      "adopted": true,
+      "runs_file": "runs/R001-page07.webp",
+      "original_return_filename": "media-generation-3-3-5-c-0-956312f7-8014-4d51-acbd-b7fcfbeee369.webp",
+      "protagonist_visible": true
+    },
+    {
+      "page": 8,
+      "tool": "media.image_gen",
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "prompt": "近方形构图，暖白纸底，细腻彩铅手绘插画，柔和纸纹。第一张参考图是主角人物身份与画风参考：同一位约3到3.5头身的短身青年，C形额卷黑色短发、圆眼、圆脸带腮红，穿赭黄色无帽无口袋卫衣和米白内领、深青色卷边长裤、米白低帮帆布鞋带深青鞋头；严格保持脸、发型、比例和服装，不要变成高个子或儿童，不要背包。管理员是深棕丸子头、浅青针织衫、米白长裤的短身卡通人物，与主角明显不同。人物全身入镜、双脚平贴地面、柔和落地阴影，手与物体真实接触，无悬浮物。画面中绝对不要出现任何文字、字母、数字、问号或水印，夹板、卡片、排班板和书本全部无字，网格色块圆点只是无字标记。自习室长桌旁：赭黄卫衣主角双手捧一本无字深青色书站在长桌前，身体朝右、双脚平贴地面，头转向管理员讲述；管理员站在对侧双手交叠倾听，桌上放汇总夹板与一摞原始卡。恰好两个人、一本书、一块夹板、一摞卡、无文字。",
+      "input_refs": [
+        {
+          "path": "09_系列/毛选解读_卡通青年/02_资产/人物/CHAR-XIAOHE-CARTOON-V1/reference.png",
+          "sha256": "ef04419f6c26081269bc72eb954b0fd40f24e4783cbc42e46c7b3e7d9794381f"
+        }
+      ],
+      "output_path": "raw/08.png",
+      "output_sha256": "619fcfe17f3f482a5dfd752774109d52a094613936d446dc97ffe11d3add856a",
+      "time": null,
+      "attempt": "R001",
+      "adopted": true,
+      "runs_file": "runs/R001-page08.webp",
+      "original_return_filename": "media-generation-3-3-5-c-0-4d25c99d-258d-4316-b9a2-2a84889f6061.webp",
+      "protagonist_visible": true
+    },
+    {
+      "page": 9,
+      "tool": "media.image_gen",
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "prompt": "近方形构图，暖白纸底，细腻彩铅手绘插画，柔和纸纹。第一张参考图是主角人物身份与画风参考：同一位约3到3.5头身的短身青年，C形额卷黑色短发、圆眼、圆脸带腮红，穿赭黄色无帽无口袋卫衣和米白内领、深青色卷边长裤、米白低帮帆布鞋带深青鞋头；严格保持脸、发型、比例和服装，不要变成高个子或儿童，不要背包。管理员是深棕丸子头、浅青针织衫、米白长裤的短身卡通人物，与主角明显不同。人物全身入镜、双脚平贴地面、柔和落地阴影，手与物体真实接触，无悬浮物。画面中绝对不要出现任何文字、字母、数字、问号或水印，夹板、卡片、排班板和书本全部无字，网格色块圆点只是无字标记。自习室入口补问投递箱旁：赭黄卫衣主角站在浅木投递箱前，身体朝右、双脚平贴地面，右手从投递口下方取出一张贴青绿圆点的米白卡，左手扶箱体侧面，表情欣喜；旁立无字时段排班板，板上横向色块中有一块浅黄晨光色。恰好一个人、一只投递箱、一张圆点卡、一块排班板、无文字无数字。",
+      "input_refs": [
+        {
+          "path": "09_系列/毛选解读_卡通青年/02_资产/人物/CHAR-XIAOHE-CARTOON-V1/reference.png",
+          "sha256": "ef04419f6c26081269bc72eb954b0fd40f24e4783cbc42e46c7b3e7d9794381f"
+        }
+      ],
+      "output_path": "raw/09.png",
+      "output_sha256": "42d0d06b12e7268ba8e0df53393a01dc89d5866f0577d37b92a2000b07a26583",
+      "time": null,
+      "attempt": "R001",
+      "adopted": true,
+      "runs_file": "runs/R001-page09.webp",
+      "original_return_filename": "media-generation-3-3-5-c-0-d8870d1b-baa6-408e-83ca-5d61cfb3d1ba.webp",
+      "protagonist_visible": true
+    },
+    {
+      "page": 10,
+      "tool": "media.image_gen",
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "prompt": "近方形构图，暖白纸底，细腻彩铅手绘插画，柔和纸纹。第一张参考图是主角人物身份与画风参考：同一位约3到3.5头身的短身青年，C形额卷黑色短发、圆眼、圆脸带腮红，穿赭黄色无帽无口袋卫衣和米白内领、深青色卷边长裤、米白低帮帆布鞋带深青鞋头；严格保持脸、发型、比例和服装，不要变成高个子或儿童，不要背包。管理员是深棕丸子头、浅青针织衫、米白长裤的短身卡通人物，与主角明显不同。人物全身入镜、双脚平贴地面、柔和落地阴影，手与物体真实接触，无悬浮物。画面中绝对不要出现任何文字、字母、数字、问号或水印，夹板、卡片、排班板和书本全部无字，网格色块圆点只是无字标记。自习室汇总长桌旁：赭黄卫衣主角双手捧修订后的汇总夹板站在长桌前，身体朝前、双脚平贴地面，表情笃定看向观众；夹板纸面抽象网格中留有几块浅灰空格色块未被填满。管理员站在旁侧微笑，桌上三只托盘整齐并排。恰好两个人、一块夹板、三只托盘、无文字无数字。",
+      "input_refs": [
+        {
+          "path": "09_系列/毛选解读_卡通青年/02_资产/人物/CHAR-XIAOHE-CARTOON-V1/reference.png",
+          "sha256": "ef04419f6c26081269bc72eb954b0fd40f24e4783cbc42e46c7b3e7d9794381f"
+        }
+      ],
+      "output_path": "raw/10.png",
+      "output_sha256": "0a01e50c3200c64f636dae82047033220438c533ed53a28db52ba9bb8aeae8d0",
+      "time": null,
+      "attempt": "R001",
+      "adopted": true,
+      "runs_file": "runs/R001-page10.webp",
+      "original_return_filename": "media-generation-3-3-5-c-0-b8fd450e-3f93-4943-a267-e7be9d69e9ed.webp",
+      "protagonist_visible": true
+    }
+  ]
+}

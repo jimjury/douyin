@@ -1,0 +1,13 @@
+{
+  "status": "passed",
+  "actual_images_viewed": true,
+  "plan_sha256": "a677eaa7ce99d0daa1b888b7c46ddf650b60db89c944483bcbe2ea38a347bcd7",
+  "manifest_sha256": "1c88c50c7c69a9f5568c5ba9ba3ecef4741ac221d34b5bd17a6eee7afa48f1fd",
+  "archive_scope": "近五期各 P01/P05 作实际视觉参考；本期九张逐页打开。",
+  "observations": [
+    "比近五期首图与 P05，本期由固定直壁臂、侧读、窄窗旁听和耳机回放构图，不是另一块访谈弧翼、木工桌或搬卡展示。",
+    "同一稿从密划变 2／1／1；同一直臂和桌边，耳机由右托至 P07 耳侧再放回。纸、托、录音器与窄窗不换房或复制。",
+    "入户录语音独立迁移，不带播音台或麦。"
+  ],
+  "reviewed_recent_count": 5
+}

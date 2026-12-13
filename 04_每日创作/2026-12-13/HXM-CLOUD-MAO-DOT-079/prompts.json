@@ -1,0 +1,266 @@
+{
+  "scope": "每页采用图真实提示词与参考记录；10页均R001采用、无淘汰件。每次生图真实传入赭黄短身参考图。工具未返回 model/seed/task_id，留 null。",
+  "pages": [
+    {
+      "page": 1,
+      "tool": "media.image_gen",
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "prompt": "近方形构图，暖白纸底，细腻彩铅手绘插画，柔和纸纹。第一张参考图是主角人物身份与画风参考：同一位约3到3.5头身的短身青年，C形额卷黑色短发、圆眼、圆脸带腮红，穿赭黄色无帽无口袋卫衣和米白内领、深青色卷边长裤、米白低帮帆布鞋带深青鞋头；严格保持脸、发型、比例和服装，不要变成高个子或儿童，不要背包。同伴栗色丸子头、砖红色外套、米白长裤，同样约3到3.5头身短身卡通，与主角明显不同。人物全身入镜、双脚真实支撑地面、柔和落地阴影，手与物体真实接触，无悬浮物。卡面只用同色圆形印章图示，绝不出现伪文字。画面中绝对不要出现任何文字、字母、数字或水印。城市社区绿地工具屋入口：浅木工具屋小棚旁有灌木丛与草坪小径；赭黄卫衣主角双手举起一张盖满同色圆形印章的无字服务卡展示，表情得意又带一点心虚；砖红外套同伴站在旁侧一手摊开追问、眉毛挑起。恰好两个人、一张服务卡、一间工具屋，无文字无数字。",
+      "input_refs": [
+        {
+          "path": "09_系列/毛选解读_卡通青年/02_资产/人物/CHAR-XIAOHE-CARTOON-V1/reference.png",
+          "sha256": "ef04419f6c26081269bc72eb954b0fd40f24e4783cbc42e46c7b3e7d9794381f"
+        }
+      ],
+      "time": null,
+      "attempt": "R001",
+      "adopted": true,
+      "runs_file": "runs/R001-page01.webp",
+      "original_return_filename": "media-generation-3-3-5-c-3-3-5-0-a3e4a759-ec4c-49b5-8977-31f9d74cf432.webp",
+      "protagonist_visible": true,
+      "runs_sha256": "b192e2505a4a7f8adb4d887f7a51df39f8621dfacf5d71042c5814ca7b525dd0",
+      "output_path": "raw/01.png",
+      "output_sha256": "07ed438791659e94696414ac3f03e800207eae481cdac3d45773d3744ce796b6"
+    },
+    {
+      "page": 2,
+      "tool": "media.image_gen",
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "prompt": "近方形构图，暖白纸底，细腻彩铅手绘插画，柔和纸纹。第一张参考图是主角人物身份与画风参考：同一位约3到3.5头身的短身青年，C形额卷黑色短发、圆眼、圆脸带腮红，穿赭黄色无帽无口袋卫衣和米白内领、深青色卷边长裤、米白低帮帆布鞋带深青鞋头；严格保持脸、发型、比例和服装，不要变成高个子或儿童，不要背包。同伴栗色丸子头、砖红色外套、米白长裤，同样约3到3.5头身短身卡通，与主角明显不同。人物全身入镜、双脚真实支撑地面、柔和落地阴影，手与物体真实接触，无悬浮物。卡面只用同色圆形印章图示，绝不出现伪文字。画面中绝对不要出现任何文字、字母、数字或水印。工具屋前长桌近景：一张盖满一模一样同色圆形印章的无字服务卡摊在浅木长桌上，桌上另放两个空的方形轮廓框；赭黄卫衣主角站在桌边一手挠头、一手指着卡面印章，表情困惑；砖红外套同伴站在桌对侧双手扶桌沿低头看卡。背景工具屋与灌木。恰好两个人、一张服务卡、一张长桌、两个空框，无文字无数字。",
+      "input_refs": [
+        {
+          "path": "09_系列/毛选解读_卡通青年/02_资产/人物/CHAR-XIAOHE-CARTOON-V1/reference.png",
+          "sha256": "ef04419f6c26081269bc72eb954b0fd40f24e4783cbc42e46c7b3e7d9794381f"
+        }
+      ],
+      "time": null,
+      "attempt": "R001",
+      "adopted": true,
+      "runs_file": "runs/R001-page02.webp",
+      "original_return_filename": "media-generation-3-3-5-c-3-3-5-0-aa244b87-8553-49cc-94c6-29441d21f8aa.webp",
+      "protagonist_visible": true,
+      "runs_sha256": "a9f5c73d8296f18f580aa27538195a1728f505f468bc24115d7030854dd97b36",
+      "output_path": "raw/02.png",
+      "output_sha256": "80f01097e2575f19cf5528b4e62c395cf29183bbab5e21a8c0d176d9ae5b2c94"
+    },
+    {
+      "page": 3,
+      "tool": "media.image_gen",
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "prompt": "近方形构图，暖白纸底，细腻彩铅手绘插画，柔和纸纹。第一张参考图是主角人物身份与画风参考：同一位约3到3.5头身的短身青年，C形额卷黑色短发、圆眼、圆脸带腮红，穿赭黄色无帽无口袋卫衣和米白内领、深青色卷边长裤、米白低帮帆布鞋带深青鞋头；严格保持脸、发型、比例和服装，不要变成高个子或儿童，不要背包。同伴栗色丸子头、砖红色外套、米白长裤，同样约3到3.5头身短身卡通，与主角明显不同。人物全身入镜、双脚真实支撑地面、柔和落地阴影，手与物体真实接触，无悬浮物。画面中绝对不要出现任何文字、字母、数字或水印。双回忆小窗图解：暖白背景中并排两个带云朵花边边框的回忆小窗，左窗内简化画几个人排队等一根水管给灌木浇水，右窗内简化画彩色小旗分区、每区放好水桶给灌木浇水，窗内不画主角正脸；赭黄卫衣主角站在两窗之间，一手指向左窗、一手指向右窗对照讲述；砖红外套同伴站在旁侧看两窗。恰好两个人、两个云朵花边回忆小窗，无文字无数字。",
+      "input_refs": [
+        {
+          "path": "09_系列/毛选解读_卡通青年/02_资产/人物/CHAR-XIAOHE-CARTOON-V1/reference.png",
+          "sha256": "ef04419f6c26081269bc72eb954b0fd40f24e4783cbc42e46c7b3e7d9794381f"
+        }
+      ],
+      "time": null,
+      "attempt": "R001",
+      "adopted": true,
+      "runs_file": "runs/R001-page03.webp",
+      "original_return_filename": "media-generation-3-3-5-c-3-3-5-0-1075f89b-5c6f-4699-b6a9-861742b91405.webp",
+      "protagonist_visible": true,
+      "runs_sha256": "0830cba681a7f7e18ab8bf6495135b389e1abf601f4c9d633e9c6910b9105fa5",
+      "output_path": "raw/03.png",
+      "output_sha256": "304a94910d890bba9d115e912587080b289aeef149e4503290518b2a9cd232ff"
+    },
+    {
+      "page": 4,
+      "tool": "media.image_gen",
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "prompt": "近方形构图，暖白纸底，细腻彩铅手绘插画，柔和纸纹。第一张参考图是主角人物身份与画风参考：同一位约3到3.5头身的短身青年，C形额卷黑色短发、圆眼、圆脸带腮红，穿赭黄色无帽无口袋卫衣和米白内领、深青色卷边长裤、米白低帮帆布鞋带深青鞋头；严格保持脸、发型、比例和服装，不要变成高个子或儿童，不要背包。同伴栗色丸子头、砖红色外套、米白长裤，同样约3到3.5头身短身卡通，与主角明显不同。人物全身入镜、双脚真实支撑地面、柔和落地阴影，手与物体真实接触，无悬浮物。画面中绝对不要出现任何文字、字母、数字或水印。整个画面被一圈云朵花边边框包围，表示这是一幅回忆画面：社区绿地工具屋前，赭黄卫衣主角抱着空水桶和砖红外套同伴排在队里，等着领同一根盘在地上的水管；画面边角几株新栽灌木颜色发浅、叶片下垂，其余灌木鲜绿。恰好两个人、一根水管、两个水桶、边角发浅灌木，云朵花边边框完整，无文字无数字。",
+      "input_refs": [
+        {
+          "path": "09_系列/毛选解读_卡通青年/02_资产/人物/CHAR-XIAOHE-CARTOON-V1/reference.png",
+          "sha256": "ef04419f6c26081269bc72eb954b0fd40f24e4783cbc42e46c7b3e7d9794381f"
+        }
+      ],
+      "time": null,
+      "attempt": "R001",
+      "adopted": true,
+      "runs_file": "runs/R001-page04.webp",
+      "original_return_filename": "media-generation-3-3-5-c-3-3-5-0-26d32acb-e55b-4e4c-837f-c32902a383a1.webp",
+      "protagonist_visible": true,
+      "runs_sha256": "9ee2cf908e847610741bff906c0cff6b75f6844e29ef8e9188c7dd0b04570ade",
+      "output_path": "raw/04.png",
+      "output_sha256": "1f74d49ab123ee1de8627e679ac176a5a64344b81aa3dd3041b31ebe31c664a9"
+    },
+    {
+      "page": 5,
+      "tool": "media.image_gen",
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "prompt": "近方形构图，暖白纸底，细腻彩铅手绘插画，柔和纸纹。第一张参考图是主角人物身份与画风参考：同一位约3到3.5头身的短身青年，C形额卷黑色短发、圆眼、圆脸带腮红，穿赭黄色无帽无口袋卫衣和米白内领、深青色卷边长裤、米白低帮帆布鞋带深青鞋头；严格保持脸、发型、比例和服装，不要变成高个子或儿童，不要背包。同伴栗色丸子头、砖红色外套、米白长裤，同样约3到3.5头身短身卡通，与主角明显不同。人物全身入镜、双脚真实支撑地面、柔和落地阴影，手与物体真实接触，无悬浮物。画面中绝对不要出现任何文字、字母、数字或水印。整个画面被一圈云朵花边边框包围，表示这是一幅回忆画面：社区绿地被插在地上的彩色小旗分成左右两区，每区边提前放好水桶；赭黄卫衣主角在左区双手扶着水管给一排鲜绿的新栽灌木浇水，水流落到灌木根部；砖红外套同伴在右区提着水桶给灌木浇水。灌木颜色均匀鲜绿。恰好两个人、两区彩色小旗、两个水桶、一根水管，云朵花边边框完整，无文字无数字。",
+      "input_refs": [
+        {
+          "path": "09_系列/毛选解读_卡通青年/02_资产/人物/CHAR-XIAOHE-CARTOON-V1/reference.png",
+          "sha256": "ef04419f6c26081269bc72eb954b0fd40f24e4783cbc42e46c7b3e7d9794381f"
+        }
+      ],
+      "time": null,
+      "attempt": "R001",
+      "adopted": true,
+      "runs_file": "runs/R001-page05.webp",
+      "original_return_filename": "media-generation-3-3-5-c-3-3-5-0-6d844072-5cf6-44c0-89e3-3ead65254009.webp",
+      "protagonist_visible": true,
+      "runs_sha256": "8194b04e71873f87567b62a38d8cf10495868f6d7b66e9f6af0e76e0889d6974",
+      "output_path": "raw/05.png",
+      "output_sha256": "e1cb73d3d101145e107edd3983c8d623567347da2083f2418fcb4b881043ea8f"
+    },
+    {
+      "page": 6,
+      "tool": "media.image_gen",
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "prompt": "近方形构图，暖白纸底，细腻彩铅手绘插画，柔和纸纹。第一张参考图是主角人物身份与画风参考：同一位约3到3.5头身的短身青年，C形额卷黑色短发、圆眼、圆脸带腮红，穿赭黄色无帽无口袋卫衣和米白内领、深青色卷边长裤、米白低帮帆布鞋带深青鞋头；严格保持脸、发型、比例和服装，不要变成高个子或儿童，不要背包。同伴栗色丸子头、砖红色外套、米白长裤，同样约3到3.5头身短身卡通，与主角明显不同。人物全身入镜、双脚真实支撑地面、柔和落地阴影，手与物体真实接触，无悬浮物。画面中绝对不要出现任何文字、字母、数字或水印。现在时的社区绿地分区地块，没有回忆边框：彩色小旗插在地块角上分区，区边提前放好水桶和盘好的水管，身后一排鲜绿的新栽灌木；赭黄卫衣主角站在小旗旁，一手指向区边预置的水桶水管、一手摊开认真讲述；砖红外套同伴站在旁侧点头倾听。恰好两个人、分区小旗、一个水桶、一盘水管、灌木行，无文字无数字。",
+      "input_refs": [
+        {
+          "path": "09_系列/毛选解读_卡通青年/02_资产/人物/CHAR-XIAOHE-CARTOON-V1/reference.png",
+          "sha256": "ef04419f6c26081269bc72eb954b0fd40f24e4783cbc42e46c7b3e7d9794381f"
+        }
+      ],
+      "time": null,
+      "attempt": "R001",
+      "adopted": true,
+      "runs_file": "runs/R001-page06.webp",
+      "original_return_filename": "media-generation-3-3-5-c-3-3-5-0-dc681b1b-bdd5-4e5a-9a0c-8a5c9081a6ea.webp",
+      "protagonist_visible": true,
+      "runs_sha256": "72f5d672545b2bd4da089f51a8b29ce31b5e4cf0bb0064eddaea6c53284993e2",
+      "output_path": "raw/06.png",
+      "output_sha256": "e2a8485b8ea54bac91c6c414d2b68c93b9f633d04402e1dea90a18387da9048b"
+    },
+    {
+      "page": 7,
+      "tool": "media.image_gen",
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "prompt": "近方形构图，暖白纸底，细腻彩铅手绘插画，柔和纸纹。第一张参考图是主角人物身份与画风参考：同一位约3到3.5头身的短身青年，C形额卷黑色短发、圆眼、圆脸带腮红，穿赭黄色无帽无口袋卫衣和米白内领、深青色卷边长裤、米白低帮帆布鞋带深青鞋头；严格保持脸、发型、比例和服装，不要变成高个子或儿童，不要背包。同伴栗色丸子头、砖红色外套、米白长裤，同样约3到3.5头身短身卡通，与主角明显不同。人物全身入镜、双脚真实支撑地面、柔和落地阴影，手与物体真实接触，无悬浮物。勾选板上只有方格和勾形图示，绝不出现伪文字。画面中绝对不要出现任何文字、字母、数字或水印。现在时绿地轮值现场，没有回忆边框：彩色小旗分区，赭黄卫衣主角在自己区双手扶水管给新栽灌木浇水，头转向边角灌木专门观察；砖红外套同伴站在区边双手持一块无字勾选板记录，板面只有方格与勾形图示；区边放一个水桶。恰好两个人、一根水管、一个水桶、一块勾选板、分区小旗，无文字无数字。",
+      "input_refs": [
+        {
+          "path": "09_系列/毛选解读_卡通青年/02_资产/人物/CHAR-XIAOHE-CARTOON-V1/reference.png",
+          "sha256": "ef04419f6c26081269bc72eb954b0fd40f24e4783cbc42e46c7b3e7d9794381f"
+        }
+      ],
+      "time": null,
+      "attempt": "R001",
+      "adopted": true,
+      "runs_file": "runs/R001-page07.webp",
+      "original_return_filename": "media-generation-3-3-5-c-3-3-5-0-3aa302cd-d6bd-4974-904d-b8f9cd313a8f.webp",
+      "protagonist_visible": true,
+      "runs_sha256": "2fc311db04300f1f5203da1247ef7243b0540b0f88a4c1e8198318fdfaf7d5f0",
+      "output_path": "raw/07.png",
+      "output_sha256": "2c441373fdb1c0ccc6fc40e889b01c5e2720acc6937b0603edc24c692bf7d63f"
+    },
+    {
+      "page": 8,
+      "tool": "media.image_gen",
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "prompt": "近方形构图，暖白纸底，细腻彩铅手绘插画，柔和纸纹。第一张参考图是主角人物身份与画风参考：同一位约3到3.5头身的短身青年，C形额卷黑色短发、圆眼、圆脸带腮红，穿赭黄色无帽无口袋卫衣和米白内领、深青色卷边长裤、米白低帮帆布鞋带深青鞋头；严格保持脸、发型、比例和服装，不要变成高个子或儿童，不要背包。同伴栗色丸子头、砖红色外套、米白长裤，同样约3到3.5头身短身卡通，与主角明显不同。人物全身入镜、双脚真实支撑地面、柔和落地阴影，手与物体真实接触，无悬浮物。卡面只用图形图示，绝不出现伪文字。画面中绝对不要出现任何文字、字母、数字或水印。三卡图解：暖白背景前，赭黄卫衣主角双手举起三张无字卡片扇形展开，三张卡面分别只画一个眼睛图示、一个连接箭头图示、一个问号图示；砖红外套同伴站在旁侧一手指着问号卡点头。恰好两个人、恰好三张卡，无文字无数字。",
+      "input_refs": [
+        {
+          "path": "09_系列/毛选解读_卡通青年/02_资产/人物/CHAR-XIAOHE-CARTOON-V1/reference.png",
+          "sha256": "ef04419f6c26081269bc72eb954b0fd40f24e4783cbc42e46c7b3e7d9794381f"
+        }
+      ],
+      "time": null,
+      "attempt": "R001",
+      "adopted": true,
+      "runs_file": "runs/R001-page08.webp",
+      "original_return_filename": "media-generation-3-3-5-c-3-3-5-0-b4d1a587-8b36-4150-8d58-fcc5accfcf5e.webp",
+      "protagonist_visible": true,
+      "runs_sha256": "ca13998894826798dd8764bdecf142b7b2a08704d628a26b96421184e719d41c",
+      "output_path": "raw/08.png",
+      "output_sha256": "6d15a570f1b3fe2a9a1c4755872131c5a31f705f155a15b890e663cc5f73bd47"
+    },
+    {
+      "page": 9,
+      "tool": "media.image_gen",
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "prompt": "近方形构图，暖白纸底，细腻彩铅手绘插画，柔和纸纹。第一张参考图是主角人物身份与画风参考：同一位约3到3.5头身的短身青年，C形额卷黑色短发、圆眼、圆脸带腮红，穿赭黄色无帽无口袋卫衣和米白内领、深青色卷边长裤、米白低帮帆布鞋带深青鞋头；严格保持脸、发型、比例和服装，不要变成高个子或儿童，不要背包。同伴栗色丸子头、砖红色外套、米白长裤，同样约3到3.5头身短身卡通，与主角明显不同。人物全身入镜、臀部真实坐在石阶面上、双脚平贴地面、柔和落地阴影，手与物体真实接触，无悬浮物。画面中绝对不要出现任何文字、字母、数字或水印。社区绿地小径旁的低石阶与大树：阳光洒下，赭黄卫衣主角与砖红外套同伴并排坐在低石阶上晒太阳，主角双手撑在身侧石阶面上、闭眼微笑仰脸迎光，同伴双手扶膝放松微笑；背景草坪与树荫，没有服务卡没有工具。恰好两个人、一段石阶、一棵大树，无文字无数字。",
+      "input_refs": [
+        {
+          "path": "09_系列/毛选解读_卡通青年/02_资产/人物/CHAR-XIAOHE-CARTOON-V1/reference.png",
+          "sha256": "ef04419f6c26081269bc72eb954b0fd40f24e4783cbc42e46c7b3e7d9794381f"
+        }
+      ],
+      "time": null,
+      "attempt": "R001",
+      "adopted": true,
+      "runs_file": "runs/R001-page09.webp",
+      "original_return_filename": "media-generation-3-3-5-c-3-3-5-0-000cd3be-c271-4f95-9252-d84dcf8e0b0c.webp",
+      "protagonist_visible": true,
+      "runs_sha256": "4b43b320f7a3c9ab90ba4e07f634ff07f0af858f3e75296df05192d9c277b6d5",
+      "output_path": "raw/09.png",
+      "output_sha256": "e6d808bbddc11e49babb98687a578bc65e437ddccda53ae67a84d7b12b437b2e"
+    },
+    {
+      "page": 10,
+      "tool": "media.image_gen",
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "prompt": "近方形构图，暖白纸底，细腻彩铅手绘插画，柔和纸纹。第一张参考图是主角人物身份与画风参考：同一位约3到3.5头身的短身青年，C形额卷黑色短发、圆眼、圆脸带腮红，穿赭黄色无帽无口袋卫衣和米白内领、深青色卷边长裤、米白低帮帆布鞋带深青鞋头；严格保持脸、发型、比例和服装，不要变成高个子或儿童，不要背包。同伴栗色丸子头、砖红色外套、米白长裤，同样约3到3.5头身短身卡通，与主角明显不同。人物全身入镜、双脚真实支撑地面、柔和落地阴影，手与物体真实接触，无悬浮物。书封无字，绝不出现伪文字。画面中绝对不要出现任何文字、字母、数字或水印。黄昏社区绿地灌木区旁：赭黄卫衣主角站着双手捧一本无字深青色书认真讲述，砖红外套同伴站在旁侧双手交叠倾听点头；背景浅木工具屋、草坪与一排新栽灌木，夕阳暖光。恰好两个人、一本书、一间工具屋，无文字无数字。",
+      "input_refs": [
+        {
+          "path": "09_系列/毛选解读_卡通青年/02_资产/人物/CHAR-XIAOHE-CARTOON-V1/reference.png",
+          "sha256": "ef04419f6c26081269bc72eb954b0fd40f24e4783cbc42e46c7b3e7d9794381f"
+        }
+      ],
+      "time": null,
+      "attempt": "R001",
+      "adopted": true,
+      "runs_file": "runs/R001-page10.webp",
+      "original_return_filename": "media-generation-3-3-5-c-3-3-5-0-45b60957-a138-415d-9564-2d24e46c5b74.webp",
+      "protagonist_visible": true,
+      "runs_sha256": "aee2fe1f8606debd183db4bcd4fccc3e7b22891c4e85bb11abeaff20083dbf4a",
+      "output_path": "raw/10.png",
+      "output_sha256": "c4b0815b58e83cb4b206024c5e83625ca6cbbd95e31adc7ec5e451738e260a84"
+    }
+  ],
+  "attempts": [
+    {
+      "attempt": "R001",
+      "pages": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "adopted_pages": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "rejected_pages": [],
+      "note": "逐批每批不超过4张逐张实看，10页均采用，无返修淘汰件。"
+    }
+  ]
+}

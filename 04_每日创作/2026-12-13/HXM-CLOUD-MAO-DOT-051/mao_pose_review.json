@@ -1,0 +1,117 @@
+{
+  "status": "passed",
+  "manifest_sha256": "0a45d83de60a3118923f15227a53bedb924723e70c5fc251a8576ed89405528f",
+  "scope": "Actual observations only; not generated from prompts.",
+  "pages": [
+    {
+      "page": 1,
+      "sha256": "63773a8443fdd08bddb155d60cbe0ea56fa2929c08f6875f4cb6404d4d7a7733",
+      "head_neck": "头颈转向右侧雨幕，眉毛皱起，与躯干协调。",
+      "shoulders_arms": "双肩自然，一臂摊向雨幕、一臂垂落，无多肢。",
+      "torso_pelvis": "躯干与骨盆同向朝观众，重心在双脚之间。",
+      "knees_feet": "双膝自然伸直、双脚平贴干地，鞋头朝前。",
+      "ground_support": "双脚完整落地承重，三把伞插在架槽、总量牌挂墙。",
+      "hand_object_contact": "摊开的手未抓物，垂落手自然，无穿模。",
+      "gaze_object_orientation": "视线落站外雨幕，总量牌只有小伞图形无字。"
+    },
+    {
+      "page": 2,
+      "sha256": "1398309aa894ce44b1f7f88fd46144f5163c4984d3a78011c9ec189f21b3b300",
+      "head_neck": "头颈转向左侧伞架，与躯干协调。",
+      "shoulders_arms": "一臂伸出食指点伞柄、一臂垂落，无多肢。",
+      "torso_pelvis": "躯干骨盆朝观众偏左，重心在双脚之间。",
+      "knees_feet": "双膝伸直、双脚平贴干地。",
+      "ground_support": "双脚落地，三把伞伞尖朝下插架槽。",
+      "hand_object_contact": "食指指向第三把伞柄，未穿模。",
+      "gaze_object_orientation": "视线落指尖所指伞柄，空位清楚。"
+    },
+    {
+      "page": 3,
+      "sha256": "3c2c9f936beae1a481d9dd9987d41e983148529fa0ac6099aabba32fc3376e04",
+      "head_neck": "头颈转向右侧待修筐，与躯干协调。",
+      "shoulders_arms": "双臂向两侧分指空钩与待修筐，无多肢。",
+      "torso_pelvis": "躯干骨盆朝观众，重心居中。",
+      "knees_feet": "双膝伸直、双脚平贴干地。",
+      "ground_support": "双脚落地，待修筐落地面、空钩挂墙。",
+      "hand_object_contact": "双手指向目标未抓物，无融合。",
+      "gaze_object_orientation": "视线落待修筐锈红坏伞。"
+    },
+    {
+      "page": 4,
+      "sha256": "424d4aff79548c92b0ffee982fb48bee47ae82c8f5f024bcf01bb7550b59654c",
+      "head_neck": "头颈转向右侧伞架，与躯干协调。",
+      "shoulders_arms": "一手掌心向上托向总量牌、一手食指指伞架。",
+      "torso_pelvis": "躯干骨盆朝观众，重心居中。",
+      "knees_feet": "双膝伸直、双脚平贴干地。",
+      "ground_support": "双脚落地，总量牌支架与伞架落地。",
+      "hand_object_contact": "托牌手未穿牌，指伞手指向三把伞。",
+      "gaze_object_orientation": "视线落伞架，牌面只有小伞图形。"
+    },
+    {
+      "page": 5,
+      "sha256": "940e4ec0e78769554146f87873709d0b0bd2a36bf2e091b80adb8c6c26be900c",
+      "head_neck": "头颈抬向标签挂钩，与躯干协调。",
+      "shoulders_arms": "一臂高举挂标签、一臂托两枚标签。",
+      "torso_pelvis": "躯干骨盆朝分类架偏侧，重心居中。",
+      "knees_feet": "双膝伸直、双脚平贴干地。",
+      "ground_support": "双脚落地，分类架四脚落地、伞悬挂伞尖朝下。",
+      "hand_object_contact": "手指捏住标签挂环，另一手托住两枚标签。",
+      "gaze_object_orientation": "视线落高举的青绿标签。"
+    },
+    {
+      "page": 6,
+      "sha256": "2194a55b44294c329ad6089f91665637191bfb607e0f6e6f61271e9aec757fa6",
+      "head_neck": "头颈低向双手，与躯干协调。",
+      "shoulders_arms": "双臂向前双手握伞柄，无多肢。",
+      "torso_pelvis": "躯干骨盆朝归还架偏侧，重心居中。",
+      "knees_feet": "双膝伸直、双脚平贴干地。",
+      "ground_support": "双脚落地，归还伞伞尖入架槽、接水盘落架下、修好伞平放桌面。",
+      "hand_object_contact": "双手真实握住湿伞柄。",
+      "gaze_object_orientation": "视线落双手与架槽接触处。"
+    },
+    {
+      "page": 7,
+      "sha256": "e355ec2598d3a2d32de3da51884a8169f730fd4a10c7bef9525cb355644a3d44",
+      "head_neck": "头颈转向伞架，与躯干协调。",
+      "shoulders_arms": "一手掌心朝外稍等、一手食指指可用伞。",
+      "torso_pelvis": "躯干骨盆朝观众，重心居中。",
+      "knees_feet": "双膝伸直、双脚平贴干地。",
+      "ground_support": "双脚落地，四把伞插架槽、空钩挂墙。",
+      "hand_object_contact": "稍等手掌完整，指认手指向伞身。",
+      "gaze_object_orientation": "视线落四把可用伞，雨在站外。"
+    },
+    {
+      "page": 8,
+      "sha256": "d743073ba3efc3ab2540b25fb2c49198f53f206ed6befb43e3717bbb7e810a13",
+      "head_neck": "头颈微歪朝观众，与躯干协调。",
+      "shoulders_arms": "双臂摊开耸肩，无多肢。",
+      "torso_pelvis": "躯干骨盆朝观众，重心居中。",
+      "knees_feet": "双膝伸直、双脚平贴干地。",
+      "ground_support": "双脚落地，可用伞悬挂、待修筐落地面。",
+      "hand_object_contact": "双手摊开未抓物。",
+      "gaze_object_orientation": "视线朝观众偏右，图标牌无字。"
+    },
+    {
+      "page": 9,
+      "sha256": "4c7894bc6e46405f4cf7ceb75272b654bcfb4b5d8f2557102a19a0d4d6e8c855",
+      "head_neck": "头颈低向书页，与躯干协调。",
+      "shoulders_arms": "双臂屈肘双手捧书两侧。",
+      "torso_pelvis": "躯干骨盆坐姿同向，臀部落凳面。",
+      "knees_feet": "双膝自然弯曲、双脚平贴干地。",
+      "ground_support": "凳面承重、凳腿落地、双脚落地，伞架落地。",
+      "hand_object_contact": "双手真实捧住书的左右两侧。",
+      "gaze_object_orientation": "视线落书页，书朝使用者、无字。"
+    },
+    {
+      "page": 10,
+      "sha256": "29699629a2a2e80cd04f4eeeada6e7ac4aedaa81fd5dba2ef0e50708227c7225",
+      "head_neck": "头颈转向分类架，与躯干协调。",
+      "shoulders_arms": "一臂垂握伞柄、一臂食指指分类架。",
+      "torso_pelvis": "躯干骨盆朝观众，重心居中。",
+      "knees_feet": "双膝伸直、双脚平贴干地。",
+      "ground_support": "双脚落地，手中伞伞尖近地面、架上伞悬挂、待修筐落地。",
+      "hand_object_contact": "一手真实握住伞柄弯钩。",
+      "gaze_object_orientation": "视线落分类架四把可用伞，雨在站外。"
+    }
+  ]
+}

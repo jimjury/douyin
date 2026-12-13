@@ -1,0 +1,184 @@
+{
+  "status": "passed",
+  "actual_images_viewed": true,
+  "plan_sha256": "d00ea6f2081080c17997c659f8423070ef81065b18d1e92bc5fcfd94f13d2011",
+  "pages": [
+    {
+      "page": 1,
+      "sha256": "c394dc83e22146a156355f4a8622d286b913f0b25d26d759bdad90c7983ff1b6",
+      "observation": "主角举空白记录卡摊手为难，来访者捏叶形牌惊讶委屈，蓝带陶盆在架上，转嫁对照成立，无伪文字。",
+      "physical_evidence": "两人全身站立双脚落地，主角一手持卡一手摊开，来访者一手捏牌一手摊开，视线相对。"
+    },
+    {
+      "page": 2,
+      "sha256": "fc0724dec083091350b210a55b6ae99be0ae4b5a9cd3609cc62c0ee6b7a539f0",
+      "observation": "主角指空白卡、空挂钩在架边，来访者双手捏叶形牌委屈，漏记归因成立，无伪文字。",
+      "physical_evidence": "双脚落地，主角一手持卡一手指卡面，来访者双手收身前，头颈朝向彼此。"
+    },
+    {
+      "page": 3,
+      "sha256": "33090930136089b1797de74972558ae9a9113dcd83e4ee143bdec742fbc3ec41",
+      "observation": "三张图标卡（寄养架/浇水壶彩点/叶形牌）摆台面，主角指台面、来访者举叶形牌看卡，自己能核什么可读。",
+      "physical_evidence": "来访者双脚落地，主角双脚在台后落地可见，指尖朝台面，视线朝图标卡与叶形牌。"
+    },
+    {
+      "page": 4,
+      "sha256": "c5349f99246894637b021c672bcd6b1990c065f678341cd74a9d6d51d3a2c30d",
+      "observation": "主角扶蓝带陶盆指蓝带示意，来访者前倾眼睛亮，盆在原位成立，无伪文字。",
+      "physical_evidence": "双脚落地，主角一手触盆沿一手指蓝带，来访者双手交握身前，视线朝盆与对方。"
+    },
+    {
+      "page": 5,
+      "sha256": "1145c87e6f84c6692a923d3ab4b2c93669afdd04d9c2de0155130cf04dfa32e7",
+      "observation": "彩点记录板三行彩点连着，主角指彩点行，来访者举叶形牌看板，浇水壶挂板边，流转无断档可读。",
+      "physical_evidence": "双脚落地，主角食指朝彩点、另一手垂侧，来访者一手举牌，视线朝记录板。"
+    },
+    {
+      "page": 6,
+      "sha256": "7f21ce395917d77beb340dc4b6708a58f26e9593fec2ddbe9d15c4d903d86698",
+      "observation": "来访者递叶形牌、主角接牌扶盆，盆身挂同形小叶牌，两牌呼应补最后一环成立。",
+      "physical_evidence": "双脚落地，递牌接牌手部接触真实，主角另一手触盆沿，视线朝叶形牌。"
+    },
+    {
+      "page": 7,
+      "sha256": "f1b8e6227984c6c7e91af75b4b58f700a7dd970dd8a5c89af18485985b2278de",
+      "observation": "主角一手指盆身裂纹一手掌心朝外，来访者触盆沿点头，蓝带陶盆在台上，只核必要成立。返修后两人均站在地面。",
+      "physical_evidence": "四脚平落地面分居台两侧，主角指尖朝裂纹、掌心朝外，来访者手触盆沿。"
+    },
+    {
+      "page": 8,
+      "sha256": "6da606161bac3da0335e5b52bd1f29fee1cb2502f4a921fba278881c4458704d",
+      "observation": "主角双手贴图标顺序条到架边，补好的色块记录卡挂回钩上，来访者抱蓝带陶盆等候，防复发成立。",
+      "physical_evidence": "双脚落地，主角双手扶顺序条，来访者双手抱盆，视线朝顺序条与对方。"
+    },
+    {
+      "page": 9,
+      "sha256": "69a3cdf5be00ff19f62ed5038287e849fafe636182f2a3b0cab41cfb94cbfbde",
+      "observation": "来访者双手抱蓝带陶盆开心，主角竖拇指，花房出口与寄养架背景，先查自己手边兑现首图。",
+      "physical_evidence": "双脚落地，来访者双手稳抱陶盆，主角一手竖拇指一手垂侧，视线相对。"
+    }
+  ],
+  "transitions": [
+    {
+      "from": 1,
+      "to": 2,
+      "observation": "被要求证明转漏记归因，同一寄养架与叶形牌延续。"
+    },
+    {
+      "from": 2,
+      "to": 3,
+      "observation": "归因转三张图标卡分清自己能核什么。"
+    },
+    {
+      "from": 3,
+      "to": 4,
+      "observation": "图标卡转查架蓝带陶盆原位。"
+    },
+    {
+      "from": 4,
+      "to": 5,
+      "observation": "查架转对浇水彩点流转。"
+    },
+    {
+      "from": 5,
+      "to": 6,
+      "observation": "彩点板转叶形牌补最后一环。"
+    },
+    {
+      "from": 6,
+      "to": 7,
+      "observation": "补一环转指裂纹只核必要，台面交件延续。"
+    },
+    {
+      "from": 7,
+      "to": 8,
+      "observation": "只核必要转补记贴顺序条，盆已抱起。"
+    },
+    {
+      "from": 8,
+      "to": 9,
+      "observation": "贴顺序转抱盆交回竖拇指，兑现闭环。"
+    }
+  ],
+  "criteria": {
+    "depth": {
+      "status": "passed",
+      "evidence": "第2页归因翻转、第3页自己能核什么、第7页只核必要，非口号。"
+    },
+    "hook": {
+      "status": "passed",
+      "evidence": "第1页取寄养盆栽被要求先证明送来过，选中钩子A与封面一致。"
+    },
+    "payoff": {
+      "status": "passed",
+      "evidence": "第9页抱盆交回、先查自己手边再请对方补一环，兑现第1页。"
+    },
+    "anatomy": {
+      "status": "passed",
+      "evidence": "逐页头颈肩臂躯干骨盆膝脚朝向协调，无肢体扭曲或多余肢体；第7页返修后四脚落地。"
+    },
+    "physical": {
+      "status": "passed",
+      "evidence": "双脚落地、持卡捏牌、扶盆指蓝带、指彩点、递接叶形牌、抱盆等手物接触逐页实看成立。"
+    },
+    "continuity": {
+      "status": "passed",
+      "evidence": "赭黄主角、浅紫来访者、蓝带盆栽、叶形牌跨页延续；寄养架到工作台、记录板、出口时序清楚。"
+    },
+    "typography": {
+      "status": "passed",
+      "evidence": "9页三行文案字号框线统一，末行青绿强调，图内无伪文字数字，公开图无内部人物名。"
+    },
+    "novelty": {
+      "status": "passed",
+      "evidence": "社区花房盆栽寄养站区别于最近5期082竹编展、083风筝工坊、084羽毛球晨练、085星空观测夜、086创客教室翻页机；机制查证成本分配区别于081/004/090。"
+    }
+  },
+  "defects": [
+    {
+      "page": 1,
+      "status": "closed",
+      "resolution": "记录卡角有小叶与彩点图形而非纯空白，仍无文字，不影响漏记对照，保留并如实记录。"
+    },
+    {
+      "page": 2,
+      "status": "closed",
+      "resolution": "架上盆身为白底蓝条而非陶土蓝带蝴蝶结、主角表情偏微笑，蓝带身份与指空白卡动作仍可读，保留。"
+    },
+    {
+      "page": 3,
+      "status": "closed",
+      "resolution": "R001图标卡出现猫图形已淘汰返修R002；采用图主角下半身被工作台遮挡但双脚落地可见，保留。"
+    },
+    {
+      "page": 5,
+      "status": "closed",
+      "resolution": "来访者外套多出连帽、架下多三本书，小偏差不影响彩点流转，保留。"
+    },
+    {
+      "page": 6,
+      "status": "closed",
+      "resolution": "盆身为白底蓝纹带而非陶土蓝带蝴蝶结，两枚叶形牌呼应仍成立，保留。"
+    },
+    {
+      "page": 7,
+      "status": "closed",
+      "resolution": "R001来访者站在台面上已淘汰返修R002；采用图四脚落地、裂纹与蓝带清楚。"
+    },
+    {
+      "page": 8,
+      "status": "closed",
+      "resolution": "顺序条为竖版、补记卡多一枚爱心图形，查证顺序（架/彩点/叶形牌）仍可读，保留。"
+    },
+    {
+      "page": 9,
+      "status": "closed",
+      "resolution": "来访者鞋面有浅紫色块，小偏差不影响兑现，保留。"
+    }
+  ],
+  "platform_preview": "pending",
+  "music_audition": "pending",
+  "ai_label": "pending",
+  "published": false,
+  "manifest_sha256": "a48b2e06db7c63475754ff56c8b0ac5ba759e130e0d1b16c75709f74fb0ab8b4"
+}

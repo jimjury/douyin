@@ -1,0 +1,28 @@
+{
+  "run_id": "R007",
+  "page": 6,
+  "tool": "built-in ImageGen",
+  "model": null,
+  "seed": null,
+  "task_id": null,
+  "prompt": "One unlettered full-bleed 4:5 portrait illustration, fine colored pencils over warm ivory tactile paper with soft graphite hatching, muted editorial comic, no logos or typography. Close action detail over left shoulder, a real left hand in rolled muted teal sleeve grips and has just slid the ONE little muted-teal rectangular tile from lower-right to upper-right of the indigo-edged right proof. The fingers visibly touch the top edge of the tile, which stays flush against paper in the first pale block. Lower-right region remains empty of any teal tile. Do NOT draw original position ghost, movement arrows, trail, extra rectangles or marks. Apricot sheet partly visible on left, still exactly two dark bars. One matching silver clip on each top edge where shown. Both proofs flat on cream table and right proof edges visible. Composition emphasis on natural fingers, tile at first section and tile-free lower area. Same sheets and hatching as room reference.",
+  "input_refs": [
+    {
+      "path": "04_每日创作/2026-12-11/HXM-CLOUD-DOT-014/refs/round-proof-master.png",
+      "sha256": "a28da6a369ca9b71dd00f1b4556b2f944f9ebb3048952e80c0ba9b54e76e27df"
+    },
+    {
+      "path": "02_资产库/01_人物/CHAR-XIAOYAN-YOUNG-V2/reference.png",
+      "sha256": "1364375cdd9fc646b51b48e05d0726728d47313ea0c7afa97ffa01b7c8252931"
+    }
+  ],
+  "time": "2026-12-11T07:16:47.393702+00:00",
+  "output_path": "runs/R007/06.png",
+  "output_sha256": "d7c997f5a57347d8540dc98d55bc356b237b93d3205cfc6bc7956c867a6f8b0e",
+  "tool_return": {
+    "filename": "exec-59cfd09c-2009-4311-bf98-7aaa857bcbbb.png",
+    "image_mime": "image/png"
+  },
+  "selected": true,
+  "review": "过肩手在首段扶同一青片，指尖接触可信，右版末段恢复无青片；两夹仍在各页顶，未出现第二片。"
+}

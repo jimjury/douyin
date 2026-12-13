@@ -1,0 +1,117 @@
+{
+  "status": "passed",
+  "manifest_sha256": "3a3ee37bf42482661f6eadeb3f4dbfee27aa7ef1d889b606d0d29fba329f8af1",
+  "scope": "Actual observations only; not generated from prompts.",
+  "pages": [
+    {
+      "page": 1,
+      "sha256": "089b74bb93c2c5a38384050ba8ec81dbfd70a387d22b0b61ad915508142964da",
+      "head_neck": "头转向木架陶碗，颈部协调",
+      "shoulders_arms": "右手捏单左手垂放",
+      "torso_pelvis": "躯干朝右骨盆正对前方",
+      "knees_feet": "双膝伸直双脚朝前",
+      "ground_support": "双脚平贴干地面有阴影",
+      "hand_object_contact": "手指捏住取坯单，实看无误",
+      "gaze_object_orientation": "视线落陶碗，标牌朝观众"
+    },
+    {
+      "page": 2,
+      "sha256": "0024c11391cb0d3df011d88d6dd8d45c93b6b49c79129ebec23affaf39e8bb3a",
+      "head_neck": "头转向工作人员，实看无误",
+      "shoulders_arms": "双手捏单于胸前，实看无误",
+      "torso_pelvis": "躯干朝右骨盆正对前方",
+      "knees_feet": "双膝伸直双脚朝前",
+      "ground_support": "双脚平贴干地面有阴影",
+      "hand_object_contact": "双手捏住取坯单，实看无误",
+      "gaze_object_orientation": "视线落工作人员与圆片"
+    },
+    {
+      "page": 3,
+      "sha256": "c63552fdf73ba249418cb332ac75a09c1bd10c34c4c3a51f226c3ea414fa842f",
+      "head_neck": "头低向陶碗排，实看无误",
+      "shoulders_arms": "一手捏单贴胸一手悬停碗上",
+      "torso_pelvis": "躯干朝右骨盆正对前方",
+      "knees_feet": "双膝伸直双脚朝前",
+      "ground_support": "双脚平贴干地面有阴影",
+      "hand_object_contact": "捏单手接触纸片，悬停手未触碗",
+      "gaze_object_orientation": "视线在相似碗之间"
+    },
+    {
+      "page": 4,
+      "sha256": "5fc7df263d258ba2402ad707b7c8ed08b977fbf15fd108d67f610f90975bb353",
+      "head_neck": "头转向标牌方向，实看无误",
+      "shoulders_arms": "一手指向标牌一手垂捏单",
+      "torso_pelvis": "躯干朝右骨盆正对前方",
+      "knees_feet": "双膝伸直双脚朝前",
+      "ground_support": "双脚平贴干地面有阴影",
+      "hand_object_contact": "垂手捏住取坯单，实看无误",
+      "gaze_object_orientation": "视线顺手指落标牌"
+    },
+    {
+      "page": 5,
+      "sha256": "fb8f1e3f1f3ea6ea0c07c70e6ab59146f90889b232fb41f4c7e92891fefc4f88",
+      "head_neck": "头朝前方工作人员",
+      "shoulders_arms": "一手抱记录本一手捏笔",
+      "torso_pelvis": "躯干朝右骨盆随步态",
+      "knees_feet": "迈步屈膝双脚先后着地",
+      "ground_support": "双脚着干地面有阴影",
+      "hand_object_contact": "手臂抱本、手指捏笔",
+      "gaze_object_orientation": "视线朝前方路线，实看无误"
+    },
+    {
+      "page": 6,
+      "sha256": "47f75e703accb49aa292cbc65c57440cf9fbf34d09b53e27ff9eabe592145989",
+      "head_neck": "头低下看记录本，实看无误",
+      "shoulders_arms": "一手托本一手握笔书写",
+      "torso_pelvis": "躯干朝右骨盆正对前方",
+      "knees_feet": "双膝伸直双脚朝前",
+      "ground_support": "双脚平贴干地面有阴影",
+      "hand_object_contact": "笔尖接触本页，实看无误",
+      "gaze_object_orientation": "视线落本面路线圆点"
+    },
+    {
+      "page": 7,
+      "sha256": "c91bd2f99be0e3cb80a49b63f1da50e476be2435a3a4c48a457a87ac9aa03ac6",
+      "head_neck": "头转向露出标牌，实看无误",
+      "shoulders_arms": "一手指认一手抱记录本",
+      "torso_pelvis": "躯干朝右骨盆正对前方",
+      "knees_feet": "双膝伸直双脚朝前",
+      "ground_support": "双脚平贴干地面有阴影",
+      "hand_object_contact": "手臂抱住记录本，实看无误",
+      "gaze_object_orientation": "视线落标牌，标牌朝观众"
+    },
+    {
+      "page": 8,
+      "sha256": "935cf10f618d64752d9611a5dde146d9e1fbde5e31051f961e97dfba654166b0",
+      "head_neck": "头转向工作人员，实看无误",
+      "shoulders_arms": "双手捧书于胸前，实看无误",
+      "torso_pelvis": "躯干朝右骨盆正对前方",
+      "knees_feet": "双膝伸直双脚朝前",
+      "ground_support": "双脚平贴干地面有阴影",
+      "hand_object_contact": "双手捧住书脊书面",
+      "gaze_object_orientation": "视线落工作人员，实看无误"
+    },
+    {
+      "page": 9,
+      "sha256": "0ef7b2115644b6e149d76d04bb41a0a016829aebb288615fbe4e4053b84d4595",
+      "head_neck": "头转向工作人员，实看无误",
+      "shoulders_arms": "一手捏单迈步一手垂放",
+      "torso_pelvis": "躯干朝右骨盆随步态",
+      "knees_feet": "迈步屈膝双脚先后着地",
+      "ground_support": "双脚着干地面有阴影",
+      "hand_object_contact": "手指捏住取坯单，实看无误",
+      "gaze_object_orientation": "视线朝工作人员与标牌侧"
+    },
+    {
+      "page": 10,
+      "sha256": "94c46aeeb571d3c1da2b1b1d30b7dce22491d1282b31379794b72955c8192a69",
+      "head_neck": "头转向工作人员，实看无误",
+      "shoulders_arms": "一手托碗一手抱记录本",
+      "torso_pelvis": "躯干朝右骨盆正对前方",
+      "knees_feet": "双膝伸直双脚朝前",
+      "ground_support": "双脚平贴干地面有阴影",
+      "hand_object_contact": "手掌托住碗底，实看无误",
+      "gaze_object_orientation": "视线落工作人员，实看无误"
+    }
+  ]
+}

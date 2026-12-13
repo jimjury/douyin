@@ -1,0 +1,11 @@
+{
+  "page": 6,
+  "selected": false,
+  "source": "中断前在云端保存的样图",
+  "source_filename": "exec-e2a5b623-b9e6-4ddf-9801-91a1ef8ee26c.png",
+  "original_prompt": null,
+  "input_refs": null,
+  "time": "2026-12-11T08:19:11.603570+00:00",
+  "output_sha256": "a79deebf986307440c6e35c134ebd11ba04456c0a7cc07dd8b3cf122d10ab967",
+  "review": "两手试放和平台上的单挡可辨；中断时未留下原始工具调用。复生有完整可核的参考与提示，所以本样不入成稿。"
+}

@@ -1,0 +1,168 @@
+{
+  "status": "passed",
+  "actual_images_viewed": true,
+  "plan_sha256": "761b679efb2bfea4c32871fc9237e3cfcc0eb7294856be480ecd9baa94dbec01",
+  "pages": [
+    {
+      "page": 1,
+      "sha256": "b97e601f5c5bdc7f2f747c285d362e0a74151335e60c20193c4168f5417a051b",
+      "observation": "三人全部皱眉互等：主角手悬镜筒旁、浅蓝拿铅笔摊手、浅绿扶排队柱摊手，钩子成立。",
+      "physical_evidence": "三人双脚平贴露台地面；主角一手近镜筒一手收回，浅蓝手握铅笔，浅绿手扶短柱；望远镜三脚架前两腿落地、后腿透视落点在后方地面。"
+    },
+    {
+      "page": 2,
+      "sha256": "12955850b41729685b661ec6d10d4fbcffcd8d0c9cc4e24c6dc28063f38fcefe",
+      "observation": "主角扶镜筒指天空、浅蓝扶记录本竖食指、浅绿扶排队柱请进手势，三种贡献同屏。",
+      "physical_evidence": "三人双脚承重；手分别接触镜筒、记录本、短柱，指向天空与排队绳外方向清楚。"
+    },
+    {
+      "page": 3,
+      "sha256": "e5f972b7ba026521bbcaa0639b7b37a08e8ece088d64d810541ed3c7738ac8d3",
+      "observation": "主角与浅蓝在望远镜两侧手悬又缩回互望皱眉、浅绿后方摊手，一体不解等待。",
+      "physical_evidence": "两人双脚分开站立、手不抓握悬停；浅绿双手摊开，三脚架腿不压鞋。"
+    },
+    {
+      "page": 4,
+      "sha256": "84954f1d5a307a0a11729870616922c1c0c9f574ef6629aa128e5f89fce16ac5",
+      "observation": "三人各站浅蓝赭黄浅绿圆垫：扶记录本、扶三脚架、扶排队柱引导，区别分区可见。",
+      "physical_evidence": "三人双脚落在各自圆垫；手接触记录本、三脚架腿、短柱，互望微笑。"
+    },
+    {
+      "page": 5,
+      "sha256": "46b6ee12b8318077baee944384c40e2850b3bc95e270b23090ad452ff6fd3d24",
+      "observation": "主角蹲贴第一条箭头贴纸并指向浅蓝圆垫，两位同伴低头看两条箭头连接三垫。",
+      "physical_evidence": "主角蹲姿双脚平贴地面、一手按贴纸一手指向接收圆垫；同伴站立低头，望远镜在边缘。"
+    },
+    {
+      "page": 6,
+      "sha256": "0087cdb341b725c3b587afd47d8801c67e4cc37a0fed10099f001b9fc96a7c5d",
+      "observation": "主角左侧转身张开手掌朝浅蓝同伴、浅蓝竖拇指扶记录本回应、浅绿扶柱等待，信号接收者明确。",
+      "physical_evidence": "主角双脚朝右站立、一手扶镜筒一手掌朝确认者；浅蓝拇指朝主角，视线相对。"
+    },
+    {
+      "page": 7,
+      "sha256": "eb0d1abe7a2f5b4155aab0e8d239e9e2851a493dc8065752a36c55125566a754",
+      "observation": "浅蓝弯腰眼睛凑目镜观察、主角扶三脚架腿守护、浅绿掌心朝外请稍等，协作发生。",
+      "physical_evidence": "浅蓝双脚站立躯干前倾、双手背身后不碰镜筒；主角手扶三脚架腿，浅绿手扶短柱。"
+    },
+    {
+      "page": 8,
+      "sha256": "660fc5b356af300cc12d40ab4dae0872a21d8aa9d74a90ae4d180f872ba41940",
+      "observation": "主角坐长凳捧合上深青书讲述、两位同伴相握倾听、望远镜一角背景，来源意译页。",
+      "physical_evidence": "三人臀部落凳面双脚平贴地面；主角双手捧书，视线对同伴。"
+    },
+    {
+      "page": 9,
+      "sha256": "dd062c8dddb14a9d651ce2445e0cac543e0e3c6d87f1f3788c3a9527f282c844",
+      "observation": "三人各站圆垫微笑：浅蓝双手放唯一记录本、主角扶三脚架摊手、浅绿扶柱挥手，边界兑现。",
+      "physical_evidence": "三人双脚落圆垫；手接触记录本、三脚架、短柱，无重复本子。"
+    }
+  ],
+  "transitions": [
+    {
+      "from": 1,
+      "to": 2,
+      "observation": "互等钩子转三种贡献交代，望远镜记录桌排队绳同物延续。"
+    },
+    {
+      "from": 2,
+      "to": 3,
+      "observation": "依赖证据转一体不解等待近景，情绪转皱眉。"
+    },
+    {
+      "from": 3,
+      "to": 4,
+      "observation": "等待转彩色圆垫分区，区别是联系条件。"
+    },
+    {
+      "from": 4,
+      "to": 5,
+      "observation": "分区转地面箭头接口，顺序可视化。"
+    },
+    {
+      "from": 5,
+      "to": 6,
+      "observation": "画接口转手掌信号朝确认者拇指回应。"
+    },
+    {
+      "from": 6,
+      "to": 7,
+      "observation": "信号确认转目镜观察协作发生。"
+    },
+    {
+      "from": 7,
+      "to": 8,
+      "observation": "结果转坐凳捧书讲述来源。"
+    },
+    {
+      "from": 8,
+      "to": 9,
+      "observation": "来源判断转圆垫远景边界兑现。"
+    }
+  ],
+  "criteria": {
+    "depth": {
+      "status": "passed",
+      "evidence": "第2页三种贡献缺一不可、第3页一体不解等待、第4页区别分区、第5页箭头接口、第6页信号朝接收者、第7页协作发生，机制由画面证据支撑。"
+    },
+    "hook": {
+      "status": "passed",
+      "evidence": "首图互相配合望远镜没人先动都在等别人与三人皱眉互等同屏，前3页交付依赖与接口缺失判断。"
+    },
+    "payoff": {
+      "status": "passed",
+      "evidence": "末页说彼此需要时说清各自提供什么在何时接上、分清责任不是把人只看成功能，兑现首图问题。"
+    },
+    "anatomy": {
+      "status": "passed",
+      "evidence": "逐页头胸骨盆膝脚方向协调，蹲贴箭头、弯腰目镜观察、坐凳、手掌信号姿态合理，无多肢扭身，三人身高比例一致。"
+    },
+    "physical": {
+      "status": "passed",
+      "evidence": "双脚或凳面支撑真实，手与镜筒/记录本/短柱/贴纸/书接触，信号朝实际接收者，道具分区清楚。"
+    },
+    "continuity": {
+      "status": "passed",
+      "evidence": "深青望远镜、折叠记录桌唯一记录本、排队绳、彩色圆垫跨页一致；返修已消除昼景、悬腿、信号错向、成人比例与重复本子。"
+    },
+    "typography": {
+      "status": "passed",
+      "evidence": "排字与plan逐页一致，字号层级统一，图内无文字数字，无内部人物名。"
+    },
+    "novelty": {
+      "status": "passed",
+      "evidence": "社区天文观测夜载体避开最近5期小食堂岛台模型、文艺分区、市集模型展、苗圃育苗、合唱排练厅；不用纸影剧表演空间。"
+    }
+  },
+  "defects": [
+    {
+      "status": "closed",
+      "resolution": "第1页R001微笑扶镜等待不成立，R002三人皱眉互等采用。"
+    },
+    {
+      "status": "closed",
+      "resolution": "第3页R001昼景星图水杯且腿压鞋，R002黄昏皱眉互望采用。"
+    },
+    {
+      "status": "closed",
+      "resolution": "第4页R001三脚架悬腿与额外物品，R002圆垫分区采用。"
+    },
+    {
+      "status": "closed",
+      "resolution": "第6页R001/R002信号接收者错误或不明确，R003换站位手掌朝浅蓝确认者采用。"
+    },
+    {
+      "status": "closed",
+      "resolution": "第7页R001同伴成人比例眼睛未对目镜，R002等高短身目镜观察采用。"
+    },
+    {
+      "status": "closed",
+      "resolution": "第9页R001重复记录本，R002唯一记录本采用。"
+    }
+  ],
+  "platform_preview": "pending",
+  "music_audition": "pending",
+  "ai_label": "pending",
+  "published": false,
+  "manifest_sha256": "e48dad49292966ba16eacdff4720288e3612e7891208e6c1bdc550764907d86d"
+}

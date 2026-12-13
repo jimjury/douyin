@@ -1,0 +1,405 @@
+{
+  "id": "HXM-CLOUD-MAO-DOT-036",
+  "title": "纠错不是换一个人来责怪，而是让错误少一个来处",
+  "source_topic_id": "MAO-DOT-036",
+  "status": "draft",
+  "editorial": {
+    "topic_key": "MAO-DOT-036",
+    "reader_problem": "将查错变成寻找一个应被羞辱的人",
+    "central_claim": "厘清事实、责任和可改条件，让纠正指向之后的行为",
+    "mechanism": "查错若只找一个可羞辱的人，错误的条件还在：本子新旧混装、旧页未回收、无版本标记、无人复核，下一个人照样踩中。纠错要分三层：先确认事实与影响，再分清个人遗漏与共同流程缺口、各自承担补救，最后把可改条件写进下一轮并用下一轮结果检验；指出错误对事不对人，真实责任也不被流程分析冲淡。",
+    "transfer": "家里漏交水费时，先核账单事实与影响，分清谁漏记与提醒方式的缺口，各自补缴与改提醒，下一期看是否再漏，而不是先给某人贴粗心标签。",
+    "boundary": "真实责任不能被流程分析冲淡，也不要求受影响者立即原谅",
+    "content_positioning": {
+      "primary_pillar": "阅读与经典启发",
+      "secondary_pillars": [
+        "协作方法",
+        "独立思考"
+      ],
+      "growth_problem": "将查错变成寻找一个应被羞辱的人。",
+      "reader_change": "从先问谁干的，转到先查事实、责任与可改条件，让错误少一个来处。",
+      "positive_value_evidence": "第2页查混装来处，第3页承认漏抽，第5页改条件，第7页下一轮检验。"
+    },
+    "tag_selection": [
+      {
+        "tag": "毛选",
+        "evidence": "第8页篇名意译"
+      },
+      {
+        "tag": "纠错",
+        "evidence": "全篇查错与改条件"
+      },
+      {
+        "tag": "协作方法",
+        "evidence": "第4-5页分清遗漏与流程缺口"
+      }
+    ]
+  },
+  "scenes": [
+    {
+      "id": "A",
+      "types": "社区剧团小舞台与红幕布",
+      "world": "木地板舞台、红幕布、舞台边小桌椅。"
+    },
+    {
+      "id": "B",
+      "types": "排练桌近景",
+      "world": "木桌、提示本、回收纸盒、核对卡。"
+    },
+    {
+      "id": "C",
+      "types": "排练厅角落长椅",
+      "world": "长椅、红幕布一角、叠放椅子。"
+    }
+  ],
+  "props": [
+    {
+      "id": "prompt_book",
+      "identity": "无字台词提示本，黄标签页中混一页蓝标签旧页，后封面贴绿色圆标记"
+    },
+    {
+      "id": "tabs",
+      "identity": "页边黄/蓝小标签区分新旧版"
+    },
+    {
+      "id": "old_page",
+      "identity": "蓝标签旧页，被抽出放入回收盒"
+    },
+    {
+      "id": "check_card",
+      "identity": "无字勾选框图形核对卡，逐步打勾"
+    },
+    {
+      "id": "recycle_box",
+      "identity": "桌边/椅边回收纸盒装旧页"
+    },
+    {
+      "id": "stage",
+      "identity": "木地板小舞台与红幕布"
+    },
+    {
+      "id": "book",
+      "identity": "无字封面书"
+    }
+  ],
+  "pages": [
+    {
+      "page": 1,
+      "lines": [
+        "台词念错了，",
+        "先问的却是：谁干的？"
+      ],
+      "scene_id": "A",
+      "scene": "社区剧团小舞台排练，红幕布背景。赭黄卫衣青年站在舞台边右手指向一位穿浅紫上衣的女演员，神情急切；女演员双手捧着一本打开的无字台词提示本，低头看着书页、满脸委屈困惑；旁边一位戴帽子的男演员摊开双手。全员双脚平贴木地板。",
+      "reader_gain": "错念与责怪同屏，问题具体成立。",
+      "next_reason": "到底是谁的错，还是错另有来处？",
+      "deletion_cost": "删掉失去具体问题与钩子。",
+      "protagonist_visible": true,
+      "props": [
+        "prompt_book",
+        "stage"
+      ]
+    },
+    {
+      "page": 2,
+      "lines": [
+        "先别定人，",
+        "先看错从哪来。"
+      ],
+      "scene_id": "B",
+      "scene": "排练桌近景。赭黄卫衣青年坐在桌边，双手把提示本摊开，指尖压着中间一页；那一页边缘贴着蓝色小标签、与前后页的黄色标签不同，明显是旧页混装。女演员坐在对面探头看书页。书页朝向两人，无字只有色块线条。",
+      "reader_gain": "错的来处显形：新旧两版混装，非演员乱念。",
+      "next_reason": "混装是谁的责任，影响怎么补？",
+      "deletion_cost": "删掉核心区分，只剩责怪。",
+      "protagonist_visible": true,
+      "props": [
+        "prompt_book",
+        "tabs"
+      ]
+    },
+    {
+      "page": 3,
+      "lines": [
+        "该认的认：",
+        "旧页是我漏抽的。"
+      ],
+      "scene_id": "B",
+      "scene": "排练桌边。赭黄卫衣青年站起身，一手按在自己胸口、一手把那页蓝色标签的旧页从提示本里抽出来，神情诚恳；女演员坐在椅子上抬头看他，肩膀放松下来。桌上放着提示本。",
+      "reader_gain": "真实责任不被流程冲淡：漏抽者当面承认。",
+      "next_reason": "只认错够吗，怎样不再发生？",
+      "deletion_cost": "删掉责任落点，纠错变空话。",
+      "protagonist_visible": true,
+      "props": [
+        "prompt_book",
+        "old_page"
+      ]
+    },
+    {
+      "page": 4,
+      "lines": [
+        "一个人漏抽，",
+        "流程也没拦住。"
+      ],
+      "scene_id": "B",
+      "scene": "桌面俯视近景。赭黄卫衣青年双手在桌上摆开三样无字图形物：一本无版本标记的提示本、一叠没回收的旧页、一个空着的核对勾选框图形牌；他低头看着三样东西，女演员在旁指着空勾选框。",
+      "reader_gain": "个人遗漏与共同流程缺口分开看清。",
+      "next_reason": "缺口怎样补进下一轮？",
+      "deletion_cost": "删掉无法知道要改什么条件。",
+      "protagonist_visible": true,
+      "props": [
+        "prompt_book",
+        "old_page",
+        "check_card"
+      ]
+    },
+    {
+      "page": 5,
+      "lines": [
+        "把改法写进",
+        "下一轮的本子里。"
+      ],
+      "scene_id": "B",
+      "scene": "排练桌边。赭黄卫衣青年把一枚绿色圆形标记贴到提示本封面角上，女演员把抽出的旧页放进桌边一只回收纸盒，两人面前摊着一张画有勾选框图形的无字核对卡，卡上已有两个对勾图形。",
+      "reader_gain": "可改条件落地：版本标记、旧页回收、双人核对。",
+      "next_reason": "改了条件，人还要被贴标签吗？",
+      "deletion_cost": "删掉办法停留在口头。",
+      "protagonist_visible": true,
+      "props": [
+        "prompt_book",
+        "recycle_box",
+        "check_card"
+      ]
+    },
+    {
+      "page": 6,
+      "lines": [
+        "说清这一页，",
+        "不给人贴标签。"
+      ],
+      "scene_id": "A",
+      "scene": "小舞台上。女演员站在舞台中央双手捧着贴了绿色标记的提示本重新开口念词，神情专注放松；赭黄卫衣青年站在舞台边双手垂放安静听着，点头。红幕布背景，双脚平贴木地板。",
+      "reader_gain": "指出错误对事不对人，演员能重新开口。",
+      "next_reason": "下一轮真的少出错了吗？",
+      "deletion_cost": "删掉人格定罪的反面证据。",
+      "protagonist_visible": true,
+      "props": [
+        "prompt_book",
+        "stage"
+      ]
+    },
+    {
+      "page": 7,
+      "lines": [
+        "下一轮排完，",
+        "错页没有再来。"
+      ],
+      "scene_id": "A",
+      "scene": "小舞台全景排练顺利：女演员与戴帽男演员面对面演对手戏，动作自然；赭黄卫衣青年坐在舞台边椅子上，膝上摊着提示本、右手在核对卡上打勾，神情欣慰。回收纸盒放在椅边，里面是旧页。",
+      "reader_gain": "用下一轮实际结果检验纠错是否有效。",
+      "next_reason": "这和原著有什么关系？",
+      "deletion_cost": "删掉效果无检验。",
+      "protagonist_visible": true,
+      "props": [
+        "prompt_book",
+        "check_card",
+        "recycle_box",
+        "stage"
+      ]
+    },
+    {
+      "page": 8,
+      "lines": [
+        "读《整顿党的作风》：",
+        "揭发错误，为的是改正，",
+        "不是把人整倒。"
+      ],
+      "scene_id": "C",
+      "scene": "排练厅角落长椅。赭黄卫衣青年坐在长椅上低头读一本无字封面的书，双手捧书、书页朝自己，双脚平贴地面；背景是垂下的红幕布一角和叠放的椅子。",
+      "reader_gain": "原著意译归属与界线说清。",
+      "next_reason": "回到排练场怎样收尾？",
+      "deletion_cost": "删掉失去来源界线说明。",
+      "protagonist_visible": true,
+      "props": [
+        "book",
+        "stage"
+      ]
+    },
+    {
+      "page": 9,
+      "lines": [
+        "纠错不是换一个人责怪，",
+        "而是让错误",
+        "少一个来处。"
+      ],
+      "scene_id": "A",
+      "scene": "小舞台返场全景，灯光温暖。女演员与男演员在台上顺利对戏，赭黄卫衣青年站在台边手里拿着贴绿色标记的提示本微笑看着，回收纸盒与核对卡放在小桌上。全员双脚平贴木地板。",
+      "reader_gain": "末页兑现标题判断。",
+      "next_reason": "下次出错，先问谁，还是先查来处？",
+      "deletion_cost": "没有返场问题未闭合。",
+      "protagonist_visible": true,
+      "props": [
+        "prompt_book",
+        "recycle_box",
+        "check_card",
+        "stage"
+      ]
+    }
+  ],
+  "story_review": {
+    "status": "passed",
+    "manual_read": true,
+    "hook_candidates": [
+      {
+        "id": "A",
+        "lines": [
+          "台词念错了，",
+          "先问的却是：谁干的？"
+        ],
+        "why": "错念与责怪同屏，读者立刻代入查错场景。"
+      },
+      {
+        "id": "B",
+        "lines": [
+          "你找的是错，",
+          "还是一个可怪的人？"
+        ],
+        "why": "提问直接但无现场载体。"
+      },
+      {
+        "id": "C",
+        "lines": [
+          "先查来处，",
+          "再谈责任。"
+        ],
+        "why": "判断先行少过程与人物。"
+      }
+    ],
+    "selected_hook_id": "A",
+    "beats": [
+      {
+        "page": 1,
+        "reader_gain": "错念与责怪同屏，问题具体成立。",
+        "next_reason": "到底是谁的错，还是错另有来处？",
+        "deletion_cost": "删掉失去具体问题与钩子。"
+      },
+      {
+        "page": 2,
+        "reader_gain": "错的来处显形：新旧两版混装，非演员乱念。",
+        "next_reason": "混装是谁的责任，影响怎么补？",
+        "deletion_cost": "删掉核心区分，只剩责怪。"
+      },
+      {
+        "page": 3,
+        "reader_gain": "真实责任不被流程冲淡：漏抽者当面承认。",
+        "next_reason": "只认错够吗，怎样不再发生？",
+        "deletion_cost": "删掉责任落点，纠错变空话。"
+      },
+      {
+        "page": 4,
+        "reader_gain": "个人遗漏与共同流程缺口分开看清。",
+        "next_reason": "缺口怎样补进下一轮？",
+        "deletion_cost": "删掉无法知道要改什么条件。"
+      },
+      {
+        "page": 5,
+        "reader_gain": "可改条件落地：版本标记、旧页回收、双人核对。",
+        "next_reason": "改了条件，人还要被贴标签吗？",
+        "deletion_cost": "删掉办法停留在口头。"
+      },
+      {
+        "page": 6,
+        "reader_gain": "指出错误对事不对人，演员能重新开口。",
+        "next_reason": "下一轮真的少出错了吗？",
+        "deletion_cost": "删掉人格定罪的反面证据。"
+      },
+      {
+        "page": 7,
+        "reader_gain": "用下一轮实际结果检验纠错是否有效。",
+        "next_reason": "这和原著有什么关系？",
+        "deletion_cost": "删掉效果无检验。"
+      },
+      {
+        "page": 8,
+        "reader_gain": "原著意译归属与界线说清。",
+        "next_reason": "回到排练场怎样收尾？",
+        "deletion_cost": "删掉失去来源界线说明。"
+      },
+      {
+        "page": 9,
+        "reader_gain": "末页兑现标题判断。",
+        "next_reason": "下次出错，先问谁，还是先查来处？",
+        "deletion_cost": "没有返场问题未闭合。"
+      }
+    ],
+    "depth_review": {
+      "default_belief": "出错先找到该怪的人、说重一点，错误就不会再犯。",
+      "mechanism": "查错若只找一个可羞辱的人，错误的条件还在：本子新旧混装、旧页未回收、无版本标记、无人复核，下一个人照样踩中。纠错要分三层：先确认事实与影响，再分清个人遗漏与共同流程缺口、各自承担补救，最后把可改条件写进下一轮并用下一轮结果检验；指出错误对事不对人，真实责任也不被流程分析冲淡。",
+      "evidence_chain": [
+        {
+          "pages": [
+            2,
+            3,
+            4
+          ],
+          "observation": "提示本新旧混装；漏抽者承认旧页是自己漏抽；桌面摆开无标记本子、未回收旧页、空核对框。",
+          "inference": "错误同时有个人遗漏与流程缺口，只怪人不改条件还会重演。"
+        },
+        {
+          "pages": [
+            5,
+            6,
+            7
+          ],
+          "observation": "封面贴版本标记、旧页入回收盒、核对卡打勾；演员重新开口；下一轮排完错页未再来。",
+          "inference": "改条件并实测，纠错指向之后的行为而非人格定罪。"
+        }
+      ],
+      "transfer_test": {
+        "different_context": "家里漏交水费被停水提醒。",
+        "application": "家里漏交水费时，先核账单事实与影响，分清谁漏记与提醒方式的缺口，各自补缴与改提醒，下一期看是否再漏，而不是先给某人贴粗心标签。"
+      },
+      "boundary": "真实责任不能被流程分析冲淡，也不要求受影响者立即原谅；组织整风语境不等于处理任何私人人际关系的直接命令。"
+    },
+    "page_budget": {
+      "page_count": 9,
+      "why_this_length": "错念责怪、查来处、认责任、分遗漏与缺口、改条件、不贴标签、下一轮检验、来源、返场兑现九页各承担一步。",
+      "merge_check": "认责任与分缺口相邻但一个落个人、一个落流程，合并会冲淡责任，保留。",
+      "expansion_check": "保留下一轮检验页，避免纠错只停在表态。"
+    }
+  },
+  "published": false,
+  "visual_world": {
+    "world_key": "community_theatre_prompt_book_wrong_version",
+    "event_key": "blame_actor_vs_remove_error_source",
+    "primary_setting": "社区剧团小舞台红幕布与排练桌，台词提示本新旧混装",
+    "core_props": [
+      "无字提示本黄蓝标签页",
+      "蓝标签旧页",
+      "绿色版本标记",
+      "回收纸盒",
+      "勾选图形核对卡"
+    ],
+    "composition_signatures": [
+      "指演员责怪",
+      "摊本查混装页",
+      "抽旧页认错",
+      "桌面三缺口",
+      "贴标记回收旧页",
+      "演员重新开口",
+      "台边打勾看对戏",
+      "长椅读书",
+      "返场顺利对戏"
+    ]
+  },
+  "series_id": "HXM-MAO-CARTOON-V1",
+  "character_id": "CHAR-XIAOHE-CARTOON-V1",
+  "narrative_mode": "multi_scene_explanatory_visual_metaphors",
+  "primary_source": {
+    "id": "S09",
+    "title": "整顿党的作风",
+    "url": "https://www.marxists.org/chinese/maozedong/marxist.org-chinese-mao-19420201.htm",
+    "volume": 3,
+    "date": "1942-02-01",
+    "locator": "纠正错误的目的与方法"
+  }
+}
