@@ -1,0 +1,145 @@
+{
+  "status": "passed",
+  "actual_images_viewed": true,
+  "reviewed_at_utc": "2026-12-13T08:09:47Z",
+  "plan_sha256": "35e92153f56f0b4bf3e34e88df485f95638bbaebb98b5251bed755d32c82ebf1",
+  "manifest_sha256": "ad502de7ddac0aa5c8ee08ff332d5b3cff8d1c2319faeea952ef2f6a02f91220",
+  "pages": [
+    {
+      "page": 1,
+      "sha256": "72abff7274a4374e01ae693f24cc154f7f7eb5239eea894964da67d5af0dc9a2",
+      "observation": "青年站湖蓝桌旁食指按唯一红键，其余纸键被绳捆住，皱眉困惑双脚平贴，桌腿可见五条已记录。",
+      "physical_evidence": "青年站湖蓝桌旁食指按唯一红键，其余纸键被绳捆住，皱眉困惑双脚平贴，桌腿可见五条已记录。"
+    },
+    {
+      "page": 2,
+      "sha256": "91604fb88a23bb6ffcce082a189188ec275a46387be0971f109e7191ef7ae76d",
+      "observation": "青年双手解绳，桌上椅子喇叭签到本茶杯四保障卡，朋友举指恍然，两人双脚落地。",
+      "physical_evidence": "青年双手解绳，桌上椅子喇叭签到本茶杯四保障卡，朋友举指恍然，两人双脚落地。"
+    },
+    {
+      "page": 3,
+      "sha256": "e47327cd86ccd78c2789e1260d796ec7ff8dcd341c892180cb51a2351883daa1",
+      "observation": "俯拍湖蓝桌面中心红圆卡，椅子喇叭签到本茶杯四卡围合细线连接，无人物。",
+      "physical_evidence": "俯拍湖蓝桌面中心红圆卡，椅子喇叭签到本茶杯四卡围合细线连接，无人物。"
+    },
+    {
+      "page": 4,
+      "sha256": "4fcd0570bee3c2dbc0e9757d1db888f79c73d6ff5ad05ee57905f0b85aead07e",
+      "observation": "青年手按保障卡分堆，茶杯卡在桌边，纸琴键绳仍捆，朋友竖拇指，两人双脚平贴。",
+      "physical_evidence": "青年手按保障卡分堆，茶杯卡在桌边，纸琴键绳仍捆，朋友竖拇指，两人双脚平贴。"
+    },
+    {
+      "page": 5,
+      "sha256": "e23d268c86c85ab6f2ea8154d6ddedbc388526df42e5c0d44534b341da2c1f52",
+      "observation": "俯拍纸琴键红键横贯上方，喇叭椅子签到本三卡竖列其下顺序正确，无人物。",
+      "physical_evidence": "俯拍纸琴键红键横贯上方，喇叭椅子签到本三卡竖列其下顺序正确，无人物。"
+    },
+    {
+      "page": 6,
+      "sha256": "ce89f86903dd3353324ce3d6122225c1ff305beeb15d6eacf72d7f1ae9578fbe",
+      "observation": "青年蹲桌边寻找表情担忧，朋友举签到本卡另一手指椅子，两人双脚落地。",
+      "physical_evidence": "青年蹲桌边寻找表情担忧，朋友举签到本卡另一手指椅子，两人双脚落地。"
+    },
+    {
+      "page": 7,
+      "sha256": "abc86d95af68b3665ed011ff02a6e7ee03f09e449709e76c972ad8435d378405",
+      "observation": "两人把小椅子模型围成半圈，红键纸琴键在圈心桌面，保障卡重排，双脚平贴。",
+      "physical_evidence": "两人把小椅子模型围成半圈，红键纸琴键在圈心桌面，保障卡重排，双脚平贴。"
+    },
+    {
+      "page": 8,
+      "sha256": "935aa308b29b96a3a22d35e236f1222651f4fe07c49ef96e45c9f64a7c5b3041",
+      "observation": "杏色实心侧板矮桌整板落地，青年坐圆凳双手扶无字素册阅读，双脚平放。",
+      "physical_evidence": "杏色实心侧板矮桌整板落地，青年坐圆凳双手扶无字素册阅读，双脚平放。"
+    },
+    {
+      "page": 9,
+      "sha256": "d6880f781abf34ef752908721f8bd17fd23d0808a4706777afdb4b482a19ab40",
+      "observation": "返场青年双手轻搭纸琴键纸面，喇叭椅子签到本三卡整齐排桌前，朋友竖拇指，双脚平贴。",
+      "physical_evidence": "返场青年双手轻搭纸琴键纸面，喇叭椅子签到本三卡整齐排桌前，朋友竖拇指，双脚平贴。"
+    }
+  ],
+  "transitions": [
+    {
+      "from": 1,
+      "to": 2,
+      "observation": "只按红键无声，说明协同比喻"
+    },
+    {
+      "from": 2,
+      "to": 3,
+      "observation": "比喻说明后列中心依赖保障"
+    },
+    {
+      "from": 3,
+      "to": 4,
+      "observation": "依赖列出后分必要与可后置"
+    },
+    {
+      "from": 4,
+      "to": 5,
+      "observation": "分堆后按时点排布配合"
+    },
+    {
+      "from": 5,
+      "to": 6,
+      "observation": "时点排布后缺口回查"
+    },
+    {
+      "from": 6,
+      "to": 7,
+      "observation": "缺口回查后中心变化配套调整"
+    },
+    {
+      "from": 7,
+      "to": 8,
+      "observation": "调整后回原著核弹钢琴意译"
+    },
+    {
+      "from": 8,
+      "to": 9,
+      "observation": "原著核对后返场双手搭键兑现"
+    }
+  ],
+  "criteria": {
+    "depth": {
+      "status": "passed",
+      "evidence": "只抓中心推进到依赖、分堆、时点、缺口、调整，机制完整。"
+    },
+    "hook": {
+      "status": "passed",
+      "evidence": "首图食指按红键其余键被绳捆，聚焦与无声反差成立。"
+    },
+    "payoff": {
+      "status": "passed",
+      "evidence": "末页返场双手搭键保障卡整齐，兑现聚焦不是独奏。"
+    },
+    "anatomy": {
+      "status": "passed",
+      "evidence": "逐页核赭黄上衣青年与朋友站蹲手部，无畸形手无主系列人物。"
+    },
+    "physical": {
+      "status": "passed",
+      "evidence": "双脚桌腿侧板落地，手与纸键卡片接触成立，无悬浮物。"
+    },
+    "continuity": {
+      "status": "passed",
+      "evidence": "同一湖蓝桌纸琴键红键与保障卡；绳捆到解开，状态可追踪。"
+    },
+    "typography": {
+      "status": "passed",
+      "evidence": "9页final文字逐字核对与plan一致，图内无伪字数字水印。"
+    },
+    "novelty": {
+      "status": "passed",
+      "evidence": "以纸琴键与保障卡表现中心配套，不同于会议准备载体。"
+    }
+  },
+  "defects": [],
+  "douyin_preview": "pending",
+  "phone_feed_check": "pending",
+  "audio_listening_and_license": "pending",
+  "ai_label_check": "pending",
+  "published": false
+}

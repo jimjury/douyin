@@ -1,0 +1,145 @@
+{
+  "status": "passed",
+  "actual_images_viewed": true,
+  "reviewed_at_utc": "2026-12-13T07:59:53Z",
+  "plan_sha256": "40015338fa3dd79e0092f38febf37f4f80e09774a1c797fedec3d19d05b1fbb0",
+  "manifest_sha256": "bfd3bfe02abd07e0e4123293a2988ef7d793be2b10d933a924dc705ce0e96b12",
+  "pages": [
+    {
+      "page": 1,
+      "sha256": "db43d9e1166219f57e5ed9e88d07a6297e7bc566b9b9923648701ab2f95a974e",
+      "observation": "两人隔海盐蓝桌各指方向相反箭头卡，惊讶对视，双脚平贴地面。",
+      "physical_evidence": "两人隔海盐蓝桌各指方向相反箭头卡，惊讶对视，双脚平贴地面。"
+    },
+    {
+      "page": 2,
+      "sha256": "0725fd155574192e631d1df3d7a6d69746cfa9d2e4a07e0222e336bdab6808f1",
+      "observation": "青年举眼睛信息卡朋友举褪色星形旧卡，图形不同青年恍然，双脚落地。",
+      "physical_evidence": "青年举眼睛信息卡朋友举褪色星形旧卡，图形不同青年恍然，双脚落地。"
+    },
+    {
+      "page": 3,
+      "sha256": "93281642395f6f5e2adaff88fb2e833c11050d15b34ff01a3bc0f374f65402aa",
+      "observation": "俯拍共同托盘内五卡成列眼云箭头星太阳，托盘外三张多余卡，无人物。",
+      "physical_evidence": "俯拍共同托盘内五卡成列眼云箭头星太阳，托盘外三张多余卡，无人物。"
+    },
+    {
+      "page": 4,
+      "sha256": "42f702c9baa46efbed891c7d6e5fe3002fa64faed4b19f1a956f7c528171fbaf",
+      "observation": "俯拍左眼睛卡堆右云朵卡堆细线分隔，空共同托盘在上方，无人物。",
+      "physical_evidence": "俯拍左眼睛卡堆右云朵卡堆细线分隔，空共同托盘在上方，无人物。"
+    },
+    {
+      "page": 5,
+      "sha256": "c75d973b5ba7734b98ab248b85d9be10dc7090edaa07433a91d10f542930128f",
+      "observation": "青年指桌上空白卡与上箭头卡之间，朋友微笑，双脚平贴地面。",
+      "physical_evidence": "青年指桌上空白卡与上箭头卡之间，朋友微笑，双脚平贴地面。"
+    },
+    {
+      "page": 6,
+      "sha256": "e8102ef58c91dd1fa25923b92ed3512b3269fd176a427342405e6d107fca3ada",
+      "observation": "朋友举灯泡卡张口复述，青年倾听微笑，共同托盘在桌中，双脚落地。",
+      "physical_evidence": "朋友举灯泡卡张口复述，青年倾听微笑，共同托盘在桌中，双脚落地。"
+    },
+    {
+      "page": 7,
+      "sha256": "6815f50d1dea197e7c42bafbf001be52c2eaf2c0351d5fc0fad2f885b02c6078",
+      "observation": "俯拍勾选方案卡在托盘内，云朵待核卡贴红小旗在托盘右下旁，无人物。",
+      "physical_evidence": "俯拍勾选方案卡在托盘内，云朵待核卡贴红小旗在托盘右下旁，无人物。"
+    },
+    {
+      "page": 8,
+      "sha256": "509e3b828ca226c49392d3103b1185a854ee89379e1106e6e5939c3f3a1fb25f",
+      "observation": "杏色实心侧板矮桌整板落地，青年坐圆凳双手扶无字素册阅读，双脚平放。",
+      "physical_evidence": "杏色实心侧板矮桌整板落地，青年坐圆凳双手扶无字素册阅读，双脚平放。"
+    },
+    {
+      "page": 9,
+      "sha256": "2b8f2c0a41461f28021c4fe3ff58eaa713b92281fbc8088d5738d8f0e3c8846d",
+      "observation": "返场两人隔桌相对，共同托盘信息卡整齐勾选卡居中，青年竖拇指朋友微笑，双脚平贴。",
+      "physical_evidence": "返场两人隔桌相对，共同托盘信息卡整齐勾选卡居中，青年竖拇指朋友微笑，双脚平贴。"
+    }
+  ],
+  "transitions": [
+    {
+      "from": 1,
+      "to": 2,
+      "observation": "相反方案源于材料不同"
+    },
+    {
+      "from": 2,
+      "to": 3,
+      "observation": "新旧版本不同，列依赖信息"
+    },
+    {
+      "from": 3,
+      "to": 4,
+      "observation": "列信息后事实推测分堆"
+    },
+    {
+      "from": 4,
+      "to": 5,
+      "observation": "分堆后说清改变哪个判断"
+    },
+    {
+      "from": 5,
+      "to": 6,
+      "observation": "说清影响后请对方复述"
+    },
+    {
+      "from": 6,
+      "to": 7,
+      "observation": "复述对上后更新方案待核"
+    },
+    {
+      "from": 7,
+      "to": 8,
+      "observation": "更新后回原著核意译"
+    },
+    {
+      "from": 8,
+      "to": 9,
+      "observation": "原著核对后返场共同托盘兑现"
+    }
+  ],
+  "criteria": {
+    "depth": {
+      "status": "passed",
+      "evidence": "材料起点不同推进到列依赖、分事实推测、复述更新，机制完整。"
+    },
+    "hook": {
+      "status": "passed",
+      "evidence": "首图左右相反箭头卡与惊讶对视，相反方案反差成立。"
+    },
+    "payoff": {
+      "status": "passed",
+      "evidence": "末页返场共同托盘勾选卡居中，兑现共同可见的情况。"
+    },
+    "anatomy": {
+      "status": "passed",
+      "evidence": "逐页核赭黄上衣青年与朋友站坐手部，无主系列人物。"
+    },
+    "physical": {
+      "status": "passed",
+      "evidence": "双脚桌腿侧板落地，手与卡片接触成立，卡片平贴桌面。"
+    },
+    "continuity": {
+      "status": "passed",
+      "evidence": "同一海盐蓝桌与共同托盘；相反箭头到勾选方案，状态可追踪。"
+    },
+    "typography": {
+      "status": "passed",
+      "evidence": "9页final文字逐字核对与plan一致，图内无伪字数字水印。"
+    },
+    "novelty": {
+      "status": "passed",
+      "evidence": "以共同托盘与信息卡表现材料共有，不同于缺席读者展讯卡。"
+    }
+  },
+  "defects": [],
+  "douyin_preview": "pending",
+  "phone_feed_check": "pending",
+  "audio_listening_and_license": "pending",
+  "ai_label_check": "pending",
+  "published": false
+}

@@ -1,0 +1,378 @@
+{
+  "id": "HXM-CLOUD-MAO-DOT-023",
+  "title": "删掉一半字，不一定就有了一半空话",
+  "source_topic_id": "MAO-DOT-023",
+  "status": "draft",
+  "editorial": {
+    "topic_key": "MAO-DOT-023",
+    "reader_problem": "把简明误解成越短越好，删掉必要理由和条件",
+    "central_claim": "依据任务留下必要信息，既去冗余也保全论证",
+    "mechanism": "简明取决于任务所需信息是否齐全：删重复与空话保全因果条件，机械砍半则把理由和适用范围一起删掉。",
+    "transfer": "写活动通知时删掉套话，但保留时间地点对象与报名条件；短不短看读者能否据此行动。",
+    "boundary": "本篇是写作思考，不为超长凑页开脱；至少8页仍按必要内容安排",
+    "content_positioning": {
+      "primary_pillar": "阅读与经典启发",
+      "secondary_pillars": [
+        "写作方法"
+      ],
+      "growth_problem": "把简明误解成越短越好，删掉必要理由和条件。",
+      "reader_change": "按任务标出可删冗余与不可删的因果边界。",
+      "positive_value_evidence": "第4页标不能删的因果，第6页读者复述验证。"
+    },
+    "tag_selection": [
+      {
+        "tag": "毛选",
+        "evidence": "第8页篇名与意译"
+      },
+      {
+        "tag": "写作方法",
+        "evidence": "第3-5页分冗余与必要信息重排"
+      },
+      {
+        "tag": "独立思考",
+        "evidence": "第6-7页用复述检验而非字数"
+      }
+    ]
+  },
+  "scenes": [
+    {
+      "id": "A",
+      "types": "改稿台与返场",
+      "world": "薄荷绿墙面改稿台，长纸卷与短卡并置，浅橡木桌。"
+    },
+    {
+      "id": "B",
+      "types": "三栏对照说明",
+      "world": "桌面俯拍三栏纸带：长稿、口号稿、必要信息稿，图形区分无伪文字。"
+    },
+    {
+      "id": "C",
+      "types": "原著阅读",
+      "world": "杏色阅读台素册，不画历史人物。"
+    }
+  ],
+  "props": [
+    {
+      "id": "scroll",
+      "identity": "一卷长纸稿，展开垂到桌边"
+    },
+    {
+      "id": "shortcard",
+      "identity": "一张只有大色块的短卡"
+    },
+    {
+      "id": "ribbons",
+      "identity": "三条纸带：灰色重复带、红色因果带、蓝色条件带"
+    }
+  ],
+  "pages": [
+    {
+      "page": 1,
+      "lines": [
+        "我把长稿删掉一半，",
+        "只剩一句漂亮结论。",
+        "读者问：为什么？"
+      ],
+      "scene_id": "A",
+      "scene": "全景。青年站在改稿台旁，左手扶展开的长纸卷，右手举一张短卡，表情心虚；纸卷垂到桌边不落地，两脚平贴。",
+      "reader_gain": "机械砍半的后果立刻可见。",
+      "next_reason": "删掉的到底是空话，还是理由？",
+      "deletion_cost": "删掉失去本篇具体误操作。",
+      "protagonist_visible": true,
+      "props": [
+        "scroll",
+        "shortcard"
+      ]
+    },
+    {
+      "page": 2,
+      "lines": [
+        "他不知道为什么，",
+        "也不知道何时适用。",
+        "短了，却更难懂。"
+      ],
+      "scene_id": "A",
+      "scene": "中景。青年坐桌前双手摊开看短卡，卡面只有一个大色块；长纸卷卷起放桌角，眉头皱起。",
+      "reader_gain": "读者缺的是因果与条件，不是字数。",
+      "next_reason": "原稿里哪些才是真重复？",
+      "deletion_cost": "没有读者反应，删改对错无从判断。",
+      "protagonist_visible": true,
+      "props": [
+        "shortcard",
+        "scroll"
+      ]
+    },
+    {
+      "page": 3,
+      "lines": [
+        "先找出真重复：",
+        "同一句话说三遍，",
+        "换个说法还是它。"
+      ],
+      "scene_id": "B",
+      "scene": "俯拍三条灰色纸带并排，图案相同；青年手指从画外轻点中间一条，纸带平贴桌面。",
+      "reader_gain": "可删部分被具体标出。",
+      "next_reason": "除了重复，还有什么不能删？",
+      "deletion_cost": "删掉会误以为所有长句都该删。",
+      "protagonist_visible": false,
+      "props": [
+        "ribbons"
+      ]
+    },
+    {
+      "page": 4,
+      "lines": [
+        "再标出不能删的：",
+        "因为什么、所以什么，",
+        "还有在什么条件下。"
+      ],
+      "scene_id": "B",
+      "scene": "俯拍：红色纸带与蓝色纸带交叉成链，灰带已抽到一旁；链节清楚，无伪文字。",
+      "reader_gain": "因果与条件是论证骨架。",
+      "next_reason": "骨架留下后，怎样重排？",
+      "deletion_cost": "没有这页，简明仍是字数比赛。",
+      "protagonist_visible": false,
+      "props": [
+        "ribbons"
+      ]
+    },
+    {
+      "page": 5,
+      "lines": [
+        "不按一半砍，",
+        "按必要信息重排。",
+        "该短的短，该留的留。"
+      ],
+      "scene_id": "A",
+      "scene": "青年站桌边双手把红蓝纸带摆到短卡下方，灰带卷成小团放远处；动作专注，站姿稳。",
+      "reader_gain": "给出替代方法而非只批评。",
+      "next_reason": "重排后读者真的懂了吗？",
+      "deletion_cost": "删掉方法页只剩口号。",
+      "protagonist_visible": true,
+      "props": [
+        "ribbons",
+        "shortcard"
+      ]
+    },
+    {
+      "page": 6,
+      "lines": [
+        "请读者复述一遍：",
+        "他说清了理由，",
+        "也说清了边界。"
+      ],
+      "scene_id": "A",
+      "scene": "青年与一位朋友隔桌，朋友单手比划讲述，青年点头倾听；桌上短卡与红蓝带，朋友形象简单不抢主角。",
+      "reader_gain": "用复述检验信息是否齐全。",
+      "next_reason": "懂了之后还能再删吗？",
+      "deletion_cost": "没有检验，完整只是作者自认。",
+      "protagonist_visible": true,
+      "props": [
+        "shortcard",
+        "ribbons"
+      ]
+    },
+    {
+      "page": 7,
+      "lines": [
+        "还能再删一点，",
+        "只删他不需要的。",
+        "每删一句，都问任务。"
+      ],
+      "scene_id": "B",
+      "scene": "俯拍：短卡旁一小截灰带被剪下，剪刀平放桌面，红蓝链完整保留。",
+      "reader_gain": "第二轮删改以任务为准。",
+      "next_reason": "这个分寸原著怎样说？",
+      "deletion_cost": "删掉会显得留得越多越好。",
+      "protagonist_visible": false,
+      "props": [
+        "ribbons"
+      ]
+    },
+    {
+      "page": 8,
+      "lines": [
+        "读《反对党八股》，",
+        "我学到反对空话，",
+        "不是一味求短。"
+      ],
+      "scene_id": "C",
+      "scene": "阅读台，青年坐凳双手扶素册，书朝自己，脚平放，认真表情。",
+      "reader_gain": "原著意译的归属与界线说清楚。",
+      "next_reason": "回到那张短卡，怎样收尾？",
+      "deletion_cost": "删掉失去来源界线。",
+      "protagonist_visible": true,
+      "props": []
+    },
+    {
+      "page": 9,
+      "lines": [
+        "简明是让意思清楚，",
+        "不是字数比赛。",
+        "该留的，一句别少。"
+      ],
+      "scene_id": "A",
+      "scene": "返场。青年举起短卡，卡下红蓝纸带整齐垂挂，长纸卷已收好放桌角；神情笃定。",
+      "reader_gain": "末页兑现简明标准。",
+      "next_reason": "下次删稿先分冗余与骨架。",
+      "deletion_cost": "没有返场，短卡仍是空结论。",
+      "protagonist_visible": true,
+      "props": [
+        "shortcard",
+        "ribbons"
+      ]
+    }
+  ],
+  "story_review": {
+    "status": "passed",
+    "manual_read": true,
+    "hook_candidates": [
+      {
+        "id": "A",
+        "lines": [
+          "我把长稿删掉一半，",
+          "只剩一句漂亮结论。",
+          "读者问：为什么？"
+        ],
+        "why": "删改动作与缺口同屏。"
+      },
+      {
+        "id": "B",
+        "lines": [
+          "字数少了一半，",
+          "空话也少了一半吗？"
+        ],
+        "why": "提问清楚但无具体稿件承载。"
+      },
+      {
+        "id": "C",
+        "lines": [
+          "简明不是砍字，",
+          "是留下必要的理由。"
+        ],
+        "why": "判断先行，少了试错过程。"
+      }
+    ],
+    "selected_hook_id": "A",
+    "beats": [
+      {
+        "page": 1,
+        "reader_gain": "机械砍半的后果立刻可见。",
+        "next_reason": "删掉的到底是空话，还是理由？",
+        "deletion_cost": "删掉失去本篇具体误操作。"
+      },
+      {
+        "page": 2,
+        "reader_gain": "读者缺的是因果与条件，不是字数。",
+        "next_reason": "原稿里哪些才是真重复？",
+        "deletion_cost": "没有读者反应，删改对错无从判断。"
+      },
+      {
+        "page": 3,
+        "reader_gain": "可删部分被具体标出。",
+        "next_reason": "除了重复，还有什么不能删？",
+        "deletion_cost": "删掉会误以为所有长句都该删。"
+      },
+      {
+        "page": 4,
+        "reader_gain": "因果与条件是论证骨架。",
+        "next_reason": "骨架留下后，怎样重排？",
+        "deletion_cost": "没有这页，简明仍是字数比赛。"
+      },
+      {
+        "page": 5,
+        "reader_gain": "给出替代方法而非只批评。",
+        "next_reason": "重排后读者真的懂了吗？",
+        "deletion_cost": "删掉方法页只剩口号。"
+      },
+      {
+        "page": 6,
+        "reader_gain": "用复述检验信息是否齐全。",
+        "next_reason": "懂了之后还能再删吗？",
+        "deletion_cost": "没有检验，完整只是作者自认。"
+      },
+      {
+        "page": 7,
+        "reader_gain": "第二轮删改以任务为准。",
+        "next_reason": "这个分寸原著怎样说？",
+        "deletion_cost": "删掉会显得留得越多越好。"
+      },
+      {
+        "page": 8,
+        "reader_gain": "原著意译的归属与界线说清楚。",
+        "next_reason": "回到那张短卡，怎样收尾？",
+        "deletion_cost": "删掉失去来源界线。"
+      },
+      {
+        "page": 9,
+        "reader_gain": "末页兑现简明标准。",
+        "next_reason": "下次删稿先分冗余与骨架。",
+        "deletion_cost": "没有返场，短卡仍是空结论。"
+      }
+    ],
+    "depth_review": {
+      "default_belief": "越短越简明，删一半就少一半空话。",
+      "mechanism": "简明取决于任务所需信息是否齐全：删重复与空话保全因果条件，机械砍半则把理由和适用范围一起删掉。",
+      "evidence_chain": [
+        {
+          "pages": [
+            2,
+            3,
+            4
+          ],
+          "observation": "短卡让读者问为什么；原稿重复与因果条件可分别标出。",
+          "inference": "要删的是冗余，不是论证骨架。"
+        },
+        {
+          "pages": [
+            5,
+            6,
+            7
+          ],
+          "observation": "按必要信息重排后读者能复述理由边界，还可再删不需要部分。",
+          "inference": "简明由任务与理解检验，不由字数决定。"
+        }
+      ],
+      "transfer_test": {
+        "different_context": "活动通知删套话但保留时间地点条件。",
+        "application": "写活动通知时删掉套话，但保留时间地点对象与报名条件；短不短看读者能否据此行动。"
+      },
+      "boundary": "不为超长凑页开脱；必要信息随任务变化，虚构复述不证明所有读者都懂。"
+    },
+    "page_budget": {
+      "page_count": 9,
+      "why_this_length": "砍半、读者缺口、找重复、标骨架、重排、复述、再删、来源、兑现共九页。",
+      "merge_check": "重复与骨架各一页俯拍合并同类纸带。",
+      "expansion_check": "保留复述检验与来源页，避免把简明说成口号。"
+    }
+  },
+  "published": false,
+  "visual_world": {
+    "world_key": "mint_editing_desk_long_scroll_short_card",
+    "event_key": "cut_redundancy_keep_causal_chain",
+    "primary_setting": "薄荷绿改稿台，长纸卷、短卡、三色纸带",
+    "core_props": [
+      "长纸卷",
+      "短卡",
+      "三色纸带"
+    ],
+    "composition_signatures": [
+      "长卷压短卡",
+      "三栏俯拍对照",
+      "抽走灰带留红蓝",
+      "读者复述手势",
+      "返场短而完整"
+    ]
+  },
+  "series_id": "HXM-MAO-CARTOON-V1",
+  "character_id": "CHAR-XIAOHE-CARTOON-V1",
+  "narrative_mode": "multi_scene_explanatory_visual_metaphors",
+  "primary_source": {
+    "id": "S05",
+    "title": "反对党八股",
+    "url": "https://www.marxists.org/chinese/maozedong/marxist.org-chinese-mao-19420208.htm",
+    "volume": 3,
+    "date": "1942-02-08",
+    "locator": "反对空洞表达并非一味求短"
+  }
+}

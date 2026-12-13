@@ -1,0 +1,145 @@
+{
+  "status": "passed",
+  "actual_images_viewed": true,
+  "reviewed_at_utc": "2026-12-13T07:49:34Z",
+  "plan_sha256": "718963a457957e24cd711f46934a98d8c523d553666e75fe90902fc7a84629b2",
+  "manifest_sha256": "ade66ad3943ceef67d2a8df063a2e24cde75115e2db828f46439f1c7f345f9e4",
+  "pages": [
+    {
+      "page": 1,
+      "sha256": "4b398acf5660e5990a21c75ccc065d3a2f58f5258438ef1822e1482741e0497b",
+      "observation": "青年递展讯卡朋友闭眼微笑接卡，新读者持卡朝地面红箭头走去表情困惑头顶问号，三人双脚落地雾紫交稿台在后。",
+      "physical_evidence": "青年递展讯卡朋友闭眼微笑接卡，新读者持卡朝地面红箭头走去表情困惑头顶问号，三人双脚落地雾紫交稿台在后。"
+    },
+    {
+      "page": 2,
+      "sha256": "79f82032312a4c37b9053467db2a048177a030c2e37d01a0bb8bbe555526eb7b",
+      "observation": "两人俯身雾紫交稿台，展讯卡平放台面虚线缺口内三面小旗，青年指点朋友伸指数旗，双脚落地。",
+      "physical_evidence": "两人俯身雾紫交稿台，展讯卡平放台面虚线缺口内三面小旗，青年指点朋友伸指数旗，双脚落地。"
+    },
+    {
+      "page": 3,
+      "sha256": "fa1c040e637ba8dc0694e8dbf6674409f166900b50f304d0958615743d9c993d",
+      "observation": "俯拍雾紫台面左展讯卡虚线缺口，右上人物剪影背景卡右下画框卡，无人物无伪字。",
+      "physical_evidence": "俯拍雾紫台面左展讯卡虚线缺口，右上人物剪影背景卡右下画框卡，无人物无伪字。"
+    },
+    {
+      "page": 4,
+      "sha256": "6b6b8fcfcf31af95899356bc7451a71858bba195d3b06274a6f6564c5065940e",
+      "observation": "俯拍雾紫台面画框时钟定位箭头四图形卡并列拼合成长条完整卡，无人物时钟无数字。",
+      "physical_evidence": "俯拍雾紫台面画框时钟定位箭头四图形卡并列拼合成长条完整卡，无人物时钟无数字。"
+    },
+    {
+      "page": 5,
+      "sha256": "1b5bd96a4209ff4f930692eb6c752b1cf15912ed419445b8c424d5e995134eb6",
+      "observation": "青年站交稿台旁持放大镜看台面完整展讯卡，星形承诺卡单独放右侧，表情认真双脚平贴。",
+      "physical_evidence": "青年站交稿台旁持放大镜看台面完整展讯卡，星形承诺卡单独放右侧，表情认真双脚平贴。"
+    },
+    {
+      "page": 6,
+      "sha256": "6b3a2f9995760120c617772c7b3f26f15f4e33f8f43de8b3690ee25731e2191c",
+      "observation": "新读者坐椅试读完整展讯卡一指停卡面抬头提问，青年站旁托本持笔记录，两人双脚落地。",
+      "physical_evidence": "新读者坐椅试读完整展讯卡一指停卡面抬头提问，青年站旁托本持笔记录，两人双脚落地。"
+    },
+    {
+      "page": 7,
+      "sha256": "37f2451c79898e3396edb570890856c65ae03d3a6cc9628a887652ef73c34f0a",
+      "observation": "俯拍雾紫台面左旧卡虚线缺口右新完整卡四图形，红弯箭头在两卡下方指向新卡方向，左下背景卡叠放。",
+      "physical_evidence": "俯拍雾紫台面左旧卡虚线缺口右新完整卡四图形，红弯箭头在两卡下方指向新卡方向，左下背景卡叠放。"
+    },
+    {
+      "page": 8,
+      "sha256": "6dbe21bfb39f0b0b26327fbda48a81a8cc51158c6c9e4e9862290412f7507ff3",
+      "observation": "杏色阅读台青年坐圆凳双手扶摊开无字素册，桌腿四条完整落地，视线朝前方，双脚平放。",
+      "physical_evidence": "杏色阅读台青年坐圆凳双手扶摊开无字素册，桌腿四条完整落地，视线朝前方，双脚平放。"
+    },
+    {
+      "page": 9,
+      "sha256": "346b2cccb05250b43bce6df9e654055817ec3de44b0a9cd26e7ead6a7f7b32fc",
+      "observation": "返场交稿台新读者持完整展讯卡朝地面红箭头迈步回头挥手微笑，青年朋友站台旁目送双脚平贴。",
+      "physical_evidence": "返场交稿台新读者持完整展讯卡朝地面红箭头迈步回头挥手微笑，青年朋友站台旁目送双脚平贴。"
+    }
+  ],
+  "transitions": [
+    {
+      "from": 1,
+      "to": 2,
+      "observation": "新读者读错，标出口头补充处"
+    },
+    {
+      "from": 2,
+      "to": 3,
+      "observation": "标记缺口后筛必要背景"
+    },
+    {
+      "from": 3,
+      "to": 4,
+      "observation": "筛背景后补对象时间下一步"
+    },
+    {
+      "from": 4,
+      "to": 5,
+      "observation": "补齐后核歧义与未核承诺"
+    },
+    {
+      "from": 5,
+      "to": 6,
+      "observation": "核承诺后请未参与者试读"
+    },
+    {
+      "from": 6,
+      "to": 7,
+      "observation": "试读后保留修改前后与来源"
+    },
+    {
+      "from": 7,
+      "to": 8,
+      "observation": "留痕后回原著核意译"
+    },
+    {
+      "from": 8,
+      "to": 9,
+      "observation": "原著核对后返场新读者走对方向"
+    }
+  ],
+  "criteria": {
+    "depth": {
+      "status": "passed",
+      "evidence": "背景在脑中推进到标缺口、补对象时间行动、试读留痕，机制完整。"
+    },
+    "hook": {
+      "status": "passed",
+      "evidence": "首图在场接卡与新读者走错箭头同框，反差成立。"
+    },
+    "payoff": {
+      "status": "passed",
+      "evidence": "末页新读者持完整卡朝箭头挥手，兑现替缺席读者想一遍。"
+    },
+    "anatomy": {
+      "status": "passed",
+      "evidence": "逐页核赭黄上衣青年朋友新读者站坐手部，无主系列人物。"
+    },
+    "physical": {
+      "status": "passed",
+      "evidence": "双脚椅腿台腿落地，手与卡片接触成立，行走脚跟抬起属步态。"
+    },
+    "continuity": {
+      "status": "passed",
+      "evidence": "同一雾紫交稿台与展讯卡；虚线缺口到四图形完整卡，状态可追踪。"
+    },
+    "typography": {
+      "status": "passed",
+      "evidence": "9页final文字逐字核对与plan一致，图内除第1页问号图形外无伪字。"
+    },
+    "novelty": {
+      "status": "passed",
+      "evidence": "以展讯卡缺口与新读者方向表现缺席读者，不同于删改纸带载体。"
+    }
+  },
+  "defects": [],
+  "douyin_preview": "pending",
+  "phone_feed_check": "pending",
+  "audio_listening_and_license": "pending",
+  "ai_label_check": "pending",
+  "published": false
+}

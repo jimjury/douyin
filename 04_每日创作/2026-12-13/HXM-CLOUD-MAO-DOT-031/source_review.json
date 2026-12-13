@@ -1,0 +1,19 @@
+{
+  "status": "passed",
+  "manual_read": true,
+  "plan_sha256": "7fdef8c7e973ad17e01963e2b300e92c739bdce8c2014fb42b3d986e69a3d328",
+  "primary_source_id": "S07",
+  "source_url": "https://www.marxists.org/chinese/maozedong/marxist.org-chinese-mao-19430601.htm",
+  "source_locator": "个别经验与一般指导的往返",
+  "original_context_note": "实读全文，1943年领导方法，论一般号召与个别指导相结合、从群众中来到群众中去。",
+  "paraphrase_note": "个别经验提炼为一般指导再回到个别检验为意译；图书角条件卡步骤为现代应用。",
+  "modern_application_note": "甲乙图书角与条件卡为原创虚构现代类比。",
+  "limits_note": "原著未规定现代图书角推广法；未核条件须保留，不宣称普遍有效。",
+  "quote_mode": "no_direct_quotes",
+  "direct_quotes": [],
+  "checked_sections": [
+    "一般号召和个别指导相结合",
+    "从群众中来，到群众中去"
+  ],
+  "checked_date": "2026-12-13"
+}

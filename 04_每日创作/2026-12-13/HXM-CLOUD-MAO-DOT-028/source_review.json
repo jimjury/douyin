@@ -1,0 +1,19 @@
+{
+  "status": "passed",
+  "manual_read": true,
+  "plan_sha256": "40015338fa3dd79e0092f38febf37f4f80e09774a1c797fedec3d19d05b1fbb0",
+  "primary_source_id": "S06",
+  "source_url": "https://www.marxists.org/chinese/maozedong/marxist.org-chinese-mao-19490313.htm",
+  "source_locator": "信息互通与共同理解",
+  "original_context_note": "实读全文，1949年党委工作方法，强调互通情况、共同语言。",
+  "paraphrase_note": "互通情况共同语言才有根为意译；信息卡步骤为现代应用。",
+  "modern_application_note": "筹备桌共同托盘为原创虚构现代类比。",
+  "limits_note": "原著未规定现代信息同步模板；个人信息边界遵守。",
+  "quote_mode": "no_direct_quotes",
+  "direct_quotes": [],
+  "checked_sections": [
+    "七、胸中有“数”相关互通段落",
+    "八、安民告示"
+  ],
+  "checked_date": "2026-12-13"
+}

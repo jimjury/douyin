@@ -1,0 +1,18 @@
+{
+  "status": "passed",
+  "manual_read": true,
+  "plan_sha256": "99c690f21bd6c900036f8017c05fffeed025c4419b216c3d4d133346bec432e7",
+  "primary_source_id": "S05",
+  "source_url": "https://www.marxists.org/chinese/maozedong/marxist.org-chinese-mao-19420208.htm",
+  "source_locator": "反对机械形式替代内容组织",
+  "original_context_note": "实读全文，1942年反对党八股，批评甲乙丙丁开中药铺式的机械形式。",
+  "paraphrase_note": "形式服从内容、不拿条框装样子为意译；卡片墙步骤为现代应用。",
+  "modern_application_note": "卡片墙与毛线关系图为原创虚构现代类比。",
+  "limits_note": "原著未规定现代卡片法；不否定条列本身。",
+  "quote_mode": "no_direct_quotes",
+  "direct_quotes": [],
+  "checked_sections": [
+    "反对党八股第五条：甲乙丙丁开中药铺"
+  ],
+  "checked_date": "2026-12-13"
+}

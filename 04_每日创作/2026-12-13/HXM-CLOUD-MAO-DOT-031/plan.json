@@ -1,0 +1,370 @@
+{
+  "id": "HXM-CLOUD-MAO-DOT-031",
+  "title": "一个地方试出来的经验，怎样变成别人能检验的办法",
+  "source_topic_id": "MAO-DOT-031",
+  "status": "draft",
+  "editorial": {
+    "topic_key": "MAO-DOT-031",
+    "reader_problem": "将成功地点的全部外观当作可推广的方法",
+    "central_claim": "提炼起作用的关系与必要条件，再到不同情境检验",
+    "mechanism": "经验推广要提炼起作用的关系与必要条件，写成可检验的暂定办法，再到不同情境核条件、修范围，带回原总结往返修正。",
+    "transfer": "把一处读书角的做法用到新社区时，先列陪读时段与座位条件，再小范围试并记录差异。",
+    "boundary": "不是换地点就自动证明普遍有效；未核条件须保留",
+    "content_positioning": {
+      "primary_pillar": "阅读与经典启发",
+      "secondary_pillars": [
+        "独立思考"
+      ],
+      "growth_problem": "将成功地点的全部外观当作可推广的方法。",
+      "reader_change": "提炼关系与条件，写成可检验办法再到异地核对。",
+      "positive_value_evidence": "第3页分偶然与关系，第5页异地核条件。"
+    },
+    "tag_selection": [
+      {
+        "tag": "毛选",
+        "evidence": "第8页篇名意译"
+      },
+      {
+        "tag": "独立思考",
+        "evidence": "第3-6页提炼条件修范围"
+      },
+      {
+        "tag": "协作方法",
+        "evidence": "第5-7页异地检验带回总结"
+      }
+    ]
+  },
+  "scenes": [
+    {
+      "id": "A",
+      "types": "两个图书角体验点",
+      "world": "甲角暖阳窗边书架，乙角冷清走廊书架，布局不同。"
+    },
+    {
+      "id": "B",
+      "types": "条件图说明",
+      "world": "俯拍条件卡与暂定办法卡。"
+    },
+    {
+      "id": "C",
+      "types": "原著阅读",
+      "world": "杏色阅读台素册。"
+    }
+  ],
+  "props": [
+    {
+      "id": "shelf",
+      "identity": "小书架与座椅，甲乙两角同款书架不同布局"
+    },
+    {
+      "id": "cards",
+      "identity": "条件卡：太阳时钟椅子人群图形"
+    }
+  ],
+  "pages": [
+    {
+      "page": 1,
+      "lines": [
+        "书架照搬过来了，",
+        "人却没有来。",
+        "我抄的是样子。"
+      ],
+      "scene_id": "A",
+      "scene": "乙图书角走廊边，同款小书架与座椅整齐摆放却空无一人，青年站在一旁挠头困惑，冷色光。",
+      "reader_gain": "问题成立：照搬外观无效。",
+      "next_reason": "甲角当时到底有什么？",
+      "deletion_cost": "删掉失去具体误操作。",
+      "protagonist_visible": true,
+      "props": [
+        "shelf"
+      ]
+    },
+    {
+      "page": 2,
+      "lines": [
+        "回甲角看看：",
+        "窗边有阳光，",
+        "傍晚有人陪读。"
+      ],
+      "scene_id": "A",
+      "scene": "甲图书角暖阳窗边，朋友坐在小椅上给两位邻居读绘本，书架在旁气氛热闹，青年在门口观察。",
+      "reader_gain": "原点经验的条件被还原。",
+      "next_reason": "哪些是偶然，哪些真起作用？",
+      "deletion_cost": "没有还原，提炼无从下手。",
+      "protagonist_visible": true,
+      "props": [
+        "shelf"
+      ]
+    },
+    {
+      "page": 3,
+      "lines": [
+        "书架颜色是偶然，",
+        "陪读时段和座位，",
+        "才是起作用的关系。"
+      ],
+      "scene_id": "B",
+      "scene": "俯拍条件卡分两堆：书架颜色卡推到边缘，太阳时钟卡、椅子朝向卡、人群卡留在中心。",
+      "reader_gain": "偶然细节与有依据关系分开。",
+      "next_reason": "提炼完怎样写成办法？",
+      "deletion_cost": "删掉会继续抄外观。",
+      "protagonist_visible": false,
+      "props": [
+        "cards"
+      ]
+    },
+    {
+      "page": 4,
+      "lines": [
+        "写成暂定办法：",
+        "有陪读、有座位，",
+        "才预计有人来。"
+      ],
+      "scene_id": "B",
+      "scene": "俯拍暂定办法卡在中央，时钟卡与椅子卡连向它，卡面只有图形无文字。",
+      "reader_gain": "办法可理解也可反驳。",
+      "next_reason": "到乙角先核什么？",
+      "deletion_cost": "没有暂定版，检验无对象。",
+      "protagonist_visible": false,
+      "props": [
+        "cards"
+      ]
+    },
+    {
+      "page": 5,
+      "lines": [
+        "回乙角核条件：",
+        "没陪读时段，",
+        "座位还背对入口。"
+      ],
+      "scene_id": "A",
+      "scene": "青年蹲在乙角座椅旁比划朝向，入口在座椅背后，走廊无人经过，他表情恍然。",
+      "reader_gain": "异地核相同条件是否存在。",
+      "next_reason": "条件不同办法怎样修正？",
+      "deletion_cost": "删掉核对，推广仍是猜测。",
+      "protagonist_visible": true,
+      "props": [
+        "shelf"
+      ]
+    },
+    {
+      "page": 6,
+      "lines": [
+        "先补陪读时段，",
+        "座位转个向，",
+        "范围写清再试。"
+      ],
+      "scene_id": "A",
+      "scene": "青年与朋友把乙角座椅转向入口，桌上放时钟卡，朋友坐下试读，路过邻居探头。",
+      "reader_gain": "差异出现后修正适用范围。",
+      "next_reason": "试完的经验带回哪里？",
+      "deletion_cost": "删掉修正会把失败归咎于人。",
+      "protagonist_visible": true,
+      "props": [
+        "shelf",
+        "cards"
+      ]
+    },
+    {
+      "page": 7,
+      "lines": [
+        "新经验带回来：",
+        "入口朝向也重要，",
+        "原总结再补一条。"
+      ],
+      "scene_id": "B",
+      "scene": "俯拍暂定办法卡旁新增入口箭头卡，条件卡重新排布成图。",
+      "reader_gain": "新经验回流修正原总结。",
+      "next_reason": "原著怎样说这种往返？",
+      "deletion_cost": "删掉往返，经验只是一次性的。",
+      "protagonist_visible": false,
+      "props": [
+        "cards"
+      ]
+    },
+    {
+      "page": 8,
+      "lines": [
+        "读《关于领导方法的",
+        "若干问题》，我学到",
+        "从个别到一般，再检验。"
+      ],
+      "scene_id": "C",
+      "scene": "阅读台青年坐凳扶素册，认真阅读，脚平放。",
+      "reader_gain": "原著意译的归属与界线说清楚。",
+      "next_reason": "回到乙角怎样收尾？",
+      "deletion_cost": "删掉会失去来源界线说明。",
+      "protagonist_visible": true,
+      "props": []
+    },
+    {
+      "page": 9,
+      "lines": [
+        "经验走过一圈，",
+        "边界更清楚了。",
+        "能检验，才敢推广。"
+      ],
+      "scene_id": "A",
+      "scene": "返场乙角，座椅朝向入口，朋友陪读邻居围坐，青年站旁微笑，桌上条件卡整齐。",
+      "reader_gain": "末页兑现检验后推广。",
+      "next_reason": "下次推广先列必要条件。",
+      "deletion_cost": "没有返场问题未闭合。",
+      "protagonist_visible": true,
+      "props": [
+        "shelf",
+        "cards"
+      ]
+    }
+  ],
+  "story_review": {
+    "status": "passed",
+    "manual_read": true,
+    "hook_candidates": [
+      {
+        "id": "A",
+        "lines": [
+          "书架照搬过来了，",
+          "人却没有来。",
+          "我抄的是样子。"
+        ],
+        "why": "照搬外观与冷清结果同屏。"
+      },
+      {
+        "id": "B",
+        "lines": [
+          "一处的好办法，",
+          "换个地方还灵吗？"
+        ],
+        "why": "提问清楚但无现场。"
+      },
+      {
+        "id": "C",
+        "lines": [
+          "经验要先提炼，",
+          "才能拿去检验。"
+        ],
+        "why": "判断先行少过程。"
+      }
+    ],
+    "selected_hook_id": "A",
+    "beats": [
+      {
+        "page": 1,
+        "reader_gain": "问题成立：照搬外观无效。",
+        "next_reason": "甲角当时到底有什么？",
+        "deletion_cost": "删掉失去具体误操作。"
+      },
+      {
+        "page": 2,
+        "reader_gain": "原点经验的条件被还原。",
+        "next_reason": "哪些是偶然，哪些真起作用？",
+        "deletion_cost": "没有还原，提炼无从下手。"
+      },
+      {
+        "page": 3,
+        "reader_gain": "偶然细节与有依据关系分开。",
+        "next_reason": "提炼完怎样写成办法？",
+        "deletion_cost": "删掉会继续抄外观。"
+      },
+      {
+        "page": 4,
+        "reader_gain": "办法可理解也可反驳。",
+        "next_reason": "到乙角先核什么？",
+        "deletion_cost": "没有暂定版，检验无对象。"
+      },
+      {
+        "page": 5,
+        "reader_gain": "异地核相同条件是否存在。",
+        "next_reason": "条件不同办法怎样修正？",
+        "deletion_cost": "删掉核对，推广仍是猜测。"
+      },
+      {
+        "page": 6,
+        "reader_gain": "差异出现后修正适用范围。",
+        "next_reason": "试完的经验带回哪里？",
+        "deletion_cost": "删掉修正会把失败归咎于人。"
+      },
+      {
+        "page": 7,
+        "reader_gain": "新经验回流修正原总结。",
+        "next_reason": "原著怎样说这种往返？",
+        "deletion_cost": "删掉往返，经验只是一次性的。"
+      },
+      {
+        "page": 8,
+        "reader_gain": "原著意译的归属与界线说清楚。",
+        "next_reason": "回到乙角怎样收尾？",
+        "deletion_cost": "删掉会失去来源界线说明。"
+      },
+      {
+        "page": 9,
+        "reader_gain": "末页兑现检验后推广。",
+        "next_reason": "下次推广先列必要条件。",
+        "deletion_cost": "没有返场问题未闭合。"
+      }
+    ],
+    "depth_review": {
+      "default_belief": "成功地点的全部外观照搬就能复制成功。",
+      "mechanism": "经验推广要提炼起作用的关系与必要条件，写成可检验的暂定办法，再到不同情境核条件、修范围，带回原总结往返修正。",
+      "evidence_chain": [
+        {
+          "pages": [
+            2,
+            3,
+            4
+          ],
+          "observation": "还原甲角阳光陪读，分偶然与关系，写暂定办法。",
+          "inference": "起作用的是条件关系不是外观。"
+        },
+        {
+          "pages": [
+            5,
+            6,
+            7
+          ],
+          "observation": "乙角缺陪读且座位背对入口，修正后新经验带回总结。",
+          "inference": "办法在往返检验中变清楚。"
+        }
+      ],
+      "transfer_test": {
+        "different_context": "读书角做法用到新社区。",
+        "application": "把一处读书角的做法用到新社区时，先列陪读时段与座位条件，再小范围试并记录差异。"
+      },
+      "boundary": "换地点不自动证明普遍有效，未核条件保留；不把个人喜好等同原文群众路线。"
+    },
+    "page_budget": {
+      "page_count": 9,
+      "why_this_length": "照搬冷清、还原条件、分偶然、暂定办法、异地核、修正、带回、来源、兑现九页。",
+      "merge_check": "还原与分偶然相邻但功能不同，保留。",
+      "expansion_check": "保留带回总结一页呈现往返。"
+    }
+  },
+  "published": false,
+  "visual_world": {
+    "world_key": "two_reading_corners_condition_cards",
+    "event_key": "experience_tested_in_new_place",
+    "primary_setting": "甲乙两个图书角与条件卡",
+    "core_props": [
+      "同款书架",
+      "条件卡"
+    ],
+    "composition_signatures": [
+      "照搬外观冷清",
+      "还原原点条件",
+      "偶然关系分堆",
+      "异地核条件",
+      "返场条件图"
+    ]
+  },
+  "series_id": "HXM-MAO-CARTOON-V1",
+  "character_id": "CHAR-XIAOHE-CARTOON-V1",
+  "narrative_mode": "multi_scene_explanatory_visual_metaphors",
+  "primary_source": {
+    "id": "S07",
+    "title": "关于领导方法的若干问题",
+    "url": "https://www.marxists.org/chinese/maozedong/marxist.org-chinese-mao-19430601.htm",
+    "volume": 3,
+    "date": "1943-06-01",
+    "locator": "个别经验与一般指导的往返"
+  }
+}

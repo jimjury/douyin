@@ -1,0 +1,145 @@
+{
+  "status": "passed",
+  "actual_images_viewed": true,
+  "reviewed_at_utc": "2026-12-13T07:55:06Z",
+  "plan_sha256": "5651102a56c292fc35a00d249003eaa77aa10174428eeaba124f8c7fbb77d7b7",
+  "manifest_sha256": "9114f7e78568a95db3677b77794410db4f5eab3966a9755012b80fd1f58bc909",
+  "pages": [
+    {
+      "page": 1,
+      "sha256": "5a246f2ed515fd2c40e00a41e68b859f8ec2aaa8825be0a1eaaa8a3c069431d4",
+      "observation": "三人围圆桌坐椅面面相觑摊手，桌面空空仅中央问号卡，青瓷绿圆毯，椅腿六脚落地。",
+      "physical_evidence": "三人围圆桌坐椅面面相觑摊手，桌面空空仅中央问号卡，青瓷绿圆毯，椅腿六脚落地。"
+    },
+    {
+      "page": 2,
+      "sha256": "bf1a44b17d09663e1127b3c93e3103385ea406719508d1afe862b1a02da01526",
+      "observation": "青年站起指墙上时钟卡，另两人坐椅摊手尴尬，问号卡仍在桌心，双脚落地。",
+      "physical_evidence": "青年站起指墙上时钟卡，另两人坐椅摊手尴尬，问号卡仍在桌心，双脚落地。"
+    },
+    {
+      "page": 3,
+      "sha256": "f352b5b821e8a0539bfed06c3f788ae757338b010f278df58eecbfdb7be36d19",
+      "observation": "俯拍青瓷绿圆桌面中央靶心决定卡，左勾选右叉号，圆圈三角波浪点阵准备卡围旁，无人物。",
+      "physical_evidence": "俯拍青瓷绿圆桌面中央靶心决定卡，左勾选右叉号，圆圈三角波浪点阵准备卡围旁，无人物。"
+    },
+    {
+      "page": 4,
+      "sha256": "233b77df3cab7c4513fed72455646c9c3776f0a39b3c63dc673cc0b4e4b2aa47",
+      "observation": "青年向资料架递放图形卡，朋友双手持三角卡低头翻看，架上纯图形卡，圆桌右缘裁切，两人双脚平贴。",
+      "physical_evidence": "青年向资料架递放图形卡，朋友双手持三角卡低头翻看，架上纯图形卡，圆桌右缘裁切，两人双脚平贴。"
+    },
+    {
+      "page": 5,
+      "sha256": "8f1dd7f45e14807ee709c0335dd73a51d53b85a3ab4dea104686f0df6c9875ae",
+      "observation": "三人围圆桌各举问号灯泡箭头卡，青年另一手持铅笔在空白卡记录，气氛活跃椅腿双脚落地。",
+      "physical_evidence": "三人围圆桌各举问号灯泡箭头卡，青年另一手持铅笔在空白卡记录，气氛活跃椅腿双脚落地。"
+    },
+    {
+      "page": 6,
+      "sha256": "a6143975485f18e5e4bc6c315331ae314ebe7ac542361162cfd1493228edb8d8",
+      "observation": "俯拍青瓷绿圆桌面左问号卡贴红小旗待核，右勾选决定卡，两卡距离明显，无人物。",
+      "physical_evidence": "俯拍青瓷绿圆桌面左问号卡贴红小旗待核，右勾选决定卡，两卡距离明显，无人物。"
+    },
+    {
+      "page": 7,
+      "sha256": "417950408b4140e832e0dd359e18fd10d156e99d343432b6120d4b5bdcd30f38",
+      "observation": "记录板左栏三勾选卡右栏三问号卡，青年手触卡贴卡，朋友托腮核对，两人双脚平贴圆毯。",
+      "physical_evidence": "记录板左栏三勾选卡右栏三问号卡，青年手触卡贴卡，朋友托腮核对，两人双脚平贴圆毯。"
+    },
+    {
+      "page": 8,
+      "sha256": "89d0804867d953e2f4070cfeb0008c249921787f02cfcb62773bbfbcf69cfd7f",
+      "observation": "杏色实心侧板矮桌整板落地，青年坐圆凳双手扶无字素册低头阅读，双脚平放侧板之间。",
+      "physical_evidence": "杏色实心侧板矮桌整板落地，青年坐圆凳双手扶无字素册低头阅读，双脚平放侧板之间。"
+    },
+    {
+      "page": 9,
+      "sha256": "0cb331e24ae50e0a36e43b20bc5dae0eef5af96cd7c750c370b910e996b03a51",
+      "observation": "返场三人围圆桌微笑，桌面靶心勾选问号三卡整齐成排，青年竖大拇指，椅腿六脚落地。",
+      "physical_evidence": "返场三人围圆桌微笑，桌面靶心勾选问号三卡整齐成排，青年竖大拇指，椅腿六脚落地。"
+    }
+  ],
+  "transitions": [
+    {
+      "from": 1,
+      "to": 2,
+      "observation": "人齐问题没到，区分通知与说明"
+    },
+    {
+      "from": 2,
+      "to": 3,
+      "observation": "通知不等于说明，会前给决定事项"
+    },
+    {
+      "from": 3,
+      "to": 4,
+      "observation": "决定事项后资料提前放架"
+    },
+    {
+      "from": 4,
+      "to": 5,
+      "observation": "资料提前后带疑问方案来"
+    },
+    {
+      "from": 5,
+      "to": 6,
+      "observation": "带材料讨论，缺条件标待核"
+    },
+    {
+      "from": 6,
+      "to": 7,
+      "observation": "待核标出后已定未定分栏记"
+    },
+    {
+      "from": 7,
+      "to": 8,
+      "observation": "记录分栏后回原著核意译"
+    },
+    {
+      "from": 8,
+      "to": 9,
+      "observation": "原著核对后返场准备卡整齐兑现"
+    }
+  ],
+  "criteria": {
+    "depth": {
+      "status": "passed",
+      "evidence": "人齐问题缺席推进到决定事项、资料、待核、记录，机制完整。"
+    },
+    "hook": {
+      "status": "passed",
+      "evidence": "首图三人围空桌只有问号卡，人齐与问题缺席反差成立。"
+    },
+    "payoff": {
+      "status": "passed",
+      "evidence": "末页返场三卡整齐青年竖拇指，兑现会议起点是问题准备好。"
+    },
+    "anatomy": {
+      "status": "passed",
+      "evidence": "逐页核赭黄上衣青年与同伴坐站手部，无主系列人物。"
+    },
+    "physical": {
+      "status": "passed",
+      "evidence": "双脚椅腿桌柱落地，手与卡片接触成立，侧板桌整板贴地。"
+    },
+    "continuity": {
+      "status": "passed",
+      "evidence": "同一青瓷绿圆区圆桌三人；问号卡到准备卡整齐，状态可追踪。"
+    },
+    "typography": {
+      "status": "passed",
+      "evidence": "9页final文字逐字核对与plan一致，图内无伪字数字水印。"
+    },
+    "novelty": {
+      "status": "passed",
+      "evidence": "以空圆桌与准备卡表现会前准备，不同于会后一致核对载体。"
+    }
+  },
+  "defects": [],
+  "douyin_preview": "pending",
+  "phone_feed_check": "pending",
+  "audio_listening_and_license": "pending",
+  "ai_label_check": "pending",
+  "published": false
+}

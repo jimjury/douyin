@@ -1,0 +1,373 @@
+{
+  "id": "HXM-CLOUD-MAO-DOT-030",
+  "title": "抓住中心，不是把其他手指都绑起来",
+  "source_topic_id": "MAO-DOT-030",
+  "status": "draft",
+  "editorial": {
+    "topic_key": "MAO-DOT-030",
+    "reader_problem": "把重点误解成其他必要工作可以全部消失",
+    "central_claim": "说明中心与配套工作的依赖和节奏，而非平均用力或一刀停摆",
+    "mechanism": "中心工作依赖配套保障按时点配合：先分清必要配套与可后置事项，再按节奏排布，缺口出现时回查关系而非停掉一切。",
+    "transfer": "筹备分享会时先定主讲内容为中心，再排场地、通知、签到的时点配合，不平均用力也不停掉保障。",
+    "boundary": "原文组织工作比喻不能当任何个人任务的固定配比公式",
+    "content_positioning": {
+      "primary_pillar": "阅读与经典启发",
+      "secondary_pillars": [
+        "协作方法"
+      ],
+      "growth_problem": "把重点误解成其他必要工作可以全部消失。",
+      "reader_change": "说明中心与配套的依赖和节奏，分清必要与可后置。",
+      "positive_value_evidence": "第3页列保障依赖，第5页按时点配合。"
+    },
+    "tag_selection": [
+      {
+        "tag": "毛选",
+        "evidence": "第8页篇名意译"
+      },
+      {
+        "tag": "协作方法",
+        "evidence": "第3-6页配套依赖与时点"
+      },
+      {
+        "tag": "独立思考",
+        "evidence": "第4页分必要与可后置"
+      }
+    ]
+  },
+  "scenes": [
+    {
+      "id": "A",
+      "types": "纸琴键筹备桌与返场",
+      "world": "湖蓝筹备桌，长纸带画琴键图形，活动保障卡。"
+    },
+    {
+      "id": "B",
+      "types": "保障图说明",
+      "world": "俯拍中心卡与保障卡连线图。"
+    },
+    {
+      "id": "C",
+      "types": "原著阅读",
+      "world": "杏色阅读台素册。"
+    }
+  ],
+  "props": [
+    {
+      "id": "piano",
+      "identity": "长纸带琴键图形，一键涂红为中心"
+    },
+    {
+      "id": "cards",
+      "identity": "保障卡：椅子喇叭签到本茶杯图形"
+    }
+  ],
+  "pages": [
+    {
+      "page": 1,
+      "lines": [
+        "我只按住中心键，",
+        "整段旋律却没响。",
+        "其他键被我绑住了。"
+      ],
+      "scene_id": "A",
+      "scene": "青年站湖蓝筹备桌旁，右手食指按住长纸带琴键上唯一涂红的键，其余纸键被一根绳子捆住，他皱眉困惑，双脚平贴地面。",
+      "reader_gain": "问题成立：只抓中心却无声。",
+      "next_reason": "这是音乐课还是协同比喻？",
+      "deletion_cost": "删掉失去具体误操作。",
+      "protagonist_visible": true,
+      "props": [
+        "piano"
+      ]
+    },
+    {
+      "page": 2,
+      "lines": [
+        "这不是音乐课，",
+        "是筹备活动的比喻。",
+        "中心也要有人配合。"
+      ],
+      "scene_id": "A",
+      "scene": "青年解开纸键上的绳子，桌上摊开活动保障卡：椅子、喇叭、签到本、茶杯图形，朋友在旁恍然。",
+      "reader_gain": "比喻身份与配套登场。",
+      "next_reason": "中心成果到底依赖什么？",
+      "deletion_cost": "没有这页比喻会被误读。",
+      "protagonist_visible": true,
+      "props": [
+        "piano",
+        "cards"
+      ]
+    },
+    {
+      "page": 3,
+      "lines": [
+        "主讲再精彩，",
+        "没场地没通知，",
+        "听众也到不了。"
+      ],
+      "scene_id": "B",
+      "scene": "俯拍中心卡在中间，椅子卡、喇叭卡、签到本卡、茶杯卡围在四周，细线连向中心卡。",
+      "reader_gain": "中心依赖保障被具体列出。",
+      "next_reason": "哪些必须有，哪些能后置？",
+      "deletion_cost": "删掉依赖关系仍是口号。",
+      "protagonist_visible": false,
+      "props": [
+        "cards"
+      ]
+    },
+    {
+      "page": 4,
+      "lines": [
+        "分清两堆：",
+        "必要的先排上，",
+        "可后置的别抢位。"
+      ],
+      "scene_id": "A",
+      "scene": "青年把保障卡分成两堆，椅子喇叭卡靠近红键，茶杯装饰卡推到桌边，朋友点头。",
+      "reader_gain": "必要配套与可后置被区分。",
+      "next_reason": "排上了时点怎样配合？",
+      "deletion_cost": "删掉会变成事事都要抓。",
+      "protagonist_visible": true,
+      "props": [
+        "piano",
+        "cards"
+      ]
+    },
+    {
+      "page": 5,
+      "lines": [
+        "不是一起做，",
+        "是按时点配合：",
+        "先通知，后签到。"
+      ],
+      "scene_id": "B",
+      "scene": "俯拍保障卡沿纸琴键方向排成一列，喇叭卡在前、椅子卡居中、签到本卡在后，红键在列首。",
+      "reader_gain": "节奏配合替代平均用力。",
+      "next_reason": "配合中出现缺口怎么办？",
+      "deletion_cost": "没有时点，配套仍是一团。",
+      "protagonist_visible": false,
+      "props": [
+        "piano",
+        "cards"
+      ]
+    },
+    {
+      "page": 6,
+      "lines": [
+        "签到本没到，",
+        "先回查哪一环断了，",
+        "不停掉整场。"
+      ],
+      "scene_id": "A",
+      "scene": "青年蹲在桌边找签到本卡，朋友举起卡示意在椅子下，两人专注不慌乱。",
+      "reader_gain": "缺口回查关系而非停摆。",
+      "next_reason": "重点变了配套跟不跟？",
+      "deletion_cost": "删掉缺口处理方法不完整。",
+      "protagonist_visible": true,
+      "props": [
+        "cards"
+      ]
+    },
+    {
+      "page": 7,
+      "lines": [
+        "中心换成答疑，",
+        "座位就围成圈，",
+        "配套跟着调整。"
+      ],
+      "scene_id": "A",
+      "scene": "青年与朋友把小椅子模型围成半圈，红键纸带移到圈心，保障卡重新排布。",
+      "reader_gain": "重点变化配套相应调整。",
+      "next_reason": "原著怎样说这种配合？",
+      "deletion_cost": "删掉会把中心当固定不变。",
+      "protagonist_visible": true,
+      "props": [
+        "piano",
+        "cards"
+      ]
+    },
+    {
+      "page": 8,
+      "lines": [
+        "读《党委会的工作方法》，",
+        "我学到弹钢琴，",
+        "十个指头都要动。"
+      ],
+      "scene_id": "C",
+      "scene": "阅读台青年坐凳扶素册，认真阅读，脚平放。",
+      "reader_gain": "原著意译的归属与界线说清楚。",
+      "next_reason": "回到纸琴键怎样收尾？",
+      "deletion_cost": "删掉会失去来源界线说明。",
+      "protagonist_visible": true,
+      "props": []
+    },
+    {
+      "page": 9,
+      "lines": [
+        "抓住中心，",
+        "也让配套按时响。",
+        "聚焦不是独奏。"
+      ],
+      "scene_id": "A",
+      "scene": "返场筹备桌，青年双手十指轻搭在纸琴键上手形正常，红键居中，保障卡整齐排在旁，朋友竖拇指。",
+      "reader_gain": "末页兑现聚焦与统筹并存。",
+      "next_reason": "下次抓重点先列必要配套。",
+      "deletion_cost": "没有返场问题未闭合。",
+      "protagonist_visible": true,
+      "props": [
+        "piano",
+        "cards"
+      ]
+    }
+  ],
+  "story_review": {
+    "status": "passed",
+    "manual_read": true,
+    "hook_candidates": [
+      {
+        "id": "A",
+        "lines": [
+          "我只按住中心键，",
+          "整段旋律却没响。",
+          "其他键被我绑住了。"
+        ],
+        "why": "只按一键与无声反差同屏。"
+      },
+      {
+        "id": "B",
+        "lines": [
+          "抓住重点以后，",
+          "其他事都能停吗？"
+        ],
+        "why": "提问清楚但无现场。"
+      },
+      {
+        "id": "C",
+        "lines": [
+          "中心不是独奏，",
+          "是大家按时点配合。"
+        ],
+        "why": "判断先行少过程。"
+      }
+    ],
+    "selected_hook_id": "A",
+    "beats": [
+      {
+        "page": 1,
+        "reader_gain": "问题成立：只抓中心却无声。",
+        "next_reason": "这是音乐课还是协同比喻？",
+        "deletion_cost": "删掉失去具体误操作。"
+      },
+      {
+        "page": 2,
+        "reader_gain": "比喻身份与配套登场。",
+        "next_reason": "中心成果到底依赖什么？",
+        "deletion_cost": "没有这页比喻会被误读。"
+      },
+      {
+        "page": 3,
+        "reader_gain": "中心依赖保障被具体列出。",
+        "next_reason": "哪些必须有，哪些能后置？",
+        "deletion_cost": "删掉依赖关系仍是口号。"
+      },
+      {
+        "page": 4,
+        "reader_gain": "必要配套与可后置被区分。",
+        "next_reason": "排上了时点怎样配合？",
+        "deletion_cost": "删掉会变成事事都要抓。"
+      },
+      {
+        "page": 5,
+        "reader_gain": "节奏配合替代平均用力。",
+        "next_reason": "配合中出现缺口怎么办？",
+        "deletion_cost": "没有时点，配套仍是一团。"
+      },
+      {
+        "page": 6,
+        "reader_gain": "缺口回查关系而非停摆。",
+        "next_reason": "重点变了配套跟不跟？",
+        "deletion_cost": "删掉缺口处理方法不完整。"
+      },
+      {
+        "page": 7,
+        "reader_gain": "重点变化配套相应调整。",
+        "next_reason": "原著怎样说这种配合？",
+        "deletion_cost": "删掉会把中心当固定不变。"
+      },
+      {
+        "page": 8,
+        "reader_gain": "原著意译的归属与界线说清楚。",
+        "next_reason": "回到纸琴键怎样收尾？",
+        "deletion_cost": "删掉会失去来源界线说明。"
+      },
+      {
+        "page": 9,
+        "reader_gain": "末页兑现聚焦与统筹并存。",
+        "next_reason": "下次抓重点先列必要配套。",
+        "deletion_cost": "没有返场问题未闭合。"
+      }
+    ],
+    "depth_review": {
+      "default_belief": "抓住重点，其他必要工作可以全部停掉。",
+      "mechanism": "中心工作依赖配套保障按时点配合：先分清必要配套与可后置事项，再按节奏排布，缺口出现时回查关系而非停掉一切。",
+      "evidence_chain": [
+        {
+          "pages": [
+            2,
+            3,
+            4
+          ],
+          "observation": "解开纸键后保障卡登场，中心依赖场地通知，分必要与可后置。",
+          "inference": "中心成果由配套关系托住。"
+        },
+        {
+          "pages": [
+            5,
+            6,
+            7
+          ],
+          "observation": "按时点配合、缺口回查、中心变化配套调整。",
+          "inference": "统筹是节奏关系而非平均用力。"
+        }
+      ],
+      "transfer_test": {
+        "different_context": "筹备分享会排保障时点。",
+        "application": "筹备分享会时先定主讲内容为中心，再排场地、通知、签到的时点配合，不平均用力也不停掉保障。"
+      },
+      "boundary": "原文组织工作比喻不能当个人任务固定配比公式；现代活动案例为编辑类比。"
+    },
+    "page_budget": {
+      "page_count": 9,
+      "why_this_length": "只按一键、比喻说明、依赖、分堆、时点、缺口、调整、来源、兑现九页。",
+      "merge_check": "依赖列举与分堆相邻但功能不同，保留。",
+      "expansion_check": "保留缺口回查与中心变化两页。"
+    }
+  },
+  "published": false,
+  "visual_world": {
+    "world_key": "lake_blue_paper_piano_prep_table",
+    "event_key": "center_key_needs_supporting_keys",
+    "primary_setting": "湖蓝筹备桌纸琴键保障卡",
+    "core_props": [
+      "纸琴键",
+      "保障卡"
+    ],
+    "composition_signatures": [
+      "只按红键",
+      "保障卡围中心",
+      "必要后置分堆",
+      "时点排布",
+      "返场纸键配合"
+    ]
+  },
+  "series_id": "HXM-MAO-CARTOON-V1",
+  "character_id": "CHAR-XIAOHE-CARTOON-V1",
+  "narrative_mode": "multi_scene_explanatory_visual_metaphors",
+  "primary_source": {
+    "id": "S06",
+    "title": "党委会的工作方法",
+    "url": "https://www.marxists.org/chinese/maozedong/marxist.org-chinese-mao-19490313.htm",
+    "volume": 4,
+    "date": "1949-03-13",
+    "locator": "围绕中心工作的协同节奏"
+  }
+}

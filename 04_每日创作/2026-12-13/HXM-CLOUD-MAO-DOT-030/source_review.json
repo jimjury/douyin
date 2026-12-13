@@ -1,0 +1,18 @@
+{
+  "status": "passed",
+  "manual_read": true,
+  "plan_sha256": "35e92153f56f0b4bf3e34e88df485f95638bbaebb98b5251bed755d32c82ebf1",
+  "primary_source_id": "S06",
+  "source_url": "https://www.marxists.org/chinese/maozedong/marxist.org-chinese-mao-19490313.htm",
+  "source_locator": "围绕中心工作的协同节奏",
+  "original_context_note": "实读全文，1949年党委工作方法，第五条以弹钢琴比喻党委抓中心工作与各方面配合。",
+  "paraphrase_note": "第五条要学会弹钢琴意译为十个指头都要动、中心与配套配合；现代活动保障步骤为应用。",
+  "modern_application_note": "纸琴键与活动保障卡为原创虚构现代类比。",
+  "limits_note": "原著未规定现代活动排期法；比喻不作固定配比公式。",
+  "quote_mode": "no_direct_quotes",
+  "direct_quotes": [],
+  "checked_sections": [
+    "五、要学会弹钢琴"
+  ],
+  "checked_date": "2026-12-13"
+}

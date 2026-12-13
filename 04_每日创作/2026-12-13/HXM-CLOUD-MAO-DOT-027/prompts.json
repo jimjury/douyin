@@ -1,0 +1,208 @@
+{
+  "scope": "MAO-DOT-027 全9页记录（第8页R002采用，其余R001；失败/多次尝试留runs目录）",
+  "pages": [
+    {
+      "page": 1,
+      "tool": "media.image_gen",
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "prompt": "Near-square colored-pencil illustration on warm white paper, soft hand-drawn pencil texture, clean composition, no text, no letters, no numbers, no pseudo-writing, no watermark, no symbols floating above heads, no question marks above heads; cards show simple graphics only.\n\nUse the first reference image for the main young man's face, hairstyle and short chibi proportions: 3 to 3.5 heads tall, short body, ochre-yellow top, dark green rolled-up trousers, white shoes with teal toe caps. Two companions at the same short proportion: a friend with brown hair wearing a teal-green sweater and gray trousers; a third person with short black hair wearing an off-white cream sweater and khaki trousers.\n\nScene page 1: a celadon-green circular discussion area rug/floor zone. Exactly three people sit on simple chairs around a round table, facing each other, looking at one another in puzzlement, shrugging with open palms up, awkward uncertain expressions. The round tabletop is otherwise completely empty except for exactly one single card in the exact center showing only a large simple question-mark graphic. No other cards or objects on the table. Every chair has clear legs standing on the floor, and both feet of every seated person touch the floor flat. Full bodies visible, no cropped feet, no extra people, no extra limbs.",
+      "input_refs": [
+        {
+          "path": "09_系列/毛选解读_卡通青年/02_资产/人物/CHAR-XIAOHE-CARTOON-V1/reference.png",
+          "sha256": "ef04419f6c26081269bc72eb954b0fd40f24e4783cbc42e46c7b3e7d9794381f"
+        }
+      ],
+      "output_path": "raw/01.png",
+      "output_sha256": "9b80eab361566f2df8ffe50094b1e03ed7cbf4fc03e4b2477f50bf03fe436c19",
+      "time": null,
+      "attempt": "R001",
+      "adopted": true
+    },
+    {
+      "page": 2,
+      "tool": "media.image_gen",
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "prompt": "Near-square colored-pencil illustration on warm white paper, soft hand-drawn pencil texture, clean composition, no text, no letters, no numbers, no pseudo-writing, no watermark, no symbols floating above heads, no question marks above heads; cards show simple graphics only.\n\nUse the first reference image for the main young man's face, hairstyle and short chibi proportions, and the second reference image for the same three characters, outfits, celadon-green circular discussion area and round table continuity. Main young man: 3 to 3.5 heads tall, short body, ochre-yellow top, dark green rolled-up trousers, white shoes with teal toe caps. Friend: brown hair, teal-green sweater, gray trousers. Third person: short black hair, off-white cream sweater, khaki trousers.\n\nScene page 2: same celadon-green circular discussion area and same round table. The main young man has stood up beside the table and points with one hand toward a simple clock graphic card pinned on the wall behind them (round clock face with hands only, absolutely no numerals or letters). The brown-haired friend shrugs with open palms up. The third person also looks awkward. All three have embarrassed awkward expressions. The single question-mark graphic card is still lying in the exact center of the round table, and nothing else is on the table. Everyone's both feet are flat on the floor, full bodies visible, chairs with clear legs on the floor, no extra people, no extra limbs, no cropped feet.",
+      "input_refs": [
+        {
+          "path": "09_系列/毛选解读_卡通青年/02_资产/人物/CHAR-XIAOHE-CARTOON-V1/reference.png",
+          "sha256": "ef04419f6c26081269bc72eb954b0fd40f24e4783cbc42e46c7b3e7d9794381f"
+        },
+        {
+          "path": "04_每日创作/2026-12-13/HXM-CLOUD-MAO-DOT-027/raw/01.png",
+          "sha256": "9b80eab361566f2df8ffe50094b1e03ed7cbf4fc03e4b2477f50bf03fe436c19"
+        }
+      ],
+      "output_path": "raw/02.png",
+      "output_sha256": "fdddfbdf7c42e3aa0021059001e56efad243d52582c4a8a78f6e9beeee75f517",
+      "time": null,
+      "attempt": "R001",
+      "adopted": true
+    },
+    {
+      "page": 3,
+      "tool": "media.image_gen",
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "prompt": "Near-square colored-pencil illustration on warm white paper, soft hand-drawn pencil texture, clean composition, no text, no letters, no numbers, no pseudo-writing, no watermark, no symbols floating above heads; cards show simple graphics only. Use the two reference images for drawing style and color palette only: this page has absolutely no people, no faces, no hands, no body parts.\n\nScene page 3: strict top-down overhead view of a celadon-green round tabletop filling most of the frame, seen directly from above. On the tabletop, one decision card lies in the exact center showing only a simple target/bullseye graphic (concentric circles with a center dot). To its left lies one card showing only a large checkmark tick graphic; to its right lies one card showing only a large X cross graphic. Several plain preparation cards with simple abstract shape graphics (circle, triangle, wavy line, dots; no writing) are arranged neatly around them near the edge of the table. All cards lie flat on the tabletop with clear spacing, no overlapping text-like marks, no people, no chairs, no clock, no question-mark card.",
+      "input_refs": [
+        {
+          "path": "09_系列/毛选解读_卡通青年/02_资产/人物/CHAR-XIAOHE-CARTOON-V1/reference.png",
+          "sha256": "ef04419f6c26081269bc72eb954b0fd40f24e4783cbc42e46c7b3e7d9794381f"
+        },
+        {
+          "path": "04_每日创作/2026-12-13/HXM-CLOUD-MAO-DOT-027/raw/01.png",
+          "sha256": "9b80eab361566f2df8ffe50094b1e03ed7cbf4fc03e4b2477f50bf03fe436c19"
+        }
+      ],
+      "output_path": "raw/03.png",
+      "output_sha256": "a92752e5f7e3675054f532cad6c1aab198dfdcbc6029083779adce19d3de07ef",
+      "time": null,
+      "attempt": "R001",
+      "adopted": true
+    },
+    {
+      "page": 4,
+      "tool": "media.image_gen",
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "prompt": "Near-square colored-pencil illustration on warm white paper, soft hand-drawn pencil texture, clean composition, no text, no letters, no numbers, no pseudo-writing, no watermark, no symbols floating above heads, no question marks above heads; cards show simple graphics only.\n\nUse the first reference image for the main young man's face, hairstyle and short chibi proportions, and the second reference image for the same characters, outfits, celadon-green circular discussion area and round table continuity. Main young man: 3 to 3.5 heads tall, short body, ochre-yellow top, dark green rolled-up trousers, white shoes with teal toe caps. Friend: brown hair, teal-green sweater, gray trousers. Only these two people appear.\n\nScene page 4: beside the celadon-green circular discussion area with its round table visible to one side, there is a simple open preparation/reference shelf with neat rows of plain cards showing only simple shape graphics (circle, triangle, wavy line, dots; no writing). The main young man is placing one reference card onto the shelf with one hand, the card touching the shelf surface. The brown-haired friend has just taken one card down from the shelf and holds it in both hands, looking down and flipping/reading it. Both stand with both feet flat on the floor, full bodies visible, no cropped feet, no extra people, no extra limbs, hands clearly gripping the cards.",
+      "input_refs": [
+        {
+          "path": "09_系列/毛选解读_卡通青年/02_资产/人物/CHAR-XIAOHE-CARTOON-V1/reference.png",
+          "sha256": "ef04419f6c26081269bc72eb954b0fd40f24e4783cbc42e46c7b3e7d9794381f"
+        },
+        {
+          "path": "04_每日创作/2026-12-13/HXM-CLOUD-MAO-DOT-027/raw/01.png",
+          "sha256": "9b80eab361566f2df8ffe50094b1e03ed7cbf4fc03e4b2477f50bf03fe436c19"
+        }
+      ],
+      "output_path": "raw/04.png",
+      "output_sha256": "c88216dc33ab5973cdb64c9e584fc693ee713320e1dba77d79a580041d75df36",
+      "time": null,
+      "attempt": "R001",
+      "adopted": true
+    },
+    {
+      "page": 5,
+      "tool": "media.image_gen",
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "prompt": "Near-square colored-pencil illustration on warm white paper, soft hand-drawn pencil texture, clean composition, no text, no letters, no numbers, no pseudo-writing, no watermark, no symbols floating above heads; cards show simple graphics only.\n\nUse the first reference image for the main young man's face, hairstyle and short chibi proportions, and the second reference image for the same three characters, outfits, celadon-green circular discussion area and round table continuity. Main young man: 3 to 3.5 heads tall, short body, ochre-yellow top, dark green rolled-up trousers, white shoes with teal toe caps. Friend: brown hair, teal-green sweater, gray trousers. Third person: short black hair, off-white cream sweater, khaki trousers. All three at the same short proportion.\n\nScene page 5: lively animated discussion in the celadon-green circular discussion area. Exactly three people sit on simple chairs around the round table, each holding up one card in one hand toward the others: one card shows only a large question-mark graphic, one card shows only a simple light-bulb graphic, one card shows only a simple arrow graphic. The main young man's other hand is in a note-taking posture over a plain blank preparation card on the table, holding a pencil as if recording. Cheerful engaged expressions, talking and gesturing. Every chair has clear legs standing on the floor, and both feet of every seated person touch the floor flat. Full bodies visible, no cropped feet, no extra people, no extra limbs, hands clearly gripping the cards.",
+      "input_refs": [
+        {
+          "path": "09_系列/毛选解读_卡通青年/02_资产/人物/CHAR-XIAOHE-CARTOON-V1/reference.png",
+          "sha256": "ef04419f6c26081269bc72eb954b0fd40f24e4783cbc42e46c7b3e7d9794381f"
+        },
+        {
+          "path": "04_每日创作/2026-12-13/HXM-CLOUD-MAO-DOT-027/raw/01.png",
+          "sha256": "9b80eab361566f2df8ffe50094b1e03ed7cbf4fc03e4b2477f50bf03fe436c19"
+        }
+      ],
+      "output_path": "raw/05.png",
+      "output_sha256": "a27b625fd5bd0d2fea48a5f98795d2921fc525bfc776947b9ebc8b1c77816d4e",
+      "time": null,
+      "attempt": "R001",
+      "adopted": true
+    },
+    {
+      "page": 6,
+      "tool": "media.image_gen",
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "prompt": "Near-square colored-pencil illustration on warm white paper, soft hand-drawn pencil texture, clean composition, no text, no letters, no numbers, no pseudo-writing, no watermark, no symbols floating above heads; cards show simple graphics only. Use the two reference images for drawing style and color palette only: this page has absolutely no people, no faces, no hands, no body parts.\n\nScene page 6: strict top-down overhead view of a celadon-green round tabletop filling most of the frame, seen directly from above. Exactly two cards lie flat on the tabletop, placed far apart with a clearly visible wide empty gap of tabletop between them. On the left, one card showing only a large question-mark graphic has a small triangular flag marker pinned/clipped onto its top corner, marking it as to-be-checked. On the right, well separated from it, one decision card showing only a large checkmark tick graphic, with no flag on it. Nothing else on the table: no other cards, no people, no chairs, no writing-like marks.",
+      "input_refs": [
+        {
+          "path": "09_系列/毛选解读_卡通青年/02_资产/人物/CHAR-XIAOHE-CARTOON-V1/reference.png",
+          "sha256": "ef04419f6c26081269bc72eb954b0fd40f24e4783cbc42e46c7b3e7d9794381f"
+        },
+        {
+          "path": "04_每日创作/2026-12-13/HXM-CLOUD-MAO-DOT-027/raw/01.png",
+          "sha256": "9b80eab361566f2df8ffe50094b1e03ed7cbf4fc03e4b2477f50bf03fe436c19"
+        }
+      ],
+      "output_path": "raw/06.png",
+      "output_sha256": "5303a366f9b73ac191f487fb47f98876942fd40eda44b9ae85087a3ef733ce28",
+      "time": null,
+      "attempt": "R001",
+      "adopted": true
+    },
+    {
+      "page": 7,
+      "tool": "media.image_gen",
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "prompt": "Near-square colored-pencil illustration on warm white paper, soft hand-drawn pencil texture, clean composition, no text, no letters, no numbers, no pseudo-writing, no watermark, no symbols floating above heads; cards show simple graphics only.\n\nUse the first reference image for the main young man's face, hairstyle and short chibi proportions, and the second reference image for the same characters, outfits and celadon-green circular discussion area continuity. Main young man: 3 to 3.5 heads tall, short body, ochre-yellow top, dark green rolled-up trousers, white shoes with teal toe caps. Friend: brown hair, teal-green sweater, gray trousers. Only these two people appear, at the same short proportion.\n\nScene page 7: in the celadon-green circular discussion area, a low recording board stands at waist height, divided into two clear side-by-side columns by a simple vertical line, with no writing on the board. The main young man is sticking/pinning cards onto the board with his hand touching a card: the left column holds cards showing only large checkmark tick graphics, the right column holds cards showing only large question-mark graphics. The brown-haired friend stands beside him checking the board and nodding in agreement, looking at the cards. Both stand with both feet flat on the floor, full bodies visible, no cropped feet, no extra people, no extra limbs.",
+      "input_refs": [
+        {
+          "path": "09_系列/毛选解读_卡通青年/02_资产/人物/CHAR-XIAOHE-CARTOON-V1/reference.png",
+          "sha256": "ef04419f6c26081269bc72eb954b0fd40f24e4783cbc42e46c7b3e7d9794381f"
+        },
+        {
+          "path": "04_每日创作/2026-12-13/HXM-CLOUD-MAO-DOT-027/raw/01.png",
+          "sha256": "9b80eab361566f2df8ffe50094b1e03ed7cbf4fc03e4b2477f50bf03fe436c19"
+        }
+      ],
+      "output_path": "raw/07.png",
+      "output_sha256": "d29348c301f1751ba4d1140aa7632cd885804ed9fdf5dc07110cef2de004e0f8",
+      "time": null,
+      "attempt": "R001",
+      "adopted": true
+    },
+    {
+      "page": 8,
+      "tool": "media.image_gen",
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "prompt": "Near-square colored-pencil illustration on warm white paper, soft hand-drawn pencil texture, clean composition, no text, no letters, no numbers, no pseudo-writing, no watermark, no symbols floating above heads.\n\nUse the first reference image for the main young man's face, hairstyle and short chibi proportions, and the second reference image for the same character, outfit and drawing style continuity. Main young man only, alone in the scene: 3 to 3.5 heads tall, short body, ochre-yellow top, dark green rolled-up trousers, white shoes with teal toe caps.\n\nScene page 8, front view: a warm apricot-colored low reading desk built from solid panels, NOT a table on legs. The desktop is supported by exactly two solid full-height side panels, one solid wooden board panel at the left end and one solid wooden board panel at the right end; each panel is one continuous flat board whose entire bottom edge rests flush on the floor along its full depth, with no gap, no floating, and absolutely no thin table legs anywhere. The space between the two solid side panels is open. The main young man sits behind the desk on a simple round stool, centered between the two side panels, both hands holding open a plain wordless booklet with completely blank pages resting on the desktop (no writing, no text-like lines, no pictures), reading intently with head bowed toward the booklet. His lower legs and both feet are clearly visible in the open space between the side panels, both feet flat on the floor. The round stool has sturdy legs whose feet all rest flat on the floor, visible beside his legs. The whole desk is fully inside the frame, nothing cropped at the edges. Full body visible, no extra people, no extra limbs.",
+      "input_refs": [
+        {
+          "path": "09_系列/毛选解读_卡通青年/02_资产/人物/CHAR-XIAOHE-CARTOON-V1/reference.png",
+          "sha256": "ef04419f6c26081269bc72eb954b0fd40f24e4783cbc42e46c7b3e7d9794381f"
+        },
+        {
+          "path": "04_每日创作/2026-12-13/HXM-CLOUD-MAO-DOT-027/raw/01.png",
+          "sha256": "9b80eab361566f2df8ffe50094b1e03ed7cbf4fc03e4b2477f50bf03fe436c19"
+        }
+      ],
+      "output_path": "raw/08.png",
+      "output_sha256": "1933225213ae177cad80f756ab31d85c87d5c2ad885cd791b3817fb7ca89f3fb",
+      "time": null,
+      "attempt": "R002",
+      "adopted": true
+    },
+    {
+      "page": 9,
+      "tool": "media.image_gen",
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "prompt": "Near-square colored-pencil illustration on warm white paper, soft hand-drawn pencil texture, clean composition, no text, no letters, no numbers, no pseudo-writing, no watermark, no symbols floating above heads, no question marks above heads; cards show simple graphics only.\n\nUse the first reference image for the main young man's face, hairstyle and short chibi proportions, and the second reference image for the same three characters, outfits, celadon-green circular discussion area and round table continuity. Main young man: 3 to 3.5 heads tall, short body, ochre-yellow top, dark green rolled-up trousers, white shoes with teal toe caps. Friend: brown hair, teal-green sweater, gray trousers. Third person: short black hair, off-white cream sweater, khaki trousers. All three at the same short proportion.\n\nScene page 9, closing return scene: back in the same celadon-green circular discussion area, exactly three people sit on simple chairs around the same round table in a relaxed, cheerful mood. On the round tabletop, preparation cards are neatly arranged in a tidy row, showing only simple graphics: one target/bullseye graphic card, one checkmark tick graphic card, and one question-mark graphic card, all lying flat with clear spacing. All three people are smiling warmly at one another, and one of them gives a clear thumbs-up gesture with one hand. Every chair has clear legs standing on the floor, and both feet of every seated person touch the floor flat. Full bodies visible, no cropped feet, no extra people, no extra limbs.",
+      "input_refs": [
+        {
+          "path": "09_系列/毛选解读_卡通青年/02_资产/人物/CHAR-XIAOHE-CARTOON-V1/reference.png",
+          "sha256": "ef04419f6c26081269bc72eb954b0fd40f24e4783cbc42e46c7b3e7d9794381f"
+        },
+        {
+          "path": "04_每日创作/2026-12-13/HXM-CLOUD-MAO-DOT-027/raw/01.png",
+          "sha256": "9b80eab361566f2df8ffe50094b1e03ed7cbf4fc03e4b2477f50bf03fe436c19"
+        }
+      ],
+      "output_path": "raw/09.png",
+      "output_sha256": "b75b0b7f1948e328e7c318317b805ac34ac6f30bfa05b44405e6b85691b9fdbc",
+      "time": null,
+      "attempt": "R001",
+      "adopted": true
+    }
+  ]
+}
