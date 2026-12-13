@@ -1,0 +1,106 @@
+{
+  "status": "passed",
+  "manifest_sha256": "0845740301cc48f7390a9a7fb8a2404e099509ea7415d5814b0dff7000ae553b",
+  "pages": [
+    {
+      "page": 1,
+      "sha256": "bea4e8d33bf4ddce4e5792e6e85265ca26302f8551e645089ff2b2f893ce7827",
+      "head_neck": "头颈朝右上自信，实看成立",
+      "shoulders_arms": "双臂自然摆动，实看成立",
+      "torso_pelvis": "躯干骨盆朝右行走，实看成立",
+      "knees_feet": "双膝交替弯曲双脚落地，实看成立",
+      "ground_support": "行走双脚真实支撑地面有阴影，实看成立",
+      "hand_object_contact": "双手未持物自然摆动，实看成立",
+      "gaze_object_orientation": "视线朝右上入口，实看成立"
+    },
+    {
+      "page": 2,
+      "sha256": "1f134f8a34ef1a262e9241579f8dd90325574ffb31dfe5cb49108ce935b08c58",
+      "head_neck": "头颈朝右上自信，实看成立",
+      "shoulders_arms": "双臂自然摆动，实看成立",
+      "torso_pelvis": "躯干骨盆朝右行走，实看成立",
+      "knees_feet": "双膝交替弯曲双脚落地，实看成立",
+      "ground_support": "行走双脚真实支撑地面有阴影，实看成立",
+      "hand_object_contact": "双手未持物自然摆动，实看成立",
+      "gaze_object_orientation": "视线朝右上前方，实看成立"
+    },
+    {
+      "page": 3,
+      "sha256": "ef050c2bd1666db4c151efe35dfccae1e527236e466c1ad08baf74fe427c004c",
+      "head_neck": "头颈朝右上惊讶，实看成立",
+      "shoulders_arms": "一臂抬起指向一臂垂落，实看成立",
+      "torso_pelvis": "躯干骨盆朝右站立，实看成立",
+      "knees_feet": "双膝伸直双脚落地，实看成立",
+      "ground_support": "双脚平落地面有阴影，实看成立",
+      "hand_object_contact": "一手抬起未触围栏，实看成立",
+      "gaze_object_orientation": "视线朝右上，实看成立"
+    },
+    {
+      "page": 4,
+      "sha256": "d92c73e80e3bf5db32da6447b15857158584fb6bda8037a771159b4be69a0857",
+      "head_neck": "头颈朝左上惊讶，实看成立",
+      "shoulders_arms": "一臂指向左侧围栏一臂垂落，实看成立",
+      "torso_pelvis": "躯干骨盆朝左站立，实看成立",
+      "knees_feet": "双膝伸直双脚落地，实看成立",
+      "ground_support": "双脚平落地面有阴影，实看成立",
+      "hand_object_contact": "指向手未触围栏，实看成立",
+      "gaze_object_orientation": "视线朝左上围栏方向，实看成立"
+    },
+    {
+      "page": 5,
+      "sha256": "9b9f028e8d7d1e91ece01337909daec85bdb57a99b0892a433e3e47cab467e40",
+      "head_neck": "头颈朝右下认真，实看成立",
+      "shoulders_arms": "双臂前伸扶小立牌，实看成立",
+      "torso_pelvis": "躯干骨盆微俯朝右，实看成立",
+      "knees_feet": "双膝微弯双脚落地，实看成立",
+      "ground_support": "双脚平落地面有阴影，实看成立",
+      "hand_object_contact": "双手扶小立牌上沿，实看成立",
+      "gaze_object_orientation": "视线朝右下小立牌，实看成立"
+    },
+    {
+      "page": 6,
+      "sha256": "0353c33a9434849a791375c0a4934e9c5d783bd3daead13addc552b67bc1b924",
+      "head_neck": "头颈朝右上平静，实看成立",
+      "shoulders_arms": "双臂自然摆动，实看成立",
+      "torso_pelvis": "躯干骨盆朝右行走，实看成立",
+      "knees_feet": "一膝弯曲一脚踏台阶，实看成立",
+      "ground_support": "双脚分别支撑地面与门槛台阶，实看成立",
+      "hand_object_contact": "双手未持物自然摆动，实看成立",
+      "gaze_object_orientation": "视线朝右上替代入口，实看成立"
+    },
+    {
+      "page": 7,
+      "sha256": "07d4e5aacb26d45e4321f6fe50d01d345557236a1491da85b1878ec3f8ce71bb",
+      "head_neck": "头颈朝右上放松，实看成立",
+      "shoulders_arms": "双臂自然摆动，实看成立",
+      "torso_pelvis": "躯干骨盆朝右行走，实看成立",
+      "knees_feet": "双膝交替弯曲双脚落地，实看成立",
+      "ground_support": "行走双脚真实支撑地面有阴影，实看成立",
+      "hand_object_contact": "双手未持物自然摆动，实看成立",
+      "gaze_object_orientation": "视线朝右上前方，实看成立"
+    },
+    {
+      "page": 8,
+      "sha256": "8ffdcf89a3395faf65877a283fb9134a0b2821b6a67a992ec8c3531b427fa2a5",
+      "head_neck": "头颈朝右上若有所思，实看成立",
+      "shoulders_arms": "双臂捧深青书，实看成立",
+      "torso_pelvis": "躯干骨盆朝右站立，实看成立",
+      "knees_feet": "双膝伸直双脚落地，实看成立",
+      "ground_support": "双脚平落地面有阴影，实看成立",
+      "hand_object_contact": "双手捧书两侧，实看成立",
+      "gaze_object_orientation": "视线朝右上，实看成立"
+    },
+    {
+      "page": 9,
+      "sha256": "06964b720bb2f7c43c801a92444b6350eacdae7bfe45f2e96a8f6e41e0e28acd",
+      "head_neck": "头颈朝右上轻松带笑，实看成立",
+      "shoulders_arms": "双臂分指左右，实看成立",
+      "torso_pelvis": "躯干骨盆朝右站立，实看成立",
+      "knees_feet": "双膝伸直双脚落地，实看成立",
+      "ground_support": "双脚平落地面有阴影，实看成立",
+      "hand_object_contact": "双手指向小立牌与替代入口未触物，实看成立",
+      "gaze_object_orientation": "视线朝右上替代入口，实看成立"
+    }
+  ],
+  "scope": "Actual observations only; not generated from prompts."
+}

@@ -1,0 +1,106 @@
+{
+  "status": "passed",
+  "manifest_sha256": "1fdbf571f3777f827d6fe63836b5fff7a535ba279f0a7aa2891f380af899b58d",
+  "pages": [
+    {
+      "page": 1,
+      "sha256": "d1860b608c9cc6e495f2ef83763597d5e38884fe08151c98bfc252fdcf0b5f23",
+      "head_neck": "头颈朝右上无奈，实看成立",
+      "shoulders_arms": "一臂摊开一臂垂落，实看成立",
+      "torso_pelvis": "躯干骨盆朝右站立，实看成立",
+      "knees_feet": "双膝伸直双脚落地，实看成立",
+      "ground_support": "双脚平落地面有阴影，实看成立",
+      "hand_object_contact": "一手摊开未触板面，实看成立",
+      "gaze_object_orientation": "视线朝右上空白板，实看成立"
+    },
+    {
+      "page": 2,
+      "sha256": "c2a22e397aac9529d893199f06ad2458f615624eba9d8c1d7d9f046e099752fb",
+      "head_neck": "头颈朝右下疲惫，实看成立",
+      "shoulders_arms": "双臂抱空白卡片摞，实看成立",
+      "torso_pelvis": "躯干骨盆朝右站立，实看成立",
+      "knees_feet": "双膝伸直双脚落地，实看成立",
+      "ground_support": "双脚平落地面有阴影，实看成立",
+      "hand_object_contact": "双手抱卡片两侧，实看成立",
+      "gaze_object_orientation": "视线朝右下怀中卡片，实看成立"
+    },
+    {
+      "page": 3,
+      "sha256": "d464f88864ee99a4a5717695499a59d5fda001a5f398519e812f99395316a2fa",
+      "head_neck": "头颈朝右上认真，实看成立",
+      "shoulders_arms": "一臂指向板面一臂摊开，实看成立",
+      "torso_pelvis": "躯干骨盆朝右站立，实看成立",
+      "knees_feet": "双膝伸直双脚落地，实看成立",
+      "ground_support": "双脚平落地面有阴影，实看成立",
+      "hand_object_contact": "指向手未触板面，实看成立",
+      "gaze_object_orientation": "视线朝右上记录板，实看成立"
+    },
+    {
+      "page": 4,
+      "sha256": "c7fdb34cb8d993be804b092686ec7ede2f9f2ca7f668bb1c5dfdc3def94ef475",
+      "head_neck": "头颈朝右下带笑，实看成立",
+      "shoulders_arms": "一臂前伸放卡一臂垂落，实看成立",
+      "torso_pelvis": "躯干骨盆朝右站立，实看成立",
+      "knees_feet": "双膝伸直双脚落地，实看成立",
+      "ground_support": "双脚平落地面有阴影，实看成立",
+      "hand_object_contact": "一手捏空白卡边缘，实看成立",
+      "gaze_object_orientation": "视线朝右下卡片摞，实看成立"
+    },
+    {
+      "page": 5,
+      "sha256": "dec1bf24e90bc73ba7f2e708c46d64275a11018db040a6f9debaf68f7a807640",
+      "head_neck": "头颈朝右下专注，实看成立",
+      "shoulders_arms": "双臂前伸扶雨量筒，实看成立",
+      "torso_pelvis": "躯干骨盆朝右站立，实看成立",
+      "knees_feet": "双膝伸直双脚落地，实看成立",
+      "ground_support": "双脚平落地面有阴影，实看成立",
+      "hand_object_contact": "双手扶雨量筒支架，实看成立",
+      "gaze_object_orientation": "视线朝右下蓝色水位，实看成立"
+    },
+    {
+      "page": 6,
+      "sha256": "afb76058bb8218a2cb4475192b559c288c29071b0ee8b74870c3df43b000e577",
+      "head_neck": "头颈朝右下恍然带笑，实看成立",
+      "shoulders_arms": "双臂前伸指向桌面，实看成立",
+      "torso_pelvis": "躯干骨盆朝右微俯，实看成立",
+      "knees_feet": "双膝伸直双脚落地，实看成立",
+      "ground_support": "双脚平落地面有阴影，实看成立",
+      "hand_object_contact": "双手指向卡片未触桌面，实看成立",
+      "gaze_object_orientation": "视线朝右下卡片堆，实看成立"
+    },
+    {
+      "page": 7,
+      "sha256": "4e03cac8fc0336c65ea356de8f2dd6064609a5e17a35166014a7c938a2a59923",
+      "head_neck": "头颈朝右上真诚带笑，实看成立",
+      "shoulders_arms": "一臂按胸口一臂拿卡，实看成立",
+      "torso_pelvis": "躯干骨盆朝右站立，实看成立",
+      "knees_feet": "双膝伸直双脚落地，实看成立",
+      "ground_support": "双脚平落地面有阴影，实看成立",
+      "hand_object_contact": "一手按胸口一手捏卡，实看成立",
+      "gaze_object_orientation": "视线朝右上前方，实看成立"
+    },
+    {
+      "page": 8,
+      "sha256": "dcbb95c18f66a274b02fd026ae5db768162778af2154f843064ec45a953bddea",
+      "head_neck": "头颈朝右上若有所思，实看成立",
+      "shoulders_arms": "双臂捧深青书，实看成立",
+      "torso_pelvis": "躯干骨盆朝右站立，实看成立",
+      "knees_feet": "双膝伸直双脚落地，实看成立",
+      "ground_support": "双脚平落地面有阴影，实看成立",
+      "hand_object_contact": "双手捧书两侧，实看成立",
+      "gaze_object_orientation": "视线朝右上，实看成立"
+    },
+    {
+      "page": 9,
+      "sha256": "ffc8042b26beeefb1e84ca559e3ff154ba6425f42e90b4615b61d0271d498a3d",
+      "head_neck": "头颈朝右上轻松带笑，实看成立",
+      "shoulders_arms": "一臂指向记录板一臂垂落，实看成立",
+      "torso_pelvis": "躯干骨盆朝右站立，实看成立",
+      "knees_feet": "双膝伸直双脚落地，实看成立",
+      "ground_support": "双脚平落地面有阴影，实看成立",
+      "hand_object_contact": "指向手未触板面，实看成立",
+      "gaze_object_orientation": "视线朝右上三栏卡片，实看成立"
+    }
+  ],
+  "scope": "Actual observations only; not generated from prompts."
+}

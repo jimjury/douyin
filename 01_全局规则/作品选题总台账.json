@@ -3791,7 +3791,7 @@
       "boundary": "不贬低慢恢复和受限处境，无法积累可能需要支持而非责备",
       "difference": "以本题的问题→判断关系与全库复核；具体场景只作载体，采用时须记录实际近义对比与新增认识，不以换物或加毛选标签代替去重。",
       "source": "09_系列/毛选解读_卡通青年/04_主题稿/续批50篇毛选主题_吸引力升级.md",
-      "status": "draft_available",
+      "status": "candidate_unpublished",
       "batch_id": "B03-20261211-RETENTION",
       "opening_seed": [
         "他每年都说这是一件长期的事，工具和流程却从没改善",
@@ -3801,7 +3801,9 @@
       "payoff": "半年后回看，除了日历，我新增了什么可持续使用的能力",
       "visual_seed": "传统手工模型社→复用夹具架→下一批制作现场",
       "physical_risks": "夹具无危险机械结构，不画手被压住",
-      "production_review_status": "not_started"
+      "production_review_status": "not_started",
+      "claimed_by": "dot-mao",
+      "work_id": "HXM-CLOUD-MAO-DOT-092"
     },
     {
       "id": "MAO-DOT-093",
@@ -3816,7 +3818,7 @@
       "boundary": "不鼓励以等待逃避决定，必要时按已知条件行动",
       "difference": "以本题的问题→判断关系与全库复核；具体场景只作载体，采用时须记录实际近义对比与新增认识，不以换物或加毛选标签代替去重。",
       "source": "09_系列/毛选解读_卡通青年/04_主题稿/续批50篇毛选主题_吸引力升级.md",
-      "status": "draft_available",
+      "status": "candidate_unpublished",
       "batch_id": "B03-20261211-RETENTION",
       "opening_seed": [
         "他抢先把展柜全订了，场地尺寸却还没确认",
@@ -3826,7 +3828,9 @@
       "payoff": "抢先前问：这一步会新增选择，还是提前关掉选择",
       "visual_seed": "模型展场地外→可调样件试摆区→确认后的固定展示区",
       "physical_risks": "不移动真实重展柜，错误场景用纸模型",
-      "production_review_status": "not_started"
+      "production_review_status": "not_started",
+      "claimed_by": "dot-mao",
+      "work_id": "HXM-CLOUD-MAO-DOT-093"
     },
     {
       "id": "MAO-DOT-094",
@@ -3841,7 +3845,7 @@
       "boundary": "不把战争控制地域直接等同公共设施运营，现代关系为编辑引申",
       "difference": "旧稿重交付用途与结束条件；本题重建成以后持续运营、补给与维护承担，不只做一次验收。",
       "source": "09_系列/毛选解读_卡通青年/04_主题稿/续批50篇毛选主题_吸引力升级.md",
-      "status": "draft_available",
+      "status": "candidate_unpublished",
       "batch_id": "B03-20261211-RETENTION",
       "opening_seed": [
         "开放那天很漂亮，三周后谁来补耗材却没人知道",
@@ -3854,7 +3858,9 @@
       "production_review_status": "not_started",
       "nearby_topic_ids": [
         "20261210-29"
-      ]
+      ],
+      "claimed_by": "dot-mao",
+      "work_id": "HXM-CLOUD-MAO-DOT-094"
     },
     {
       "id": "MAO-DOT-095",
@@ -3869,7 +3875,7 @@
       "boundary": "现代自愿活动例子，不把历史牺牲语境搬作日常道德绑架",
       "difference": "以本题的问题→判断关系与全库复核；具体场景只作载体，采用时须记录实际近义对比与新增认识，不以换物或加毛选标签代替去重。",
       "source": "09_系列/毛选解读_卡通青年/04_主题稿/续批50篇毛选主题_吸引力升级.md",
-      "status": "draft_available",
+      "status": "candidate_unpublished",
       "batch_id": "B03-20261211-RETENTION",
       "opening_seed": [
         "他说大家都是为了活动好，于是擅自加了三晚班",
@@ -3879,7 +3885,9 @@
       "payoff": "新增任务时说明谁付出什么、是否得到真实确认",
       "visual_seed": "青年公益戏剧后台→任务删并区→协商后的简化演出",
       "physical_risks": "不画人物熬夜昏倒证明价值，排班信息虚构",
-      "production_review_status": "not_started"
+      "production_review_status": "not_started",
+      "claimed_by": "dot-mao",
+      "work_id": "HXM-CLOUD-MAO-DOT-095"
     },
     {
       "id": "MAO-DOT-096",
@@ -3894,7 +3902,7 @@
       "boundary": "不要求全篇引用或堆史料，读者开头仍应先获得内容价值",
       "difference": "以本题的问题→判断关系与全库复核；具体场景只作载体，采用时须记录实际近义对比与新增认识，不以换物或加毛选标签代替去重。",
       "source": "09_系列/毛选解读_卡通青年/04_主题稿/续批50篇毛选主题_吸引力升级.md",
-      "status": "draft_available",
+      "status": "candidate_unpublished",
       "batch_id": "B03-20261211-RETENTION",
       "opening_seed": [
         "标题很响，去掉“毛选”两字却一行都不用改",
@@ -3904,7 +3912,9 @@
       "payoff": "每篇解读写清原意一句、应用一步、不能推出什么",
       "visual_seed": "开放阅读工作坊→短段核读壁→原创现代场景独立小窗",
       "physical_risks": "原文短引真实核验不生成伪书页，公开图文无内部角色名",
-      "production_review_status": "not_started"
+      "production_review_status": "not_started",
+      "claimed_by": "dot-mao",
+      "work_id": "HXM-CLOUD-MAO-DOT-096"
     },
     {
       "id": "MAO-DOT-097",
@@ -3919,7 +3929,7 @@
       "boundary": "此为现代编辑讨论，不把所有兴趣包装成未来必有功利回报",
       "difference": "以本题的问题→判断关系与全库复核；具体场景只作载体，采用时须记录实际近义对比与新增认识，不以换物或加毛选标签代替去重。",
       "source": "09_系列/毛选解读_卡通青年/04_主题稿/续批50篇毛选主题_吸引力升级.md",
-      "status": "draft_available",
+      "status": "candidate_unpublished",
       "batch_id": "B03-20261211-RETENTION",
       "opening_seed": [
         "他把目录里“暂时用不上”的全划掉，后来连新问题都认不出来",
@@ -3929,7 +3939,9 @@
       "payoff": "安排学习时留出当前需要与长期基础两类理由",
       "visual_seed": "自然观察馆→公开基础阅读廊→实际辨识小展",
       "physical_risks": "不虚构科学结论，具体辨识知识需成稿前核验",
-      "production_review_status": "not_started"
+      "production_review_status": "not_started",
+      "claimed_by": "dot-mao",
+      "work_id": "HXM-CLOUD-MAO-DOT-097"
     },
     {
       "id": "MAO-DOT-098",
@@ -3944,7 +3956,7 @@
       "boundary": "例外要有真实依据，不因任何细节变化无限怀疑",
       "difference": "以本题的问题→判断关系与全库复核；具体场景只作载体，采用时须记录实际近义对比与新增认识，不以换物或加毛选标签代替去重。",
       "source": "09_系列/毛选解读_卡通青年/04_主题稿/续批50篇毛选主题_吸引力升级.md",
-      "status": "draft_available",
+      "status": "candidate_unpublished",
       "batch_id": "B03-20261211-RETENTION",
       "opening_seed": [
         "平时这扇门总能用，他习惯性就往里走",
@@ -3954,7 +3966,9 @@
       "payoff": "每条常用做法补一个需要暂停并核对的例外信号",
       "visual_seed": "虚构展馆入口廊→有栏检修标识外→正式替代入口",
       "physical_risks": "不进入检修区，不翻栏，临时标识后期排字",
-      "production_review_status": "not_started"
+      "production_review_status": "not_started",
+      "claimed_by": "dot-mao",
+      "work_id": "HXM-CLOUD-MAO-DOT-098"
     },
     {
       "id": "MAO-DOT-099",
@@ -3969,7 +3983,7 @@
       "boundary": "不以产出要求压掉必要情绪表达，主题限问题讨论场景",
       "difference": "以本题的问题→判断关系与全库复核；具体场景只作载体，采用时须记录实际近义对比与新增认识，不以换物或加毛选标签代替去重。",
       "source": "09_系列/毛选解读_卡通青年/04_主题稿/续批50篇毛选主题_吸引力升级.md",
-      "status": "draft_available",
+      "status": "candidate_unpublished",
       "batch_id": "B03-20261211-RETENTION",
       "opening_seed": [
         "大家谈了两小时，问题却和开始一模一样",
@@ -3979,7 +3993,9 @@
       "payoff": "散会前分清已确认、新分歧、下一项需核事实",
       "visual_seed": "青年阅读讨论廊→真实对象核验区→收束三项记录柱",
       "physical_risks": "少用全篇会议桌，发言者姿势自然不互指攻击",
-      "production_review_status": "not_started"
+      "production_review_status": "not_started",
+      "claimed_by": "dot-mao",
+      "work_id": "HXM-CLOUD-MAO-DOT-099"
     },
     {
       "id": "MAO-DOT-100",
@@ -3994,7 +4010,7 @@
       "boundary": "不以小恩惠抵消更大问题，不保证一次行动换来信任",
       "difference": "以本题的问题→判断关系与全库复核；具体场景只作载体，采用时须记录实际近义对比与新增认识，不以换物或加毛选标签代替去重。",
       "source": "09_系列/毛选解读_卡通青年/04_主题稿/续批50篇毛选主题_吸引力升级.md",
-      "status": "draft_available",
+      "status": "candidate_unpublished",
       "batch_id": "B03-20261211-RETENTION",
       "opening_seed": [
         "他说一直重视使用者，坏掉的取阅夹却挂了两周",
@@ -4004,7 +4020,9 @@
       "payoff": "为抽象承诺找到一件近期能兑现、影响可见的具体小事",
       "visual_seed": "公共阅报亭→低风险夹具替换区→次日实际使用场景",
       "physical_risks": "只修轻便夹件，不触真实电气，不用人物名作落款",
-      "production_review_status": "not_started"
+      "production_review_status": "not_started",
+      "claimed_by": "dot-mao",
+      "work_id": "HXM-CLOUD-MAO-DOT-100"
     }
   ],
   "works": [
@@ -7164,6 +7182,327 @@
           "刷子涂接缝压载块在桌",
           "装帆船直立插回小旗",
           "展示架旁贴条件图标卡"
+        ]
+      },
+      "series_id": "HXM-MAO-CARTOON-V1",
+      "character_id": "CHAR-XIAOHE-CARTOON-V1"
+    },
+    {
+      "id": "HXM-CLOUD-MAO-DOT-092",
+      "topic_id": "MAO-DOT-092",
+      "title": "把事情拖得更久，就算有长期主义了吗",
+      "path": "04_每日创作/2026-12-13/HXM-CLOUD-MAO-DOT-092",
+      "status": "candidate_unpublished",
+      "published": false,
+      "visual_world": {
+        "world_key": "fictional_patchwork_cushion_table_positioning_jig_rest_corner",
+        "event_key": "three_years_claims_longtermism_misaligned_cushion_unpicking_each_year_time_not_accumulation_empty_toolbox_no_jig_rely_on_feel_build_positioning_jig_next_batch_aligned_slow_seek_support_half_year_review",
+        "primary_setting": "虚构手工布艺拼布台、定位夹具制作区与休息角工具架：三张无字季节图标卡、青绿赭黄浅蓝方格拼布坐垫、浅木定位夹具框与定位销、收纳篮与双人求助卡；从三年同样返工到可复用夹具与半年回看",
+        "core_props": [
+          "三张无字季节图标卡",
+          "歪斜拼布坐垫",
+          "浅木工具盒",
+          "方形布片",
+          "浅木定位夹具框",
+          "整齐拼布坐垫"
+        ],
+        "composition_signatures": [
+          "指季节卡扶桌歪坐垫在桌",
+          "弯腰拉拆线线团在旁",
+          "放下季节卡摊手指向歪坐垫",
+          "打开空工具盒探头查看",
+          "双手按布片一块滑歪",
+          "双手把布片卡进定位框",
+          "扶定位框按对齐拼布整齐坐垫在旁",
+          "坐椅扶手腕收纳篮求助卡在旁",
+          "指墙上定位框整齐坐垫在椅上"
+        ]
+      },
+      "series_id": "HXM-MAO-CARTOON-V1",
+      "character_id": "CHAR-XIAOHE-CARTOON-V1"
+    },
+    {
+      "id": "HXM-CLOUD-MAO-DOT-093",
+      "topic_id": "MAO-DOT-093",
+      "title": "抢先做第一步，为什么反而把自己锁死了",
+      "path": "04_每日创作/2026-12-13/HXM-CLOUD-MAO-DOT-093",
+      "status": "candidate_unpublished",
+      "published": false,
+      "visual_world": {
+        "world_key": "fictional_community_shared_baking_kitchen_fixed_counter_wheeled_cart_trial",
+        "event_key": "ordered_fixed_counter_blocks_door_oven_aisle_unchecked_sink_oven_aisle_remeasure_floor_tape_arc_wheeled_cart_trial_week_oven_opens_aisle_kept_deadline_lock_casters_two_optional_positions",
+        "primary_setting": "虚构社区共享烘焙厨房：整排不锈钢固定操作台抵住浅木门、挡住深青烤箱门，墙边水槽与窄过道；清空重来先量场地标门扇弧线，浅木台面深青框架带轮小台试摆，烤箱门全开、宽过道端盘、无数字圆钟与两个可选摆位胶带矩形",
+        "core_props": [
+          "整排不锈钢固定操作台",
+          "浅木门",
+          "黄色卷尺",
+          "深青烤箱",
+          "墙边水槽",
+          "带轮小台",
+          "地面胶带矩形",
+          "烤盘圆面包"
+        ],
+        "composition_signatures": [
+          "握门把手门被操作台抵住",
+          "拉烤箱门被台侧挡住指水槽",
+          "摊手指向被抵住的门胶带路线中断",
+          "蹲地拉卷尺量水槽到烤箱",
+          "双手推带轮小台进胶带矩形",
+          "双手端烤盘走宽过道烤箱门全开",
+          "弯腰锁定脚轮圆钟在墙",
+          "双手捧无字深青书阅读",
+          "扶带轮小台摊手指向两个可选摆位"
+        ]
+      },
+      "series_id": "HXM-MAO-CARTOON-V1",
+      "character_id": "CHAR-XIAOHE-CARTOON-V1"
+    },
+    {
+      "id": "HXM-CLOUD-MAO-DOT-094",
+      "topic_id": "MAO-DOT-094",
+      "title": "把地方布置出来，离真正办得下去还差多远",
+      "path": "04_每日创作/2026-12-13/HXM-CLOUD-MAO-DOT-094",
+      "status": "candidate_unpublished",
+      "published": false,
+      "visual_world": {
+        "world_key": "fictional_corridor_shared_bicycle_pump_repair_corner_roster_supply",
+        "event_key": "opening_full_patch_box_pump_works_three_weeks_empty_box_cracked_hose_built_only_start_inventory_consumables_breakables_roster_board_lowline_restock_stop_tag_spare_hose_who_opens_maintains_handover",
+        "primary_setting": "虚构楼道口共享自行车打气维修角：深青立式打气泵与浅青自行车、浅木小架上补胎片盒与链条油从满到空、裂口软管；无字清单板盘点、墙上无字轮值表、补给箱与存量低线、红色停用牌与备用软管、三张无字图标卡",
+        "core_props": [
+          "深青打气泵",
+          "浅青自行车",
+          "补胎片盒",
+          "链条油瓶",
+          "浅木小架",
+          "无字轮值表",
+          "补给箱",
+          "红色停用牌"
+        ],
+        "composition_signatures": [
+          "双手握泵柄给前轮打气满盒在架",
+          "蹲捏瘪胎倒置空盒裂管垂地",
+          "摊手指空盒扶打气泵瘪胎靠架",
+          "拿清单板点数架上耗材备用管",
+          "踮脚按磁贴进轮值表空格",
+          "抱补给箱走向露低线的架子",
+          "蹲挂停用牌拿备用软管工具箱在旁",
+          "双手捧无字深青书架泵在后",
+          "扶泵柄摊手指三张图标卡"
+        ]
+      },
+      "series_id": "HXM-MAO-CARTOON-V1",
+      "character_id": "CHAR-XIAOHE-CARTOON-V1"
+    },
+    {
+      "id": "HXM-CLOUD-MAO-DOT-095",
+      "topic_id": "MAO-DOT-095",
+      "title": "为了共同目标，就能替所有人答应更多吗",
+      "path": "04_每日创作/2026-12-13/HXM-CLOUD-MAO-DOT-095",
+      "status": "candidate_unpublished",
+      "published": false,
+      "visual_world": {
+        "world_key": "fictional_community_lantern_charity_market_prep_room_moon_schedule",
+        "event_key": "organizer_adds_three_nights_empty_chairs_not_asked_task_cards_laid_out_return_moon_still_hold_lantern_delete_merge_cards_one_voluntary_moon_box_extra_lanterns_shrink_scale_ask_who_pays_really_agreed",
+        "primary_setting": "虚构社区花灯公益市集筹备间：浅木长桌、无字排班板与深青月亮贴纸从三枚到一枚、小纸灯笼半成品到简化灯笼串、三把空椅子、无字图标任务卡删并、纸箱收多余灯笼、浅木摊位架",
+        "core_props": [
+          "无字排班板",
+          "深青月亮贴纸",
+          "小纸灯笼",
+          "浅木长桌",
+          "空椅子",
+          "无字图标任务卡",
+          "纸箱",
+          "灯笼串"
+        ],
+        "composition_signatures": [
+          "扶排班板三枚月亮摊手错愕",
+          "指月亮贴摊手向三把空椅子",
+          "双手摊开三张任务卡",
+          "扶灯笼把月亮放回小碟",
+          "移走装饰卡叠并任务卡",
+          "贴一枚月亮进排班板一格",
+          "双手把多余灯笼串放进纸箱",
+          "双手捧无字深青书灯笼串在后",
+          "扶摊位架摊手指排班板一枚月亮"
+        ]
+      },
+      "series_id": "HXM-MAO-CARTOON-V1",
+      "character_id": "CHAR-XIAOHE-CARTOON-V1"
+    },
+    {
+      "id": "HXM-CLOUD-MAO-DOT-096",
+      "topic_id": "MAO-DOT-096",
+      "title": "挂上毛选标题，为什么正文反而离原著更远了",
+      "path": "04_每日创作/2026-12-13/HXM-CLOUD-MAO-DOT-096",
+      "status": "candidate_unpublished",
+      "published": false,
+      "visual_world": {
+        "world_key": "fictional_old_street_letterpress_workshop_proofreading_table_title_plate",
+        "event_key": "big_title_plate_proofs_unchanged_remove_label_same_text_read_one_passage_one_proof_clipped_to_book_two_trays_separate_modern_creation_cut_overlong_proof_one_relation_enough_theory_not_signboard_small_label_back_to_matching_proof",
+        "primary_setting": "虚构老街活字印刷体验工坊排版校对台：木排版桌、无字深青大标题木牌与小标签木牌、三条无字校样长条纸、活字盘、无字深青书、深青纸夹、两个浅木托盘、剪刀、成品墙",
+        "core_props": [
+          "无字大标题木牌",
+          "无字小标签木牌",
+          "校样长条纸",
+          "活字盘",
+          "木排版桌",
+          "无字深青书",
+          "深青纸夹",
+          "浅木托盘"
+        ],
+        "composition_signatures": [
+          "双手扶大标题木牌校样没动错愕",
+          "移开小标签摊手向原样校样",
+          "坐桌前捧书低头读",
+          "一枚纸夹只夹一条校样到书边",
+          "双手把两条校样分进两托盘",
+          "剪刀剪短过长校样",
+          "纸夹夹校样与书推开空白纸摞",
+          "捧书三条校样活字盘架在后",
+          "小标签贴回墙上对应校样旁"
+        ]
+      },
+      "series_id": "HXM-MAO-CARTOON-V1",
+      "character_id": "CHAR-XIAOHE-CARTOON-V1"
+    },
+    {
+      "id": "HXM-CLOUD-MAO-DOT-097",
+      "topic_id": "MAO-DOT-097",
+      "title": "今天用不上，就不值得学了吗",
+      "path": "04_每日创作/2026-12-13/HXM-CLOUD-MAO-DOT-097",
+      "status": "candidate_unpublished",
+      "published": false,
+      "visual_world": {
+        "world_key": "fictional_community_nature_observation_hall_leaf_specimen_table",
+        "event_key": "push_aside_two_leaf_cards_magnifier_today_card_hold_back_cards_look_at_tree_three_leaves_differ_card_to_light_sketch_leaf_outline_remove_blank_tag_theory_not_only_today_two_trays_two_reasons",
+        "primary_setting": "虚构社区自然观察馆叶片标本整理台：木观察桌、三张贴椭圆掌状细长绿叶的无字观察卡、放大镜、窗边小树盆栽、无字速写本、铅笔、无字小吊牌、无字深青书、两个浅木托盘",
+        "core_props": [
+          "无字观察卡",
+          "三种形状绿叶",
+          "放大镜",
+          "木观察桌",
+          "小树盆栽",
+          "无字速写本",
+          "无字小吊牌",
+          "浅木托盘"
+        ],
+        "composition_signatures": [
+          "推开两张观察卡按住中央一张",
+          "放大镜对准今天的叶卡",
+          "双手捧回两卡望小树",
+          "三叶排开指掌状叶缘",
+          "举叶卡对窗光细看",
+          "坐凳速写叶轮廓",
+          "移开小吊牌按速写本",
+          "捧书三卡放大镜在桌",
+          "双手扶两托盘并置"
+        ]
+      },
+      "series_id": "HXM-MAO-CARTOON-V1",
+      "character_id": "CHAR-XIAOHE-CARTOON-V1"
+    },
+    {
+      "id": "HXM-CLOUD-MAO-DOT-098",
+      "topic_id": "MAO-DOT-098",
+      "title": "熟悉规则的人，为什么更容易在例外处犯错",
+      "path": "04_每日创作/2026-12-13/HXM-CLOUD-MAO-DOT-098",
+      "status": "candidate_unpublished",
+      "published": false,
+      "visual_world": {
+        "world_key": "fictional_city_aquarium_entrance_corridor_maintenance_barrier",
+        "event_key": "walk_usual_arch_pass_blank_notice_stop_at_orange_barrier_two_arches_point_barrier_set_orange_sign_enter_alternative_arch_pass_moved_plant_hold_book_point_sign_and_alternative",
+        "primary_setting": "虚构城市水族馆入口廊：深青拱形常用入口、浅青拱形替代入口、橙色检修围栏、无字橙色警示牌、空白告示牌、无字橙色小立牌、墙边绿植、无字深青书",
+        "core_props": [
+          "深青拱形常用入口",
+          "浅青拱形替代入口",
+          "橙色检修围栏",
+          "无字橙色警示牌",
+          "空白告示牌",
+          "无字橙色小立牌",
+          "墙边绿植",
+          "无字深青书"
+        ],
+        "composition_signatures": [
+          "迈步走向常用入口围栏在前",
+          "大步走过空白告示牌不看",
+          "停在围栏外抬手惊讶",
+          "两门之间指左侧围栏",
+          "双手扶正橙色小立牌",
+          "跨门槛走进替代入口",
+          "平静走过挪位绿植",
+          "捧书两门一栏一开",
+          "一手指小立牌一手指替代入口"
+        ]
+      },
+      "series_id": "HXM-MAO-CARTOON-V1",
+      "character_id": "CHAR-XIAOHE-CARTOON-V1"
+    },
+    {
+      "id": "HXM-CLOUD-MAO-DOT-099",
+      "topic_id": "MAO-DOT-099",
+      "title": "讨论越热烈，越要有人问一句我们现在知道了什么",
+      "path": "04_每日创作/2026-12-13/HXM-CLOUD-MAO-DOT-099",
+      "status": "candidate_unpublished",
+      "published": false,
+      "visual_world": {
+        "world_key": "fictional_community_weather_station_yard_blank_board_raingauge",
+        "event_key": "blank_board_shrug_hold_identical_cards_point_board_ask_stack_same_card_check_raingauge_sort_cards_one_left_hand_on_chest_hold_book_point_three_columns",
+        "primary_setting": "虚构社区气象观测站小院：空白三栏记录板、相同空白卡片、白色百叶箱、风向标、透明雨量筒蓝色水位、小桌、无字深青书",
+        "core_props": [
+          "空白三栏记录板",
+          "相同空白卡片",
+          "白色百叶箱",
+          "风向标",
+          "透明雨量筒",
+          "小桌",
+          "无字深青书"
+        ],
+        "composition_signatures": [
+          "空白板前摊手无奈",
+          "抱两摞相同卡片疲惫",
+          "指空白三栏板提问",
+          "往高摞再放一张相同卡",
+          "扶雨量筒看水位",
+          "卡片归堆一张单独",
+          "按胸口拿单独卡",
+          "捧书板与雨量筒在后",
+          "指三栏各一张卡"
+        ]
+      },
+      "series_id": "HXM-MAO-CARTOON-V1",
+      "character_id": "CHAR-XIAOHE-CARTOON-V1"
+    },
+    {
+      "id": "HXM-CLOUD-MAO-DOT-100",
+      "topic_id": "MAO-DOT-100",
+      "title": "一件小事认真兑现，为什么比十句表态更能让人放心",
+      "path": "04_每日创作/2026-12-13/HXM-CLOUD-MAO-DOT-100",
+      "status": "candidate_unpublished",
+      "published": false,
+      "visual_world": {
+        "world_key": "fictional_community_service_desk_shared_trolley_corner_broken_clasp_feedback_box",
+        "event_key": "broken_clasp_shrug_hold_handle_wont_fold_crouch_inspect_clasp_snap_new_clasp_place_feedback_box_next_day_borrow_point_blank_big_sign_hold_book_grip_handle_post_card",
+        "primary_setting": "虚构社区便民服务台旁共享手推车借用角：深青色折叠手推车、拉杆卡扣、完全空白的牌子、浅色工具盒、小桌、浅色反馈箱、空白卡片、无字深青书",
+        "core_props": [
+          "深青色折叠手推车",
+          "拉杆卡扣",
+          "空白牌子",
+          "工具盒",
+          "小桌",
+          "反馈箱",
+          "空白卡片",
+          "无字深青书"
+        ],
+        "composition_signatures": [
+          "坏卡扣前摊手无奈",
+          "双手扶拉杆收不拢",
+          "蹲看卡扣工具盒在旁",
+          "扣紧新卡扣推车收拢",
+          "双手放反馈箱到小桌",
+          "握拉杆推车展开能借",
+          "指空白大牌严肃",
+          "捧书推车反馈箱在后",
+          "握拉杆投空白卡"
         ]
       },
       "series_id": "HXM-MAO-CARTOON-V1",
