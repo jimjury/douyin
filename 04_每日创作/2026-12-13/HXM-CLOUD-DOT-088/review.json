@@ -1,0 +1,174 @@
+{
+  "status": "passed",
+  "actual_images_viewed": true,
+  "plan_sha256": "a1c59a06beaa85bf193a41bae917d21d9d3f45d7fde8c97feba8faf528aa372e",
+  "manifest_sha256": "1539282d16fdf6db921c4fbe09301e312e97c872015a405c24dcec5f76082711",
+  "pages": [
+    {
+      "page": 1,
+      "file": "final/01.png",
+      "sha256": "8a0f5743fc5eba9cbfe8526fe79ee4491c3a422a05adc0e563c92ce62f7a9a38",
+      "observation": "灶边尝汤：右手小勺停在嘴边、左手扶台面边缘不碰热锅，锅稳在灶眼冒蒸汽，番茄碗在台面；惊喜又困惑表情与首图问题一致，文字三行完整无遮挡。",
+      "physical_evidence": "双脚着地站立，锅由灶台支撑，左手只扶台边；勺中汤面水平，未洒落。"
+    },
+    {
+      "page": 2,
+      "file": "final/02.png",
+      "sha256": "26779faa2f70129210c9cdbd72a047c94445b90595b6b2141adcbce10590a563",
+      "observation": "台面清点：盐碟、空白计时器、番茄碗、锅盖四物分开摆在台面，双手撑台边低头看，背景汤锅在灶上；文字完整。",
+      "physical_evidence": "双手掌撑台面承重，身体前倾有支撑；四物均平放台面，无悬空。"
+    },
+    {
+      "page": 3,
+      "file": "final/03.png",
+      "sha256": "d9581f45e374355e5759d410e28deea54b94e6c6ccdb92f2acc6b20e4aea8a99",
+      "observation": "两只相同小碗各在编织隔热垫上，左手在右碗正上方撒盐、盐粒窄束只落入右碗，左碗无盐，右手平放台面左侧；横图整幅适配入版面，关键物无裁切，下半为版面留白。plan scene 已按图改为左手撒盐。",
+      "physical_evidence": "两碗由隔热垫与台面支撑；撒盐手五指解剖正确，右手平放台面；盐流垂直落入右碗。"
+    },
+    {
+      "page": 4,
+      "file": "final/04.png",
+      "sha256": "c925ef52515ec5ab884a72411d61d8e21568058e391862e7592828570757447f",
+      "observation": "左手垫布端一碗尝汤、右手小勺在嘴边，眼睛睁大惊讶，另一碗留在台面编织垫上；两碗汤色相同，文字完整。",
+      "physical_evidence": "端碗手有隔热布垫托、碗底有支撑；台面碗平放垫上；勺面水平近嘴。"
+    },
+    {
+      "page": 5,
+      "file": "final/05.png",
+      "sha256": "4de26597fb63ebf60933ab0782dc238055756564dc0a43926271782dacde09ea",
+      "observation": "两只相同长柄小锅在两个灶眼，左锅盖合着、右锅盖半开蒸汽只从右锅升起，左手持空白表盘计时器、右手放台边不碰锅；横图整幅适配，右锅柄完整未裁，下半留白。",
+      "physical_evidence": "两锅由灶眼支撑，锅盖分别合盖/半开斜搭锅口；双手均不接触热锅。"
+    },
+    {
+      "page": 6,
+      "file": "final/06.png",
+      "sha256": "523bfb045128c4d6f4705880c9d1caf9ac86b249fad98eab2ece544bdf3c5727",
+      "observation": "返修后：两只长柄小锅在两个灶眼与第5页锅型一致，左锅汤更高更平滑稀、右锅汤更低更稠多块，右手勺子只在右锅正上方、粗汤流垂直滴回右锅，左手放台边；文字完整，关键物无裁切。",
+      "physical_evidence": "两锅由灶眼支撑；勺柄由右手握持，滴落流垂直入右锅；左手只触台面远离热锅。"
+    },
+    {
+      "page": 7,
+      "file": "final/07.png",
+      "sha256": "57ce995b619216ff78b1bf1a7c66adcab6714fc23096428e8398f27580126c57",
+      "observation": "坐小桌边在打开的笔记本上画圆圈连线、无可读文字，右手持笔、左手按页边，两只汤碗在桌上，背景灶台汤锅虚化；横图整幅适配，关键物无裁切，下半留白。",
+      "physical_evidence": "身体由椅子支撑，笔记本平放桌面朝向使用者；两碗平放桌面临边不悬空。"
+    },
+    {
+      "page": 8,
+      "file": "final/08.png",
+      "sha256": "49da30aea10823560ebe2ce8e889492aab7d141b50ebb7ff29af640032e513ce",
+      "observation": "一碗番茄汤在小桌编织隔热垫上，双手正从碗侧撤开不碰汤面，合上的青绿笔记本在碗旁无字，踏实微笑看向汤碗，窗边绿植与暖光收束；文字完整。",
+      "physical_evidence": "汤碗由隔热垫与桌面完全支撑；笔记本平放桌面；双手悬停撤开、手指解剖正确。"
+    }
+  ],
+  "transitions": [
+    {
+      "from": 1,
+      "to": 2,
+      "observation": "同一厨房同一人物，尝汤困惑转到台面四物清点；番茄碗、盐碟等道具延续，衣着发型一致。"
+    },
+    {
+      "from": 2,
+      "to": 3,
+      "observation": "清点四项后进入分两碗只加盐；盐碟仍在台面左侧，两碗新出现于隔热垫，动作逻辑衔接。"
+    },
+    {
+      "from": 3,
+      "to": 4,
+      "observation": "右碗加盐后被端起品尝，另一碗留在编织垫上；两碗身份与汤色延续，表情由专注转惊讶。"
+    },
+    {
+      "from": 4,
+      "to": 5,
+      "observation": "第一组对照得出线索后转第二组双锅对照；场景回到灶台，人物衣着一致，计时器呼应第2页。"
+    },
+    {
+      "from": 5,
+      "to": 6,
+      "observation": "同一对长柄小锅、同一灶台：左盖合右半开转为双锅去盖看液面，左高稀右低稠，勺只在右锅上方滴落，锅型与灶眼位置连续。"
+    },
+    {
+      "from": 6,
+      "to": 7,
+      "observation": "双锅对照后坐到小桌记录，笔记本打开只有圆圈连线，两只汤碗在桌上，背景汤锅虚化延续厨房世界。"
+    },
+    {
+      "from": 7,
+      "to": 8,
+      "observation": "记录后收束：笔记本由打开变合上放在碗旁，桌上由两碗变一碗成品汤，窗边绿植暖光，表情由思考转踏实微笑。"
+    }
+  ],
+  "criteria": {
+    "depth": {
+      "status": "passed",
+      "evidence": "两组单项对照（只加盐、只多煨）加蒸发代价与交互作用边界，机制、证据、迁移、边界齐全，非口号。"
+    },
+    "hook": {
+      "status": "passed",
+      "evidence": "首图好喝却说不清哪一步、三项全换，问题具体；前三页给出分两份只改一项的方法回应。"
+    },
+    "payoff": {
+      "status": "passed",
+      "evidence": "末页只改什么、保持什么兑现首图无法归因问题，合上笔记本与成品汤收束。"
+    },
+    "anatomy": {
+      "status": "passed",
+      "evidence": "逐页实看脸、发型、青绿开襟卷袖衣着一致；双手五指与左右分工正确，第3页左手撒盐已与plan一致。"
+    },
+    "physical": {
+      "status": "passed",
+      "evidence": "锅碗均有灶眼/隔热垫/桌面支撑，热锅不以手触碰，盐流与汤流垂直落入目标容器，坐姿有椅支撑。"
+    },
+    "continuity": {
+      "status": "passed",
+      "evidence": "同厨房世界、番茄汤与道具延续；第5-6页同为长柄小锅双灶眼，第7-8页笔记本开合与汤碗数量变化有叙事理由。"
+    },
+    "typography": {
+      "status": "passed",
+      "evidence": "8页文字逐页实看完整、断行与plan一致、第三行青绿强调、细框与画小漫落款齐全；第3/5/7页横图整幅适配无裁切关键物，下半留白为版式结果已记录。"
+    },
+    "novelty": {
+      "status": "passed",
+      "evidence": "topic_review已记录全库对比；单变量归因以两组汤对照呈现，与近作世界和机制不同。"
+    }
+  },
+  "defects": [
+    {
+      "id": "D1",
+      "page": 3,
+      "status": "closed",
+      "description": "R001撒盐落点含糊；R002返修后盐只落右碗，但撒盐手为左手与plan原写右手不一致。",
+      "resolution": "采用R002图，plan scene已改写为左手撒盐、右手平放台面左侧，与final/03.png实看一致；旧图保留runs/。"
+    },
+    {
+      "id": "D2",
+      "page": 6,
+      "status": "closed",
+      "description": "R002勺子滴回左锅且锅型变为双耳锅，与第5页长柄小锅不一致。",
+      "resolution": "R003以人物参考加raw/05.png场景/锅型参考返修，final/06.png实看：长柄小锅双灶眼、左高稀右低稠、勺只在右锅正上方滴落；旧图保留runs/R002-page06.webp与runs/R002-page06-before-revision.png。"
+    },
+    {
+      "id": "D3",
+      "page": 8,
+      "status": "closed",
+      "description": "第8页此前未生成。",
+      "resolution": "R003生成并实看final/08.png：汤碗在小桌隔热垫、合上笔记本在旁、窗边绿植、踏实微笑，符合plan scene。"
+    },
+    {
+      "id": "D4",
+      "pages": [
+        3,
+        5,
+        7
+      ],
+      "status": "closed",
+      "description": "横图1920x1280与竖版版面不一致，担心render裁切关键物。",
+      "resolution": "逐页实看final/03、05、07：render为整幅适配、无关键物裁切（第5页右锅柄完整），下半留白如实记录，未靠裁切遮错。"
+    }
+  ],
+  "platform_preview": "pending",
+  "music_audition": "pending",
+  "published": false,
+  "reviewed_at": "2026-12-13T14:27:03+08:00",
+  "note": "候选仅为本地待平台核对版本；抖音未发布，平台预览、音乐试听/许可、AI标识均pending。"
+}
