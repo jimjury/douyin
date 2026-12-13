@@ -2471,7 +2471,7 @@
       "boundary": "这是虚构个案，不声称某种表扬一定造成某种心理反应",
       "difference": "以本题的问题→判断关系与全库复核；具体场景只作载体，采用时须记录实际近义对比与新增认识，不以换物或加毛选标签代替去重。",
       "source": "04_主题稿/续批50篇成长主题_吸引力升级.md",
-      "status": "draft_available",
+      "status": "candidate_unpublished",
       "batch_id": "B03-20261211-RETENTION",
       "opening_seed": [
         "一张画被夸“天才”，第二张他反而不敢交",
@@ -2481,7 +2481,9 @@
       "payoff": "夸人时补上你实际看见的动作和价值",
       "visual_seed": "街头速写分享墙→观察练习窗→新草图夹",
       "physical_risks": "画夹固定，衣着及人物年龄锁定",
-      "production_review_status": "not_started"
+      "production_review_status": "not_started",
+      "claimed_by": "muse",
+      "work_id": "HXM-CLOUD-DOT-093"
     },
     {
       "id": "DOT-094",
@@ -4493,6 +4495,37 @@
           "分脚站稳记录调整",
           "摆手拒绝高台",
           "成绩墙与新板之间收束"
+        ]
+      }
+    },
+    {
+      "id": "HXM-CLOUD-DOT-093",
+      "topic_id": "DOT-093",
+      "title": "表扬他有天赋，为什么他更怕下一次",
+      "path": "04_每日创作/2026-12-13/HXM-CLOUD-DOT-093",
+      "status": "candidate_unpublished",
+      "published": false,
+      "visual_world": {
+        "world_key": "street-sketch-sharing-wall",
+        "event_key": "talent-praise-blocks-second-sketch",
+        "primary_setting": "街头速写分享墙、街角人行道与窗边小桌",
+        "core_props": [
+          "软木分享墙与无字速写",
+          "画夹与画板",
+          "速写本与铅笔",
+          "空白纸",
+          "午后斜长影子"
+        ],
+        "composition_signatures": [
+          "墙前抱夹受夸",
+          "长椅铅笔悬空",
+          "触画旁空白纸",
+          "指画中斜影",
+          "蹲看地面影子",
+          "窗边画光影",
+          "钉上未完草图",
+          "双画并排交谈",
+          "街角再速写"
         ]
       }
     }
