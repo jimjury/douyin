@@ -1,0 +1,266 @@
+{
+  "scope": "DOT-090 全9页记录（第2、3页R002返修）；失败/旧版保留runs/",
+  "pages": [
+    {
+      "page": 1,
+      "tool": "media.image_gen",
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "prompt": "Use the first image as the exact character reference for the protagonist: same 24-year-old Chinese young man, round youthful face, short fluffy black hair with uneven bangs and small upward tuft, no glasses, no beard, muted teal-green open overshirt with rolled sleeves over cream T-shirt, dark indigo jeans. His friend is a different 26-year-old Chinese young man with short curly hair, round glasses, rust-red knitted cardigan and cream trousers. Exactly two people, each shown once. Hand-drawn colored-pencil comic illustration, fine pencil outlines, visible paper grain, warm muted colors, square composition, no text, no labels, no watermark, correct anatomy, hands and support. Scene: rainy-evening rooftop terrace under a transparent canopy, wet ground with puddle reflections, railing behind. The two sit across a small round table with a tray holding exactly two cups of hot drink. The protagonist leans forward eagerly counting off advice on his fingers, talking a lot; his friend holds his cup with both hands, head lowered, quiet and tired. The contrast between eager advice-giving and silent withdrawal must be clear.",
+      "input_refs": [
+        {
+          "path": "02_资产库/01_人物/CHAR-XIAOYAN-YOUNG-V2/reference.png",
+          "sha256": "1364375cdd9fc646b51b48e05d0726728d47313ea0c7afa97ffa01b7c8252931"
+        }
+      ],
+      "output_path": "raw/01.png",
+      "output_sha256": "e2c8a967814c036c37160a5589a5bb9a62795db1d36ec9128602438b31a58a38",
+      "time": "2026-12-13T14:34:00+08:00",
+      "attempt": "R001",
+      "adopted": true,
+      "sample_review": "viewed usable: protagonist counting advice eagerly, friend silent holding cup with both hands, two cups on tray, canopy/puddles/railing clear; hands and support correct",
+      "run_file": "runs/R001-page01.webp"
+    },
+    {
+      "page": 2,
+      "tool": "media.image_gen",
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "prompt": "Use the first image as the exact character reference for the protagonist: same 24-year-old Chinese young man, round youthful face, short fluffy black hair with uneven bangs and small upward tuft, no glasses, no beard, muted teal-green open overshirt with rolled sleeves over cream T-shirt, dark indigo jeans. Use the second image as the exact scene and friend reference: same rainy-evening rooftop terrace under a transparent canopy, same small round table and chairs, same dusky blue-grey evening light, wet ground with puddle reflections, railing behind, and the same friend: 26-year-old Chinese young man, short curly hair, round glasses, rust-red knitted cardigan, cream trousers. Exactly two people, each shown once. Hand-drawn colored-pencil comic illustration, fine pencil outlines, visible paper grain, warm muted colors, square composition, no text, no labels, no watermark, correct anatomy, hands and support. New moment, page 2: the protagonist is still gesturing mid-list of advice, talking; his friend leans back overwhelmed, lips slightly parted as if he wanted to speak but gave up, one hand only slightly lifted at table height with palm turned inward, clearly NOT waving and NOT raising his hand high, the other hand resting near his untouched full cup. On the table ONLY a tray with exactly two cups of hot drink, nothing else: absolutely no notebook, no phone, no book, no papers. Keep the same dusky evening light as the second image, not brighter.",
+      "input_refs": [
+        {
+          "path": "02_资产库/01_人物/CHAR-XIAOYAN-YOUNG-V2/reference.png",
+          "sha256": "1364375cdd9fc646b51b48e05d0726728d47313ea0c7afa97ffa01b7c8252931"
+        },
+        {
+          "path": "04_每日创作/2026-12-13/HXM-CLOUD-DOT-090/raw/01.png",
+          "sha256": "e2c8a967814c036c37160a5589a5bb9a62795db1d36ec9128602438b31a58a38"
+        }
+      ],
+      "output_path": "raw/02.png",
+      "output_sha256": "9b4c50deeb82c4928bc6f8c04d119ed2e33aa8a0448237539e7233caf77b0936",
+      "time": "2026-12-13T14:35:00+08:00",
+      "attempt": "R002",
+      "adopted": true,
+      "sample_review": "viewed adopted: protagonist still gesturing mid-list, friend leans back with one hand only slightly lifted at table height, lips parted, no longer reads as waving; only tray and two cups on table, no notebook or phone; dusky light matches page 1; hands and support correct",
+      "run_file": "runs/R002-page02.webp"
+    },
+    {
+      "page": 3,
+      "tool": "media.image_gen",
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "prompt": "Use the first image as the exact character reference for the protagonist: same 24-year-old Chinese young man, round youthful face, short fluffy black hair with uneven bangs and small upward tuft, no glasses, no beard, muted teal-green open overshirt with rolled sleeves over cream T-shirt, dark indigo jeans. Use the second image as the exact scene and friend reference: same rainy-evening rooftop terrace under a transparent canopy, same small round table and chairs, same dusky blue-grey evening light, wet ground with puddle reflections, railing behind, and the same friend: 26-year-old Chinese young man, short curly hair, round glasses, rust-red knitted cardigan, cream trousers. Exactly two people, each shown once. Hand-drawn colored-pencil comic illustration, fine pencil outlines, visible paper grain, warm muted colors, square composition, no text, no labels, no watermark, correct anatomy, hands and support. New moment, page 3: the protagonist has suddenly stopped talking; both his hands are lowered and resting open on the table edge, no pointing finger, no lecturing gesture; his mouth is closed and his expression shows dawning realization and slight guilt as he finally really looks at his friend. His friend holds his still-full cup with both hands, tired and quiet, not turning away. On the table ONLY a tray with exactly two cups of hot drink, nothing else: absolutely no notebook, no phone, no book, no papers. Keep the same dusky evening light as the second image, sky deep blue-grey, not bright daylight.",
+      "input_refs": [
+        {
+          "path": "02_资产库/01_人物/CHAR-XIAOYAN-YOUNG-V2/reference.png",
+          "sha256": "1364375cdd9fc646b51b48e05d0726728d47313ea0c7afa97ffa01b7c8252931"
+        },
+        {
+          "path": "04_每日创作/2026-12-13/HXM-CLOUD-DOT-090/raw/01.png",
+          "sha256": "e2c8a967814c036c37160a5589a5bb9a62795db1d36ec9128602438b31a58a38"
+        }
+      ],
+      "output_path": "raw/03.png",
+      "output_sha256": "1579edfaceef698529e0bb8c029b4dce232b9dfe4f19ee63b8abcaec109b3451",
+      "time": "2026-12-13T14:35:00+08:00",
+      "attempt": "R002",
+      "adopted": true,
+      "sample_review": "viewed adopted: both hands lowered open on table edge, no pointing or lecturing, mouth closed, looking at friend with dawning realization; friend holds full cup with both hands, tired; only tray and two cups, dusky light matches page 1",
+      "run_file": "runs/R002-page03.webp"
+    },
+    {
+      "page": 4,
+      "tool": "media.image_gen",
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "prompt": "Use the first image as the exact character reference for the protagonist: same 24-year-old Chinese young man, round youthful face, short fluffy black hair with uneven bangs and small upward tuft, no glasses, no beard, muted teal-green open overshirt with rolled sleeves over cream T-shirt, dark indigo jeans. His friend is a different 26-year-old Chinese young man with short curly hair, round glasses, rust-red knitted cardigan and cream trousers. Exactly two people, each shown once. Hand-drawn colored-pencil comic illustration, fine pencil outlines, visible paper grain, warm muted colors, square composition, no text, no labels, no watermark, correct anatomy, hands and support. Scene: same rainy-evening rooftop terrace under a transparent canopy, small round table with exactly two steaming cups of hot drink. The protagonist leans back with both hands resting flat on his knees, sincerely asking his friend a question, calm and attentive. His friend looks up and meets his eyes, shoulders relaxing slightly. Warm terrace lights, wet ground reflections, railing behind.",
+      "input_refs": [
+        {
+          "path": "02_资产库/01_人物/CHAR-XIAOYAN-YOUNG-V2/reference.png",
+          "sha256": "1364375cdd9fc646b51b48e05d0726728d47313ea0c7afa97ffa01b7c8252931"
+        }
+      ],
+      "output_path": "raw/04.png",
+      "output_sha256": "77b8b88cb0cf95393e45645b0c8af04d73acdd1a2b1ebaaf82c973533e3e3517",
+      "time": "2026-12-13T14:34:00+08:00",
+      "attempt": "R001",
+      "adopted": true,
+      "sample_review": "viewed usable: hands flat on knees, sincere question, eye contact, two steaming cups; minor: friend's cup turned green and expression already relaxed, check continuity at final review",
+      "run_file": "runs/R001-page04.webp"
+    },
+    {
+      "page": 5,
+      "tool": "media.image_gen",
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "prompt": "Use the first image as the exact character reference for the protagonist: same 24-year-old Chinese young man, round youthful face, short fluffy black hair with uneven bangs and small upward tuft, no glasses, no beard, muted teal-green open overshirt with rolled sleeves over cream T-shirt, dark indigo jeans. Use the second image as the exact scene and friend reference: same rainy-evening rooftop terrace under a transparent canopy, same small round table and chairs, same dusky blue-grey evening light, wet ground with puddle reflections, railing behind, and the same friend: 26-year-old Chinese young man, short curly hair, round glasses, rust-red knitted cardigan, cream trousers. Exactly two people, each shown once. Hand-drawn colored-pencil comic illustration, fine pencil outlines, visible paper grain, warm muted colors, square composition, no text, no labels, no watermark, correct anatomy, hands and support. New moment, page 5: the friend is now speaking, holding his cup, expression loosening a little; the protagonist listens quietly, leaning slightly forward, mouth closed, nodding gently, not interrupting. On the table: a tray with exactly two cups of hot drink, and exactly one smartphone lying face-down flat on the table edge near the protagonist, screen hidden against the table, clearly switched off and ignored. No notebook, no book, no papers, no other objects on the table. Same dusky evening light as the second image.",
+      "input_refs": [
+        {
+          "path": "02_资产库/01_人物/CHAR-XIAOYAN-YOUNG-V2/reference.png",
+          "sha256": "1364375cdd9fc646b51b48e05d0726728d47313ea0c7afa97ffa01b7c8252931"
+        },
+        {
+          "path": "04_每日创作/2026-12-13/HXM-CLOUD-DOT-090/raw/01.png",
+          "sha256": "e2c8a967814c036c37160a5589a5bb9a62795db1d36ec9128602438b31a58a38"
+        }
+      ],
+      "output_path": "raw/05.png",
+      "output_sha256": "d0f09a1b7585e57753238d00b31bfd6db9ab4a74f3c42fa9d895ed5c645580db",
+      "time": "2026-12-13T14:35:00+08:00",
+      "attempt": "R001",
+      "adopted": true,
+      "sample_review": "viewed adopted: friend speaking while holding cup, protagonist mouth closed listening; exactly one phone face-down on table edge; two cups; minor: small flower vase appeared on tray not in earlier pages, check continuity at final review",
+      "run_file": "runs/R001-page05.webp"
+    },
+    {
+      "page": 6,
+      "tool": "media.image_gen",
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "prompt": "Use the first image as the exact character reference for the protagonist: same 24-year-old Chinese young man, round youthful face, short fluffy black hair with uneven bangs and small upward tuft, no glasses, no beard, muted teal-green open overshirt with rolled sleeves over cream T-shirt, dark indigo jeans. Use the second image as the exact scene and friend reference: same rainy-evening rooftop terrace under a transparent canopy, same small round table and chairs, same dusky blue-grey evening light, wet ground with puddle reflections, railing behind, and the same friend: 26-year-old Chinese young man, short curly hair, round glasses, rust-red knitted cardigan, cream trousers. Exactly two people, each shown once. Hand-drawn colored-pencil comic illustration, fine pencil outlines, visible paper grain, warm muted colors, square composition, no text, no labels, no watermark, correct anatomy, hands and support. New moment, page 6: the friend has stopped mid-sentence, looking thoughtfully down into his cup of hot drink as if he just realized what he is actually stuck on, one hand around the cup, the other resting on the table; the protagonist sits quietly beside the table listening, mouth closed, patient, not interrupting, hands resting on his knees. On the table: a tray with exactly two cups of hot drink and exactly one smartphone lying face-down flat near the protagonist. No notebook, no book, no papers. Puddle reflections of warm terrace lights beyond the canopy, same dusky evening light as the second image.",
+      "input_refs": [
+        {
+          "path": "02_资产库/01_人物/CHAR-XIAOYAN-YOUNG-V2/reference.png",
+          "sha256": "1364375cdd9fc646b51b48e05d0726728d47313ea0c7afa97ffa01b7c8252931"
+        },
+        {
+          "path": "04_每日创作/2026-12-13/HXM-CLOUD-DOT-090/raw/01.png",
+          "sha256": "e2c8a967814c036c37160a5589a5bb9a62795db1d36ec9128602438b31a58a38"
+        }
+      ],
+      "output_path": "raw/06.png",
+      "output_sha256": "225e3c72b8c0c0386055fa82d8edd5e46ea6266ecbe205c38e3a5ed56b77bd5c",
+      "time": "2026-12-13T14:35:00+08:00",
+      "attempt": "R001",
+      "adopted": true,
+      "sample_review": "viewed adopted: friend stopped mid-sentence looking down into cup thoughtfully, protagonist quiet with hands on knees; two cups and one face-down phone; small flower vase consistent with page 5, check against earlier pages at final review",
+      "run_file": "runs/R001-page06.webp"
+    },
+    {
+      "page": 7,
+      "tool": "media.image_gen",
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "prompt": "Use the first image as the exact character reference for the protagonist: same 24-year-old Chinese young man, round youthful face, short fluffy black hair with uneven bangs and small upward tuft, no glasses, no beard, muted teal-green open overshirt with rolled sleeves over cream T-shirt, dark indigo jeans. Use the second image as the exact scene and friend reference: same rainy-evening rooftop terrace under a transparent canopy, same small round table and chairs, same dusky blue-grey evening light, wet ground with puddle reflections, railing behind, and the same friend: 26-year-old Chinese young man, short curly hair, round glasses, rust-red knitted cardigan, cream trousers. Exactly two people, each shown once. Hand-drawn colored-pencil comic illustration, fine pencil outlines, visible paper grain, warm muted colors, square composition, no text, no labels, no watermark, correct anatomy, hands and support. New moment, page 7: the friend leans in and asks a question with an open, inviting expression, one hand resting on the table; the protagonist now answers calmly, one hand gesturing gently at table height (not counting fingers, not lecturing), both relaxed and clearly discussing together as equals. On the table: a tray with exactly two half-finished cups of hot drink and exactly one smartphone lying face-down flat near the protagonist. No notebook, no book, no papers, no vase. Same dusky evening light as the second image.",
+      "input_refs": [
+        {
+          "path": "02_资产库/01_人物/CHAR-XIAOYAN-YOUNG-V2/reference.png",
+          "sha256": "1364375cdd9fc646b51b48e05d0726728d47313ea0c7afa97ffa01b7c8252931"
+        },
+        {
+          "path": "04_每日创作/2026-12-13/HXM-CLOUD-DOT-090/raw/01.png",
+          "sha256": "e2c8a967814c036c37160a5589a5bb9a62795db1d36ec9128602438b31a58a38"
+        }
+      ],
+      "output_path": "raw/07.png",
+      "output_sha256": "de8edd708ddec76ff02c72e6d5ddb187c062dc2fa1019b002104033a927a2492",
+      "time": "2026-12-13T14:37:00+08:00",
+      "attempt": "R001",
+      "adopted": true,
+      "sample_review": "viewed adopted: friend leans in asking with mouth open, protagonist answers with calm open-palm gesture at table height, not counting fingers; two cups on tray, one phone on table, no vase/notebook; hands and seating support correct",
+      "run_file": "runs/R001-page07.webp"
+    },
+    {
+      "page": 8,
+      "tool": "media.image_gen",
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "prompt": "Use the first image as the exact character reference for the protagonist: same 24-year-old Chinese young man, round youthful face, short fluffy black hair with uneven bangs and small upward tuft, no glasses, no beard, muted teal-green open overshirt with rolled sleeves over cream T-shirt, dark indigo jeans. Use the second image as the exact scene and friend reference: same rainy-evening rooftop terrace under a transparent canopy, same dusky blue-grey evening light, wet ground with puddle reflections, and the same friend: 26-year-old Chinese young man, short curly hair, round glasses, rust-red knitted cardigan, cream trousers. Exactly two people, each shown once. Hand-drawn colored-pencil comic illustration, fine pencil outlines, visible paper grain, warm muted colors, square composition, no text, no labels, no watermark, correct anatomy, hands and support. New moment, page 8: beside a warm-lit hot-drink self-service counter on the same terrace, both men standing on dry ground under the canopy; the friend holds exactly one smartphone in both hands at chest height, about to make a help call, screen facing himself and not readable; the protagonist stands close beside him, one hand lightly supporting the friend's forearm, expression serious and caring. No danger, no injury, no emergency scene, no other people. A service counter with a kettle and cups behind them, warm lamp light, railing visible at a safe distance.",
+      "input_refs": [
+        {
+          "path": "02_资产库/01_人物/CHAR-XIAOYAN-YOUNG-V2/reference.png",
+          "sha256": "1364375cdd9fc646b51b48e05d0726728d47313ea0c7afa97ffa01b7c8252931"
+        },
+        {
+          "path": "04_每日创作/2026-12-13/HXM-CLOUD-DOT-090/raw/01.png",
+          "sha256": "e2c8a967814c036c37160a5589a5bb9a62795db1d36ec9128602438b31a58a38"
+        }
+      ],
+      "output_path": "raw/08.png",
+      "output_sha256": "59334e6328bebb3959550614b878fcd677b6fe2c1bd6c04375b97b79a06a478b",
+      "time": "2026-12-13T14:37:00+08:00",
+      "attempt": "R001",
+      "adopted": true,
+      "sample_review": "viewed adopted: standing at hot-drink self-service counter, friend holds one phone in both hands about to call, protagonist hand lightly on friend forearm, serious caring expressions; no danger scene; minor: chalkboard has unreadable scribble marks, not legible text",
+      "run_file": "runs/R001-page08.webp"
+    },
+    {
+      "page": 9,
+      "tool": "media.image_gen",
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "prompt": "Use the first image as the exact character reference for the protagonist: same 24-year-old Chinese young man, round youthful face, short fluffy black hair with uneven bangs and small upward tuft, no glasses, no beard, muted teal-green open overshirt with rolled sleeves over cream T-shirt, dark indigo jeans. Use the second image as the exact scene and friend reference: same rainy-evening rooftop terrace under a transparent canopy, same dusky blue-grey evening light, wet ground with puddle reflections, and the same friend: 26-year-old Chinese young man, short curly hair, round glasses, rust-red knitted cardigan, cream trousers. Exactly two people, each shown once. Hand-drawn colored-pencil comic illustration, fine pencil outlines, visible paper grain, warm muted colors, square composition, no text, no labels, no watermark, correct anatomy, hands and support. New moment, page 9, wide closing shot: the two men sit side by side on a bench near the terrace railing (safely inside the railing), each holding one cup of hot drink with both hands, relaxed postures, looking out together at the rainy city lights beyond the canopy; wet ground reflecting warm light, transparent canopy above, calm hopeful mood. Exactly two cups total, no table, no phone, no other people.",
+      "input_refs": [
+        {
+          "path": "02_资产库/01_人物/CHAR-XIAOYAN-YOUNG-V2/reference.png",
+          "sha256": "1364375cdd9fc646b51b48e05d0726728d47313ea0c7afa97ffa01b7c8252931"
+        },
+        {
+          "path": "04_每日创作/2026-12-13/HXM-CLOUD-DOT-090/raw/01.png",
+          "sha256": "e2c8a967814c036c37160a5589a5bb9a62795db1d36ec9128602438b31a58a38"
+        }
+      ],
+      "output_path": "raw/09.png",
+      "output_sha256": "83fb40a25ac04c10949f1577152c4fdae5d7e1c49fa3bc8272efc9a99109973e",
+      "time": "2026-12-13T14:37:00+08:00",
+      "attempt": "R001",
+      "adopted": true,
+      "sample_review": "viewed adopted: side-by-side bench closing shot inside railing, each holding one cup with both hands, looking at rainy city lights; wet ground reflections, relaxed postures, bench support correct",
+      "run_file": "runs/R001-page09.webp"
+    }
+  ],
+  "superseded_attempts": [
+    {
+      "page": 2,
+      "tool": "media.image_gen",
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "prompt": "Use the first image as the exact character reference for the protagonist: same 24-year-old Chinese young man, round youthful face, short fluffy black hair with uneven bangs and small upward tuft, no glasses, no beard, muted teal-green open overshirt with rolled sleeves over cream T-shirt, dark indigo jeans. His friend is a different 26-year-old Chinese young man with short curly hair, round glasses, rust-red knitted cardigan and cream trousers. Exactly two people, each shown once. Hand-drawn colored-pencil comic illustration, fine pencil outlines, visible paper grain, warm muted colors, square composition, no text, no labels, no watermark, correct anatomy, hands and support. Scene: same rainy-evening rooftop terrace under a transparent canopy, small round table with exactly two cups of hot drink, one untouched and full. The protagonist is still gesturing mid-list of advice; his friend leans back, one hand half-raised as if wanting to speak but stopped mid-air, lips slightly parted, looking overwhelmed. Wet ground and puddle reflections, railing behind.",
+      "input_refs": [
+        {
+          "path": "02_资产库/01_人物/CHAR-XIAOYAN-YOUNG-V2/reference.png",
+          "sha256": "1364375cdd9fc646b51b48e05d0726728d47313ea0c7afa97ffa01b7c8252931"
+        }
+      ],
+      "output_path": "raw/02.png",
+      "output_sha256": "9f580dc77bd2302a183df5219341af73075c2b45a35432e812e4e39b1fea1b58",
+      "time": "2026-12-13T14:34:00+08:00",
+      "attempt": "R001",
+      "adopted": false,
+      "sample_review": "viewed needs revision: friend's raised hand reads like waving/asking permission rather than stopped mid-sentence; extra notebook and phone on table not in plan",
+      "run_file": "runs/R001-page02.webp"
+    },
+    {
+      "page": 3,
+      "tool": "media.image_gen",
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "prompt": "Use the first image as the exact character reference for the protagonist: same 24-year-old Chinese young man, round youthful face, short fluffy black hair with uneven bangs and small upward tuft, no glasses, no beard, muted teal-green open overshirt with rolled sleeves over cream T-shirt, dark indigo jeans. His friend is a different 26-year-old Chinese young man with short curly hair, round glasses, rust-red knitted cardigan and cream trousers. Exactly two people, each shown once. Hand-drawn colored-pencil comic illustration, fine pencil outlines, visible paper grain, warm muted colors, square composition, no text, no labels, no watermark, correct anatomy, hands and support. Scene: same rainy-evening rooftop terrace under a transparent canopy, small round table with exactly two cups of hot drink, the friend's cup still full. The protagonist has suddenly stopped mid-gesture, his counting hand frozen in the air, now really looking at his friend with dawning realization. His friend holds his cup, tired but not turning away. Dusk deepening beyond the canopy, puddle reflections.",
+      "input_refs": [
+        {
+          "path": "02_资产库/01_人物/CHAR-XIAOYAN-YOUNG-V2/reference.png",
+          "sha256": "1364375cdd9fc646b51b48e05d0726728d47313ea0c7afa97ffa01b7c8252931"
+        }
+      ],
+      "output_path": "raw/03.png",
+      "output_sha256": "beeda3d860aa920f8f3351bbbc9a99fe50580639b0a76baa2d546249dec3f657",
+      "time": "2026-12-13T14:34:00+08:00",
+      "attempt": "R001",
+      "adopted": false,
+      "sample_review": "viewed needs revision: protagonist's pointing finger reads as still lecturing, realization weak; sky much lighter than pages 1-2, extra notebook on table",
+      "run_file": "runs/R001-page03.webp"
+    }
+  ]
+}

@@ -2399,7 +2399,7 @@
       "boundary": "真实危险应及时求助，不把倾听代替必要支持",
       "difference": "以本题的问题→判断关系与全库复核；具体场景只作载体，采用时须记录实际近义对比与新增认识，不以换物或加毛选标签代替去重。",
       "source": "04_主题稿/续批50篇成长主题_吸引力升级.md",
-      "status": "draft_available",
+      "status": "candidate_unpublished",
       "batch_id": "B03-20261211-RETENTION",
       "opening_seed": [
         "他只想说今天很难，朋友立刻列了十个办法",
@@ -2409,7 +2409,9 @@
       "payoff": "先问：你想让我先听，还是一起想办法",
       "visual_seed": "雨后有顶露台→热饮自取区→并肩远景",
       "physical_risks": "杯子有托盘，双脚在干地，不画靠无栏高边",
-      "production_review_status": "not_started"
+      "production_review_status": "not_started",
+      "claimed_by": "muse",
+      "work_id": "HXM-CLOUD-DOT-090"
     },
     {
       "id": "DOT-091",
@@ -4401,6 +4403,34 @@
           "侧墙浅盘归位",
           "窄道侧身挤过",
           "傍晚阳台全景收束"
+        ]
+      }
+    },
+    {
+      "id": "HXM-CLOUD-DOT-090",
+      "topic_id": "DOT-090",
+      "title": "一条好建议，在不合适的时候变成了压力",
+      "path": "04_每日创作/2026-12-13/HXM-CLOUD-DOT-090",
+      "status": "candidate_unpublished",
+      "published": false,
+      "visual_world": {
+        "world_key": "rainy-rooftop-terrace-hot-drinks",
+        "event_key": "advice-before-listening",
+        "primary_setting": "雨后有顶露台、小圆桌、热饮自取区、栏杆、湿地面水洼",
+        "core_props": [
+          "两杯热饮",
+          "一只托盘",
+          "一部手机",
+          "透明雨棚",
+          "露台栏杆"
+        ],
+        "composition_signatures": [
+          "掰手指列办法与捧杯沉默对照",
+          "想插话的手停在半空",
+          "列办法的手停住对视",
+          "双手放膝诚恳发问",
+          "手机扣桌倾听",
+          "并肩长椅远景收束"
         ]
       }
     }
