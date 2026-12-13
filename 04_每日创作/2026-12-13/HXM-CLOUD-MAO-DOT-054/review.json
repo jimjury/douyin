@@ -1,0 +1,154 @@
+{
+ "status": "passed",
+ "actual_images_viewed": true,
+ "reviewed_at_utc": "2026-12-13T09:55:45Z",
+ "plan_sha256": "a415431e60b694804fc8e66c99631fc628039a0747ee783f73551ef8ff92ebc2",
+ "manifest_sha256": "fef6ca890e1411481ecd1d6f313efdf8faf214899ae4fb0202ccb0c4fbc3fa63",
+ "pages": [
+  {
+   "page": 1,
+   "sha256": "5750c85b30697f9c46f4d228381f66dca1849bd2da8f816550b7ae8acd10bdeb",
+   "observation": "走廊三人低语、三个空白气泡、无字会议室门，三人皱眉；左下盆栽与右侧挂画为额外装饰。",
+   "physical_evidence": "三人头颈互朝，掩嘴手与垂落手分工清楚，躯干骨盆朝观众，双脚平贴地面，视线互落对方。"
+  },
+  {
+   "page": 2,
+   "sha256": "a70e61f7dbd04e0c58571e84d5518acba7f7d6034cbaef7d4056fba945201606",
+   "observation": "主角摊手指向三个由小到大的空白气泡，会议室门在身后；抬起的是左手，与分镜左右手互换。",
+   "physical_evidence": "头颈转向气泡，一臂摊开一臂垂落，躯干骨盆同向，双脚落地，视线落气泡。"
+  },
+  {
+   "page": 3,
+   "sha256": "3b652c9588c174187d2e6d6025b13e04bd3d349a1217f6c49d6a673e29937e3f",
+   "observation": "低舞台三X标记、最右翘角、橙隔离锥，主角站台前指标记，皱眉。",
+   "physical_evidence": "头颈转向标记，右手食指指向标记、左手垂落，双脚平贴平地，视线落翘角标记。"
+  },
+  {
+   "page": 4,
+   "sha256": "cd285626eb8a019f0b14bb4c71c76add682cbf48015767703c6c03a918a3b191",
+   "observation": "卷尺自台边伸到翘角X，三X一锥齐全；卷尺有细小刻度痕无数字，主角微笑较分镜专注轻。",
+   "physical_evidence": "上身微前倾，右手握卷尺壳、左手食指指标记，双脚落地承重，视线落标记。"
+  },
+  {
+   "page": 5,
+   "sha256": "9d7f89b7a8c9dc6585622ea27e95e1a9e152ee6d957a455c86b5a84011b2a255",
+   "observation": "灰色舞台三X、翘角标记与隔离锥在左侧，左侧深色幕布；主角摊掌指台边空隙，无人上台。",
+   "physical_evidence": "头颈低向标记，一掌摊开一手垂落，躯干骨盆朝观众，双脚落地，视线落翘角标记。"
+  },
+  {
+   "page": 6,
+   "sha256": "72009d17241d8c856a257010fa1541edb49a02c26ed1e4f15c4833980fa45710",
+   "observation": "确认壁两张无字方案卡左X右锥，主角双手分摊指向两卡，头转向右卡。",
+   "physical_evidence": "头颈转向右卡，双臂左右摊开无多肢，躯干骨盆同向，双脚落地，视线落右卡。"
+  },
+  {
+   "page": 7,
+   "sha256": "d2f7a2272774732f54072609673b79ac3e55e7703f6fed01bc3e88b47c8a09c6",
+   "observation": "长桌三张图形卡，主角食指点中卡，配角甲竖拇指、配角乙双手搭桌沿；乙发髻、主角视线朝前，与分镜小偏差。",
+   "physical_evidence": "三人头颈朝向桌面与彼此，点卡/竖拇指/搭桌沿手分工清楚，双脚在桌下平贴地面。"
+  },
+  {
+   "page": 8,
+   "sha256": "ba4cdf991b24186c93aece3b30d31aa0d1325960013be00d31ed881f82cc7139",
+   "observation": "浅青投递箱顶面投递口，无字卡半插入；左后盆栽小桌为额外装饰，投递口在箱顶而非正面。",
+   "physical_evidence": "头颈转向投递箱，右手捏卡送入口、左手垂落，双脚落地，视线落箱口方向。"
+  },
+  {
+   "page": 9,
+   "sha256": "e9c4e30d7a0a4a5b77155b4f37ea87d91196fd2befeb0d4b90db28865fc05a0d",
+   "observation": "坐圆凳捧无字深青书，身后深色幕布舞台与地面隔离锥；锥在台下地面而非台上，舞台偏深绿。",
+   "physical_evidence": "臀部完整落凳面，双手捧书脊，膝弯曲双脚平贴地面，头低向书。"
+  },
+  {
+   "page": 10,
+   "sha256": "175fabf1323c2fd04a4e625530cd9ca8e7212e08f4454d1fe2330376d21ad610",
+   "observation": "修复舞台三X贴平、一锥，三人站台前，甲竖拇指乙鼓掌；户外彩旗盆栽为额外装饰，主角左手摊向配角乙而非标记。",
+   "physical_evidence": "三人头颈互朝，竖拇指/摊手/鼓掌分工清楚，双脚平贴平地，无人上台。"
+  }
+ ],
+ "transitions": [
+  {
+   "from": 1,
+   "to": 2,
+   "observation": "走廊低语转气泡越传越重，私下话不可处理。"
+  },
+  {
+   "from": 2,
+   "to": 3,
+   "observation": "气泡转翘角标记，担忧有了实体。"
+  },
+  {
+   "from": 3,
+   "to": 4,
+   "observation": "翘角标记转卷尺核位，事实可核。"
+  },
+  {
+   "from": 4,
+   "to": 5,
+   "observation": "卷尺核位转台边空隙，影响说清。"
+  },
+  {
+   "from": 5,
+   "to": 6,
+   "observation": "影响转两张方案卡，只留一项待决。"
+  },
+  {
+   "from": 6,
+   "to": 7,
+   "observation": "方案卡转三卡上桌，两种修法选定。"
+  },
+  {
+   "from": 7,
+   "to": 8,
+   "observation": "上桌决议转投递箱，有风险走安全渠道。"
+  },
+  {
+   "from": 8,
+   "to": 9,
+   "observation": "安全渠道转坐凳读无字书，来源意译。"
+  },
+  {
+   "from": 9,
+   "to": 10,
+   "observation": "来源转修复舞台全景，改写三句兑现。"
+  }
+ ],
+ "criteria": {
+  "depth": {
+   "status": "passed",
+   "evidence": "第2页气泡越传越重、第3页翘角标记、第4页卷尺核事实、第5页落脚影响、第6页两方案卡、第7页三卡上桌选定、第8页安全边界，证据支撑机制。"
+  },
+  "hook": {
+   "status": "passed",
+   "evidence": "第1页散会后走廊人人有话、会上只有一句没意见，前3页交付传言不可处理与担忧实体。"
+  },
+  "payoff": {
+   "status": "passed",
+   "evidence": "第10页先改写事实影响待决，修复舞台三X贴平兑现首图。"
+  },
+  "anatomy": {
+   "status": "passed",
+   "evidence": "逐页七项身体观察见mao_pose_review，三人页配角固定辨识，无多肢扭身。"
+  },
+  "physical": {
+   "status": "passed",
+   "evidence": "双脚/凳面承重、手物接触、安全问题只隔离锥标识不演示踩空，逐页实看无悬浮穿模。"
+  },
+  "continuity": {
+   "status": "passed",
+   "evidence": "三X标记第3、4、5、10页一致（第5页舞台灰色、第9页深绿幕布、第10页户外彩旗为记录小偏差）；隔离锥第3至5、9、10页一只；配角甲青绿帽配角乙锈红发带第1、7、10页一致（第7页乙发髻）。"
+  },
+  "typography": {
+   "status": "passed",
+   "evidence": "final逐页文案与plan逐字一致，图内无可读伪字（气泡空白、卡片图形色块、卷尺无数字）。"
+  },
+  "novelty": {
+   "status": "passed",
+   "evidence": "社区舞台安全讨论廊地贴核位区方案确认壁载体避开近5期049至053，topic_review全库去重，与027、029、061机制区分。"
+  }
+ },
+ "defects": [],
+ "platform_preview": "pending",
+ "music_audition": "pending",
+ "published": false
+}

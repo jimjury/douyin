@@ -2693,7 +2693,7 @@
       "boundary": "不能借跟进正当化全天监控或越权干涉",
       "difference": "以本题的问题→判断关系与全库复核；具体场景只作载体，采用时须记录实际近义对比与新增认识，不以换物或加毛选标签代替去重。",
       "source": "09_系列/毛选解读_卡通青年/04_主题稿/续批50篇毛选主题_吸引力升级.md",
-      "status": "draft_available",
+      "status": "candidate_unpublished",
       "batch_id": "B03-20261211-RETENTION",
       "opening_seed": [
         "三张分工表贴满墙，材料缺了三天却没人知道",
@@ -2703,7 +2703,9 @@
       "payoff": "交任务时共同约定下次核什么、遇阻怎样提前说明",
       "visual_seed": "纸偶剧筹备后台→材料接收棚→合排前检查区",
       "physical_risks": "道具数量可见，未到材料不能凭空出场",
-      "production_review_status": "not_started"
+      "production_review_status": "not_started",
+      "claimed_by": "dot-mao",
+      "work_id": "HXM-CLOUD-MAO-DOT-052"
     },
     {
       "id": "MAO-DOT-053",
@@ -2718,7 +2720,7 @@
       "boundary": "紧急情况需明确说明变化与支持，不伪称一切可提前",
       "difference": "以本题的问题→判断关系与全库复核；具体场景只作载体，采用时须记录实际近义对比与新增认识，不以换物或加毛选标签代替去重。",
       "source": "09_系列/毛选解读_卡通青年/04_主题稿/续批50篇毛选主题_吸引力升级.md",
-      "status": "draft_available",
+      "status": "candidate_unpublished",
       "batch_id": "B03-20261211-RETENTION",
       "opening_seed": [
         "通知确实发了，轮到的人却来不及准备",
@@ -2728,7 +2730,9 @@
       "payoff": "通知前倒看接收者要完成哪些准备，再确定告知窗口",
       "visual_seed": "户外写生活动集结棚→材料准备格→按时集结远景",
       "physical_risks": "虚构通知不露手机号，交通以步行安全区表示",
-      "production_review_status": "not_started"
+      "production_review_status": "not_started",
+      "claimed_by": "dot-mao",
+      "work_id": "HXM-CLOUD-MAO-DOT-053"
     },
     {
       "id": "MAO-DOT-054",
@@ -2743,7 +2747,7 @@
       "boundary": "存在报复风险时用安全渠道，不要求弱势者公开自曝",
       "difference": "以本题的问题→判断关系与全库复核；具体场景只作载体，采用时须记录实际近义对比与新增认识，不以换物或加毛选标签代替去重。",
       "source": "09_系列/毛选解读_卡通青年/04_主题稿/续批50篇毛选主题_吸引力升级.md",
-      "status": "draft_available",
+      "status": "candidate_unpublished",
       "batch_id": "B03-20261211-RETENTION",
       "opening_seed": [
         "散会后，走廊里人人都有一句话",
@@ -2753,7 +2757,9 @@
       "payoff": "把私下抱怨改写为事实、影响和需要共同决定的一项事",
       "visual_seed": "社区舞台安全讨论廊→实际地贴核位区→方案确认壁",
       "physical_risks": "安全问题只标识隔离不演示危险，少量配角有固定辨识",
-      "production_review_status": "not_started"
+      "production_review_status": "not_started",
+      "claimed_by": "dot-mao",
+      "work_id": "HXM-CLOUD-MAO-DOT-054"
     },
     {
       "id": "MAO-DOT-055",
@@ -2768,7 +2774,7 @@
       "boundary": "不要求配合危险违规决定，边界先于服从",
       "difference": "以本题的问题→判断关系与全库复核；具体场景只作载体，采用时须记录实际近义对比与新增认识，不以换物或加毛选标签代替去重。",
       "source": "09_系列/毛选解读_卡通青年/04_主题稿/续批50篇毛选主题_吸引力升级.md",
-      "status": "draft_available",
+      "status": "candidate_unpublished",
       "batch_id": "B03-20261211-RETENTION",
       "opening_seed": [
         "他不同意颜色方案，却最早把展架装好",
@@ -2778,7 +2784,9 @@
       "payoff": "讨论时问理由，决定后说清怎么做，同时保留复核入口",
       "visual_seed": "户外原创画展搭建区→方案试色墙→完成交接场景",
       "physical_risks": "轻型展架固定，角色不站未锁脚架旁",
-      "production_review_status": "not_started"
+      "production_review_status": "not_started",
+      "claimed_by": "dot-mao",
+      "work_id": "HXM-CLOUD-MAO-DOT-055"
     },
     {
       "id": "MAO-DOT-056",
@@ -2793,7 +2801,7 @@
       "boundary": "现代自愿团队案例，不把历史组织原则强套亲密关系或个人权利",
       "difference": "旧稿重共同理解行动；本题重共同决议仍保留真实异议与复核条件，不要求思想一致。",
       "source": "09_系列/毛选解读_卡通青年/04_主题稿/续批50篇毛选主题_吸引力升级.md",
-      "status": "draft_available",
+      "status": "candidate_unpublished",
       "batch_id": "B03-20261211-RETENTION",
       "opening_seed": [
         "方案决定了，他仍保留那一项担心",
@@ -2806,7 +2814,9 @@
       "production_review_status": "not_started",
       "nearby_topic_ids": [
         "MAO-DOT-029"
-      ]
+      ],
+      "claimed_by": "dot-mao",
+      "work_id": "HXM-CLOUD-MAO-DOT-056"
     },
     {
       "id": "MAO-DOT-057",
@@ -2821,7 +2831,7 @@
       "boundary": "不鼓励无限复核；检查强度与真实风险相称",
       "difference": "以本题的问题→判断关系与全库复核；具体场景只作载体，采用时须记录实际近义对比与新增认识，不以换物或加毛选标签代替去重。",
       "source": "09_系列/毛选解读_卡通青年/04_主题稿/续批50篇毛选主题_吸引力升级.md",
-      "status": "draft_available",
+      "status": "candidate_unpublished",
       "batch_id": "B03-20261211-RETENTION",
       "opening_seed": [
         "前两场都顺利，他把确认环节划掉了",
@@ -2831,7 +2841,9 @@
       "payoff": "重复任务开始前确认哪些条件变了、哪些检查仍必要",
       "visual_seed": "手摇投影体验棚→新场地器材点→受控亮灯演示",
       "physical_risks": "不用露电线电源操作，接件低风险道具化",
-      "production_review_status": "not_started"
+      "production_review_status": "not_started",
+      "claimed_by": "dot-mao",
+      "work_id": "HXM-CLOUD-MAO-DOT-057"
     },
     {
       "id": "MAO-DOT-058",
@@ -2846,7 +2858,7 @@
       "boundary": "节奏设计属现代延伸，不以“弹钢琴”比喻直接证明具体调度法",
       "difference": "以本题的问题→判断关系与全库复核；具体场景只作载体，采用时须记录实际近义对比与新增认识，不以换物或加毛选标签代替去重。",
       "source": "09_系列/毛选解读_卡通青年/04_主题稿/续批50篇毛选主题_吸引力升级.md",
-      "status": "draft_available",
+      "status": "candidate_unpublished",
       "batch_id": "B03-20261211-RETENTION",
       "opening_seed": [
         "节目各排十五分钟，排满两小时",
@@ -2856,7 +2868,9 @@
       "payoff": "编排活动时亲自走一次切换，测真正需要的间隙",
       "visual_seed": "纸影剧小舞台→侧幕换场轨迹→空场复位俯视",
       "physical_risks": "道具沿安全地面移动，不出现人被板件挤夹",
-      "production_review_status": "not_started"
+      "production_review_status": "not_started",
+      "claimed_by": "dot-mao",
+      "work_id": "HXM-CLOUD-MAO-DOT-058"
     },
     {
       "id": "MAO-DOT-059",
@@ -2871,7 +2885,7 @@
       "boundary": "不要求普通人掌握全貌，范围限制不是指责撒谎",
       "difference": "以本题的问题→判断关系与全库复核；具体场景只作载体，采用时须记录实际近义对比与新增认识，不以换物或加毛选标签代替去重。",
       "source": "09_系列/毛选解读_卡通青年/04_主题稿/续批50篇毛选主题_吸引力升级.md",
-      "status": "draft_available",
+      "status": "candidate_unpublished",
       "batch_id": "B03-20261211-RETENTION",
       "opening_seed": [
         "他说整条路都畅通，因为自己刚走过",
@@ -2881,7 +2895,9 @@
       "payoff": "请教现场者时多问：你在哪、何时、具体看见哪一段",
       "visual_seed": "封闭活动园导览径→另一侧入口→全景路线模型",
       "physical_risks": "不走水面，入口以明确建筑特征区分",
-      "production_review_status": "not_started"
+      "production_review_status": "not_started",
+      "claimed_by": "dot-mao",
+      "work_id": "HXM-CLOUD-MAO-DOT-059"
     },
     {
       "id": "MAO-DOT-060",
@@ -2896,7 +2912,7 @@
       "boundary": "原著讨论组织会议与文章，现代物品说明仅为应用例子",
       "difference": "以本题的问题→判断关系与全库复核；具体场景只作载体，采用时须记录实际近义对比与新增认识，不以换物或加毛选标签代替去重。",
       "source": "09_系列/毛选解读_卡通青年/04_主题稿/续批50篇毛选主题_吸引力升级.md",
-      "status": "draft_available",
+      "status": "candidate_unpublished",
       "batch_id": "B03-20261211-RETENTION",
       "opening_seed": [
         "说明只剩“拿走即可”，归还规则消失了",
@@ -2906,7 +2922,9 @@
       "payoff": "精简说明时先标不可缺的对象、条件和后续动作",
       "visual_seed": "共享雨披取用亭→使用规则柱→归还收纳架",
       "physical_risks": "雨披与伞站主题不同，以规则条件删除为核心，不用水中人物",
-      "production_review_status": "not_started"
+      "production_review_status": "not_started",
+      "claimed_by": "dot-mao",
+      "work_id": "HXM-CLOUD-MAO-DOT-060"
     },
     {
       "id": "MAO-DOT-061",
@@ -2921,7 +2939,7 @@
       "boundary": "不是把所有沉默都解读成压迫，现代平等访谈为编辑应用",
       "difference": "以本题的问题→判断关系与全库复核；具体场景只作载体，采用时须记录实际近义对比与新增认识，不以换物或加毛选标签代替去重。",
       "source": "09_系列/毛选解读_卡通青年/04_主题稿/续批50篇毛选主题_吸引力升级.md",
-      "status": "draft_available",
+      "status": "candidate_unpublished",
       "batch_id": "B03-20261211-RETENTION",
       "opening_seed": [
         "人坐满一圈，回答却像提前排练过",
@@ -2931,7 +2949,9 @@
       "payoff": "访谈后反问：我有没有让对方觉得只有一种答案安全",
       "visual_seed": "青年社团租物访谈区→独立表达角→现场看实际使用",
       "physical_risks": "不录真实隐私，不逼人物当众揭短",
-      "production_review_status": "not_started"
+      "production_review_status": "not_started",
+      "claimed_by": "dot-mao",
+      "work_id": "HXM-CLOUD-MAO-DOT-061"
     },
     {
       "id": "MAO-DOT-062",
@@ -5684,6 +5704,348 @@
           "摊手耸肩面对缺口",
           "坐凳读无字深青书",
           "握伞指分类架兑现"
+        ]
+      },
+      "series_id": "HXM-MAO-CARTOON-V1",
+      "character_id": "CHAR-XIAOHE-CARTOON-V1"
+    },
+    {
+      "id": "HXM-CLOUD-MAO-DOT-052",
+      "topic_id": "MAO-DOT-052",
+      "title": "安排写得越满，为什么最后没人知道该跟到哪",
+      "path": "04_每日创作/2026-12-13/HXM-CLOUD-MAO-DOT-052",
+      "status": "candidate_unpublished",
+      "published": false,
+      "visual_world": {
+        "world_key": "paper_puppet_theatre_backstage_receiving_check_area",
+        "event_key": "full_assignment_board_but_no_followup_node",
+        "primary_setting": "纸偶剧筹备：分工表贴满墙却没约中间节点，海浪板三天未到合排前才发现，再约节点核材料与卡点、用备用波浪带替代，最后交任务先约节点",
+        "core_props": [
+          "三张无字分工表",
+          "两个纸偶与纸船板",
+          "空布景支架与空接收架",
+          "三枚节点圆牌",
+          "两条深蓝备用波浪带"
+        ],
+        "composition_signatures": [
+          "指表墙指空支架发愁",
+          "手指分工表色块",
+          "空接收架前摊手耸肩",
+          "指空架扶额着急",
+          "高举挂节点圆牌",
+          "点数纸偶指空支架",
+          "双手挂备用波浪带",
+          "退后掌心朝外停",
+          "坐凳读无字深青书",
+          "指节点牌指齐备道具兑现"
+        ]
+      },
+      "series_id": "HXM-MAO-CARTOON-V1",
+      "character_id": "CHAR-XIAOHE-CARTOON-V1"
+    },
+    {
+      "id": "HXM-CLOUD-MAO-DOT-053",
+      "topic_id": "MAO-DOT-053",
+      "title": "说好明天开始，今晚通知还来得及吗",
+      "path": "04_每日创作/2026-12-13/HXM-CLOUD-MAO-DOT-053",
+      "status": "candidate_unpublished",
+      "published": false,
+      "visual_world": {
+        "world_key": "outdoor_sketching_assembly_shed_material_cubbies",
+        "event_key": "notice_posted_tonight_for_tomorrow_morning_assembly",
+        "primary_setting": "户外写生活动：明早集合今晚才贴通知，空座空格显示准备来不及，再倒看接收者准备链定告知窗口，材料备齐后清晨按时集结",
+        "core_props": [
+          "无字通知告示板",
+          "三只空折叠凳与三副折叠画架",
+          "六格材料架",
+          "画板颜料盒水杯",
+          "三块踏石小路"
+        ],
+        "composition_signatures": [
+          "按通知纸看空凳",
+          "指通知指空格",
+          "扶画板指颜料水杯",
+          "低头看空凳",
+          "指踏石倒看",
+          "双手放颜料盒入格",
+          "放水杯扶架边",
+          "撑伞护备用箱",
+          "坐凳读无字深青书",
+          "挥手提颜料盒集结远景"
+        ]
+      },
+      "series_id": "HXM-MAO-CARTOON-V1",
+      "character_id": "CHAR-XIAOHE-CARTOON-V1"
+    },
+    {
+      "id": "HXM-CLOUD-MAO-DOT-054",
+      "topic_id": "MAO-DOT-054",
+      "title": "人人私下都知道有问题，会上却只有一句没意见",
+      "path": "04_每日创作/2026-12-13/HXM-CLOUD-MAO-DOT-054",
+      "status": "candidate_unpublished",
+      "published": false,
+      "visual_world": {
+        "world_key": "community_stage_safety_discussion_corridor_tape_marker_zone",
+        "event_key": "corridor_whispers_meeting_no_objection_tape_marker_rewrite",
+        "primary_setting": "社区小舞台安全讨论：散会后走廊人人低语、会上只有没意见，把翘角站位标记的担忧改写为事实影响待决三句上桌选定修法，有风险走安全渠道",
+        "core_props": [
+          "空白对话气泡与会议室门",
+          "三个青绿胶带X站位标记",
+          "橙色隔离锥",
+          "无刻度黄卷尺",
+          "两张方案卡与三张无字卡片"
+        ],
+        "composition_signatures": [
+          "走廊三人低语",
+          "指越变越大的气泡",
+          "指翘角标记",
+          "扶卷尺指标记",
+          "指台边空隙",
+          "双手分指两张方案卡",
+          "点卡上桌选定",
+          "投卡进投递箱",
+          "坐凳读无字深青书",
+          "竖拇指指修复标记全景"
+        ]
+      },
+      "series_id": "HXM-MAO-CARTOON-V1",
+      "character_id": "CHAR-XIAOHE-CARTOON-V1"
+    },
+    {
+      "id": "HXM-CLOUD-MAO-DOT-055",
+      "topic_id": "MAO-DOT-055",
+      "title": "讨论时反对我，就不能一起把事做好吗",
+      "path": "04_每日创作/2026-12-13/HXM-CLOUD-MAO-DOT-055",
+      "status": "candidate_unpublished",
+      "published": false,
+      "visual_world": {
+        "world_key": "outdoor_original_art_exhibition_setup_swatch_wall_handover",
+        "event_key": "dissent_color_scheme_assembled_frame_first_serious_execution",
+        "primary_setting": "户外原创画展搭建：主角不同意深青墙面颜色却最早装好展架，问理由、试色定版、留复核卡，决定后挂画量平认真执行，没锁稳先停下，最后握手交接",
+        "core_props": [
+          "深青展架墙与锁紧旋钮展架脚",
+          "三幅无字抽象画",
+          "米白与深青两块试色板",
+          "太阳图形复核卡",
+          "无刻度长直尺"
+        ],
+        "composition_signatures": [
+          "掌贴深青墙面抿嘴",
+          "双手分指试色板与整场展",
+          "指浅色画上光斑",
+          "摊手托向三幅画",
+          "指深青试色板别复核卡",
+          "双手扶画框挂画伙伴扶架",
+          "双手握直尺量平",
+          "停下手势指未锁旋钮",
+          "站立捧无字深青书",
+          "墙前握手交接"
+        ]
+      },
+      "series_id": "HXM-MAO-CARTOON-V1",
+      "character_id": "CHAR-XIAOHE-CARTOON-V1"
+    },
+    {
+      "id": "HXM-CLOUD-MAO-DOT-056",
+      "topic_id": "MAO-DOT-056",
+      "title": "少数意见被保留，事情反而更容易往前走",
+      "path": "04_每日创作/2026-12-13/HXM-CLOUD-MAO-DOT-056",
+      "status": "candidate_unpublished",
+      "published": false,
+      "visual_world": {
+        "world_key": "paper_plane_science_trial_field_scheme_pillars_review_observation_point",
+        "event_key": "minority_worry_recorded_review_trigger_crossing_side_line",
+        "primary_setting": "纸飞机科普活动试飞场：方案定下后少数担心被写进三栏决议记录板，不逼改口，约好越过侧线就复核，观察点计数触发停下调整，安全线不取消，最后三栏写清试飞继续",
+        "core_props": [
+          "三栏无字决议记录板",
+          "两根方案柱与箭头图形牌",
+          "白色青绿条纹纸飞机",
+          "橙色锥筒与白色侧线",
+          "青绿观察旗与观众隔离绳",
+          "橙色风带杆"
+        ],
+        "composition_signatures": [
+          "指记录板风旋栏捏纸飞机",
+          "摆手不必改口双柱前",
+          "蹲指侧线观察旗旁",
+          "双手分指青绿标记与横飘风带",
+          "粗笔触三栏记录板",
+          "观察点指空中纸飞机计数",
+          "停下手势指越线纸飞机",
+          "手扶隔离绳守安全线",
+          "站立捧无字深青书",
+          "指三栏记录板纸飞机沿中线飞"
+        ]
+      },
+      "series_id": "HXM-MAO-CARTOON-V1",
+      "character_id": "CHAR-XIAOHE-CARTOON-V1"
+    },
+    {
+      "id": "HXM-CLOUD-MAO-DOT-057",
+      "topic_id": "MAO-DOT-057",
+      "title": "前两次都成功，第三次就能省掉检查吗",
+      "path": "04_每日创作/2026-12-13/HXM-CLOUD-MAO-DOT-057",
+      "status": "candidate_unpublished",
+      "published": false,
+      "visual_world": {
+        "world_key": "hand_crank_projection_booth_new_venue_equipment_point_controlled_light_demo",
+        "event_key": "two_successes_cross_out_check_changed_connector_mismatch_adapter_trial",
+        "primary_setting": "手摇投影体验：前两场顺利划掉确认，第三次换新场地借来方形接件，先列场地接件光线变化，只核关键三处发现圆方不匹配，换转接环低速试摇，光稳定落幕布中央",
+        "core_props": [
+          "木质手摇投影机与曲柄",
+          "无字三图形确认板",
+          "方形木质接件与青绿转接环",
+          "暖白幕布与圆形光斑",
+          "两枚成功标记牌与空白今日牌"
+        ],
+        "composition_signatures": [
+          "粗笔划掉确认板横线",
+          "双手分指圆接座与方接件",
+          "分指成功标记挡今日牌",
+          "分指圆窗与方接件",
+          "方接件停圆接座旁伙伴停下手势",
+          "指确认板三图形",
+          "握曲柄扶投影机底座",
+          "握曲柄指幕布光斑",
+          "站立捧无字深青书",
+          "指确认板对勾看光斑"
+        ]
+      },
+      "series_id": "HXM-MAO-CARTOON-V1",
+      "character_id": "CHAR-XIAOHE-CARTOON-V1"
+    },
+    {
+      "id": "HXM-CLOUD-MAO-DOT-058",
+      "topic_id": "MAO-DOT-058",
+      "title": "排练一刻不停，演出却没留出换场的空隙",
+      "path": "04_每日创作/2026-12-13/HXM-CLOUD-MAO-DOT-058",
+      "status": "candidate_unpublished",
+      "published": false,
+      "visual_world": {
+        "world_key": "tabletop_paper_shadow_theatre_side_curtain_floor_track_empty_stage_reset",
+        "event_key": "packed_schedule_no_changeover_gap_walk_the_switch_measure_spacer",
+        "primary_setting": "桌面纸影剧：节目块紧贴无换场空隙，景片沿侧幕地面轨迹移动，亲自走一遍发现迎面相遇，先撤走外圈后上场等待，按实测留间隔下一幕准时，空场复位俯视收尾",
+        "core_props": [
+          "纸影剧小舞台框与暖白幕面",
+          "无字排期板彩色节目块与米白间隔块",
+          "山形与桥形纸景片宽底座",
+          "地面青绿轨迹带与外圈路线",
+          "无数字沙漏"
+        ],
+        "composition_signatures": [
+          "指节目块接缝伙伴扶景片等待",
+          "沿轨迹带推景片指地面路程",
+          "双手放间隔块进节目块之间",
+          "亲自推桥形景片伙伴沙漏计时",
+          "两景片迎面停住停下手势",
+          "外圈撤景片内圈等待示意",
+          "量尺比间隔块过长块推旁",
+          "指间隔块幕面影子落中央",
+          "捧深青书伙伴点间隔块",
+          "空场俯视走轨迹伙伴计时"
+        ]
+      },
+      "series_id": "HXM-MAO-CARTOON-V1",
+      "character_id": "CHAR-XIAOHE-CARTOON-V1"
+    },
+    {
+      "id": "HXM-CLOUD-MAO-DOT-059",
+      "topic_id": "MAO-DOT-059",
+      "title": "说话最有底气的人，看到的也可能只是一个角度",
+      "path": "04_每日创作/2026-12-13/HXM-CLOUD-MAO-DOT-059",
+      "status": "candidate_unpublished",
+      "published": false,
+      "visual_world": {
+        "world_key": "enclosed_garden_guide_path_two_gates_loop_route_model",
+        "event_key": "confident_witness_south_segment_clear_north_blocked_merge_records_blank_segment",
+        "primary_setting": "封闭活动园环形导览径：南门尖顶木亭伙伴断言全程畅通只走南段，北门圆拱石门小钟塔伙伴见树枝挡路，木桌环形路线模型拼两段记录显空白，全景模型三问收尾",
+        "core_props": [
+          "南门尖顶木亭门楼",
+          "北门圆拱石门与小钟塔",
+          "米白碎石环形导览径与高绿篱",
+          "横倒带叶枯枝",
+          "木桌环形路线模型板青绿陶土红路段条",
+          "素色小旗标空白段"
+        ],
+        "composition_signatures": [
+          "南门伙伴自信指路主角指绿篱弯道",
+          "两旗青绿路段带指末端",
+          "贴青绿条上模型指空白",
+          "北门拱门钟塔树枝挡路停步",
+          "双伙伴各指模型一端主角居中",
+          "定位针沙漏路段条三物对号",
+          "拼两段记录指中间空白",
+          "掌心向下等一等标未知",
+          "捧深青书双伙伴指模型",
+          "全景模型双入口小模型指空白旗"
+        ]
+      },
+      "series_id": "HXM-MAO-CARTOON-V1",
+      "character_id": "CHAR-XIAOHE-CARTOON-V1"
+    },
+    {
+      "id": "HXM-CLOUD-MAO-DOT-060",
+      "topic_id": "MAO-DOT-060",
+      "title": "一句简洁，把最不能省的说明删掉了",
+      "path": "04_每日创作/2026-12-13/HXM-CLOUD-MAO-DOT-060",
+      "status": "candidate_unpublished",
+      "published": false,
+      "visual_world": {
+        "world_key": "community_book_drift_pavilion_sign_editing_color_strips",
+        "event_key": "sign_simplified_to_take_anything_three_books_taken_mark_three_cells_then_delete",
+        "primary_setting": "社区图书漂流亭：原长说明牌三彩条写清对象条件归处，主角删成只剩随便拿伙伴抱走三本，编辑桌分堆套话与条件、先钉三格再删，新短牌三彩条收尾",
+        "core_props": [
+          "木质图书漂流亭两层书架",
+          "长说明牌灰条与三彩条",
+          "只贴一条纸条的短说明牌",
+          "带青绿书签的漂流书与红点贴纸亭内书",
+          "编辑桌纸篓图钉",
+          "三彩条新说明牌"
+        ],
+        "composition_signatures": [
+          "伙伴抱三本主角指短牌",
+          "指长牌三条彩条",
+          "书沙漏归还格三物并排",
+          "彩条放进纸篓",
+          "摊手无奈伙伴抱书",
+          "灰条扫篓彩条钉板",
+          "压彩条揭灰条",
+          "伙伴放回一本只夹一本",
+          "捧深青书看三彩条牌",
+          "灰条悬篓上方停住自问"
+        ]
+      },
+      "series_id": "HXM-MAO-CARTOON-V1",
+      "character_id": "CHAR-XIAOHE-CARTOON-V1"
+    },
+    {
+      "id": "HXM-CLOUD-MAO-DOT-061",
+      "topic_id": "MAO-DOT-061",
+      "title": "人都到齐了，真话为什么还是没到场",
+      "path": "04_每日创作/2026-12-13/HXM-CLOUD-MAO-DOT-061",
+      "status": "candidate_unpublished",
+      "published": false,
+      "visual_world": {
+        "world_key": "youth_club_rental_interview_expression_corner_folding_table_buckle",
+        "event_key": "interviewees_present_safe_answers_only_lower_expression_cost_buckle_truth",
+        "primary_setting": "青年社团租物访谈区：三人到齐却只给安全回答，主角反驳堵住困难，坐下放笔、独立表达角写卡可跳过，卡扣太紧真信息出现，现场陪着打开折叠桌，反问只有一种答案安全收尾",
+        "core_props": [
+          "租物架两张折叠长桌",
+          "圆桌椅子深青记录本",
+          "屏风意见卡盒三色意见卡",
+          "半展开折叠桌银色卡扣青绿拉带"
+        ],
+        "composition_signatures": [
+          "主角抱臂站三人僵坐一圈",
+          "指桌反驳伙伴低头",
+          "捏笔停住三人回避",
+          "指空白右页",
+          "坐下摊手笔放桌面",
+          "屏风旁递卡",
+          "捧青绿卡意外",
+          "拉拉带扶桌沿打开",
+          "捧深青书三人放松",
+          "点胸口三色横线记录本"
         ]
       },
       "series_id": "HXM-MAO-CARTOON-V1",
