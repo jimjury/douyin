@@ -1,0 +1,106 @@
+{
+  "status": "passed",
+  "manifest_sha256": "6e16acc008837040812b3321366a516679ed0e031944989ab627c6762e70c6f4",
+  "pages": [
+    {
+      "page": 1,
+      "sha256": "e4f3809e8a069b11815980d3f6825b7b9221c7a357fedf40a462cc8a24662d85",
+      "head_neck": "头转向读者方向，脖颈与领口衔接自然",
+      "shoulders_arms": "双臂前伸撑桌，双肩前倾协调",
+      "torso_pelvis": "躯干微前倾，衣摆与深绿裤腰衔接清楚",
+      "knees_feet": "双腿直立裤脚卷起，两鞋平贴地毯",
+      "ground_support": "双脚与桌腿落在同一地毯面",
+      "hand_object_contact": "双掌压在桌面与惊叹稿边缘，接触成立",
+      "gaze_object_orientation": "视线看向读者，惊叹稿正对读者"
+    },
+    {
+      "page": 2,
+      "sha256": "aca2df94ec02cb2a6a018b91569812ff019c68eb5e782f9e175682df85f4f2a8",
+      "head_neck": "两人头部分别转向对方，脖颈自然",
+      "shoulders_arms": "青年一手立掌制止，朋友一手举起",
+      "torso_pelvis": "两人坐姿躯干直立，臀部在椅面上",
+      "knees_feet": "膝盖弯曲、双脚平贴地毯",
+      "ground_support": "椅腿桌腿与双脚共同落地",
+      "hand_object_contact": "青年另一手扶桌沿，朋友手扶桌面",
+      "gaze_object_orientation": "两人视线相对，稿纸在两人之间"
+    },
+    {
+      "page": 3,
+      "sha256": "5a20dac66b4198b402a77530ffa8a4db51a389ab537438738fc84da4ccb88794",
+      "head_neck": "本页无人物头部，参考图作画风参考传入",
+      "shoulders_arms": "本页无人物手臂入镜",
+      "torso_pelvis": "本页无人物躯干入镜",
+      "knees_feet": "本页无人物腿脚入镜",
+      "ground_support": "三张卡平贴珊瑚桌面，有轻微阴影",
+      "hand_object_contact": "本页无手部，卡片彼此分开不重叠",
+      "gaze_object_orientation": "问号卡在上、眼睛箭头卡在下，布局可读"
+    },
+    {
+      "page": 4,
+      "sha256": "d141b48dd912adb4eee3b90912d941f0e08576f9dd601bb129a84a761d6c4435",
+      "head_neck": "本页无人物头部，参考图作画风参考传入",
+      "shoulders_arms": "本页无人物手臂入镜",
+      "torso_pelvis": "本页无人物躯干入镜",
+      "knees_feet": "本页无人物腿脚入镜",
+      "ground_support": "三张卡平贴珊瑚桌面",
+      "hand_object_contact": "本页无手部，细线连接眼睛与箭头卡",
+      "gaze_object_orientation": "眼睛卡与箭头卡横向相对，星卡在边缘"
+    },
+    {
+      "page": 5,
+      "sha256": "ee835ab9147161892d4ef1f7999db9de431d9f32d2f72ffbfb4b162f7dfc0e37",
+      "head_neck": "头微低看向回收盒方向，脖颈自然",
+      "shoulders_arms": "双臂前伸持卡片两半，双肩放松",
+      "torso_pelvis": "坐姿躯干直立，臀部在椅面上",
+      "knees_feet": "膝盖弯曲、双脚平贴地毯",
+      "ground_support": "椅腿桌腿回收盒与双脚共同落地",
+      "hand_object_contact": "双手分别捏住星形卡两半上缘",
+      "gaze_object_orientation": "视线落在卡片与回收盒上"
+    },
+    {
+      "page": 6,
+      "sha256": "6cf9e1966a17f58de462192739d97f2baaf011699f8708ac9065e95cf565dc15",
+      "head_neck": "头转向朋友方向，脖颈自然",
+      "shoulders_arms": "一臂下垂按稿纸，另一臂垂放身侧",
+      "torso_pelvis": "躯干直立不扭转，衣摆裤腰衔接清楚",
+      "knees_feet": "双腿直立裤脚卷起，两鞋平贴地毯",
+      "ground_support": "两人双脚与桌腿落在同一地面",
+      "hand_object_contact": "手掌轻按桌面空白稿纸边缘",
+      "gaze_object_orientation": "两人视线相对，稿纸空白面朝上"
+    },
+    {
+      "page": 7,
+      "sha256": "49de02b56448909368cbe8e5d6c55c007fdf01b007f67e22aef44ff0231f8466",
+      "head_neck": "两人头微低朝向桌面卡片，脖颈自然",
+      "shoulders_arms": "青年一手点卡，朋友一手持放大镜",
+      "torso_pelvis": "两人坐姿躯干直立，臀部在椅面上",
+      "knees_feet": "膝盖弯曲、双脚平贴地毯",
+      "ground_support": "椅腿桌腿与双脚共同落地",
+      "hand_object_contact": "青年指尖点在卡面边缘，朋友握放大镜柄",
+      "gaze_object_orientation": "朋友视线落卡面，青年视线偏向朋友"
+    },
+    {
+      "page": 8,
+      "sha256": "62660ab3a7988dc375dfa6de8d68df5dcfc8b3874016dc4de3cbdece3bdbb98a",
+      "head_neck": "头正对前方，脖颈与领口衔接自然",
+      "shoulders_arms": "双臂前伸扶书页两侧，双肩放松",
+      "torso_pelvis": "坐姿躯干直立，臀部在圆凳面上",
+      "knees_feet": "膝盖弯曲、双脚平贴地面",
+      "ground_support": "凳腿桌腿与双脚共同落地",
+      "hand_object_contact": "双手分别扶在左右书页上",
+      "gaze_object_orientation": "视线朝画面前方，书本摊开正对人物"
+    },
+    {
+      "page": 9,
+      "sha256": "c224c73a94891c6a150ff96b2a97de4e11375db2964346f2b707e488c0aaac23",
+      "head_neck": "头转向读者方向，脖颈自然",
+      "shoulders_arms": "一臂前伸按卡，另一臂半藏桌沿后",
+      "torso_pelvis": "躯干直立，衣摆与裤腰衔接清楚",
+      "knees_feet": "双腿直立裤脚卷起，两鞋平贴地毯",
+      "ground_support": "双脚与桌腿落在同一地面",
+      "hand_object_contact": "指尖轻按眼睛卡面，卡压稿纸之上",
+      "gaze_object_orientation": "视线看向读者，眼睛卡正对读者"
+    }
+  ],
+  "scope": "Actual observations only; not generated from prompts."
+}

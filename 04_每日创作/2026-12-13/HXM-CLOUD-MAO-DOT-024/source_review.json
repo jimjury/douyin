@@ -1,0 +1,19 @@
+{
+  "status": "passed",
+  "manual_read": true,
+  "plan_sha256": "674e5879581265d07892efbc5a1c5734f6e6f599dc730251d0e3a6c04e6c7a2e",
+  "primary_source_id": "S05",
+  "source_url": "https://www.marxists.org/chinese/maozedong/marxist.org-chinese-mao-19420208.htm",
+  "source_locator": "表达态度与说理责任",
+  "original_context_note": "实读全文。1942年延安干部会讲演，批评党内文章演说的形式主义表现。",
+  "paraphrase_note": "第二条罪状批评装腔作势借以吓人，主张靠真理与说理；第8页意译非引句。",
+  "modern_application_note": "倡议稿、证据卡与阅读角为原创虚构现代案例。",
+  "limits_note": "原著语境含敌我与党内批评区分，本篇不移用斗争手段，只借说理责任。",
+  "quote_mode": "no_direct_quotes",
+  "direct_quotes": [],
+  "checked_sections": [
+    "第二条罪状：装腔作势，借以吓人",
+    "第六条罪状：不负责任，到处害人"
+  ],
+  "checked_date": "2026-12-13"
+}

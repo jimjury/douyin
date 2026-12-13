@@ -1,0 +1,371 @@
+{
+  "id": "HXM-CLOUD-MAO-DOT-026",
+  "title": "写出去之前，也要替没在场的读者想一遍",
+  "source_topic_id": "MAO-DOT-026",
+  "status": "draft",
+  "editorial": {
+    "topic_key": "MAO-DOT-026",
+    "reader_problem": "默认读者知道作者脑中未写出的背景",
+    "central_claim": "在公开交付前检查文本能独立说明对象、条件与行动",
+    "mechanism": "公开文本要能独立说明对象、条件与行动：标出依赖口头补充处，补必要背景，核歧义与未核承诺，请未参与者试读。",
+    "transfer": "发活动通知前请没参加筹备的朋友试读，标出他问的对象时间下一步，补齐再发。",
+    "boundary": "不保证一次检查杜绝所有误读，公开后发现错误仍需更正",
+    "content_positioning": {
+      "primary_pillar": "阅读与经典启发",
+      "secondary_pillars": [
+        "表达方法"
+      ],
+      "growth_problem": "默认读者知道作者脑中未写出的背景。",
+      "reader_change": "交付前检查文本能独立说明对象条件行动。",
+      "positive_value_evidence": "第4页补对象时间下一步，第6页未参与者试读。"
+    },
+    "tag_selection": [
+      {
+        "tag": "毛选",
+        "evidence": "第8页篇名意译"
+      },
+      {
+        "tag": "表达方法",
+        "evidence": "第2-6页标缺口补背景试读"
+      },
+      {
+        "tag": "独立思考",
+        "evidence": "第5页核歧义与承诺"
+      }
+    ]
+  },
+  "scenes": [
+    {
+      "id": "A",
+      "types": "展讯交稿台与返场",
+      "world": "雾紫交稿台，展讯卡与背景卡。"
+    },
+    {
+      "id": "B",
+      "types": "校样说明",
+      "world": "俯拍展讯卡与背景卡拼合。"
+    },
+    {
+      "id": "C",
+      "types": "原著阅读",
+      "world": "杏色阅读台素册。"
+    }
+  ],
+  "props": [
+    {
+      "id": "card",
+      "identity": "展讯卡：画框图形，缺口以虚线框表示"
+    },
+    {
+      "id": "bg",
+      "identity": "背景卡：时钟地点箭头图形"
+    }
+  ],
+  "pages": [
+    {
+      "page": 1,
+      "lines": [
+        "在场的人都懂，",
+        "新读者却读错了。",
+        "背景只在我脑子里。"
+      ],
+      "scene_id": "A",
+      "scene": "雾紫交稿台，青年递出展讯卡，朋友点头，旁边新读者拿着卡走向错误方向的箭头，表情困惑。",
+      "reader_gain": "问题成立：背景未写出。",
+      "next_reason": "哪些地方靠口头补充？",
+      "deletion_cost": "删掉失去具体误操作。",
+      "protagonist_visible": true,
+      "props": [
+        "card"
+      ]
+    },
+    {
+      "page": 2,
+      "lines": [
+        "标出每一处：",
+        "这句要靠我解释，",
+        "卡上其实没写。"
+      ],
+      "scene_id": "A",
+      "scene": "青年用小旗贴纸标在展讯卡虚线缺口处，朋友在旁数旗子，三面小旗。",
+      "reader_gain": "依赖口头补充处被标出。",
+      "next_reason": "哪些背景是必要的？",
+      "deletion_cost": "没有标记，缺口仍隐形。",
+      "protagonist_visible": true,
+      "props": [
+        "card"
+      ]
+    },
+    {
+      "page": 3,
+      "lines": [
+        "必要的背景：",
+        "写给谁、什么事，",
+        "不写读者只能猜。"
+      ],
+      "scene_id": "B",
+      "scene": "俯拍展讯卡旁放人物图形背景卡与画框卡，虚线缺口对齐背景卡边缘。",
+      "reader_gain": "必要背景被筛选出来。",
+      "next_reason": "对象时间下一步怎样补？",
+      "deletion_cost": "删掉筛选会变成全都补。",
+      "protagonist_visible": false,
+      "props": [
+        "card",
+        "bg"
+      ]
+    },
+    {
+      "page": 4,
+      "lines": [
+        "补上对象和时间，",
+        "也补真正的下一步，",
+        "卡自己能说话。"
+      ],
+      "scene_id": "B",
+      "scene": "俯拍时钟卡、地点卡、箭头卡依次拼到展讯卡缺口，拼图式完整。",
+      "reader_gain": "对象时间行动补齐。",
+      "next_reason": "补完还要核什么？",
+      "deletion_cost": "没有补齐，试读仍会卡住。",
+      "protagonist_visible": false,
+      "props": [
+        "card",
+        "bg"
+      ]
+    },
+    {
+      "page": 5,
+      "lines": [
+        "再核一遍：",
+        "有没有歧义，",
+        "有没有没核实的承诺。"
+      ],
+      "scene_id": "A",
+      "scene": "青年拿放大镜看展讯卡，星形承诺卡被单独放在一旁待核，表情认真。",
+      "reader_gain": "歧义与未核承诺被检查。",
+      "next_reason": "自己核够吗这是下一页要回答的问题？",
+      "deletion_cost": "删掉检查，错误承诺会发出。",
+      "protagonist_visible": true,
+      "props": [
+        "card"
+      ]
+    },
+    {
+      "page": 6,
+      "lines": [
+        "请没参与的人试读，",
+        "他卡住的地方，",
+        "就是还要补的地方。"
+      ],
+      "scene_id": "A",
+      "scene": "新读者坐交稿台前读完整展讯卡，手指停在一处提问，青年倾听记录。",
+      "reader_gain": "未参与者试读验证。",
+      "next_reason": "改完怎样留痕这是下一页要回答的问题？",
+      "deletion_cost": "没有试读，完整只是作者自认。",
+      "protagonist_visible": true,
+      "props": [
+        "card"
+      ]
+    },
+    {
+      "page": 7,
+      "lines": [
+        "保留修改前后，",
+        "也记核验来源，",
+        "错了能更正。"
+      ],
+      "scene_id": "B",
+      "scene": "俯拍旧展讯卡与新展讯卡并排，中间箭头图形，背景卡整齐叠放。",
+      "reader_gain": "修改与来源留痕。",
+      "next_reason": "原著怎样看认真检查？",
+      "deletion_cost": "删掉留痕，更正无依据。",
+      "protagonist_visible": false,
+      "props": [
+        "card",
+        "bg"
+      ]
+    },
+    {
+      "page": 8,
+      "lines": [
+        "读《反对党八股》，",
+        "我学到写之前想清楚，",
+        "写之后认真检查。"
+      ],
+      "scene_id": "C",
+      "scene": "阅读台青年坐凳扶素册，认真阅读，脚平放。",
+      "reader_gain": "原著意译的归属与界线说清楚。",
+      "next_reason": "回到交稿台怎样收尾？",
+      "deletion_cost": "删掉会失去来源界线说明。",
+      "protagonist_visible": true,
+      "props": []
+    },
+    {
+      "page": 9,
+      "lines": [
+        "替没在场的读者想一遍，",
+        "文字才算交出去。",
+        "责任不止写完。"
+      ],
+      "scene_id": "A",
+      "scene": "返场交稿台，新读者拿着完整展讯卡走向正确箭头微笑，青年与朋友目送。",
+      "reader_gain": "末页兑现替读者检查。",
+      "next_reason": "下次交稿前请人试读。",
+      "deletion_cost": "没有返场问题未闭合。",
+      "protagonist_visible": true,
+      "props": [
+        "card"
+      ]
+    }
+  ],
+  "story_review": {
+    "status": "passed",
+    "manual_read": true,
+    "hook_candidates": [
+      {
+        "id": "A",
+        "lines": [
+          "在场的人都懂，",
+          "新读者却读错了。",
+          "背景只在我脑子里。"
+        ],
+        "why": "在场懂与新读者错同屏。"
+      },
+      {
+        "id": "B",
+        "lines": [
+          "写完以后，",
+          "没在场的人能懂吗？"
+        ],
+        "why": "提问无现场。"
+      },
+      {
+        "id": "C",
+        "lines": [
+          "表达的责任，",
+          "包括别人怎样读到。"
+        ],
+        "why": "判断先行。"
+      }
+    ],
+    "selected_hook_id": "A",
+    "beats": [
+      {
+        "page": 1,
+        "reader_gain": "问题成立：背景未写出。",
+        "next_reason": "哪些地方靠口头补充？",
+        "deletion_cost": "删掉失去具体误操作。"
+      },
+      {
+        "page": 2,
+        "reader_gain": "依赖口头补充处被标出。",
+        "next_reason": "哪些背景是必要的？",
+        "deletion_cost": "没有标记，缺口仍隐形。"
+      },
+      {
+        "page": 3,
+        "reader_gain": "必要背景被筛选出来。",
+        "next_reason": "对象时间下一步怎样补？",
+        "deletion_cost": "删掉筛选会变成全都补。"
+      },
+      {
+        "page": 4,
+        "reader_gain": "对象时间行动补齐。",
+        "next_reason": "补完还要核什么？",
+        "deletion_cost": "没有补齐，试读仍会卡住。"
+      },
+      {
+        "page": 5,
+        "reader_gain": "歧义与未核承诺被检查。",
+        "next_reason": "自己核够吗这是下一页要回答的问题？",
+        "deletion_cost": "删掉检查，错误承诺会发出。"
+      },
+      {
+        "page": 6,
+        "reader_gain": "未参与者试读验证。",
+        "next_reason": "改完怎样留痕这是下一页要回答的问题？",
+        "deletion_cost": "没有试读，完整只是作者自认。"
+      },
+      {
+        "page": 7,
+        "reader_gain": "修改与来源留痕。",
+        "next_reason": "原著怎样看认真检查？",
+        "deletion_cost": "删掉留痕，更正无依据。"
+      },
+      {
+        "page": 8,
+        "reader_gain": "原著意译的归属与界线说清楚。",
+        "next_reason": "回到交稿台怎样收尾？",
+        "deletion_cost": "删掉会失去来源界线说明。"
+      },
+      {
+        "page": 9,
+        "reader_gain": "末页兑现替读者检查。",
+        "next_reason": "下次交稿前请人试读。",
+        "deletion_cost": "没有返场问题未闭合。"
+      }
+    ],
+    "depth_review": {
+      "default_belief": "我写清楚了，读者自然懂我脑中的背景。",
+      "mechanism": "公开文本要能独立说明对象、条件与行动：标出依赖口头补充处，补必要背景，核歧义与未核承诺，请未参与者试读。",
+      "evidence_chain": [
+        {
+          "pages": [
+            2,
+            3,
+            4
+          ],
+          "observation": "标出口头补充处，筛必要背景，补对象时间下一步。",
+          "inference": "文本独立性来自缺口被补齐。"
+        },
+        {
+          "pages": [
+            5,
+            6,
+            7
+          ],
+          "observation": "核歧义承诺、未参与者试读、保留修改来源。",
+          "inference": "检查让表达对缺席读者负责。"
+        }
+      ],
+      "transfer_test": {
+        "different_context": "活动通知请未筹备者试读。",
+        "application": "发活动通知前请没参加筹备的朋友试读，标出他问的对象时间下一步，补齐再发。"
+      },
+      "boundary": "不保证一次检查杜绝误读，公开后发现错误仍需更正。"
+    },
+    "page_budget": {
+      "page_count": 9,
+      "why_this_length": "读错、标记、筛背景、补齐、核承诺、试读、留痕、来源、兑现九页。",
+      "merge_check": "筛背景与补齐相邻但功能不同，保留。",
+      "expansion_check": "保留留痕一页回应更正责任。"
+    }
+  },
+  "published": false,
+  "visual_world": {
+    "world_key": "mist_purple_submission_desk",
+    "event_key": "absent_reader_check",
+    "primary_setting": "雾紫交稿台展讯卡背景卡",
+    "core_props": [
+      "展讯卡",
+      "背景卡"
+    ],
+    "composition_signatures": [
+      "新读者读错",
+      "标口头补充",
+      "补背景卡",
+      "未参与者试读",
+      "返场完整卡"
+    ]
+  },
+  "series_id": "HXM-MAO-CARTOON-V1",
+  "character_id": "CHAR-XIAOHE-CARTOON-V1",
+  "narrative_mode": "multi_scene_explanatory_visual_metaphors",
+  "primary_source": {
+    "id": "S05",
+    "title": "反对党八股",
+    "url": "https://www.marxists.org/chinese/maozedong/marxist.org-chinese-mao-19420208.htm",
+    "volume": 3,
+    "date": "1942-02-08",
+    "locator": "公开表达前的认真检查"
+  }
+}

@@ -1,0 +1,242 @@
+{
+  "note": "MAO-DOT-025 pages 1-4 raw, one media.image_gen call per page, no repair; tool originals kept as runs/0X_tool_original.webp, raw/0X.png converted from tool original; pages 3-4 character reference used for art style only, no person drawn; deviations recorded as observed. Repair R002: pages 2 and 4 regenerated once each with media.image_gen (character reference + raw/01.png continuity reference); R001 images preserved as runs/02_R001_rejected.png and runs/04_R001_rejected.png, R002 tool originals kept as runs/02_R002_tool_original.webp and runs/04_R002_tool_original.webp, raw/02.png and raw/04.png overwritten from R002; page 4 yarn still broken in R002, recorded as observed. Repair R003: page 4 regenerated once with media.image_gen using simplified design (character reference for art style only, no person drawn, plus raw/01.png continuity reference); R002 image preserved as runs/04_R002_rejected.png before overwriting raw/04.png, R003 tool original kept as runs/04_R003_tool_original.webp, raw/04.png converted from R003 tool original; yarn visually verified as one single straight continuous teal thread under all four cards spanning the picture width with a small knot at each end and no break in the middle, right knot connecting down to the yarn ball in the bottom-right corner. Pages 5-8: one media.image_gen call per page (4 calls total, no repair), each with character reference + raw/01.png continuity reference (page 7 character reference for art style only, no person drawn); tool originals kept as runs/05_tool_original.webp..runs/08_tool_original.webp, raw/05.png..raw/08.png converted from tool originals (1600x1600); deviations recorded as observed, notably page 6 extra flame/blank cards on the wall, cropped desk and one stool leg appearing off the floor. Repair R002 page 6: regenerated once with media.image_gen (character reference + raw/01.png continuity reference), simplified to exactly three wall cards (foundation/eye/forked-path), character standing on the floor not on a stool, small desk fully inside the picture; R001 preserved as runs/06_R001_rejected.png before overwriting raw/06.png, R002 tool original kept as runs/06_R002_tool_original.webp, raw/06.png converted from R002 tool original (1600x1600); visually verified exactly three cards on the wall and both feet flat on the floor, yarn runs horizontally under all three cards but is occluded behind the character's head/arm so that segment's continuity cannot be directly verified. Page 9: one media.image_gen call (character reference + raw/01.png continuity reference), no repair; tool original kept as runs/09_tool_original.webp, raw/09.png converted from tool original (1600x1600); visually verified exactly three cards (foundation/eye/forked-path) in one horizontal row, one single unbroken teal yarn thread running horizontally under all three cards fully visible with no break, main character pointing toward the cards and friend giving a thumbs-up, both smiling with all feet flat on the floor; forked-path pictogram is strongly Y-shaped.",
+  "pages": [
+    {
+      "page": 1,
+      "attempt": "R001",
+      "adopted": true,
+      "tool": "media.image_gen",
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "prompt": "Nearly square illustration, warm off-white paper background, colored-pencil texture, soft hand-drawn storybook style. Absolutely no text, no letters, no numbers, no pseudo-writing, no watermark, no labels anywhere; cards must have no writing and no numbering. The first reference image shows the main character design: use exactly that short cartoon young man, about 3 to 3.5 heads tall, wearing an ochre-yellow hoodie, dark green cuffed trousers, white shoes with teal toe caps. Scene: he stands in front of a cream-yellow card wall with exactly eight plain argument cards neatly arranged in two rows of four; every one of the eight cards bears the identical simple flame pictogram, the same flame shape and color on each card, and nothing else on the cards. He stands with arms folded across his chest, expression smug yet puzzled, both feet flat on the ground, full body visible. A teal-green ball of yarn sits on the floor nearby.",
+      "input_refs": [
+        {
+          "path": "09_系列/毛选解读_卡通青年/02_资产/人物/CHAR-XIAOHE-CARTOON-V1/reference.png",
+          "sha256": "ef04419f6c26081269bc72eb954b0fd40f24e4783cbc42e46c7b3e7d9794381f"
+        }
+      ],
+      "output_path": "raw/01.png",
+      "output_sha256": "3f3981a8e8635e8865654d92ee507aaceddda196e62adb41c9f5b0e5fdc68f31",
+      "observation": "实看：暖白纸底彩铅、近方形、无文字/数字/水印；奶油黄卡墙两行共八张卡，下排第二张被青年头部遮挡、其火焰不可见，实际可见火焰7个，其余火焰图形基本相同；青年抱臂、双脚平贴地面、深绿卷边裤、白鞋青鞋头、右下青绿毛线团均在。偏差：赭黄上衣画成圆领毛衣、无连帽卫衣帽子；表情以得意微笑为主，困惑仅一侧眉毛、较弱；被遮挡卡火焰无法核实相同。"
+    },
+    {
+      "page": 2,
+      "attempt": "R002",
+      "adopted": true,
+      "tool": "media.image_gen",
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "prompt": "Nearly square illustration, warm off-white paper background, colored-pencil texture, soft hand-drawn storybook style. Absolutely no text, no letters, no numbers, no pseudo-writing, no watermark, no labels anywhere; cards must have no writing and no numbering. The first reference image shows the main character design; the second reference image shows the previous scene for continuity. In front of a cream-yellow card wall, exactly eight plain cards are neatly arranged in two tidy rows of four, and every card bears the same simple flame pictogram and nothing else. Main character: the same short cartoon young man from the first reference, about 3 to 3.5 heads tall, ochre-yellow top, dark green cuffed trousers, white shoes with teal toe caps. He is standing ON a small sturdy wooden stool in front of the card wall, both feet planted flat and firmly on the top surface of the stool, soles fully touching the stool seat, legs straight and stable, clearly NOT jumping, NOT airborne, feet never leaving the stool. He reaches up with one hand and peels a small round dot sticker from the corner of one card; the small round sticker is still stuck to his fingertip, just lifting away from the card corner. Beside the stool stands his friend, a short cartoon young person with brown short hair and a teal-green sweater, shaking their head and spreading both hands in a helpless shrug; the friend's both feet are flat on the floor. The stool's four legs rest firmly on the floor. Full bodies of both people and the whole stool visible, grounded, stable standing poses only, nobody jumping or floating.",
+      "input_refs": [
+        {
+          "path": "09_系列/毛选解读_卡通青年/02_资产/人物/CHAR-XIAOHE-CARTOON-V1/reference.png",
+          "sha256": "ef04419f6c26081269bc72eb954b0fd40f24e4783cbc42e46c7b3e7d9794381f"
+        },
+        {
+          "path": "04_每日创作/2026-12-13/HXM-CLOUD-MAO-DOT-025/raw/01.png",
+          "sha256": "3f3981a8e8635e8865654d92ee507aaceddda196e62adb41c9f5b0e5fdc68f31"
+        }
+      ],
+      "output_path": "raw/02.png",
+      "output_sha256": "e3e21155b8b8c8701a71843764659bca848a90a72aa1ee7139412b56b94dd64a",
+      "observation": "实看（R002）：暖白纸底彩铅、方形、无文字/字母/数字/伪字/水印；奶油黄卡墙八张火焰卡两行整齐（下排第二张火焰被主角身体遮挡，可见火焰7个，其余同款）；赭黄上衣短身青年站在小木凳上，双脚平踩凳面、鞋底贴凳面，不跳跃不离地，伸手举起小圆点贴纸粘在指尖（贴纸已刚离开卡片角、与卡面有小间隙）；棕发青绿毛衣朋友站凳旁，头侧有摇头动态线、双手摊开，朋友双脚落地，凳腿落地。偏差：主角上衣仍为圆领、无连帽；朋友裤子为深蓝灰色。R001硬伤（双脚离地跳起）已修复。",
+      "rejected_previous": {
+        "attempt": "R001",
+        "path": "runs/02_R001_rejected.png",
+        "sha256": "15117b170398ae538c52f331c627796e9e13aed7482d657df179c5cbc8dbef42",
+        "failure_reason": "主角双脚完全离地呈跳起状，不是踮脚落地；小圆点贴纸画成手中较大的浅色圆片且已脱离卡片角；朋友摇头动作不明确。"
+      }
+    },
+    {
+      "page": 3,
+      "attempt": "R001",
+      "adopted": true,
+      "tool": "media.image_gen",
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "prompt": "Nearly square illustration, warm off-white paper background, colored-pencil texture, soft hand-drawn storybook style. Absolutely no text, no letters, no numbers, no pseudo-writing, no watermark, no labels anywhere; cards must have no writing and no numbering. The first reference image is for art style only, do not draw any person or character; the second reference image shows the previous scene for continuity of the cards and yarn. Top-down flat-lay view of a cream-yellow desktop with no people, no hands, no characters at all. On the desk, exactly eight plain cards, each bearing the identical simple flame pictogram and nothing else, are stacked into three neat piles. A teal-green ball of yarn rests in one corner of the desk.",
+      "input_refs": [
+        {
+          "path": "09_系列/毛选解读_卡通青年/02_资产/人物/CHAR-XIAOHE-CARTOON-V1/reference.png",
+          "sha256": "ef04419f6c26081269bc72eb954b0fd40f24e4783cbc42e46c7b3e7d9794381f"
+        },
+        {
+          "path": "04_每日创作/2026-12-13/HXM-CLOUD-MAO-DOT-025/raw/01.png",
+          "sha256": "3f3981a8e8635e8865654d92ee507aaceddda196e62adb41c9f5b0e5fdc68f31"
+        }
+      ],
+      "output_path": "raw/03.png",
+      "output_sha256": "956f3b771b73ff02c13aecc2f123b7848840bbfad5f9483cdae62417c2e28dfc",
+      "observation": "实看：俯拍奶油黄桌面、无人物/手、无文字/数字/水印；三摞卡（左上3张、右上3张、下方2张，合计8张），每摞顶卡为同款火焰图形，下层卡火焰被遮挡不可见；青绿毛线团在右下角。偏差：无明显硬伤；仅顶层3个火焰可见属叠放必然，其余5张火焰无法核实。"
+    },
+    {
+      "page": 4,
+      "attempt": "R003",
+      "adopted": true,
+      "tool": "media.image_gen",
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "prompt": "Nearly square illustration, warm off-white paper background, colored-pencil texture, soft hand-drawn storybook style. Absolutely no text, no letters, no numbers, no pseudo-writing, no watermark, no labels anywhere; cards carry only simple pictograms, no writing and no numbering. The first reference image is for art style only: do not draw any person or character. The second reference image is only for continuity of card and yarn style. Simple top-down flat-lay view of a cream-yellow desktop, no people, no hands, no characters at all. Exactly four plain pictogram cards lie in one single horizontal row across the upper-middle of the desk, all four at the same height, evenly spaced, left to right: first card a simple foundation pictogram of stacked foundation stones; second card a simple eye pictogram; third card a forked-path pictogram drawn as a top-down view of one wide dirt road that splits into two smaller winding roads, clearly a landscape road seen from above and not resembling any letter or symbol; fourth card a simple arrow pictogram pointing to the right. Below all four cards, one single straight, complete, unbroken teal-green yarn thread runs horizontally across the entire width of the picture like one long underline that supports all four cards at once; the yarn is one single continuous straight line from the far left side to the far right side, passing underneath every one of the four cards, with a small tied knot at its left end and a small tied knot at its right end, and absolutely no gap, no break and no separate segments anywhere in the middle. A teal-green ball of yarn sits in the bottom-right corner of the desktop, and its loose thread connects to the small knot at the right end of the straight horizontal yarn line.",
+      "input_refs": [
+        {
+          "path": "09_系列/毛选解读_卡通青年/02_资产/人物/CHAR-XIAOHE-CARTOON-V1/reference.png",
+          "sha256": "ef04419f6c26081269bc72eb954b0fd40f24e4783cbc42e46c7b3e7d9794381f",
+          "note": "仅画风参考，不画人物"
+        },
+        {
+          "path": "04_每日创作/2026-12-13/HXM-CLOUD-MAO-DOT-025/raw/01.png",
+          "sha256": "3f3981a8e8635e8865654d92ee507aaceddda196e62adb41c9f5b0e5fdc68f31"
+        }
+      ],
+      "output_path": "raw/04.png",
+      "output_sha256": "6db51cb7263056818c732badb2f83e5da78583e0e4381e7830827cfac7f2bbd9",
+      "tool_original": "runs/04_R003_tool_original.webp",
+      "observation": "实看（R003）：暖白/奶油黄纸底彩铅、方形（1600x1600）、无人物、无文字/字母/数字/伪字/水印；俯拍桌面感为整幅奶油黄底、无明显桌面边缘。四张卡横排一行、同高均距，依次地基石块图形、眼睛图形、岔路图形（俯视土路分叉、带绿色草丛，路形呈Y形分叉但土路纹理可辨）、橙色右箭头图形。毛线实看：四张卡下方有一根笔直完整的青绿毛线横贯画面宽度（左端小结在画面左缘附近、右端小结在右缘附近），像下划线同时托住四张卡，中间绝不断开、不分段、无间隙；左右两端各有一个小结；青绿毛线团在右下角，线头自右端小结弯曲下行连到毛线团。R001/R002的毛线断开问题已修复。",
+      "rejected_previous": [
+        {
+          "attempt": "R001",
+          "path": "runs/04_R001_rejected.png",
+          "sha256": "b7c9c8c8a55a2e590f49a0c567667e28104977bb127ad2d547dbb8e212a8c83a",
+          "failure_reason": "青绿毛线断成两段、未依次连续连接四卡，且毛线左端伸出画外；四卡呈阶梯排布非严格横排；岔路图形呈Y形近似字母。"
+        },
+        {
+          "attempt": "R002",
+          "path": "runs/04_R002_rejected.png",
+          "sha256": "abb1848c403c45c6745bc9fba2b32702c77a87ee2cc40545f7a1157721fdcc0c",
+          "failure_reason": "青绿毛线仍断成两段：左段自第一张卡左侧起穿过第一、二张卡，线头止于第三张卡左缘；右段自第三张卡上方起穿过第四张卡下行连到毛线团；两段在第三张卡处不相连，未形成一根连续穿过四张卡的毛线（阶梯排布与岔路像字母问题在R002已修复，毛线断开未修复）。"
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "attempt": "R001",
+      "adopted": true,
+      "tool": "media.image_gen",
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "prompt": "Nearly square illustration, warm off-white paper background, colored-pencil texture, soft hand-drawn storybook style. Absolutely no text, no letters, no numbers, no pseudo-writing, no watermark, no labels anywhere; cards carry only simple pictograms, no writing and no numbering. The first reference image shows the main character design; the second reference image shows an earlier scene for continuity of character, cards and yarn. Scene in front of a cream-yellow card wall: exactly three pictogram cards are pinned in one single horizontal row on the wall, all at the same height, left to right: first a foundation pictogram of stacked foundation stones, second a simple eye pictogram, third a forked-path pictogram drawn as a top-down view of one wide dirt road splitting into two smaller winding roads, clearly a landscape road seen from above and not resembling any letter or symbol. Directly below all three cards, one single straight, complete, unbroken teal-green yarn thread runs horizontally across the whole row like one long underline supporting all three cards at once, passing underneath every card with absolutely no gap, no break and no separate segments. Main character: the same short cartoon young man from the first reference, about 3 to 3.5 heads tall, ochre-yellow top, dark green cuffed trousers, white shoes with teal toe caps; he has just re-pinned the three cards and stands beside the row gesturing toward them with one hand, both feet flat on the floor, full body visible, grounded, not jumping or floating. Beside him stands his friend, a short cartoon young person with brown short hair, a teal-green sweater and grey trousers, nodding approvingly with a pleased smile, both feet flat on the floor, full body visible. A teal-green ball of yarn sits on the floor nearby.",
+      "input_refs": [
+        {
+          "path": "09_系列/毛选解读_卡通青年/02_资产/人物/CHAR-XIAOHE-CARTOON-V1/reference.png",
+          "sha256": "ef04419f6c26081269bc72eb954b0fd40f24e4783cbc42e46c7b3e7d9794381f"
+        },
+        {
+          "path": "04_每日创作/2026-12-13/HXM-CLOUD-MAO-DOT-025/raw/01.png",
+          "sha256": "3f3981a8e8635e8865654d92ee507aaceddda196e62adb41c9f5b0e5fdc68f31"
+        }
+      ],
+      "output_path": "raw/05.png",
+      "output_sha256": "99b5910a6de104a0b9c1d3e98dcdc5deea916926552d87dd1aa35046f083e530",
+      "tool_original": "runs/05_tool_original.webp",
+      "observation": "实看：暖白/奶油黄纸底彩铅、方形1600x1600、无文字/字母/数字/伪字/水印；奶油黄卡墙上三张大卡横排同高，依次地基石块（两块叠石）、眼睛、岔路（俯视土路分叉带绿草丛，路形呈Y形分叉但土路纹理可辨）；三卡下方一根青绿毛线横贯托住三卡，左右两段与两头之间一段同高对齐，但毛线在两人头部后方被遮挡，遮挡段连续性无法直接核实；赭黄上衣短身青年深绿卷边裤白鞋青鞋头，右手指向地基卡、双脚平贴地面；棕发朋友青绿毛衣灰裤、微笑仰头看卡、双脚平贴地面；右下青绿毛线团。偏差：朋友点头动作不明确，仅微笑仰头；三卡尺寸偏大如海报；青年为已钉好后指卡，非钉卡动作瞬间。"
+    },
+    {
+      "page": 6,
+      "attempt": "R002",
+      "adopted": true,
+      "tool": "media.image_gen",
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "prompt": "Nearly square illustration, warm off-white paper background, colored-pencil texture, soft hand-drawn storybook style. Absolutely no text, no letters, no numbers, no pseudo-writing, no watermark, no labels anywhere; cards carry only simple pictograms or stay blank, no writing and no numbering. The first reference image shows the main character design; the second reference image shows an earlier scene for continuity of character, card wall and yarn style. Scene: a cream-yellow card wall with EXACTLY THREE pictogram cards pinned on it in one single horizontal row at the same height, and absolutely no other cards anywhere on the wall: left card a simple foundation pictogram of stacked foundation stones, middle card a simple eye pictogram, right card a forked-path pictogram drawn as a top-down view of one wide dirt road splitting into two smaller winding roads, clearly a landscape road seen from above and not resembling any letter or symbol. The rest of the wall is completely empty and bare. Directly below all three cards, one single straight, complete, unbroken teal-green yarn thread runs horizontally across the wall like one long underline supporting all three cards at once, passing underneath every card with absolutely no gap, no break and no separate segments. Main character: the same short cartoon young man from the first reference, about 3 to 3.5 heads tall, ochre-yellow top, dark green cuffed trousers, white shoes with teal toe caps. He stands ON THE FLOOR in front of the wall, NOT on any stool or chair, with both feet flat and firmly on the floor, soles fully touching the floor, legs stable, clearly NOT jumping, NOT airborne, NOT floating. He reaches up with one hand and gently presses the middle eye card, palm and fingers lightly touching the card surface, expression serious and focused. Full body visible. In the lower part of the picture there is one small desk, fully inside the picture with all its legs complete and resting firmly on the floor, not cropped by any picture edge; on the desktop a small stack of blank plain cards has been pushed aside to one side, clearly unused. A teal-green ball of yarn sits on the floor nearby. Grounded, stable standing pose only.",
+      "input_refs": [
+        {
+          "path": "09_系列/毛选解读_卡通青年/02_资产/人物/CHAR-XIAOHE-CARTOON-V1/reference.png",
+          "sha256": "ef04419f6c26081269bc72eb954b0fd40f24e4783cbc42e46c7b3e7d9794381f"
+        },
+        {
+          "path": "04_每日创作/2026-12-13/HXM-CLOUD-MAO-DOT-025/raw/01.png",
+          "sha256": "3f3981a8e8635e8865654d92ee507aaceddda196e62adb41c9f5b0e5fdc68f31"
+        }
+      ],
+      "output_path": "raw/06.png",
+      "output_sha256": "87810196ab48fd47e85cac49020919f51bd5510d36a11f88d35630681e359898",
+      "tool_original": "runs/06_R002_tool_original.webp",
+      "observation": "实看（R002）：暖白纸底彩铅、方形1600x1600、无文字/字母/数字/伪字/水印。墙上卡数：只有三张卡横排同高，依次地基石块图形卡、眼睛图形卡、岔路图形卡（俯视土路分叉带草丛，路形呈Y形分叉但土路纹理可辨），墙上绝无其他卡片，R001多出5张卡的问题已修复。双脚：赭黄上衣短身青年深绿卷边裤白鞋青鞋头，站在地面（无凳子），双脚平贴地面、鞋底贴地，不跳跃不悬空；右手上举、指尖轻触中间眼睛卡下缘（非整掌按压），表情认真专注。毛线：三卡下方一根青绿毛线横贯墙面、左右段同高对齐托住三卡，但在青年头部/手臂后方被遮挡，遮挡段连续性无法直接核实；桌下青绿毛线团的线头未与横贯毛线相连。画面下方右侧小桌完整在画内不裁切，四条桌腿完整落地（后排两腿因透视下端较高、仍在地面平面内），桌上一摞空白卡被推到桌面右侧一边。偏差：三卡尺寸偏大如海报；手为指尖轻触眼卡下缘而非掌心轻按卡面。",
+      "rejected_previous": {
+        "attempt": "R001",
+        "path": "runs/06_R001_rejected.png",
+        "sha256": "fa12cd8ca6e7ba7b9ce945b7be1ba26c5445f04f2ab6d2b602c42df01bea5ef4",
+        "failure_reason": "墙上多出5张未要求卡（左起火焰卡、空白卡、眼卡、空白卡、火焰卡、空白卡共6张，火焰卡为前页元素串入）；凳子后排一条凳腿下端高于地面线、疑似悬空；右侧桌子被画幅右缘裁切、仅见两条桌腿；毛线两端伸出画外。"
+      }
+    },
+    {
+      "page": 7,
+      "attempt": "R001",
+      "adopted": true,
+      "tool": "media.image_gen",
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "prompt": "Nearly square illustration, warm off-white paper background, colored-pencil texture, soft hand-drawn storybook style. Absolutely no text, no letters, no numbers, no pseudo-writing, no watermark, no labels anywhere; cards carry only simple pictograms or stay blank, no writing and no numbering. The first reference image is for art style only: do not draw any person or character. The second reference image is only for continuity of card and yarn style. Top-down flat-lay view of a cream-yellow desktop, no people, no hands, no characters at all. Exactly three plain pictogram cards lie in one single horizontal row across the upper-middle of the desk, all three at the same height, evenly spaced, left to right: first card a simple foundation pictogram of stacked foundation stones; second card a simple eye pictogram; third card a forked-path pictogram drawn as a top-down view of one wide dirt road that splits into two smaller winding roads, clearly a landscape road seen from above and not resembling any letter or symbol. Below all three cards, one single straight, complete, unbroken teal-green yarn thread runs horizontally across the entire width of the picture like one long underline that supports all three cards at once, passing underneath every one of the three cards, with absolutely no gap, no break and no separate segments anywhere in the middle. Beside the row, one neat stack of unused blank plain cards sits untouched. A pair of scissors lies to one side of the desk. A teal-green ball of yarn sits in one corner of the desktop.",
+      "input_refs": [
+        {
+          "path": "09_系列/毛选解读_卡通青年/02_资产/人物/CHAR-XIAOHE-CARTOON-V1/reference.png",
+          "sha256": "ef04419f6c26081269bc72eb954b0fd40f24e4783cbc42e46c7b3e7d9794381f",
+          "note": "仅画风参考，不画人物"
+        },
+        {
+          "path": "04_每日创作/2026-12-13/HXM-CLOUD-MAO-DOT-025/raw/01.png",
+          "sha256": "3f3981a8e8635e8865654d92ee507aaceddda196e62adb41c9f5b0e5fdc68f31"
+        }
+      ],
+      "output_path": "raw/07.png",
+      "output_sha256": "d64a55dd0f5b6327c56eefd3fff7b9c06784fa8405e44497b0298aa2bd624676",
+      "tool_original": "runs/07_tool_original.webp",
+      "observation": "实看：俯拍奶油黄桌面、无人物/手、暖白彩铅、方形1600x1600、无文字/字母/数字/伪字/水印；三张图形卡横排同高，依次地基石块（六块叠石）、眼睛、岔路（俯视土路分叉带草丛，路形呈Y形分叉但土路纹理可辨）；卡下一根笔直完整的青绿毛线横贯整个画面宽度、左右伸出画缘，中间绝不断开、不分段，同时托住三卡；左下一摞空白卡未用，右上剪刀放在一旁，右下角青绿毛线团。偏差：毛线团线头未与横贯毛线相连（毛线两端出画）；空白卡为方形、与图形卡竖长形不一致；桌面无边缘、整幅奶油黄底。无人物页，人物参考仅作画风。"
+    },
+    {
+      "page": 8,
+      "attempt": "R001",
+      "adopted": true,
+      "tool": "media.image_gen",
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "prompt": "Nearly square illustration, warm off-white paper background, colored-pencil texture, soft hand-drawn storybook style. Absolutely no text, no letters, no numbers, no pseudo-writing, no watermark, no labels anywhere; the book pages are completely blank with no writing and no numbering. The first reference image shows the main character design; the second reference image shows an earlier scene for continuity of character and style. Scene: a quiet apricot-colored reading desk. The main character, the same short cartoon young man from the first reference, about 3 to 3.5 heads tall, ochre-yellow top, dark green cuffed trousers, white shoes with teal toe caps, sits on a round stool at the apricot reading desk, both hands holding open a plain blank booklet with completely empty pages facing up toward him, reading it seriously and attentively with a focused expression, head slightly bowed toward the open pages. Both of his feet rest flat on the floor. The round stool's legs and the desk's legs all rest firmly on the floor. Full body, the whole stool and the whole desk visible, grounded, stable seated pose, nobody floating. A teal-green ball of yarn sits on the desk corner as a small accent.",
+      "input_refs": [
+        {
+          "path": "09_系列/毛选解读_卡通青年/02_资产/人物/CHAR-XIAOHE-CARTOON-V1/reference.png",
+          "sha256": "ef04419f6c26081269bc72eb954b0fd40f24e4783cbc42e46c7b3e7d9794381f"
+        },
+        {
+          "path": "04_每日创作/2026-12-13/HXM-CLOUD-MAO-DOT-025/raw/01.png",
+          "sha256": "3f3981a8e8635e8865654d92ee507aaceddda196e62adb41c9f5b0e5fdc68f31"
+        }
+      ],
+      "output_path": "raw/08.png",
+      "output_sha256": "f995495eb8e089a16f427bc0e47612eaf35cc846bb327a92fc7fb29d99ba086c",
+      "tool_original": "runs/08_tool_original.webp",
+      "observation": "实看：暖白纸底彩铅、方形1600x1600、无文字/字母/数字/伪字/水印；杏色阅读台，赭黄上衣短身青年深绿卷边裤白鞋青鞋头，坐圆凳双手扶摊开的无字素册（双页全空白、朝向青年），双脚平放地面，圆凳腿与桌腿均落地，桌角青绿毛线团。偏差：表情偏平静温和、认真感较弱，视线略朝画面前方而非明确低头看页；圆凳仅见三条腿（透视遮挡）。"
+    },
+    {
+      "page": 9,
+      "attempt": "R001",
+      "adopted": true,
+      "tool": "media.image_gen",
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "prompt": "Nearly square illustration, warm off-white paper background, colored-pencil texture, soft hand-drawn storybook style. Absolutely no text, no letters, no numbers, no pseudo-writing, no watermark, no labels anywhere; cards carry only simple pictograms, no writing and no numbering. The first reference image shows the main character design; the second reference image shows an earlier scene for continuity of character, card wall and yarn style. Returning scene in front of a cream-yellow card wall: EXACTLY THREE pictogram cards are pinned on the wall in one single horizontal row at the same height, and absolutely no other cards anywhere on the wall: left card a simple foundation pictogram of stacked foundation stones, middle card a simple eye pictogram, right card a forked-path pictogram drawn as a top-down view of one wide dirt road splitting into two smaller winding roads, clearly a landscape road seen from above and not resembling any letter or symbol. The rest of the wall is completely empty and bare. Directly below all three cards, one single straight, complete, unbroken teal-green yarn thread runs horizontally across the wall like one long underline supporting all three cards at once, passing underneath every card with absolutely no gap, no break and no separate segments. Main character: the same short cartoon young man from the first reference, about 3 to 3.5 heads tall, ochre-yellow top, dark green cuffed trousers, white shoes with teal toe caps. Beside him stands his friend, a short cartoon young person with brown short hair, a teal-green sweater and grey trousers. The two stand side by side in front of the card wall, looking up at the three cards and smiling warmly; the main character lightly points toward the three cards with one hand, and the friend gives a clear thumbs-up with one hand. Full bodies of both people visible, both feet of each person flat and firmly on the floor, soles fully touching the floor, grounded stable standing poses only, nobody jumping or floating.",
+      "input_refs": [
+        {
+          "path": "09_系列/毛选解读_卡通青年/02_资产/人物/CHAR-XIAOHE-CARTOON-V1/reference.png",
+          "sha256": "ef04419f6c26081269bc72eb954b0fd40f24e4783cbc42e46c7b3e7d9794381f"
+        },
+        {
+          "path": "04_每日创作/2026-12-13/HXM-CLOUD-MAO-DOT-025/raw/01.png",
+          "sha256": "3f3981a8e8635e8865654d92ee507aaceddda196e62adb41c9f5b0e5fdc68f31"
+        }
+      ],
+      "output_path": "raw/09.png",
+      "output_sha256": "bcd065db3346ac4bd7319728623e073d9d0857785e2c43abf788cc39a6220280",
+      "tool_original": "runs/09_tool_original.webp",
+      "observation": "实看：暖白/奶油黄纸底彩铅、方形1600x1600、无文字/字母/数字/伪字/水印；返场奶油黄卡墙上只有三张卡横排同高，依次地基叠石图形、眼睛图形、岔路图形（俯视土路分叉带绿草丛，路形呈Y形分叉、略似树干但土路纹理可辨），墙上绝无其他卡片；三卡下方一根完整青绿毛线横贯墙面托住三卡，整段可见、中间绝不断开不分段（两端伸出三卡范围至近画缘、无结无毛线团）；赭黄上衣短身青年深绿卷边裤白鞋青鞋头与棕发青绿毛衣灰裤朋友并肩站在墙前，仰头看卡微笑，青年右手食指轻指中间眼睛卡方向，朋友右手竖大拇指，两人双脚均平贴地面。偏差：岔路Y形较强；三卡尺寸偏大如海报；青年指尖指向眼卡而非泛指三卡。"
+    }
+  ]
+}

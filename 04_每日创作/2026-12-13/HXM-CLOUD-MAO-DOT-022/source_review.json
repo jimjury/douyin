@@ -1,0 +1,20 @@
+{
+  "status": "passed",
+  "manual_read": true,
+  "plan_sha256": "b6d5c6aa13d5ada4aa5e5e40e655f45bde5b7272ebe43517250f25cc2f5c8b35",
+  "primary_source_id": "S05",
+  "source_url": "https://www.marxists.org/chinese/maozedong/marxist.org-chinese-mao-19420208.htm",
+  "source_locator": "论证与片面武断的表达问题",
+  "original_context_note": "实读公开转录全文。1942年延安干部会讲演，针对党内文章演说中的主观主义、宗派主义表现形式；历史政治语境不移作现代文案规则本身。",
+  "paraphrase_note": "文中批评形式主义地看问题、好坏绝对化，并要求提出问题后调查分析、暴露内部联系；第8页是意译，不是逐字引句。",
+  "modern_application_note": "成功者/懒惰者两立牌、条件卡与撕标签均为原创虚构的现代文案案例。",
+  "limits_note": "原著未讨论短视频钩子或人群标签写法；本篇只借分析方法，不声称原著给出文案公式。",
+  "quote_mode": "no_direct_quotes",
+  "direct_quotes": [],
+  "checked_sections": [
+    "五四运动形式主义方法一段",
+    "第五条罪状：甲乙丙丁，开中药铺",
+    "第六条罪状：不负责任，到处害人"
+  ],
+  "checked_date": "2026-12-13"
+}

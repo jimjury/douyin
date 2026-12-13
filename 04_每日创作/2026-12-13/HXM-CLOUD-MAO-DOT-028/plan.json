@@ -1,0 +1,372 @@
+{
+  "id": "HXM-CLOUD-MAO-DOT-028",
+  "title": "我以为大家都知道，其实只有我看过那份材料",
+  "source_topic_id": "MAO-DOT-028",
+  "status": "draft",
+  "editorial": {
+    "topic_key": "MAO-DOT-028",
+    "reader_problem": "把个人掌握的关键事实默认为团队共有",
+    "central_claim": "主动同步决定所依赖的材料及含义，再核共同理解",
+    "mechanism": "共同决定依赖共同可见的信息：列出决定依赖的信息，分开新增事实与未核推测同步，说清改变哪个判断，复述核对后更新方案。",
+    "transfer": "定活动方案前先列依赖信息，把新事实与猜测分开同步，请同伴复述影响再定版。",
+    "boundary": "同步不等于倾倒全部资料，必要范围与个人信息边界仍遵守",
+    "content_positioning": {
+      "primary_pillar": "阅读与经典启发",
+      "secondary_pillars": [
+        "协作方法"
+      ],
+      "growth_problem": "把个人掌握的关键事实默认为团队共有。",
+      "reader_change": "主动同步决定依赖材料及含义，再核共同理解。",
+      "positive_value_evidence": "第3页列依赖信息，第6页复述核对。"
+    },
+    "tag_selection": [
+      {
+        "tag": "毛选",
+        "evidence": "第8页篇名意译"
+      },
+      {
+        "tag": "协作方法",
+        "evidence": "第3-7页同步与更新"
+      },
+      {
+        "tag": "独立思考",
+        "evidence": "第4页事实推测分开"
+      }
+    ]
+  },
+  "scenes": [
+    {
+      "id": "A",
+      "types": "筹备桌与返场",
+      "world": "海盐蓝筹备桌，信息卡与共同托盘。"
+    },
+    {
+      "id": "B",
+      "types": "信息说明",
+      "world": "俯拍信息卡分堆。"
+    },
+    {
+      "id": "C",
+      "types": "原著阅读",
+      "world": "杏色阅读台素册。"
+    }
+  ],
+  "props": [
+    {
+      "id": "cards",
+      "identity": "信息卡：眼睛云朵箭头图形"
+    },
+    {
+      "id": "tray",
+      "identity": "共同托盘"
+    }
+  ],
+  "pages": [
+    {
+      "page": 1,
+      "lines": [
+        "同一场讨论，",
+        "推出相反方案。",
+        "原来材料不一样。"
+      ],
+      "scene_id": "A",
+      "scene": "海盐蓝筹备桌，青年与朋友各指一张方向相反的箭头卡，表情惊讶对视。",
+      "reader_gain": "问题成立：方案相反。",
+      "next_reason": "差在哪份材料上？",
+      "deletion_cost": "删掉失去具体现场。",
+      "protagonist_visible": true,
+      "props": [
+        "cards"
+      ]
+    },
+    {
+      "page": 2,
+      "lines": [
+        "我看过新通知，",
+        "他还用着旧版本，",
+        "起点就不一样。"
+      ],
+      "scene_id": "A",
+      "scene": "青年举眼睛信息卡，朋友举褪色旧卡，两卡图形不同，青年恍然。",
+      "reader_gain": "依据材料不同被发现。",
+      "next_reason": "先列什么再同步？",
+      "deletion_cost": "没有发现，争论只剩立场。",
+      "protagonist_visible": true,
+      "props": [
+        "cards"
+      ]
+    },
+    {
+      "page": 3,
+      "lines": [
+        "先列这次决定，",
+        "到底依赖哪些信息，",
+        "只同步必要的。"
+      ],
+      "scene_id": "B",
+      "scene": "俯拍信息卡排成一列放进共同托盘，多余卡片留在托盘外。",
+      "reader_gain": "同步范围明确必要。",
+      "next_reason": "事实与推测怎样分？",
+      "deletion_cost": "删掉清单会变成倾倒资料。",
+      "protagonist_visible": false,
+      "props": [
+        "cards",
+        "tray"
+      ]
+    },
+    {
+      "page": 4,
+      "lines": [
+        "新增事实一堆，",
+        "未核推测一堆，",
+        "不混在一起说。"
+      ],
+      "scene_id": "B",
+      "scene": "俯拍眼睛卡一堆、云朵卡一堆，中间细线分隔，共同托盘在旁。",
+      "reader_gain": "事实推测分开同步。",
+      "next_reason": "信息改变了哪个判断？",
+      "deletion_cost": "混在一起会误当事实。",
+      "protagonist_visible": false,
+      "props": [
+        "cards"
+      ]
+    },
+    {
+      "page": 5,
+      "lines": [
+        "说清这条信息，",
+        "改变了哪个判断，",
+        "不只是转发。"
+      ],
+      "scene_id": "A",
+      "scene": "青年指箭头卡转向新方向，朋友点头，旧箭头卡被翻面。",
+      "reader_gain": "信息含义被同步。",
+      "next_reason": "对方真的理解了吗？",
+      "deletion_cost": "只转发不说影响等于没同步。",
+      "protagonist_visible": true,
+      "props": [
+        "cards"
+      ]
+    },
+    {
+      "page": 6,
+      "lines": [
+        "请对方复述一遍：",
+        "这对方案意味着什么，",
+        "对上了才算同步。"
+      ],
+      "scene_id": "A",
+      "scene": "朋友举卡复述，青年倾听点头，两人视线相对，托盘在桌中。",
+      "reader_gain": "复述核对共同理解。",
+      "next_reason": "方案怎样更新这是下一页要回答的问题？",
+      "deletion_cost": "没有复述，理解仍是假设。",
+      "protagonist_visible": true,
+      "props": [
+        "cards",
+        "tray"
+      ]
+    },
+    {
+      "page": 7,
+      "lines": [
+        "更新当前方案，",
+        "待核的单独标出，",
+        "版本只有一份。"
+      ],
+      "scene_id": "B",
+      "scene": "俯拍新方案卡放进共同托盘，云朵待核卡贴小旗放在托盘边。",
+      "reader_gain": "方案更新待核保留。",
+      "next_reason": "原著怎样提醒互通？",
+      "deletion_cost": "删掉更新，同步不落到行动。",
+      "protagonist_visible": false,
+      "props": [
+        "cards",
+        "tray"
+      ]
+    },
+    {
+      "page": 8,
+      "lines": [
+        "读《党委会的工作方法》，",
+        "我学到互通情况，",
+        "共同语言才有根。"
+      ],
+      "scene_id": "C",
+      "scene": "阅读台青年坐凳扶素册，认真阅读，脚平放。",
+      "reader_gain": "原著意译的归属与界线说清楚。",
+      "next_reason": "回到筹备桌怎样收尾？",
+      "deletion_cost": "删掉会失去来源界线说明。",
+      "protagonist_visible": true,
+      "props": []
+    },
+    {
+      "page": 9,
+      "lines": [
+        "共同语言，",
+        "先有共同可见的情况。",
+        "知道，要一起知道。"
+      ],
+      "scene_id": "A",
+      "scene": "返场筹备桌，两人共同托盘里信息卡整齐，并肩微笑看同一张方案卡。",
+      "reader_gain": "末页兑现共同可见。",
+      "next_reason": "下次决定前先同步材料。",
+      "deletion_cost": "没有返场问题未闭合。",
+      "protagonist_visible": true,
+      "props": [
+        "cards",
+        "tray"
+      ]
+    }
+  ],
+  "story_review": {
+    "status": "passed",
+    "manual_read": true,
+    "hook_candidates": [
+      {
+        "id": "A",
+        "lines": [
+          "同一场讨论，",
+          "推出相反方案。",
+          "原来材料不一样。"
+        ],
+        "why": "相反方案与材料差同屏。"
+      },
+      {
+        "id": "B",
+        "lines": [
+          "大家都知道吗，",
+          "还是只有我看过？"
+        ],
+        "why": "提问无现场。"
+      },
+      {
+        "id": "C",
+        "lines": [
+          "共同语言，",
+          "先有共同可见的情况。"
+        ],
+        "why": "判断先行。"
+      }
+    ],
+    "selected_hook_id": "A",
+    "beats": [
+      {
+        "page": 1,
+        "reader_gain": "问题成立：方案相反。",
+        "next_reason": "差在哪份材料上？",
+        "deletion_cost": "删掉失去具体现场。"
+      },
+      {
+        "page": 2,
+        "reader_gain": "依据材料不同被发现。",
+        "next_reason": "先列什么再同步？",
+        "deletion_cost": "没有发现，争论只剩立场。"
+      },
+      {
+        "page": 3,
+        "reader_gain": "同步范围明确必要。",
+        "next_reason": "事实与推测怎样分？",
+        "deletion_cost": "删掉清单会变成倾倒资料。"
+      },
+      {
+        "page": 4,
+        "reader_gain": "事实推测分开同步。",
+        "next_reason": "信息改变了哪个判断？",
+        "deletion_cost": "混在一起会误当事实。"
+      },
+      {
+        "page": 5,
+        "reader_gain": "信息含义被同步。",
+        "next_reason": "对方真的理解了吗？",
+        "deletion_cost": "只转发不说影响等于没同步。"
+      },
+      {
+        "page": 6,
+        "reader_gain": "复述核对共同理解。",
+        "next_reason": "方案怎样更新这是下一页要回答的问题？",
+        "deletion_cost": "没有复述，理解仍是假设。"
+      },
+      {
+        "page": 7,
+        "reader_gain": "方案更新待核保留。",
+        "next_reason": "原著怎样提醒互通？",
+        "deletion_cost": "删掉更新，同步不落到行动。"
+      },
+      {
+        "page": 8,
+        "reader_gain": "原著意译的归属与界线说清楚。",
+        "next_reason": "回到筹备桌怎样收尾？",
+        "deletion_cost": "删掉会失去来源界线说明。"
+      },
+      {
+        "page": 9,
+        "reader_gain": "末页兑现共同可见。",
+        "next_reason": "下次决定前先同步材料。",
+        "deletion_cost": "没有返场问题未闭合。"
+      }
+    ],
+    "depth_review": {
+      "default_belief": "关键事实大家自然都知道。",
+      "mechanism": "共同决定依赖共同可见的信息：列出决定依赖的信息，分开新增事实与未核推测同步，说清改变哪个判断，复述核对后更新方案。",
+      "evidence_chain": [
+        {
+          "pages": [
+            2,
+            3,
+            4
+          ],
+          "observation": "新旧材料不同，列依赖信息，事实推测分堆。",
+          "inference": "分歧源于信息起点不同。"
+        },
+        {
+          "pages": [
+            5,
+            6,
+            7
+          ],
+          "observation": "说清改变判断、复述核对、更新方案待核。",
+          "inference": "共同理解需要同步含义。"
+        }
+      ],
+      "transfer_test": {
+        "different_context": "定方案前同步依赖信息。",
+        "application": "定活动方案前先列依赖信息，把新事实与猜测分开同步，请同伴复述影响再定版。"
+      },
+      "boundary": "同步不等于倾倒全部资料，必要范围与个人信息边界仍遵守。"
+    },
+    "page_budget": {
+      "page_count": 9,
+      "why_this_length": "相反方案、材料不同、列信息、分堆、说影响、复述、更新、来源、兑现九页。",
+      "merge_check": "列信息与分堆相邻但功能不同，保留。",
+      "expansion_check": "保留更新方案一页落到行动。"
+    }
+  },
+  "published": false,
+  "visual_world": {
+    "world_key": "sea_salt_blue_prep_table_tray",
+    "event_key": "private_material_becomes_shared",
+    "primary_setting": "海盐蓝筹备桌共同托盘",
+    "core_props": [
+      "信息卡",
+      "共同托盘"
+    ],
+    "composition_signatures": [
+      "相反方案",
+      "材料不同",
+      "共同托盘",
+      "事实推测分堆",
+      "返场更新方案"
+    ]
+  },
+  "series_id": "HXM-MAO-CARTOON-V1",
+  "character_id": "CHAR-XIAOHE-CARTOON-V1",
+  "narrative_mode": "multi_scene_explanatory_visual_metaphors",
+  "primary_source": {
+    "id": "S06",
+    "title": "党委会的工作方法",
+    "url": "https://www.marxists.org/chinese/maozedong/marxist.org-chinese-mao-19490313.htm",
+    "volume": 4,
+    "date": "1949-03-13",
+    "locator": "信息互通与共同理解"
+  }
+}

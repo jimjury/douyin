@@ -1,0 +1,205 @@
+{
+  "scope": "MAO-DOT-023 每个当前采用raw页对应一条，共9条采用；失败/多次尝试留runs目录（本作每页R001采用，无失败件）。第5-8页prompt为既有batch_state记录的condensed summary（见prompt_note），第9页为完整原文逐字记录。",
+  "pages": [
+    {
+      "page": 1,
+      "tool": "media.image_gen",
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "prompt": "Near-square illustration, warm off-white paper background, colored-pencil hatching with thin black ink outlines, exactly matching the art style of the first reference image. The young man must be exactly the same character as the reference: about 3 to 3.5 heads tall, short chibi-cartoon proportions, large round head, messy black short hair with a C-shaped curl on the forehead, round black eyes, pink cheek circles, ochre-yellow plain sweatshirt with no hood and no pocket over a cream inner collar, dark teal cuffed long trousers, cream low-top canvas shoes with dark teal toe caps. No other person, no tall adult, no different outfit.\n\nScene, full-body wide shot: a mint-green wall editing desk, light oak wooden desk. The character stands beside the desk on a flat floor, both feet flat and fully visible, legs straight and clearly separate, body facing three-quarters toward viewer. His LEFT hand (viewer's right side is not required; simply one hand on the desk side) gently supports the edge of ONE long unfolded paper scroll lying across the desk; the long blank cream scroll unrolls across the desktop and drapes down only to the desk edge, its end hanging in the air above the floor, NOT touching the floor. His OTHER hand is raised at chest height holding up ONE small short rectangular card; the card face shows only one large solid muted-red color block, completely blank otherwise. Guilty, sheepish expression: eyebrows raised in the middle, small awkward mouth, glancing sideways at the short card. Exactly two arms, two hands with five simple fingers each, hands clearly gripping/supporting correctly, no extra limbs, no merged fingers.\n\nThe long scroll surface is plain blank cream paper with only a few soft grey abstract horizontal bands suggesting length, absolutely no letters, no characters, no numbers, no pseudo-text, no writing lines that look like script, no symbols, no logos, no watermark, no speech bubble, no question mark. Keep generous empty warm-white margin at the top for later typesetting. Simple uncluttered composition, soft colored-pencil shading.",
+      "input_refs": [
+        {
+          "path": "09_系列/毛选解读_卡通青年/02_资产/人物/CHAR-XIAOHE-CARTOON-V1/reference.png",
+          "sha256": "ef04419f6c26081269bc72eb954b0fd40f24e4783cbc42e46c7b3e7d9794381f"
+        }
+      ],
+      "output_path": "raw/01.png",
+      "output_sha256": "af081614f33ec8c1d49400b8ec49294c7de205fe9c5131c9cc7bf8e5f6051786",
+      "time": "2026-12-13T07:26:19Z",
+      "attempt": "R001",
+      "adopted": true
+    },
+    {
+      "page": 2,
+      "tool": "media.image_gen",
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "prompt": "Near-square illustration, warm off-white paper background, colored-pencil hatching with thin black ink outlines, exactly matching the art style of the first reference image. The young man must be exactly the same character as the reference: about 3 to 3.5 heads tall, short chibi-cartoon proportions, large round head, messy black short hair with a C-shaped curl on the forehead, round black eyes, pink cheek circles, ochre-yellow plain sweatshirt with no hood and no pocket over a cream inner collar, dark teal cuffed long trousers, cream low-top canvas shoes with dark teal toe caps. No other person, no tall adult, no different outfit.\n\nScene, medium shot at a mint-green-walled editing desk with a light oak wooden desktop, simple mint-green wall panel behind him: the character sits on a simple wooden chair behind the desk, torso and head fully visible above the desktop, hips supported by the chair seat, both feet flat on the floor visible below the desk front edge, knees bent naturally. On the desktop directly in front of him lies flat ONE small short rectangular card, face up toward him, showing only one large solid muted-red color block and nothing else. Both of his hands are spread open on the desktop on either side of the card, palms up in a helpless shrug gesture, fingers relaxed and clearly separated, not touching the card. He looks down at the card with furrowed worried eyebrows and a small downturned mouth, puzzled. In one far corner of the desktop sits ONE neatly rolled-up long paper scroll, a single cream cylinder roll tied by its own curl, clearly rolled closed, not unrolled. Exactly two arms, two hands, two legs, two feet; chair has four straight legs reaching the floor; desk has solid side supports reaching the floor.\n\nAbsolutely no letters, no characters, no numbers, no pseudo-text, no writing, no symbols, no logos, no watermark, no speech bubble, no question mark anywhere. Keep generous empty warm-white margin at the top for later typesetting. Simple uncluttered composition, soft colored-pencil shading.",
+      "input_refs": [
+        {
+          "path": "09_系列/毛选解读_卡通青年/02_资产/人物/CHAR-XIAOHE-CARTOON-V1/reference.png",
+          "sha256": "ef04419f6c26081269bc72eb954b0fd40f24e4783cbc42e46c7b3e7d9794381f"
+        }
+      ],
+      "output_path": "raw/02.png",
+      "output_sha256": "4baa09aae97ddbbb84592af95f77533df74f28bcb907a2a6bc9691aff5d9e3f3",
+      "time": "2026-12-13T07:26:35Z",
+      "attempt": "R001",
+      "adopted": true
+    },
+    {
+      "page": 3,
+      "tool": "media.image_gen",
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "prompt": "Near-square illustration, warm off-white paper background, colored-pencil hatching with thin black ink outlines, exactly matching the art style of the first reference image. IMPORTANT: the reference image is passed ONLY as an art-style and sleeve-color reference. Do NOT draw the person, do NOT draw any face, head, body, hair, legs or full figure. The only human element allowed is ONE single small cartoon hand entering from the bottom edge of the frame, with an ochre-yellow sweatshirt cuff at the wrist matching the reference outfit.\n\nScene, strict top-down flat-lay view looking straight down at a light oak wooden desktop that fills most of the frame: exactly THREE long flat grey paper ribbons lie parallel and horizontal, evenly spaced, one above the other, all the same length and width, lying completely flat on the desktop with straight edges and slightly curled ends. Each of the three grey ribbons carries the IDENTICAL simple pattern: three identical soft darker-grey oval dots in a row, same size, same spacing on every ribbon, showing they repeat the same thing. No other ribbons, no red ribbon, no blue ribbon, no card, no scroll, no scissors, no other objects on the desk. From the bottom edge, the one small hand reaches in with only the index finger extended, its fingertip lightly touching the middle grey ribbon; the other fingers are gently curled, five fingers total, anatomically simple and correct, hand casting a soft shadow on the desk. The hand does not cover the pattern of dots.\n\nAbsolutely no letters, no characters, no numbers, no pseudo-text, no writing, no symbols, no logos, no watermark anywhere; the oval dots are plain solid shapes, not letters. Keep a generous empty warm-white margin strip at the top for later typesetting. Simple uncluttered composition, soft colored-pencil shading.",
+      "input_refs": [
+        {
+          "path": "09_系列/毛选解读_卡通青年/02_资产/人物/CHAR-XIAOHE-CARTOON-V1/reference.png",
+          "sha256": "ef04419f6c26081269bc72eb954b0fd40f24e4783cbc42e46c7b3e7d9794381f"
+        }
+      ],
+      "output_path": "raw/03.png",
+      "output_sha256": "3cfd2f1eb685076069f77905b81e7a2a716d8285c695e7d7e789e9917459cec5",
+      "time": "2026-12-13T07:26:53Z",
+      "attempt": "R001",
+      "adopted": true
+    },
+    {
+      "page": 4,
+      "tool": "media.image_gen",
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "prompt": "Near-square illustration, warm off-white paper background, colored-pencil hatching with thin black ink outlines, exactly matching the art style of the first reference image. IMPORTANT: the reference image is passed ONLY as an art-style reference. Do NOT draw the person at all: no face, no head, no body, no hair, no hands, no fingers, no legs, no figure of any kind.\n\nScene, strict top-down flat-lay view looking straight down at a light oak wooden desktop filling most of the frame, same desk as a paper-ribbon sorting scene: in the center, ONE muted-red flat paper ribbon and ONE muted-blue flat paper ribbon are interwoven and linked together like a simple chain: they cross over and under each other alternately three times forming three clear interlocking loop links in a horizontal row, like two paper strips woven into a chain, lying flat on the desktop, each ribbon's two ends visible and curling slightly, red and blue clearly distinguishable at every crossing, over-under order consistent and physically readable. To one side, pushed away to the far edge of the desk, lies ONE plain grey flat paper ribbon, separate and not touching the red-blue chain, slightly crumpled, clearly set aside as discarded. Exactly three ribbons total: one red, one blue, one grey. No card, no scroll, no scissors, no other objects.\n\nAbsolutely no letters, no characters, no numbers, no pseudo-text, no writing, no symbols, no logos, no watermark anywhere; ribbons are plain solid colors with no pattern. Keep a generous empty warm-white margin strip at the top for later typesetting. Simple uncluttered composition, soft colored-pencil shading, soft shadows under the ribbons.",
+      "input_refs": [
+        {
+          "path": "09_系列/毛选解读_卡通青年/02_资产/人物/CHAR-XIAOHE-CARTOON-V1/reference.png",
+          "sha256": "ef04419f6c26081269bc72eb954b0fd40f24e4783cbc42e46c7b3e7d9794381f"
+        }
+      ],
+      "output_path": "raw/04.png",
+      "output_sha256": "88dfeff6c033cd9e2ad88eba4353149540bd673f6b1aa426a8a703dc2060e1d1",
+      "time": "2026-12-13T07:27:11Z",
+      "attempt": "R001",
+      "adopted": true
+    },
+    {
+      "page": 5,
+      "tool": "media.image_gen",
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "prompt": "Near-square warm off-white colored-pencil illustration matching first reference style; second image for continuity of mint-green editing desk, oak desktop, red-block short card and ribbons. Same short chibi character: messy black hair C-curl, pink cheeks, ochre-yellow plain sweatshirt, dark teal cuffed trousers, cream shoes teal toe caps. Standing beside desk both feet flat, both hands each holding near end of parallel red and blue flat ribbons below red-block short card on desktop, small grey crumpled paper ball far corner, no scroll/scissors/other person, no text/pseudo-text, top margin.",
+      "input_refs": [
+        {
+          "path": "09_系列/毛选解读_卡通青年/02_资产/人物/CHAR-XIAOHE-CARTOON-V1/reference.png",
+          "sha256": "ef04419f6c26081269bc72eb954b0fd40f24e4783cbc42e46c7b3e7d9794381f"
+        },
+        {
+          "path": "04_每日创作/2026-12-13/HXM-CLOUD-MAO-DOT-023/raw/01.png",
+          "sha256": "af081614f33ec8c1d49400b8ec49294c7de205fe9c5131c9cc7bf8e5f6051786",
+          "note": "continuity reference only"
+        }
+      ],
+      "output_path": "raw/05.png",
+      "output_sha256": "eefd6c3c4b6c940069df15efa120284e328218532d899b923607584ff61d577e",
+      "time": "2026-12-13T07:28:25Z",
+      "attempt": "R001",
+      "adopted": true,
+      "prompt_note": "condensed summary of the full prompt sent to media.image_gen (full text in session tool call)"
+    },
+    {
+      "page": 6,
+      "tool": "media.image_gen",
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "prompt": "Near-square warm off-white colored-pencil illustration matching first reference; second image continuity. Same ochre-yellow-sweatshirt main character seated left nodding/listening, hands flat on desk; one simple friend right with brown bob and muted-teal sweater gesturing with one raised open hand, other hand on desk; both seated opposite across oak desk feet flat; between them red-block short card and parallel red/blue ribbons; no third person/scroll/scissors, no text/pseudo-text/speech bubble, top margin.",
+      "input_refs": [
+        {
+          "path": "09_系列/毛选解读_卡通青年/02_资产/人物/CHAR-XIAOHE-CARTOON-V1/reference.png",
+          "sha256": "ef04419f6c26081269bc72eb954b0fd40f24e4783cbc42e46c7b3e7d9794381f"
+        },
+        {
+          "path": "04_每日创作/2026-12-13/HXM-CLOUD-MAO-DOT-023/raw/01.png",
+          "sha256": "af081614f33ec8c1d49400b8ec49294c7de205fe9c5131c9cc7bf8e5f6051786",
+          "note": "continuity reference only"
+        }
+      ],
+      "output_path": "raw/06.png",
+      "output_sha256": "689be224a2783ea1e72caf58200a148ca02bbb1c6438ab258bf35dd8edf8c9e1",
+      "time": "2026-12-13T07:28:42Z",
+      "attempt": "R001",
+      "adopted": true,
+      "prompt_note": "condensed summary of the full prompt sent to media.image_gen (full text in session tool call)"
+    },
+    {
+      "page": 7,
+      "tool": "media.image_gen",
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "prompt": "Near-square warm off-white colored-pencil illustration; references ONLY art-style/prop reference, do NOT draw any person/hands. Top-down oak desktop: red-block short card upper-center, intact interwoven red-blue ribbon chain below, one small cut grey ribbon snippet separated, one pair of scissors flat beside snippet; exactly these objects, no scroll/ball, no text/pseudo-text, top margin.",
+      "input_refs": [
+        {
+          "path": "09_系列/毛选解读_卡通青年/02_资产/人物/CHAR-XIAOHE-CARTOON-V1/reference.png",
+          "sha256": "ef04419f6c26081269bc72eb954b0fd40f24e4783cbc42e46c7b3e7d9794381f"
+        },
+        {
+          "path": "04_每日创作/2026-12-13/HXM-CLOUD-MAO-DOT-023/raw/01.png",
+          "sha256": "af081614f33ec8c1d49400b8ec49294c7de205fe9c5131c9cc7bf8e5f6051786",
+          "note": "continuity reference only"
+        }
+      ],
+      "output_path": "raw/07.png",
+      "output_sha256": "d617194120fb696686e8d332d13d22159799d7726d0f96f8b3db7fc51f6cf309",
+      "time": "2026-12-13T07:28:58Z",
+      "attempt": "R001",
+      "adopted": true,
+      "prompt_note": "condensed summary of the full prompt sent to media.image_gen (full text in session tool call)"
+    },
+    {
+      "page": 8,
+      "tool": "media.image_gen",
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "prompt": "Near-square warm off-white colored-pencil illustration matching first reference; second image style continuity. Same ochre-yellow-sweatshirt character seated on round wooden stool at apricot reading desk, feet flat, both hands holding lower corners of one plain open book with blank cream pages facing him, serious absorbed expression; no other person/historical figure/card/ribbons, no text/pseudo-text, top margin.",
+      "input_refs": [
+        {
+          "path": "09_系列/毛选解读_卡通青年/02_资产/人物/CHAR-XIAOHE-CARTOON-V1/reference.png",
+          "sha256": "ef04419f6c26081269bc72eb954b0fd40f24e4783cbc42e46c7b3e7d9794381f"
+        },
+        {
+          "path": "04_每日创作/2026-12-13/HXM-CLOUD-MAO-DOT-023/raw/01.png",
+          "sha256": "af081614f33ec8c1d49400b8ec49294c7de205fe9c5131c9cc7bf8e5f6051786",
+          "note": "continuity reference only"
+        }
+      ],
+      "output_path": "raw/08.png",
+      "output_sha256": "cdc58f8eaa95e83110c885486f31db63742556e8411abb7e039cf23dc5ea4474",
+      "time": "2026-12-13T07:29:15Z",
+      "attempt": "R001",
+      "adopted": true,
+      "prompt_note": "condensed summary of the full prompt sent to media.image_gen (full text in session tool call)"
+    },
+    {
+      "page": 9,
+      "tool": "media.image_gen",
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "prompt": "Near-square illustration, warm off-white paper background, colored-pencil hatching with thin black ink outlines, exactly matching the art style of the first reference image. The second image is a continuity reference only for the same editing desk, the same short card and the same character in this story; do not copy its worried pose or its unrolled scroll. The young man must be exactly the same character as the first reference: about 3 to 3.5 heads tall, short chibi-cartoon proportions, large round head, messy black short hair with a C-shaped curl on the forehead, round black eyes, pink cheek circles, ochre-yellow plain sweatshirt with no hood and no pocket over a cream inner collar, dark teal cuffed long trousers, cream low-top canvas shoes with dark teal toe caps. No other person, no tall adult, no different outfit, no backpack, no accessories.\n\nScene, full-body return to the mint-green editing desk with a light oak wooden desktop and mint-green side panel, matching the second image: the character stands beside the desk on a flat floor, both feet flat and fully visible, legs straight and clearly separate, body facing three-quarters toward the viewer, calm and confident. He holds up at shoulder height, in one hand gripping its lower edge with five simple fingers, ONE small short rectangular card whose face shows only one large solid muted-red color block on plain cream card and nothing else. Attached neatly to the bottom edge of that same card, exactly TWO flat paper ribbons hang straight down side by side in parallel, one muted-red ribbon and one muted-blue ribbon, untangled, not crossing, their lower ends curling very slightly and ending well above the desktop and the floor. His other arm rests relaxed at his side with a simple open hand, not touching the ribbons. Confident, settled expression: level eyebrows, gentle closed-mouth smile, looking toward the viewer. On the far corner of the desktop lies ONE neatly rolled-up long paper scroll, a single cream cylinder roll clearly rolled closed and put away, not unrolled, not draping off the desk. Exactly two arms, two hands with five simple fingers each, two legs and two feet; the desk has solid supports reaching the floor; no scissors, no grey ribbon, no grey paper ball, no book, no extra objects.\n\nAbsolutely no letters, no characters, no numbers, no pseudo-text, no writing, no symbols, no logos, no watermark, no speech bubble anywhere; the card, ribbons and rolled scroll are plain solid colors with no pattern. Keep a generous empty warm-white margin at the top for later typesetting. Simple uncluttered composition, soft colored-pencil shading.",
+      "input_refs": [
+        {
+          "path": "09_系列/毛选解读_卡通青年/02_资产/人物/CHAR-XIAOHE-CARTOON-V1/reference.png",
+          "sha256": "ef04419f6c26081269bc72eb954b0fd40f24e4783cbc42e46c7b3e7d9794381f"
+        },
+        {
+          "path": "04_每日创作/2026-12-13/HXM-CLOUD-MAO-DOT-023/raw/01.png",
+          "sha256": "af081614f33ec8c1d49400b8ec49294c7de205fe9c5131c9cc7bf8e5f6051786",
+          "note": "continuity reference only"
+        }
+      ],
+      "output_path": "raw/09.png",
+      "output_sha256": "64d23feb0e6264a963f40ea75953f8076905a6860062fbcb51c35a0625d18ee9",
+      "time": "2026-12-13T07:30:00Z",
+      "attempt": "R001",
+      "adopted": true
+    }
+  ]
+}
