@@ -2447,7 +2447,7 @@
       "boundary": "不鼓励在高风险活动越级，挑战需有适当指导",
       "difference": "以本题的问题→判断关系与全库复核；具体场景只作载体，采用时须记录实际近义对比与新增认识，不以换物或加毛选标签代替去重。",
       "source": "04_主题稿/续批50篇成长主题_吸引力升级.md",
-      "status": "draft_available",
+      "status": "candidate_unpublished",
       "batch_id": "B03-20261211-RETENTION",
       "opening_seed": [
         "成绩墙上全是胜场，他却不敢碰新器材",
@@ -2457,7 +2457,9 @@
       "payoff": "下一次练习先确认：今天要证明什么，还是学会什么",
       "visual_seed": "平衡板安全体验馆→软垫练习区→成绩展示区",
       "physical_risks": "低位器材有扶栏和软垫，不画高处平衡",
-      "production_review_status": "not_started"
+      "production_review_status": "not_started",
+      "claimed_by": "muse",
+      "work_id": "HXM-CLOUD-DOT-092"
     },
     {
       "id": "DOT-093",
@@ -4460,6 +4462,37 @@
           "长椅独坐沉思",
           "窗边捧手机平静打字",
           "傍晚提水散步收束"
+        ]
+      }
+    },
+    {
+      "id": "HXM-CLOUD-DOT-092",
+      "topic_id": "DOT-092",
+      "title": "每次都选能赢的局，我越来越不敢学新的",
+      "path": "04_每日创作/2026-12-13/HXM-CLOUD-DOT-092",
+      "status": "candidate_unpublished",
+      "published": false,
+      "visual_world": {
+        "world_key": "balance-board-safety-gym",
+        "event_key": "winning-streak-avoids-new-board",
+        "primary_setting": "平衡板安全体验馆成绩展示区与软垫练习区",
+        "core_props": [
+          "无字奖牌成绩墙",
+          "低矮熟悉平衡木",
+          "低位晃动平衡板",
+          "两侧扶栏与软垫",
+          "空白记录板"
+        ],
+        "composition_signatures": [
+          "成绩墙前绕开新板",
+          "低木张臂稳步",
+          "软垫边背手看板",
+          "教练摊手发问",
+          "扶栏声明新手",
+          "握栏晃动教练指脚",
+          "分脚站稳记录调整",
+          "摆手拒绝高台",
+          "成绩墙与新板之间收束"
         ]
       }
     }

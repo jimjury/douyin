@@ -1,0 +1,150 @@
+{
+  "status": "passed",
+  "actual_images_viewed": true,
+  "plan_sha256": "22c67f80a2dc5cfed9de6aa1acf75690e1097a002a5fed73ef09a184c850bbfd",
+  "manifest_sha256": "11cee6006872ff4d08eb742cd552dbe6f2b6da9c6b3470154823dcb4df9d7216",
+  "pages": [
+    {
+      "page": 1,
+      "sha256": "ae6a1cc0f768113e64ba4a31886794a8834dc7a36e371fc1d5b747e3e553a1bd",
+      "observation": "青年侧身绕开蓝垫上的黑色新板，背景整墙无字奖牌，心虚瞥向板",
+      "physical_evidence": "双脚在地板步行支撑，扶栏与板在软垫上，奖牌无伪文字"
+    },
+    {
+      "page": 2,
+      "sha256": "c7c7cae35b3cae2e03465c60e7096ef60e5c9ef8283027b3618ce578d3c83bd8",
+      "observation": "青年张臂在低木上稳步行走，自信微笑，奖牌墙在背景",
+      "physical_evidence": "双脚完整踩在低木面，低木在蓝垫上，支撑清楚"
+    },
+    {
+      "page": 3,
+      "sha256": "07db86d5aa5653608b8c031fb7b37d7ff1be84be19037a50cd78b29747b552d3",
+      "observation": "青年双手背在身后低头看新板，犹豫不伸手",
+      "physical_evidence": "双脚平放地板，未触碰板与扶栏，板静止在垫上"
+    },
+    {
+      "page": 4,
+      "sha256": "0c2aa3462b0b8eb36b476ace040089462e175a128af92ef03b503633fb5202b5",
+      "observation": "教练摊开手掌发问，青年认真听，新板在两人之间",
+      "physical_evidence": "两人站立支撑完整，无人站在板上，视线相对"
+    },
+    {
+      "page": 5,
+      "sha256": "298c0fbcd03b37f0da02b91dc56ebcbe972e92f592c7cedcbaf24a6ba5849ffb",
+      "observation": "青年一手扶栏一手按胸口说明，教练点头倾听",
+      "physical_evidence": "扶栏接触真实，双脚在地面，板在垫上未被踩"
+    },
+    {
+      "page": 6,
+      "sha256": "0a9d52f23216ecefbdbd3dda3cf53f8b23935e003783ecbdc9cdfeabde244372",
+      "observation": "青年双脚并拢站在倾斜晃动的板上紧握双栏，教练蹲下指向他的脚",
+      "physical_evidence": "双手握栏、双脚踩板面，板倾斜在蓝垫上，教练蹲姿支撑完整"
+    },
+    {
+      "page": 7,
+      "sha256": "d78a59f256b87e851918e00c059e300467db633d4c9930b277a1b4f525853de7",
+      "observation": "青年双脚分开站在近水平的板上轻扶栏微笑，教练拿空白记录板记调整",
+      "physical_evidence": "脚位分开与第6页形成调整对照，记录板无伪文字"
+    },
+    {
+      "page": 8,
+      "sha256": "f226a0afc0c8dfa793689d291873b5b2c3fccbc485724108bd0dd8024ea6a3c7",
+      "observation": "青年抬掌拒绝左侧较高的空平台，教练点头指向低位新板",
+      "physical_evidence": "高台无人且有栏杆，两人双脚在垫面与地面，支撑清楚"
+    },
+    {
+      "page": 9,
+      "sha256": "45564f1acd5474417c5a3007e7f9a822b2c92d3d473ce497dae9fba7f259fb59",
+      "observation": "傍晚青年放松站在奖牌墙与新板之间，手轻搭扶栏微笑看板",
+      "physical_evidence": "双脚平放地板，手与扶栏接触，横图整幅适配关键物未裁切"
+    }
+  ],
+  "transitions": [
+    {
+      "from": 1,
+      "to": 2,
+      "observation": "由绕开新板转到熟悉低木稳走，同一青年与奖牌墙延续"
+    },
+    {
+      "from": 2,
+      "to": 3,
+      "observation": "由低木自信转到新板前背手犹豫，展示与退缩对照"
+    },
+    {
+      "from": 3,
+      "to": 4,
+      "observation": "教练入场发问，场景与新板位置延续"
+    },
+    {
+      "from": 4,
+      "to": 5,
+      "observation": "由教练提问转到青年按胸口声明新手"
+    },
+    {
+      "from": 5,
+      "to": 6,
+      "observation": "由声明转到真正站上倾斜晃动的板"
+    },
+    {
+      "from": 6,
+      "to": 7,
+      "observation": "由双脚并拢晃动转到分脚站稳，调整可见"
+    },
+    {
+      "from": 7,
+      "to": 8,
+      "observation": "由站稳转到拒绝更高空平台，难度边界落地"
+    },
+    {
+      "from": 8,
+      "to": 9,
+      "observation": "由拒绝高台转到傍晚奖牌墙与新板之间收束"
+    }
+  ],
+  "criteria": {
+    "depth": {
+      "status": "passed",
+      "evidence": "前3页给出全胜绕板、熟悉环节维护形象、怕不熟被看见的证据，中段证明与学会区分及声明新手换脚位调整，第8页难度边界防止把挑战讲成逞强"
+    },
+    "hook": {
+      "status": "passed",
+      "evidence": "首图奖牌墙与绕开新板同框，胜绩与回避反差立即成立"
+    },
+    "payoff": {
+      "status": "passed",
+      "evidence": "末页傍晚站在奖牌墙与新板之间兑现练习前先问证明还是学会，与首图绕板对照"
+    },
+    "anatomy": {
+      "status": "passed",
+      "evidence": "逐页实看脸、手与四肢朝向；扶栏、按胸口、摊掌、指脚位、抬掌拒绝均正确，无多手"
+    },
+    "physical": {
+      "status": "passed",
+      "evidence": "低木行走、板上晃动与站稳均有脚面支撑和扶栏接触，软垫在下，无高处平衡"
+    },
+    "continuity": {
+      "status": "passed",
+      "evidence": "主角衣着发型全篇一致，教练马尾灰外套一致，黑板蓝垫双扶栏与奖牌墙全篇延续"
+    },
+    "typography": {
+      "status": "passed",
+      "evidence": "9页文案逐字核对无误，排字完整无裁切，末行青绿强调"
+    },
+    "novelty": {
+      "status": "passed",
+      "evidence": "平衡板体验馆成绩墙、软垫、低木与晃动板区别于最近5期厨房、阳台、露台、报名廊步道"
+    }
+  },
+  "defects": [
+    {
+      "id": "D1",
+      "page": 1,
+      "description": "第1、2、9页横图整幅适配后下方留白较多",
+      "status": "closed",
+      "resolution": "终审实看关键人物、奖牌墙与新板均未裁切，定性非硬伤"
+    }
+  ],
+  "platform_preview": "pending",
+  "music_audition": "pending",
+  "published": false
+}
