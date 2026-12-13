@@ -1,0 +1,134 @@
+{
+  "status": "passed",
+  "actual_images_viewed": true,
+  "reviewed_at_utc": "2026-12-12T08:59:51.876504+00:00",
+  "plan_sha256": "e1c0b16229667a5a20f115062dc8e4c42b5e24d2ee48b26db302befc5c2d84fa",
+  "manifest_sha256": "b5a4cb79029fd05638e666b3d83e1f18e731eaf56189dfb13cbed25d78aaec3a",
+  "pages": [
+    {
+      "page": 1,
+      "sha256": "a210a4ece9ed24496320a0dc36a5e012c0e8e483ba93bb23ebea7952140e663b",
+      "observation": "灰毡左恰三开口，一大两小；浅木出口板右恰两闭口，各有一个米白贴。总五封和字幕一致。",
+      "physical_evidence": "纸和两垫均实落灰青台，开放三角盖露深色内面、无额外封口痕。"
+    },
+    {
+      "page": 2,
+      "sha256": "17870ea41a3701debeeda34e452c196b47e137d6e88dc567f334ed78e543b552",
+      "observation": "主角两掌分别折一张未折完的淡紫纸，图像只讲折页快不讲多产。",
+      "physical_evidence": "纸贴灰桌，手压到纸面有柔阴，明亮窗光不掩盖纸纹。"
+    },
+    {
+      "page": 3,
+      "sha256": "a5829582a2f1477482ff070a0c7f77dbcdc5b099ad208a184c07a7bbeae626dc",
+      "observation": "三开仍在同毡，不分规格；右垫上是两种大小的圆贴，不将物料圆贴算交付信。",
+      "physical_evidence": "贴条被浅灰纸套承接，米贴集中支撑; 三信右大左两小。"
+    },
+    {
+      "page": 4,
+      "sha256": "c30de13950b6914c07af12a4b19700a1da4e5f426f4b3405afc4312c85a735fe",
+      "observation": "不同斜角同一五封，三在上左灰毡、两在下右出口板，口变没变可以复数。",
+      "physical_evidence": "浅木板落桌，两闭口盖前端各有偏中央圆贴；灰毡三口折片未合，保留。"
+    },
+    {
+      "page": 5,
+      "sha256": "a9b2d1527512f544b7d58f05daacf41dd1fdbdf8c67f0729592476f855d6c5db",
+      "observation": "两托分大/小，左二开右一大开，黄色袖的一手扶右托顶部边沿，准备交接。",
+      "physical_evidence": "手指未穿过托沿，三件有轻柔投影、托盘厚度均贴桌。"
+    },
+    {
+      "page": 6,
+      "sha256": "d183231caf8225601bd6c9943edae7a1f4b4bca619ccf234932db67e5d3d2edb",
+      "observation": "还是左两小、右一大，三封全部闭合，各贴一个米白圆。没有暗示其他批已经测过。",
+      "physical_evidence": "两浅托分开、每件都有台面支撑，三贴坐在原盖边。"
+    },
+    {
+      "page": 7,
+      "sha256": "e106182ef5c6598c8220b74909a1a9f91165761e642d5cf4aad39dc2868d41e8",
+      "observation": "出处是浅麻板两摞高低不同的素纸和一蓝索引条，不再拍封信。",
+      "physical_evidence": "阅档板下方有实木斜撑，纸叠四边自然承压。"
+    },
+    {
+      "page": 8,
+      "sha256": "bcab52525808af91004e54d054dd1abaf058dc4510970391bb7a9c1607617a30",
+      "observation": "组稿迁移的新环境，右上高台独一页，前台另有一摞未审薄稿；无真实文字及披露。",
+      "physical_evidence": "一页平靠抬高工作台，整摞在低台，两个状态分开。"
+    }
+  ],
+  "transitions": [
+    {
+      "from": 1,
+      "to": 2,
+      "observation": "五封状态开场后回到折纸一步，留薄紫纸同质看见局部顺畅。"
+    },
+    {
+      "from": 2,
+      "to": 3,
+      "observation": "切封条端后回到已折好的三封，两类规格同毡需要分。"
+    },
+    {
+      "from": 3,
+      "to": 4,
+      "observation": "贴条细节转同轮全量，三开放/两封出，不把暂存加工纸错算。"
+    },
+    {
+      "from": 4,
+      "to": 5,
+      "observation": "三待件按规格转到两托保持两个小一大，原两出件在画外没有记作试封。"
+    },
+    {
+      "from": 5,
+      "to": 6,
+      "observation": "左双小右一大开盖均改闭盖一圆贴，不额外添加完成数或批量。"
+    },
+    {
+      "from": 6,
+      "to": 7,
+      "observation": "灰青封信台结束，转浅麻架两摞讲原著条件，不作为原著插图。"
+    },
+    {
+      "from": 7,
+      "to": 8,
+      "observation": "转新高交稿口，将折完/出件区别迁移提交/审核，未展示真文稿。"
+    }
+  ],
+  "criteria": {
+    "depth": {
+      "status": "passed",
+      "evidence": "同一批五封分两成三留的状态，定位分类重复而不把折法说成坏。"
+    },
+    "hook": {
+      "status": "passed",
+      "evidence": "实有五封的覆盖加开盖/闭盖状态，三页内给重复分拣的原因。"
+    },
+    "payoff": {
+      "status": "passed",
+      "evidence": "试后三封同规不再重分，截在小样，保留批量未核结论。"
+    },
+    "anatomy": {
+      "status": "passed",
+      "evidence": "主角完整双臂压纸页和局部单手扶托页均实际核方向及接触。"
+    },
+    "physical": {
+      "status": "passed",
+      "evidence": "五封、三封、三贴及两种托盘的实际摆放与量完全一致。"
+    },
+    "continuity": {
+      "status": "passed",
+      "evidence": "原信封紫色及大小位置延续，同一轮开与闭明确变化。"
+    },
+    "typography": {
+      "status": "passed",
+      "evidence": "八页字不遮图，首部数字均写为文案无AI元素，底签安全。"
+    },
+    "novelty": {
+      "status": "passed",
+      "evidence": "同轮局部与最终交付状态不同，区别阶段调整以及两角色核对返还。"
+    }
+  },
+  "defects": [],
+  "douyin_preview": "pending",
+  "phone_feed_check": "pending",
+  "audio_listening_and_license": "pending",
+  "ai_label_check": "pending",
+  "published": false
+}

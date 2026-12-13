@@ -1,0 +1,29 @@
+{
+  "page": 4,
+  "attempt": "R004",
+  "tool": "image_gen.imagegen",
+  "prompt": "One square wordless colored-pencil editorial story illustration, clean charcoal pencil lines and visible soft matte pencil grain on warm ivory paper. Consistent Chinese young adult cartoon, exact commissioned reference identity where character appears: 3–3.5 head short build, black wavy C curl, oval dark eyes, ochre mustard rib-knit collar crew sweatshirt, thin ivory inner collar, deep teal straight cuffed trousers, ivory canvas sneakers with dark teal toes and laces. Real balance and contact; no text, signs, digits, glyphs, watermark, border or prose; page text will be typeset independently. Fictional modern library workshop. No human. Use second attachment as same specific room reference (plum half-round window left, apricot tile same, blond wood table and triangular apricot mat at left; same blond table and square dark plum mat at right below vertical slats). Remove person entirely. This is a clean illustrative two-position comparison, not a photo or split screen. Slightly tighter horizontally centered view to focus on two tables; above each mat sits one horizontally lying ivory study slip of identical size and position, with only three abstract gray lines, no real characters. The duplicate drawings represent one slip being moved across views, not two separate objects in the story. Left full sun patch casts believable shadow while right is dimmer but not black, no lamps, no extra props, no text. Try a lower horizontal camera so tables feel grounded and their tops still readable.",
+  "input_refs": [
+    {
+      "path": "09_系列/毛选解读_卡通青年/02_资产/人物/CHAR-XIAOHE-CARTOON-V1/reference.png",
+      "sha256": "ef04419f6c26081269bc72eb954b0fd40f24e4783cbc42e46c7b3e7d9794381f"
+    },
+    {
+      "path": "04_每日创作/2026-12-11/HXM-CLOUD-MAO-DOT-004/raw/01.png",
+      "sha256": "df923e1d44bcf4047a612f10d839efb270f9ce17e1e8eae5e4f11c9215e226ea"
+    }
+  ],
+  "model": null,
+  "seed": null,
+  "task_id": null,
+  "called_at_utc": "2026-12-11T07:36:29.943Z",
+  "adopted": true,
+  "result": "output_received",
+  "output_path": "runs/R004/04-output.png",
+  "output_sha256": "b23175d112bc9bd42a1fca6a7a5fa6ce3b2c57b5c582b1035aa2b9c35efaf7b9",
+  "output_pixel_size": [
+    1254,
+    1254
+  ],
+  "first_preview_observation": "同地点交叉核对: 暗梅窗、左杏三角、右紫方、木竖条均一致，两白卡是同一试读物的两个状态画法。"
+}

@@ -1,0 +1,134 @@
+{
+  "status": "passed",
+  "actual_images_viewed": true,
+  "reviewed_at_utc": "2026-12-12T09:08:02.906467+00:00",
+  "plan_sha256": "c34fd3a18e099e3377581b5522c91be2775f94e7f150f8e3db4d065939f43638",
+  "manifest_sha256": "438acc981096c99149b217e457c8f9d753095ecae1b6837ab0f271aadff7da63",
+  "pages": [
+    {
+      "page": 1,
+      "sha256": "de22f23d7cd5f2bb4f2b557ffea376c82659874653840682d0f1c7cc714bec7f",
+      "observation": "冷灰截角和略暖灰圆角在同一琥珀灯下，主角眼与手分开不遮；字没有盖掉灰差。",
+      "physical_evidence": "重底灯和两纸都着台，灯杆好端实接底座，暖光照在纸周。"
+    },
+    {
+      "page": 2,
+      "sha256": "48b7a5a9e19712c5bfba1063f54059684334bcd72ec7491307153056beb12a41",
+      "observation": "蓝灯单一冷光区下恰四个卡，四片都能数，灰描方向一致，印象不是不同条件。",
+      "physical_evidence": "灯杆和圆座完整，卡都平靠台面，预算没有画成人们反复被记录。"
+    },
+    {
+      "page": 3,
+      "sha256": "97118f22d4ea036bfa57f58d851b67720a348f4ad59b4a93c0ef2392d9e35715",
+      "observation": "左托一叠浅纸边、右盘显空底，在冷暖光之间保留同次练量未覆盖暖的对照。",
+      "physical_evidence": "实物两托都有底边和软影，暖右侧完全空，没有空白铺片。"
+    },
+    {
+      "page": 4,
+      "sha256": "bd9eff68faae52e2d99923b519b7743e1840e879a81fd0c2b9a6d68aad073dc8",
+      "observation": "两个视区复现同一缺角/圆角灰对，左冷右暖，每区下方两张浅卡，总四。",
+      "physical_evidence": "纸边及淡灰柔影同蓝台，细白竖缝只分取景，没有第三种光或第三对样。"
+    },
+    {
+      "page": 5,
+      "sha256": "3a13b01131e7638cfd2d70bbea68cd124c52902778f7c1c54f40dff11079b993",
+      "observation": "主角双手分开看暖判，原对在桌左，新对直角小托在右；同纹的辨别难点通过颜色画得近。",
+      "physical_evidence": "左手停在原对前未碰样，右手按新托外缘，灯底圆稳，样无重叠。"
+    },
+    {
+      "page": 6,
+      "sha256": "f442e49fec3a9b4bbf7d201c29d1d62a0aece0c67cc4ad014c5a2e3c8de50d32",
+      "observation": "暖光重心在新对，两纹虽不同而暖光下仍近似；后备原对仍保持斜缺/圆边，两个小夹无结果判断。",
+      "physical_evidence": "新盘、旧盘和两个空记号卡分开落桌，琥珀罩有明确弯杆支撑。"
+    },
+    {
+      "page": 7,
+      "sha256": "bbb4e5ea8ad7aeb764fbda7c0739b41a4916ded8e08f9162199d641a49d141db",
+      "observation": "深梅墙透明框中只一张无字厚纸，右无色样和灯，不把借论解释画成原著。",
+      "physical_evidence": "可见透明框后壁方向，纸从内浅接边支撑，上挂点真实。"
+    },
+    {
+      "page": 8,
+      "sha256": "01d7fe3d85d39e3824ea31a76d98a70dc55430ded0263ab1ad7c1456b0c44a73",
+      "observation": "耳罩与弧形头梁正立在案，两块错宽图形标记无字，听力明示不只是数量。",
+      "physical_evidence": "两个罩与台面有接触阴影，射线示意条平置可分。"
+    }
+  ],
+  "transitions": [
+    {
+      "from": 1,
+      "to": 2,
+      "observation": "从暖灯下错误回看冷灯四卡，同一配色台，且只记录旧条件。"
+    },
+    {
+      "from": 2,
+      "to": 3,
+      "observation": "四张复述在冷蓝一侧叠放，使暖区空白可辨；不添加同类额外样本。"
+    },
+    {
+      "from": 3,
+      "to": 4,
+      "observation": "左冷右暖转相同样对在两个光下各两观察卡，同轮四次保持。"
+    },
+    {
+      "from": 4,
+      "to": 5,
+      "observation": "冷暖复比之后只选暖池观察新对，旧斜角与圆角留在左侧不换身份。"
+    },
+    {
+      "from": 5,
+      "to": 6,
+      "observation": "退出人物后把新对留暖池、旧对分开放；新纹理与旧角形仍可区分，承认仍混。"
+    },
+    {
+      "from": 6,
+      "to": 7,
+      "observation": "用深梅墙转原著出处，实验证据不冒称先验保证。"
+    },
+    {
+      "from": 7,
+      "to": 8,
+      "observation": "去独立耳机桌的两个音纹，迁移条件变化而不是比耳机轮数。"
+    }
+  ],
+  "criteria": {
+    "depth": {
+      "status": "passed",
+      "evidence": "同四次改变覆盖，两种光下同一对，加新对象还可能认错。"
+    },
+    "hook": {
+      "status": "passed",
+      "evidence": "先变暖灯就失败，不用加次数作第一处建议。"
+    },
+    "payoff": {
+      "status": "passed",
+      "evidence": "读者能说清下一轮补哪个条件，别把覆盖变化当必然分辨准确。"
+    },
+    "anatomy": {
+      "status": "passed",
+      "evidence": "第1和第5页手扶位置和视线实看，两人像同一个角色且不向镜头。"
+    },
+    "physical": {
+      "status": "passed",
+      "evidence": "灯座够稳、样盘和纸不浮空，具体冷暖对象和记录数有支点。"
+    },
+    "continuity": {
+      "status": "passed",
+      "evidence": "原样斜角圆角不变，双光四片小记录一致，新样另有边与纹。"
+    },
+    "typography": {
+      "status": "passed",
+      "evidence": "八张图首三行及下部签均在安全边内，未挡证据。"
+    },
+    "novelty": {
+      "status": "passed",
+      "evidence": "控制轮数和换条件以及新样复核，不是同轮产出指标或不同任务取舍。"
+    }
+  },
+  "defects": [],
+  "douyin_preview": "pending",
+  "phone_feed_check": "pending",
+  "audio_listening_and_license": "pending",
+  "ai_label_check": "pending",
+  "published": false
+}

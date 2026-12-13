@@ -1,0 +1,25 @@
+{
+  "page": 1,
+  "attempt": "R001",
+  "tool": "image_gen.imagegen",
+  "prompt": "Original square 1:1 high-quality warm colored-pencil editorial illustration, full bleed. Keep genuine exact attached adult short-body boyish male character, age 23, black C-shaped forelock, ochre crew sweatshirt no hood, cream collar, dark teal cuffed pants and cream teal-toe shoes. A completely NEW powder-blue window alcove with pale birch short window bench, soft glass natural light. One open hinged window visibly ajar, no people outside. At left-middle on the bench EXACTLY TWO small paper windmills: green LEFT one spins freely indicated by a few unobtrusive tiny curved motion lines; apricot RIGHT one is still with sharp paper blades. Each has own narrow paper stem and solid low light-gray weighted paper base fully resting on bench. At far RIGHT, youth stands with complete soles visible grounded on gray maple floor, bends and looks down and left at the two toys, hands comfortably lowered in front or at sides without touching bench or toys, legs aligned. Same fan size and simple blade design, don't duplicate stems or toys. Simple light tactile composition, no readable writing, glyph, number, watermark, or border.",
+  "input_refs": [
+    {
+      "path": "09_系列/毛选解读_卡通青年/02_资产/人物/CHAR-XIAOHE-CARTOON-V1/reference.png",
+      "sha256": "ef04419f6c26081269bc72eb954b0fd40f24e4783cbc42e46c7b3e7d9794381f"
+    }
+  ],
+  "model": null,
+  "seed": null,
+  "task_id": null,
+  "called_at_utc": "2026-12-12T03:29:28.000Z",
+  "adopted": true,
+  "result": "output_received",
+  "output_path": "runs/R001/01-output.png",
+  "output_sha256": "a6d5d6624b150f72c4548336df3a6410c0e8c89488e2f40be41e457e66f890c2",
+  "output_pixel_size": [
+    1254,
+    1254
+  ],
+  "first_preview_observation": "两色玩具并列，绿左有两组弧线、杏右无；人物双足落地，双手靠腿，不在推玩具。"
+}

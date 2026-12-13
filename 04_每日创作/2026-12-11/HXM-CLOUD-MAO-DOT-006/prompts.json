@@ -1,0 +1,217 @@
+{
+  "format": "adopted_native_imagegen_calls",
+  "pages": [
+    {
+      "page": 1,
+      "attempt": "R002",
+      "tool": "image_gen.imagegen",
+      "prompt": "Use case: illustration-story. Create ONE square crop full-bleed colored-pencil editorial illustration without lettering (no captions, labels, digits, borders or watermark). Exact character identity from supplied square reference: youthful adult male short 3–3.5-head cartoon, black heavy C curled forelock and round black eyes with peach blush, ochre ribbed crew-neck sweatshirt and fine cream collar, deep teal clean cuffed trousers, ivory low-top laced shoes with deep teal toes; no backpack, hood, logo, jacket or accessories. Keep pencil-grain texture and restrained calm shading, correct anatomy. Scene: a small fictional event check-in hall with a muted dusty rose plaster wall, a low band of warm birch wainscot and EXACTLY two narrow vertical skylike powder-blue windows on the upper right. Pale dry gray speckle concrete floor. In the right half, one waist-low blonde rectangular wood reception table on visible straight stable legs. On the table there are ONLY two objects: one closed slim blue-black roster booklet and one unmistakably EMPTY shallow rectangular honey-yellow tray with a rim and visible bare bottom. No name badges, box, keys, other people or possessions. Left half shows the main character standing whole-body, both ivory shoes clearly planted on dry floor, knees and chest and hips angled gently to the right, head looking down at the empty tray with a slightly puzzled expression, his two unoccupied natural hands relaxed low at his sides. He is not pointing or talking. Mild low-three-quarter viewpoint, floor around the feet and the table edges visible, human not hidden behind furniture, two subjects balanced; tray empty and easily read within the image at phone size. Clean colored-pencil line, warm natural daylight, believable weight and contact, no extra letters, no multiple panels. This is original fictional event artwork.",
+      "input_refs": [
+        {
+          "path": "09_系列/毛选解读_卡通青年/02_资产/人物/CHAR-XIAOHE-CARTOON-V1/reference.png",
+          "sha256": "ef04419f6c26081269bc72eb954b0fd40f24e4783cbc42e46c7b3e7d9794381f"
+        }
+      ],
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "called_at_utc": "2026-12-11T11:35:24.105Z",
+      "adopted": true,
+      "result": "output_received",
+      "output_path": "runs/R002/01-output.png",
+      "output_sha256": "cf424b4784bba4399531870f18ca37911e903679dc10686d1136a749149ca464",
+      "output_pixel_size": [
+        1254,
+        1254
+      ],
+      "first_preview_observation": "两条蓝窗、低木墙板、空黄盘和闭合蓝黑册齐；脚跟和前掌均落在灰地，双手空，视线向托盘。"
+    },
+    {
+      "page": 2,
+      "attempt": "R002",
+      "tool": "image_gen.imagegen",
+      "prompt": "Use case: illustration-story. One square, full-bleed muted colored-pencil editorial illustration, soft pencil-grain paper texture, warm off-white balance and crisp details at mobile size. No words or numbers, logo, watermark, panel labels, or pasted reference. Everything visually supported. Keep deliberate negative space without shrinking the clue. Original, fictional everyday scene.\nThe supplied character sheet is the actual identity reference. New pose, same adult in 3 to 3.5 heads, heavy black C-shaped forelock, round black eyes, light cheek blush, ochre ribbed crewneck and pale undershirt collar, deep teal cuffed trousers, cream low-tops with teal caps, no backpack, no hood, no accessories. Preserve human joints, left and right hands, grounded soles. Where no actor is requested, the sheet is a texture/art-direction reference only; absolutely no body, face or clothing.\nRoom A: dusty rose plaster, a low band of birch wainscot and two powder-blue slit windows upper right; speckled light-gray dry floor. Rectangular blonde reception table with straight legs; honey-yellow shallow rectangular tray; slim blue-black roster; mist-blue paper box with one oval handhold. The colleague is an adult woman with black short straight bob, muted slate-blue apron over a cream sweater, gray-brown trousers and pale flat shoes. One person per role, no other staff. Unrelated scenes have their own set design.\nReference #2 establishes the actual room, panel content, palette and furniture of page 1. Do not repeat its standing pose; draw the new sitting sequence.Camera: wide side angle at seated height.\nScene: Same check-in hall and figure identity as shot 1. Exactly two adults facing slightly toward each other, each on their own plain blonde wood stool with visibly supported seats; right side the still-empty honey-yellow tray on the grounded tabletop. The woman explains, opening her left palm naturally toward the hero, and her right hand rests on her own thigh. The hero listens, hands separately low on his own thighs. Four shoes in contact with the dry floor and neither figure leaning into the other. Eye lines meet. No box or cards yet.",
+      "input_refs": [
+        {
+          "path": "09_系列/毛选解读_卡通青年/02_资产/人物/CHAR-XIAOHE-CARTOON-V1/reference.png",
+          "sha256": "ef04419f6c26081269bc72eb954b0fd40f24e4783cbc42e46c7b3e7d9794381f"
+        },
+        {
+          "path": "04_每日创作/2026-12-11/HXM-CLOUD-MAO-DOT-006/raw/01.png",
+          "sha256": "cf424b4784bba4399531870f18ca37911e903679dc10686d1136a749149ca464"
+        }
+      ],
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "called_at_utc": "2026-12-11T11:36:12.647Z",
+      "adopted": true,
+      "result": "output_received",
+      "output_path": "runs/R002/02-output.png",
+      "output_sha256": "037960204bd0209b040062a476a63105d9fc16128d7b3135d1e89a12594f274c",
+      "output_pixel_size": [
+        1254,
+        1254
+      ],
+      "first_preview_observation": "两位各有一张浅木圆凳，四鞋可辨落地，女同伴一只手掌向上讲述、另一掌落腿；蓝黑本仍闭合、盘无牌。"
+    },
+    {
+      "page": 3,
+      "attempt": "R003",
+      "tool": "image_gen.imagegen",
+      "prompt": "Edit the supplied illustration. Remove the entire single illustrated person, including clothing, body, shoes and its shadow. Restore the light birch surface under it convincingly. Retain the original blue-black closed roster at left, mist-blue closed box with one visible small oval handhold plus two plain colored swatches (mauve, olive) grouped at right, all fully resting on the birch with their contact shadows. Center the two object groups as the only subjects, medium-wide deliberate gap; useful full view at mobile size, without leaving a huge empty hole. A static still-life entirely from above; no human, no human reflection, no symbol, label, digits or additional objects. Match the reference’s warm colored pencil grain and clean matte materials. Single square full bleed.",
+      "input_refs": [
+        {
+          "path": "04_每日创作/2026-12-11/HXM-CLOUD-MAO-DOT-006/runs/R002/03-output.png",
+          "sha256": "b94d4fd5131f56fea3c9e276a49ce2189d3cc850737e54ad0dd4b7ef57bdd2c2"
+        }
+      ],
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "called_at_utc": "2026-12-11T11:38:16.440Z",
+      "adopted": true,
+      "result": "output_received",
+      "output_path": "runs/R003/03-output.png",
+      "output_sha256": "ace94ebba2f5d7078eede8ec4daa86614c3d66454c3260929af9d4d46e57a63f",
+      "output_pixel_size": [
+        1254,
+        1254
+      ],
+      "first_preview_observation": "移除误入镜的人物后，左边册、右边闭雾蓝盒与两枚平放的粉灰和橄榄色样片互不遮挡。"
+    },
+    {
+      "page": 4,
+      "attempt": "R002",
+      "tool": "image_gen.imagegen",
+      "prompt": "One square, full-bleed muted colored-pencil editorial illustration, soft pencil-grain paper texture, warm off-white balance and crisp details at mobile size. No words or numbers, logo, watermark, panel labels, or pasted reference. Everything visually supported. Keep deliberate negative space without shrinking the clue. Original, fictional everyday scene.\nThe attached image defines only colored-pencil materials, the roster and box silhouettes. Replace the entire arrangement with this new object-only detail. Do not copy the objects as physical books or boxes; place their small illustrative silhouettes on the paper only. Two separate small flat paper receipt slips on light birch, ash-blue on the left, ecru on the right. Each is lightly held flat by one short plain wooden strip that touches paper; a restrained small roster silhouette on the left slip versus a small box silhouette on the right, no other graphic markings. No numbers, clock, checkmarks or dates. The photographed-looking close detail is deliberately an illustration, not a real signed receipt. One gentle light source. No extra documents. Camera: front-near detail, roughly 35 degrees above tabletop. No humans.",
+      "input_refs": [
+        {
+          "path": "04_每日创作/2026-12-11/HXM-CLOUD-MAO-DOT-006/runs/R003/03-output.png",
+          "sha256": "ace94ebba2f5d7078eede8ec4daa86614c3d66454c3260929af9d4d46e57a63f"
+        }
+      ],
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "called_at_utc": "2026-12-11T11:40:50.012Z",
+      "adopted": true,
+      "result": "output_received",
+      "output_path": "runs/R002/04-output.png",
+      "output_sha256": "64c899a9f3a1d70af22501b99b579b5209628b7ab23a38f59ea203dd96c0506e",
+      "output_pixel_size": [
+        1254,
+        1254
+      ],
+      "first_preview_observation": "两张纸质记录并排，压条有实际接触；蓝黑册和纸盒只是纸面上的图形，无伪数字。"
+    },
+    {
+      "page": 5,
+      "attempt": "R002",
+      "tool": "image_gen.imagegen",
+      "prompt": "One square, full-bleed muted colored-pencil editorial illustration, soft pencil-grain paper texture, warm off-white balance and crisp details at mobile size. No words or numbers, logo, watermark, panel labels, or pasted reference. Everything visually supported. Keep deliberate negative space without shrinking the clue. Original, fictional everyday scene.\nThe attached image is the exact reference for the closed blue-black booklet and mist-blue box, but now show the box open and remove both cloth swatches entirely. On light birch, one closed slim blue-black roster on left. To the right, one open mist-blue paper box, oval handhold visible, with exactly two plain pale-orange flat rectangle mock badges inside the box; its hinged lid visibly attached to the rear. One small honey-yellow tray empty in the bottom-right corner, near but clearly separate from the box. Wide clean gap between the roster and the box to indicate two phases. No floating items, hands, written text or arrows. Camera: oblique overhead still life. No humans.",
+      "input_refs": [
+        {
+          "path": "04_每日创作/2026-12-11/HXM-CLOUD-MAO-DOT-006/runs/R003/03-output.png",
+          "sha256": "ace94ebba2f5d7078eede8ec4daa86614c3d66454c3260929af9d4d46e57a63f"
+        }
+      ],
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "called_at_utc": "2026-12-11T11:40:50.012Z",
+      "adopted": true,
+      "result": "output_received",
+      "output_path": "runs/R002/05-output.png",
+      "output_sha256": "a019a2fb8ec52d5bd4b4823a05d7bab57b5ea50ee5e59b3ad54d091605322cf5",
+      "output_pixel_size": [
+        1254,
+        1254
+      ],
+      "first_preview_observation": "同册闭合、同盒掀盖，盒侧有椭圆孔，两张浅橙模拟牌承在盒底；右下空盘单独在桌面。"
+    },
+    {
+      "page": 6,
+      "attempt": "R003",
+      "tool": "image_gen.imagegen",
+      "prompt": "Edit image 2. Preserve these actual same two characters, their clothes, individual hand positions and actions, table and sole empty honey-yellow tray, open blue-black roster, dusty rose wall with precisely two blue slit windows; image 1 is exact hero identity. Change two details only. One: add one small visible charcoal horizontal oval carry-hole to the front of the closed mist-blue paper box above and between (not touching) the woman's supporting hands, same hole design as image 3. Two: shift the standing hero’s rear shoe slightly toward the left so both shoes and both soles are plainly visible and supported on the gray dry floor rather than intersecting the near table leg. Adjust the knee above that shoe just enough to keep the stance anatomically plausible, do not change upper body. No new box nor text. Keep same square framing, colored-pencil grain, scene geometry and actual natural grounded poses.",
+      "input_refs": [
+        {
+          "path": "09_系列/毛选解读_卡通青年/02_资产/人物/CHAR-XIAOHE-CARTOON-V1/reference.png",
+          "sha256": "ef04419f6c26081269bc72eb954b0fd40f24e4783cbc42e46c7b3e7d9794381f"
+        },
+        {
+          "path": "04_每日创作/2026-12-11/HXM-CLOUD-MAO-DOT-006/runs/R002/06-output.png",
+          "sha256": "da4656a8e558627512399a4fee64c8a8b69ca04218ccbe518d565a71e679c250"
+        },
+        {
+          "path": "04_每日创作/2026-12-11/HXM-CLOUD-MAO-DOT-006/runs/R003/03-output.png",
+          "sha256": "ace94ebba2f5d7078eede8ec4daa86614c3d66454c3260929af9d4d46e57a63f"
+        }
+      ],
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "called_at_utc": "2026-12-11T11:40:50.012Z",
+      "adopted": true,
+      "result": "output_received",
+      "output_path": "runs/R003/06-output.png",
+      "output_sha256": "16e53190eb374c07a07cb6cef3c63a14bd4ce45b712959b3c6db0c8598a3c7cf",
+      "output_pixel_size": [
+        1254,
+        1254
+      ],
+      "first_preview_observation": "盒侧椭圆孔已补且漂浮疑虑消除；双手承盒底，主角两脚贴地、一脚局部被前景桌腿挡住但鞋头和鞋后及踝的着地线可见；一手落册、一手落桌。"
+    },
+    {
+      "page": 7,
+      "attempt": "R002",
+      "tool": "image_gen.imagegen",
+      "prompt": "One square, full-bleed muted colored-pencil editorial illustration, soft pencil-grain paper texture, warm off-white balance and crisp details at mobile size. No words or numbers, logo, watermark, panel labels, or pasted reference. Everything visually supported. Keep deliberate negative space without shrinking the clue. Original, fictional everyday scene.\nThe attached still life is an art texture reference only, not layout or objects. New distinct still life. Only a thin open ivory blank book and one detached plain charcoal paper clip resting on a slate-blue cloth-covered reading table. Pale rose diffuse window light. Clear book spine, pages supported, no printed cover title and no historical actors, seal, institution, artifacts claimed as authentic, or meeting props. Not the pink check-in hall. Camera: close independent editorial still life, low side and soft focus behind. Lay flat on bare dark slate-blue cloth; no stand or metal rest at all. Ivory blank pages no print. No people.",
+      "input_refs": [
+        {
+          "path": "04_每日创作/2026-12-11/HXM-CLOUD-MAO-DOT-005/raw/07.png",
+          "sha256": "6f6e1cb49df205a7e9ff59b866ec5f985145e5fca797af68dde2f5f6d62dab3f"
+        }
+      ],
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "called_at_utc": "2026-12-11T11:40:50.012Z",
+      "adopted": true,
+      "result": "output_received",
+      "output_path": "runs/R002/07-output.png",
+      "output_sha256": "12356478c2a3c285edd09c4d28357167675a680694730e3f46fae2789fb144cd",
+      "output_pixel_size": [
+        1254,
+        1254
+      ],
+      "first_preview_observation": "米色书页无字、书脊和纸夹直接落深蓝布面，独立出处意象；没有前一篇的金属台架。"
+    },
+    {
+      "page": 8,
+      "attempt": "R003",
+      "tool": "image_gen.imagegen",
+      "prompt": "Edit the supplied illustration: fully remove the crouching person, all their shadow, hair, limbs and clothing. Continue the wall and dry warm terrazzo floor naturally where they were. The three upright books should be stably sitting inside the single green fluted open crate, untouched and anonymous. Reframe the crate as the main focus just left of center and retain the low separate gray wooden stand to its right with one blank appointment card on top. Keep the sand-brown window trim and warm sunlit colored-pencil look, no new props and no text. Combine an uncluttered image with clear tangible floor contact under both objects. Entirely without people, hands, silhouette, reflection or human figure. Square full bleed.",
+      "input_refs": [
+        {
+          "path": "04_每日创作/2026-12-11/HXM-CLOUD-MAO-DOT-006/runs/R002/08-output.png",
+          "sha256": "4f6e60cec0ab5747a486ec30736d31303b3396e2b73c9935263bbcf90619946a"
+        }
+      ],
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "called_at_utc": "2026-12-11T11:38:16.440Z",
+      "adopted": true,
+      "result": "output_received",
+      "output_path": "runs/R003/08-output.png",
+      "output_sha256": "c9b08a5ab257ef17d861f8c80b4c8dd773c9ed40c789dac5b274019b4e4c90fe",
+      "output_pixel_size": [
+        1254,
+        1254
+      ],
+      "first_preview_observation": "移除误入镜的人物，灰凳和绿竖纹书箱各自接地，三本书在箱内由底承托，预约卡贴凳面。"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "page": 6,
+  "attempt": "R002",
+  "tool": "image_gen.imagegen",
+  "prompt": "Use case: illustration-story. One square, full-bleed muted colored-pencil editorial illustration, soft pencil-grain paper texture, warm off-white balance and crisp details at mobile size. No words or numbers, logo, watermark, panel labels, or pasted reference. Everything visually supported. Keep deliberate negative space without shrinking the clue. Original, fictional everyday scene. The supplied character sheet is the actual identity reference. New pose, same adult in 3 to 3.5 heads, heavy black C-shaped forelock, round black eyes, light cheek blush, ochre ribbed crewneck and pale undershirt collar, deep teal cuffed trousers, cream low-tops with teal caps, no backpack, no hood, no accessories. Preserve human joints, left and right hands, grounded soles. Where no actor is requested, the sheet is a texture/art-direction reference only; absolutely no body, face or clothing.\nReference 1 is the hero's identity. Reference 2 is the actual P1 room and furniture. Reference 3 is the P2 short bob apron colleague, not a pose instruction. Use their physical traits and room colors as continuity assets. Keep the tray empty.\nCamera: wide standing eye-level three-quarter from the end of the table.\nScene: Same dusty rose hall, matching P1 same table and left-right room relationships seen from slightly different side, same honey-yellow tray and blue-black roster now open. Hero stands at his side, both soles planted, right hand naturally resting on the open roster's left leaf, left loosely supported by near table edge, gaze toward the leaf. Across the desk the same short-haired slate-blue-apron woman from P2 stands grounded, holding the same mist-blue badge box in both hands from beneath, close to her torso, one oval handhold visible, closed lid. A closed box meets the rehearsal timing; do not suggest that the arriving box is empty. Empty tray on table, no second box, no names, no physical handover, no hand attached to unrelated object. Keep both figures separated by table but not hide their legs.",
+  "input_refs": [
+    {
+      "path": "09_系列/毛选解读_卡通青年/02_资产/人物/CHAR-XIAOHE-CARTOON-V1/reference.png",
+      "sha256": "ef04419f6c26081269bc72eb954b0fd40f24e4783cbc42e46c7b3e7d9794381f"
+    },
+    {
+      "path": "04_每日创作/2026-12-11/HXM-CLOUD-MAO-DOT-006/raw/01.png",
+      "sha256": "cf424b4784bba4399531870f18ca37911e903679dc10686d1136a749149ca464"
+    },
+    {
+      "path": "04_每日创作/2026-12-11/HXM-CLOUD-MAO-DOT-006/runs/R002/02-output.png",
+      "sha256": "037960204bd0209b040062a476a63105d9fc16128d7b3135d1e89a12594f274c"
+    }
+  ],
+  "model": null,
+  "seed": null,
+  "task_id": null,
+  "called_at_utc": "2026-12-11T11:38:16.440Z",
+  "adopted": false,
+  "result": "output_received",
+  "output_path": "runs/R002/06-output.png",
+  "output_sha256": "da4656a8e558627512399a4fee64c8a8b69ca04218ccbe518d565a71e679c250",
+  "output_pixel_size": [
+    1254,
+    1254
+  ],
+  "first_preview_observation": "两人分工正确，但实物牌盒缺少闭盒侧面椭圆孔，无法和 P3/P5 充分对应；P6 返修。"
+}

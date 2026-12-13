@@ -1,0 +1,141 @@
+{
+  "status": "passed",
+  "actual_images_viewed": true,
+  "reviewed_at_utc": "2026-12-12T03:28:52.699527+00:00",
+  "plan_sha256": "3bc99d08d6957b481194681816b17cbc51e2de3a01c5cd45123c5be748d96b6e",
+  "manifest_sha256": "27107a2ba04c3a75084c7ecfa15cafdf7796851b7a1e11fdc7116c77854371a1",
+  "pages": [
+    {
+      "page": 1,
+      "sha256": "f91ccaeae25e1b64023999f265d6205b742385f73e15ab6eedd272b5a4ee540e",
+      "observation": "旧版蓝直箭头从杏色小机托槽出来，后面的空橄榄浅筐还未放新版。",
+      "physical_evidence": "右掌朝上等纸，纸仍有托槽受力，不由悬空掌接住。"
+    },
+    {
+      "page": 2,
+      "sha256": "e0303c7f35e90452e8896e98b1484b56569983cbe6da663a44419f2272b8ff70",
+      "observation": "左蓝双门闭合，右橙单入口照明，现场设定和旧箭头的差别可看懂。",
+      "physical_evidence": "台标位于左门外侧，没挤住门道；画里没有真实地点。"
+    },
+    {
+      "page": 3,
+      "sha256": "e1bd347ae6beee8bffc341b851a873fdaf29c924a507edf37798d8335be25cfe",
+      "observation": "白色模板盒前蓝直箭头，后压绿折向剪影；旧版仍是先被拿到的默认。",
+      "physical_evidence": "两个模板单独卡在白隔挡，木面托住盒与印机。"
+    },
+    {
+      "page": 4,
+      "sha256": "1ece91f515ce559f5d3fd27497236dc1f019ba9a9a434a57fab552c6bf614dd0",
+      "observation": "新版右转绿稿进橄榄浅筐，副本边缘可见；背后原印机保持在同工作台。",
+      "physical_evidence": "主角一手压筐边，一手放纸，木台承筐，两鞋接黄地。"
+    },
+    {
+      "page": 5,
+      "sha256": "962b86f5a6a9c2d5859c87a2d81ba1c7a1ec53170a9742e48cefb120796b0330",
+      "observation": "双格同厅；米衣背影持绿转纸向亮廊，灰褐衣带蓝直纸停在灰蓝门。",
+      "physical_evidence": "上格行走两鞋受力分别可辨，下格正站两脚落地，无人碰门禁。"
+    },
+    {
+      "page": 6,
+      "sha256": "7e5925a504c6c13e6c9c0e7d3c8c477ac26e2062a0522bcbbd0a1438a425159f",
+      "observation": "同一领用筐只为绿转新版，蓝直旧稿在右灰档盒，不把旧资料丢掉。",
+      "physical_evidence": "档盖沿盒后缘斜搭，盖底外露留读视；两盒和文件有各自实支撑。"
+    },
+    {
+      "page": 7,
+      "sha256": "7a0a172925d90bbc5d40ea100ac8f5056c4cc6e70e58f1ea3bcf9d100eafc749",
+      "observation": "米色线装空书在窗布间，出处说明从实践检验落到纸面产出。",
+      "physical_evidence": "书底压布，窗边结构与独立布台方向一致。"
+    },
+    {
+      "page": 8,
+      "sha256": "71256aab300e9610738264e8598a4eb72022dc98fd31c85d01678e08060d1b1a",
+      "observation": "湖蓝工位和无字消息泡对应原快捷答复，不展示任何名字、聊天数据及账户。",
+      "physical_evidence": "显示器有支柱和底座，键盘及空笔盒落台，视图角度合理。"
+    }
+  ],
+  "transitions": [
+    {
+      "from": 1,
+      "to": 2,
+      "observation": "失误打样切到实际现场，蓝正门与侧门外观清楚，先核不是凭空改。"
+    },
+    {
+      "from": 2,
+      "to": 3,
+      "observation": "从真实门位回到模板源，原蓝直和后方新绿与意图一致。"
+    },
+    {
+      "from": 3,
+      "to": 4,
+      "observation": "模板源的后置绿转变成两张试印，保留同色印机和筐。"
+    },
+    {
+      "from": 4,
+      "to": 5,
+      "observation": "试印绿页入厅成为上格，新旧对照使同一门的走向可复查。"
+    },
+    {
+      "from": 5,
+      "to": 6,
+      "observation": "从个体试走转真正领用源，两个箭头的身份保留，盒分开。"
+    },
+    {
+      "from": 6,
+      "to": 7,
+      "observation": "工作台转来源书页，正文不把档案作原著。"
+    },
+    {
+      "from": 7,
+      "to": 8,
+      "observation": "纸的默认发放迁移到键盘快捷回复，重点在哪个样板真正发出。"
+    }
+  ],
+  "criteria": {
+    "depth": {
+      "status": "passed",
+      "evidence": "第2、3页明确已经知道新信息，问题在旧默认继续打印。第4、5页小试没消除旧渠道，第6页换发放源。"
+    },
+    "hook": {
+      "status": "passed",
+      "evidence": "首屏说得明白、输出却错，对应一张看得见的蓝箭头。"
+    },
+    "payoff": {
+      "status": "passed",
+      "evidence": "并非只有收到新知识，需将答复中那一条真的默认替换。"
+    },
+    "anatomy": {
+      "status": "passed",
+      "evidence": "首屏、试印和两档背影均检查腕、伸手、鞋底及朝向，跟图示不冲突。"
+    },
+    "physical": {
+      "status": "passed",
+      "evidence": "纸不穿机，身体与台无错误重叠；访客脚和档盒盖支撑可从成图辨认。"
+    },
+    "continuity": {
+      "status": "passed",
+      "evidence": "蓝直旧与绿转新贯串模板、两回合及档；大厅左蓝右橘持续一致。"
+    },
+    "typography": {
+      "status": "passed",
+      "evidence": "八张1086×1448成图文字完全可读、三行层级统一，无内名和个人信息。"
+    },
+    "novelty": {
+      "status": "passed",
+      "evidence": "邮黄图书后勤窗口和双入口纸件与近篇三色印夹、两纸桥、紫纸牌区别明显。"
+    }
+  },
+  "defects": [
+    {
+      "page": 1,
+      "status": "closed",
+      "problem": "第一版视线偏上，不在错误的蓝纸处。",
+      "resolution": "R002未改手脚的支撑，确实低看来纸，八页实查通过。"
+    }
+  ],
+  "douyin_preview": "pending",
+  "phone_feed_check": "pending",
+  "audio_listening_and_license": "pending",
+  "ai_label_check": "pending",
+  "published": false
+}

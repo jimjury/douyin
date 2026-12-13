@@ -1,0 +1,95 @@
+{
+  "status": "passed",
+  "manifest_sha256": "d357fa62efbf15a5a7089f06546641402ef9e997b2581f69aae99ad32d8f398a",
+  "pages": [
+    {
+      "page": 1,
+      "sha256": "860b19f63a8e4582f1cdb3821bef3d80b6e3966a7eac0e1ba0f5a2cea709c16b",
+      "head_neck": "前廊里头向右前方自然转动，脸耳与圆领颈口相接。",
+      "shoulders_arms": "支撑臂斜至靛蓝凳，近膝的手臂从另一肩自然屈伸。",
+      "torso_pelvis": "臀部和大腿坐实厚凳面，上身微转但没有悬腰。",
+      "knees_feet": "两腿屈膝下垂，深青卷裤与两鞋无穿插。",
+      "ground_support": "凳脚与双鞋各压陶褐砖地，座面及地影连贯。",
+      "hand_object_contact": "一掌接凳、一手触膝前无字票；票卡没有浮离腿。",
+      "gaze_object_orientation": "目光朝前厅的薄荷拱道，票卡并未被假装读字。"
+    },
+    {
+      "page": 2,
+      "sha256": "6ab439c033364127bdfed255b0650197abb26e765bcec5d09c4f8fae004016cd",
+      "head_neck": "平面概念页，由三图符说明，没有真人头部。",
+      "shoulders_arms": "通知、叠卡和口述泡均是图样，无肩臂动作。",
+      "torso_pelvis": "三图之外是素纸，中间无任何人体投影。",
+      "knees_feet": "无人物腿脚，间距用于拆分三种方式而非站位。",
+      "ground_support": "所有笔触直接在同一平面，不存在实体漂浮。",
+      "hand_object_contact": "无手持物，叠卡是印刷线条相叠，不是支撑缺失。",
+      "gaze_object_orientation": "左原图、中转图、右语泡依正文次序，不含伪字。"
+    },
+    {
+      "page": 3,
+      "sha256": "5834a3eea9e5d2b327f21cae268a8e91c7d5af78f326854d7980118f014bd28a",
+      "head_neck": "眼睛是直接观看的平面符号，没有头颈或人物。",
+      "shoulders_arms": "第二个观测符号是叠卡而非面孔，不混入肩臂。",
+      "torso_pelvis": "流程树完全由四个图形组成，没有人躯干。",
+      "knees_feet": "抬眼是示意不是站立，场内没有膝盖或鞋脚。",
+      "ground_support": "三根细线都在纸面，图形无物理地面悬挂。",
+      "hand_object_contact": "原件、转发与口述是逻辑连接，未画手握或腾空。",
+      "gaze_object_orientation": "两线自原件指向观看与转发；第三线从转发到口述。"
+    },
+    {
+      "page": 4,
+      "sha256": "7f48291031eeb74654712e41b5929bc24de209f1ca8bdfa102f5bb7375e92f39",
+      "head_neck": "本页仅一张拟图通知，没有头颈在页边。",
+      "shoulders_arms": "裁取符号整体，未裁留下人物肩膀与肢体。",
+      "torso_pelvis": "淡绿纸是说明面，无躯干或门口人影。",
+      "knees_feet": "暂停符号是橙色双竖线，不是人物腿。",
+      "ground_support": "折角和外框是同一平面印图，不再出现悬起底缘。",
+      "hand_object_contact": "没有手或夹具，既不宣称真实通知手持照。",
+      "gaze_object_orientation": "放大后仍是半拱+双暂停线；没画另一时点。"
+    },
+    {
+      "page": 5,
+      "sha256": "fd49c963df40bb3593fe1b47de051eb45ed3552bd23bb9507334d843f0a1a14f",
+      "head_neck": "过肩见头颈和右侧脸自然向伏在台面的簿。",
+      "shoulders_arms": "靠桌臂弯曲，远臂垂下，两袖各能通向一只手。",
+      "torso_pelvis": "躯体与骨盆同向面对桌面，身体未穿过桌沿。",
+      "knees_feet": "两膝随身体方向微错，远鞋有自然透视不反折。",
+      "ground_support": "两鞋和桌四脚在瓷砖上有支撑，簿同样贴桌。",
+      "hand_object_contact": "靠桌掌平伏台边、不压簿，远手与裤边分开。",
+      "gaze_object_orientation": "书的近端朝阅读者，眼在册的斜上方；门合叶在右端。"
+    },
+    {
+      "page": 6,
+      "sha256": "e97912d8d69eda5a59c4011a0020bf805ad81b32834460bd5e9ae6d4e423b2de",
+      "head_neck": "镜头离开叙述者，门与展画之间没有头颈。",
+      "shoulders_arms": "开门是一个现场状态，画面未借人物手在推门。",
+      "torso_pelvis": "主厅内和簿边均没有身体部件或隐藏人影。",
+      "knees_feet": "空镜地面砖纹穿到主厅，没有虚假腿脚残影。",
+      "ground_support": "门叶系于右侧合叶，桌台托住簿本，盆在小座。",
+      "hand_object_contact": "左边自由端球形门把手独立可辨；无手介入。",
+      "gaze_object_orientation": "斜看开放门口和同一位置三张画，不用视线偷渡早时点。"
+    },
+    {
+      "page": 7,
+      "sha256": "f2a2ffe606222b9893989c819afcccf37179fb73371a7417525aae9ae6897069",
+      "head_neck": "无局部人物头部，镜头只看书和夹。",
+      "shoulders_arms": "无袖口、肩臂靠纸，纸页静放。",
+      "torso_pelvis": "书脚在毡面上，画面无胸肩或人身投影。",
+      "knees_feet": "空镜特写没有身体下半部参与。",
+      "ground_support": "摊开的纸册底边、铜夹底座分别与毡接触。",
+      "hand_object_contact": "夹没有抓住浮纸，册两侧也没有不合姿势的拿握。",
+      "gaze_object_orientation": "空页正对画面不能被误读为历史原话，出处是正文。"
+    },
+    {
+      "page": 8,
+      "sha256": "e909f28e772e413fd27432502f4cb691869aa4ebea5f78521de278935b0df058",
+      "head_neck": "迁移页只有文具与线索卡，未出现头颈。",
+      "shoulders_arms": "三张消息和原通知不画任何传递者的手臂。",
+      "torso_pelvis": "蓝灰桌上没有人物躯干或反光剪影。",
+      "knees_feet": "此为空桌示意，不声称用桌下腿脚支撑人体。",
+      "ground_support": "四张卡在桌面有贴地的短阴影，笔筒落同平面。",
+      "hand_object_contact": "铅笔置于真实笔杯，箭头不是伸出操作手；未添加纸张。",
+      "gaze_object_orientation": "三箭头都向一张青边原通知，页脚无内用人物名。"
+    }
+  ],
+  "scope": "实看八张最后成图；后改P5和P6重开，其余六页证实未变。空镜按图实录。"
+}

@@ -1,0 +1,15 @@
+{
+  "status": "passed",
+  "manual_read": true,
+  "plan_sha256": "e7c0b1f93bc636a6fa023248a291e2d26d44bf27dc75bb868c16fca7f3a3bd23",
+  "primary_source_id": "S03",
+  "source_url": "https://www.marxists.org/chinese/maozedong/marxist.org-chinese-mao-193708.htm",
+  "source_locator": "《毛泽东选集》第1卷《矛盾论》（1937年8月），第五节「矛盾诸方面的同一性和斗争性」，正文第327页（电子版第343页）。",
+  "original_context_note": "原著先区分对立面共处与在一定条件下的相互转化，讨论的是事物发展中的矛盾诸方面。第327页开章界定语境。",
+  "paraphrase_note": "只借原著讨论的条件性提醒读者别抽离条件给表现下结论；笔画的物理线宽在粗笔版远、近对照中并未转化。",
+  "modern_application_note": "原创虚构展稿在观察前同时设定远认外缘、近辨叶脉。用不变的一张粗笔稿展示同一线宽在两任务上的相反作用，再按部位安排两支笔复核。非原著案例或定义。",
+  "limits_note": "原著第五节所论是矛盾诸方面在一定条件下的转化。本篇虚构画稿没有改变原线笔宽，只改观察距离和读图任务来看它的实际用处；不能以此定义原著概念，或断言任何特征的利弊都能互换。",
+  "quote_mode": "no_direct_quotes",
+  "direct_quotes": [],
+  "print_edition_url": "https://ebook.theorychina.org.cn/ebook/upload/storage/files/2022/07/26/a997a10380dffb8e19c75716cb048b8e28653/files/basic-html/page343.html"
+}

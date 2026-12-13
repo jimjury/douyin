@@ -1,0 +1,15 @@
+{
+  "status": "passed",
+  "manual_read": true,
+  "plan_sha256": "639428de746ea45cd3dd011d94fc3082e69d15856a39d946735e116c578022f5",
+  "primary_source_id": "S08",
+  "source_url": "https://www.marxists.org/chinese/maozedong/marxist.org-chinese-mao-194134.htm",
+  "source_locator": "1941-03-17 序的第二种方法、调查会邀请对实际有经验者的段落；第3卷纸本790页",
+  "edition_check_url": "https://ebook.theorychina.org.cn/ebook/upload/storage/files/2022/07/26/96241bf235bd68bad86fed6360e6a8bc32635/files/basic-html/page12.html",
+  "original_context_note": "1941年3月17日序为战时农村社会调查经验作说明，面向负责工作的干部。第二种方法讨论召集实际有经验者问谈与记录；涉及当时社会阶层与政策背景。4月19日跋另有范围，不用其作当代叙事依据。",
+  "paraphrase_note": "了解实际情况需要与有相关经验的人直接交流和展开讨论，不能用间接听来的话代替了解。该页并不规定现代独立信源的数量。",
+  "modern_application_note": "虚构展厅把公告、截屏、口述追溯到同一份说明，再让互相独立的值班记录和到场观众填上一个时点的现场状态。公开展厅、作业改期、三条路径不是原文案例。",
+  "limits_note": "共用一份通知降低的是独立印证，不先判假。值班记录确认发生状态，不是事先排期；单一时间的目击不能反推出从何时起开放，也不能据此否定早先暂缓。",
+  "quote_mode": "no_direct_quotes",
+  "direct_quotes": []
+}
