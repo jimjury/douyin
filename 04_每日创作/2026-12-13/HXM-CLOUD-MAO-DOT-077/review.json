@@ -1,0 +1,143 @@
+{
+  "status": "passed",
+  "actual_images_viewed": true,
+  "plan_sha256": "bce57520ee5b0a8c63a393ad3a75088d8831df73dc735ec69512fdffe1d2013b",
+  "pages": [
+    {
+      "page": 1,
+      "sha256": "288e4811812b7d7f2c71c1cf2084a3bb74505dcda4d79ad35160fda774246711",
+      "observation": "主角抱抄纸框摆手拒绝，同伴双手递深青记录文件夹，档案架样片卡成排，钩子成立；图内无文字。",
+      "physical_evidence": "两人双脚平贴地面；一手握框一手掌心向外拒绝，同伴双手托文件夹，档案架落地。"
+    },
+    {
+      "page": 2,
+      "sha256": "bfcaabfba23e4dc4443d39ecd05c07fb58601d0896b99ee946e0410f6b7a58b0",
+      "observation": "主角双手各捏半张裂纸样低头懊恼，水槽纸浆与晾架薄纸样在旁，返工代价可见。",
+      "physical_evidence": "双脚承重；双手捏两半纸样，同伴双手扶晾架立柱，水槽四腿支架落地。"
+    },
+    {
+      "page": 3,
+      "sha256": "e49744adf69bac70982e591973a9812da258eb5bf9dcb1871e70f82ad41e5da5",
+      "observation": "摊开记录右页裂口样片与主角手中两半裂纸对照，惊讶表情，同伴指裂样片。",
+      "physical_evidence": "双脚平贴地面；一手按页边一手捏两半纸样，同伴指向记录裂口，桌腿落地。"
+    },
+    {
+      "page": 4,
+      "sha256": "88be5ccdde773364f26be48ab0c7c8f0c03c377b0aa06f9f3255a28b6ec8a8df",
+      "observation": "记录内页纤维图样、三水滴与色块格，主角指纤维图样，同伴托纤维束，桌边水碗。",
+      "physical_evidence": "双脚承重，档案桌四腿落地；手指纤维图样，同伴一手托纤维一手扶桌沿。"
+    },
+    {
+      "page": 5,
+      "sha256": "b4b88f4334615721230ac8e1da0485cebf22f372e7e019681ff4b9a2aa065ef7",
+      "observation": "浅灰薄文件夹只有空白卡，深青厚文件夹满是色块与水滴纤维符号，主角双手分别按住讲述。",
+      "physical_evidence": "双脚平贴地面；双手分别接触两册文件夹，同伴双手扶桌沿，桌体支撑完整。"
+    },
+    {
+      "page": 6,
+      "sha256": "625ceacde30e2f05f1cd6a08bb3789d2a0e029b9d042dd9cee18034c2e6dc814",
+      "observation": "主角双手端抄纸框悬水槽上方，同伴捧摊开记录色块叶子符号，纤维束在小凳。",
+      "physical_evidence": "双脚承重；双手握框两侧，同伴双手捧记录，水槽四腿支架与小凳落地。"
+    },
+    {
+      "page": 7,
+      "sha256": "df774d578eb03f3545f43773b93469679d6dec06542c8bfe62305f5defcad385",
+      "observation": "晾架三张纯素小样，右张边缘翘起，主角扶架指小样，同伴扶另一侧立柱。",
+      "physical_evidence": "双脚平贴地面；一手扶架一手指向小样，同伴双手扶立柱，架杆落地。"
+    },
+    {
+      "page": 8,
+      "sha256": "f373accbd34578ab67aa355a05129c1e0ea0daf8a3181b98f37c1d28d4cee29d",
+      "observation": "对照架左薄中平整右裂口三样，主角扶架讲述，同伴竖拇指，记录摊在小凳。",
+      "physical_evidence": "双脚承重；一手扶架杆一手摊开指向小样，同伴拇指向上，架与小凳落地。"
+    },
+    {
+      "page": 9,
+      "sha256": "9ce1f40911a1fc8c2a3bd42082d96230e9ce9a34d31c1533746471273e0649e9",
+      "observation": "主角双脚站稳把记录卡插进档案盒旁空位，同伴捧合上深青书，归档兑现。",
+      "physical_evidence": "双脚鞋底完整贴地；一手扶架框一手推卡入位，同伴双手捧书，档案架落地。"
+    }
+  ],
+  "transitions": [
+    {
+      "from": 1,
+      "to": 2,
+      "observation": "拒绝记录转厚浆开裂返工，抄纸框与纸浆同物延续。"
+    },
+    {
+      "from": 2,
+      "to": 3,
+      "observation": "裂纸懊恼转打开记录对照同裂样片，裂纸同物延续。"
+    },
+    {
+      "from": 3,
+      "to": 4,
+      "observation": "同裂惊讶转核纤维水量条件，记录文件夹同物延续。"
+    },
+    {
+      "from": 4,
+      "to": 5,
+      "observation": "核条件转无据与有据两册文件夹分级，档案桌延续。"
+    },
+    {
+      "from": 5,
+      "to": 6,
+      "observation": "分级选择转端框小试，同伴捧记录跟随到水槽。"
+    },
+    {
+      "from": 6,
+      "to": 7,
+      "observation": "抄纸小试转晾架三张小样，纸样由框上到架上。"
+    },
+    {
+      "from": 7,
+      "to": 8,
+      "observation": "三样晾干转对照架结果，右样翘边发展为裂口、中间平整。"
+    },
+    {
+      "from": 8,
+      "to": 9,
+      "observation": "对照与边界转归档自己的记录卡，档案架返场收束。"
+    }
+  ],
+  "criteria": {
+    "depth": {
+      "status": "passed",
+      "evidence": "第1页拒绝记录、第2页开裂返工、第3页记录同裂、第4页核来源条件、第5页可靠性分级、第6页收窄未知、第7页三样小试、第8页对照与持证边界，间接经验正当性与使用条件链完整。"
+    },
+    "hook": {
+      "status": "passed",
+      "evidence": "首图他拒绝看前人的记录打算把每个坑都再走一次，与摆手拒绝递来的文件夹同屏，前3页交付返工与记录同裂判断。"
+    },
+    "payoff": {
+      "status": "passed",
+      "evidence": "末页开始前先查谁研究过再决定自己验证什么，兑现首图问题；归档记录卡显示自己的经验也成为他人间接经验；第8页持证边界明确。"
+    },
+    "anatomy": {
+      "status": "passed",
+      "evidence": "逐页头颈肩臂躯干骨盆膝脚朝向协调，无扭身与多肢；第9页返修后双脚平地归档。"
+    },
+    "physical": {
+      "status": "passed",
+      "evidence": "水槽晾架档案桌档案架支撑落地，手物接触真实；第4页返修补桌腿，第6页返修去伪文字，第7页返修纯素小样。"
+    },
+    "continuity": {
+      "status": "passed",
+      "evidence": "深青记录文件夹、裂纸样、三张小样跨页同物延续；同伴浅绿外套无帽兜经返修统一，第8/9页同伴身高略小为轻微差异不影响辨认。"
+    },
+    "typography": {
+      "status": "passed",
+      "evidence": "Yozai字号统一，末行青绿强调，图内档案只用色块符号无伪文字，公开图无内部人物名。"
+    },
+    "novelty": {
+      "status": "passed",
+      "evidence": "纸浆档案室高架样片卡与水槽晾架，区别于072市集帆船、073苗圃、074合唱厅、075天文夜、076编绳台面。"
+    }
+  },
+  "defects": [],
+  "platform_preview": "pending",
+  "music_audition": "pending",
+  "ai_label": "pending",
+  "published": false,
+  "manifest_sha256": "fc62f541a746ba4d953435e5a3412c0eef530887434818a43f6f201b963f7085"
+}

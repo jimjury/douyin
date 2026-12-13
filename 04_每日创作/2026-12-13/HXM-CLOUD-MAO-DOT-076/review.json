@@ -1,0 +1,149 @@
+{
+  "status": "passed",
+  "actual_images_viewed": true,
+  "plan_sha256": "5360ef770bdda7cb2a6422a91297e7f9ad15d17c83653f86cefddc5fcd98a58e",
+  "pages": [
+    {
+      "page": 1,
+      "sha256": "a4e978c872a35b93a9d904624fdd7046f6435a856526904fddc03919d6e01f6e",
+      "observation": "主角手扶左桩整齐米色绳圈摊手看同伴，同伴指绳圈追问，样绳架米蓝两束，钩子成立；台面有剪刀与小绳圈为体验台常物。",
+      "physical_evidence": "两人双脚平贴地面；主角一手握绳端一手摊开，同伴指向绳圈，体验台四腿落地，绳不套身体。"
+    },
+    {
+      "page": 2,
+      "sha256": "33bf9dae9dbece8dac28eebaaa80d0235dfad658e3a817ff571659b50f9db8d8",
+      "observation": "蓝绳从右桩松开垂到台面，主角双手扶住滑开绳端皱眉，同伴指松开处，左桩米色绳圈稳固对照。",
+      "physical_evidence": "两人双脚承重；双手真实握蓝绳，同伴一手扶台沿，近景桌体向右出画但可见两腿落地。"
+    },
+    {
+      "page": 3,
+      "sha256": "98d2bc21568b98322853ffcc0fe7badb6e36909a0a564ca813b5d061ec446077",
+      "observation": "主角低头重复绕蓝绳仍松散垂台面，皱眉；同伴抱臂摇头，米色绳圈盘在台边。",
+      "physical_evidence": "双脚平贴地面，体验台四腿完整落地；双手接触蓝绳与短桩，视线落绳圈。"
+    },
+    {
+      "page": 4,
+      "sha256": "6d8017ad8dd477bbea51b0a85d3c248fd88542ff9dbff13ca7415006e93b635d",
+      "observation": "主角双手各捏蓝绳与米色绳并排对比，同伴扶台沿凑近看，台面两根短木桩。",
+      "physical_evidence": "双脚承重四腿落地；双手分别捏住两种绳，绳端自然下垂不套身体，视线落样绳。"
+    },
+    {
+      "page": 5,
+      "sha256": "d63bee1911de7d5fa2c292db18c9932864515e4ea0c0ab8ab2ce01046016eea3",
+      "observation": "主角一手扶蓝绳圈接触处一手指向桩绳贴合处讲述，同伴扶台沿看接触处，米色绳圈另一桩对照。",
+      "physical_evidence": "双脚平贴地面；手与绳圈接触真实，指向接触处，桌腿落地阴影完整。"
+    },
+    {
+      "page": 6,
+      "sha256": "f2a786f1bd281fb678461da39015242498d6884f364fb470b77c5a2159baf343",
+      "observation": "主角双手给蓝绳多绕一圈贴合短桩，同伴扶台沿观察，样绳架恰米蓝两束。",
+      "physical_evidence": "双脚承重；双手操作绳圈，样绳架立柱落地，绳不套身体。"
+    },
+    {
+      "page": 7,
+      "sha256": "4bac644d14c58bf98844f26d0fb824e6c5f60c7a4ecf2aa4cd19a9e3d2b0c5af",
+      "observation": "展示座短桩蓝绳多圈固定，星形纸饰静挂座前，主角双手摊开离开绳子，同伴竖拇指。",
+      "physical_evidence": "双脚平贴地面；纸饰由绳环挂住静止，展示座稳放台面，手不接触绳子示意完成。"
+    },
+    {
+      "page": 8,
+      "sha256": "9ad223b87f5c5391bf7c8f7282e0b4d7341d45552c30f2896f1bbccd80d7e1d8",
+      "observation": "主角坐长凳捧无字深青书讲述，同伴坐旁双手放膝倾听，样绳架米蓝两束背景。",
+      "physical_evidence": "两人臀部落凳面双脚平贴地面；双手捧书，视线相对，长凳与样绳架支撑完整。"
+    }
+  ],
+  "transitions": [
+    {
+      "from": 1,
+      "to": 2,
+      "observation": "同材稳固追问转异材松开，米蓝绳与体验台同物延续。"
+    },
+    {
+      "from": 2,
+      "to": 3,
+      "observation": "失配惊讶转重复旧动作皱眉，蓝绳松散状态延续。"
+    },
+    {
+      "from": 3,
+      "to": 4,
+      "observation": "重复无效转停下来双手对比两种绳，情绪转恍然。"
+    },
+    {
+      "from": 4,
+      "to": 5,
+      "observation": "摸材料差异转指接触处提炼摩擦与绕法关系。"
+    },
+    {
+      "from": 5,
+      "to": 6,
+      "observation": "关键关系转多绕一圈提出调整，样绳架返场。"
+    },
+    {
+      "from": 6,
+      "to": 7,
+      "observation": "调整操作转展示座纸饰稳挂小试结果。"
+    },
+    {
+      "from": 7,
+      "to": 8,
+      "observation": "小试结果转坐凳捧书来源意译与复盘兑现。"
+    }
+  ],
+  "criteria": {
+    "depth": {
+      "status": "passed",
+      "evidence": "第1页同材熟练答不出为什么、第2页异材失配、第3页重复无效、第4页摸摩擦差异、第5页提炼关系、第6页提出调整、第7页小试，感性到理性到检验链完整。"
+    },
+    "hook": {
+      "status": "passed",
+      "evidence": "首图同一种粗绳又快又稳可为什么这样绕他只说一直都这样，与同伴指绳圈追问同屏，前3页交付失配与重复无效判断。"
+    },
+    "payoff": {
+      "status": "passed",
+      "evidence": "末页复盘先问哪一处变了结果会不同为什么，兑现首图问题；第7页标明这只是装饰不承重保安全。"
+    },
+    "anatomy": {
+      "status": "passed",
+      "evidence": "逐页头胸骨盆膝脚方向协调，站立操作、抱臂、摊手、竖拇指、坐凳捧书姿态合理，无多肢扭身，两人短身比例一致。"
+    },
+    "physical": {
+      "status": "passed",
+      "evidence": "双脚或凳面支撑真实，手与绳、短桩、台沿、书接触，绳不套身体，展示件固定，纸饰轻载静挂。"
+    },
+    "continuity": {
+      "status": "passed",
+      "evidence": "赭黄主角、浅绿同伴、米色粗绳、蓝色光滑绳、体验台、样绳架跨页一致；返修消除桌腿裁切、原木堆、多色绳环。"
+    },
+    "typography": {
+      "status": "passed",
+      "evidence": "排字与plan逐页一致，字号层级统一，图内无文字数字，无内部人物名。"
+    },
+    "novelty": {
+      "status": "passed",
+      "evidence": "非承重编绳体验台载体避开最近5期文艺分区、市集模型展、苗圃育苗、合唱排练厅、天文观测夜；不用桌上卡片连排。"
+    }
+  },
+  "defects": [
+    {
+      "status": "closed",
+      "resolution": "第3页R001桌腿裁切额外小桩，R002四腿完整采用。"
+    },
+    {
+      "status": "closed",
+      "resolution": "第4页R001原木堆桌腿裁切，R002双短桩四腿完整采用。"
+    },
+    {
+      "status": "closed",
+      "resolution": "第6页R001样绳架多色绳环，R002米蓝两束采用。"
+    },
+    {
+      "status": "closed",
+      "resolution": "原第9页收束图多色绳环多挂饰淘汰，来源与兑现合并入第8页定为8页，边界移至第7页。"
+    }
+  ],
+  "platform_preview": "pending",
+  "music_audition": "pending",
+  "ai_label": "pending",
+  "published": false,
+  "manifest_sha256": "93fcd2d815dd96abf13462bc60a3033f6585459061ab49c4d93a8c81d4d79356"
+}

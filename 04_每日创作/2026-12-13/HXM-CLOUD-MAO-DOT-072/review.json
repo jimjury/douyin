@@ -1,0 +1,155 @@
+{
+  "status": "passed",
+  "actual_images_viewed": true,
+  "plan_sha256": "76066540ef089d92eb143c53698057dbb9626bfc78e3d6973ef09a2d6d19e9d8",
+  "pages": [
+    {
+      "page": 1,
+      "sha256": "0464b85e0c599f40b6c9375f7e4b461316c6e91fb440b710e985c09787ad747d",
+      "observation": "工作台描花边、同伴扶木桩望岔路着急，钩子事件与文案一致；牌面花边小箭头可见。",
+      "physical_evidence": "主角俯身一手按牌一手握细笔，视线落牌面；同伴双手扶桩、双脚落草地。"
+    },
+    {
+      "page": 2,
+      "sha256": "8bcd9ed31e8feb249ee74079b4833c18c3d4e4084661a222926f6894ee31166c",
+      "observation": "展棚内擦拭帆船模型船身、同伴竖拇指，精细价值可见。",
+      "physical_evidence": "一手扶支架一手持软布贴船身；两人双脚平贴地面，视线对模型。"
+    },
+    {
+      "page": 3,
+      "sha256": "b4b1eb89e469ac025e2af935fcd3592fccdc346077e831f2212da944de78050c",
+      "observation": "举花边牌、中央细小箭头被花边淹没，同伴岔路眯眼摊手，可读失败证据成立（返修版）。",
+      "physical_evidence": "双手举牌两侧、牌面朝同伴；同伴双手摊开、双脚落碎石路。"
+    },
+    {
+      "page": 4,
+      "sha256": "812cd87b835d5cd86f0dff3aeae0ac05cdb81eea9655d60e20fccf0e307f92ba",
+      "observation": "细描笔放回笔筒、拿起粗记号笔，花边牌平放台面，调序动作可见。",
+      "physical_evidence": "双手分工换笔，笔尖朝笔筒；同伴站台侧注视，双脚落草地。"
+    },
+    {
+      "page": 5,
+      "sha256": "25ce19eabb452e5054452377f30bb87741dd5549caa9292aa766bc0ae9d42afa",
+      "observation": "粗记号笔画粗大右箭头、同伴双手扶牌远边，做法落地。",
+      "physical_evidence": "一手按牌角一手握笔贴箭头尾端；两人俯身朝向牌面、双脚支撑。"
+    },
+    {
+      "page": 6,
+      "sha256": "80eff8ed4cac55d3d4b226c7b15486754802d2271013fad8859e42ffd3ddb472",
+      "observation": "大箭头牌立岔路草地边，同伴沿右路回头竖拇指，验证成立。",
+      "physical_evidence": "主角站牌旁望同伴；同伴行走步态双脚一前一后落碎石路。"
+    },
+    {
+      "page": 7,
+      "sha256": "bfa22b7b09259f22976e9ef79be543107592f2d111512e3885a8508624def9a5",
+      "observation": "双手扶牌上沿推测、同伴蹲查桩基，牌在草地不挡路，安全边界可见。",
+      "physical_evidence": "主角侧身朝牌、双脚分开站稳；同伴蹲姿一手扶桩基一手撑膝。"
+    },
+    {
+      "page": 8,
+      "sha256": "2aa3ee5933a538d7d9d25a7f40f77b815c049aa44628b44cf6960bec13df8fb7",
+      "observation": "坐木箱捧深青书讲述、同伴倾听，背景浅木大箭头牌（返修版同物一致）。",
+      "physical_evidence": "坐姿双脚平贴草地、双手捧书；同伴双手相握站立注视。"
+    },
+    {
+      "page": 9,
+      "sha256": "cffcd7d2e4b4d80143a76e84e4d1b2f4ea5d8a4a5cba1b630e6a8b62fddd6e11",
+      "observation": "正式牌细边框大箭头立桩、同伴抱旧花边牌，精细回归与兑现句同屏。",
+      "physical_evidence": "主角一手扶正式牌边望同伴；同伴双手抱旧牌、双脚落草地。"
+    }
+  ],
+  "transitions": [
+    {
+      "from": 1,
+      "to": 2,
+      "observation": "岔路描花边转展棚擦模型，同一精细换任务，人物衣着一致。"
+    },
+    {
+      "from": 2,
+      "to": 3,
+      "observation": "展陈价值转临时牌可读失败，花边牌身份延续。"
+    },
+    {
+      "from": 3,
+      "to": 4,
+      "observation": "举牌失败回工作台换笔，动作因果连贯。"
+    },
+    {
+      "from": 4,
+      "to": 5,
+      "observation": "拿起粗笔转画大箭头，同一工作台延续。"
+    },
+    {
+      "from": 5,
+      "to": 6,
+      "observation": "台面大箭头转立牌岔路验证，箭头方向一致向右。"
+    },
+    {
+      "from": 6,
+      "to": 7,
+      "observation": "验证后推稳查桩基，同一立牌延续。"
+    },
+    {
+      "from": 7,
+      "to": 8,
+      "observation": "安全检查转坐箱讲述来源，导向牌在背景延续。"
+    },
+    {
+      "from": 8,
+      "to": 9,
+      "observation": "来源判断转正式牌替换，旧花边牌被抱走收束。"
+    }
+  ],
+  "criteria": {
+    "depth": {
+      "status": "passed",
+      "evidence": "第2页展陈价值与第3页可读失败对照、第6页验证、第7页安全边界、第9页回归，机制由画面证据支撑。"
+    },
+    "hook": {
+      "status": "passed",
+      "evidence": "首图市集马上开场还在描花边，事件与代价同屏，与选定钩子A一致。"
+    },
+    "payoff": {
+      "status": "passed",
+      "evidence": "末页正式牌换上精细回来，夸特质补在什么任务什么条件下，兑现首图。"
+    },
+    "anatomy": {
+      "status": "passed",
+      "evidence": "逐页头颈肩臂躯干骨盆膝脚朝向协调，无扭身悬空，详见mao_pose_review七项。"
+    },
+    "physical": {
+      "status": "passed",
+      "evidence": "双脚支撑、坐姿落箱、手物接触、牌立桩推稳均合理，无穿模悬浮。"
+    },
+    "continuity": {
+      "status": "passed",
+      "evidence": "花边牌1/3/4/9、大箭头牌5/6/7/8、正式牌9身份一致，箭头始终向右；第8页绿色箭头板版已淘汰返修。"
+    },
+    "typography": {
+      "status": "passed",
+      "evidence": "9页文字逐字核对与plan一致，Yozai72号、末行青绿、细框与画小漫落款统一，无内部人物名。"
+    },
+    "novelty": {
+      "status": "passed",
+      "evidence": "露天市集帆船展陈与岔路导向牌动作链，避开最近5期纸影展、图书流转、取件驿站、小食堂岛台、文艺活动室。"
+    }
+  },
+  "defects": [
+    {
+      "id": "D1",
+      "page": 3,
+      "status": "closed",
+      "resolution": "R001箭头偏大削弱可读失败证据，淘汰为R001-page03-rejected.webp，R002细小箭头版采用并复核。"
+    },
+    {
+      "id": "D2",
+      "page": 8,
+      "status": "closed",
+      "resolution": "R001导向牌变整块绿色箭头板与同物不一致，淘汰为R001-page08-rejected.webp，R002浅木牌版采用并复核。"
+    }
+  ],
+  "platform_preview": "pending",
+  "music_audition": "pending",
+  "published": false,
+  "manifest_sha256": "ca266bb91e1c1f6d72defe6a64528e4620b59a06b0a2b1fa507e231c4fd4d6f6"
+}
