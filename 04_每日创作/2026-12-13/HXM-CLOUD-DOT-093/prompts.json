@@ -1,0 +1,196 @@
+{
+  "scope": "每页当前采用raw对应一条，原始返回webp留runs/。",
+  "pages": [
+    {
+      "page": 1,
+      "tool": "media.image_gen",
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "prompt": "Use the first image as the exact character reference for the protagonist: same 24-year-old Chinese young man, round youthful face, short fluffy black hair with uneven bangs and small upward tuft, no glasses, no beard, muted teal-green open overshirt with rolled sleeves over cream T-shirt, dark indigo jeans, white sneakers. Show him exactly once, exactly two arms and two hands. Hand-drawn colored-pencil comic illustration, fine pencil outlines, visible paper grain, warm muted colors, square composition, no text, no labels, no watermark, correct anatomy, hands and support. Scene: outdoor street sketch sharing wall, a corkboard wall with several small wordless pencil sketches of streets pinned on it. The young man stands before the wall hugging a closed black sketch folder tightly against his chest with both arms, smiling nervously. Beside him a 25-year-old male friend in a black baseball cap, navy sweatshirt and khaki trousers gives an enthusiastic thumbs-up toward one pinned street sketch. The protagonist looks anxious, not proud.",
+      "input_refs": [
+        {
+          "path": "02_资产库/01_人物/CHAR-XIAOYAN-YOUNG-V2/reference.png",
+          "sha256": "1364375cdd9fc646b51b48e05d0726728d47313ea0c7afa97ffa01b7c8252931"
+        }
+      ],
+      "output_path": "raw/01.png",
+      "output_sha256": "089608383925b9d2ce5f09655d9206bb41994c62a98cece471015aadd0714826",
+      "time": "2026-12-13",
+      "attempt": "R001",
+      "adopted": true
+    },
+    {
+      "page": 2,
+      "tool": "media.image_gen",
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "prompt": "Use the first image as the exact character reference for the protagonist: same 24-year-old Chinese young man, round youthful face, short fluffy black hair with uneven bangs and small upward tuft, no glasses, no beard, muted teal-green open overshirt with rolled sleeves over cream T-shirt, dark indigo jeans, white sneakers. Show him exactly once, exactly two arms and two hands. Hand-drawn colored-pencil comic illustration, fine pencil outlines, visible paper grain, warm muted colors, square composition, no text, no labels, no watermark, correct anatomy, hands and support. Scene: the young man sits alone on a bench beside an outdoor corkboard sketch sharing wall with small wordless street sketches pinned on it. A drawing board with one blank white sheet rests on his knees, his right hand holds a pencil hovering above the blank paper without touching it, left hand holding the board edge. A closed black sketch folder leans against the bench by his feet. Hesitant, worried expression.",
+      "input_refs": [
+        {
+          "path": "02_资产库/01_人物/CHAR-XIAOYAN-YOUNG-V2/reference.png",
+          "sha256": "1364375cdd9fc646b51b48e05d0726728d47313ea0c7afa97ffa01b7c8252931"
+        }
+      ],
+      "output_path": "raw/02.png",
+      "output_sha256": "8374f4c7476a2cc11d4605d9f471f37885ed025e1250e722440faf55a044cef4",
+      "time": "2026-12-13",
+      "attempt": "R001",
+      "adopted": true
+    },
+    {
+      "page": 3,
+      "tool": "media.image_gen",
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "prompt": "Use the first image as the exact character reference for the protagonist: same 24-year-old Chinese young man, round youthful face, short fluffy black hair with uneven bangs and small upward tuft, no glasses, no beard, muted teal-green open overshirt with rolled sleeves over cream T-shirt, dark indigo jeans, white sneakers. Show him exactly once, exactly two arms and two hands. Hand-drawn colored-pencil comic illustration, fine pencil outlines, visible paper grain, warm muted colors, square composition, no text, no labels, no watermark, correct anatomy, hands and support. Scene: the young man stands before an outdoor corkboard sketch sharing wall, a black sketch folder tucked under his left arm, his right fingertips lightly touching the edge of his own pinned wordless street sketch. Right beside that sketch one blank white sheet is pinned on the corkboard. He stares at the sketch thinking hard, puzzled expression.",
+      "input_refs": [
+        {
+          "path": "02_资产库/01_人物/CHAR-XIAOYAN-YOUNG-V2/reference.png",
+          "sha256": "1364375cdd9fc646b51b48e05d0726728d47313ea0c7afa97ffa01b7c8252931"
+        }
+      ],
+      "output_path": "raw/03.png",
+      "output_sha256": "08e106a27bcefa3bc9a5652d5b74dd481975a3cc5c303a23d97a69dda65a8b6e",
+      "time": "2026-12-13",
+      "attempt": "R001",
+      "adopted": true
+    },
+    {
+      "page": 4,
+      "tool": "media.image_gen",
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "prompt": "Use the first image as the exact character reference for the protagonist: same 24-year-old Chinese young man, round youthful face, short fluffy black hair with uneven bangs and small upward tuft, no glasses, no beard, muted teal-green open overshirt with rolled sleeves over cream T-shirt, dark indigo jeans, white sneakers. Show him exactly once, exactly two arms and two hands. Hand-drawn colored-pencil comic illustration, fine pencil outlines, visible paper grain, warm muted colors, square composition, no text, no labels, no watermark, correct anatomy, hands and support. Scene: close view at an outdoor corkboard sketch sharing wall. A 25-year-old male friend in a black baseball cap, navy sweatshirt and khaki trousers points his right index finger at the long diagonal shadow drawn inside a pinned wordless street sketch. The protagonist leans in beside him looking at the same spot in the sketch, surprised and focused. Both gazes land on the sketch.",
+      "input_refs": [
+        {
+          "path": "02_资产库/01_人物/CHAR-XIAOYAN-YOUNG-V2/reference.png",
+          "sha256": "1364375cdd9fc646b51b48e05d0726728d47313ea0c7afa97ffa01b7c8252931"
+        }
+      ],
+      "output_path": "raw/04.png",
+      "output_sha256": "9157b2f4911210f03954c6578caf12896b0919562c1db7bc822b906945024984",
+      "time": "2026-12-13",
+      "attempt": "R001",
+      "adopted": true
+    },
+    {
+      "page": 5,
+      "tool": "media.image_gen",
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "prompt": "Use the first image as the exact character reference for the protagonist: same 24-year-old Chinese young man, round youthful face, short fluffy black hair with uneven bangs and small upward tuft, no glasses, no beard, muted teal-green open overshirt with rolled sleeves over cream T-shirt, dark indigo jeans, white sneakers. The second image is the scene reference for the same sketch wall world and art style. Show the protagonist exactly once, exactly two arms and two hands. Hand-drawn colored-pencil comic illustration, fine pencil outlines, visible paper grain, warm muted colors, square composition, no text, no labels, no watermark, correct anatomy, hands and support. Scene: street corner sidewalk in afternoon light. The young man crouches down low, one knee bent, observing a long diagonal shadow cast across the pavement by a pole, holding a small sketchbook in his left hand and a pencil in his right hand, eyes fixed on the shadow, realizing something.",
+      "input_refs": [
+        {
+          "path": "02_资产库/01_人物/CHAR-XIAOYAN-YOUNG-V2/reference.png",
+          "sha256": "1364375cdd9fc646b51b48e05d0726728d47313ea0c7afa97ffa01b7c8252931"
+        },
+        {
+          "path": "04_每日创作/2026-12-13/HXM-CLOUD-DOT-093/raw/01.png",
+          "sha256": "089608383925b9d2ce5f09655d9206bb41994c62a98cece471015aadd0714826"
+        }
+      ],
+      "output_path": "raw/05.png",
+      "output_sha256": "27e63e313b802f4833c8e837f485057f63e0c94658152afb41ab561326c2f45c",
+      "time": "2026-12-13",
+      "attempt": "R001",
+      "adopted": true
+    },
+    {
+      "page": 6,
+      "tool": "media.image_gen",
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "prompt": "Use the first image as the exact character reference for the protagonist: same 24-year-old Chinese young man, round youthful face, short fluffy black hair with uneven bangs and small upward tuft, no glasses, no beard, muted teal-green open overshirt with rolled sleeves over cream T-shirt, dark indigo jeans, white sneakers. The second image is the scene reference for the same art style. Show the protagonist exactly once, exactly two arms and two hands. Hand-drawn colored-pencil comic illustration, fine pencil outlines, visible paper grain, warm muted colors, square composition, no text, no labels, no watermark, correct anatomy, hands and support. Scene: small desk by a window, afternoon sunlight slanting in. The young man sits drawing a new street light-and-shadow sketch in an open sketchbook, pencil in right hand moving on the page, left hand steadying the sketchbook, focused and relaxed with a slight smile. Only a pencil and an eraser on the desk.",
+      "input_refs": [
+        {
+          "path": "02_资产库/01_人物/CHAR-XIAOYAN-YOUNG-V2/reference.png",
+          "sha256": "1364375cdd9fc646b51b48e05d0726728d47313ea0c7afa97ffa01b7c8252931"
+        },
+        {
+          "path": "04_每日创作/2026-12-13/HXM-CLOUD-DOT-093/raw/01.png",
+          "sha256": "089608383925b9d2ce5f09655d9206bb41994c62a98cece471015aadd0714826"
+        }
+      ],
+      "output_path": "raw/06.png",
+      "output_sha256": "93c584adede296ce85624bdff1d94f13941a1d917b784cde326c10ea20275931",
+      "time": "2026-12-13",
+      "attempt": "R001",
+      "adopted": true
+    },
+    {
+      "page": 7,
+      "tool": "media.image_gen",
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "prompt": "Use the first image as the exact character reference for the protagonist: same 24-year-old Chinese young man, round youthful face, short fluffy black hair with uneven bangs and small upward tuft, no glasses, no beard, muted teal-green open overshirt with rolled sleeves over cream T-shirt, dark indigo jeans, white sneakers. The second image is the scene reference: same outdoor corkboard sketch sharing wall and same friend in black baseball cap, navy sweatshirt and khaki trousers. Show each person exactly once. Hand-drawn colored-pencil comic illustration, fine pencil outlines, visible paper grain, warm muted colors, square composition, no text, no labels, no watermark, correct anatomy, hands and support. Scene: the young man pins a new unfinished street sketch, half the page still blank pencil outlines, onto the corkboard right beside his earlier finished sketch, pressing a pin with his right hand and holding the paper edge with his left. The friend stands beside him watching and nodding approvingly. The protagonist looks calm and unashamed.",
+      "input_refs": [
+        {
+          "path": "02_资产库/01_人物/CHAR-XIAOYAN-YOUNG-V2/reference.png",
+          "sha256": "1364375cdd9fc646b51b48e05d0726728d47313ea0c7afa97ffa01b7c8252931"
+        },
+        {
+          "path": "04_每日创作/2026-12-13/HXM-CLOUD-DOT-093/raw/01.png",
+          "sha256": "089608383925b9d2ce5f09655d9206bb41994c62a98cece471015aadd0714826"
+        }
+      ],
+      "output_path": "raw/07.png",
+      "output_sha256": "dfce3375a02e4b73d75b97ebef4d6aa767a4e12c8b766fb51e299b29d1e8001c",
+      "time": "2026-12-13",
+      "attempt": "R001",
+      "adopted": true
+    },
+    {
+      "page": 8,
+      "tool": "media.image_gen",
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "prompt": "Use the first image as the exact character reference for the protagonist: same 24-year-old Chinese young man, round youthful face, short fluffy black hair with uneven bangs and small upward tuft, no glasses, no beard, muted teal-green open overshirt with rolled sleeves over cream T-shirt, dark indigo jeans, white sneakers. The second image is the scene reference: same outdoor corkboard sketch sharing wall and same friend in black baseball cap, navy sweatshirt and khaki trousers. Show each person exactly once. Hand-drawn colored-pencil comic illustration, fine pencil outlines, visible paper grain, warm muted colors, square composition, no text, no labels, no watermark, correct anatomy, hands and support. Scene: two wordless street sketches pinned side by side on the corkboard, one finished and one unfinished. The young man and his friend stand side by side in front of them chatting easily, the protagonist gesturing with one open palm and smiling, the friend listening with hands in pockets. Peaceful, equal mood.",
+      "input_refs": [
+        {
+          "path": "02_资产库/01_人物/CHAR-XIAOYAN-YOUNG-V2/reference.png",
+          "sha256": "1364375cdd9fc646b51b48e05d0726728d47313ea0c7afa97ffa01b7c8252931"
+        },
+        {
+          "path": "04_每日创作/2026-12-13/HXM-CLOUD-DOT-093/raw/01.png",
+          "sha256": "089608383925b9d2ce5f09655d9206bb41994c62a98cece471015aadd0714826"
+        }
+      ],
+      "output_path": "raw/08.png",
+      "output_sha256": "da4a3eef55e9c1324bcbbf28a816804e7f307c586ec43af26f405aa61fe1f3e2",
+      "time": "2026-12-13",
+      "attempt": "R001",
+      "adopted": true
+    },
+    {
+      "page": 9,
+      "tool": "media.image_gen",
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "prompt": "Use the first image as the exact character reference for the protagonist: same 24-year-old Chinese young man, round youthful face, short fluffy black hair with uneven bangs and small upward tuft, no glasses, no beard, muted teal-green open overshirt with rolled sleeves over cream T-shirt, dark indigo jeans, white sneakers. The second image is the scene reference: same friend in black baseball cap, navy sweatshirt and khaki trousers, same art style. Show each person exactly once. Hand-drawn colored-pencil comic illustration, fine pencil outlines, visible paper grain, warm muted colors, square composition, no text, no labels, no watermark, correct anatomy, hands and support. Scene: evening street corner with warm low sunlight and long shadows. The young man stands sketching the street scene in a small sketchbook held in his left hand, pencil in right hand, black sketch folder slung on his shoulder. His friend stands beside him pointing toward the warm light and long shadows down the street, both relaxed and smiling, calm closing mood.",
+      "input_refs": [
+        {
+          "path": "02_资产库/01_人物/CHAR-XIAOYAN-YOUNG-V2/reference.png",
+          "sha256": "1364375cdd9fc646b51b48e05d0726728d47313ea0c7afa97ffa01b7c8252931"
+        },
+        {
+          "path": "04_每日创作/2026-12-13/HXM-CLOUD-DOT-093/raw/01.png",
+          "sha256": "089608383925b9d2ce5f09655d9206bb41994c62a98cece471015aadd0714826"
+        }
+      ],
+      "output_path": "raw/09.png",
+      "output_sha256": "67947812a168d631d8c9bbcb32a640344d4b62b3a59ec241e19375aae04eac5e",
+      "time": "2026-12-13",
+      "attempt": "R001",
+      "adopted": true
+    }
+  ]
+}
