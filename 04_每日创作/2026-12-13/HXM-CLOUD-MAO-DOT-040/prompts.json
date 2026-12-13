@@ -1,0 +1,231 @@
+{
+  "scope": "每页采用raw对应一条；runs图片用短标准名R001-pageXX.webp，original_return_filename记录工具原始返回长文件名对应关系；第3、4页首版同伴形象与前页不一致未采用，保留runs/R001-page03.webp与R001-page04.webp，采用R002重生版，其余8页首版采用。",
+  "pages": [
+    {
+      "page": 1,
+      "tool": "media.image_gen",
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "prompt": "近方形构图，暖白纸底，细腻彩铅手绘插画，柔和纸纹。第一张参考图是主角人物身份与画风参考：同一位约3到3.5头身的短身青年，C形额卷黑色短发、圆眼、圆脸带腮红，穿赭黄色无帽无口袋卫衣和米白内领、深绿色卷边长裤、白色低帮鞋带青绿色鞋头；严格保持他的脸、发型、身材比例和服装配色，不要变成高个子或儿童，不要背包。所有人物身体完整入镜、双脚平贴地面，带柔和落地阴影；手与物体真实接触；不要悬浮物。画面中绝对不要出现任何文字、字母、数字、伪文字、水印、标志；纸面卡片全部无字，只有简单图形色块。\n\n场景：城市绿道河边步道，橙色施工围栏封住一座小桥的入口，围栏旁立着无字告示牌。赭黄卫衣青年抱着一张无字路线地图（只有彩色路线线条）站在围栏前，表情为难；旁边一位同伴指着围栏摇头；背景河面开阔，远处江边有一座红白相间灯塔。全员双脚完整平贴地面。",
+      "input_refs": [
+        {
+          "path": "09_系列/毛选解读_卡通青年/02_资产/人物/CHAR-XIAOHE-CARTOON-V1/reference.png",
+          "sha256": "ef04419f6c26081269bc72eb954b0fd40f24e4783cbc42e46c7b3e7d9794381f"
+        }
+      ],
+      "output_path": "raw/01.png",
+      "output_sha256": "3a3bcfa931572fb07823a38732bf3d1941514d80e1d339d727b68c8672add882",
+      "runs_file": "runs/R001-page01.webp",
+      "original_return_filename": "media-generation-3-3-5-c-0-d4fbce88-e3a7-407b-beb3-f14aacd43faa.webp",
+      "time": null,
+      "attempt": "R001",
+      "adopted": true
+    },
+    {
+      "page": 2,
+      "tool": "media.image_gen",
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "prompt": "近方形构图，暖白纸底，细腻彩铅手绘插画，柔和纸纹。第一张参考图是主角人物身份与画风参考：同一位约3到3.5头身的短身青年，C形额卷黑色短发、圆眼、圆脸带腮红，穿赭黄色无帽无口袋卫衣和米白内领、深绿色卷边长裤、白色低帮鞋带青绿色鞋头；严格保持他的脸、发型、身材比例和服装配色，不要变成高个子或儿童，不要背包。所有人物身体完整入镜、双脚平贴地面，带柔和落地阴影；手与物体真实接触；不要悬浮物。画面中绝对不要出现任何文字、字母、数字、伪文字、水印、标志；纸面卡片全部无字，只有简单图形色块。\n\n场景：城市绿道河边步道。一位同伴双臂抱胸摇头，站在左侧；赭黄卫衣青年站在右侧，双手展开一张无字路线地图低头查看，眉头微皱；背景是橙色施工围栏和河面。两人双脚完整平贴地面。",
+      "input_refs": [
+        {
+          "path": "09_系列/毛选解读_卡通青年/02_资产/人物/CHAR-XIAOHE-CARTOON-V1/reference.png",
+          "sha256": "ef04419f6c26081269bc72eb954b0fd40f24e4783cbc42e46c7b3e7d9794381f"
+        }
+      ],
+      "output_path": "raw/02.png",
+      "output_sha256": "cd7b312fc83a8dd52bea1d48f54ffe8b5524a5fbb393cdb4090bc88eaf76cd85",
+      "runs_file": "runs/R001-page02.webp",
+      "original_return_filename": "media-generation-3-3-5-c-0-3455a10e-d575-4fff-85a6-4af593c168ee.webp",
+      "time": null,
+      "attempt": "R001",
+      "adopted": true
+    },
+    {
+      "page": 3,
+      "tool": "media.image_gen",
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "prompt": "近方形构图，暖白纸底，细腻彩铅手绘插画，柔和纸纹。第一张参考图是主角人物身份与画风参考：同一位约3到3.5头身的短身青年，C形额卷黑色短发、圆眼、圆脸带腮红，穿赭黄色无帽无口袋卫衣和米白内领、深绿色卷边长裤、白色低帮鞋带青绿色鞋头；严格保持他的脸、发型、身材比例和服装配色，不要变成高个子或儿童，不要背包。所有人物身体完整入镜、双脚平贴地面，带柔和落地阴影；手与物体真实接触；不要悬浮物。画面中绝对不要出现任何文字、字母、数字、伪文字、水印、标志；纸面卡片全部无字，只有简单图形色块。\n\n场景：绿道旁木休息亭里的石桌边，略俯视。赭黄卫衣青年站在石桌后，把无字三色卡片在桌面上由上到下排成三行，右手正放下一张卡片，左手扶着桌沿；同伴是一位穿米白色连帽衫、蓝色卷边长裤的黑色短发青年，站在桌侧俯身看卡片；桌面摊着一张无字路线地图。两人双脚完整平贴地面。",
+      "input_refs": [
+        {
+          "path": "09_系列/毛选解读_卡通青年/02_资产/人物/CHAR-XIAOHE-CARTOON-V1/reference.png",
+          "sha256": "ef04419f6c26081269bc72eb954b0fd40f24e4783cbc42e46c7b3e7d9794381f"
+        }
+      ],
+      "output_path": "raw/03.png",
+      "output_sha256": "55db1a6bca8eb096a7b6acbce78255ab14afabc6c363d2becb4483cd02f649ec",
+      "runs_file": "runs/R002-page03.webp",
+      "original_return_filename": "media-generation-3-3-5-c-0-f6460b73-7678-4eb4-9bb0-282fe5e41137.webp",
+      "time": null,
+      "attempt": "R002",
+      "adopted": true
+    },
+    {
+      "page": 4,
+      "tool": "media.image_gen",
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "prompt": "近方形构图，暖白纸底，细腻彩铅手绘插画，柔和纸纹。第一张参考图是主角人物身份与画风参考：同一位约3到3.5头身的短身青年，C形额卷黑色短发、圆眼、圆脸带腮红，穿赭黄色无帽无口袋卫衣和米白内领、深绿色卷边长裤、白色低帮鞋带青绿色鞋头；严格保持他的脸、发型、身材比例和服装配色，不要变成高个子或儿童，不要背包。所有人物身体完整入镜、双脚平贴地面，带柔和落地阴影；手与物体真实接触；不要悬浮物。画面中绝对不要出现任何文字、字母、数字、伪文字、水印、标志；纸面卡片全部无字，只有简单图形色块。\n\n场景：河边步道高处，赭黄卫衣青年与同伴并排站着远眺江边的红白相间灯塔，青年右手指向灯塔，左手拿着卷起的无字地图；同伴是一位穿米白色连帽衫、蓝色卷边长裤的黑色短发青年，一手搭凉棚望向同一方向。江面开阔，两人双脚完整平贴地面。",
+      "input_refs": [
+        {
+          "path": "09_系列/毛选解读_卡通青年/02_资产/人物/CHAR-XIAOHE-CARTOON-V1/reference.png",
+          "sha256": "ef04419f6c26081269bc72eb954b0fd40f24e4783cbc42e46c7b3e7d9794381f"
+        }
+      ],
+      "output_path": "raw/04.png",
+      "output_sha256": "17e39da33100f4ef9b618b77d04bf63e5dd7a66f21a4316381bb3cd80da612c7",
+      "runs_file": "runs/R002-page04.webp",
+      "original_return_filename": "media-generation-3-3-5-c-0-810283e5-61b7-43b9-be0a-d9009057b7ff.webp",
+      "time": null,
+      "attempt": "R002",
+      "adopted": true
+    },
+    {
+      "page": 5,
+      "tool": "media.image_gen",
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "prompt": "近方形构图，暖白纸底，细腻彩铅手绘插画，柔和纸纹。第一张参考图是主角人物身份与画风参考：同一位约3到3.5头身的短身青年，C形额卷黑色短发、圆眼、圆脸带腮红，穿赭黄色无帽无口袋卫衣和米白内领、深绿色卷边长裤、白色低帮鞋带青绿色鞋头；严格保持他的脸、发型、身材比例和服装配色，不要变成高个子或儿童，不要背包。所有人物身体完整入镜、双脚平贴地面，带柔和落地阴影；手与物体真实接触；不要悬浮物。画面中绝对不要出现任何文字、字母、数字、伪文字、水印、标志；纸面卡片全部无字，只有简单图形色块。\n\n场景：城市绿道封桥的橙色施工围栏前，赭黄卫衣青年蹲在围栏外侧，透过围栏查看桥面上施工的木板和工具，一手扶膝一手指向桥面；同伴是穿米白色连帽衫、蓝色卷边长裤的黑色短发青年，站在旁边扶着无字告示牌；河对岸可见木休息亭。青年蹲姿脚掌落地，同伴双脚平贴地面。",
+      "input_refs": [
+        {
+          "path": "09_系列/毛选解读_卡通青年/02_资产/人物/CHAR-XIAOHE-CARTOON-V1/reference.png",
+          "sha256": "ef04419f6c26081269bc72eb954b0fd40f24e4783cbc42e46c7b3e7d9794381f"
+        }
+      ],
+      "output_path": "raw/05.png",
+      "output_sha256": "3b753388a99a2c5ad2804787b970813ca82457172cae4c20f1317bdaac0faa40",
+      "runs_file": "runs/R001-page05.webp",
+      "original_return_filename": "media-generation-3-3-5-c-0-933bb08d-50b9-4bcc-866a-67da740fc746.webp",
+      "time": null,
+      "attempt": "R001",
+      "adopted": true
+    },
+    {
+      "page": 6,
+      "tool": "media.image_gen",
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "prompt": "近方形构图，暖白纸底，细腻彩铅手绘插画，柔和纸纹。第一张参考图是主角人物身份与画风参考：同一位约3到3.5头身的短身青年，C形额卷黑色短发、圆眼、圆脸带腮红，穿赭黄色无帽无口袋卫衣和米白内领、深绿色卷边长裤、白色低帮鞋带青绿色鞋头；严格保持他的脸、发型、身材比例和服装配色，不要变成高个子或儿童，不要背包。所有人物身体完整入镜、双脚平贴地面，带柔和落地阴影；手与物体真实接触；不要悬浮物。画面中绝对不要出现任何文字、字母、数字、伪文字、水印、标志；纸面卡片全部无字，只有简单图形色块。\n\n场景：绿道岔路口，无字木路标柱立在中间只有箭头图形，左侧一条陡石阶向上爬升，右侧一条平坦步道沿河延伸。赭黄卫衣青年站在路标旁，一手指向陡石阶、一手指向平坦步道，低头比较；同伴是穿米白色连帽衫、蓝色卷边长裤的黑色短发青年，坐在路边石凳上揉腿。人物支撑自然，脚掌落地。",
+      "input_refs": [
+        {
+          "path": "09_系列/毛选解读_卡通青年/02_资产/人物/CHAR-XIAOHE-CARTOON-V1/reference.png",
+          "sha256": "ef04419f6c26081269bc72eb954b0fd40f24e4783cbc42e46c7b3e7d9794381f"
+        }
+      ],
+      "output_path": "raw/06.png",
+      "output_sha256": "9f8f8e986b7bbfd87c3cab9631d01f6887c199bf75acd0efa9f3869ddcdb70b0",
+      "runs_file": "runs/R001-page06.webp",
+      "original_return_filename": "media-generation-3-3-5-c-0-c536da69-3596-4744-9cc6-5ebcb282c083.webp",
+      "time": null,
+      "attempt": "R001",
+      "adopted": true
+    },
+    {
+      "page": 7,
+      "tool": "media.image_gen",
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "prompt": "近方形构图，暖白纸底，细腻彩铅手绘插画，柔和纸纹。第一张参考图是主角人物身份与画风参考：同一位约3到3.5头身的短身青年，C形额卷黑色短发、圆眼、圆脸带腮红，穿赭黄色无帽无口袋卫衣和米白内领、深绿色卷边长裤、白色低帮鞋带青绿色鞋头；严格保持他的脸、发型、身材比例和服装配色，不要变成高个子或儿童，不要背包。所有人物身体完整入镜、双脚平贴地面，带柔和落地阴影；手与物体真实接触；不要悬浮物。画面中绝对不要出现任何文字、字母、数字、伪文字、水印、标志；纸面卡片全部无字，只有简单图形色块。\n\n场景：平坦的沿河步道上，赭黄卫衣青年与同伴并排前行，青年边走边低头看双手展开的无字路线地图，地图上彩色路线指向一个圆点；同伴是穿米白色连帽衫、蓝色卷边长裤的黑色短发青年，抬头望向前方；步道尽头远处是红白相间灯塔。两人步态自然，双脚交替落地。",
+      "input_refs": [
+        {
+          "path": "09_系列/毛选解读_卡通青年/02_资产/人物/CHAR-XIAOHE-CARTOON-V1/reference.png",
+          "sha256": "ef04419f6c26081269bc72eb954b0fd40f24e4783cbc42e46c7b3e7d9794381f"
+        }
+      ],
+      "output_path": "raw/07.png",
+      "output_sha256": "50d3b5dc3113e96ed850f5d45bf95087bb6ec2569c1f328f3f93ebaa9a58fcdc",
+      "runs_file": "runs/R001-page07.webp",
+      "original_return_filename": "media-generation-3-3-5-c-0-7fe24725-74ba-44f3-b888-30d268fea996.webp",
+      "time": null,
+      "attempt": "R001",
+      "adopted": true
+    },
+    {
+      "page": 8,
+      "tool": "media.image_gen",
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "prompt": "近方形构图，暖白纸底，细腻彩铅手绘插画，柔和纸纹。第一张参考图是主角人物身份与画风参考：同一位约3到3.5头身的短身青年，C形额卷黑色短发、圆眼、圆脸带腮红，穿赭黄色无帽无口袋卫衣和米白内领、深绿色卷边长裤、白色低帮鞋带青绿色鞋头；严格保持他的脸、发型、身材比例和服装配色，不要变成高个子或儿童，不要背包。所有人物身体完整入镜、双脚平贴地面，带柔和落地阴影；手与物体真实接触；不要悬浮物。画面中绝对不要出现任何文字、字母、数字、伪文字、水印、标志；纸面卡片全部无字，只有简单图形色块。\n\n场景：绿道木休息亭石桌边，赭黄卫衣青年站在桌后，右手食指在摊开的无字路线地图上描出新路线，左手扶着桌沿，神情认真；同伴是穿米白色连帽衫、蓝色卷边长裤的黑色短发青年，站在桌侧点头并竖起大拇指确认；桌上整齐排着无字三色卡片。两人双脚完整平贴地面。",
+      "input_refs": [
+        {
+          "path": "09_系列/毛选解读_卡通青年/02_资产/人物/CHAR-XIAOHE-CARTOON-V1/reference.png",
+          "sha256": "ef04419f6c26081269bc72eb954b0fd40f24e4783cbc42e46c7b3e7d9794381f"
+        }
+      ],
+      "output_path": "raw/08.png",
+      "output_sha256": "3fb6bbd73df7ff4785e531197459ae9593b78b5675d87fcfe6cdbca9f6cf461e",
+      "runs_file": "runs/R001-page08.webp",
+      "original_return_filename": "media-generation-3-3-5-c-0-4eee4910-83a0-4ade-a13c-6ffd066ae4e8.webp",
+      "time": null,
+      "attempt": "R001",
+      "adopted": true
+    },
+    {
+      "page": 9,
+      "tool": "media.image_gen",
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "prompt": "近方形构图，暖白纸底，细腻彩铅手绘插画，柔和纸纹。第一张参考图是主角人物身份与画风参考：同一位约3到3.5头身的短身青年，C形额卷黑色短发、圆眼、圆脸带腮红，穿赭黄色无帽无口袋卫衣和米白内领、深绿色卷边长裤、白色低帮鞋带青绿色鞋头；严格保持他的脸、发型、身材比例和服装配色，不要变成高个子或儿童，不要背包。所有人物身体完整入镜、双脚平贴地面，带柔和落地阴影；手与物体真实接触；不要悬浮物。画面中绝对不要出现任何文字、字母、数字、伪文字、水印、标志；纸面卡片全部无字，只有简单图形色块。\n\n场景：江边观景台长椅上，赭黄卫衣青年坐着双手捧一本无字封面书低头阅读，椅面承重、双脚平贴地面；身旁石桌上放着卷起的无字路线地图；背景是红白相间灯塔与江面。",
+      "input_refs": [
+        {
+          "path": "09_系列/毛选解读_卡通青年/02_资产/人物/CHAR-XIAOHE-CARTOON-V1/reference.png",
+          "sha256": "ef04419f6c26081269bc72eb954b0fd40f24e4783cbc42e46c7b3e7d9794381f"
+        }
+      ],
+      "output_path": "raw/09.png",
+      "output_sha256": "c9d0d3f7f58b69a2548584daf2d67ded401787590a50f9a7eefd9fbac2d72298",
+      "runs_file": "runs/R001-page09.webp",
+      "original_return_filename": "media-generation-3-3-5-c-0-ce447226-0b0e-4674-88a1-8c9d0fd8af24.webp",
+      "time": null,
+      "attempt": "R001",
+      "adopted": true
+    },
+    {
+      "page": 10,
+      "tool": "media.image_gen",
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "prompt": "近方形构图，暖白纸底，细腻彩铅手绘插画，柔和纸纹。第一张参考图是主角人物身份与画风参考：同一位约3到3.5头身的短身青年，C形额卷黑色短发、圆眼、圆脸带腮红，穿赭黄色无帽无口袋卫衣和米白内领、深绿色卷边长裤、白色低帮鞋带青绿色鞋头；严格保持他的脸、发型、身材比例和服装配色，不要变成高个子或儿童，不要背包。所有人物身体完整入镜、双脚平贴地面，带柔和落地阴影；手与物体真实接触；不要悬浮物。画面中绝对不要出现任何文字、字母、数字、伪文字、水印、标志；纸面卡片全部无字，只有简单图形色块。\n\n场景：江边红白相间灯塔下的观景台，灯塔完整入镜。赭黄卫衣青年站在栏杆前展开无字路线地图，笑着指向灯塔；同伴是穿米白色连帽衫、蓝色卷边长裤的黑色短发青年，站在旁边举手庆祝；江面开阔。两人双脚完整平贴地面。",
+      "input_refs": [
+        {
+          "path": "09_系列/毛选解读_卡通青年/02_资产/人物/CHAR-XIAOHE-CARTOON-V1/reference.png",
+          "sha256": "ef04419f6c26081269bc72eb954b0fd40f24e4783cbc42e46c7b3e7d9794381f"
+        }
+      ],
+      "output_path": "raw/10.png",
+      "output_sha256": "73d30aaaef5d7faefc5603f0faecb2f3ab57a26ef591dae5844c8a798ffe10dd",
+      "runs_file": "runs/R001-page10.webp",
+      "original_return_filename": "media-generation-3-3-5-c-0-21a801bb-daee-4f54-9efd-2b267fc440c7.webp",
+      "time": null,
+      "attempt": "R001",
+      "adopted": true
+    }
+  ],
+  "rejected": [
+    {
+      "page": 3,
+      "attempt": "R001",
+      "runs_file": "runs/R001-page03.webp",
+      "original_return_filename": "media-generation-3-3-5-c-0-c9cd94e1-5fda-40d4-a3b6-ee02d3b2323b.webp",
+      "reason": "同伴形象与第1、2页不一致"
+    },
+    {
+      "page": 4,
+      "attempt": "R001",
+      "runs_file": "runs/R001-page04.webp",
+      "original_return_filename": "media-generation-3-3-5-c-0-316fb907-1c25-4f27-9e96-ecf8f9cff875.webp",
+      "reason": "同伴形象与第1、2页不一致"
+    }
+  ]
+}

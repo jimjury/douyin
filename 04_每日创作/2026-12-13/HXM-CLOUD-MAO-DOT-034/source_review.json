@@ -1,0 +1,20 @@
+{
+  "status": "passed",
+  "manual_read": true,
+  "plan_sha256": "c1324fe4ca7afd772f8e74cad900691fc02655ff99d923ec86727f4ba5ff4e4f",
+  "primary_source_id": "S07",
+  "source_url": "https://www.marxists.org/chinese/maozedong/marxist.org-chinese-mao-19430601.htm",
+  "source_locator": "骨干与广泛参与的关系",
+  "original_context_note": "实读原文第三节：1943年为中共中央所写决定，论每一单位须形成以首要负责人为核心的少数积极分子领导骨干，并与参加学习的广大群众密切结合；只有骨干积极性而无广大群众积极性便成少数人空忙，骨干须团结积极分子、提高中间分子，骨干从群众斗争中逐渐形成并不断提拔新积极分子。第五、七节补充骨干与群众正确关系及通过负责人推动许多人参加工作。语境是整风与领导方法。",
+  "paraphrase_note": "第8页骨干要和大家一起长为意译，概括骨干与广大群众结合、不断产生新骨干之意；练习区、交判断权、反馈不代做、独立核验为现代应用步骤，非原著逐字表达。",
+  "modern_application_note": "社区展览志愿班、钥匙射灯展板、轮换练习区与请假日照常开门均为原创虚构现代类比。",
+  "limits_note": "原著未规定现代志愿班轮换或接手核验程序；不是为了可替代而贬低个人，重要岗位仍要具备真实资格，不把个人喜好或一次投票等同原文群众路线。",
+  "quote_mode": "no_direct_quotes",
+  "direct_quotes": [],
+  "checked_sections": [
+    "领导骨干与广大群众结合（第三节）",
+    "骨干与群众正确关系（第五节）",
+    "通过负责人推动许多人参加（第七节）"
+  ],
+  "checked_date": "2026-12-13"
+}

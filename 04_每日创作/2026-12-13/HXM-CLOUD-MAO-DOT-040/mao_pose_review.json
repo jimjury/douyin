@@ -1,0 +1,117 @@
+{
+  "status": "passed",
+  "manifest_sha256": "5a3e72d32c549db7ec98c12e5ad4d8e9d75d06eb9220f7a1ef730fddd1bf21e4",
+  "scope": "Actual observations only; not generated from prompts.",
+  "pages": [
+    {
+      "page": 1,
+      "sha256": "b99d67870e99c127c1d3faef71ac4e3f694fcdcc7b58565f820a8580497a591d",
+      "head_neck": "头朝围栏方向脖颈自然",
+      "shoulders_arms": "双臂前持地图，同伴一臂指向围栏",
+      "torso_pelvis": "躯干直立骨盆朝向与双腿一致",
+      "knees_feet": "双腿直立卷裤脚两鞋平贴",
+      "ground_support": "全员双脚平贴地面承重",
+      "hand_object_contact": "双手真实握住地图边缘",
+      "gaze_object_orientation": "视线看向围栏与同伴所指处"
+    },
+    {
+      "page": 2,
+      "sha256": "30916577198cf755711d6282b130292931af1f99c84754ca5008a34e51ae146e",
+      "head_neck": "头低下看地图脖颈自然",
+      "shoulders_arms": "双手展开地图，同伴双臂抱胸",
+      "torso_pelvis": "躯干直立骨盆朝向与双腿一致",
+      "knees_feet": "双腿直立两鞋平贴",
+      "ground_support": "两人双脚平贴地面",
+      "hand_object_contact": "双手真实握住地图两侧",
+      "gaze_object_orientation": "视线落在地图路线上"
+    },
+    {
+      "page": 3,
+      "sha256": "a3fabb0fd468fcfa04fddbf67f5bb2144dae62bfe217148ee6b1a333d3b09ef3",
+      "head_neck": "头朝同伴与卡片脖颈自然",
+      "shoulders_arms": "右手放卡左手扶桌沿，同伴双手扶地图",
+      "torso_pelvis": "躯干微前倾骨盆正",
+      "knees_feet": "双腿直立两鞋平贴，桌后下身自然遮挡",
+      "ground_support": "两人双脚落地承重",
+      "hand_object_contact": "右手指真实触卡片",
+      "gaze_object_orientation": "视线看向桌面卡片与同伴"
+    },
+    {
+      "page": 4,
+      "sha256": "f8d56e88a8983d0c8616371cf31425171b4a03e2ab2355bad2b4a02c04adba87",
+      "head_neck": "头抬向灯塔脖颈自然",
+      "shoulders_arms": "右臂上举指向灯塔左手持卷图，同伴搭凉棚",
+      "torso_pelvis": "躯干直立骨盆朝向与双腿一致",
+      "knees_feet": "双腿直立两鞋平贴",
+      "ground_support": "两人双脚平贴地面",
+      "hand_object_contact": "左手真实握住卷起地图",
+      "gaze_object_orientation": "视线与同伴同望灯塔"
+    },
+    {
+      "page": 5,
+      "sha256": "2a80c3c262ea965b91630b50a0a933bd15ede3c9effcc256e654f51d00bb5b81",
+      "head_neck": "头抬向施工区脖颈自然",
+      "shoulders_arms": "右臂伸出指向木板左手扶膝，同伴双手持牌杆",
+      "torso_pelvis": "蹲姿躯干前倾骨盆与双腿一致",
+      "knees_feet": "双膝弯曲脚掌落地",
+      "ground_support": "蹲姿脚掌承重，同伴双脚平贴",
+      "hand_object_contact": "左手真实扶膝，同伴握牌杆",
+      "gaze_object_orientation": "视线看向围栏内施工木板"
+    },
+    {
+      "page": 6,
+      "sha256": "57d23650ae38dbf8d50289653a752f3dcfe6577a702fc8ffb12b5e76e7c20454",
+      "head_neck": "头朝同伴方向脖颈自然",
+      "shoulders_arms": "双臂向两侧分指两条路，同伴坐凳双手交握",
+      "torso_pelvis": "躯干直立骨盆朝向与双腿一致",
+      "knees_feet": "双腿分立两鞋平贴",
+      "ground_support": "站立双脚承重，同伴石凳承重脚掌落地",
+      "hand_object_contact": "双手未悬空持物，指向明确",
+      "gaze_object_orientation": "视线看向坐凳同伴"
+    },
+    {
+      "page": 7,
+      "sha256": "8a62b08ee79460244e2a5d5f41c7063a3e18ae966832d831e9d9498cd01ebef5",
+      "head_neck": "头微低看地图脖颈自然",
+      "shoulders_arms": "双手持地图前行，同伴双臂自然摆动",
+      "torso_pelvis": "躯干直立骨盆与步态一致",
+      "knees_feet": "双腿交替迈步脚掌落地",
+      "ground_support": "步行双脚交替承重",
+      "hand_object_contact": "双手真实握住地图",
+      "gaze_object_orientation": "视线落在地图上，同伴望前方"
+    },
+    {
+      "page": 8,
+      "sha256": "a020c95a55ac4b617b10d9fd697058a3a5a0fe5790d4b5ac5a28def700e59131",
+      "head_neck": "头朝同伴脖颈自然",
+      "shoulders_arms": "右手食指描地图左手扶桌，同伴竖拇指",
+      "torso_pelvis": "躯干微前倾骨盆正",
+      "knees_feet": "双腿直立两鞋平贴",
+      "ground_support": "两人双脚平贴地面",
+      "hand_object_contact": "食指真实触碰地图路线",
+      "gaze_object_orientation": "视线看向同伴与地图之间"
+    },
+    {
+      "page": 9,
+      "sha256": "79584fe779c8d8231c1489c986f69491a646add69d7c469d7cbcd7e9629ce9e6",
+      "head_neck": "头低下看书脖颈自然",
+      "shoulders_arms": "双肩放松双手捧书于膝前阅读",
+      "torso_pelvis": "坐姿躯干直立骨盆由椅面承托",
+      "knees_feet": "双膝弯曲两鞋平贴",
+      "ground_support": "椅面承重双脚平贴地面",
+      "hand_object_contact": "双手真实托住书脊与封面",
+      "gaze_object_orientation": "视线落在打开的书页上"
+    },
+    {
+      "page": 10,
+      "sha256": "fc54bf2fa8776aae3c9eca449d5f6d68ed2d8e0f6fd991bc51661401feccf617",
+      "head_neck": "头抬向灯塔脖颈自然",
+      "shoulders_arms": "右臂上举指向灯塔左手持地图，同伴举拳",
+      "torso_pelvis": "躯干直立骨盆朝向与双腿一致",
+      "knees_feet": "双腿直立两鞋平贴",
+      "ground_support": "两人双脚平贴地面",
+      "hand_object_contact": "左手真实握住地图",
+      "gaze_object_orientation": "视线与同伴同望灯塔"
+    }
+  ]
+}

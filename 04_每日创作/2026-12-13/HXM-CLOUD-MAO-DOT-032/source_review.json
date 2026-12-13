@@ -1,0 +1,19 @@
+{
+  "status": "passed",
+  "manual_read": true,
+  "plan_sha256": "a2f150ed1988adb58238293c72a5195e5551bba9f3ad92ea05d2ed56da6d9e29",
+  "primary_source_id": "S07",
+  "source_url": "https://www.marxists.org/chinese/maozedong/marxist.org-chinese-mao-19430601.htm",
+  "source_locator": "分散意见的研究集中与再检验",
+  "original_context_note": "实读原文第四节：1943年为中共中央所写决定，论将群众分散的无系统的意见集中起来、经过研究化为集中的系统的意见，再到群众中宣传解释、见之行动并在行动中考验，循环往复；语境是领导方法与群众路线。",
+  "paraphrase_note": "第8页集中要经过研究为意译；分需要、核事实、顾少数、试行一周为现代应用步骤，非原著逐字表达。",
+  "modern_application_note": "社区小食堂留言墙、太咸三种需要、台阶防滑与试行一周均为原创虚构现代类比。",
+  "limits_note": "原著未规定现代食堂或投票程序；不以分析取消合理参与，正式表决另按真实规则，不把一次投票等同原文群众路线。",
+  "quote_mode": "no_direct_quotes",
+  "direct_quotes": [],
+  "checked_sections": [
+    "从群众中来，到群众中去（第四节）",
+    "一般号召和个别指导相结合"
+  ],
+  "checked_date": "2026-12-13"
+}

@@ -1,0 +1,145 @@
+{
+  "status": "passed",
+  "actual_images_viewed": true,
+  "reviewed_at_utc": "2026-12-13T08:31:26Z",
+  "plan_sha256": "c1324fe4ca7afd772f8e74cad900691fc02655ff99d923ec86727f4ba5ff4e4f",
+  "manifest_sha256": "d61b5119232df77cfec8477ccb53716ed742a51db68a359545d5e98b6b7e9461",
+  "pages": [
+    {
+      "page": 1,
+      "sha256": "606a052d0d6362d50b1bc711b92e77307370b62ea7297a2e35e67b83d5c6ca38",
+      "observation": "青年双手抱满钥匙串讲解板扳手疲惫回望，三位志愿者空手排队无奈，半挂展板靠墙，双脚平贴。",
+      "physical_evidence": "青年双手抱满钥匙串讲解板扳手疲惫回望，三位志愿者空手排队无奈，半挂展板靠墙，双脚平贴。"
+    },
+    {
+      "page": 2,
+      "sha256": "15100dc9194a6ba5fa19837d63b27567a179b315d1e828aef5fe50fa1d63496e",
+      "observation": "返修页：青年双脚平贴地面双手调与肩同高壁挂射灯，三位志愿者身后空手看着，小展板靠墙。",
+      "physical_evidence": "返修页：青年双脚平贴地面双手调与肩同高壁挂射灯，三位志愿者身后空手看着，小展板靠墙。"
+    },
+    {
+      "page": 3,
+      "sha256": "96c9a997411ffaea73f0411d966eadc9b43df4f25a89f7e67e8ec720f2e23a35",
+      "observation": "青年一手指脑袋一手摊开、钥匙挂腰间，空挂钩与空白方框箭头图板，两位志愿者挠头托腮。",
+      "physical_evidence": "青年一手指脑袋一手摊开、钥匙挂腰间，空挂钩与空白方框箭头图板，两位志愿者挠头托腮。"
+    },
+    {
+      "page": 4,
+      "sha256": "f9e71086650bb09e24eba15f7ea51b29f0140eefd508304c3eee5fda9fd4e2b7",
+      "observation": "女志愿者双手扶小展板挂上挂钩，青年侧旁双手垂放只看不伸手，备用小展板靠墙落地。",
+      "physical_evidence": "女志愿者双手扶小展板挂上挂钩，青年侧旁双手垂放只看不伸手，备用小展板靠墙落地。"
+    },
+    {
+      "page": 5,
+      "sha256": "30da8830a81be0350bf2b15bc958c5baf223d6c50238aea18a73e85743be6b48",
+      "observation": "女志愿者右手指向中间展板定顺序，两同伴扶展板边框，青年抱臂旁观，盾牌图形安全牌立脚边。",
+      "physical_evidence": "女志愿者右手指向中间展板定顺序，两同伴扶展板边框，青年抱臂旁观，盾牌图形安全牌立脚边。"
+    },
+    {
+      "page": 6,
+      "sha256": "cf2c07839defc1a6bd50b44d85163bb8d3045f65bfc00efeae20feff4e55952d",
+      "observation": "歪挂小展板上女志愿者双手贴水平尺低头查看，青年蹲侧前方一手摊开提问不碰展板。",
+      "physical_evidence": "歪挂小展板上女志愿者双手贴水平尺低头查看，青年蹲侧前方一手摊开提问不碰展板。"
+    },
+    {
+      "page": 7,
+      "sha256": "581aff2597d2c2675d7440ec98fc3e51b24b9617998c92b1384e96aae630ca48",
+      "observation": "女志愿者独自钥匙开玻璃门、同伴门内按开关亮灯，青年门外双手空空，上锁配电箱盾牌牌无人触碰。",
+      "physical_evidence": "女志愿者独自钥匙开玻璃门、同伴门内按开关亮灯，青年门外双手空空，上锁配电箱盾牌牌无人触碰。"
+    },
+    {
+      "page": 8,
+      "sha256": "c9fa32e0dbe9870ef2428ca84deb3a38d3bfba817b3f9f14a50bb896310c2eda",
+      "observation": "长凳实坐双手捧素色无字册子阅读，双脚平放，整齐展板与空挂钩在后。",
+      "physical_evidence": "长凳实坐双手捧素色无字册子阅读，双脚平放，整齐展板与空挂钩在后。"
+    },
+    {
+      "page": 9,
+      "sha256": "9cd5d4ae014f888996a72eed995b2dbc932d06d34a4ae9571e2599c83811ad0f",
+      "observation": "返修页：展厅门敞开展板整齐射灯亮，三志愿者迎客调灯挂板，青年无包挥手告别双手不再抱工具。",
+      "physical_evidence": "返修页：展厅门敞开展板整齐射灯亮，三志愿者迎客调灯挂板，青年无包挥手告别双手不再抱工具。"
+    }
+  ],
+  "transitions": [
+    {
+      "from": 1,
+      "to": 2,
+      "observation": "抱满工具单点，分优秀与只有我会"
+    },
+    {
+      "from": 2,
+      "to": 3,
+      "observation": "独调射灯，定位脑中判断"
+    },
+    {
+      "from": 3,
+      "to": 4,
+      "observation": "判断未共享，进练习区共同练"
+    },
+    {
+      "from": 4,
+      "to": 5,
+      "observation": "练习后交真实判断权"
+    },
+    {
+      "from": 5,
+      "to": 6,
+      "observation": "定顺序后挂歪反馈不代做"
+    },
+    {
+      "from": 6,
+      "to": 7,
+      "observation": "自查后独立开厅核验"
+    },
+    {
+      "from": 7,
+      "to": 8,
+      "observation": "接手核验后读原著"
+    },
+    {
+      "from": 8,
+      "to": 9,
+      "observation": "来源意译后请假日照常开门兑现"
+    }
+  ],
+  "criteria": {
+    "depth": {
+      "status": "passed",
+      "evidence": "单点停摆推进分优秀与脆弱、脑中判断、练习区、交判断权、反馈不代做、独立核验与资格边界，共同能力机制完整。"
+    },
+    "hook": {
+      "status": "passed",
+      "evidence": "首图青年抱满钥匙扳手讲解板、志愿者空手排队、半挂展板，我一停全组停同屏成立，与selected钩子A一致。"
+    },
+    "payoff": {
+      "status": "passed",
+      "evidence": "末页请假日展厅照常开门、三志愿者各忙一处、青年无包挥手，兑现能干是带出一组人。"
+    },
+    "anatomy": {
+      "status": "passed",
+      "evidence": "逐页核赭黄短身青年与志愿者站蹲坐手部，无主系列人物，主角无包无饰品。"
+    },
+    "physical": {
+      "status": "passed",
+      "evidence": "双脚展板门框长凳落地，手与钥匙射灯展板水平尺书接触成立，无悬浮物；第2页R001悬空已淘汰。"
+    },
+    "continuity": {
+      "status": "passed",
+      "evidence": "同一展览厅展板射灯钥匙从青年独占到志愿者接手，练习区挂钩小展板返场；第9页R001背包已淘汰返修。"
+    },
+    "typography": {
+      "status": "passed",
+      "evidence": "9页final文字逐字核对与plan一致，图内展板图板牌子无伪字。"
+    },
+    "novelty": {
+      "status": "passed",
+      "evidence": "社区展览志愿班轮换练习区，不同于近5期筹备托盘任务板纸琴键图书角食堂留言墙共享工具屋。"
+    }
+  },
+  "defects": [],
+  "douyin_preview": "pending",
+  "phone_feed_check": "pending",
+  "audio_listening_and_license": "pending",
+  "ai_label_check": "pending",
+  "published": false
+}

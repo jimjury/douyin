@@ -1,0 +1,435 @@
+{
+  "id": "HXM-CLOUD-MAO-DOT-034",
+  "title": "一个人一直最能干，团队为什么反而越来越脆",
+  "source_topic_id": "MAO-DOT-034",
+  "status": "draft",
+  "editorial": {
+    "topic_key": "MAO-DOT-034",
+    "reader_problem": "把所有经验与关键判断集中在一个可靠的人身上",
+    "central_claim": "培养可接手的共同能力，让骨干帮助更多人实际成长",
+    "mechanism": "脆弱不在骨干能干，而在经验与关键判断只存在一个人身上、团队只有一条路径。把脑中判断讲清，在低风险练习区共同练，让新人在真实范围内作决定，骨干给反馈不代做，再以独立实作核验接手能力；高风险岗位仍须真实资格。",
+    "transfer": "把展览志愿班做法用到家庭照护排班时，先讲清用药与就诊判断，在低风险时段共同练，让家人独立值一次班核验，高风险医疗决定仍找有资格的医生。",
+    "boundary": "不是为了可替代而贬低个人，重要岗位仍要具备真实资格；不能把个人喜好或一次投票等同于原文群众路线。",
+    "content_positioning": {
+      "primary_pillar": "阅读与经典启发",
+      "secondary_pillars": [
+        "独立思考",
+        "协作方法"
+      ],
+      "growth_problem": "把所有经验与关键判断集中在一个可靠的人身上。",
+      "reader_change": "把脑中判断讲清、共同练习、交出真实判断权并独立核验接手。",
+      "positive_value_evidence": "第4页练习区共同练，第5页新人决定顺序，第6页反馈不代做，第7页独立开厅核验。"
+    },
+    "tag_selection": [
+      {
+        "tag": "毛选",
+        "evidence": "第8页篇名意译"
+      },
+      {
+        "tag": "独立思考",
+        "evidence": "第2页分优秀与单点"
+      },
+      {
+        "tag": "协作方法",
+        "evidence": "第4-7页共同练习与接手核验"
+      }
+    ]
+  },
+  "scenes": [
+    {
+      "id": "A",
+      "types": "社区展览厅入口与展墙",
+      "world": "玻璃门、半挂/整齐展板、射灯、上锁配电箱。"
+    },
+    {
+      "id": "B",
+      "types": "展览志愿班轮换练习区",
+      "world": "矮墙、空挂钩、无字流程图板、小展板、水平尺。"
+    },
+    {
+      "id": "C",
+      "types": "展厅角落长凳阅读",
+      "world": "长凳、素色册子、整齐展板背景。"
+    }
+  ],
+  "props": [
+    {
+      "id": "panels",
+      "identity": "无字展板：大展板与练习小展板，半挂到整齐"
+    },
+    {
+      "id": "keys",
+      "identity": "一串钥匙，先只在青年腰间，后由志愿者开门"
+    },
+    {
+      "id": "volunteers",
+      "identity": "三位志愿者配角，不穿赭黄卫衣"
+    },
+    {
+      "id": "spotlight",
+      "identity": "展厅射灯一排"
+    },
+    {
+      "id": "hooks",
+      "identity": "练习区一排空挂钩"
+    },
+    {
+      "id": "board",
+      "identity": "无字流程图板，只有图形方框箭头"
+    },
+    {
+      "id": "sign",
+      "identity": "无字安全检查牌，盾牌图形"
+    },
+    {
+      "id": "level",
+      "identity": "水平尺一把"
+    },
+    {
+      "id": "cabinet",
+      "identity": "上锁配电箱，盾牌图形小牌"
+    },
+    {
+      "id": "bench",
+      "identity": "展厅角落长凳与素色册子"
+    }
+  ],
+  "pages": [
+    {
+      "page": 1,
+      "lines": [
+        "所有事都来找我，",
+        "展厅转得很快。",
+        "我一停，全组停。"
+      ],
+      "scene_id": "A",
+      "scene": "社区展览厅入口，赭黄卫衣青年双手抱满钥匙串、讲解牌和调光小扳手站在半挂展板前，三位志愿者空手排队等他分派，展板只挂好一半，青年疲惫回望。",
+      "reader_gain": "能干者成单点的停摆风险同屏成立。",
+      "next_reason": "脆弱出在人还是路径？",
+      "deletion_cost": "删掉失去具体问题与钩子。",
+      "protagonist_visible": true,
+      "props": [
+        "panels",
+        "keys",
+        "volunteers"
+      ]
+    },
+    {
+      "page": 2,
+      "lines": [
+        "我能干是真的，",
+        "只有我会也是真的。",
+        "后一句才是脆弱。"
+      ],
+      "scene_id": "A",
+      "scene": "展厅内青年双脚平贴地面、双手调整与肩同高的壁挂射灯，三位志愿者站在身后空手看着、插不上手，旁边还有未挂的小展板靠墙。",
+      "reader_gain": "个人优秀与只有一条路径被分开。",
+      "next_reason": "哪些判断只在他脑子里？",
+      "deletion_cost": "删掉核心区分，只剩抱怨忙。",
+      "protagonist_visible": true,
+      "props": [
+        "spotlight",
+        "panels",
+        "volunteers"
+      ]
+    },
+    {
+      "page": 3,
+      "lines": [
+        "钥匙在哪、灯怎么调、",
+        "哪块展板先挂，",
+        "都在我一个脑子里。"
+      ],
+      "scene_id": "B",
+      "scene": "轮换练习区墙面一排空挂钩和无字流程图板，青年一手指自己脑袋、一手摊开，志愿者看着空挂钩和空白图板摇头，钥匙串只挂在青年腰间。",
+      "reader_gain": "未讲清的判断被定位：经验未变成共同知识。",
+      "next_reason": "先从哪里开始练？",
+      "deletion_cost": "删掉无法知道要补什么。",
+      "protagonist_visible": true,
+      "props": [
+        "hooks",
+        "keys",
+        "board"
+      ]
+    },
+    {
+      "page": 4,
+      "lines": [
+        "先在练习区练：",
+        "挂一块小展板，",
+        "错了也能重来。"
+      ],
+      "scene_id": "B",
+      "scene": "练习区矮墙前，一位女志愿者双手扶正一块小展板挂上挂钩，青年站在侧后方双手自然垂放、只看着不伸手，地上有备用小展板。",
+      "reader_gain": "低风险共同练习开始，骨干不代做。",
+      "next_reason": "练习之后敢让她真决定吗？",
+      "deletion_cost": "删掉成长没有安全台阶。",
+      "protagonist_visible": true,
+      "props": [
+        "panels",
+        "hooks",
+        "volunteers"
+      ]
+    },
+    {
+      "page": 5,
+      "lines": [
+        "这次她决定顺序，",
+        "我只守安全底线，",
+        "不抢方向盘。"
+      ],
+      "scene_id": "A",
+      "scene": "正式展厅里女志愿者站在三块待挂展板前，右手指向其中一块作出选择，另两位志愿者扶着展板等她发令，青年站在后方抱臂旁观、脚边放无字安全检查牌。",
+      "reader_gain": "新人在真实范围内作判断，骨干只守底线。",
+      "next_reason": "她做错时骨干怎么办？",
+      "deletion_cost": "删掉判断权没有真正交出。",
+      "protagonist_visible": true,
+      "props": [
+        "panels",
+        "volunteers",
+        "sign"
+      ]
+    },
+    {
+      "page": 6,
+      "lines": [
+        "她挂歪了，",
+        "我不伸手重挂，",
+        "先问她看见了什么。"
+      ],
+      "scene_id": "B",
+      "scene": "练习区一块小展板明显倾斜，女志愿者手持水平尺贴在展板上沿低头查看，青年蹲在侧前方摊开一手提问、另一手不碰展板，表情温和。",
+      "reader_gain": "反馈代替代做，错误变成学习材料。",
+      "next_reason": "怎样确认她真的接得住？",
+      "deletion_cost": "删掉骨干角色转变不成立。",
+      "protagonist_visible": true,
+      "props": [
+        "panels",
+        "level",
+        "volunteers"
+      ]
+    },
+    {
+      "page": 7,
+      "lines": [
+        "讲过不算会，",
+        "独立做完才算。",
+        "高风险仍找有资格的人。"
+      ],
+      "scene_id": "A",
+      "scene": "清晨展厅，女志愿者独自用钥匙打开玻璃门、另一位志愿者开射灯，青年站在门外双手空空看着；墙边上锁配电箱挂盾牌图形小牌，无人触碰。",
+      "reader_gain": "接手能力被独立实作核验，高风险岗位资格边界保留。",
+      "next_reason": "这和原著有什么关系？",
+      "deletion_cost": "删掉接手只是听过讲解。",
+      "protagonist_visible": true,
+      "props": [
+        "keys",
+        "spotlight",
+        "cabinet"
+      ]
+    },
+    {
+      "page": 8,
+      "lines": [
+        "读《关于领导方法的",
+        "若干问题》，我学到",
+        "骨干要和大家一起长。"
+      ],
+      "scene_id": "C",
+      "scene": "展厅角落长凳上青年坐着双手捧素色册子阅读，双脚平放，身后是挂整齐的展板和练习区空挂钩，暖光。",
+      "reader_gain": "原著意译归属与界线说清。",
+      "next_reason": "回到展厅怎样收尾？",
+      "deletion_cost": "删掉失去来源界线说明。",
+      "protagonist_visible": true,
+      "props": [
+        "bench",
+        "panels"
+      ]
+    },
+    {
+      "page": 9,
+      "lines": [
+        "我请假那天，",
+        "展厅照常开门。",
+        "能干，是带出一组人。"
+      ],
+      "scene_id": "A",
+      "scene": "返场展厅大门敞开、展板整齐、射灯亮起，三位志愿者各忙一处：一位迎客、一位调低处壁挂射灯、一位挂小展板；青年站在门边挥手告别、双手不再抱满工具且无包，神情轻松。",
+      "reader_gain": "末页兑现：共同能力让团队不再单点脆弱。",
+      "next_reason": "下次忙不过来先带谁练？",
+      "deletion_cost": "没有返场问题未闭合。",
+      "protagonist_visible": true,
+      "props": [
+        "panels",
+        "spotlight",
+        "volunteers"
+      ]
+    }
+  ],
+  "story_review": {
+    "status": "passed",
+    "manual_read": true,
+    "hook_candidates": [
+      {
+        "id": "A",
+        "lines": [
+          "所有事都来找我，",
+          "展厅转得很快。",
+          "我一停，全组停。"
+        ],
+        "why": "抱满工具与志愿者空手排队、半挂展板同屏，单点停摆具体可见。"
+      },
+      {
+        "id": "B",
+        "lines": [
+          "最能干的人请假了，",
+          "团队为什么停摆？"
+        ],
+        "why": "提问直接但无现场载体。"
+      },
+      {
+        "id": "C",
+        "lines": [
+          "骨干的价值",
+          "是带出更多骨干。"
+        ],
+        "why": "判断先行少过程与人物。"
+      }
+    ],
+    "selected_hook_id": "A",
+    "beats": [
+      {
+        "page": 1,
+        "reader_gain": "能干者成单点的停摆风险同屏成立。",
+        "next_reason": "脆弱出在人还是路径？",
+        "deletion_cost": "删掉失去具体问题与钩子。"
+      },
+      {
+        "page": 2,
+        "reader_gain": "个人优秀与只有一条路径被分开。",
+        "next_reason": "哪些判断只在他脑子里？",
+        "deletion_cost": "删掉核心区分，只剩抱怨忙。"
+      },
+      {
+        "page": 3,
+        "reader_gain": "未讲清的判断被定位：经验未变成共同知识。",
+        "next_reason": "先从哪里开始练？",
+        "deletion_cost": "删掉无法知道要补什么。"
+      },
+      {
+        "page": 4,
+        "reader_gain": "低风险共同练习开始，骨干不代做。",
+        "next_reason": "练习之后敢让她真决定吗？",
+        "deletion_cost": "删掉成长没有安全台阶。"
+      },
+      {
+        "page": 5,
+        "reader_gain": "新人在真实范围内作判断，骨干只守底线。",
+        "next_reason": "她做错时骨干怎么办？",
+        "deletion_cost": "删掉判断权没有真正交出。"
+      },
+      {
+        "page": 6,
+        "reader_gain": "反馈代替代做，错误变成学习材料。",
+        "next_reason": "怎样确认她真的接得住？",
+        "deletion_cost": "删掉骨干角色转变不成立。"
+      },
+      {
+        "page": 7,
+        "reader_gain": "接手能力被独立实作核验，高风险岗位资格边界保留。",
+        "next_reason": "这和原著有什么关系？",
+        "deletion_cost": "删掉接手只是听过讲解。"
+      },
+      {
+        "page": 8,
+        "reader_gain": "原著意译归属与界线说清。",
+        "next_reason": "回到展厅怎样收尾？",
+        "deletion_cost": "删掉失去来源界线说明。"
+      },
+      {
+        "page": 9,
+        "reader_gain": "末页兑现：共同能力让团队不再单点脆弱。",
+        "next_reason": "下次忙不过来先带谁练？",
+        "deletion_cost": "没有返场问题未闭合。"
+      }
+    ],
+    "depth_review": {
+      "default_belief": "只要最能干的人一直在、什么都交给他，团队就是可靠的。",
+      "mechanism": "脆弱不在骨干能干，而在经验与关键判断只存在一个人身上、团队只有一条路径。把脑中判断讲清，在低风险练习区共同练，让新人在真实范围内作决定，骨干给反馈不代做，再以独立实作核验接手能力；高风险岗位仍须真实资格。",
+      "evidence_chain": [
+        {
+          "pages": [
+            2,
+            3,
+            4
+          ],
+          "observation": "青年独调射灯志愿者空手仰望；钥匙灯光顺序都在他脑中、挂钩图板空白；练习区志愿者亲手挂小展板。",
+          "inference": "脆弱来自判断未共享，练习台阶能补。"
+        },
+        {
+          "pages": [
+            5,
+            6,
+            7
+          ],
+          "observation": "志愿者决定挂板顺序；挂歪后用水平尺自查、骨干不代做；志愿者独立开门开灯、高风险配电箱上锁。",
+          "inference": "判断权交出加反馈加独立核验，才形成可接手能力。"
+        }
+      ],
+      "transfer_test": {
+        "different_context": "家庭照护排班与值班接手。",
+        "application": "把展览志愿班做法用到家庭照护排班时，先讲清用药与就诊判断，在低风险时段共同练，让家人独立值一次班核验，高风险医疗决定仍找有资格的医生。"
+      },
+      "boundary": "不是为了可替代而贬低个人，重要岗位仍要具备真实资格；不能把个人喜好或一次投票等同于原文群众路线。"
+    },
+    "page_budget": {
+      "page_count": 9,
+      "why_this_length": "单点停摆、分优秀与脆弱、脑中判断、练习区、真实判断、反馈不代做、独立核验与资格边界、来源、请假兑现九页，各承担一步。",
+      "merge_check": "练习区与真实判断相邻但一个是低风险台阶、一个是交判断权，合并会跳级，保留。",
+      "expansion_check": "保留脑中判断页，避免带人变成泛泛授权口号。"
+    }
+  },
+  "published": false,
+  "visual_world": {
+    "world_key": "community_exhibition_volunteer_rotation_practice",
+    "event_key": "backbone_trains_shared_takeover_ability",
+    "primary_setting": "社区展览厅展墙射灯与志愿班轮换练习区矮墙挂钩",
+    "core_props": [
+      "半挂无字展板",
+      "一串钥匙",
+      "练习区空挂钩与小展板",
+      "水平尺"
+    ],
+    "composition_signatures": [
+      "抱满工具志愿者空手排队",
+      "独调射灯众人仰望",
+      "空挂钩空白图板",
+      "练习区亲手挂小板",
+      "志愿者指板定顺序",
+      "水平尺查歪板",
+      "独立开门开灯",
+      "请假日展厅照常开"
+    ]
+  },
+  "series_id": "HXM-MAO-CARTOON-V1",
+  "character_id": "CHAR-XIAOHE-CARTOON-V1",
+  "narrative_mode": "multi_scene_explanatory_visual_metaphors",
+  "primary_source": {
+    "id": "S07",
+    "title": "关于领导方法的若干问题",
+    "url": "https://www.marxists.org/chinese/maozedong/marxist.org-chinese-mao-19430601.htm",
+    "volume": 3,
+    "date": "1943-06-01",
+    "locator": "骨干与广泛参与的关系"
+  },
+  "characters": [
+    {
+      "id": "CHAR-XIAOHE-CARTOON-V1",
+      "lock": "赭黄无帽无口袋卫衣、米白内领、深青卷边长裤、米白深青鞋头低帮鞋，3-3.5头身，C形额卷黑短发圆眼；参考图真实传入每次生图"
+    },
+    {
+      "id": "volunteers",
+      "lock": "三位普通志愿者配角：女志愿者与两位同伴，不穿赭黄卫衣不抢主角服装"
+    }
+  ]
+}

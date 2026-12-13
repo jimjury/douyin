@@ -1,0 +1,429 @@
+{
+  "id": "HXM-CLOUD-MAO-DOT-039",
+  "title": "成绩和问题都是真的，复盘不必只能选一个",
+  "source_topic_id": "MAO-DOT-039",
+  "status": "draft",
+  "editorial": {
+    "topic_key": "MAO-DOT-039",
+    "reader_problem": "在一切都好与一无是处之间来回切换",
+    "central_claim": "按具体方面分析有效经验与未解问题，避免总评覆盖事实",
+    "mechanism": "复盘时一句总评代替全部事实：说大成功便不许提问题，说办砸了便抹掉全部成绩，两种说法都在绝对肯定与绝对否定之间切换。改法是按具体方面摆开事实——修好多少辆、教会多少人是技术与教学方面的成绩，刹车片备少、排队没编号是物资与流程方面的问题；有效的分工保留，未跟上的逐项查原因；分量不平均分配，也不互相抵消，白跑者的实际影响要单独补救；最后让保留与改变在下一次计划里各有去处。",
+    "transfer": "一次课程汇报：内容讲得清楚是真的，超时没留提问时间也是真的。按内容、节奏、互动分方面复盘，保留讲清的部分，给提问留出固定时段，而不是用一句讲得很好或全搞砸了盖住全部。",
+    "boundary": "不是平均夸一句批一句，分量取决于事实与影响；成绩不能抵消问题造成的实际损失，问题也不能抹掉已被验证的有效经验。",
+    "content_positioning": {
+      "primary_pillar": "阅读与经典启发",
+      "secondary_pillars": [
+        "复盘方法",
+        "独立思考"
+      ],
+      "growth_problem": "在一切都好与一无是处之间来回切换。",
+      "reader_change": "从一句总评选边，转到按方面同时容纳成绩与问题。",
+      "positive_value_evidence": "第3页按方面摆事实，第4页成绩面，第5页问题面，第6页保留与查因，第7页分量不抵消，第8页下次计划。"
+    },
+    "tag_selection": [
+      {
+        "tag": "毛选",
+        "evidence": "第9页篇名意译"
+      },
+      {
+        "tag": "复盘方法",
+        "evidence": "全篇按方面分析成绩与问题"
+      },
+      {
+        "tag": "独立思考",
+        "evidence": "第2-3页拒绝绝对肯定或否定"
+      }
+    ]
+  },
+  "scenes": [
+    {
+      "id": "A",
+      "types": "小区自行车互助维修棚前",
+      "world": "遮阳棚、工作长桌、修好的自行车排、蓝色自行车。"
+    },
+    {
+      "id": "B",
+      "types": "维修棚工作长桌边",
+      "world": "长桌、记录卡片、夹板、红色零件盒。"
+    },
+    {
+      "id": "C",
+      "types": "维修棚内教学与排队区",
+      "world": "倒置自行车、补胎工具、排队居民。"
+    },
+    {
+      "id": "D",
+      "types": "维修棚边安静角",
+      "world": "折叠椅、无字书、两列记录卡片板。"
+    }
+  ],
+  "props": [
+    {
+      "id": "bluebike",
+      "identity": "蓝色自行车，刹车待修的那辆"
+    },
+    {
+      "id": "clipboard",
+      "identity": "夹无字横线记录纸的夹板，带勾选图形"
+    },
+    {
+      "id": "cards",
+      "identity": "无字彩色记录卡片，只有简单图形色块"
+    },
+    {
+      "id": "partsbox",
+      "identity": "红色零件盒，装刹车片等小零件"
+    },
+    {
+      "id": "numbertags",
+      "identity": "无字圆形编号牌，只有色点图形"
+    },
+    {
+      "id": "book",
+      "identity": "无字封面书"
+    }
+  ],
+  "pages": [
+    {
+      "page": 1,
+      "lines": [
+        "修好三十二辆，",
+        "还说办砸了？"
+      ],
+      "scene_id": "A",
+      "scene": "小区自行车互助维修棚前。赭黄卫衣青年抱着记录夹板站在中央，表情为难；左边女志愿者竖大拇指庆祝，右边男志愿者抱头沮丧；身后一排修好的自行车，右侧一辆蓝色自行车单独停着。全员双脚平贴地面。",
+      "reader_gain": "两种总评与物证同屏，具体矛盾成立。",
+      "next_reason": "到底哪种说法对？",
+      "deletion_cost": "删掉失去具体问题与钩子。",
+      "protagonist_visible": true,
+      "props": [
+        "clipboard",
+        "bluebike"
+      ]
+    },
+    {
+      "page": 2,
+      "lines": [
+        "有人说大成功，",
+        "有人说全办砸了。"
+      ],
+      "scene_id": "A",
+      "scene": "维修棚前，女志愿者高举一张画着笑脸图形的无字大牌，男志愿者低头举着画哭脸图形的无字大牌，两人隔桌对峙；赭黄卫衣青年站在中间抬手劝停，桌上有记录卡片与红色零件盒。全员双脚平贴地面。",
+      "reader_gain": "绝对肯定与绝对否定两种总评被看见。",
+      "next_reason": "不选边，还能怎么复盘？",
+      "deletion_cost": "删掉两种总评的对照，问题不成立。",
+      "protagonist_visible": true,
+      "props": [
+        "cards",
+        "partsbox"
+      ]
+    },
+    {
+      "page": 3,
+      "lines": [
+        "先别总评，",
+        "把事实按方面摆开。"
+      ],
+      "scene_id": "B",
+      "scene": "工作长桌边，赭黄卫衣青年把无字彩色记录卡片在桌上分三堆摆开，右手正放下一张卡片，左手扶桌沿；两位志愿者俯身看卡片，桌角放红色零件盒与夹板。三人双脚平贴地面。",
+      "reader_gain": "给出方法：按方面摆事实，前三页兑现。",
+      "next_reason": "摆开以后，成绩面是什么样？",
+      "deletion_cost": "删掉方法页，只剩情绪对峙。",
+      "protagonist_visible": true,
+      "props": [
+        "cards",
+        "clipboard",
+        "partsbox"
+      ]
+    },
+    {
+      "page": 4,
+      "lines": [
+        "修好三十二辆，",
+        "十二个人学会了补胎。"
+      ],
+      "scene_id": "C",
+      "scene": "维修棚内，赭黄卫衣青年蹲在倒置的自行车旁，双手示范补胎动作，一位居民蹲在旁边认真学，另一位居民推着修好的自行车微笑离开；背景停着几辆修好的自行车。人物支撑自然，脚掌落地。",
+      "reader_gain": "成绩面具体：数量与教会人都是真的。",
+      "next_reason": "那问题面又是什么样？",
+      "deletion_cost": "删掉成绩面，复盘只剩问题。",
+      "protagonist_visible": true,
+      "props": [
+        "bluebike"
+      ]
+    },
+    {
+      "page": 5,
+      "lines": [
+        "刹车片备少了，",
+        "六个人白跑了一趟。"
+      ],
+      "scene_id": "A",
+      "scene": "维修棚前，赭黄卫衣青年双手捧着空了的红色零件盒，神情歉意；一位居民推着蓝色自行车转身离开，背影失望，另一位居民摊手站在旁边。全员双脚平贴地面，蓝色自行车两轮落地。",
+      "reader_gain": "问题面具体：缺货与白跑的影响是真的。",
+      "next_reason": "成绩和问题，接下来怎么处理？",
+      "deletion_cost": "删掉问题面，复盘只剩庆祝。",
+      "protagonist_visible": true,
+      "props": [
+        "partsbox",
+        "bluebike"
+      ]
+    },
+    {
+      "page": 6,
+      "lines": [
+        "有效的分工留下来，",
+        "没跟上的逐项查原因。"
+      ],
+      "scene_id": "B",
+      "scene": "工作长桌后立着一块板，板上无字卡片分左右两列；赭黄卫衣青年右手把一张卡片贴到右列，左手拿着另一张卡片，女志愿者在一旁递卡片，桌上有工具与编号牌。两人双脚平贴地面。",
+      "reader_gain": "区分已被验证的与未实现的，问题按原因查。",
+      "next_reason": "分量上，成绩能抵掉问题吗？",
+      "deletion_cost": "删掉保留与查因，分析停在罗列。",
+      "protagonist_visible": true,
+      "props": [
+        "cards",
+        "numbertags"
+      ]
+    },
+    {
+      "page": 7,
+      "lines": [
+        "三十二辆的成绩，",
+        "抵不掉六个人的白跑。"
+      ],
+      "scene_id": "A",
+      "scene": "维修棚前，赭黄卫衣青年认真地把一张无字优先卡递给推蓝色自行车的居民，另一只手扶着蓝色自行车把，居民双手接卡，神情缓和；身后修好的自行车排成一排。两人双脚平贴地面。",
+      "reader_gain": "边界成立：分量按影响，不平均、不抵消。",
+      "next_reason": "下一次，保留和改变放哪？",
+      "deletion_cost": "删掉边界，分析会被误读成各打五十大板。",
+      "protagonist_visible": true,
+      "props": [
+        "bluebike",
+        "cards"
+      ]
+    },
+    {
+      "page": 8,
+      "lines": [
+        "保留的继续做，",
+        "要改的写进下次清单。"
+      ],
+      "scene_id": "B",
+      "scene": "工作长桌边，赭黄卫衣青年与两位志愿者一起准备下一次：桌上红色零件盒装满小零件，一串无字圆形编号牌整齐排开，青年右手在夹板上勾选，女志愿者把卡片放进盒子。三人双脚平贴地面。",
+      "reader_gain": "新计划让保留与改变各有去处。",
+      "next_reason": "这和原著有什么关系？",
+      "deletion_cost": "删掉去处页，复盘没有落点。",
+      "protagonist_visible": true,
+      "props": [
+        "partsbox",
+        "numbertags",
+        "clipboard"
+      ]
+    },
+    {
+      "page": 9,
+      "lines": [
+        "读《学习和时局》：",
+        "对问题取分析态度，",
+        "别绝对肯定或否定。"
+      ],
+      "scene_id": "D",
+      "scene": "维修棚边安静角，赭黄卫衣青年坐在折叠椅上双手捧着无字封面书低头阅读，椅面承重、双脚平贴地面；身旁立着贴有左右两列无字卡片的板，蓝色自行车停在一边。",
+      "reader_gain": "原著意译归属与界线说清。",
+      "next_reason": "回到维修棚，怎样收尾？",
+      "deletion_cost": "删掉失去来源界线说明。",
+      "protagonist_visible": true,
+      "props": [
+        "book",
+        "cards",
+        "bluebike"
+      ]
+    },
+    {
+      "page": 10,
+      "lines": [
+        "成绩是真的，问题也是真的，",
+        "复盘不必只能选一个。"
+      ],
+      "scene_id": "A",
+      "scene": "下一次维修日，维修棚前，推蓝色自行车的居民骑上修好的蓝色自行车微笑挥手，赭黄卫衣青年站在工作长桌边挥手回应，桌上两列记录卡片板、编号牌与装满的红色零件盒，背景居民有序排队。人物双脚落地，骑车者双手扶把。",
+      "reader_gain": "末页兑现：同时容纳真实进步与真实不足。",
+      "next_reason": "下次复盘，先总评还是先摆事实？",
+      "deletion_cost": "没有返场问题未闭合。",
+      "protagonist_visible": true,
+      "props": [
+        "bluebike",
+        "cards",
+        "partsbox",
+        "numbertags"
+      ]
+    }
+  ],
+  "story_review": {
+    "status": "passed",
+    "manual_read": true,
+    "hook_candidates": [
+      {
+        "id": "A",
+        "lines": [
+          "修好三十二辆，",
+          "还说办砸了？"
+        ],
+        "why": "成绩数字与办砸总评同屏冲突，物证在场。"
+      },
+      {
+        "id": "B",
+        "lines": [
+          "复盘时，成绩和问题",
+          "只能留一个？"
+        ],
+        "why": "提问直接但无现场载体。"
+      },
+      {
+        "id": "C",
+        "lines": [
+          "别让一句总评",
+          "盖住全部事实。"
+        ],
+        "why": "判断先行少过程与人物。"
+      }
+    ],
+    "selected_hook_id": "A",
+    "beats": [
+      {
+        "page": 1,
+        "reader_gain": "两种总评与物证同屏，具体矛盾成立。",
+        "next_reason": "到底哪种说法对？",
+        "deletion_cost": "删掉失去具体问题与钩子。"
+      },
+      {
+        "page": 2,
+        "reader_gain": "绝对肯定与绝对否定两种总评被看见。",
+        "next_reason": "不选边，还能怎么复盘？",
+        "deletion_cost": "删掉两种总评的对照，问题不成立。"
+      },
+      {
+        "page": 3,
+        "reader_gain": "给出方法：按方面摆事实，前三页兑现。",
+        "next_reason": "摆开以后，成绩面是什么样？",
+        "deletion_cost": "删掉方法页，只剩情绪对峙。"
+      },
+      {
+        "page": 4,
+        "reader_gain": "成绩面具体：数量与教会人都是真的。",
+        "next_reason": "那问题面又是什么样？",
+        "deletion_cost": "删掉成绩面，复盘只剩问题。"
+      },
+      {
+        "page": 5,
+        "reader_gain": "问题面具体：缺货与白跑的影响是真的。",
+        "next_reason": "成绩和问题，接下来怎么处理？",
+        "deletion_cost": "删掉问题面，复盘只剩庆祝。"
+      },
+      {
+        "page": 6,
+        "reader_gain": "区分已被验证的与未实现的，问题按原因查。",
+        "next_reason": "分量上，成绩能抵掉问题吗？",
+        "deletion_cost": "删掉保留与查因，分析停在罗列。"
+      },
+      {
+        "page": 7,
+        "reader_gain": "边界成立：分量按影响，不平均、不抵消。",
+        "next_reason": "下一次，保留和改变放哪？",
+        "deletion_cost": "删掉边界，分析会被误读成各打五十大板。"
+      },
+      {
+        "page": 8,
+        "reader_gain": "新计划让保留与改变各有去处。",
+        "next_reason": "这和原著有什么关系？",
+        "deletion_cost": "删掉去处页，复盘没有落点。"
+      },
+      {
+        "page": 9,
+        "reader_gain": "原著意译归属与界线说清。",
+        "next_reason": "回到维修棚，怎样收尾？",
+        "deletion_cost": "删掉失去来源界线说明。"
+      },
+      {
+        "page": 10,
+        "reader_gain": "末页兑现：同时容纳真实进步与真实不足。",
+        "next_reason": "下次复盘，先总评还是先摆事实？",
+        "deletion_cost": "没有返场问题未闭合。"
+      }
+    ],
+    "depth_review": {
+      "default_belief": "复盘就是给整件事一个总评：要么大成功不许提问题，要么一处失误全盘否定。",
+      "mechanism": "复盘时一句总评代替全部事实：说大成功便不许提问题，说办砸了便抹掉全部成绩，两种说法都在绝对肯定与绝对否定之间切换。改法是按具体方面摆开事实——修好多少辆、教会多少人是技术与教学方面的成绩，刹车片备少、排队没编号是物资与流程方面的问题；有效的分工保留，未跟上的逐项查原因；分量不平均分配，也不互相抵消，白跑者的实际影响要单独补救；最后让保留与改变在下一次计划里各有去处。",
+      "evidence_chain": [
+        {
+          "pages": [
+            2,
+            3,
+            4,
+            5
+          ],
+          "observation": "笑脸牌与哭脸牌对峙；卡片按方面分堆；修好三十二辆、教会十二人补胎与刹车片备少、六人白跑并列。",
+          "inference": "成绩与问题分属不同方面，可以同时为真。"
+        },
+        {
+          "pages": [
+            6,
+            7,
+            8
+          ],
+          "observation": "卡片分保留与待查两列；优先卡递给白跑居民；零件盒补满、编号牌备好写进下次清单。",
+          "inference": "有效经验保留、问题查因补救、分量不抵消，分析才落到行动。"
+        }
+      ],
+      "transfer_test": {
+        "different_context": "一次课程汇报的内容与节奏复盘。",
+        "application": "一次课程汇报：内容讲得清楚是真的，超时没留提问时间也是真的。按内容、节奏、互动分方面复盘，保留讲清的部分，给提问留出固定时段，而不是用一句讲得很好或全搞砸了盖住全部。"
+      },
+      "boundary": "不是平均夸一句批一句，分量取决于事实与影响；不把复杂历史简化为几条万能个体心理学法则。"
+    },
+    "page_budget": {
+      "page_count": 10,
+      "why_this_length": "两种总评、摆事实、成绩面、问题面、保留查因、分量边界、下次清单、来源与兑现各需一页，10页刚好闭合。",
+      "merge_check": "排队没编号与工具没登记合并进第6页查因与第8页编号牌，不单开一页重复问题面。",
+      "expansion_check": "再加页只能重复庆祝或罗列问题，无新增认识，故不扩。"
+    },
+    "visual_world_note": "载体社区自行车互助维修日复盘，避开近5期034展览志愿班、035菜园、036剧团、037羽毛球记分台、038义卖烘焙摊。"
+  },
+  "published": false,
+  "visual_world": {
+    "world_key": "community_bike_repair_day_debrief_two_verdicts",
+    "event_key": "debrief_holds_achievements_and_problems_by_aspect",
+    "primary_setting": "小区自行车互助维修棚，修好三十二辆与刹车片缺货六人白跑并存的复盘",
+    "core_props": [
+      "蓝色待修自行车",
+      "记录夹板与彩色卡片",
+      "红色零件盒",
+      "无字圆形编号牌",
+      "笑脸哭脸无字大牌"
+    ],
+    "composition_signatures": [
+      "庆祝沮丧夹主角为难",
+      "笑脸哭脸大牌对峙",
+      "长桌分三堆卡片",
+      "蹲地示范补胎教学",
+      "捧空零件盒致歉",
+      "两列卡片板贴卡",
+      "递优先卡给白跑居民",
+      "补满零件盒备编号牌",
+      "棚边坐读无字书",
+      "骑修好蓝车挥手兑现"
+    ]
+  },
+  "series_id": "HXM-MAO-CARTOON-V1",
+  "character_id": "CHAR-XIAOHE-CARTOON-V1",
+  "narrative_mode": "multi_scene_explanatory_visual_metaphors",
+  "primary_source": {
+    "id": "S14",
+    "title": "学习和时局",
+    "url": "https://www.marxists.org/chinese/maozedong/marxist.org-chinese-mao-19440412.htm",
+    "volume": 3,
+    "date": "1944-04-12",
+    "locator": "总结经验时的分析态度"
+  }
+}

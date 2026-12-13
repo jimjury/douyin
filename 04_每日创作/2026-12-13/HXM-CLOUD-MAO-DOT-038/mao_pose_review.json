@@ -1,0 +1,117 @@
+{
+  "status": "passed",
+  "manifest_sha256": "26488dafd2dbe60c100ffce3be8de1e8986f4d0ec2f28950480c5c9ab109c298",
+  "scope": "Actual observations only; not generated from prompts.",
+  "pages": [
+    {
+      "page": 1,
+      "sha256": "6f31c0f3c37f3fffd7c8db4b868fffb6573744e0d12473a2251fe6f5e045e13e",
+      "head_neck": "头朝排队女子为难脖颈自然",
+      "shoulders_arms": "双臂前抱大红标签，志愿者托腮挠头女子摊手",
+      "torso_pelvis": "躯干直立骨盆朝向与双腿一致",
+      "knees_feet": "双腿直立卷裤脚两鞋平贴",
+      "ground_support": "全员双脚平贴地面承重",
+      "hand_object_contact": "双手真实抱红标签，方向自然合理",
+      "gaze_object_orientation": "视线看向排队女子，方向自然合理"
+    },
+    {
+      "page": 2,
+      "sha256": "3fc270ac9d0f27f9c1c4f1607d2171ed6aee15cda2fe3789c15d40e4123921a2",
+      "head_neck": "头朝排队女子脖颈自然",
+      "shoulders_arms": "右臂伸出指向饼干盒左手抱夹板，女子摊开双手",
+      "torso_pelvis": "躯干直立微侧骨盆正，方向自然合理",
+      "knees_feet": "双腿直立两鞋平贴，方向自然合理",
+      "ground_support": "两人双脚平贴地面，方向自然合理",
+      "hand_object_contact": "左手真实抱夹板右手指近盒",
+      "gaze_object_orientation": "视线与女子相对，方向自然合理"
+    },
+    {
+      "page": 3,
+      "sha256": "117e0240cbbdf160f6880222e7632f34f0779b9854fca770621bc1b67f6594d0",
+      "head_neck": "头抬向女志愿者脖颈自然",
+      "shoulders_arms": "右手拿小标签左手扶饼干盒，女志愿者摊开双手",
+      "torso_pelvis": "躯干直立骨盆正，方向自然合理",
+      "knees_feet": "双腿直立两鞋平贴，女志愿者一脚被纸箱遮挡",
+      "ground_support": "两人双脚落地承重，方向自然合理",
+      "hand_object_contact": "手真实触标签与盒，方向自然合理",
+      "gaze_object_orientation": "视线看向女志愿者，方向自然合理"
+    },
+    {
+      "page": 4,
+      "sha256": "ea80e51b6aea74b81acdf4e1b2b012d16283dc6231250d4b7b1d6ced9fb2c0e8",
+      "head_neck": "头低向找零盘脖颈自然",
+      "shoulders_arms": "右手食指点硬币左手扶桌，顾客伸手志愿者举手",
+      "torso_pelvis": "躯干直立微倾骨盆正，方向自然合理",
+      "knees_feet": "双腿直立两鞋平贴，方向自然合理",
+      "ground_support": "全员双脚平贴地面，方向自然合理",
+      "hand_object_contact": "手指真实触硬币，方向自然合理",
+      "gaze_object_orientation": "视线落找零盘，方向自然合理"
+    },
+    {
+      "page": 5,
+      "sha256": "8da8771892b837465bfc8a559e8c9daeb2fe2cb99d1f85d448f0011744e70c18",
+      "head_neck": "头朝藏盒者严肃脖颈自然",
+      "shoulders_arms": "双手抱夹板，蓝外套者弯腰双手塞盒",
+      "torso_pelvis": "躯干直立骨盆正，藏盒者弯腰骨盆后移",
+      "knees_feet": "双腿直立两鞋平贴，藏盒者膝弯脚平贴",
+      "ground_support": "全员双脚平贴地面承重",
+      "hand_object_contact": "双手抱夹板，藏盒者手触盒与纸箱",
+      "gaze_object_orientation": "视线看向藏盒者，方向自然合理"
+    },
+    {
+      "page": 6,
+      "sha256": "a81a15888ee573619724907c6b5ef220c7ff9d29d2f49d8734b54d936b31d39e",
+      "head_neck": "头朝蓝外套者脖颈自然",
+      "shoulders_arms": "双手捧夹板两侧，蓝外套者双手扶桌",
+      "torso_pelvis": "躯干直立骨盆正，方向自然合理",
+      "knees_feet": "双腿直立两鞋平贴，方向自然合理",
+      "ground_support": "两人双脚平贴地面，方向自然合理",
+      "hand_object_contact": "双手真实捧夹板，方向自然合理",
+      "gaze_object_orientation": "视线与蓝外套者相对，夹板朝两人"
+    },
+    {
+      "page": 7,
+      "sha256": "f12dbe6f103bafbaea3e62e0382541cba2054e313fe401617436cd81ade3f39d",
+      "head_neck": "头朝女志愿者脖颈自然",
+      "shoulders_arms": "右手递硬币左手垂放，女志愿者贴标签蓝外套者递盒",
+      "torso_pelvis": "躯干直立骨盆正，方向自然合理",
+      "knees_feet": "双腿直立两鞋平贴，方向自然合理",
+      "ground_support": "全员双脚平贴地面，方向自然合理",
+      "hand_object_contact": "手真实触硬币标签与饼干盒",
+      "gaze_object_orientation": "视线看向女志愿者，方向自然合理"
+    },
+    {
+      "page": 8,
+      "sha256": "2e0020c6bf79c1895edf2906d8714bbf0b1a732c330de0fd512b0f1583ddb11e",
+      "head_neck": "头朝蓝外套者脖颈自然",
+      "shoulders_arms": "一手扶饼干盒一手竖大拇指，蓝外套者双手交叠低头",
+      "torso_pelvis": "躯干直立骨盆正，方向自然合理",
+      "knees_feet": "双腿直立两鞋平贴，方向自然合理",
+      "ground_support": "全员双脚平贴地面，方向自然合理",
+      "hand_object_contact": "手真实触饼干盒，方向自然合理",
+      "gaze_object_orientation": "视线看向蓝外套者，方向自然合理"
+    },
+    {
+      "page": 9,
+      "sha256": "a06ee233ba9919bc803cd175805b048dabe4b338cfaaa97deb261e05c74f9762",
+      "head_neck": "头低向书页脖颈自然，方向自然合理",
+      "shoulders_arms": "双臂弯曲双手捧书两侧",
+      "torso_pelvis": "坐姿躯干直立骨盆落椅面",
+      "knees_feet": "膝弯曲卷裤脚两鞋平贴",
+      "ground_support": "椅面承重双脚平贴地面",
+      "hand_object_contact": "双手真实捧书，方向自然合理",
+      "gaze_object_orientation": "视线落书页书朝自己，方向自然合理"
+    },
+    {
+      "page": 10,
+      "sha256": "3d424f99c214b9bdb1af17f6fcf358064066349a53f35f370efbe285ad229a0a",
+      "head_neck": "头朝离开女子微笑脖颈自然",
+      "shoulders_arms": "一手扶夹板一手挥手，女子双手捧盒志愿者双手交叠",
+      "torso_pelvis": "躯干直立，下身被长桌自然遮挡",
+      "knees_feet": "桌前人物双腿直立两鞋平贴，离开者步态脚落地",
+      "ground_support": "桌前人物双脚平贴地面承重",
+      "hand_object_contact": "手真实触夹板与饼干盒",
+      "gaze_object_orientation": "视线看向离开女子，方向自然合理"
+    }
+  ]
+}

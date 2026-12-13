@@ -1,0 +1,20 @@
+{
+  "status": "passed",
+  "manual_read": true,
+  "plan_sha256": "319ce55b6525a5948c113000c104673ec14822fdd5ccd62ed457b992ffdedea9",
+  "primary_source_id": "S14",
+  "source_url": "https://www.marxists.org/chinese/maozedong/marxist.org-chinese-mao-19440412.htm",
+  "source_locator": "总结经验时的分析态度",
+  "original_context_note": "实读原文：1944-04-12在延安高级干部会议上的讲演，谈学习党史经验与时局；其中关于研究历史经验的态度，提出对任何问题应取分析态度、不要否定一切，批评缺乏分析头脑、爱作绝对肯定或绝对否定的简单结论，并以具体历史时期为例作两方面分析。语境是党内历史经验总结与整风学习。",
+  "paraphrase_note": "第9页对问题取分析态度、别绝对肯定或否定为意译，概括原文分析态度之意；自行车维修日、三十二辆与六人白跑、按方面摆卡片、优先卡与下次清单均为现代应用步骤，非原著逐字表达，未用引号冒充原话。",
+  "modern_application_note": "社区自行车互助维修日、零件盒、编号牌、记录卡片等均为原创虚构现代类比，非历史实录；按具体方面分析有效经验与未解问题是本篇现代延伸。",
+  "limits_note": "原著未规定现代活动复盘的程序；不把复杂历史简化为几条万能个体心理学法则；不是平均夸一句批一句，分量取决于事实与影响。",
+  "quote_mode": "no_direct_quotes",
+  "direct_quotes": [],
+  "checked_sections": [
+    "研究历史经验应取何种态度",
+    "对任何问题取分析态度不要否定一切",
+    "绝对肯定或绝对否定的简单结论之批评"
+  ],
+  "checked_date": "2026-12-13"
+}
