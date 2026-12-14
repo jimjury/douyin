@@ -1,0 +1,106 @@
+{
+  "status": "passed",
+  "manifest_sha256": "d1ffa1c3104607a27ddeccd09573b391bc8b95c81e31ff6b02a76af9d04b9ae3",
+  "pages": [
+    {
+      "page": 1,
+      "sha256": "a6fd1f6378ef39a7cbfb2007139d03e58288221a3a1df36ae5bf8788ccfaf882",
+      "head_neck": "头颈朝右看合作者，合作者头颈朝左严肃",
+      "shoulders_arms": "主角双臂抱板，合作者一臂抬手一臂指向",
+      "torso_pelvis": "两人躯干骨盆相对站立，实看成立",
+      "knees_feet": "双膝伸直双脚落地，实看成立",
+      "ground_support": "两人双脚平落地面有阴影，实看成立",
+      "hand_object_contact": "主角双手抱太阳板",
+      "gaze_object_orientation": "视线相对、朝向彼此"
+    },
+    {
+      "page": 2,
+      "sha256": "cbce6aed94bed9388bd806868e02d63ff1329ed5fd6383d766e377a7cda1beed",
+      "head_neck": "头颈微低看合作者，合作者头颈朝右指方向",
+      "shoulders_arms": "主角双臂摊开，合作者一臂抱板一臂指向",
+      "torso_pelvis": "躯干骨盆朝向彼此与舞台，实看成立",
+      "knees_feet": "双膝伸直双脚落地，实看成立",
+      "ground_support": "两人双脚平落地面，实看成立",
+      "hand_object_contact": "合作者手抱布局小板",
+      "gaze_object_orientation": "主角看合作者，合作者看所指方向"
+    },
+    {
+      "page": 3,
+      "sha256": "b5c5a4a404c71d48bb580da132d5b134ce115683f15b66f23b04f2181d2f918f",
+      "head_neck": "头颈相对，合作者抬头回应",
+      "shoulders_arms": "主角一臂摊开一臂垂下，合作者双臂捧板",
+      "torso_pelvis": "躯干骨盆相对站立，实看成立",
+      "knees_feet": "双膝伸直双脚落地，实看成立",
+      "ground_support": "两人双脚平落地面有阴影，实看成立",
+      "hand_object_contact": "合作者双手捧布局小板",
+      "gaze_object_orientation": "视线相对、朝向彼此"
+    },
+    {
+      "page": 4,
+      "sha256": "e9e8ee605aac905520f866207c38859cc9bcbdc91c6e355f44f016483d7c2651",
+      "head_neck": "主角头颈朝台下合作者，合作者侧脸朝舞台",
+      "shoulders_arms": "主角双臂扶板，合作者一臂指向一臂扶膝",
+      "torso_pelvis": "主角站台上、合作者坐椅，朝向成立",
+      "knees_feet": "主角双脚落台面，合作者双脚落地",
+      "ground_support": "台面与地面支撑清楚，实看成立",
+      "hand_object_contact": "主角双手扶太阳板边缘",
+      "gaze_object_orientation": "合作者视线朝舞台，主角回望"
+    },
+    {
+      "page": 5,
+      "sha256": "d8c3e8ac406d44e119f45c95ae81353dd458ac71335d27d194a915f7b6c7b4e3",
+      "head_neck": "头颈朝合作者，合作者低头看圆点贴",
+      "shoulders_arms": "主角双臂抱板，合作者一臂指向一臂扶板",
+      "torso_pelvis": "主角迈步躯干前倾，合作者站立，实看成立",
+      "knees_feet": "主角双脚落台面迈步，合作者双脚落地",
+      "ground_support": "台面支撑清楚有阴影，实看成立",
+      "hand_object_contact": "主角抱海浪板，合作者扶太阳板",
+      "gaze_object_orientation": "视线朝向圆点贴与彼此"
+    },
+    {
+      "page": 6,
+      "sha256": "4e02a9b546772d1daee7d236d5f70e65777a8dacac464338c6c8e2f9dc33925e",
+      "head_neck": "头颈朝前方微笑，合作者头颈朝前方",
+      "shoulders_arms": "主角一臂扶板，合作者一臂扶板一臂竖拇指",
+      "torso_pelvis": "两人躯干骨盆朝前站立，实看成立",
+      "knees_feet": "双膝伸直双脚落地，实看成立",
+      "ground_support": "两人双脚平落地面，实看成立",
+      "hand_object_contact": "各一手扶布景板边缘",
+      "gaze_object_orientation": "视线朝前方观众方向"
+    },
+    {
+      "page": 7,
+      "sha256": "e3cfa12a53ca8b61e4d7b1d55a5233c518040a633ace9c8eb8193f38fb5bea59",
+      "head_neck": "头颈朝倾斜板与合作者，合作者头颈朝主角紧张",
+      "shoulders_arms": "主角双臂握板边，合作者双臂抬起",
+      "torso_pelvis": "两人弓步躯干前倾，实看成立",
+      "knees_feet": "双膝弯曲双脚落地弓步，实看成立",
+      "ground_support": "双脚平落地面承重，实看成立",
+      "hand_object_contact": "主角双手扶稳倾斜板",
+      "gaze_object_orientation": "视线朝倾斜板与彼此"
+    },
+    {
+      "page": 8,
+      "sha256": "501df3dad7cdea7474b430701770c2c7592d442aa54e8fed16fec8948ad44621",
+      "head_neck": "主角头颈朝舞台，合作者回头朝主角",
+      "shoulders_arms": "主角一臂竖拇指一臂扶椅，合作者双臂触板",
+      "torso_pelvis": "主角坐椅、合作者站台上，朝向成立",
+      "knees_feet": "主角双脚落地，合作者双脚落台面",
+      "ground_support": "椅面与台面支撑清楚，实看成立",
+      "hand_object_contact": "合作者双手扶海浪板，主角手扶椅背",
+      "gaze_object_orientation": "视线相对、朝向彼此"
+    },
+    {
+      "page": 9,
+      "sha256": "9b4a096d5c5bfed4cfeab900e8380c8511c2c710c6d0b28c7cd2799102e0d23b",
+      "head_neck": "头颈相对相视微笑",
+      "shoulders_arms": "主角一臂摊开一臂垂下，合作者一臂竖拇指一臂垂下",
+      "torso_pelvis": "两人并肩躯干骨盆朝前，实看成立",
+      "knees_feet": "双膝伸直双脚落地，实看成立",
+      "ground_support": "两人双脚平落地面有阴影，实看成立",
+      "hand_object_contact": "无手持物，摊手与拇指手势清楚",
+      "gaze_object_orientation": "视线相对、朝向彼此"
+    }
+  ],
+  "scope": "逐页实看 final 大图七项身体观察，绑定每页 PNG 与当前 manifest。"
+}

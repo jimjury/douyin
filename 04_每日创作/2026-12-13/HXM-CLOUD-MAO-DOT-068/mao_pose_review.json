@@ -1,0 +1,116 @@
+{
+ "status": "passed",
+ "manifest_sha256": "60bf62aad738544e6eada85e11bb14e2e22fce6b02e62ad9f1f6ba3675d83b1e",
+ "pages": [
+  {
+   "page": 1,
+   "sha256": "c7565e792eff8258e91f70ce8896ab2fb96791902ee042ff99d27dd07e3fd2a0",
+   "head_neck": "头低看到访卡困惑，实看无误",
+   "shoulders_arms": "双手展开长卡，实看无误",
+   "torso_pelvis": "躯干直立骨盆正向",
+   "knees_feet": "双膝伸直双脚朝前",
+   "ground_support": "双脚平贴地面，实看无误",
+   "hand_object_contact": "双手捏到访卡两端",
+   "gaze_object_orientation": "视线落到访卡与同伴"
+  },
+  {
+   "page": 2,
+   "sha256": "0a4fd266002d1d58cd8156838e3a66f69484b4e21ba4f3ff0c159adca80818b8",
+   "head_neck": "头低看圆贴书，实看无误",
+   "shoulders_arms": "双手捧书，实看无误",
+   "torso_pelvis": "躯干直立骨盆正向",
+   "knees_feet": "双膝伸直双脚朝前",
+   "ground_support": "双脚平贴地面，实看无误",
+   "hand_object_contact": "双手托圆贴书，实看无误",
+   "gaze_object_orientation": "视线落圆贴书，实看无误"
+  },
+  {
+   "page": 3,
+   "sha256": "85b95161c199b6af74a021b7ef0ccc57fb5265fbddc8f6bf6c57e011a0bce9d9",
+   "head_neck": "头转向空托盘方向，实看无误",
+   "shoulders_arms": "一手扶架一手摊向书",
+   "torso_pelvis": "躯干微转骨盆正向",
+   "knees_feet": "双膝伸直双脚朝前",
+   "ground_support": "双脚平贴地面，实看无误",
+   "hand_object_contact": "手扶架沿，摊手向书",
+   "gaze_object_orientation": "视线落圆贴书与空托盘"
+  },
+  {
+   "page": 4,
+   "sha256": "a47f8e680dd1bb56ec1a776ed34bdbcc67e85b7c38002e49883a83e713956c52",
+   "head_neck": "头仰望张望，实看无误",
+   "shoulders_arms": "一手捏卡一手举印章",
+   "torso_pelvis": "躯干直立骨盆正向",
+   "knees_feet": "双膝伸直双脚朝前",
+   "ground_support": "双脚平贴地面，实看无误",
+   "hand_object_contact": "双手握卡与印章，实看无误",
+   "gaze_object_orientation": "视线落前方入口，实看无误"
+  },
+  {
+   "page": 5,
+   "sha256": "7ba39bf9ec53a5794f4a95682b952d992cf2199da3036f7f150268061ce28d9e",
+   "head_neck": "头转向同伴讲述，实看无误",
+   "shoulders_arms": "一手指卡一手垂放",
+   "torso_pelvis": "躯干直立骨盆正向",
+   "knees_feet": "站立双脚朝前一脚被台遮",
+   "ground_support": "可见脚平贴地面，实看无误",
+   "hand_object_contact": "手指指向空白确认卡",
+   "gaze_object_orientation": "视线落同伴与确认卡"
+  },
+  {
+   "page": 6,
+   "sha256": "d3754fdd53bbe8ab9bddfa648a010081b93dbb37df0e03c147aa91debcdfd8ed",
+   "head_neck": "头低看笔记本，实看无误",
+   "shoulders_arms": "一手扶书一手握笔",
+   "torso_pelvis": "躯干前倾骨盆蹲姿",
+   "knees_feet": "双膝弯曲双脚朝前",
+   "ground_support": "蹲姿双脚平贴地面",
+   "hand_object_contact": "手扶圆贴书，握笔记录",
+   "gaze_object_orientation": "视线落笔记本路径线"
+  },
+  {
+   "page": 7,
+   "sha256": "d18d69a64d1156886c60b1d3350b0f42767ff5e05e0b957ea9566dcd035fa6a0",
+   "head_neck": "头转向同伴讲述，实看无误",
+   "shoulders_arms": "双手捧深青书，实看无误",
+   "torso_pelvis": "躯干直立骨盆正向",
+   "knees_feet": "双膝伸直双脚朝前",
+   "ground_support": "双脚平贴地面，实看无误",
+   "hand_object_contact": "双手捧深青书，实看无误",
+   "gaze_object_orientation": "视线落同伴，实看无误"
+  },
+  {
+   "page": 8,
+   "sha256": "afcf24340f41de974ed7d80e93f47eb83e9d9fcc9be056b5eb365e38493d671d",
+   "head_neck": "头转向门外小屋，实看无误",
+   "shoulders_arms": "双手抱圆贴书，实看无误",
+   "torso_pelvis": "躯干直立骨盆正向",
+   "knees_feet": "双膝伸直双脚朝前",
+   "ground_support": "双脚平贴地面，实看无误",
+   "hand_object_contact": "双手抱圆贴书，实看无误",
+   "gaze_object_orientation": "视线落门外小屋，实看无误"
+  },
+  {
+   "page": 9,
+   "sha256": "bd2a63c659ac0861cf009e3a2bdecb6c78eb77171240855d0055c14c97f261dd",
+   "head_neck": "头转向同伴，实看无误",
+   "shoulders_arms": "一手指书一手垂放",
+   "torso_pelvis": "躯干直立骨盆正向",
+   "knees_feet": "双膝伸直双脚朝前",
+   "ground_support": "双脚平贴地面，实看无误",
+   "hand_object_contact": "手指指向托盘圆贴书",
+   "gaze_object_orientation": "视线落同伴与确认卡"
+  },
+  {
+   "page": 10,
+   "sha256": "8d468c16787c6ddbdfb0d2098d09a70d0e29512959c430a27bd36676ce78691b",
+   "head_neck": "头转向同伴微笑，实看无误",
+   "shoulders_arms": "双手递圆贴书，实看无误",
+   "torso_pelvis": "躯干直立骨盆正向",
+   "knees_feet": "双膝伸直双脚朝前",
+   "ground_support": "双脚平贴地面，实看无误",
+   "hand_object_contact": "双手递书与同伴接书接触",
+   "gaze_object_orientation": "视线落同伴与圆贴书"
+  }
+ ]
+}

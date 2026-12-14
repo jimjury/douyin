@@ -1,0 +1,117 @@
+{
+  "status": "passed",
+  "manifest_sha256": "d0ffc3a7152cf82108e1073a04a71bebf3fa06143d6f385d3a5bb72ce0c039e7",
+  "scope": "Actual observations only; not generated from prompts. final逐页大图与相邻同物横查后填写，小偏差如实记录。",
+  "pages": [
+    {
+      "page": 1,
+      "sha256": "455ded7ca3724f816586ced31edef64195f54b50d351e676e8473df1cfd8d98a",
+      "head_neck": "头颈转向绿篱弯道，与躯干朝向协调",
+      "shoulders_arms": "右臂前伸指路左臂垂落，伙伴甲叉腰指向",
+      "torso_pelvis": "躯干朝伙伴偏右，骨盆正对前方",
+      "knees_feet": "双膝伸直双脚朝前落地",
+      "ground_support": "双脚平贴碎石径旁干地面有阴影",
+      "hand_object_contact": "手指指向不接触物，伙伴甲手叉腰真实接触",
+      "gaze_object_orientation": "视线落绿篱弯道，门楼与路径朝向一致"
+    },
+    {
+      "page": 2,
+      "sha256": "2fee618834374276c2c0d8df369a32b9e93047d19cded93b80da4337be554ecf",
+      "head_neck": "头低转向路段带，实看无扭曲异常",
+      "shoulders_arms": "右臂下指带端左臂垂落，伙伴甲挠头",
+      "torso_pelvis": "躯干朝右骨盆稳定",
+      "knees_feet": "双脚一前一后平贴地面",
+      "ground_support": "干地面支撑完整不踩路段带",
+      "hand_object_contact": "手指悬指带端，伙伴甲手触头发",
+      "gaze_object_orientation": "视线落两旗间青绿路段带"
+    },
+    {
+      "page": 3,
+      "sha256": "a342d2764aeebaeba2b72cc3582e1b8bde2d67f21963779b8aa25d29e4e31886",
+      "head_neck": "头低向模型颈部自然",
+      "shoulders_arms": "双臂前伸双手贴路段条，伙伴甲指空白",
+      "torso_pelvis": "躯干微前倾骨盆朝桌",
+      "knees_feet": "双脚平贴地面膝部自然",
+      "ground_support": "地面支撑完整桌腿落地",
+      "hand_object_contact": "双手真实接触青绿路段条",
+      "gaze_object_orientation": "视线落模型环路，模型朝使用者"
+    },
+    {
+      "page": 4,
+      "sha256": "283a0fb9932a9914ac26961765d1cdb15edefc6ac56b28d4bb974c06c1f09114",
+      "head_neck": "头转向树枝表情惊讶",
+      "shoulders_arms": "双臂微抬掌心向外停步，伙伴乙指枝",
+      "torso_pelvis": "躯干朝树枝骨盆正",
+      "knees_feet": "双脚平贴拱门内干地面",
+      "ground_support": "干地面支撑不跨树枝无水面",
+      "hand_object_contact": "双手不接触物，伙伴乙手指树枝",
+      "gaze_object_orientation": "视线落横倒树枝，拱门钟塔在后"
+    },
+    {
+      "page": 5,
+      "sha256": "e31cabbee4b5e9e56bb7ea2bfe5d384998a01f1c79212898c44651b9ef1249ad",
+      "head_neck": "头朝观众微偏左表情恍然",
+      "shoulders_arms": "双臂平摊模型两侧，双伙伴各指一侧",
+      "torso_pelvis": "躯干朝观众骨盆朝桌",
+      "knees_feet": "双腿桌下可见双脚落地",
+      "ground_support": "三人双脚平贴地面",
+      "hand_object_contact": "双手悬摊不压模型，伙伴手指模型",
+      "gaze_object_orientation": "视线在双伙伴与模型之间，模型朝三人"
+    },
+    {
+      "page": 6,
+      "sha256": "953914ed2a148a31a9471a223f8132cf6e1ee64911591a28b0540dd9dd114479",
+      "head_neck": "头转向右侧伙伴讲解",
+      "shoulders_arms": "右手指定位针左手平摊，双伙伴握旗",
+      "torso_pelvis": "躯干朝观众骨盆朝桌",
+      "knees_feet": "双脚平贴地面膝部自然",
+      "ground_support": "地面支撑完整，实看无扭曲异常",
+      "hand_object_contact": "伙伴双手单手真实握旗杆",
+      "gaze_object_orientation": "视线朝伙伴，定位针沙漏路段条朝观众"
+    },
+    {
+      "page": 7,
+      "sha256": "b96a7f1b8c1d437c673983d7c3f4bd3a5eac14a8f15794e35ecc57d4419328e8",
+      "head_neck": "头低向模型，实看无扭曲异常",
+      "shoulders_arms": "双手按陶土红段，伙伴甲指灰段乙扶桌",
+      "torso_pelvis": "躯干朝桌骨盆正，实看无扭曲异常",
+      "knees_feet": "双腿桌下可见双脚落地",
+      "ground_support": "三人双脚平贴地面",
+      "hand_object_contact": "双手接触路段条，乙手扶桌沿",
+      "gaze_object_orientation": "三人视线落环形模型灰段"
+    },
+    {
+      "page": 8,
+      "sha256": "f2d8c5cd375080a1d0ff4698d6460d53190527af750a1190d22e68dd5f3a720a",
+      "head_neck": "头转向双伙伴与模型",
+      "shoulders_arms": "右手等一等手势左手垂落，伙伴乙扶桌",
+      "torso_pelvis": "躯干朝右骨盆稳定",
+      "knees_feet": "双脚平贴地面，实看无扭曲异常",
+      "ground_support": "地面支撑完整，实看无扭曲异常",
+      "hand_object_contact": "右手悬停不接触，乙手扶桌沿真实",
+      "gaze_object_orientation": "视线朝灰区小旗方向"
+    },
+    {
+      "page": 9,
+      "sha256": "789d28af6d3527b68fc3f31342f9e83a188f47479966768cec42949a0e2c7f4d",
+      "head_neck": "头偏右上颈部自然",
+      "shoulders_arms": "双手捧书胸前，伙伴甲指模型",
+      "torso_pelvis": "躯干朝观众骨盆朝桌",
+      "knees_feet": "双腿桌下可见双脚落地",
+      "ground_support": "三人双脚平贴地面",
+      "hand_object_contact": "双手真实托无字深青书",
+      "gaze_object_orientation": "视线偏右上，书与模型朝使用者"
+    },
+    {
+      "page": 10,
+      "sha256": "11620d92f8658038ca594b10744ee34c3f679b041391a1d7006591aaf0a62728",
+      "head_neck": "头转向伙伴乙表情明朗",
+      "shoulders_arms": "右手指旗左手平摊，伙伴乙扶桌沿",
+      "torso_pelvis": "躯干朝观众偏右，腰以下被桌自然遮挡",
+      "knees_feet": "伙伴甲乙双脚落地，主角下肢被桌遮挡",
+      "ground_support": "可见人物双脚平贴地面，桌体落地",
+      "hand_object_contact": "右手指旗不接触，乙手扶桌沿真实",
+      "gaze_object_orientation": "视线朝伙伴乙，全景模型朝三人"
+    }
+  ]
+}

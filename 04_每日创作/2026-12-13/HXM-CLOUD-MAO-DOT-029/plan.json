@@ -1,0 +1,370 @@
+{
+  "id": "HXM-CLOUD-MAO-DOT-029",
+  "title": "会议上都说好，不等于离开后做的是同一件事",
+  "source_topic_id": "MAO-DOT-029",
+  "status": "draft",
+  "editorial": {
+    "topic_key": "MAO-DOT-029",
+    "reader_problem": "将口头一致误当作行动理解一致",
+    "central_claim": "用各自下一步和验收对象检查是否真正达成共同方案",
+    "mechanism": "口头一致可能掩盖交付想象差异；用各自下一步、时间范围与验收对象核对共同方案。",
+    "transfer": "分工后每人说出第一步与交付物，歧义当场回看决定原句。",
+    "boundary": "不能把复述变成服从表演，有不同理解应继续分析",
+    "content_positioning": {
+      "primary_pillar": "阅读与经典启发",
+      "secondary_pillars": [
+        "协作方法"
+      ],
+      "growth_problem": "口头一致误当行动理解一致。",
+      "reader_change": "用下一步与验收对象检查共同方案。",
+      "positive_value_evidence": "第2页说下一步，第5页补职责交界。"
+    },
+    "tag_selection": [
+      {
+        "tag": "毛选",
+        "evidence": "第8页篇名意译"
+      },
+      {
+        "tag": "协作方法",
+        "evidence": "第2-5页下一步歧义交界"
+      },
+      {
+        "tag": "独立思考",
+        "evidence": "第7页执行后对照"
+      }
+    ]
+  },
+  "scenes": [
+    {
+      "id": "A",
+      "types": "讨论桌与返场",
+      "world": "暖杏讨论桌，低位任务板，三人。"
+    },
+    {
+      "id": "B",
+      "types": "交接说明",
+      "world": "俯拍任务卡与交接箭头。"
+    },
+    {
+      "id": "C",
+      "types": "原著阅读",
+      "world": "杏色阅读台素册。"
+    }
+  ],
+  "props": [
+    {
+      "id": "board",
+      "identity": "低位任务板，三格图形"
+    },
+    {
+      "id": "cards",
+      "identity": "三张任务卡：盒子时钟勾选图形"
+    }
+  ],
+  "pages": [
+    {
+      "page": 1,
+      "lines": [
+        "我们都点头说好，",
+        "带走的却不一样。",
+        "一致只停在嘴上。"
+      ],
+      "scene_id": "A",
+      "scene": "三人围暖杏讨论桌点头，头顶各有不同图形气泡：盒子、时钟、勾选，青年居中。",
+      "reader_gain": "问题成立：点头掩盖差异。",
+      "next_reason": "差异藏在哪里这是下一页要回答的问题？",
+      "deletion_cost": "删掉失去具体现场。",
+      "protagonist_visible": true,
+      "props": [
+        "board"
+      ]
+    },
+    {
+      "page": 2,
+      "lines": [
+        "请每人说一遍：",
+        "我的下一步是什么。",
+        "答案立刻分叉了。"
+      ],
+      "scene_id": "A",
+      "scene": "三人各举一张任务卡图形不同，青年做记录姿势，表情惊讶。",
+      "reader_gain": "下一步核对交付想象。",
+      "next_reason": "分叉源于哪句决定？",
+      "deletion_cost": "没有核对，一致只是假设。",
+      "protagonist_visible": true,
+      "props": [
+        "cards"
+      ]
+    },
+    {
+      "page": 3,
+      "lines": [
+        "有人想本周交，",
+        "有人想月底交。",
+        "完成物也不一样。"
+      ],
+      "scene_id": "B",
+      "scene": "俯拍时钟卡与盒子卡分开，中间问号卡，暖杏桌面。",
+      "reader_gain": "时间与交付差异具体化。",
+      "next_reason": "回看哪句决定有歧义？",
+      "deletion_cost": "差异不具体无法修正。",
+      "protagonist_visible": false,
+      "props": [
+        "cards"
+      ]
+    },
+    {
+      "page": 4,
+      "lines": [
+        "回看那句决定，",
+        "原来有两种读法。",
+        "不是谁不认真。"
+      ],
+      "scene_id": "A",
+      "scene": "青年指低位任务板一格，朋友恍然点头，气氛缓和。",
+      "reader_gain": "歧义被定位而非责怪。",
+      "next_reason": "怎样把交界补清？",
+      "deletion_cost": "删掉容易变成互相责怪。",
+      "protagonist_visible": true,
+      "props": [
+        "board"
+      ]
+    },
+    {
+      "page": 5,
+      "lines": [
+        "补清职责交界，",
+        "也补清怎样验收。",
+        "谁交什么给谁。"
+      ],
+      "scene_id": "B",
+      "scene": "俯拍三张任务卡用箭头连接，勾选卡在末端，交接方向清楚。",
+      "reader_gain": "交界与验收被补清。",
+      "next_reason": "当场就算完成了吗？",
+      "deletion_cost": "没有交界仍会错位。",
+      "protagonist_visible": false,
+      "props": [
+        "cards"
+      ]
+    },
+    {
+      "page": 6,
+      "lines": [
+        "不假装都完成了，",
+        "先把共同版定下。",
+        "分歧继续说清。"
+      ],
+      "scene_id": "A",
+      "scene": "三人把三张卡贴上任务板，青年点头，朋友仍举手补充。",
+      "reader_gain": "不表演服从保留分歧。",
+      "next_reason": "执行后怎样对照？",
+      "deletion_cost": "删掉会把复述变表演。",
+      "protagonist_visible": true,
+      "props": [
+        "board",
+        "cards"
+      ]
+    },
+    {
+      "page": 7,
+      "lines": [
+        "做完再对照一次，",
+        "和共同版差多少。",
+        "差的，就是新问题。"
+      ],
+      "scene_id": "A",
+      "scene": "青年与朋友看任务板与桌上盒子，做核对姿势，表情专注。",
+      "reader_gain": "执行后对照共同版。",
+      "next_reason": "原著怎样提醒落实？",
+      "deletion_cost": "删掉一致没有验证。",
+      "protagonist_visible": true,
+      "props": [
+        "board"
+      ]
+    },
+    {
+      "page": 8,
+      "lines": [
+        "读《党委会的工作方法》，",
+        "我学到问题摆上桌，",
+        "讨论才有着落。"
+      ],
+      "scene_id": "C",
+      "scene": "阅读台青年坐凳扶素册，认真阅读，脚平放。",
+      "reader_gain": "原著意译的归属与界线说清楚。",
+      "next_reason": "回到讨论桌怎样收尾？",
+      "deletion_cost": "删掉会失去来源界线说明。",
+      "protagonist_visible": true,
+      "props": []
+    },
+    {
+      "page": 9,
+      "lines": [
+        "一致要落到行动，",
+        "能核对，才算数。",
+        "点头只是开始。"
+      ],
+      "scene_id": "A",
+      "scene": "返场三人看任务板三卡整齐，微笑，击掌姿势克制。",
+      "reader_gain": "末页兑现一致落到行动。",
+      "next_reason": "下次散会前说下一步。",
+      "deletion_cost": "没有返场问题未闭合。",
+      "protagonist_visible": true,
+      "props": [
+        "board",
+        "cards"
+      ]
+    }
+  ],
+  "story_review": {
+    "status": "passed",
+    "manual_read": true,
+    "hook_candidates": [
+      {
+        "id": "A",
+        "lines": [
+          "我们都点头说好，",
+          "带走的却不一样。",
+          "一致只停在嘴上。"
+        ],
+        "why": "点头与差异同屏。"
+      },
+      {
+        "id": "B",
+        "lines": [
+          "都说好以后，",
+          "做的是同一件事吗？"
+        ],
+        "why": "提问无现场。"
+      },
+      {
+        "id": "C",
+        "lines": [
+          "一致要能核对，",
+          "才算真的达成。"
+        ],
+        "why": "判断先行。"
+      }
+    ],
+    "selected_hook_id": "A",
+    "beats": [
+      {
+        "page": 1,
+        "reader_gain": "问题成立：点头掩盖差异。",
+        "next_reason": "差异藏在哪里这是下一页要回答的问题？",
+        "deletion_cost": "删掉失去具体现场。"
+      },
+      {
+        "page": 2,
+        "reader_gain": "下一步核对交付想象。",
+        "next_reason": "分叉源于哪句决定？",
+        "deletion_cost": "没有核对，一致只是假设。"
+      },
+      {
+        "page": 3,
+        "reader_gain": "时间与交付差异具体化。",
+        "next_reason": "回看哪句决定有歧义？",
+        "deletion_cost": "差异不具体无法修正。"
+      },
+      {
+        "page": 4,
+        "reader_gain": "歧义被定位而非责怪。",
+        "next_reason": "怎样把交界补清？",
+        "deletion_cost": "删掉容易变成互相责怪。"
+      },
+      {
+        "page": 5,
+        "reader_gain": "交界与验收被补清。",
+        "next_reason": "当场就算完成了吗？",
+        "deletion_cost": "没有交界仍会错位。"
+      },
+      {
+        "page": 6,
+        "reader_gain": "不表演服从保留分歧。",
+        "next_reason": "执行后怎样对照？",
+        "deletion_cost": "删掉会把复述变表演。"
+      },
+      {
+        "page": 7,
+        "reader_gain": "执行后对照共同版。",
+        "next_reason": "原著怎样提醒落实？",
+        "deletion_cost": "删掉一致没有验证。"
+      },
+      {
+        "page": 8,
+        "reader_gain": "原著意译的归属与界线说清楚。",
+        "next_reason": "回到讨论桌怎样收尾？",
+        "deletion_cost": "删掉会失去来源界线说明。"
+      },
+      {
+        "page": 9,
+        "reader_gain": "末页兑现一致落到行动。",
+        "next_reason": "下次散会前说下一步。",
+        "deletion_cost": "没有返场问题未闭合。"
+      }
+    ],
+    "depth_review": {
+      "default_belief": "都点头就是理解一致。",
+      "mechanism": "口头一致可能掩盖交付想象差异；用各自下一步、时间范围与验收对象核对共同方案。",
+      "evidence_chain": [
+        {
+          "pages": [
+            2,
+            3,
+            4
+          ],
+          "observation": "下一步分叉源于时间交付理解与决定歧义。",
+          "inference": "口头一致掩盖想象差异。"
+        },
+        {
+          "pages": [
+            5,
+            6,
+            7
+          ],
+          "observation": "补交界验收、保留分歧、执行对照。",
+          "inference": "共同方案变得可核对。"
+        }
+      ],
+      "transfer_test": {
+        "different_context": "分工后说第一步交付物。",
+        "application": "分工后每人说出第一步与交付物，歧义当场回看决定原句。"
+      },
+      "boundary": "复述不是服从表演，不同理解继续分析；原文党委语境类比。"
+    },
+    "page_budget": {
+      "page_count": 9,
+      "why_this_length": "点头、下一步、分叉、歧义、交界、不假装、对照、来源、兑现九页。",
+      "merge_check": "时间交付差异合并一页。",
+      "expansion_check": "保留分歧与来源两页。"
+    }
+  },
+  "published": false,
+  "visual_world": {
+    "world_key": "warm_apricot_discussion_table_task_board",
+    "event_key": "nodding_checked_by_next_steps",
+    "primary_setting": "暖杏讨论桌低位任务板三人",
+    "core_props": [
+      "任务板",
+      "三张任务卡"
+    ],
+    "composition_signatures": [
+      "三人点头",
+      "各举下一步卡",
+      "歧义回看",
+      "交界补清",
+      "返场对照交付"
+    ]
+  },
+  "series_id": "HXM-MAO-CARTOON-V1",
+  "character_id": "CHAR-XIAOHE-CARTOON-V1",
+  "narrative_mode": "multi_scene_explanatory_visual_metaphors",
+  "primary_source": {
+    "id": "S06",
+    "title": "党委会的工作方法",
+    "url": "https://www.marxists.org/chinese/maozedong/marxist.org-chinese-mao-19490313.htm",
+    "volume": 4,
+    "date": "1949-03-13",
+    "locator": "讨论、协调与工作落实"
+  }
+}

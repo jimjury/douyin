@@ -1,0 +1,106 @@
+{
+  "status": "passed",
+  "manifest_sha256": "baa09ac9521300629cbe6736933cc3dacba8d5555f1bb7ae29b5c64781a1ad82",
+  "pages": [
+    {
+      "page": 1,
+      "sha256": "69605eb7b38fceb3b56b611b550d5fd1c581c3c35e49de0403b991e15c65f85d",
+      "head_neck": "头转向休息者方向得意，颈部自然",
+      "shoulders_arms": "一臂扶音箱一臂竖拇指",
+      "torso_pelvis": "躯干直立朝前，骨盆朝前",
+      "knees_feet": "双膝伸直，双脚分开",
+      "ground_support": "双脚平贴石地承重",
+      "hand_object_contact": "一手扶小音箱，同伴双手捧书，休息者手扶扶手",
+      "gaze_object_orientation": "视线看向休息者方向，休息者看主角"
+    },
+    {
+      "page": 2,
+      "sha256": "f516af9761ee9493d4001570d1b91b116187b0c563c7c3fdc8dc972e285cfca0",
+      "head_neck": "头转向音箱认真，颈部自然",
+      "shoulders_arms": "一臂伸指声波弧线一臂摊开",
+      "torso_pelvis": "躯干直立朝音箱，骨盆朝前",
+      "knees_feet": "双膝伸直，双脚分开",
+      "ground_support": "双脚平贴地面承重",
+      "hand_object_contact": "双手未抓物指向弧线，同伴双手捧书",
+      "gaze_object_orientation": "视线落声波弧线，同伴看主角"
+    },
+    {
+      "page": 3,
+      "sha256": "90f9238f5f3245ffd325ed1a1a8ec24a52ca991b60999ff1d26bb9547ea15d75",
+      "head_neck": "头转向同伴倾听，颈部自然",
+      "shoulders_arms": "双臂下垂双手交叠",
+      "torso_pelvis": "躯干直立，骨盆朝前",
+      "knees_feet": "双膝伸直，双脚朝前",
+      "ground_support": "双脚平贴地面承重，休息者坐姿承重",
+      "hand_object_contact": "双手交叠，同伴双手捧书，休息者双手交膝",
+      "gaze_object_orientation": "视线对同伴，休息者闭目"
+    },
+    {
+      "page": 4,
+      "sha256": "17e6f3f4b31225318169940adbca6a859109ae12d47939f60e183262447b76bb",
+      "head_neck": "头转向同伴讲述，颈部自然",
+      "shoulders_arms": "一臂伸指齿轮路标一臂摊开",
+      "torso_pelvis": "躯干直立，骨盆朝前",
+      "knees_feet": "双膝伸直，双脚分开",
+      "ground_support": "双脚平贴地面承重",
+      "hand_object_contact": "一手指路标，同伴双手交叠",
+      "gaze_object_orientation": "视线对同伴，同伴看主角"
+    },
+    {
+      "page": 5,
+      "sha256": "6865e56bc432ceb1d18f4fcad9c8be62a66e0258b84d887d966c703571b9480d",
+      "head_neck": "头转向左侧声源倾听，颈部自然",
+      "shoulders_arms": "双臂下垂双手扶膝",
+      "torso_pelvis": "躯干坐直，骨盆落长椅面",
+      "knees_feet": "双膝弯曲，双脚平贴地面",
+      "ground_support": "臀部落长椅面、双脚承重",
+      "hand_object_contact": "双手扶膝，休息者一手摊开说明",
+      "gaze_object_orientation": "视线看向左侧棚方向，休息者看主角"
+    },
+    {
+      "page": 6,
+      "sha256": "172d7df609b5f525d19a1738c53f927aeedc73c8691da472e1a848735e006745",
+      "head_neck": "头转向同伴讲述，颈部自然",
+      "shoulders_arms": "一臂伸指平面图一臂扶桌边",
+      "torso_pelvis": "躯干微前倾朝圆桌，骨盆朝前",
+      "knees_feet": "双膝伸直，双脚分开",
+      "ground_support": "双脚平贴地面承重",
+      "hand_object_contact": "一手指平面图圆圈，两人双手交叠",
+      "gaze_object_orientation": "视线对同伴，两人看平面图与主角"
+    },
+    {
+      "page": 7,
+      "sha256": "665195b0ff2a56930de601bb6cfc8681c594fbcb3fe07590887b97892446668e",
+      "head_neck": "头转向同伴微笑，颈部自然",
+      "shoulders_arms": "双臂前伸扶小音箱",
+      "torso_pelvis": "躯干直立朝棚侧，骨盆朝前",
+      "knees_feet": "双膝伸直，双脚分开",
+      "ground_support": "双脚平贴草地承重，休息者坐姿承重",
+      "hand_object_contact": "双手扶音箱，同伴双手捧书，休息者双手交膝",
+      "gaze_object_orientation": "视线对同伴，休息者闭目"
+    },
+    {
+      "page": 8,
+      "sha256": "32c14d4d9959a113f00f34c7e8b146d215c7b0a73d48f98463f0bd81b4912cd1",
+      "head_neck": "头仰向红色铃铛，颈部自然",
+      "shoulders_arms": "一臂上伸指铃铛一臂摊开",
+      "torso_pelvis": "躯干直立，骨盆朝前",
+      "knees_feet": "双膝伸直，双脚分开",
+      "ground_support": "双脚平贴地面承重",
+      "hand_object_contact": "一手指铃铛，两人双手交叠",
+      "gaze_object_orientation": "视线落铃铛，两人看主角"
+    },
+    {
+      "page": 9,
+      "sha256": "1f946c4c5c00cba6388cfc818606f3379260178cf4226892d17b7cf0e6580342",
+      "head_neck": "头转向两位听者讲述，颈部自然",
+      "shoulders_arms": "双臂前屈捧深青书",
+      "torso_pelvis": "躯干直立，骨盆朝前",
+      "knees_feet": "双膝伸直，双脚分开",
+      "ground_support": "双脚平贴石地承重",
+      "hand_object_contact": "双手捧书，两人双手交叠",
+      "gaze_object_orientation": "视线对听者，两人看主角"
+    }
+  ],
+  "scope": "Actual observations only; not generated from prompts."
+}

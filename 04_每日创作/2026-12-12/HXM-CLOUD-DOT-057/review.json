@@ -1,0 +1,140 @@
+{
+  "status": "passed",
+  "actual_images_viewed": true,
+  "plan_sha256": "4ba1bfb72ccf0553da919b2af71aa1438297650f89198c2a21940d8271f18ce0",
+  "manifest_sha256": "e797405e4f77eb4f921943c2989558a395eac75a3d9a4dd30099583dcf1eb497",
+  "pages": [
+    {
+      "page": 1,
+      "sha256": "2884bca614f1ad72a9e32527d2ed27aa10c8e4bbdb35e1dd3d03f3b18100d3dd",
+      "observation": "只免费领一个大箱，修补台上看得见大箱和被挤的一本小册。",
+      "physical_evidence": "箱的低脚与台面接触；书页被手轻揭，双鞋落地，暖拱门全程空。"
+    },
+    {
+      "page": 2,
+      "sha256": "57b0e6437b8e54d14b0f3facb200774fbf94734e394de4264a401fefb6813134",
+      "observation": "写清已经开始承担擦底和移开，而不是抱怨价格。",
+      "physical_evidence": "一手固定箱沿、一手按布擦内底，台面仍托整个箱，不见高举。"
+    },
+    {
+      "page": 3,
+      "sha256": "40d8f556b9750e5433b586e6ce21dd9aeb72056cc4599c87aa8f5310e4e6b547",
+      "observation": "空箱占的台面占比在浮俯视下直接能看见。",
+      "physical_evidence": "箱和闭册都有木面支持，小赭箱稳定留原低格；地面通路空。"
+    },
+    {
+      "page": 4,
+      "sha256": "864bfd55110bfb1f99609883da9f3318af7f5fcf03922dcd6756757e2cce1db0",
+      "observation": "一个小夹就实际补角，大箱没有参与。",
+      "physical_evidence": "橙色两夹脚夹在同册边角；主角两脚蹲稳，手离夹；大箱边和低格旧箱均支持正常。"
+    },
+    {
+      "page": 5,
+      "sha256": "1a90c143908669d2b887995e40b78f8c72509ace8b1faeba6fcf504a2d033f4f",
+      "observation": "同一把黑色橙脚小夹放回借用的浅木格。",
+      "physical_evidence": "手在把手上、橙脚未夹手，夹体已经接触托格；柜自有支撑，无浮空。"
+    },
+    {
+      "page": 6,
+      "sha256": "69887b6d8daaec04c4a62cc8079eba3391c216bd73604bcce7fa2a4b2df51d8a",
+      "observation": "保留常用剪刀，不简单清掉手边所有东西。",
+      "physical_evidence": "同一已闭双刃与暗金两孔留原紫色浅托，托盘和挂轨衔接稳当。"
+    },
+    {
+      "page": 7,
+      "sha256": "739306d4d2af79dc51393095ad21c1c827aa89a0b38c49fb12ab3e762525e048",
+      "observation": "把大草灰箱带回交换架，未把收纳责任指定给别人。",
+      "physical_evidence": "两手平托在箱沿，箱四低脚平落低层架位，脚接地，架两端固定支柱。"
+    },
+    {
+      "page": 8,
+      "sha256": "a91836d438341373de98618ece3dfacccb671cac0f1e9f826d8ddedfa673d90a",
+      "observation": "原台无大箱，小册展开兑现得到的空间。",
+      "physical_evidence": "手分按两页接触清楚；原紫托闭剪和低层小赭箱继续保留；拱门仍通。"
+    }
+  ],
+  "transitions": [
+    {
+      "from": 1,
+      "to": 2,
+      "observation": "保持原箱、拱门、浅蓝砖，镜头从带来障碍转到擦拭的额外动作。"
+    },
+    {
+      "from": 2,
+      "to": 3,
+      "observation": "箱不新增也不换色，擦布收起不在此视野，从维护转为占位俯看。"
+    },
+    {
+      "from": 3,
+      "to": 4,
+      "observation": "较近处可看到橙夹夹册角，箱仍在台面但仅见原边，低柜箱不换位。"
+    },
+    {
+      "from": 4,
+      "to": 5,
+      "observation": "带同一小夹到楼下借用柜，转换场地，不移家中箱或剪刀到对方空间。"
+    },
+    {
+      "from": 5,
+      "to": 6,
+      "observation": "回家庭紫托只看常用小剪，提示保留必要物；未把镀黄借用格误当同一处。"
+    },
+    {
+      "from": 6,
+      "to": 7,
+      "observation": "社区临时棚内是原灰绿大箱，有两带手孔与四小脚；家里旧赭箱不送出。"
+    },
+    {
+      "from": 7,
+      "to": 8,
+      "observation": "返回蓝砖修补角，原灰大箱不再出现，原剪、书和低柜赭箱位置保留；小册平摊在解放后的台面。"
+    }
+  ],
+  "criteria": {
+    "depth": {
+      "status": "passed",
+      "evidence": "P01到P03区分获取价与持续挪动擦拭，P04/P05实做低频工具借用，P06保留必要备用不是极简。"
+    },
+    "hook": {
+      "status": "passed",
+      "evidence": "柜台占位和书册展不开在首图缩放仍能看到，P02给直接的清洁代价。"
+    },
+    "payoff": {
+      "status": "passed",
+      "evidence": "P08通过同一台面和小册展平兑现；给出位置、维护者和频次三个下次问题。"
+    },
+    "anatomy": {
+      "status": "passed",
+      "evidence": "主角参考近远下眼若可见均在P01/P02及P04对照；P05为清侧近眼。P02双手押布、P04蹲足、P07放箱、P08按书分别查接触。"
+    },
+    "physical": {
+      "status": "passed",
+      "evidence": "没有高堆，拱门没有被堵，大空箱身体一直在台面或放低架，闭剪朝托内，小夹归由真实木格。"
+    },
+    "continuity": {
+      "status": "passed",
+      "evidence": "灰大箱的形体和两孔、小赭箱低格、紫托已闭剪、双孔薄册、黑柄橙夹两图和原拱门复核。"
+    },
+    "typography": {
+      "status": "passed",
+      "evidence": "逐图大图与348像素预览；统一Yozai72，正文不含内名或真实柜号，未核平台客户端。"
+    },
+    "novelty": {
+      "status": "passed",
+      "evidence": "从052–056的琴、包装台、灯影道具、物理展台、长裁布切至低修补角和塑料箱，涉及维护与借用的独立动作。"
+    }
+  },
+  "defects": [
+    {
+      "status": "closed",
+      "resolution": "P05 R005误画银线长尾夹；R006改回P04的黑色双柄橙脚弹簧夹，并复查接触、柜内承托和夹不夹手。"
+    }
+  ],
+  "publication_checks": {
+    "actual_douyin_mobile_preview": "pending",
+    "ai_disclosure": "pending",
+    "music_license": "pending",
+    "music_audition": "pending",
+    "published": false
+  }
+}

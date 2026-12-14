@@ -1,0 +1,157 @@
+{
+  "status": "passed",
+  "actual_images_viewed": true,
+  "plan_sha256": "a68abca826226e79175d93d7dda2ac6483388066a54da0b5df7a2b5b0c1cda98",
+  "manifest_sha256": "e19f705d69a08437832b09f5144714a1b52b843d6754ec4e6205d724d266edaf",
+  "pages": [
+    {
+      "page": 1,
+      "sha256": "c6febacbb610d08821cca20caeafe5042e5b41994c103c847486573fd16dece5",
+      "observation": "报名廊前青年双手摆着推辞、心虚微笑，朋友坐桌后友善抬头，双手都在桌面",
+      "physical_evidence": "空白报名表与一支笔在桌上，朋友坐姿支撑完整，无桌下多手"
+    },
+    {
+      "page": 2,
+      "sha256": "64a8fe3195ad61493956dd2416eddb179d2788a3860c5f6d21441cdc75c876e6",
+      "observation": "步道上青年边走边看手机、左手挠头，表情为难",
+      "physical_evidence": "手机右手握持朝向自己，长椅绿篱完整，步态支撑正确"
+    },
+    {
+      "page": 3,
+      "sha256": "534bc4fadb04268e307efb01b6d4f60ed03253eae5a9584e96b7867c060ff342",
+      "observation": "便利店门口青年半藏门边探头张望，双手抱一瓶水",
+      "physical_evidence": "门框遮挡关系清楚，货架无可读文字，双脚停在门槛边"
+    },
+    {
+      "page": 4,
+      "sha256": "81e77449cf33ecdb15c52c6680a44a798d5fc8db7694b35fcb88c7af5483b58b",
+      "observation": "长椅独坐望远沉思，手机扣放在身旁",
+      "physical_evidence": "坐姿与双脚支撑正确，恰好一部手机在椅面"
+    },
+    {
+      "page": 5,
+      "sha256": "98551defdbb4cd6b0ca901f5361d10e9e0537e5eaf4c954fbc762282f11e6090",
+      "observation": "长椅近景左手托手机、右手摊开如放下，神情坚定",
+      "physical_evidence": "同一长椅绿篱延续，手部朝向与接触正确"
+    },
+    {
+      "page": 6,
+      "sha256": "23ff89602957b3ff44026bef8631b34f8dc13085bf73b332acd9fc1fe009156b",
+      "observation": "窗边傍晚双手捧手机平静打字，桌上一杯水",
+      "physical_evidence": "坐椅支撑完整，屏幕朝向自己无可读文字；桌面笔记本为非叙事小物"
+    },
+    {
+      "page": 7,
+      "sha256": "2974c9cbbaea73c4625c192a435f28665fec26e736a4c36f2a909bd204b9be96",
+      "observation": "窗边看手机露出放松微笑，右手端水杯",
+      "physical_evidence": "与第6页同为窗边傍晚，水杯数量一，肩膀放松"
+    },
+    {
+      "page": 8,
+      "sha256": "577409c325b826308c6a7e09f8793a853b4ed62f5b682bec77518e74e8c118a7",
+      "observation": "傍晚步道把手机收进口袋，朝亮灯的社区服务站走去",
+      "physical_evidence": "路灯长椅完整，无逼迫者形象，步态支撑正确"
+    },
+    {
+      "page": 9,
+      "sha256": "4038aec4aef314451dfe0bb43d5cdf3fc19199cbcd4602b8db5e304c6e99a63c",
+      "observation": "傍晚步道提一瓶水自在散步，不再躲藏",
+      "physical_evidence": "水瓶左手握持，长椅路灯延续，步伐舒展"
+    }
+  ],
+  "transitions": [
+    {
+      "from": 1,
+      "to": 2,
+      "observation": "由报名廊推辞转到步道看手机追问，同一青年衣着延续"
+    },
+    {
+      "from": 2,
+      "to": 3,
+      "observation": "由步道挠头转到便利店门口躲避，掩饰扩散到出门行为"
+    },
+    {
+      "from": 3,
+      "to": 4,
+      "observation": "由躲避转到长椅独坐沉思，情绪由紧张转松动"
+    },
+    {
+      "from": 4,
+      "to": 5,
+      "observation": "同一长椅由手机扣放转到托起手机摊手，觉察推进"
+    },
+    {
+      "from": 5,
+      "to": 6,
+      "observation": "由步道长椅转到窗边傍晚回消息，时间推进到傍晚"
+    },
+    {
+      "from": 6,
+      "to": 7,
+      "observation": "同一窗边由打字转到看回复微笑端水杯，因果清楚"
+    },
+    {
+      "from": 7,
+      "to": 8,
+      "observation": "由室内放松转到傍晚步道走向服务站，划出安全边界"
+    },
+    {
+      "from": 8,
+      "to": 9,
+      "observation": "同一傍晚步道由收手机转到提水散步，收束自在"
+    }
+  ],
+  "criteria": {
+    "depth": {
+      "status": "passed",
+      "evidence": "前3页给出假理由引追问并扩散成掩饰的证据，中段觉察真实原因与不用提交证据的机制，第8页胁迫安全边界防止把直说讲成无条件"
+    },
+    "hook": {
+      "status": "passed",
+      "evidence": "首图报名桌前摆手推辞与文案整天不敢出门同框，借口代价立即成立"
+    },
+    "payoff": {
+      "status": "passed",
+      "evidence": "末页傍晚提水自在散步兑现不必编第二个故事，与第3页躲便利店门口形成对照"
+    },
+    "anatomy": {
+      "status": "passed",
+      "evidence": "逐页实看脸、手与四肢朝向；第1页R001桌下多手已淘汰，R002朋友双手在桌面"
+    },
+    "physical": {
+      "status": "passed",
+      "evidence": "站立、坐椅、长椅、步行均有支撑接触，手机水瓶水杯握持正确"
+    },
+    "continuity": {
+      "status": "passed",
+      "evidence": "主角衣着发型全篇一致，朋友仅首图出现且友善；步道长椅、窗边傍晚、路灯步道各组延续"
+    },
+    "typography": {
+      "status": "passed",
+      "evidence": "9页文案逐字核对无误，排字完整无裁切，末行青绿强调"
+    },
+    "novelty": {
+      "status": "passed",
+      "evidence": "社区报名廊、步道、便利店门口与窗边区别于最近5期借用间、教室、厨房、阳台与露台"
+    }
+  },
+  "defects": [
+    {
+      "id": "D1",
+      "page": 1,
+      "description": "R001朋友桌下出现第三只手",
+      "status": "closed",
+      "resolution": "已返修R002：朋友双手均在桌面，终审实看无多手；R001留runs/R001-page01-superseded.webp"
+    },
+    {
+      "id": "D2",
+      "page": 6,
+      "description": "桌面多出笔记本与笔，第7页多耳机",
+      "status": "closed",
+      "resolution": "终审实看为居家桌面非叙事小物，不改变回消息动作与信息，定性非硬伤"
+    }
+  ],
+  "platform_preview": "pending",
+  "music_audition": "pending",
+  "published": false
+}

@@ -1,0 +1,154 @@
+{
+  "status": "passed",
+  "actual_images_viewed": true,
+  "reviewed_at_utc": "2026-12-13T07:25:47Z",
+  "plan_sha256": "b6d5c6aa13d5ada4aa5e5e40e655f45bde5b7272ebe43517250f25cc2f5c8b35",
+  "manifest_sha256": "9b1517625cc00fc239bb6873d9e23ae259e2d5ca0e1ccabd3b146238ba3048ae",
+  "pages": [
+    {
+      "page": 1,
+      "sha256": "fbd81b4cb95077d3234d248217a6263de4477b4992823019df112a6e8e0626a9",
+      "observation": "两立牌太阳与乌云夹住青年，标签与世界变小同屏。",
+      "physical_evidence": "双手各扶立牌内侧边，两鞋平贴地面，立牌脚落地。"
+    },
+    {
+      "page": 2,
+      "sha256": "9c3f0a791fbbf8fe390401777de404e156e7bef6802b7776565591fa09fa0d3f",
+      "observation": "蹲在立牌前看三张条件卡，反例成立。",
+      "physical_evidence": "蹲姿双脚平贴，左手近膝右手悬空犹豫，三卡平放地面。"
+    },
+    {
+      "page": 3,
+      "sha256": "8eb3ddb5ba26dcbeeaf6ec0c6048c4becfeebd8ad56cf933f7426dfa06e8a23f",
+      "observation": "俯拍三卡分开，中间虚线空白格。",
+      "physical_evidence": "三卡平贴木桌面有触影，无手无人。"
+    },
+    {
+      "page": 4,
+      "sha256": "2445583d126d1b71f7e0b1d0584fcd280ac7a54b952a3f2c2f317d53e227dc41",
+      "observation": "细绳下垂连两立牌，分类线不可靠。",
+      "physical_evidence": "右手捏绳左手叉腰，双脚分开平贴，绳两端系立牌。"
+    },
+    {
+      "page": 5,
+      "sha256": "c6dab59f3ff89f4290346ff33e717a33e2109c4711eb627a9fb3a9c84fa72b66",
+      "observation": "双手撕下金灰标签条，桌边三条件卡。",
+      "physical_evidence": "改稿纸平放桌面，两手各捏一标签条，三卡在桌前缘。"
+    },
+    {
+      "page": 6,
+      "sha256": "0684e8d474dc8953c2ed2db8af71d06ed929fad396e2826700289d959da74594",
+      "observation": "俯拍改稿纸与三卡围合，依据页。",
+      "physical_evidence": "纸卡平贴桌面，撕痕在纸角，无伪文字。"
+    },
+    {
+      "page": 7,
+      "sha256": "5f719459304ed6f8120c8b729b1739db288a22b9a622096a2c5166b734cc7ce0",
+      "observation": "右手按红图钉于空白卡，立牌靠墙。",
+      "physical_evidence": "站直双脚平贴，图钉接触卡角，两立牌斜放落地。"
+    },
+    {
+      "page": 8,
+      "sha256": "d4debd3c96e4cf1e67f66e5a40ade01205c236e6499ceb780143b9ea06b8073a",
+      "observation": "坐阅读台扶素册，意译页。",
+      "physical_evidence": "凳面支撑，书平放桌面双手扶边，双脚平放。"
+    },
+    {
+      "page": 9,
+      "sha256": "458d9d1267a84ef607b9762e30fe8c61cfadbeea6571107b5515f97e802417f9",
+      "observation": "三立牌返场，中间空白，青年轻扶。",
+      "physical_evidence": "立牌脚落地，单手扶中间牌边，双脚平贴，长桌在左。"
+    }
+  ],
+  "transitions": [
+    {
+      "from": 1,
+      "to": 2,
+      "observation": "标签成立转反例蹲看条件卡"
+    },
+    {
+      "from": 2,
+      "to": 3,
+      "observation": "反例转俯拍拆分三卡"
+    },
+    {
+      "from": 3,
+      "to": 4,
+      "observation": "拆分转下垂分类绳检验"
+    },
+    {
+      "from": 4,
+      "to": 5,
+      "observation": "检验转撕标签重写"
+    },
+    {
+      "from": 5,
+      "to": 6,
+      "observation": "撕标签转俯拍依据围合"
+    },
+    {
+      "from": 6,
+      "to": 7,
+      "observation": "依据转图钉边界页"
+    },
+    {
+      "from": 7,
+      "to": 8,
+      "observation": "边界转阅读台意译"
+    },
+    {
+      "from": 8,
+      "to": 9,
+      "observation": "阅读转三立牌返场兑现"
+    }
+  ],
+  "criteria": {
+    "anatomy": {
+      "status": "passed",
+      "evidence": "逐页核C卷赭衣青裤坐站蹲，无主系列人物。"
+    },
+    "continuity": {
+      "status": "passed",
+      "evidence": "太阳乌云立牌与三条件卡跨页一致。"
+    },
+    "depth": {
+      "status": "passed",
+      "evidence": "P2反例P3拆分P4检验标准，P7保留判断边界。"
+    },
+    "hook": {
+      "status": "passed",
+      "evidence": "P1两立牌与世界变小同屏，P2立刻反例。"
+    },
+    "novelty": {
+      "status": "passed",
+      "evidence": "文案二分标签机制区别于近义题，见topic_review。"
+    },
+    "payoff": {
+      "status": "passed",
+      "evidence": "P9中间空白立牌回扣首图二分。"
+    },
+    "physical": {
+      "status": "passed",
+      "evidence": "手扶牌捏绳撕标签按图钉接触清楚，脚底支撑完整。"
+    },
+    "typography": {
+      "status": "passed",
+      "evidence": "九张1086x1448逐字读过，框线页脚未裁。"
+    }
+  },
+  "defects": [
+    {
+      "adopted_attempt": "R002",
+      "page": 9,
+      "problem": "单手扶右侧乌云立牌而非中间空白立牌。",
+      "rejected_attempt": "R001",
+      "resolution": "重生扶中间立牌版并大图复核，失败件留runs。",
+      "status": "closed"
+    }
+  ],
+  "douyin_preview": "pending",
+  "phone_feed_check": "pending",
+  "audio_listening_and_license": "pending",
+  "ai_label_check": "pending",
+  "published": false
+}

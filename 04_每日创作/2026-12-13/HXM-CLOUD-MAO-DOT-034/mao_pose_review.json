@@ -1,0 +1,105 @@
+{
+  "status": "passed",
+  "manifest_sha256": "d61b5119232df77cfec8477ccb53716ed742a51db68a359545d5e98b6b7e9461",
+  "pages": [
+    {
+      "page": 1,
+      "sha256": "606a052d0d6362d50b1bc711b92e77307370b62ea7297a2e35e67b83d5c6ca38",
+      "head_neck": "头回转向观众疲惫，脖颈自然",
+      "shoulders_arms": "双臂抱钥匙讲解板扳手，志愿者双手垂放",
+      "torso_pelvis": "躯干直立微侧，衣摆裤腰衔接清楚",
+      "knees_feet": "双腿直立卷裤脚，两鞋平贴",
+      "ground_support": "双脚与展板凳脚共同落地",
+      "hand_object_contact": "双手真实抱住讲解板与扳手钥匙",
+      "gaze_object_orientation": "视线看观众方向，志愿者看青年"
+    },
+    {
+      "page": 2,
+      "sha256": "15100dc9194a6ba5fa19837d63b27567a179b315d1e828aef5fe50fa1d63496e",
+      "head_neck": "头仰看射灯，志愿者头朝青年，脖颈自然",
+      "shoulders_arms": "青年双手上举调灯，志愿者双手交握垂放",
+      "torso_pelvis": "青年站立微前倾，志愿者直立",
+      "knees_feet": "双腿直立，两鞋平贴",
+      "ground_support": "双脚与靠墙展板共同落地",
+      "hand_object_contact": "双手真实握壁挂射灯",
+      "gaze_object_orientation": "青年视线落射灯，志愿者看青年"
+    },
+    {
+      "page": 3,
+      "sha256": "96c9a997411ffaea73f0411d966eadc9b43df4f25a89f7e67e8ec720f2e23a35",
+      "head_neck": "青年头朝志愿者，志愿者挠头托腮，脖颈自然",
+      "shoulders_arms": "青年一手指脑一手摊开，志愿者一手挠头一手托腮",
+      "torso_pelvis": "三人站立直立相对",
+      "knees_feet": "双腿直立，两鞋平贴",
+      "ground_support": "双脚与图板架腿桌腿落地",
+      "hand_object_contact": "手指触头侧，钥匙挂腰间",
+      "gaze_object_orientation": "青年看志愿者，志愿者看图板与青年"
+    },
+    {
+      "page": 4,
+      "sha256": "f9e71086650bb09e24eba15f7ea51b29f0140eefd508304c3eee5fda9fd4e2b7",
+      "head_neck": "女志愿者侧头看展板，青年仰头看她，脖颈自然",
+      "shoulders_arms": "女志愿者双手扶展板两侧，青年双手垂放",
+      "torso_pelvis": "两人站立直立，躯干骨盆方向一致",
+      "knees_feet": "双腿直立，两鞋平贴",
+      "ground_support": "双脚与备用展板共同落地",
+      "hand_object_contact": "双手真实扶小展板边框",
+      "gaze_object_orientation": "视线共同落小展板"
+    },
+    {
+      "page": 5,
+      "sha256": "30da8830a81be0350bf2b15bc958c5baf223d6c50238aea18a73e85743be6b48",
+      "head_neck": "四人头分别朝展板与彼此，脖颈自然",
+      "shoulders_arms": "女志愿者右手指板，同伴双手扶框，青年抱臂",
+      "torso_pelvis": "四人站立直立，躯干骨盆方向一致",
+      "knees_feet": "双腿直立，两鞋平贴",
+      "ground_support": "双脚与展板支架安全牌落地",
+      "hand_object_contact": "同伴手扶展板框，青年手抱臂",
+      "gaze_object_orientation": "视线落中间展板与定顺序者"
+    },
+    {
+      "page": 6,
+      "sha256": "cf2c07839defc1a6bd50b44d85163bb8d3045f65bfc00efeae20feff4e55952d",
+      "head_neck": "女志愿者低头看水平尺，青年仰头看她，脖颈自然",
+      "shoulders_arms": "女志愿者双手握水平尺，青年一手摊开一手垂放",
+      "torso_pelvis": "女志愿者站立前倾，青年蹲姿躯干直立",
+      "knees_feet": "女志愿者双脚平贴，青年膝弯双脚平贴",
+      "ground_support": "双脚与矮墙共同落地",
+      "hand_object_contact": "双手真实握水平尺贴展板上沿",
+      "gaze_object_orientation": "视线共同落歪板与水平尺"
+    },
+    {
+      "page": 7,
+      "sha256": "581aff2597d2c2675d7440ec98fc3e51b24b9617998c92b1384e96aae630ca48",
+      "head_neck": "青年仰头微笑，开门者低头看锁，开灯者侧头看开关",
+      "shoulders_arms": "青年双手垂放，开门者双手握钥匙门把，开灯者右手按开关",
+      "torso_pelvis": "三人站立直立，躯干骨盆方向一致",
+      "knees_feet": "双腿直立，两鞋平贴",
+      "ground_support": "双脚与门框配电箱共同落地",
+      "hand_object_contact": "手握钥匙门把、按开关真实接触",
+      "gaze_object_orientation": "青年看志愿者，开门者看锁，开灯者看开关"
+    },
+    {
+      "page": 8,
+      "sha256": "c9fa32e0dbe9870ef2428ca84deb3a38d3bfba817b3f9f14a50bb896310c2eda",
+      "head_neck": "头微低看书，脖颈自然",
+      "shoulders_arms": "双手捧册子两侧，已实看核对无误",
+      "torso_pelvis": "臀部实坐长凳，躯干直立",
+      "knees_feet": "膝弯双脚平放，已实看核对无误",
+      "ground_support": "长凳腿与双脚共同支撑",
+      "hand_object_contact": "双手真实捧书，已实看核对无误",
+      "gaze_object_orientation": "视线落书页，书朝使用者"
+    },
+    {
+      "page": 9,
+      "sha256": "9cd5d4ae014f888996a72eed995b2dbc932d06d34a4ae9571e2599c83811ad0f",
+      "head_neck": "青年仰头挥手微笑，志愿者分别看门口射灯展板，脖颈自然",
+      "shoulders_arms": "青年一手挥手一手垂放，志愿者伸手迎客调灯挂板",
+      "torso_pelvis": "四人站立直立，躯干骨盆方向一致",
+      "knees_feet": "双腿直立，两鞋平贴",
+      "ground_support": "双脚与门框展板盆栽共同落地",
+      "hand_object_contact": "手调射灯、扶小展板真实接触",
+      "gaze_object_orientation": "青年看观众，志愿者看各自工作"
+    }
+  ]
+}

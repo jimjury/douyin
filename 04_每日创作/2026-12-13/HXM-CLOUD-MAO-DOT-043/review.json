@@ -1,0 +1,160 @@
+{
+  "status": "passed",
+  "actual_images_viewed": true,
+  "reviewed_at_utc": "2026-12-13T09:09:15Z",
+  "plan_sha256": "dd9b6c6be0ef2114464f89b49237364022346bcfd95313058b3875fffdb7a028",
+  "manifest_sha256": "d36f33aa84ed4b05397a53db93aaedf91c01d1844b15999ca442d55f796dd91c",
+  "pages": [
+    {
+      "page": 1,
+      "sha256": "ffd00c27276d4ea2ca18640e923f096f3d638b60dc0a85336a82ef9cf0e02c80",
+      "observation": "提漆桶站在未刷墙前，右下墙角深灰褐色渗水渍醒目，滚筒与托盘在防护布上，表情惊讶，无可读伪字。",
+      "physical_evidence": "头颈低向水渍方向，一手提桶把手、一臂垂下，躯干骨盆朝前，双脚平贴防护布，视线落向墙角。"
+    },
+    {
+      "page": 2,
+      "sha256": "52aea2e4c39308831ed6ab99de280e5ce5182e3000b883f9df0629044659cded",
+      "observation": "蹲在墙角前，右手掌贴渗水渍边缘卷起的旧漆皮，左手扶膝，开盖漆桶在身旁防护布上。",
+      "physical_evidence": "头颈低向水渍，双肩自然一臂前伸一臂扶膝，躯干骨盆同向，双膝弯曲双脚平贴，蹲姿承重真实。"
+    },
+    {
+      "page": 3,
+      "sha256": "246bceeb5aa26f9ce6917dc5a9c60d251225f60bdf15887f7452f34fe7f50fe7",
+      "observation": "小桌前点左张墙面盾牌图形卡，右张太阳日历图形卡平放桌面，盖紧漆桶在桌角，两卡无字。",
+      "physical_evidence": "头颈转向桌面，一臂抬起点指、一手扶桌沿，躯干骨盆同向，双脚平贴地板，视线落图形卡。"
+    },
+    {
+      "page": 4,
+      "sha256": "64f6d5a1f9cff613ac713bcfb067d37ad92cba46296309d886d3edc35f92d1cd",
+      "observation": "双手压紧地面漆桶盖密封，滚筒横放托盘，墙角渗水渍仍在右后方，防护布铺地。",
+      "physical_evidence": "头颈低向桶盖，双臂前伸下压，躯干微前倾与骨盆同向，双脚平贴防护布，桶身完整落地。"
+    },
+    {
+      "page": 5,
+      "sha256": "7b4ae0c28212248c0cbb09acab38a78ad3b4a5c96b8862bca0d1b37d6dc0e959",
+      "observation": "蹲刷墙角灰色防水层，小刷子贴墙，左手扶小号灰色防水桶沿，窗边有盆栽，防护布铺地。",
+      "physical_evidence": "头颈低向刷痕，一手握刷一手扶桶沿，躯干骨盆同向，双膝弯曲双脚平贴，蹲姿承重真实。"
+    },
+    {
+      "page": 6,
+      "sha256": "1fdf864de8497f1cab06bfe182d7fd915872dbc7d4d2875a87813fdd6823b1b7",
+      "observation": "空房间双手捧无字日历图形卡，深青行李箱立在身旁轮子落地，身后墙面未刷完。",
+      "physical_evidence": "头颈低向日历卡，双手捧卡两侧，躯干骨盆同向，双脚平贴地板，视线落卡面方格。"
+    },
+    {
+      "page": 7,
+      "sha256": "81772fb4806aecd26994d77f44408a98f64783c8e1d491cac4c9ea3aafa819f9",
+      "observation": "门边右手手机贴耳，左手按无字通知卡在公告板上，密封漆桶在脚边墙根，木门在右。",
+      "physical_evidence": "头颈转向通知卡，一臂屈肘贴耳一臂前伸按卡，躯干骨盆同向，双脚平贴地板，视线落通知卡。"
+    },
+    {
+      "page": 8,
+      "sha256": "2ab8b55a6eff78d5c335d9a5cb2cca34b6a81d52c87633908f3d6b9d119f411c",
+      "observation": "双手一上一下握长柄滚筒刷墙上部，奶油色漆面成竖条，漆桶托盘在脚边防护布上，墙角无水渍。",
+      "physical_evidence": "头颈抬向滚筒落点，双臂前伸握柄，躯干骨盆同向，双脚平贴防护布，滚筒贴墙。"
+    },
+    {
+      "page": 9,
+      "sha256": "454c2db61d00506ed8177655030a9793037434e5e143706a6e1ab994c3c028a2",
+      "observation": "坐浅木小板凳双手捧无字深青书低头读，窗台盆栽，奶油色墙面干净完整。",
+      "physical_evidence": "头颈低向书页，双手捧书两侧，躯干骨盆同向坐凳面，双膝弯曲双脚平贴地板，凳腿落地。"
+    },
+    {
+      "page": 10,
+      "sha256": "ec86a82aff7a45b8e85a2222c0579f94a3d53fa4e739c1f66c2ff53ac100539a",
+      "observation": "成品客厅侧身右手掌压贴奶油色墙面，左手握深青行李箱拉杆，挂画沙发齐全，抬头看画。",
+      "physical_evidence": "头颈抬向挂画，一臂前伸掌贴墙、一手握拉杆，躯干骨盆同向侧立，双脚平贴地板，行李箱轮落地。"
+    }
+  ],
+  "transitions": [
+    {
+      "from": 1,
+      "to": 2,
+      "observation": "提桶发现水渍转蹲摸卷起漆皮，硬上代价落到墙面。"
+    },
+    {
+      "from": 2,
+      "to": 3,
+      "observation": "摸漆皮转小桌两张图形卡，从代价转到保存换取两问。"
+    },
+    {
+      "from": 3,
+      "to": 4,
+      "observation": "点图形卡转双手压紧漆桶盖，保存对象落地。"
+    },
+    {
+      "from": 4,
+      "to": 5,
+      "observation": "密封漆桶转蹲刷灰色防水层，换取干透窗口。"
+    },
+    {
+      "from": 5,
+      "to": 6,
+      "observation": "刷防水转空房间捧日历卡，代价摆明。"
+    },
+    {
+      "from": 6,
+      "to": 7,
+      "observation": "捧日历卡转门边电话贴通知卡，停工承担通知。"
+    },
+    {
+      "from": 7,
+      "to": 8,
+      "observation": "贴通知转长柄滚筒复工刷墙，条件回来再往前。"
+    },
+    {
+      "from": 8,
+      "to": 9,
+      "observation": "复工刷墙转板凳坐读无字书，来源与边界承接结果。"
+    },
+    {
+      "from": 9,
+      "to": 10,
+      "observation": "读意译转成品客厅掌贴墙提行李箱，晚两周墙面没起皮兑现首图。"
+    }
+  ],
+  "criteria": {
+    "depth": {
+      "status": "passed",
+      "evidence": "保存/换取两问、保存整面墙、修防水换干透、晚两周代价、通知交接与逃避边界完整，迁移到产品延期一周。"
+    },
+    "hook": {
+      "status": "passed",
+      "evidence": "首图漆都调好了墙角却渗出了水，漆桶滚筒与水渍同屏。"
+    },
+    "payoff": {
+      "status": "passed",
+      "evidence": "末页晚了两周搬进来墙面没有再起皮，成品客厅掌贴墙兑现首图渗水之问。"
+    },
+    "anatomy": {
+      "status": "passed",
+      "evidence": "逐页七项身体观察见mao_pose_review，无扭曲多肢。"
+    },
+    "physical": {
+      "status": "passed",
+      "evidence": "双脚承重、蹲姿、坐凳、手物接触、桶桌行李箱落地逐页实看合理。"
+    },
+    "continuity": {
+      "status": "passed",
+      "evidence": "赭黄短身青年、浅灰漆桶、滚筒、墙角水渍、深青行李箱跨页一致；第10页前两版手悬空已重生。可接受小偏差：第3页桌腿远端一腿被桌面遮挡只露短截、第6页身后墙面有一块浅色未刷痕迹与空房间设定一致、第9页板凳后腿被前腿遮挡。"
+    },
+    "typography": {
+      "status": "passed",
+      "evidence": "Yozai排字清晰，末行青绿强调，无溢出，图内无可读伪字，文案逐字核对一致。"
+    },
+    "novelty": {
+      "status": "passed",
+      "evidence": "载体小屋翻新刷墙渗水停工修防水，避开近5期义卖烘焙自行车维修绿道徒步马赛克壁画露天电影。"
+    }
+  },
+  "defects": [
+    {
+      "page": 10,
+      "status": "closed",
+      "resolution": "首版与R002右手掌心朝镜头悬空未贴墙，保留runs/R001-page10-superseded.webp与runs/R002-page10-superseded.webp，采用R003侧面视角重生版，手掌压贴墙面。"
+    }
+  ],
+  "platform_preview": "pending",
+  "music_audition": "pending",
+  "published": false
+}

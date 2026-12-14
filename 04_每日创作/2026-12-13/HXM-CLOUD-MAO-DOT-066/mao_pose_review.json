@@ -1,0 +1,117 @@
+{
+ "status": "passed",
+ "manifest_sha256": "2b2ca47a2da1ccfb2b60ffb441d308e0ee57038937afc32829c9579fc319c5f6",
+ "scope": "Actual observations only; not generated from prompts.",
+ "pages": [
+  {
+   "page": 1,
+   "sha256": "740222434750d54546aafa072028c14414b796673e085e22787bdb24160321aa",
+   "head_neck": "头仰向同伴，实看无误",
+   "shoulders_arms": "一手指盆一手放膝上",
+   "torso_pelvis": "躯干前倾骨盆蹲姿",
+   "knees_feet": "双膝弯曲双脚朝前",
+   "ground_support": "蹲姿双脚平贴干地面",
+   "hand_object_contact": "手指指向盆沿，同伴双手握壶",
+   "gaze_object_orientation": "视线落同伴与出苗盆"
+  },
+  {
+   "page": 2,
+   "sha256": "895200a40827c4828992f16afaab9a98dc7ea1f350c173d4708e808e008888bd",
+   "head_neck": "头低向盆面，实看无误",
+   "shoulders_arms": "双手捧未出苗盆于身前",
+   "torso_pelvis": "躯干骨盆正对前方",
+   "knees_feet": "双膝伸直双脚朝前",
+   "ground_support": "双脚平贴干地面有阴影",
+   "hand_object_contact": "双手握住盆身两侧边缘",
+   "gaze_object_orientation": "视线落未出苗盆土面"
+  },
+  {
+   "page": 3,
+   "sha256": "e110ff9282380b15ef5de67b85dc6e24fb233d1d569096386a6b7ba28c246057",
+   "head_neck": "头朝观众，实看无误",
+   "shoulders_arms": "双手摊开示意两盆",
+   "torso_pelvis": "躯干骨盆正对前方",
+   "knees_feet": "双膝伸直双脚朝前",
+   "ground_support": "双脚平贴干地面，台面在身前",
+   "hand_object_contact": "双手无物摊开示意",
+   "gaze_object_orientation": "视线朝观众，两盆在台面"
+  },
+  {
+   "page": 4,
+   "sha256": "d2fe0c02c1a2a0391af7a0f62bcd5f5e89bf58e877b67ae5a2b00391aca016ed",
+   "head_neck": "头朝右上方，实看无误",
+   "shoulders_arms": "一手扶盆沿一手握夹板",
+   "torso_pelvis": "躯干骨盆朝向育苗架",
+   "knees_feet": "双膝伸直双脚朝前",
+   "ground_support": "双脚平贴干地面有阴影",
+   "hand_object_contact": "手指触盆沿与夹板边缘",
+   "gaze_object_orientation": "视线落向两盆所在方向"
+  },
+  {
+   "page": 5,
+   "sha256": "4b1da7c94fa061991dc61faf01b7ab1cd7ae6a96df0751f1cf9f6fdca0cce755",
+   "head_neck": "头仰向窗光，实看无误",
+   "shoulders_arms": "一手上指窗一手指向两盆",
+   "torso_pelvis": "躯干骨盆朝向窗边架",
+   "knees_feet": "双膝伸直双脚朝前",
+   "ground_support": "双脚平贴干地面有阴影",
+   "hand_object_contact": "双手指向无悬浮物",
+   "gaze_object_orientation": "视线落窗光与两盆"
+  },
+  {
+   "page": 6,
+   "sha256": "b737bc0460498a21bea2fb9cd63f75b18db86f00f6677e64ecc950ada2c5a1bd",
+   "head_neck": "头朝右上方，实看无误",
+   "shoulders_arms": "一手指旧袋一手扶新袋",
+   "torso_pelvis": "躯干骨盆坐姿正对桌",
+   "knees_feet": "双膝弯曲双脚落地",
+   "ground_support": "坐椅支撑双脚平贴干地面",
+   "hand_object_contact": "手指真实触到种子袋身",
+   "gaze_object_orientation": "视线朝右上方，袋在桌上"
+  },
+  {
+   "page": 7,
+   "sha256": "f98a1aaad03861d36dc4fe25411a49356bb78bce0d98adf72aeb67944ba2a357",
+   "head_neck": "头低向桌面，实看无误",
+   "shoulders_arms": "一手握放大镜一手扶夹板",
+   "torso_pelvis": "躯干前倾骨盆坐凳",
+   "knees_feet": "双膝弯曲双脚落地",
+   "ground_support": "坐凳支撑双脚平贴干地面",
+   "hand_object_contact": "手握放大镜柄与夹板",
+   "gaze_object_orientation": "视线落夹板与种子"
+  },
+  {
+   "page": 8,
+   "sha256": "89af62024179061997cce2508970ddc714c9750f56393e8272fca9763ae630e5",
+   "head_neck": "头朝同伴，实看无误",
+   "shoulders_arms": "双手捧深青书于胸前",
+   "torso_pelvis": "躯干骨盆朝向同伴",
+   "knees_feet": "双膝伸直双脚朝前",
+   "ground_support": "双脚平贴干地面有阴影",
+   "hand_object_contact": "双手握住书本两侧边缘",
+   "gaze_object_orientation": "视线落同伴，两盆在背景架"
+  },
+  {
+   "page": 9,
+   "sha256": "43d52e46abae080f8496a99ad24ce550d8e436b25340df48d15ceed540572f9a",
+   "head_neck": "头朝右上方，实看无误",
+   "shoulders_arms": "一手握夹板一手指贴纸",
+   "torso_pelvis": "躯干骨盆朝向记录台",
+   "knees_feet": "双膝伸直双脚朝前",
+   "ground_support": "双脚平贴干地面有阴影",
+   "hand_object_contact": "手指触未出苗盆贴纸",
+   "gaze_object_orientation": "视线朝右上方，两盆在台面"
+  },
+  {
+   "page": 10,
+   "sha256": "b28260d418a884876593fee274588162ed1eba0e9924aa661b379bf3d2d6f55d",
+   "head_neck": "头朝观众，实看无误",
+   "shoulders_arms": "左右手各扶一盆盆沿",
+   "torso_pelvis": "躯干骨盆蹲姿正对前方",
+   "knees_feet": "双膝弯曲双脚朝前不踩盆",
+   "ground_support": "蹲姿双脚平贴干地面有阴影",
+   "hand_object_contact": "双手各扶一盆的盆沿",
+   "gaze_object_orientation": "视线朝观众，两盆分居左右"
+  }
+ ]
+}

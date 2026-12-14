@@ -1,0 +1,202 @@
+{
+  "scope": "DOT-091 全9页记录（第1页R002返修，R001因桌下多手淘汰留runs/）",
+  "pages": [
+    {
+      "page": 1,
+      "tool": "media.image_gen",
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "prompt": "Use the first image as the exact character reference for the protagonist: same 24-year-old Chinese young man, round youthful face, short fluffy black hair with uneven bangs and small upward tuft, no glasses, no beard, muted teal-green open overshirt with rolled sleeves over cream T-shirt, dark indigo jeans. Use the second image only as scene and friend reference: same bright community sign-up corridor, same friend, a 26-year-old Chinese young woman with shoulder-length black hair, mustard-yellow knitted sweater and dark grey trousers. Exactly two people, each shown once, each with exactly two arms and two hands. The friend sits behind the desk with BOTH hands resting visibly on the desktop, no hands under the table. Hand-drawn colored-pencil comic illustration, fine pencil outlines, visible paper grain, warm muted colors, square composition, no text, no labels, no watermark, correct anatomy, hands and support. The protagonist stands before the desk waving both hands in polite refusal, guilty sheepish expression, body leaning slightly back. Friend nods kindly. On the desk exactly one blank sheet and one pen.",
+      "input_refs": [
+        {
+          "path": "02_资产库/01_人物/CHAR-XIAOYAN-YOUNG-V2/reference.png",
+          "sha256": "1364375cdd9fc646b51b48e05d0726728d47313ea0c7afa97ffa01b7c8252931"
+        },
+        {
+          "path": "04_每日创作/2026-12-13/HXM-CLOUD-DOT-091/runs/R001-page01-superseded.webp",
+          "sha256": "c2af45f2ccaf45a882b9361680cd7056a0e70c4a24fb091a42c76ec0e9e9c297"
+        }
+      ],
+      "output_path": "raw/01.png",
+      "output_sha256": "f920c39094e82b97ceb069176d5734b49851670148c90f8d3b5417f7af2ddaef",
+      "time": "2026-12-13T14:39:00+08:00",
+      "attempt": "R002",
+      "adopted": true,
+      "sample_review": "viewed usable after revision: friend both hands on desktop, protagonist waving refusal sheepishly, blank sheet and pen; R001 superseded for extra hand under table",
+      "run_file": "runs/R002-page01.webp"
+    },
+    {
+      "page": 2,
+      "tool": "media.image_gen",
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "prompt": "Use the first image as the exact character reference for the protagonist: same 24-year-old Chinese young man, round youthful face, short fluffy black hair with uneven bangs and small upward tuft, no glasses, no beard, muted teal-green open overshirt with rolled sleeves over cream T-shirt, dark indigo jeans. Exactly one person shown once. Hand-drawn colored-pencil comic illustration, fine pencil outlines, visible paper grain, warm muted colors, square composition, no text, no labels, no watermark, correct anatomy, hands and support. Scene: sunny community walking path with hedges, trees and a bench. The protagonist walks slowly while looking down at exactly one smartphone held in his right hand, screen facing himself with no readable text, left hand scratching his head, troubled expression as if facing many follow-up questions.",
+      "input_refs": [
+        {
+          "path": "02_资产库/01_人物/CHAR-XIAOYAN-YOUNG-V2/reference.png",
+          "sha256": "1364375cdd9fc646b51b48e05d0726728d47313ea0c7afa97ffa01b7c8252931"
+        }
+      ],
+      "output_path": "raw/02.png",
+      "output_sha256": "d63f423184bfc368612ffc20797ccdeb11cdce0952cd2291ae2d2a273d91cf70",
+      "time": "2026-12-13T14:39:00+08:00",
+      "attempt": "R001",
+      "adopted": true,
+      "sample_review": "viewed usable: walking path, phone in right hand, left hand scratching head, troubled face",
+      "run_file": "runs/R001-page02.webp"
+    },
+    {
+      "page": 3,
+      "tool": "media.image_gen",
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "prompt": "Use the first image as the exact character reference for the protagonist: same 24-year-old Chinese young man, round youthful face, short fluffy black hair with uneven bangs and small upward tuft, no glasses, no beard, muted teal-green open overshirt with rolled sleeves over cream T-shirt, dark indigo jeans. Exactly one person shown once. Hand-drawn colored-pencil comic illustration, fine pencil outlines, visible paper grain, warm muted colors, square composition, no text, no labels, no watermark, correct anatomy, hands and support. Scene: entrance of a small neighborhood convenience store with plain shelves inside and no readable signs. The protagonist stands half-hidden at the edge of the doorway in shadow, peeking out cautiously as if afraid of being seen, holding exactly one water bottle against his chest with both hands, feet stopped mid-step.",
+      "input_refs": [
+        {
+          "path": "02_资产库/01_人物/CHAR-XIAOYAN-YOUNG-V2/reference.png",
+          "sha256": "1364375cdd9fc646b51b48e05d0726728d47313ea0c7afa97ffa01b7c8252931"
+        }
+      ],
+      "output_path": "raw/03.png",
+      "output_sha256": "de31f9c491a7a13bf573f0960af80858ea59d9f7be41784439d40ec4f7df87d9",
+      "time": "2026-12-13T14:39:00+08:00",
+      "attempt": "R001",
+      "adopted": true,
+      "sample_review": "viewed usable: half-hidden at store doorway peeking out, one bottle held with both hands",
+      "run_file": "runs/R001-page03.webp"
+    },
+    {
+      "page": 4,
+      "tool": "media.image_gen",
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "prompt": "Use the first image as the exact character reference for the protagonist: same 24-year-old Chinese young man, round youthful face, short fluffy black hair with uneven bangs and small upward tuft, no glasses, no beard, muted teal-green open overshirt with rolled sleeves over cream T-shirt, dark indigo jeans. Exactly one person shown once. Hand-drawn colored-pencil comic illustration, fine pencil outlines, visible paper grain, warm muted colors, square composition, no text, no labels, no watermark, correct anatomy, hands and support. Scene: quiet community walking path with hedges and tree shade in afternoon light. The protagonist sits alone on a wooden bench, elbows resting on knees, hands loosely clasped, gazing into the distance in thoughtful realization, exactly one smartphone lying face-down on the bench beside him.",
+      "input_refs": [
+        {
+          "path": "02_资产库/01_人物/CHAR-XIAOYAN-YOUNG-V2/reference.png",
+          "sha256": "1364375cdd9fc646b51b48e05d0726728d47313ea0c7afa97ffa01b7c8252931"
+        }
+      ],
+      "output_path": "raw/04.png",
+      "output_sha256": "e325622d5ed5d5323bfa53f3141981d7b11e1c4894d25b24136e1c6ad55de397",
+      "time": "2026-12-13T14:39:00+08:00",
+      "attempt": "R001",
+      "adopted": true,
+      "sample_review": "viewed usable: bench sitting, phone face-down beside him, thoughtful gaze",
+      "run_file": "runs/R001-page04.webp"
+    },
+    {
+      "page": 5,
+      "tool": "media.image_gen",
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "prompt": "Use the first image as the exact character reference for the protagonist: same 24-year-old Chinese young man, round youthful face, short fluffy black hair with uneven bangs and small upward tuft, no glasses, no beard, muted teal-green open overshirt with rolled sleeves over cream T-shirt, dark indigo jeans. Use the second image only as scene reference: same community path bench, hedges and tree shade. Exactly one person shown once. Hand-drawn colored-pencil comic illustration, fine pencil outlines, visible paper grain, warm muted colors, square composition, no text, no labels, no watermark, correct anatomy, hands and support. Closer view: he sits on the bench holding exactly one smartphone face-up in his left palm, screen facing himself with no readable text, right hand open in a gentle letting-go gesture, calm determined expression, shoulders relaxed.",
+      "input_refs": [
+        {
+          "path": "02_资产库/01_人物/CHAR-XIAOYAN-YOUNG-V2/reference.png",
+          "sha256": "1364375cdd9fc646b51b48e05d0726728d47313ea0c7afa97ffa01b7c8252931"
+        },
+        {
+          "path": "04_每日创作/2026-12-13/HXM-CLOUD-DOT-091/runs/R001-page04.webp",
+          "sha256": "ea8b961e316995998e8c66c2f5e79e23b6cc17266aa99ba9daca05319c2dae9e"
+        }
+      ],
+      "output_path": "raw/05.png",
+      "output_sha256": "a3befd9afe356d848ad1fd314f64e2edfd64224d6290ff526371c286e68c2d98",
+      "time": "2026-12-13T14:39:00+08:00",
+      "attempt": "R001",
+      "adopted": true,
+      "sample_review": "viewed usable: phone in left palm, right hand open letting-go gesture, calm face",
+      "run_file": "runs/R001-page05.webp"
+    },
+    {
+      "page": 6,
+      "tool": "media.image_gen",
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "prompt": "Use the first image as the exact character reference for the protagonist: same 24-year-old Chinese young man, round youthful face, short fluffy black hair with uneven bangs and small upward tuft, no glasses, no beard, muted teal-green open overshirt with rolled sleeves over cream T-shirt, dark indigo jeans. Exactly one person shown once. Hand-drawn colored-pencil comic illustration, fine pencil outlines, visible paper grain, warm muted colors, square composition, no text, no labels, no watermark, correct anatomy, hands and support. Scene: cozy home by a window at dusk, warm evening light through the window. He sits at a small table by the window holding exactly one smartphone with both hands, calmly typing a reply, screen facing himself with no readable text, peaceful honest expression. Exactly one glass of water on the table.",
+      "input_refs": [
+        {
+          "path": "02_资产库/01_人物/CHAR-XIAOYAN-YOUNG-V2/reference.png",
+          "sha256": "1364375cdd9fc646b51b48e05d0726728d47313ea0c7afa97ffa01b7c8252931"
+        }
+      ],
+      "output_path": "raw/06.png",
+      "output_sha256": "3b58bee4c2d4461f897877ae54ab52d7f1c586c6dd626b0708cdf7c955e42f77",
+      "time": "2026-12-13T14:39:00+08:00",
+      "attempt": "R001",
+      "adopted": true,
+      "sample_review": "viewed usable: window dusk, typing with both hands, one glass of water; notebook on table minor",
+      "run_file": "runs/R001-page06.webp"
+    },
+    {
+      "page": 7,
+      "tool": "media.image_gen",
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "prompt": "Use the first image as the exact character reference for the protagonist: same 24-year-old Chinese young man, round youthful face, short fluffy black hair with uneven bangs and small upward tuft, no glasses, no beard, muted teal-green open overshirt with rolled sleeves over cream T-shirt, dark indigo jeans. Exactly one person shown once. Hand-drawn colored-pencil comic illustration, fine pencil outlines, visible paper grain, warm muted colors, square composition, no text, no labels, no watermark, correct anatomy, hands and support. Scene: same cozy home window at dusk, warm evening light. He sits at the small table looking at exactly one smartphone held in his left hand, screen facing himself with no readable text, relieved gentle smile, shoulders dropped in relaxation, right hand lifting exactly one glass of water from the table.",
+      "input_refs": [
+        {
+          "path": "02_资产库/01_人物/CHAR-XIAOYAN-YOUNG-V2/reference.png",
+          "sha256": "1364375cdd9fc646b51b48e05d0726728d47313ea0c7afa97ffa01b7c8252931"
+        }
+      ],
+      "output_path": "raw/07.png",
+      "output_sha256": "78751e6e1b12161988ec647ae9a3d493fda414af3e36b4d0e81c56cc31aa1dfa",
+      "time": "2026-12-13T14:39:00+08:00",
+      "attempt": "R001",
+      "adopted": true,
+      "sample_review": "viewed usable: relieved smile at phone, glass in right hand; notebook/earphones minor",
+      "run_file": "runs/R001-page07.webp"
+    },
+    {
+      "page": 8,
+      "tool": "media.image_gen",
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "prompt": "Use the first image as the exact character reference for the protagonist: same 24-year-old Chinese young man, round youthful face, short fluffy black hair with uneven bangs and small upward tuft, no glasses, no beard, muted teal-green open overshirt with rolled sleeves over cream T-shirt, dark indigo jeans. Exactly one person shown once, no threatening person anywhere. Hand-drawn colored-pencil comic illustration, fine pencil outlines, visible paper grain, warm muted colors, square composition, no text, no labels, no watermark, correct anatomy, hands and support. Scene: community walking path at dusk under a warm street lamp, hedges and benches. He walks calmly toward a warmly lit community service station entrance in the background, putting exactly one smartphone into his jeans pocket with his right hand, steady reassured expression, choosing safety.",
+      "input_refs": [
+        {
+          "path": "02_资产库/01_人物/CHAR-XIAOYAN-YOUNG-V2/reference.png",
+          "sha256": "1364375cdd9fc646b51b48e05d0726728d47313ea0c7afa97ffa01b7c8252931"
+        }
+      ],
+      "output_path": "raw/08.png",
+      "output_sha256": "71fcc50eafd445b5d37472a13c5736444d96f5ce217f877b7df53207e7f0793f",
+      "time": "2026-12-13T14:39:00+08:00",
+      "attempt": "R001",
+      "adopted": true,
+      "sample_review": "viewed usable: dusk path, phone into pocket, lit service station ahead, no threatening figure",
+      "run_file": "runs/R001-page08.webp"
+    },
+    {
+      "page": 9,
+      "tool": "media.image_gen",
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "prompt": "Use the first image as the exact character reference for the protagonist: same 24-year-old Chinese young man, round youthful face, short fluffy black hair with uneven bangs and small upward tuft, no glasses, no beard, muted teal-green open overshirt with rolled sleeves over cream T-shirt, dark indigo jeans. Exactly one person shown once. Hand-drawn colored-pencil comic illustration, fine pencil outlines, visible paper grain, warm muted colors, square composition, no text, no labels, no watermark, correct anatomy, hands and support. Scene: community walking path at dusk, warm street lamps, hedges and a bench. He strolls freely and relaxed carrying exactly one bottle of water in his left hand, easy stride, content smile, looking ahead without hiding, peaceful closing mood.",
+      "input_refs": [
+        {
+          "path": "02_资产库/01_人物/CHAR-XIAOYAN-YOUNG-V2/reference.png",
+          "sha256": "1364375cdd9fc646b51b48e05d0726728d47313ea0c7afa97ffa01b7c8252931"
+        }
+      ],
+      "output_path": "raw/09.png",
+      "output_sha256": "2a9ae2166895be434dbe76f753cc10877bf9c3c51f761e291392c6a7be4b65fd",
+      "time": "2026-12-13T14:39:00+08:00",
+      "attempt": "R001",
+      "adopted": true,
+      "sample_review": "viewed usable: relaxed dusk stroll with one water bottle, content expression",
+      "run_file": "runs/R001-page09.webp"
+    }
+  ]
+}

@@ -1,0 +1,1 @@
+状态：candidate_unpublished。DOT-089 八页已生成、render 排版、逐页大图审图（review.json），engine check 通过并已 mark-candidate。成品 final/01-08.png。抖音未发布；平台手机预览、音乐试听/许可、AI标识 pending。未推送远端，分支 codex/dot-DOT-089，待主对话回传。下一题 DOT-090。

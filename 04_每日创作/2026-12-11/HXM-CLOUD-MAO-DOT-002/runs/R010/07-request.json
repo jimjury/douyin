@@ -1,0 +1,25 @@
+{
+  "page": 7,
+  "attempt": "R010",
+  "tool": "image_gen.imagegen",
+  "prompt": "Create one square wordless editorial illustration on off-white paper for a Chinese narrative carousel. Hand-drawn broad colored-pencil texture, dark thin contours, restrained desaturated mint blue, mineral indigo and sandy neutrals, quiet warm accents, subtle paper grain. No text, letters, numbers, labels, or borders in the artwork. Compact cartoon young ADULT for a present-day reading series, fixed 3–3.5 head proportions, visual design precisely from attached character reference, never generic or full-size: black short wavy C forelock, black oval eye with pinpoint light, peach cheeks, ochre ribbed round crew sweatshirt with narrow cream collar, no pocket/hood, deep teal cuff straight pants, cream lace shoes with matching deep teal caps. Only show him where specifically requested. Visible bodies must have natural shoulder and knee geometry, plausible contact shadows, no crop of held or support limbs. One coherent scene.\n\nObject-only source-note scene; visually independent from the exhibit/announcement sage field. A single modest open cream reference booklet resting on a deep indigo smooth felt writing desk, with a small matte brass flat binder clip on the desk next to it, not obstructing the book. Seen at low oblique side angle, front paper edges and horizontal supporting plane with gentle pencil contact shadows, flat surface and physically real binding, not theatrical page curls or lettered facsimile. Pages absolutely blank; no human, author portrait, antique landscape, quote, real illustration or outside text. Warm ivory buttery edge and flat denim background in colored pencils. One actual book and one clip, no extra accessories; understated composition leaves serious visual pause without repeating desk lineup structure. Image 1 is texture reference only.",
+  "input_refs": [
+    {
+      "path": "09_系列/毛选解读_卡通青年/02_资产/人物/CHAR-XIAOHE-CARTOON-V1/reference.png",
+      "sha256": "ef04419f6c26081269bc72eb954b0fd40f24e4783cbc42e46c7b3e7d9794381f"
+    }
+  ],
+  "model": null,
+  "seed": null,
+  "task_id": null,
+  "called_at_utc": "2026-12-11T06:51:12.797Z",
+  "result": "output_received",
+  "output_path": "runs/R010/07-output.png",
+  "output_sha256": "f0fd4c90a96a18123bff4dd24d8bc12c83967a1ca58c5d3ceb93ec57c9222e63",
+  "output_pixel_size": [
+    1254,
+    1254
+  ],
+  "adopted": true,
+  "first_preview_observation": "唯一展开素册与下面的铜夹贴深靛毡，无人、时代人物或伪字；斜俯视角揭示内页的纸叠和接触边界。"
+}

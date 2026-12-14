@@ -1,0 +1,106 @@
+{
+ "status": "passed",
+ "manifest_sha256": "dbf945985f44c755705d7d6053c71d39ae8d2673164d65f830cbbf8036c8f36a",
+ "pages": [
+  {
+   "page": 1,
+   "sha256": "e535466f253e08ae710cd888674648593c3594d34a7842eebbda4fb39187f297",
+   "head_neck": "头颈微侧看三位读者，自信微笑",
+   "shoulders_arms": "双肩平，双臂前伸捧稿，朝向与全身协调一致",
+   "torso_pelvis": "躯干直立骨盆正朝读者，朝向与全身协调一致",
+   "knees_feet": "双膝直双脚分开落地，朝向与全身协调一致",
+   "ground_support": "双脚落地阴影支撑，朝向与全身协调一致",
+   "hand_object_contact": "双手接触稿纸两侧，朝向与全身协调一致",
+   "gaze_object_orientation": "视线朝三位读者，朝向与全身协调一致"
+  },
+  {
+   "page": 2,
+   "sha256": "0b0b294cf62c3e8d2de7d151cd5872a2356ffe9c49d665d6e99efd0e147d14d7",
+   "head_neck": "头颈微侧看稿纸，微笑，朝向与全身协调一致",
+   "shoulders_arms": "右肩前伸握橡皮，左臂扶纸",
+   "torso_pelvis": "躯干微倾骨盆坐凳面，朝向与全身协调一致",
+   "knees_feet": "双膝弯曲双脚落地，朝向与全身协调一致",
+   "ground_support": "臀部凳面双脚地面支撑，朝向与全身协调一致",
+   "hand_object_contact": "右手橡皮接触纸面左手扶纸",
+   "gaze_object_orientation": "视线朝稿纸图标，朝向与全身协调一致"
+  },
+  {
+   "page": 3,
+   "sha256": "a3f3d11e98d61bc72ccce124b176b9815605e2dcfb81e4bf5f11d6c896a36c5a",
+   "head_neck": "头颈微侧看交接邻居，微笑",
+   "shoulders_arms": "双肩平双臂摊开，朝向与全身协调一致",
+   "torso_pelvis": "躯干直立骨盆正，朝向与全身协调一致",
+   "knees_feet": "双膝直双脚分开，朝向与全身协调一致",
+   "ground_support": "双脚落地阴影支撑，朝向与全身协调一致",
+   "hand_object_contact": "双手摊开无持物，邻居抱空筒",
+   "gaze_object_orientation": "视线朝交接邻居，朝向与全身协调一致"
+  },
+  {
+   "page": 4,
+   "sha256": "a5b545d2391aba3188e7fc1dfe7866cc7cde8088f3a44d80a64ba8f3b69eb682",
+   "head_neck": "头颈微侧看交接邻居，微笑",
+   "shoulders_arms": "一臂前伸递卡一臂指向球场",
+   "torso_pelvis": "躯干直立骨盆正，朝向与全身协调一致",
+   "knees_feet": "双膝直双脚分开，朝向与全身协调一致",
+   "ground_support": "双脚落地支撑，朝向与全身协调一致",
+   "hand_object_contact": "递卡手接触卡边，朝向与全身协调一致",
+   "gaze_object_orientation": "视线朝交接邻居，朝向与全身协调一致"
+  },
+  {
+   "page": 5,
+   "sha256": "0529a7ab7895f30684d896dccc2c581b3ad26e4cf3aff874a728fe214e33246d",
+   "head_neck": "头颈上仰看交接邻居，微笑",
+   "shoulders_arms": "一臂下伸指向标志锥一手扶膝",
+   "torso_pelvis": "躯干前倾骨盆蹲姿协调，朝向与全身协调一致",
+   "knees_feet": "双膝深弯双脚承重，朝向与全身协调一致",
+   "ground_support": "蹲姿双脚地面支撑，朝向与全身协调一致",
+   "hand_object_contact": "指向手朝标志锥未悬空抓物",
+   "gaze_object_orientation": "视线朝交接邻居与标志锥之间"
+  },
+  {
+   "page": 6,
+   "sha256": "626f992bf08e3037cc6fcb9f711e8705022543e1ac1dd006e92bbc9415613434",
+   "head_neck": "头颈低头看图标卡，微笑，朝向与全身协调一致",
+   "shoulders_arms": "双臂前伸摆卡，朝向与全身协调一致",
+   "torso_pelvis": "躯干微倾骨盆正，朝向与全身协调一致",
+   "knees_feet": "双膝直双脚分开，朝向与全身协调一致",
+   "ground_support": "双脚落地支撑，朝向与全身协调一致",
+   "hand_object_contact": "双手接触图标卡面，朝向与全身协调一致",
+   "gaze_object_orientation": "视线朝三张图标卡，朝向与全身协调一致"
+  },
+  {
+   "page": 7,
+   "sha256": "2ff4cceccfb554179404a6e4a21fc9a8a3171fbf10cb5589fcc2a5c73ed978a0",
+   "head_neck": "头颈微侧看新人，微笑，朝向与全身协调一致",
+   "shoulders_arms": "双臂屈肘捧稿，朝向与全身协调一致",
+   "torso_pelvis": "躯干直立骨盆正，朝向与全身协调一致",
+   "knees_feet": "双膝直双脚分开，朝向与全身协调一致",
+   "ground_support": "双脚落地支撑，朝向与全身协调一致",
+   "hand_object_contact": "双手接触稿纸两侧，朝向与全身协调一致",
+   "gaze_object_orientation": "视线朝交接邻居与新人，朝向与全身协调一致"
+  },
+  {
+   "page": 8,
+   "sha256": "20aed9972edc56360d3a798f22a1d1d7c5517794ed5f517fe995985299b7c2ba",
+   "head_neck": "头颈微侧看浅紫邻居，神情认真",
+   "shoulders_arms": "一臂前伸递稿一臂垂放，朝向与全身协调一致",
+   "torso_pelvis": "躯干直立骨盆正，朝向与全身协调一致",
+   "knees_feet": "双膝直双脚分开，朝向与全身协调一致",
+   "ground_support": "双脚落地支撑，朝向与全身协调一致",
+   "hand_object_contact": "递稿手接触稿纸边，朝向与全身协调一致",
+   "gaze_object_orientation": "视线朝浅紫邻居，朝向与全身协调一致"
+  },
+  {
+   "page": 9,
+   "sha256": "bfda628f89c73197c24d22faa74d02f6ea04fe524f2bd77df43952643b320ca1",
+   "head_neck": "头颈上仰看羽毛球，微笑，朝向与全身协调一致",
+   "shoulders_arms": "一手握笔一手扶稿纸，朝向与全身协调一致",
+   "torso_pelvis": "躯干直立骨盆坐长椅，朝向与全身协调一致",
+   "knees_feet": "双膝弯曲双脚落地，朝向与全身协调一致",
+   "ground_support": "臀部长椅双脚地面支撑，朝向与全身协调一致",
+   "hand_object_contact": "握笔手接触笔杆扶稿手接触纸边",
+   "gaze_object_orientation": "视线朝空中羽毛球，朝向与全身协调一致"
+  }
+ ],
+ "scope": "逐页final大图实际观察：头颈、肩臂、躯干骨盆、膝脚、地面支撑、手物接触、视线朝向七项，绑定final PNG与manifest SHA。"
+}

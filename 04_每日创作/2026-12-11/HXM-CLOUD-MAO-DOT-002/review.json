@@ -1,0 +1,175 @@
+{
+  "status": "passed",
+  "actual_images_viewed": true,
+  "reviewed_at_utc": "2026-12-11T06:57:46.256Z",
+  "plan_sha256": "639428de746ea45cd3dd011d94fc3082e69d15856a39d946735e116c578022f5",
+  "manifest_sha256": "d357fa62efbf15a5a7089f06546641402ef9e997b2581f69aae99ad32d8f398a",
+  "pages": [
+    {
+      "page": 1,
+      "sha256": "860b19f63a8e4582f1cdb3821bef3d80b6e3966a7eac0e1ba0f5a2cea709c16b",
+      "observation": "首屏三人未曾到场，图中正在前廊的叙述者并非那三位消息源；拱道后方只见辨识环境的三张植物图。",
+      "physical_evidence": "人在靛蓝凳上，近地的两鞋与地砖相接，手按凳和膝前薄票，无悬空物件。"
+    },
+    {
+      "page": 2,
+      "sha256": "6ab439c033364127bdfed255b0650197abb26e765bcec5d09c4f8fae004016cd",
+      "observation": "远近三种获知方式以单通知、双重转发、空对话泡平列，便于读者逐一问来源。",
+      "physical_evidence": "返修后三种图形都是真正画在鼠尾草底上的印图，没有右泡脱离底面的投影。"
+    },
+    {
+      "page": 3,
+      "sha256": "5834a3eea9e5d2b327f21cae268a8e91c7d5af78f326854d7980118f014bd28a",
+      "observation": "同一份通知有两根线分别到直看和转发，转发再到口述，不能当成三份目击。",
+      "physical_evidence": "图上只有三个方向正确的连接符号，折角橙框、拱门和暂停条与P2同样。"
+    },
+    {
+      "page": 4,
+      "sha256": "7f48291031eeb74654712e41b5929bc24de209f1ca8bdfa102f5bb7375e92f39",
+      "observation": "单张源头只说明暂缓，未展示全下午状态；用同样橙框折角、薄荷半拱和暂停符。",
+      "physical_evidence": "修后单图完全平面化，边缘无立面厚度或落地影，四周是同一淡绿纸。"
+    },
+    {
+      "page": 5,
+      "sha256": "fd49c963df40bb3593fe1b47de051eb45ed3552bd23bb9507334d843f0a1a14f",
+      "observation": "明确三点十分就是已有直接观察的时点；原图不假造簿中文字，也不把后来的亲眼观众画成另一个人。",
+      "physical_evidence": "青年脚底立实砖面，靠桌掌伏在真实桌沿，值班簿贴台；右合叶与左活动边把手修复后分离。"
+    },
+    {
+      "page": 6,
+      "sha256": "e97912d8d69eda5a59c4011a0020bf805ad81b32834460bd5e9ae6d4e423b2de",
+      "observation": "新机位放大同一敞门和记录旁证，只能说明观察时开着，未绘开门时刻。",
+      "physical_evidence": "蓝黄紫三花画连续；右侧铰接不再与左侧门把手同边，案边簿和砖面物理对应。"
+    },
+    {
+      "page": 7,
+      "sha256": "f2a2ffe606222b9893989c819afcccf37179fb73371a7417525aae9ae6897069",
+      "observation": "出处空镜让历史意译与虚构场景分开，文字说明不是假装原书实物。",
+      "physical_evidence": "米纸开册平落靛蓝毡，书脊有装订点，铜夹另在毡上不挂空。"
+    },
+    {
+      "page": 8,
+      "sha256": "e909f28e772e413fd27432502f4cb691869aa4ebea5f78521de278935b0df058",
+      "observation": "三个听说作业改期的线索追回应核的一份青边原通知；给了从展厅搬到学习场景的做法。",
+      "physical_evidence": "三张浅沙卡、青边通知均落在同一蓝灰桌面，三线明确指向一份原通知，边角文具不是第四条消息。"
+    }
+  ],
+  "transitions": [
+    {
+      "from": 1,
+      "to": 2,
+      "observation": "从前厅怀疑切到三种消息方式，不把主人公当三人中的一个；P1未替后面证明门状态。"
+    },
+    {
+      "from": 2,
+      "to": 3,
+      "observation": "折角、暂停图和叠图复现；平列先讲各途径，P3把口述接在转发后。"
+    },
+    {
+      "from": 3,
+      "to": 4,
+      "observation": "P3由同一源头推出P4单一通知范围，不新增第四份通知或第二来源。"
+    },
+    {
+      "from": 4,
+      "to": 5,
+      "observation": "从象征的暂缓通知切真实场景内的记录与到场观察，三条转述不能替代后来见到的状态。"
+    },
+    {
+      "from": 5,
+      "to": 6,
+      "observation": "同一薄荷门、合叶右边和把手左边在两个角度连续，已观察时点与未知开门时点分开。"
+    },
+    {
+      "from": 6,
+      "to": 7,
+      "observation": "从现代主厅位置离开到另作原著说明的素册，正文标明现代案例，不复制值班簿当史料。"
+    },
+    {
+      "from": 7,
+      "to": 8,
+      "observation": "由学到要问熟悉者迁入作业通知的日常决策；青边课程通知与展厅赭边告示不同。"
+    }
+  ],
+  "criteria": {
+    "depth": {
+      "status": "passed",
+      "evidence": "P2～4查明三种传播同一上游；P5引入真正的两类现场证据；P6保住观察范围，P8安排一项不同情境的行动。"
+    },
+    "hook": {
+      "status": "passed",
+      "evidence": "P1两行给出说法一致但都没去过；P2直接问来源，P3用三箭头回答为何只算一份。"
+    },
+    "payoff": {
+      "status": "passed",
+      "evidence": "结尾追查课程原通知，兑现未到现场的论证，不归咎三人，也不把所得改成一句空话。"
+    },
+    "anatomy": {
+      "status": "passed",
+      "evidence": "逐张打开P1、P5修后完整终图比对发卷、赭衣、青裤、鞋；一坐一站动作清楚且手脚位置服务正文。"
+    },
+    "physical": {
+      "status": "passed",
+      "evidence": "检查票、凳、书、脚、桌，平面图符去掉错误影；P5/P6的铰接右侧和把手左自由边在重绘后核实。"
+    },
+    "continuity": {
+      "status": "passed",
+      "evidence": "三页面的赭边折角+暂停符一致，P5/P6的开放拱门、砖地、蓝黄紫三幅画、簿与五金相配。"
+    },
+    "typography": {
+      "status": "passed",
+      "evidence": "8页逐张大图通读，粗细、暖白框和青绿结句统一，关键页约390像素静态可读，不代表平台预览。"
+    },
+    "novelty": {
+      "status": "passed",
+      "evidence": "与#001比不再用资料覆盖流程缺口，核心是独立来源与时点的证据范围，场景为展厅和课程迁移。"
+    }
+  },
+  "defects": [
+    {
+      "page": 2,
+      "status": "closed",
+      "rejected_attempt": "R002",
+      "adopted_attempt": "R004",
+      "problem": "门形、叠图与语泡出现摆件式悬浮投影。",
+      "resolution": "全部修成同一平面的印图，实看语泡无独立下影。"
+    },
+    {
+      "page": 4,
+      "status": "closed",
+      "rejected_attempt": "R008",
+      "adopted_attempt": "R011",
+      "problem": "折角通知渲染成有厚立面的站立牌。",
+      "resolution": "同一符号改在鼠尾草底平面，上角折线可辨并无底托阴影。"
+    },
+    {
+      "page": 5,
+      "status": "closed",
+      "rejected_attempt": "R003",
+      "adopted_attempt": "R012",
+      "problem": "第一版把册面朝观察者而非青年。",
+      "resolution": "R005过肩修正朝向，R012保留修正机位；终稿看青年沿斜下方看簿。"
+    },
+    {
+      "page": 5,
+      "status": "closed",
+      "rejected_attempt": "R005",
+      "adopted_attempt": "R012",
+      "problem": "大图查出开门图把球钮与铰边画到同侧。",
+      "resolution": "保留所有人体和物证，将球把手移左自由边，合叶留右墙边。"
+    },
+    {
+      "page": 6,
+      "status": "closed",
+      "rejected_attempt": "R009",
+      "adopted_attempt": "R013",
+      "problem": "作为同物镜头，门把手和合叶也出现在同侧。",
+      "resolution": "同步移到左侧自由边、右侧合叶；复对P5及P6终图画框与册本。"
+    }
+  ],
+  "douyin_preview": "pending",
+  "phone_feed_check": "pending",
+  "audio_listening_and_license": "pending",
+  "ai_label_check": "pending",
+  "published": false
+}

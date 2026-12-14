@@ -1,0 +1,15 @@
+{
+  "status": "passed",
+  "manual_read": true,
+  "plan_sha256": "e1c0b16229667a5a20f115062dc8e4c42b5e24d2ee48b26db302befc5c2d84fa",
+  "primary_source_id": "S03",
+  "source_url": "https://www.marxists.org/chinese/maozedong/marxist.org-chinese-mao-193708.htm",
+  "print_edition_url": "https://ebook.theorychina.org.cn/ebook/upload/storage/files/2022/07/26/a997a10380dffb8e19c75716cb048b8e28653/files/basic-html/page338.html",
+  "source_locator": "《毛泽东选集》第1卷《矛盾论》第四节，正文第322页（电子第338页）矛盾方面发展不平衡。",
+  "original_context_note": "该段比较矛盾方面的非均衡发展及主导关系，不是生产流程度量规则。",
+  "paraphrase_note": "不将整体概念和各方面状态抽象视为齐平，具体关系可有不同变化程度。",
+  "modern_application_note": "信封、五封统计、封口小样和小组审核均为原创虚构，借不平衡观察做类比。",
+  "limits_note": "五、二、三是虚构同一轮示意而非真实产线数据，试三封只说少了重复步骤；原著的发展不平衡不是工作流程公式。",
+  "quote_mode": "no_direct_quotes",
+  "direct_quotes": []
+}

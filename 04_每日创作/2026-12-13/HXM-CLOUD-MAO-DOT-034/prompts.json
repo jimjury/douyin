@@ -1,0 +1,194 @@
+{
+  "scope": "每页采用raw对应一条；runs图片用短标准名R001-pageXX.webp（返修R002-page02/R002-page09，淘汰件R001-page02-rejected.webp人物悬空拉长、R001-page09-rejected.webp主角背包违反人物锁，留runs），original_return_filename记录工具原始返回长文件名对应关系；失败件留runs。 淘汰件原始返回对应：runs/R001-page02-rejected.webp <- media-generation-3-3-5-c-0-dc80b9af-699e-4fa1-858c-34dc7253c12c.webp（attempt R001，adopted false，提示词与采用页同题首版）; runs/R001-page09-rejected.webp <- media-generation-3-3-5-c-0-77d62017-ca1f-420c-b3c3-f99ea6ed7af1.webp（attempt R001，adopted false，提示词与采用页同题首版）",
+  "pages": [
+    {
+      "page": 1,
+      "tool": "media.image_gen",
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "prompt": "近方形构图，暖白纸底，细腻彩铅手绘插画，柔和纸纹。第一张参考图是主角人物身份与画风参考：同一位约3到3.5头身的短身青年，C形额卷黑色短发、圆眼、圆脸带腮红，穿赭黄色无帽无口袋卫衣和米白内领、深绿色卷边长裤、白色低帮鞋带青绿色鞋头；严格保持他的脸、发型、身材比例和服装配色，不要变成高个子或儿童。所有人物身体完整入镜、双脚平贴地面，带柔和落地阴影；手与物体真实接触；不要悬浮物。画面中绝对不要出现任何文字、字母、数字、伪文字、水印、标志；展板和讲解牌全部无字，只有简单图形色块。\n\n场景：社区展览厅入口，墙上展板只挂好一半、另一半靠墙。赭黄卫衣青年站在中间，双手抱满一串钥匙、无字讲解牌和小扳手，神情疲惫、回头看向观众。三位普通志愿者（不穿赭黄卫衣）空着双手排在他身后等他分派，表情无奈。双脚完整平贴地面。",
+      "input_refs": [
+        {
+          "path": "09_系列/毛选解读_卡通青年/02_资产/人物/CHAR-XIAOHE-CARTOON-V1/reference.png",
+          "sha256": "ef04419f6c26081269bc72eb954b0fd40f24e4783cbc42e46c7b3e7d9794381f"
+        }
+      ],
+      "output_path": "raw/01.png",
+      "output_sha256": "ff96684fb0ec13b806d10657280a7439a94c2b90f054fc776fe3e67d6158167f",
+      "runs_file": "runs/R001-page01.webp",
+      "original_return_filename": "media-generation-3-3-5-c-0-7888dc36-a471-4938-924f-ccb829e422f4.webp",
+      "time": null,
+      "attempt": "R001",
+      "adopted": true
+    },
+    {
+      "page": 2,
+      "tool": "media.image_gen",
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "prompt": "近方形构图，暖白纸底，细腻彩铅手绘插画，柔和纸纹。第一张参考图是主角人物身份与画风参考：同一位约3到3.5头身的短身青年，C形额卷黑色短发、圆眼、圆脸带腮红，穿赭黄色无帽无口袋卫衣和米白内领、深绿色卷边长裤、白色低帮鞋带青绿色鞋头；严格保持他的脸、发型、身材比例和服装配色，不要变成高个子或儿童。所有人物身体完整入镜、双脚平贴地面，带柔和落地阴影；手与物体真实接触；不要悬浮物，人物绝对不能离地悬空。画面中绝对不要出现任何文字、字母、数字、伪文字、水印、标志；展板全部无字。\n\n场景：社区展览厅内，墙面中段有一盏与青年肩膀同高的壁挂射灯，赭黄卫衣青年双脚平贴地面站稳、双手调整这盏低处射灯的角度，灯光照向无字展板。三位普通志愿者（不穿赭黄卫衣）站在他身后空着双手看着、插不上手，旁边一块未挂的小展板靠墙立着。所有人双脚完整平贴地面。",
+      "input_refs": [
+        {
+          "path": "09_系列/毛选解读_卡通青年/02_资产/人物/CHAR-XIAOHE-CARTOON-V1/reference.png",
+          "sha256": "ef04419f6c26081269bc72eb954b0fd40f24e4783cbc42e46c7b3e7d9794381f"
+        }
+      ],
+      "output_path": "raw/02.png",
+      "output_sha256": "190bb857412759e473f4d821cb0bc481c4f1e0e7d65e74e68c35c8ace384a310",
+      "runs_file": "runs/R002-page02.webp",
+      "original_return_filename": "media-generation-3-3-5-c-0-619c38f2-1134-4212-9921-6d1eacee086c.webp",
+      "time": null,
+      "attempt": "R002",
+      "adopted": true
+    },
+    {
+      "page": 3,
+      "tool": "media.image_gen",
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "prompt": "近方形构图，暖白纸底，细腻彩铅手绘插画，柔和纸纹。第一张参考图是主角人物身份与画风参考：同一位约3到3.5头身的短身青年，C形额卷黑色短发、圆眼、圆脸带腮红，穿赭黄色无帽无口袋卫衣和米白内领、深绿色卷边长裤、白色低帮鞋带青绿色鞋头；严格保持他的脸、发型、身材比例和服装配色，不要变成高个子或儿童。所有人物身体完整入镜、双脚平贴地面，带柔和落地阴影；手与物体真实接触；不要悬浮物。画面中绝对不要出现任何文字、字母、数字、伪文字、水印、标志；图板只有空白方框和箭头图形。\n\n场景：展览志愿班轮换练习区，矮墙上有一排空挂钩，旁边一块无字流程图板只有空白方框和箭头。赭黄卫衣青年一手指着自己的脑袋、一手摊开，一串钥匙只挂在他腰间。两位普通志愿者（不穿赭黄卫衣）看着空挂钩和空白图板摇头。双脚完整平贴地面。",
+      "input_refs": [
+        {
+          "path": "09_系列/毛选解读_卡通青年/02_资产/人物/CHAR-XIAOHE-CARTOON-V1/reference.png",
+          "sha256": "ef04419f6c26081269bc72eb954b0fd40f24e4783cbc42e46c7b3e7d9794381f"
+        }
+      ],
+      "output_path": "raw/03.png",
+      "output_sha256": "476b99ff83599da0401c2677b4631ee88c27514f4e2d50760ae4e1a78085c0f4",
+      "runs_file": "runs/R001-page03.webp",
+      "original_return_filename": "media-generation-3-3-5-c-0-c4233ee6-e928-429c-ae5e-c5bbc5db531d.webp",
+      "time": null,
+      "attempt": "R001",
+      "adopted": true
+    },
+    {
+      "page": 4,
+      "tool": "media.image_gen",
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "prompt": "近方形构图，暖白纸底，细腻彩铅手绘插画，柔和纸纹。第一张参考图是主角人物身份与画风参考：同一位约3到3.5头身的短身青年，C形额卷黑色短发、圆眼、圆脸带腮红，穿赭黄色无帽无口袋卫衣和米白内领、深绿色卷边长裤、白色低帮鞋带青绿色鞋头；严格保持他的脸、发型、身材比例和服装配色，不要变成高个子或儿童。所有人物身体完整入镜、双脚平贴地面，带柔和落地阴影；手与物体真实接触；不要悬浮物。画面中绝对不要出现任何文字、字母、数字、伪文字、水印、标志；小展板无字只有简单色块图形。\n\n场景：展览志愿班轮换练习区矮墙前，一位女志愿者（不穿赭黄卫衣，普通蓝灰上衣）双手扶正一块无字小展板、把它挂上墙面挂钩，神情专注。赭黄卫衣青年站在她侧后方，双手自然垂放在身体两侧、只看着不伸手，表情鼓励。地上靠墙放一块备用小展板。双脚完整平贴地面。",
+      "input_refs": [
+        {
+          "path": "09_系列/毛选解读_卡通青年/02_资产/人物/CHAR-XIAOHE-CARTOON-V1/reference.png",
+          "sha256": "ef04419f6c26081269bc72eb954b0fd40f24e4783cbc42e46c7b3e7d9794381f"
+        }
+      ],
+      "output_path": "raw/04.png",
+      "output_sha256": "70d1d8aa06a6750ae89c1dffa50843b69993639c1af88201b128a18e5f81b0f2",
+      "runs_file": "runs/R001-page04.webp",
+      "original_return_filename": "media-generation-3-3-5-c-0-4883fefb-ab2e-4a22-bed1-067b5ab7af71.webp",
+      "time": null,
+      "attempt": "R001",
+      "adopted": true
+    },
+    {
+      "page": 5,
+      "tool": "media.image_gen",
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "prompt": "近方形构图，暖白纸底，细腻彩铅手绘插画，柔和纸纹。第一张参考图是主角人物身份与画风参考：同一位约3到3.5头身的短身青年，C形额卷黑色短发、圆眼、圆脸带腮红，穿赭黄色无帽无口袋卫衣和米白内领、深绿色卷边长裤、白色低帮鞋带青绿色鞋头；严格保持他的脸、发型、身材比例和服装配色，不要变成高个子或儿童。所有人物身体完整入镜、双脚平贴地面，带柔和落地阴影；手与物体真实接触；不要悬浮物。画面中绝对不要出现任何文字、字母、数字、伪文字、水印、标志；展板和牌子全部无字只有图形。\n\n场景：社区展览厅里三块无字展板靠墙排开，一位女志愿者（蓝灰上衣，不穿赭黄卫衣）站在前面右手指向中间一块展板作出选择、神情认真，两位志愿者同伴双手扶着展板边框等她发令。赭黄卫衣青年站在后方双臂抱在胸前旁观、不伸手，脚边立一块只有盾牌图形的无字小牌。双脚完整平贴地面。",
+      "input_refs": [
+        {
+          "path": "09_系列/毛选解读_卡通青年/02_资产/人物/CHAR-XIAOHE-CARTOON-V1/reference.png",
+          "sha256": "ef04419f6c26081269bc72eb954b0fd40f24e4783cbc42e46c7b3e7d9794381f"
+        }
+      ],
+      "output_path": "raw/05.png",
+      "output_sha256": "1325a30a7afb4c5ba2d42cea7b48c7b5fb551883045dd74983649890e192167a",
+      "runs_file": "runs/R001-page05.webp",
+      "original_return_filename": "media-generation-3-3-5-c-0-54094a01-1b82-4efd-b7b2-9ae7bdd3ddcd.webp",
+      "time": null,
+      "attempt": "R001",
+      "adopted": true
+    },
+    {
+      "page": 6,
+      "tool": "media.image_gen",
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "prompt": "近方形构图，暖白纸底，细腻彩铅手绘插画，柔和纸纹。第一张参考图是主角人物身份与画风参考：同一位约3到3.5头身的短身青年，C形额卷黑色短发、圆眼、圆脸带腮红，穿赭黄色无帽无口袋卫衣和米白内领、深绿色卷边长裤、白色低帮鞋带青绿色鞋头；严格保持他的脸、发型、身材比例和服装配色，不要变成高个子或儿童。所有人物身体完整入镜、双脚平贴地面，带柔和落地阴影；手与物体真实接触；不要悬浮物。画面中绝对不要出现任何文字、字母、数字、伪文字、水印、标志；小展板无字只有色块图形，水平尺无刻度数字。\n\n场景：展览志愿班轮换练习区矮墙上，一块无字小展板明显挂歪了。一位女志愿者（蓝灰上衣，不穿赭黄卫衣）双手把一把长水平尺贴在小展板上沿、低头仔细查看。赭黄卫衣青年蹲在她侧前方，一手摊开提问、另一手垂放不碰展板，表情温和。两人双脚完整平贴地面，蹲姿膝盖弯曲自然。",
+      "input_refs": [
+        {
+          "path": "09_系列/毛选解读_卡通青年/02_资产/人物/CHAR-XIAOHE-CARTOON-V1/reference.png",
+          "sha256": "ef04419f6c26081269bc72eb954b0fd40f24e4783cbc42e46c7b3e7d9794381f"
+        }
+      ],
+      "output_path": "raw/06.png",
+      "output_sha256": "d4346a9bba5028d6edcd776e44a2e207bc3ae606574ab925088c1d8fd6cde098",
+      "runs_file": "runs/R001-page06.webp",
+      "original_return_filename": "media-generation-3-3-5-c-0-24d7184b-74f3-4847-82e5-65f31c549727.webp",
+      "time": null,
+      "attempt": "R001",
+      "adopted": true
+    },
+    {
+      "page": 7,
+      "tool": "media.image_gen",
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "prompt": "近方形构图，暖白纸底，细腻彩铅手绘插画，柔和纸纹。第一张参考图是主角人物身份与画风参考：同一位约3到3.5头身的短身青年，C形额卷黑色短发、圆眼、圆脸带腮红，穿赭黄色无帽无口袋卫衣和米白内领、深绿色卷边长裤、白色低帮鞋带青绿色鞋头；严格保持他的脸、发型、身材比例和服装配色，不要变成高个子或儿童。所有人物身体完整入镜、双脚平贴地面，带柔和落地阴影；手与物体真实接触；不要悬浮物。画面中绝对不要出现任何文字、字母、数字、伪文字、水印、标志；展板和牌子全部无字只有图形。\n\n场景：清晨社区展览厅玻璃门前，一位女志愿者（蓝灰上衣，不穿赭黄卫衣）独自用一串钥匙打开玻璃门锁，另一位志愿者同伴在门内伸手打开墙面开关、射灯亮起照着整齐的无字展板。赭黄卫衣青年站在门外双手空空垂放、微笑看着不帮忙。墙边一个上锁的灰色配电箱挂着盾牌图形小牌，无人触碰。双脚完整平贴地面。",
+      "input_refs": [
+        {
+          "path": "09_系列/毛选解读_卡通青年/02_资产/人物/CHAR-XIAOHE-CARTOON-V1/reference.png",
+          "sha256": "ef04419f6c26081269bc72eb954b0fd40f24e4783cbc42e46c7b3e7d9794381f"
+        }
+      ],
+      "output_path": "raw/07.png",
+      "output_sha256": "2419343068fd2cd2c7464b578692a86fc9890469e22228be544722a44793873f",
+      "runs_file": "runs/R001-page07.webp",
+      "original_return_filename": "media-generation-3-3-5-c-0-d75db3fd-99ff-4d6e-b27b-ceaa119d916d.webp",
+      "time": null,
+      "attempt": "R001",
+      "adopted": true
+    },
+    {
+      "page": 8,
+      "tool": "media.image_gen",
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "prompt": "近方形构图，暖白纸底，细腻彩铅手绘插画，柔和纸纹。第一张参考图是主角人物身份与画风参考：同一位约3到3.5头身的短身青年，C形额卷黑色短发、圆眼、圆脸带腮红，穿赭黄色无帽无口袋卫衣和米白内领、深绿色卷边长裤、白色低帮鞋带青绿色鞋头；严格保持他的脸、发型、身材比例和服装配色，不要变成高个子或儿童。所有人物身体完整入镜、双脚平贴地面，带柔和落地阴影；手与物体真实接触；不要悬浮物。画面中绝对不要出现任何文字、字母、数字、伪文字、水印、标志；书页和展板全部无字。\n\n场景：社区展览厅角落的木长凳上，赭黄卫衣青年实坐着、双手捧一本素色无字册子认真阅读，双脚平放地面、膝盖自然弯曲。身后墙上挂着整齐的无字展板，旁边练习区矮墙有一排空挂钩，暖光柔和。",
+      "input_refs": [
+        {
+          "path": "09_系列/毛选解读_卡通青年/02_资产/人物/CHAR-XIAOHE-CARTOON-V1/reference.png",
+          "sha256": "ef04419f6c26081269bc72eb954b0fd40f24e4783cbc42e46c7b3e7d9794381f"
+        }
+      ],
+      "output_path": "raw/08.png",
+      "output_sha256": "b212449b26675fcc46d16930a91538c540dac9fd3ba33bf25e325142aaa3c0a6",
+      "runs_file": "runs/R001-page08.webp",
+      "original_return_filename": "media-generation-3-3-5-c-0-5ba3ffb5-b88e-4d87-9b0a-11445edb8d4d.webp",
+      "time": null,
+      "attempt": "R001",
+      "adopted": true
+    },
+    {
+      "page": 9,
+      "tool": "media.image_gen",
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "prompt": "近方形构图，暖白纸底，细腻彩铅手绘插画，柔和纸纹。第一张参考图是主角人物身份与画风参考：同一位约3到3.5头身的短身青年，C形额卷黑色短发、圆眼、圆脸带腮红，穿赭黄色无帽无口袋卫衣和米白内领、深绿色卷边长裤、白色低帮鞋带青绿色鞋头；严格保持他的脸、发型、身材比例和服装配色，不要变成高个子或儿童。主角身上绝对不要有背包、挎包、包带或饰品。所有人物身体完整入镜、双脚平贴地面，带柔和落地阴影；手与物体真实接触；不要悬浮物，不要有人站在凳子上。画面中绝对不要出现任何文字、字母、数字、伪文字、水印、标志；展板全部无字只有简单图形。\n\n场景：社区展览厅玻璃大门敞开，墙上无字展板挂得整齐、低处壁挂射灯亮起。三位普通志愿者（不穿赭黄卫衣）双脚平贴地面各忙一处：一位在门口迎客伸手示意，一位双手调整与肩同高的壁挂射灯，一位双手挂小展板。赭黄卫衣青年站在门边、一手挥手告别、另一手空空垂放，身上没有任何包，神情轻松微笑。",
+      "input_refs": [
+        {
+          "path": "09_系列/毛选解读_卡通青年/02_资产/人物/CHAR-XIAOHE-CARTOON-V1/reference.png",
+          "sha256": "ef04419f6c26081269bc72eb954b0fd40f24e4783cbc42e46c7b3e7d9794381f"
+        }
+      ],
+      "output_path": "raw/09.png",
+      "output_sha256": "aed0433fcade8b0a39b4c7ed3cfb13821286d40258834dc521312c9d021290fd",
+      "runs_file": "runs/R002-page09.webp",
+      "original_return_filename": "media-generation-3-3-5-c-0-ef201189-6127-4f3b-9cc0-4ccb5252c96b.webp",
+      "time": null,
+      "attempt": "R002",
+      "adopted": true
+    }
+  ]
+}

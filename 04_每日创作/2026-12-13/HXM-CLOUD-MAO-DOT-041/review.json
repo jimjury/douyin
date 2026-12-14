@@ -1,0 +1,165 @@
+{
+  "status": "passed",
+  "actual_images_viewed": true,
+  "reviewed_at_utc": "2026-12-13T08:59:44Z",
+  "plan_sha256": "13a7e4ec20bdab5b46aa3dc2f59f4cdc00d99a651b77f0ec8d6b949d7992e9b1",
+  "manifest_sha256": "a3e0709e0ff6e6fae8fd1ca05316cd60f89a2aa3c53ecb2f8be333827ced642b",
+  "pages": [
+    {
+      "page": 1,
+      "sha256": "eef58866811e57a8e2ef7d097bf5ba6e496c5c27d2da5718369ad8b041360923",
+      "observation": "左上角蓝色马赛克拼完、其余墙面淡淡轮廓，青年双手端几乎空的浅木托盘低头惊讶，脚边防尘布散碎瓷片与小铲，无可读伪字。",
+      "physical_evidence": "头颈朝向托盘，肩臂双手端盘接触盘沿，躯干骨盆正对前方，双膝直立双脚平贴防尘布，视线落盘底瓷片。"
+    },
+    {
+      "page": 2,
+      "sha256": "1db12d15582c08ba97b07fc3af32fb49d31208344bb930f10fd7d222315b8ff7",
+      "observation": "远景整面墙只有左上一块蓝色完成、大面积空白轮廓，青年前景右手搭凉棚望墙、左手拎空托盘，比例对照清楚。",
+      "physical_evidence": "头颈转向墙面，右臂抬起手搭额前、左臂垂下拎托盘，躯干骨盆朝前，双脚平贴地面承重，视线望整面墙。"
+    },
+    {
+      "page": 3,
+      "sha256": "76cd1d33c37cee607af86ea76197376f04b0370ac6aabe502c42305b4957173b",
+      "observation": "长桌四只托盘蓝绿橙白瓷片，青年右手点数、左手扶无字彩色方格计划板，背景墙大面积空白只左上小块蓝色，进度一致。",
+      "physical_evidence": "头颈低向托盘，右臂前伸食指点蓝瓷片、左手扶计划板边，躯干微前倾骨盆朝桌，双脚平贴，视线落点数处。"
+    },
+    {
+      "page": 4,
+      "sha256": "c785061ef2d869e779ecb8ed8c755a22dd7bae179d02b5ec181a9063f38b056c",
+      "observation": "三只分区小木盒蓝绿橙圆点与半开余量盒在长桌，青年双手把蓝瓷片放入蓝点盒，桌上绿橙小堆待分，背景暖白墙无涂鸦。",
+      "physical_evidence": "头颈低向双手，肩臂双手捏蓝瓷片在蓝点盒，躯干骨盆朝桌，双脚平贴，视线落手与盒口，桌腿落地。"
+    },
+    {
+      "page": 5,
+      "sha256": "d899f50c8a4958bf3e16b6f96ea84f623ee0db771a8f11fe55f044e922933469",
+      "observation": "青年右手把蓝瓷片按向墙面河流区空缺，左手腰侧托盛蓝瓷片托盘，墙面蓝色河流成片、房屋太阳仍轮廓。",
+      "physical_evidence": "头颈转向墙面拼贴处，右臂前伸手指接触瓷片与墙，左手托盘在腰侧，躯干骨盆侧向墙，双脚平贴，视线落按片处。"
+    },
+    {
+      "page": 6,
+      "sha256": "262ab8d3c79ac79bf1c001d7bac680493e7454b7645e6febd141b543a292463e",
+      "observation": "青年右手握铅笔描大张无字轮廓草图、左手按纸角，空蓝托盘与绿橙两盘在桌边，背景墙完成约一半、右侧轮廓。",
+      "physical_evidence": "头颈低向草图，右手握笔笔尖接触纸面、左手按纸角，躯干微前倾骨盆朝桌，双脚平贴，视线落笔尖，桌腿落地。"
+    },
+    {
+      "page": 7,
+      "sha256": "863ee7d2be56971073c3968656df23ab3c8bd0f65449153e3f7a3d13ceda47fa",
+      "observation": "青年双手捧打开的彩点余量盒低头查看，左手托盒底右手扶盖，背景墙左半河流房屋成形、右半轮廓待拼。",
+      "physical_evidence": "头颈低向余量盒，右手扶盒盖、左手托盒底，肩臂抱盒于腹前，躯干骨盆朝前，双脚平贴，视线落盒内瓷片。"
+    },
+    {
+      "page": 8,
+      "sha256": "47ddadcfb71d0c44f97b4367927891a57cfb4765a4599cd04fe9bbde5a2468d0",
+      "observation": "青年坐矮木凳右手端杯左手搭膝望墙，盖好的彩点余量盒与叠放空托盘在脚边，背景壁画大半完成右缘轮廓。",
+      "physical_evidence": "头颈抬向壁画，右手端杯、左手搭膝，臀部落矮凳面躯干骨盆坐稳，双膝弯曲双脚平贴，视线望墙面。"
+    },
+    {
+      "page": 9,
+      "sha256": "e0ac638ae762bbf49188578ce7b8e77e66c509f9833e571860ee959a3e04ad51",
+      "observation": "青年坐木椅双手捧无字绿色封面书阅读，窗外马赛克河流房屋，桌上叠书与花瓶，书无可读伪字。",
+      "physical_evidence": "头颈低向书页，双手托书下沿与侧边，臀部落椅面躯干骨盆坐稳，双膝弯曲双脚平贴地板，视线落书，椅腿落地。"
+    },
+    {
+      "page": 10,
+      "sha256": "d8c6aa01e1a1ca61760d4ea1f5febf3ccdecc82d14c5d1d09c74ea5ad6cb2105",
+      "observation": "整面壁画完成，蓝色河流橙屋顶绿树黄太阳无空白，青年右手指向壁画笑着，脚边空托盘叠放与盖好余量盒。",
+      "physical_evidence": "头颈转向壁画，右臂抬起食指指向墙面、左臂自然垂下，躯干骨盆朝前，双脚平贴，视线随手指望壁画。"
+    }
+  ],
+  "transitions": [
+    {
+      "from": 1,
+      "to": 2,
+      "observation": "材料见底近景转远景整面墙，左上蓝色一角与空托盘延续，局部与总体对照成立。"
+    },
+    {
+      "from": 2,
+      "to": 3,
+      "observation": "整面墙空白转长桌点数四色托盘，背景仍只左上小块蓝色，方法承接问题。"
+    },
+    {
+      "from": 3,
+      "to": 4,
+      "observation": "点数材料转按区分盒，托盘瓷片颜色与分区盒圆点对应，余量盒首次出现。"
+    },
+    {
+      "from": 4,
+      "to": 5,
+      "observation": "分盒完成转集中拼河流区，蓝瓷片从盒到墙面，条件够就快拼。"
+    },
+    {
+      "from": 5,
+      "to": 6,
+      "observation": "集中拼贴转描轮廓草图，空蓝托盘与绿橙待用盘说明转做不耗关键材料的事。"
+    },
+    {
+      "from": 6,
+      "to": 7,
+      "observation": "描图转捧余量盒核对，墙面完成度推进到大半，余量盒与第4页同一物。"
+    },
+    {
+      "from": 7,
+      "to": 8,
+      "observation": "核余量转矮凳休息，余量盒盖好在脚边，边界页承接核对。"
+    },
+    {
+      "from": 8,
+      "to": 9,
+      "observation": "墙前休息转窗边读无字书，窗外壁画延续同一河流房屋，来源页不脱离载体。"
+    },
+    {
+      "from": 9,
+      "to": 10,
+      "observation": "读意译转整面壁画完成，河流房屋树木太阳齐全，空托盘与余量盒收尾兑现首图。"
+    }
+  ],
+  "criteria": {
+    "depth": {
+      "status": "passed",
+      "evidence": "先数整段、按区分留余量、条件够集中、条件不够转工、核余量与边界完整，迁移到备考资源分配。"
+    },
+    "hook": {
+      "status": "passed",
+      "evidence": "首图第一角拼得飞快蓝瓷片却见底了，完成一角与空托盘同屏。"
+    },
+    "payoff": {
+      "status": "passed",
+      "evidence": "末页快在该快处稳在整面墙，整面壁画完成兑现首图材料见底问题。"
+    },
+    "anatomy": {
+      "status": "passed",
+      "evidence": "逐页七项身体观察见mao_pose_review，无扭曲多肢。"
+    },
+    "physical": {
+      "status": "passed",
+      "evidence": "双脚承重、手物接触、坐凳坐椅支撑逐页实看合理。"
+    },
+    "continuity": {
+      "status": "passed",
+      "evidence": "赭黄短身青年、马赛克壁画进度、托盘与彩点余量盒跨页一致；第3、4页首版背景/分区错误已重生。"
+    },
+    "typography": {
+      "status": "passed",
+      "evidence": "Yozai排字清晰，末行青绿强调，无溢出，图内无可读伪字。"
+    },
+    "novelty": {
+      "status": "passed",
+      "evidence": "载体社区活动室马赛克壁画整面墙分批用料，避开近5期剧团羽毛球义卖自行车维修绿道徒步。"
+    }
+  },
+  "defects": [
+    {
+      "page": 3,
+      "status": "closed",
+      "resolution": "首版背景墙误成已完成彩色壁画，保留runs/R001-page03-superseded.webp，采用R002重生版。"
+    },
+    {
+      "page": 4,
+      "status": "closed",
+      "resolution": "首版背景彩色涂鸦且蓝瓷片入绿点盒，保留runs/R001-page04-superseded.webp，采用R002重生版。"
+    }
+  ],
+  "platform_preview": "pending",
+  "music_audition": "pending",
+  "published": false
+}

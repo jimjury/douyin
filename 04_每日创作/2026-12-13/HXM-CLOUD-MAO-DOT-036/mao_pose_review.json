@@ -1,0 +1,106 @@
+{
+  "status": "passed",
+  "manifest_sha256": "eb8c1dca3d66a4a62d23582b9c046b25fd34727b683f607d3272983885c90e63",
+  "scope": "Actual observations only; not generated from prompts.",
+  "pages": [
+    {
+      "page": 1,
+      "sha256": "a302fb678e8b46b1637159aa7e4e0ca019a7fdbda8ae3b9a07ab115fe8e6a641",
+      "head_neck": "头朝女演员急切，脖颈自然",
+      "shoulders_arms": "右臂平伸指向女演员左臂垂放，女演员双手捧本，男演员双臂摊开",
+      "torso_pelvis": "躯干直立微侧骨盆正",
+      "knees_feet": "双腿直立卷裤脚两鞋平贴",
+      "ground_support": "三人双脚平贴木地板承重",
+      "hand_object_contact": "右手指近女演员，女演员双手真实捧本",
+      "gaze_object_orientation": "视线落女演员，女演员低头看书页"
+    },
+    {
+      "page": 2,
+      "sha256": "42b43676224e1579a0afbd5b9bdb78a3b80b20b2c1c6941a9f1251ca6f6751fe",
+      "head_neck": "头朝女演员微笑，脖颈自然",
+      "shoulders_arms": "右臂下伸指页左手扶本边，女演员一手托腮一手扶桌",
+      "torso_pelvis": "坐姿躯干直立骨盆落椅面",
+      "knees_feet": "双膝弯曲卷裤脚两鞋平贴，女演员下身被桌遮",
+      "ground_support": "椅面承重臀部双脚落地桌腿落地",
+      "hand_object_contact": "指尖真实触蓝标签页",
+      "gaze_object_orientation": "视线共同落摊开书页，书页朝两人"
+    },
+    {
+      "page": 3,
+      "sha256": "fc3176beda0a1bf925315c6ebf0804b2ed0de244e1b890b7800d567987621fca",
+      "head_neck": "头朝女演员，脖颈自然",
+      "shoulders_arms": "右手按胸左手举旧页，女演员双手放膝上",
+      "torso_pelvis": "站立躯干直骨盆正，女演员坐姿骨盆落椅",
+      "knees_feet": "双腿直立卷裤脚两鞋平贴，女演员双膝弯曲鞋平贴",
+      "ground_support": "双脚与椅腿桌腿共同落地",
+      "hand_object_contact": "左手真实捏旧页边，右掌贴胸",
+      "gaze_object_orientation": "视线互相对，旧页朝女演员"
+    },
+    {
+      "page": 4,
+      "sha256": "318a401533958796f9ba488fcaa2dfe363f61cbd37c7dfa5ca58456e91a070b2",
+      "head_neck": "头低看桌面，脖颈自然",
+      "shoulders_arms": "双臂下伸扶旧页堆，女演员右臂指卡左手扶桌边",
+      "torso_pelvis": "站立躯干微前倾骨盆正",
+      "knees_feet": "双腿被桌遮下段卷裤脚两鞋平贴，女演员裙下双鞋平贴",
+      "ground_support": "双脚与桌腿共同落地",
+      "hand_object_contact": "双手真实触旧页，女演员指近空勾选框",
+      "gaze_object_orientation": "视线共同落桌面三样物"
+    },
+    {
+      "page": 5,
+      "sha256": "a49e9dee4f00908aa69994dcc8308f735770f090eb5a5932ca7bdd947ad475ea",
+      "head_neck": "头朝女演员，脖颈自然",
+      "shoulders_arms": "右臂下伸按绿标记左手扶本，女演员双手捧旧页",
+      "torso_pelvis": "站立躯干微侧骨盆正",
+      "knees_feet": "双腿直立卷裤脚两鞋平贴，女演员双腿桌后鞋平贴",
+      "ground_support": "双脚与桌腿回收盒共同落地",
+      "hand_object_contact": "右指真实触绿标记，女演员手捏旧页",
+      "gaze_object_orientation": "视线互相对，核对卡朝上"
+    },
+    {
+      "page": 6,
+      "sha256": "8213d2606a279e10d973d978aeec911b0e6cf3439b738c80bff91575739df4ff",
+      "head_neck": "女演员头抬起开口，青年头朝她，脖颈自然",
+      "shoulders_arms": "女演员双臂弯曲捧本，青年双臂垂放",
+      "torso_pelvis": "两人站立躯干直骨盆正",
+      "knees_feet": "双腿直立卷裤脚两鞋平贴",
+      "ground_support": "两人双脚平贴木地板承重",
+      "hand_object_contact": "女演员双手真实捧本绿标记朝外",
+      "gaze_object_orientation": "女演员视线向前，青年看她"
+    },
+    {
+      "page": 7,
+      "sha256": "b6e5ffc5343f4ec326fde2960c842616516633f6bb8233acd68890ec8baa1c11",
+      "head_neck": "头朝观众微笑，背景两人头互相对，脖颈自然",
+      "shoulders_arms": "右臂弯曲握铅笔左手扶本，背景女演员双手比划男演员一手扶腹",
+      "torso_pelvis": "坐姿骨盆落椅面，背景站立躯干直",
+      "knees_feet": "双膝弯曲卷裤脚两鞋平贴，背景双鞋平贴舞台",
+      "ground_support": "椅面承重双脚落地，舞台承重背景两人",
+      "hand_object_contact": "右手真实握铅笔触页，左手扶本",
+      "gaze_object_orientation": "视线朝前，背景视线互相对"
+    },
+    {
+      "page": 8,
+      "sha256": "00e8ce9bf285c56ebfcd7e451d18086b049c4b44dc2c93361951f7e442fc4704",
+      "head_neck": "头低看书页，脖颈自然",
+      "shoulders_arms": "双臂弯曲双手捧书两侧",
+      "torso_pelvis": "坐姿躯干直立骨盆落长椅",
+      "knees_feet": "双膝弯曲卷裤脚两鞋平贴",
+      "ground_support": "长椅面承重臀部双脚落地椅腿落地",
+      "hand_object_contact": "双手真实捧住书本两侧",
+      "gaze_object_orientation": "视线落书页，书朝阅读者自己"
+    },
+    {
+      "page": 9,
+      "sha256": "ee3f54161e5e7b257eefd2c3e9b8d7ae6128525190d69be0eec009fdaf662b02",
+      "head_neck": "头朝对戏两人微笑，脖颈自然",
+      "shoulders_arms": "左臂弯曲拿本右臂垂放，女演员双手合拢男演员一手扶腹",
+      "torso_pelvis": "站立躯干直骨盆正",
+      "knees_feet": "双腿直立卷裤脚两鞋平贴",
+      "ground_support": "双脚平贴木地板小桌腿落地",
+      "hand_object_contact": "左手真实握提示本绿标记朝外",
+      "gaze_object_orientation": "视线落对戏两人，两人互相对视"
+    }
+  ]
+}

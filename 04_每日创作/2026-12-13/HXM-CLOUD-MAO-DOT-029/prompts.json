@@ -1,0 +1,208 @@
+{
+  "scope": "空模板不是生成证据。每个当前采用raw页对应一条，失败/多次尝试留runs目录。",
+  "pages": [
+    {
+      "page": 1,
+      "tool": "media.image_gen",
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "prompt": "Near-square warm-white paper background, soft colored-pencil illustration, gentle hand-drawn hatching, clean composition with generous margins. The first reference image shows the main young man: keep his exact face, messy black short hair with a C-shaped forehead curl, round black eyes, blush cheeks, short 3 to 3.5-head proportions, ochre-yellow sweatshirt with cream inner collar, dark green cuffed trousers, white low canvas shoes with teal toe caps. Scene: three people sitting on chairs around a warm apricot-colored discussion table, nodding and smiling at each other, main young man in the center. On his left a friend with brown hair, teal-green sweater and grey trousers; on his right a third person with short black hair, cream sweater and khaki trousers. Above each person's head is one simple graphic speech bubble containing only a pictogram: a box icon above one, a clock icon above another, a checkmark-in-circle icon above the third. Chair legs and all feet clearly touch the floor, natural sitting posture, hands resting sensibly on table or knees. Absolutely no text, no letters, no numbers, no pseudo-writing, no watermark, no question-mark symbol anywhere. Cards and bubbles contain only simple graphic pictograms.",
+      "input_refs": [
+        {
+          "path": "09_系列/毛选解读_卡通青年/02_资产/人物/CHAR-XIAOHE-CARTOON-V1/reference.png",
+          "sha256": "ef04419f6c26081269bc72eb954b0fd40f24e4783cbc42e46c7b3e7d9794381f"
+        }
+      ],
+      "output_path": "raw/01.png",
+      "output_sha256": "6fa9dce724b8e6f6ba66d366d9ae2a6d08cee718b76b75e85a4d8e8d6f548d20",
+      "time": null,
+      "attempt": "R001",
+      "adopted": true
+    },
+    {
+      "page": 2,
+      "tool": "media.image_gen",
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "prompt": "Near-square warm-white paper background, soft colored-pencil illustration, gentle hand-drawn hatching, clean composition with generous margins. The first reference image shows the main young man: keep his exact face, messy black short hair with a C-shaped forehead curl, round black eyes, blush cheeks, short 3 to 3.5-head proportions, ochre-yellow sweatshirt with cream inner collar, dark green cuffed trousers, white low canvas shoes with teal toe caps. The second reference image shows the same three people and warm apricot discussion table for continuity of characters, clothing colors and drawing style; create a new standing scene, do not copy its seated pose. Scene: all three people stand beside a warm apricot-colored discussion table, every person fully inside the frame from head to feet, and the whole table completely visible and uncropped with all its legs inside the frame. Each person holds up exactly one task card in one hand, gripping its edge naturally, each card showing only one simple graphic pictogram: the main young man in the ochre-yellow sweatshirt holds a box-icon card, his other hand open and empty in a surprised gesture with raised eyebrows and small open mouth, holding no notebook and no pen; the brown-haired friend in a teal-green sweater and grey trousers holds a clock-icon card; the third person with short black hair, cream sweater and khaki trousers holds a checkmark-in-circle-icon card. The three look at each other, gazes meeting across the group. All six feet flat on the floor, nothing floating anywhere, no unsupported objects. Absolutely no notebook, no book, no pen, no pencil anywhere in the image. Absolutely no text, no letters, no numbers, no pseudo-writing, no watermark, no question-mark symbol anywhere. Cards contain only the single graphic pictogram each.",
+      "input_refs": [
+        {
+          "path": "09_系列/毛选解读_卡通青年/02_资产/人物/CHAR-XIAOHE-CARTOON-V1/reference.png",
+          "sha256": "ef04419f6c26081269bc72eb954b0fd40f24e4783cbc42e46c7b3e7d9794381f"
+        },
+        {
+          "path": "04_每日创作/2026-12-13/HXM-CLOUD-MAO-DOT-029/raw/01.png",
+          "sha256": "6fa9dce724b8e6f6ba66d366d9ae2a6d08cee718b76b75e85a4d8e8d6f548d20"
+        }
+      ],
+      "output_path": "raw/02.png",
+      "output_sha256": "ab3d740653116a0f8685110579a8f77da276127460aeb62fda93b0b9177a37e0",
+      "time": null,
+      "attempt": "R002",
+      "adopted": true
+    },
+    {
+      "page": 3,
+      "tool": "media.image_gen",
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "prompt": "Near-square warm-white paper background, soft colored-pencil illustration, gentle hand-drawn hatching, clean composition with generous margins. Use the two reference images only for drawing style, warm apricot table color and card pictogram style; draw no people, no hands, no faces, no body parts at all in this image. Scene: direct top-down view of a warm apricot-colored tabletop filling most of the frame. On the tabletop, a clock-icon task card on the left and a box-icon task card on the right are placed clearly apart from each other, and exactly between them lies one completely blank white card with nothing drawn on it. The two pictogram cards each contain only one simple graphic icon, a clock face without numerals and an open box. Soft shadows under the three cards, cards flat on the table surface, nothing else on the table. Absolutely no text, no letters, no numbers, no pseudo-writing, no watermark, no question-mark symbol anywhere.",
+      "input_refs": [
+        {
+          "path": "09_系列/毛选解读_卡通青年/02_资产/人物/CHAR-XIAOHE-CARTOON-V1/reference.png",
+          "sha256": "ef04419f6c26081269bc72eb954b0fd40f24e4783cbc42e46c7b3e7d9794381f"
+        },
+        {
+          "path": "04_每日创作/2026-12-13/HXM-CLOUD-MAO-DOT-029/raw/01.png",
+          "sha256": "6fa9dce724b8e6f6ba66d366d9ae2a6d08cee718b76b75e85a4d8e8d6f548d20"
+        }
+      ],
+      "output_path": "raw/03.png",
+      "output_sha256": "c9c716fce438893b9a0905da29f7041f836a3acc80dc4f5d248fcac355cd80d7",
+      "time": null,
+      "attempt": "R001",
+      "adopted": true
+    },
+    {
+      "page": 4,
+      "tool": "media.image_gen",
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "prompt": "Near-square warm-white paper background, soft colored-pencil illustration, gentle hand-drawn hatching, clean composition with generous margins. The first reference image shows the main young man: keep his exact face, messy black short hair with a C-shaped forehead curl, round black eyes, blush cheeks, short 3 to 3.5-head proportions, ochre-yellow sweatshirt with cream inner collar, dark green cuffed trousers, white low canvas shoes with teal toe caps. The second reference image shows the same characters, clothing colors and warm apricot furniture for continuity; create a new scene. Scene: the main young man stands on the left pointing with one finger at one cell of a low task board whose top edge is below his shoulder height, the board standing on short legs on the floor with exactly three cells in a row, each cell containing only one simple pictogram: a box icon, a clock icon, a checkmark icon. Beside him stands his brown-haired friend in teal-green sweater and grey trousers, nodding with a suddenly-understanding relieved smile, relaxed shoulders, calm eased atmosphere between them. Both people's feet flat on the floor, full bodies visible, natural pointing hand and arm. Absolutely no text, no letters, no numbers, no pseudo-writing, no watermark, no question-mark symbol anywhere. Board cells contain only the graphic pictograms.",
+      "input_refs": [
+        {
+          "path": "09_系列/毛选解读_卡通青年/02_资产/人物/CHAR-XIAOHE-CARTOON-V1/reference.png",
+          "sha256": "ef04419f6c26081269bc72eb954b0fd40f24e4783cbc42e46c7b3e7d9794381f"
+        },
+        {
+          "path": "04_每日创作/2026-12-13/HXM-CLOUD-MAO-DOT-029/raw/01.png",
+          "sha256": "6fa9dce724b8e6f6ba66d366d9ae2a6d08cee718b76b75e85a4d8e8d6f548d20"
+        }
+      ],
+      "output_path": "raw/04.png",
+      "output_sha256": "eb8e2b5625f8f3466786212bae5657f3a58e9dcb10ad551c39a786648bfdedc7",
+      "time": null,
+      "attempt": "R001",
+      "adopted": true
+    },
+    {
+      "page": 5,
+      "tool": "media.image_gen",
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "prompt": "Near-square warm-white paper background, soft colored-pencil illustration, gentle hand-drawn hatching, clean composition with generous margins. Use the two reference images only for drawing style, warm apricot table color and task-card pictogram style; draw no people, no hands, no faces, no body parts at all in this image. Scene: direct top-down view of a warm apricot-colored tabletop filling most of the frame. Exactly three task cards lie flat on the tabletop in a clear left-to-right chain, connected in sequence by two simple bold arrow graphics drawn flat on the table surface between them: first a card with only an open-box pictogram, then an arrow pointing right, then a card with only a clock-face pictogram without numerals, then an arrow pointing right, then at the far end a card with only a large checkmark-in-circle pictogram. The arrows clearly show the order and connect the cards into one chain. Soft shadows under the three cards, nothing else on the table, nothing floating. Absolutely no text, no letters, no numbers, no pseudo-writing, no watermark, no question-mark symbol anywhere. Cards contain only the single graphic pictogram each.",
+      "input_refs": [
+        {
+          "path": "09_系列/毛选解读_卡通青年/02_资产/人物/CHAR-XIAOHE-CARTOON-V1/reference.png",
+          "sha256": "ef04419f6c26081269bc72eb954b0fd40f24e4783cbc42e46c7b3e7d9794381f"
+        },
+        {
+          "path": "04_每日创作/2026-12-13/HXM-CLOUD-MAO-DOT-029/raw/01.png",
+          "sha256": "6fa9dce724b8e6f6ba66d366d9ae2a6d08cee718b76b75e85a4d8e8d6f548d20"
+        }
+      ],
+      "output_path": "raw/05.png",
+      "output_sha256": "39cd9f749515d7acf702725dd7ca3ea9d1a3c1fdad84e93bb87839f1235cc4a9",
+      "time": null,
+      "attempt": "R001",
+      "adopted": true
+    },
+    {
+      "page": 6,
+      "tool": "media.image_gen",
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "prompt": "Near-square warm-white paper background, soft colored-pencil illustration, gentle hand-drawn hatching, clean composition with generous margins. The first reference image shows the main young man: keep his exact face, messy black short hair with a C-shaped forehead curl, round black eyes, blush cheeks, short 3 to 3.5-head proportions, ochre-yellow sweatshirt with cream inner collar, dark green cuffed trousers, white low canvas shoes with teal toe caps. The second reference image shows the same three people, clothing colors and warm apricot furniture for continuity; create a new standing scene, do not copy its seated pose. Scene: all three people stand in front of a low task board whose top edge is below their shoulder height, the board standing on short legs on the floor, fully visible and uncropped. Exactly three task cards are pinned in a row on the board, each card showing only one simple graphic pictogram: an open box, a clock face without numerals, and a checkmark in a circle. The three people have just pinned the cards up: the main young man in the ochre-yellow sweatshirt nods with a satisfied smile, one hand still lightly touching the edge of a card on the board; beside him the brown-haired friend in a teal-green sweater and grey trousers still has one hand raised high as if adding one more point, mouth slightly open, looking at the others; the third person with short black hair, cream sweater and khaki trousers stands on the other side with one hand touching another card edge. All three people fully inside the frame from head to feet, all six feet flat on the floor, natural arms and hands, nothing floating anywhere, no unsupported objects. Absolutely no text, no letters, no numbers, no pseudo-writing, no watermark, no question-mark symbol anywhere. Cards contain only the single graphic pictogram each.",
+      "input_refs": [
+        {
+          "path": "09_系列/毛选解读_卡通青年/02_资产/人物/CHAR-XIAOHE-CARTOON-V1/reference.png",
+          "sha256": "ef04419f6c26081269bc72eb954b0fd40f24e4783cbc42e46c7b3e7d9794381f"
+        },
+        {
+          "path": "04_每日创作/2026-12-13/HXM-CLOUD-MAO-DOT-029/raw/01.png",
+          "sha256": "6fa9dce724b8e6f6ba66d366d9ae2a6d08cee718b76b75e85a4d8e8d6f548d20"
+        }
+      ],
+      "output_path": "raw/06.png",
+      "output_sha256": "2cbcf31822a2abaa61d799dbab66bf66f4b19bcfb9544cb76ee0f57e78c916b3",
+      "time": null,
+      "attempt": "R001",
+      "adopted": true
+    },
+    {
+      "page": 7,
+      "tool": "media.image_gen",
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "prompt": "Near-square warm-white paper background, soft colored-pencil illustration, gentle hand-drawn hatching, clean composition with generous margins. The first reference image shows the main young man: keep his exact face, messy black short hair with a C-shaped forehead curl, round black eyes, blush cheeks, short 3 to 3.5-head proportions, ochre-yellow sweatshirt with cream inner collar, dark green cuffed trousers, white low canvas shoes with teal toe caps. The second reference image shows the same characters, clothing colors and warm apricot furniture for continuity; create a new scene. Scene: the main young man and his brown-haired friend in a teal-green sweater and grey trousers stand side by side doing a careful checking pose: both look back and forth between a low task board beside them and an open box resting on a warm apricot-colored discussion table, with focused concentrated expressions, slight frowns of concentration. The low task board stands on short legs on the floor with its top edge below their shoulder height, showing exactly three task cards in a row, each card with only one simple graphic pictogram: an open box, a clock face without numerals, and a checkmark in a circle. The young man points one finger toward the open box on the table while glancing at the board; the friend leans slightly in, one hand resting on the table edge, eyes on the box. The table is fully visible and uncropped with all legs inside the frame, the box sits flat on the tabletop. Both people fully inside the frame from head to feet, both pairs of feet flat on the floor, natural arms and hands, nothing floating anywhere. Absolutely no text, no letters, no numbers, no pseudo-writing, no watermark, no question-mark symbol anywhere. Cards contain only the single graphic pictogram each.",
+      "input_refs": [
+        {
+          "path": "09_系列/毛选解读_卡通青年/02_资产/人物/CHAR-XIAOHE-CARTOON-V1/reference.png",
+          "sha256": "ef04419f6c26081269bc72eb954b0fd40f24e4783cbc42e46c7b3e7d9794381f"
+        },
+        {
+          "path": "04_每日创作/2026-12-13/HXM-CLOUD-MAO-DOT-029/raw/01.png",
+          "sha256": "6fa9dce724b8e6f6ba66d366d9ae2a6d08cee718b76b75e85a4d8e8d6f548d20"
+        }
+      ],
+      "output_path": "raw/07.png",
+      "output_sha256": "628cc148c732cca6f42da054804cbf12754c328defcd93e054a6de04cfd577eb",
+      "time": null,
+      "attempt": "R001",
+      "adopted": true
+    },
+    {
+      "page": 8,
+      "tool": "media.image_gen",
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "prompt": "Near-square warm-white paper background, soft colored-pencil illustration, gentle hand-drawn hatching, clean composition with generous margins. The first reference image shows the main young man: keep his exact face, messy black short hair with a C-shaped forehead curl, round black eyes, blush cheeks, short 3 to 3.5-head proportions, ochre-yellow sweatshirt with cream inner collar, dark green cuffed trousers, white low canvas shoes with teal toe caps. The second reference image shows the same character, clothing colors and warm apricot furniture for continuity; create a new quiet reading scene with only the main young man. Scene: an apricot-colored low reading desk built as one solid block-like piece of furniture: its two side supports are wide solid flat side panels that reach all the way down to the floor, like solid boards, with absolutely no thin table legs and no gaps under the side panels. The whole desk is completely inside the frame, fully visible and uncropped from top to floor. The main young man sits on a round stool in front of the desk, both hands resting gently on an open blank booklet lying flat on the desktop, holding its two sides, head bowed down reading with a calm focused expression, eyes looking down at the pages. The open booklet pages are completely blank and plain with nothing drawn or written on them. Both of his feet flat on the floor, natural sitting posture, the round stool legs touching the floor, nothing floating anywhere. Absolutely no text, no letters, no numbers, no pseudo-writing, no watermark, no question-mark symbol anywhere, and no writing or drawings on the booklet pages.",
+      "input_refs": [
+        {
+          "path": "09_系列/毛选解读_卡通青年/02_资产/人物/CHAR-XIAOHE-CARTOON-V1/reference.png",
+          "sha256": "ef04419f6c26081269bc72eb954b0fd40f24e4783cbc42e46c7b3e7d9794381f"
+        },
+        {
+          "path": "04_每日创作/2026-12-13/HXM-CLOUD-MAO-DOT-029/raw/01.png",
+          "sha256": "6fa9dce724b8e6f6ba66d366d9ae2a6d08cee718b76b75e85a4d8e8d6f548d20"
+        }
+      ],
+      "output_path": "raw/08.png",
+      "output_sha256": "7766c67ff4aac8b02d54b8b333605bdf02e99afd1953a1d867b64149084c183b",
+      "time": null,
+      "attempt": "R001",
+      "adopted": true
+    },
+    {
+      "page": 9,
+      "tool": "media.image_gen",
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "prompt": "Near-square warm-white paper background, soft colored-pencil illustration, gentle hand-drawn hatching, clean composition with generous margins. The first reference image shows the main young man: keep his exact face, messy black short hair with a C-shaped forehead curl, round black eyes, blush cheeks, short 3 to 3.5-head proportions, ochre-yellow sweatshirt with cream inner collar, dark green cuffed trousers, white low canvas shoes with teal toe caps. The second reference image shows the same three people and warm apricot discussion table for continuity of characters, clothing colors and drawing style; create a new standing return scene, do not copy its seated pose. Scene: the three people stand around the warm apricot-colored discussion table again, the whole table completely visible and uncropped with all its legs inside the frame, and beside the table a low task board standing on short legs on the floor with its top edge below their shoulder height. Exactly three task cards are neatly arranged in a row on the board, each card showing only one simple graphic pictogram: an open box, a clock face without numerals, and a checkmark in a circle. All three people look toward the three cards on the board with warm satisfied smiles; the main young man in the ochre-yellow sweatshirt gives a clear thumbs-up with one hand; beside him the brown-haired friend in a teal-green sweater and grey trousers and the third person with short black hair, cream sweater and khaki trousers stand with natural relaxed arms. All three people fully inside the frame from head to feet, all six feet flat on the floor, natural hands, nothing floating anywhere, no unsupported objects. Absolutely no text, no letters, no numbers, no pseudo-writing, no watermark, no question-mark symbol anywhere. Cards contain only the single graphic pictogram each.",
+      "input_refs": [
+        {
+          "path": "09_系列/毛选解读_卡通青年/02_资产/人物/CHAR-XIAOHE-CARTOON-V1/reference.png",
+          "sha256": "ef04419f6c26081269bc72eb954b0fd40f24e4783cbc42e46c7b3e7d9794381f"
+        },
+        {
+          "path": "04_每日创作/2026-12-13/HXM-CLOUD-MAO-DOT-029/raw/01.png",
+          "sha256": "6fa9dce724b8e6f6ba66d366d9ae2a6d08cee718b76b75e85a4d8e8d6f548d20"
+        }
+      ],
+      "output_path": "raw/09.png",
+      "output_sha256": "ad941d5b92fa11af28233eb870ac7adc0c930d3a184c1c838db45c6513dfa003",
+      "time": null,
+      "attempt": "R001",
+      "adopted": true
+    }
+  ]
+}

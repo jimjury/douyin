@@ -1,0 +1,147 @@
+{
+  "status": "passed",
+  "actual_images_viewed": true,
+  "reviewed_at_utc": "2026-12-12T08:54:58.974246+00:00",
+  "plan_sha256": "c195d69ebaa48b657d664ed2d6013a05a5036a54ce87915e82c5fde6cbd842a4",
+  "manifest_sha256": "484da2a50f80dd830491f417327387e1513233326d16f28fda4af7dfbdab9511",
+  "pages": [
+    {
+      "page": 1,
+      "sha256": "9d72eb9b164659b37cd55c92eff8e33349baa3a60c566345e72c8e93551881a0",
+      "observation": "盒里三格都实有同尺寸的黄、蓝、红稿；左边人物仍拿带夹奶白催稿单。",
+      "physical_evidence": "墨绿盒四角落橙台，三张在各自槽内。原后景花具去掉，后矮抽屉平搁。"
+    },
+    {
+      "page": 2,
+      "sha256": "ee6baf88fe830d03db9f88b6fa70620579120fa4e9f3626e3e2c3db71534da3f",
+      "observation": "回看缺页，浅黄在左、锈红在右，中央绿底裸露且无白片垫，占位确实缺稿。",
+      "physical_evidence": "三格同一墨绿框，分隔条清楚，纸没盖到别格。"
+    },
+    {
+      "page": 3,
+      "sha256": "3789b95071f4d861475691a03907dafe01358a1ebcf107649596c50b04426347",
+      "observation": "灰蓝衬衫眼镜试读者捏蓝页一角，另外一手靠黄页，红页同位；蓝纸在轻抬不是多出一张。",
+      "physical_evidence": "蓝页仍有底部在托盘边，与手离桌角足够；下格只是露出绿底，没有重复的蓝稿。"
+    },
+    {
+      "page": 4,
+      "sha256": "080ddaef6571f0de47c2ec62804a040b3364dc3e1e0dc7854b4d19c6fdfb373d",
+      "observation": "清点的浅色长卡三色小角，和一张红边卷角回翻签分开，背景三色仍齐。",
+      "physical_evidence": "两签在浅木基板，红签夹于顶写面而不是凭空浮，三色角落入清点卡边。"
+    },
+    {
+      "page": 5,
+      "sha256": "7cae5b416749c81581d093cad0d1d92f810859e63519b6627752cc9150e53113",
+      "observation": "左蓝、中黄、右红；角色按两边，正要把新的先后用于同题重读，未声称重试量化结果。",
+      "physical_evidence": "盘仍稳橙台，仅第一二页互换，右红没动。手搭框或页边。"
+    },
+    {
+      "page": 6,
+      "sha256": "f5f88f08b7532e5a0948f425c12f360d0b3ea56a9f138503e73143597c1a1c33",
+      "observation": "仍同一蓝黄红三格，另一浅抽里存清点旧卡和窄边回签，身份不挤在一起。",
+      "physical_evidence": "绿托槽分隔及纸底可见，浅木盘也独立靠台，未把旧卡混进三页。"
+    },
+    {
+      "page": 7,
+      "sha256": "dd63d27ee06c0e241e50e9aeedfc2e0851e8d8751530a55b80bf9c5d17af78aa",
+      "observation": "源页是雾绿墙窄窗侧光、三个深灰绿独立浅架，不是原著照片或样册盒。",
+      "physical_evidence": "三架底落木面，三叠无字配纸真实分别堆叠。"
+    },
+    {
+      "page": 8,
+      "sha256": "10d80b5f89450c59edd6dbd10d7f597a649a840da555da9d7fe820c3bff262d1",
+      "observation": "深海蓝毡面新案，开本上两小页之间有内页间隙，远右闭书支撑稳；不复用橙桌花具。",
+      "physical_evidence": "无字矩形单纸各贴一边薄页，远右三闭册相叠于桌，不牵涉真实论文。"
+    }
+  ],
+  "transitions": [
+    {
+      "from": 1,
+      "to": 2,
+      "observation": "开篇今天三色齐，回到昨天中栏空；同框同黄红端点是时间对照。"
+    },
+    {
+      "from": 2,
+      "to": 3,
+      "observation": "相同早期空格现在真实补上蓝页，人抬蓝角回到黄页，青蓝不是虚位。"
+    },
+    {
+      "from": 3,
+      "to": 4,
+      "observation": "齐页事实旁换到两张分开的记录卡，把依赖日期变为原问题确无和确有回翻。"
+    },
+    {
+      "from": 4,
+      "to": 5,
+      "observation": "开始时黄蓝红调整为蓝黄红，位置变化明确没有凭空删掉红或添加内容。"
+    },
+    {
+      "from": 5,
+      "to": 6,
+      "observation": "重排三色的次序保持，另一旧据单独存托，不销毁回返检验。"
+    },
+    {
+      "from": 6,
+      "to": 7,
+      "observation": "脱开样册棚到来源，三叠是阶段示意，不称毛泽东安排过装订。"
+    },
+    {
+      "from": 7,
+      "to": 8,
+      "observation": "切新深蓝案头时消除旧窗边道具，用开本上的两个断开片说明写论文可迁移。"
+    }
+  ],
+  "criteria": {
+    "depth": {
+      "status": "passed",
+      "evidence": "旧缺解除加新阅读卡点的两条门槛，复查条件保留，不把日期当结论。"
+    },
+    "hook": {
+      "status": "passed",
+      "evidence": "三张齐但仍催，前两屏的真实空位回应惯性。"
+    },
+    "payoff": {
+      "status": "passed",
+      "evidence": "实际蓝黄交换，并以同一提问请试读；留旧单不过度宣称改善。"
+    },
+    "anatomy": {
+      "status": "passed",
+      "evidence": "主角和试读者的肩臂手与纸逐页有证据，没记录画外不存在的脚。"
+    },
+    "physical": {
+      "status": "passed",
+      "evidence": "托盘稳、单页边实落、抬角手势成立，修去后景悬浮外观。"
+    },
+    "continuity": {
+      "status": "passed",
+      "evidence": "三格颜色严格从缺中到齐和蓝黄重排，照明场景稳定；切出来源后环境变。"
+    },
+    "typography": {
+      "status": "passed",
+      "evidence": "实际看完八张最终的行宽、标点、底签，未发生裁截。"
+    },
+    "novelty": {
+      "status": "passed",
+      "evidence": "同一任务跨时间要双证据重判，区别于前作当前四种问题四解。"
+    }
+  },
+  "defects": [
+    {
+      "page": 1,
+      "status": "closed",
+      "problem": "首图后方花瓶不可信并借用了邻期花具。",
+      "resolution": "真实带首稿及人物同步再画，去花具，矮抽屉置于后平面，角色和三个色页不动。"
+    },
+    {
+      "page": 8,
+      "status": "closed",
+      "problem": "论文迁移画复用了样册台刷筒和枝瓶。",
+      "resolution": "以原真实输出为参考去除枝瓶刷杯，保留深蓝毡、两纸之间的空隙和另一书叠。"
+    }
+  ],
+  "douyin_preview": "pending",
+  "phone_feed_check": "pending",
+  "audio_listening_and_license": "pending",
+  "ai_label_check": "pending",
+  "published": false
+}

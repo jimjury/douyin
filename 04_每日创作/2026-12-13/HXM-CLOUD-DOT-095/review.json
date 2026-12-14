@@ -1,0 +1,164 @@
+{
+  "status": "passed",
+  "actual_images_viewed": true,
+  "plan_sha256": "ffabdebff6265c656d9bb1cadc7fec5da65b0ada81269e3fd315c12486fecbfa",
+  "manifest_sha256": "1ebfe5e0c8151e40c2cc565b6593dcca34de23bde51e196b9e81f3f44b9d9b94",
+  "pages": [
+    {
+      "page": 1,
+      "sha256": "89cc8493bb26256be07a9b99b27c45de87164795f556553ebe4c3655a066e61f",
+      "observation": "跪在低架前扶板错愕，八块日出分镜板并排重复，八页只说加油可见。",
+      "physical_evidence": "跪姿双膝与脚尖落地，一手触板底座一手放膝，八块板由低架槽位支撑，手指正常。"
+    },
+    {
+      "page": 2,
+      "sha256": "043e3ddefad95b40f0c2f7a050b8ec7fce2c0cbb72b4dfa4c633a51f75629386",
+      "observation": "站在选题卡托盘旁拿起日出卡低头反思，托盘留迷宫与天平卡。",
+      "physical_evidence": "右手捏卡边、左手垂放，双脚站稳，托盘在桌面承重，卡面朝向青年。"
+    },
+    {
+      "page": 3,
+      "sha256": "3c6895a3e0048d117ebcb74cefcc7c5c43407b1c3ea35086852344d3e86eff2c",
+      "observation": "双手抱着抽出的日出板，低架上七块板中间留空位，灰色淘汰筐在脚边。",
+      "physical_evidence": "双手托板两侧，空位与板数对应，筐落地，双脚承重正常。"
+    },
+    {
+      "page": 4,
+      "sha256": "f175baa1b782e2cd7c1b7e4c3bd2bf1ec5f343d9c0f85ff6329c420e57dfbf61",
+      "observation": "在大立板前别卡，左雾中迷宫右清晰岔路，读前读后对照可见。",
+      "physical_evidence": "右手捏红别针、左手扶板边，画架双腿落地，两卡由别针固定。"
+    },
+    {
+      "page": 5,
+      "sha256": "7a44c8236065f787c9ee4f6b189ea66ec0384890ca8c388636b79cc244518ce0",
+      "observation": "抱空白板走在勘景廊中，抬手指向岔路背板，两侧山路厨房工坊背板。",
+      "physical_evidence": "左臂抱板贴胸、右手上指，步态双脚落地，背板靠墙立于地面。"
+    },
+    {
+      "page": 6,
+      "sha256": "51b27eb340dabf784e883c67c0064ce898a9e7524c5ca598252eeb3ad34b7dec",
+      "observation": "与芥末黄衬衫编辑分站复核架两侧，架上迷宫岔路天平开门四板各异。",
+      "physical_evidence": "两人各一手扶板边、另一手垂放，斜架X形腿落地，双脚承重。"
+    },
+    {
+      "page": 7,
+      "sha256": "a22a22fa15e94e8edc3e98c842764c354739f9e00885663d498e7a9d6e4d61d7",
+      "observation": "弯腰双手把重复日出板放入灰色淘汰筐，筐内旧稿贴红斜纹胶带交叉。",
+      "physical_evidence": "双手握板两边下放，弯腰膝微屈双脚落地，淘汰示意与正式架明显分开。"
+    },
+    {
+      "page": 8,
+      "sha256": "fc41fdb247801ab3daacf8d4594961084b225198dd4d28b167bf6ce1e6c44f67",
+      "observation": "复核架上日出板只占一格、与迷宫岔路天平并排，青年微笑编辑扶架。",
+      "physical_evidence": "两人各一手扶架边，双脚落地，斜架支撑稳定，衣着与第6页一致。"
+    },
+    {
+      "page": 9,
+      "sha256": "800f168ce374f7bbffd0af456fc434bdf600cd543010885bd5ce56a32ed91291",
+      "observation": "持铅笔站在完成复核架前准备动笔，编辑在旁微笑，右侧淘汰筐红斜纹旧稿。",
+      "physical_evidence": "右手握笔触向板面，左手垂放，编辑双手交叠，双脚落地，筐与正式稿分开。"
+    }
+  ],
+  "transitions": [
+    {
+      "from": 1,
+      "to": 2,
+      "observation": "重复现场转惯性自省：从八块日出板到托盘旁拿日出卡，选它的理由显形。"
+    },
+    {
+      "from": 2,
+      "to": 3,
+      "observation": "自省转删页测试：抽出一块板留空位，意思没少。"
+    },
+    {
+      "from": 3,
+      "to": 4,
+      "observation": "测试转立项句：从空位到大立板别读前迷宫与读后岔路双卡。"
+    },
+    {
+      "from": 4,
+      "to": 5,
+      "observation": "立项转选材：带着问题进勘景廊，抱空白板比对岔路背板。"
+    },
+    {
+      "from": 5,
+      "to": 6,
+      "observation": "选材转新稿标准：编辑加入，复核架四板图案各异。"
+    },
+    {
+      "from": 6,
+      "to": 7,
+      "observation": "标准转淘汰取舍：重复日出板入贴红斜纹胶带的淘汰筐。"
+    },
+    {
+      "from": 7,
+      "to": 8,
+      "observation": "淘汰转温暖边界：日出板保留一格与判断板并排。"
+    },
+    {
+      "from": 8,
+      "to": 9,
+      "observation": "边界转收束：完成架前持笔，淘汰筐在侧，读前读后兑现。"
+    }
+  ],
+  "criteria": {
+    "depth": {
+      "status": "passed",
+      "evidence": "惯性选题、删页测试、读前读后立项句与再选材料在正文和画面均可见。"
+    },
+    "hook": {
+      "status": "passed",
+      "evidence": "首图八块重复日出板与画完八页只说加油同框，矛盾具体。"
+    },
+    "payoff": {
+      "status": "passed",
+      "evidence": "末页动笔前补完读前以为什么、读后怎样判断，兑现首图重复。"
+    },
+    "anatomy": {
+      "status": "passed",
+      "evidence": "逐页脸手正常，无多手多指，头胸骨盆脚方向一致。"
+    },
+    "physical": {
+      "status": "passed",
+      "evidence": "低架槽位、托盘桌面、画架与斜架腿、淘汰筐落地、抱板与持笔接触均合理。"
+    },
+    "continuity": {
+      "status": "passed",
+      "evidence": "青绿开襟青年全篇一致，芥末黄编辑第6/8/9页一致，日出板与淘汰筐红斜纹贯穿取舍线。"
+    },
+    "typography": {
+      "status": "passed",
+      "evidence": "9页文案逐字无误，横图整幅适配未裁切关键物，无内部人物名。"
+    },
+    "novelty": {
+      "status": "passed",
+      "evidence": "故事墙筹备区低架、勘景廊背板与复核斜架载体与最近5期不同。"
+    }
+  },
+  "defects": [
+    {
+      "id": "D1",
+      "page": 2,
+      "description": "岔路图案被画成带餐叉端头的路径 pictogram，第6/8/9页同母题。",
+      "status": "closed",
+      "resolution": "实看为板上一致的岔路符号母题、路径分叉仍可读，非物理错误，保留并记录。"
+    },
+    {
+      "id": "D2",
+      "page": 6,
+      "description": "第6与第8页复核架构图相近。",
+      "status": "closed",
+      "resolution": "第7页淘汰动作间隔，第8页日出板替换开门板承担温暖边界，定性为同景返场非重复页。"
+    },
+    {
+      "id": "D3",
+      "page": 1,
+      "description": "横图整幅适配上下留白较多。",
+      "status": "closed",
+      "resolution": "八块板与人物完整未裁切，定性非硬伤。"
+    }
+  ],
+  "platform_preview": "pending",
+  "music_audition": "pending",
+  "published": false
+}

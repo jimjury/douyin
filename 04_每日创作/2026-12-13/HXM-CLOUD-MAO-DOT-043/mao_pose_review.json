@@ -1,0 +1,117 @@
+{
+  "status": "passed",
+  "manifest_sha256": "d36f33aa84ed4b05397a53db93aaedf91c01d1844b15999ca442d55f796dd91c",
+  "scope": "Actual observations only; not generated from prompts.",
+  "pages": [
+    {
+      "page": 1,
+      "sha256": "ffd00c27276d4ea2ca18640e923f096f3d638b60dc0a85336a82ef9cf0e02c80",
+      "head_neck": "头颈低向墙角水渍，与躯干朝向协调无扭转。",
+      "shoulders_arms": "双肩自然，一臂垂下提桶把手、一臂垂在身侧，无多肢或反关节。",
+      "torso_pelvis": "躯干与骨盆同向，站姿重心在双脚之间。",
+      "knees_feet": "双膝自然伸直、双脚平贴防护布，鞋头朝前。",
+      "ground_support": "双脚完整落地承重，带柔和落地阴影，无悬浮。",
+      "hand_object_contact": "一手握住漆桶提梁真实接触，滚筒与托盘平放防护布。",
+      "gaze_object_orientation": "视线落向右下墙角渗水渍，墙面朝向人物。"
+    },
+    {
+      "page": 2,
+      "sha256": "52aea2e4c39308831ed6ab99de280e5ce5182e3000b883f9df0629044659cded",
+      "head_neck": "头颈低向渗水渍，与躯干朝向协调无扭转。",
+      "shoulders_arms": "双肩自然，一臂前伸掌贴墙面、一手扶膝，无多肢或反关节。",
+      "torso_pelvis": "躯干微前倾与骨盆同向，蹲姿重心在双脚之间。",
+      "knees_feet": "双膝弯曲自然、双脚脚掌平贴防护布，鞋头朝墙。",
+      "ground_support": "双脚完整落地承重，开盖漆桶落地，无悬浮。",
+      "hand_object_contact": "右手掌心贴住卷起旧漆皮边缘，接触真实。",
+      "gaze_object_orientation": "视线落渗水渍与漆皮，水渍在墙角下部。"
+    },
+    {
+      "page": 3,
+      "sha256": "246bceeb5aa26f9ce6917dc5a9c60d251225f60bdf15887f7452f34fe7f50fe7",
+      "head_neck": "头颈转向桌面图形卡，与躯干朝向协调无扭转。",
+      "shoulders_arms": "双肩自然，一臂抬起食指点卡、一手扶桌沿，无多肢或反关节。",
+      "torso_pelvis": "躯干与骨盆同向朝桌，重心在双脚之间。",
+      "knees_feet": "双膝自然伸直、双脚平贴地板，鞋头朝前。",
+      "ground_support": "双脚完整落地承重，桌腿落地，无悬浮。",
+      "hand_object_contact": "食指指向墙面盾牌图形卡、另一手扶桌沿，接触真实。",
+      "gaze_object_orientation": "视线落两张图形卡，卡面无字只有图形。"
+    },
+    {
+      "page": 4,
+      "sha256": "64f6d5a1f9cff613ac713bcfb067d37ad92cba46296309d886d3edc35f92d1cd",
+      "head_neck": "头颈低向漆桶盖，与躯干朝向协调无扭转。",
+      "shoulders_arms": "双肩自然，双臂前伸下压桶盖，无多肢或反关节。",
+      "torso_pelvis": "躯干微前倾与骨盆同向，重心在双脚之间。",
+      "knees_feet": "双膝微弯、双脚平贴防护布，鞋头朝前。",
+      "ground_support": "双脚完整落地承重，桶身与托盘落地，无悬浮。",
+      "hand_object_contact": "双手掌压在桶盖上密封，滚筒横放托盘。",
+      "gaze_object_orientation": "视线落桶盖，墙角水渍在右后方。"
+    },
+    {
+      "page": 5,
+      "sha256": "7b4ae0c28212248c0cbb09acab38a78ad3b4a5c96b8862bca0d1b37d6dc0e959",
+      "head_neck": "头颈低向防水刷痕，与躯干朝向协调无扭转。",
+      "shoulders_arms": "双肩自然，一手握刷前伸、一手扶桶沿，无多肢或反关节。",
+      "torso_pelvis": "躯干微前倾与骨盆同向，蹲姿重心在双脚之间。",
+      "knees_feet": "双膝弯曲自然、双脚脚掌平贴防护布，鞋头朝墙。",
+      "ground_support": "双脚完整落地承重，防水桶落地，无悬浮。",
+      "hand_object_contact": "小刷子刷毛贴墙灰色涂层，另一手扶桶沿。",
+      "gaze_object_orientation": "视线落刷痕，灰色防水层覆盖原水渍位置。"
+    },
+    {
+      "page": 6,
+      "sha256": "1fdf864de8497f1cab06bfe182d7fd915872dbc7d4d2875a87813fdd6823b1b7",
+      "head_neck": "头颈低向日历图形卡，与躯干朝向协调无扭转。",
+      "shoulders_arms": "双肩自然，双手捧卡两侧，无多肢或反关节。",
+      "torso_pelvis": "躯干与骨盆同向，重心在双脚之间。",
+      "knees_feet": "双膝自然伸直、双脚平贴地板，鞋头朝前。",
+      "ground_support": "双脚完整落地承重，行李箱轮子落地，无悬浮。",
+      "hand_object_contact": "双手握住日历卡左右边缘，卡面朝使用者。",
+      "gaze_object_orientation": "视线落卡面方格与太阳图形，无字可读。"
+    },
+    {
+      "page": 7,
+      "sha256": "81772fb4806aecd26994d77f44408a98f64783c8e1d491cac4c9ea3aafa819f9",
+      "head_neck": "头颈转向通知卡，与躯干朝向协调无扭转。",
+      "shoulders_arms": "双肩自然，一臂屈肘手机贴耳、一臂前伸按卡，无多肢或反关节。",
+      "torso_pelvis": "躯干与骨盆同向，重心在双脚之间。",
+      "knees_feet": "双膝自然伸直、双脚平贴地板，鞋头朝前。",
+      "ground_support": "双脚完整落地承重，密封漆桶落地，无悬浮。",
+      "hand_object_contact": "一手握手机贴耳、另一手掌按通知卡，接触真实。",
+      "gaze_object_orientation": "视线落公告板通知卡，卡面只有漆桶箭头图形。"
+    },
+    {
+      "page": 8,
+      "sha256": "2ab8b55a6eff78d5c335d9a5cb2cca34b6a81d52c87633908f3d6b9d119f411c",
+      "head_neck": "头颈抬向滚筒落点，与躯干朝向协调无扭转。",
+      "shoulders_arms": "双肩自然，双臂前伸一上一下握长柄，无多肢或反关节。",
+      "torso_pelvis": "躯干与骨盆同向朝墙，重心在双脚之间。",
+      "knees_feet": "双膝自然伸直、双脚平贴防护布，鞋头朝墙。",
+      "ground_support": "双脚完整落地承重，漆桶托盘落地，无悬浮。",
+      "hand_object_contact": "双手握滚筒长柄，滚筒真实贴墙刷出奶油色竖条。",
+      "gaze_object_orientation": "视线抬望滚筒落点，墙面朝向人物。"
+    },
+    {
+      "page": 9,
+      "sha256": "454c2db61d00506ed8177655030a9793037434e5e143706a6e1ab994c3c028a2",
+      "head_neck": "头颈低向书页，与躯干朝向协调无扭转。",
+      "shoulders_arms": "双肩自然，双手捧书两侧，无多肢或反关节。",
+      "torso_pelvis": "躯干与骨盆同向，臀部真实坐在凳面上。",
+      "knees_feet": "双膝弯曲自然、双脚平贴地板，鞋头朝前。",
+      "ground_support": "双脚与凳腿完整落地承重，无悬浮。",
+      "hand_object_contact": "双手握住书的左右两侧，书页朝使用者。",
+      "gaze_object_orientation": "视线落书页，书封无字。"
+    },
+    {
+      "page": 10,
+      "sha256": "ec86a82aff7a45b8e85a2222c0579f94a3d53fa4e739c1f66c2ff53ac100539a",
+      "head_neck": "头颈抬向挂画，与躯干侧向朝向协调无扭转。",
+      "shoulders_arms": "双肩自然，一臂前伸掌贴墙、一手垂下握拉杆，无多肢或反关节。",
+      "torso_pelvis": "躯干与骨盆同向侧立，重心在双脚之间。",
+      "knees_feet": "双膝自然伸直、双脚平贴地板，鞋头朝墙侧。",
+      "ground_support": "双脚完整落地承重，行李箱轮子与沙发腿落地，无悬浮。",
+      "hand_object_contact": "右手掌心五指压贴墙面有接触阴影，左手握行李箱拉杆。",
+      "gaze_object_orientation": "视线抬望墙上挂画，挂画朝向室内。"
+    }
+  ]
+}

@@ -1,0 +1,178 @@
+{
+  "status": "passed",
+  "actual_images_viewed": true,
+  "plan_sha256": "1a24948f0fde3eca7d8ed7ec5f860d92f63092cd891cd6fb99e1c983949c6ef0",
+  "manifest_sha256": "0845740301cc48f7390a9a7fb8a2404e099509ea7415d5814b0dff7000ae553b",
+  "pages": [
+    {
+      "page": 1,
+      "sha256": "bea4e8d33bf4ddce4e5792e6e85265ca26302f8551e645089ff2b2f893ce7827",
+      "observation": "主角迈步朝深青拱门走，门前橙色围栏挂无字橙牌，照常往里走清楚，无伪文字。",
+      "physical_evidence": "行走一脚前一脚后落地，双臂自然摆动，视线朝右上入口。"
+    },
+    {
+      "page": 2,
+      "sha256": "1f134f8a34ef1a262e9241579f8dd90325574ffb31dfe5cb49108ce935b08c58",
+      "observation": "主角大步走过空白告示牌不看，深青拱门在右，省掉看一眼清楚。",
+      "physical_evidence": "行走双脚交替落地，双臂摆动，视线朝右上前方不看告示牌。"
+    },
+    {
+      "page": 3,
+      "sha256": "ef050c2bd1666db4c151efe35dfccae1e527236e466c1ad08baf74fe427c004c",
+      "observation": "主角停在橙色围栏外一手抬起惊讶，围栏挂无字橙牌，入口检修清楚。",
+      "physical_evidence": "双脚停稳落地，一手抬起指向右上，一手垂落，视线朝右上。"
+    },
+    {
+      "page": 4,
+      "sha256": "d92c73e80e3bf5db32da6447b15857158584fb6bda8037a771159b4be69a0857",
+      "observation": "两扇拱门一栏一开，主角站两门之间指左侧围栏，成立条件对比清楚。",
+      "physical_evidence": "双脚落地站立，一臂指向左侧围栏一臂垂落，视线朝左上。"
+    },
+    {
+      "page": 5,
+      "sha256": "9b9f028e8d7d1e91ece01337909daec85bdb57a99b0892a433e3e47cab467e40",
+      "observation": "主角双手扶正无字橙色小立牌，深青拱门在后，停下信号清楚。",
+      "physical_evidence": "双脚落地微俯身，双手扶小立牌上沿，视线朝右下小立牌。"
+    },
+    {
+      "page": 6,
+      "sha256": "0353c33a9434849a791375c0a4934e9c5d783bd3daead13addc552b67bc1b924",
+      "observation": "主角迈步走向敞开的浅青替代入口，左侧围栏与无字橙牌，换正式入口清楚。",
+      "physical_evidence": "行走一脚踏上门槛台阶，双臂摆动，视线朝右上替代入口。"
+    },
+    {
+      "page": 7,
+      "sha256": "07d4e5aacb26d45e4321f6fe50d01d345557236a1491da85b1878ec3f8ce71bb",
+      "observation": "主角平静走过墙边绿植，浅青拱门在右，小变化不必慌清楚。",
+      "physical_evidence": "行走双脚交替落地，双臂摆动，视线朝右上前方。"
+    },
+    {
+      "page": 8,
+      "sha256": "8ffdcf89a3395faf65877a283fb9134a0b2821b6a67a992ec8c3531b427fa2a5",
+      "observation": "主角双手捧无字深青书，两门一栏一开在后，一般与特殊落点清楚。",
+      "physical_evidence": "双脚落地站立，双手捧书两侧，视线朝右上。"
+    },
+    {
+      "page": 9,
+      "sha256": "06964b720bb2f7c43c801a92444b6350eacdae7bfe45f2e96a8f6e41e0e28acd",
+      "observation": "主角一手指无字橙色小立牌、一手指敞开的替代入口，补例外信号兑现清楚。",
+      "physical_evidence": "双脚落地站立，双臂分指左右，视线朝右上替代入口。"
+    }
+  ],
+  "transitions": [
+    {
+      "from": 1,
+      "to": 2,
+      "observation": "照常走向入口转走过告示牌不看，熟练省掉核对一眼。"
+    },
+    {
+      "from": 2,
+      "to": 3,
+      "observation": "省掉看一眼转停在检修围栏外，例外条件出现。"
+    },
+    {
+      "from": 3,
+      "to": 4,
+      "observation": "停在围栏外转两门并置指围栏，规则与成立条件分开。"
+    },
+    {
+      "from": 4,
+      "to": 5,
+      "observation": "成立条件转扶正橙色小立牌，预设停下信号。"
+    },
+    {
+      "from": 5,
+      "to": 6,
+      "observation": "停下信号转迈步走向替代入口，看见信号就切换。"
+    },
+    {
+      "from": 6,
+      "to": 7,
+      "observation": "换正式入口转平静走过挪位绿植，真信号与小变化分开。"
+    },
+    {
+      "from": 7,
+      "to": 8,
+      "observation": "小变化不慌转捧书两门在后，原著落点。"
+    },
+    {
+      "from": 8,
+      "to": 9,
+      "observation": "原著落点转双手指小立牌与替代入口，末页补例外信号兑现。"
+    }
+  ],
+  "criteria": {
+    "depth": {
+      "status": "passed",
+      "evidence": "第2页走过告示牌不看、第3页停在检修围栏外、第4页两门并置、第5页扶正小立牌、第7页走过挪位绿植，非口号。"
+    },
+    "hook": {
+      "status": "passed",
+      "evidence": "第1页照常走向深青拱门、橙色围栏在门前，选中钩子A与封面一致。"
+    },
+    "payoff": {
+      "status": "passed",
+      "evidence": "第9页一手指橙色小立牌一手指替代入口，每条常用做法补一个例外信号，兑现第1页照常往里走。"
+    },
+    "anatomy": {
+      "status": "passed",
+      "evidence": "逐页头颈肩臂躯干骨盆膝脚朝向协调，行走、停步抬手、指围栏、扶立牌、捧书、双手指均无肢体扭曲或多余肢体。"
+    },
+    "physical": {
+      "status": "passed",
+      "evidence": "行走双脚交替落地、停步站稳、扶小立牌、踏门槛台阶、捧书等支撑与手物接触逐页实看成立，未翻栏未进检修区。"
+    },
+    "continuity": {
+      "status": "passed",
+      "evidence": "赭黄短身主角、深青常用入口、浅青替代入口、橙色围栏与无字橙牌跨页延续；告示牌小立牌绿植深青书时序清楚。"
+    },
+    "typography": {
+      "status": "passed",
+      "evidence": "9页文案字号框线统一，末行青绿强调，图内无伪文字数字，公开图无内部人物名。"
+    },
+    "novelty": {
+      "status": "passed",
+      "evidence": "城市水族馆入口廊区别于最近5期共享烘焙厨房、自行车打气维修角、花灯市集筹备间、活字印刷校对台、自然观察馆叶片标本整理台。"
+    }
+  },
+  "defects": [
+    {
+      "page": 2,
+      "status": "closed",
+      "resolution": "多一盆墙边绿植且拱门被画面右缘裁切，走过空白告示牌不看清楚，保留。"
+    },
+    {
+      "page": 3,
+      "status": "closed",
+      "resolution": "手指指向右上而非无字橙牌、围栏部分在身后，停在围栏外惊讶清楚，保留。"
+    },
+    {
+      "page": 4,
+      "status": "closed",
+      "resolution": "围栏为橙白条纹款且多两丛绿植、表情偏惊讶而非恍然，两门一栏一开清楚，保留。"
+    },
+    {
+      "page": 5,
+      "status": "closed",
+      "resolution": "右缘多一盆半截绿植，双手扶正橙色小立牌清楚，保留。"
+    },
+    {
+      "page": 6,
+      "status": "closed",
+      "resolution": "左缘多一盆绿植、脚未完全跨过门槛，走向敞开替代入口清楚，保留。"
+    },
+    {
+      "page": 8,
+      "status": "closed",
+      "resolution": "围栏无警示牌且左门内有竖框，捧书两门一栏一开清楚，保留。"
+    },
+    {
+      "page": 9,
+      "status": "closed",
+      "resolution": "右缘多一盆半截绿植，双手指小立牌与替代入口清楚，保留。"
+    }
+  ],
+  "platform_preview": "pending",
+  "music_audition": "pending",
+  "published": false
+}

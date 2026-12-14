@@ -1,0 +1,154 @@
+{
+ "status": "passed",
+ "actual_images_viewed": true,
+ "reviewed_at_utc": "2026-12-13T10:07:37.674530+00:00",
+ "plan_sha256": "64d46f9dddc8a17f59a18b4bd8f3e31cc790909aeefe3a28c729d29e757715e6",
+ "manifest_sha256": "f5e78f1b051e6497d4d7decc4c61bbc3b28f36c2a792d4321781cdca3f5eb497",
+ "pages": [
+  {
+   "page": 1,
+   "sha256": "85898658e55879ad48afa4aa1787fd91f8f0b33a88f3bf22bc042aa90f468734",
+   "observation": "确认板投影机/圆/幕布三图形，主角握粗笔触横线自信笑，伙伴抱木箱迟疑，木质手摇投影机在右；笔下为对勾而非划线。",
+   "physical_evidence": "头颈转向确认板，右手握笔左手垂落，伙伴双手抱箱，两人双脚平贴地面，视线落板面。"
+  },
+  {
+   "page": 2,
+   "sha256": "d56a84b47b9e9d87b05d51c215400bb170eddb2c2fa0da664e44325cda3d076c",
+   "observation": "伙伴双手捧方形方孔接件，主角指木质投影机镜头圆座，绿三角旗在右上；旗为绿色非空白。",
+   "physical_evidence": "头颈转向接件，右指圆座左掌托向，伙伴双手捧接件，双脚落地，视线落接件与投影机。"
+  },
+  {
+   "page": 3,
+   "sha256": "a71a3a93cee8ad1cf31425ce688f028bb105b0bed2697df6e6008a3a8f20a99a",
+   "observation": "两枚青绿对勾成功牌挂架上，主角分指成功牌与空白今日牌，伙伴交握双手，白色投影机在左；伙伴身形偏小。",
+   "physical_evidence": "头颈转向今日牌，双臂左右分指挡，伙伴双手交握，双脚落地，视线落今日牌。"
+  },
+  {
+   "page": 4,
+   "sha256": "5e1b74a965181308f05f60cb78102a4331029a53ee764689975d35f2dc56114a",
+   "observation": "圆窗在左透光，主角双手分指圆窗与桌上小方块接件，伙伴扶幕布支架；投影机白色小、接件偏小。",
+   "physical_evidence": "头颈转向接件，双臂分指，伙伴右手扶支架，双脚落地，视线落接件。"
+  },
+  {
+   "page": 5,
+   "sha256": "309e30bc9781c198436b2c0ec240fda7df96529d4d986acc5d4907a6b5b9007c",
+   "observation": "主角捏方形接件停在桌上圆形木盘旁皱眉，伙伴双掌停下手势，白色投影机在左端局部；圆座成桌面圆盘。",
+   "physical_evidence": "头颈低向接件，右手捏接件左手扶桌沿，伙伴双掌向外，双脚落地，视线落接件。"
+  },
+  {
+   "page": 6,
+   "sha256": "594ba71ff812b392ca28794b413e6a00b437bf5907358fba169d9e1a2196562f",
+   "observation": "确认板曲柄/圆接头/窗帘三图形与三空方框，主角指左框伙伴指右框，白色投影机右后；幕布图形成窗帘。",
+   "physical_evidence": "头颈转向板面，右指方框左手垂落，伙伴右指板面，双脚落地，视线落三图形。"
+  },
+  {
+   "page": 7,
+   "sha256": "2b94ede2c891af448ca6bef0e8a8e382c13787799d5ed1c7ce433ccef9a46d37",
+   "observation": "投影机镜头套青绿转接环，主角一手握曲柄一手触机身侧，方接件在桌角，伙伴垂手看；左右手与分镜互换。",
+   "physical_evidence": "头颈转向投影机，双手分别握曲柄触机身，伙伴双手垂落，双脚落地，视线落投影机。"
+  },
+  {
+   "page": 8,
+   "sha256": "1b75804a756eb6e2679cc3246476fbd7c1a94143c21439ee8db2a91d1be45f46",
+   "observation": "幕布中央圆形光斑山形太阳，主角握曲柄另一手指向光斑，伙伴交握双手看光斑；指尖近伙伴耳侧。",
+   "physical_evidence": "头颈转向幕布，一手握曲柄一手指向，伙伴双手交握，双脚落地，视线落光斑。"
+  },
+  {
+   "page": 9,
+   "sha256": "6440bab5897e32b6f769dc5e7681ef15c8eed7651fbcf60919fff1eba44a9116",
+   "observation": "主角双手捧打开的深青无字书，伙伴倾听，右后确认板为圆三角方色块图形，白色投影机左后。",
+   "physical_evidence": "头颈低向书页，双手捧书两侧，伙伴双手垂落，双脚落地，视线落书页。"
+  },
+  {
+   "page": 10,
+   "sha256": "a02e567925ae61842082ee1534a76820aa7e5d87a37acc46283307701c1d9e49",
+   "observation": "幕布光斑山形太阳稳定，确认板山太阳波浪三对勾，伙伴竖拇指，主角指光斑；指光斑而非确认板，投影机白色无曲柄。",
+   "physical_evidence": "头颈转向光斑，右指光斑左手垂落，伙伴右手竖拇指，双脚落地，视线落光斑。"
+  }
+ ],
+ "transitions": [
+  {
+   "from": 1,
+   "to": 2,
+   "observation": "划掉确认转新场地新接件条件已变。"
+  },
+  {
+   "from": 2,
+   "to": 3,
+   "observation": "条件变化转旧成功不能替今天签字。"
+  },
+  {
+   "from": 3,
+   "to": 4,
+   "observation": "核心判断转先列场地接件光线变化项。"
+  },
+  {
+   "from": 4,
+   "to": 5,
+   "observation": "变化项转圆方接头不匹配实证。"
+  },
+  {
+   "from": 5,
+   "to": 6,
+   "observation": "不匹配转只核关键三处边界。"
+  },
+  {
+   "from": 6,
+   "to": 7,
+   "observation": "关键三处转换转接环试摇。"
+  },
+  {
+   "from": 7,
+   "to": 8,
+   "observation": "试摇转光落幕布中间结果。"
+  },
+  {
+   "from": 8,
+   "to": 9,
+   "observation": "亮灯结果转原著意译归属。"
+  },
+  {
+   "from": 9,
+   "to": 10,
+   "observation": "来源意译转先问什么变了兑现。"
+  }
+ ],
+ "criteria": {
+  "depth": {
+   "status": "passed",
+   "evidence": "第2页条件变化、第3页旧成功不替签字、第5页接头不匹配、第6页只核关键三处、第8页光落幕布，证据支撑机制。"
+  },
+  "hook": {
+   "status": "passed",
+   "evidence": "第1页前两场顺利划掉确认，前3页交付条件已变与旧成功不能替今天签字。"
+  },
+  "payoff": {
+   "status": "passed",
+   "evidence": "第10页先问什么变了再决定查哪里，光斑稳定三对勾，兑现首图。"
+  },
+  "anatomy": {
+   "status": "passed",
+   "evidence": "逐页七项身体观察见mao_pose_review，伙伴栗色齐肩发浅蓝上衣固定辨识，无多肢扭身。"
+  },
+  "physical": {
+   "status": "passed",
+   "evidence": "双脚落地承重、手物接触真实，无电线插头电源，接件木质道具化，逐页实看无悬浮穿模。"
+  },
+  "continuity": {
+   "status": "passed",
+   "evidence": "确认板、投影机、方接件、幕布光斑、伙伴衣着各页一致；小偏差：第1页对勾代划线、第2页绿旗、第3页伙伴偏小白色投影机、第4页接件偏小、第5页圆座成桌面圆盘、第6页窗帘代幕布、第7页左右手互换、第8页指尖近伙伴耳侧、第9页色块图形、第10页指光斑投影机无曲柄，均如实记录。"
+  },
+  "typography": {
+   "status": "passed",
+   "evidence": "final逐页文案与plan逐字一致，图内无可读伪字（确认板图形、旗面、书页无字）。"
+  },
+  "novelty": {
+   "status": "passed",
+   "evidence": "手摇投影体验棚新场地器材点受控亮灯演示载体避开近5期052至056，topic_review全库去重，与051、052、046、067、070机制区分。"
+  }
+ },
+ "defects": [],
+ "platform_preview": "pending",
+ "music_audition": "pending",
+ "published": false
+}

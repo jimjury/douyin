@@ -1,0 +1,140 @@
+{
+  "status": "passed",
+  "actual_images_viewed": true,
+  "plan_sha256": "1e5fc9e007a16898395a1fea485de0437ae86886e31e5c8807647a02d9a0d46e",
+  "manifest_sha256": "4c36119de6885167c900469c5b261255a1c6279d1dc01b3cebc3705c9b7ca6f7",
+  "pages": [
+    {
+      "page": 1,
+      "sha256": "b28c673c4a475cc720b708c582ecf0d937800a9c4282176293d216468a6ce89a",
+      "observation": "小严在近侧关闭的矮门外停下，沿着银栏看向原来的远入口。",
+      "physical_evidence": "站在连续干路面的外侧，没有抓栏、跨越或碰门；保留橙棕屋和灰银栏。"
+    },
+    {
+      "page": 2,
+      "sha256": "10d2ed3e6aa364b1e3664d8e91655431bcdb001f929697338467480065b138e1",
+      "observation": "推橙筐的人和奶白开衫来客实际走向开放的远门。",
+      "physical_evidence": "近门关在矮栏里，两位成人与小车都在外侧路面，轮脚接地。"
+    },
+    {
+      "page": 3,
+      "sha256": "a28000e12b3b31e1edf30354a5a1903d57f05e3d50905d7208f8ef48902b387d",
+      "observation": "小严在橙棕小屋的值班窗边问短发场地方人员。",
+      "physical_evidence": "原两处入口方位可见，手落轻纸及窗台，不接触设施。"
+    },
+    {
+      "page": 4,
+      "sha256": "9e073b9c9d6426cbcbd18cd043374894d854ca5a8e6e8883a737dfc490081509",
+      "observation": "简明桌面模型给两个入口和中间隔栏留出对照。",
+      "physical_evidence": "蓝绿色模型落于一整块底板，两开口分隔，指尖不穿过实物。"
+    },
+    {
+      "page": 5,
+      "sha256": "e424682b4decfaf9bf2f2a09f9e3b306de6dd6110c8eade535cd85794cc35957",
+      "observation": "场方说出试行和停止条件，推车者和来访者都在场听。",
+      "physical_evidence": "场方持一张无字卡，近门仍关着，轻车和全部人物落地。"
+    },
+    {
+      "page": 6,
+      "sha256": "92b6f7157d5d35955bb2e560912392018101c0a1cda6ec5e9e85d8e3999944dd",
+      "observation": "获准试开以后，推筐者通过侧门，人行与车行能看清。",
+      "physical_evidence": "近侧低银门已经打开，远门仍开，轮子接触连续干平地，场方站在通道之外。"
+    },
+    {
+      "page": 7,
+      "sha256": "8e1da4ee40f3b9e3cef92978530100c4c2416fafa64b9fe7fa84358443c0672e",
+      "observation": "换到同场的干接待廊，说明紧迫危险出现时先离开找人，而不是硬改。",
+      "physical_evidence": "接待廊与室外栏分开，室内两人站稳、手势放松，无危险示范。"
+    },
+    {
+      "page": 8,
+      "sha256": "a4cd9135b1e9e7b22ababb8d12b2a015a50ab55ffa694389fd2164f37001f9d8",
+      "observation": "从场内反拍，步行者与推球筐的人实际依次由试开的门户进入。",
+      "physical_evidence": "原远入口仍见，近门与橙棕小屋相邻，球筐轮脚接连续铺地，负责人站在侧边。"
+    }
+  ],
+  "transitions": [
+    {
+      "from": 1,
+      "to": 2,
+      "observation": "同一橙棕值班小屋、近关闭侧门和远正常门，转为观察两种使用者在共同外路上绕行。"
+    },
+    {
+      "from": 2,
+      "to": 3,
+      "observation": "从别人走远门转到向现场值班人询问，保留原门仍未开启的前提。"
+    },
+    {
+      "from": 3,
+      "to": 4,
+      "observation": "服务窗交流切到有两个入口的桌面小模型，不擅触真实门。"
+    },
+    {
+      "from": 4,
+      "to": 5,
+      "observation": "把两个入口的方案交给负责人确认，并邀请推车者和走路者试，不强调主人公便利。"
+    },
+    {
+      "from": 5,
+      "to": 6,
+      "observation": "先获批准，下一页才出现侧门已打开的观察结果，原门未因试行关掉。"
+    },
+    {
+      "from": 6,
+      "to": 7,
+      "observation": "从外场实试切至干的接待廊，只交代遇险时的边界与求助。"
+    },
+    {
+      "from": 7,
+      "to": 8,
+      "observation": "短暂交代危险优先后回到同一场馆，以室内反拍锁定蓝地、远门、近门与推筐重复通过。"
+    }
+  ],
+  "criteria": {
+    "depth": {
+      "status": "passed",
+      "evidence": "从个人省事转为对两种使用者都可验证的批准后试行，保留条件和暂停选项。"
+    },
+    "hook": {
+      "status": "passed",
+      "evidence": "近处银门关着与远处正常门仍开放同时可见，首图不重演私下绕栏动作。"
+    },
+    "payoff": {
+      "status": "passed",
+      "evidence": "不凭一个主人公走得近算成功，而观察推车者和平常入场者能否实际通过。"
+    },
+    "anatomy": {
+      "status": "passed",
+      "evidence": "检查主角清晰可见眼下和人物脚、手，手指落在可辨的物件附近，站位远离车轮。"
+    },
+    "physical": {
+      "status": "passed",
+      "evidence": "前数页近门关着，后面才开启；轮脚、桌模、手托卡和铺地实际有支撑。"
+    },
+    "continuity": {
+      "status": "passed",
+      "evidence": "橙棕小屋、蓝绿外场、灰银栏、橙筐和角色衣着贯穿；两门的开闭语义不互换。"
+    },
+    "typography": {
+      "status": "passed",
+      "evidence": "逐页实际预览，三行汉字不碰边，青灰强调不遮视觉信息。"
+    },
+    "novelty": {
+      "status": "passed",
+      "evidence": "比较的是受规范共同影响的不同用法和一个获准、可停止的公共试行，不是单人选错路线。"
+    }
+  },
+  "defects": [
+    {
+      "status": "closed",
+      "resolution": "只画近门外观察和获准开启后的通行，未出现场馆设施被私自操作。"
+    }
+  ],
+  "publication_checks": {
+    "platform_preview": "pending",
+    "ai_disclosure": "pending",
+    "music_license": "pending",
+    "music_audition": "pending"
+  },
+  "published": false
+}

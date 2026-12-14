@@ -1,0 +1,432 @@
+{
+ "id": "HXM-CLOUD-MAO-DOT-065",
+ "title": "我一站到旁边，他们突然都按流程做了",
+ "source_topic_id": "MAO-DOT-065",
+ "status": "draft",
+ "editorial": {
+  "topic_key": "MAO-DOT-065",
+  "reader_problem": "观察者介入改变行为，误把被观察时表现当日常状态",
+  "central_claim": "记录观察条件和介入影响，避免把一次受关注状态扩成日常结论",
+  "mechanism": "街区共享维修角工具墙：主角抱夹板站在旁边检查时，两个使用者把锤子扳手挂回轮廓格、满墙整齐；平时来借，锤子轮廓格空着、要在工具箱里翻找。不是大家突然变勤快，而是观察者在场成了新条件，行为随之改变。被看着时做到的只能说明被看着时，不能扩成日常结论。改法：先说清记录什么、请大家自愿自记，不同时段自记卡拼出日常样子；结论附上谁在场、提示过什么、覆盖何时。",
+  "transfer": "写任何观察结论时附上观察条件：谁在场、做过什么提示、覆盖哪些时段；想了解通常状态，用知情同意的自愿自记与多时段资料，不偷偷监控、不把一次受关注表现扩成日常。",
+  "boundary": "不得偷偷监控，使用知情同意与非侵入性记录；自记也有偏差，不能当绝对日常真相；不把个体贴懒惰标签；现代观察者效应说法是编辑应用，不冒充原著原话。",
+  "content_positioning": {
+   "primary_pillar": "阅读与经典启发",
+   "secondary_pillars": [
+    "工作方法",
+    "调查研究"
+   ],
+   "growth_problem": "观察者介入改变行为，误把被观察时表现当日常状态。",
+   "reader_change": "从检查时整齐等于平时整齐，转到把自己也写进记录、附观察条件再下结论。",
+   "positive_value_evidence": "第2页锤子不在原位对照、第3页我成了新条件、第6页知情自记、第7页多时段自记卡、第9页三项记录条件。"
+  },
+  "tag_selection": [
+   {
+    "tag": "毛选",
+    "evidence": "第8页《实践论》意译"
+   },
+   {
+    "tag": "调查研究",
+    "evidence": "观察条件与多时段自记全篇"
+   },
+   {
+    "tag": "工作方法",
+    "evidence": "谁在场提示过看何时三项记录"
+   }
+  ]
+ },
+ "scenes": [
+  {
+   "id": "A",
+   "types": "街区共享维修角工具墙",
+   "world": "室内维修角：浅木洞洞板工具墙带工具轮廓格，锤子扳手螺丝刀挂墙，敞口工具箱在墙边，干地面无水面。"
+  },
+  {
+   "id": "B",
+   "types": "维修角说明小桌区",
+   "world": "工具墙旁小桌：空白自记卡、投卡盒、三张标记卡，墙面作背景。"
+  }
+ ],
+ "props": [
+  {
+   "id": "partner_a",
+   "identity": "使用者甲：栗色低马尾、浅灰蓝衬衫、深灰长裤，短身卡通"
+  },
+  {
+   "id": "partner_b",
+   "identity": "使用者乙：黑色短卷发、米白上衣、深蓝长裤，短身卡通"
+  },
+  {
+   "id": "tool_wall",
+   "identity": "浅木洞洞板工具墙，带锤子扳手螺丝刀轮廓格"
+  },
+  {
+   "id": "toolbox",
+   "identity": "敞口深青工具箱"
+  },
+  {
+   "id": "clipboard",
+   "identity": "无字夹板，只有抽象圆点横线"
+  },
+  {
+   "id": "self_cards",
+   "identity": "空白自记卡与带太阳云朵月亮小图标的自记卡"
+  },
+  {
+   "id": "card_box",
+   "identity": "木质投卡盒"
+  },
+  {
+   "id": "mark_cards",
+   "identity": "三张无字标记卡：小人、空白对话气泡、时钟图标"
+  },
+  {
+   "id": "source_book",
+   "identity": "无字深青色书"
+  }
+ ],
+ "pages": [
+  {
+   "page": 1,
+   "lines": [
+    "我一站到旁边，",
+    "工具全都归位了。"
+   ],
+   "scene_id": "A",
+   "scene": "街区共享维修角：赭黄卫衣主角抱无字夹板站在工具墙旁，两个使用者正把锤子和扳手挂回墙上对应轮廓格，工具墙整齐满格，两人偷瞄主角。恰好三个人、一面工具墙、锤子扳手各一、无文字无数字。",
+   "reader_gain": "钩子：主角在场与工具全归位同屏，读者想知道平时是否也这样。",
+   "next_reason": "平时也这么整齐吗？",
+   "deletion_cost": "删掉失去具体问题与钩子。",
+   "protagonist_visible": true,
+   "props": [
+    "partner_a",
+    "partner_b",
+    "tool_wall",
+    "clipboard"
+   ]
+  },
+  {
+   "page": 2,
+   "lines": [
+    "可平时来借，",
+    "锤子总不在原位。"
+   ],
+   "scene_id": "A",
+   "scene": "同一维修角工具墙：锤子轮廓格空着，赭黄卫衣主角蹲在敞口工具箱旁翻找，表情困惑，墙上几格空缺、螺丝刀斜靠在箱边。恰好一个人、一面工具墙、一个工具箱、无文字无数字。",
+   "reader_gain": "前3页收获一：日常状态与检查时对照，锤子不在原位。",
+   "next_reason": "为什么一有人看就全归位？",
+   "deletion_cost": "删掉失去日常与被观察的对照。",
+   "protagonist_visible": true,
+   "props": [
+    "tool_wall",
+    "toolbox"
+   ]
+  },
+  {
+   "page": 3,
+   "lines": [
+    "不是大家突然变勤快，",
+    "是我成了新条件。"
+   ],
+   "scene_id": "A",
+   "scene": "维修角：赭黄卫衣主角站在工具墙前一手指向自己、一手示意身后两个正把工具挂回墙的使用者，使用者动作认真。恰好三个人、一面工具墙、无文字无数字。",
+   "reader_gain": "前3页收获二：机制点明，观察者在场本身改变了行为条件。",
+   "next_reason": "那检查时看到的能说明什么？",
+   "deletion_cost": "删掉失去观察者介入的机制。",
+   "protagonist_visible": true,
+   "props": [
+    "partner_a",
+    "partner_b",
+    "tool_wall"
+   ]
+  },
+  {
+   "page": 4,
+   "lines": [
+    "被看着时做到的，",
+    "只能说明被看着时。"
+   ],
+   "scene_id": "A",
+   "scene": "赭黄卫衣主角双手捧无字夹板站在整齐工具墙前，夹板上只有抽象圆点与横线，表情认真，墙面工具满格。恰好一个人、一块夹板、一面工具墙、无文字无数字。",
+   "reader_gain": "中段增量：结论范围收窄，被观察表现不能扩成日常结论。",
+   "next_reason": "想知道通常怎样，该怎么办？",
+   "deletion_cost": "删掉失去结论边界。",
+   "protagonist_visible": true,
+   "props": [
+    "tool_wall",
+    "clipboard"
+   ]
+  },
+  {
+   "page": 5,
+   "lines": [
+    "想知道通常怎么用，",
+    "不能只看检查那一次。"
+   ],
+   "scene_id": "A",
+   "scene": "赭黄卫衣主角站在工具墙旁，头顶上方三个无字圆形时段标记分别画太阳、云朵、月亮小图标，主角一手指向三个标记。恰好一个人、三个时段标记、一面工具墙、无文字无数字。",
+   "reader_gain": "中段增量：需要多时段资料，一次检查覆盖不足。",
+   "next_reason": "多时段又不能偷偷盯着，怎么办？",
+   "deletion_cost": "删掉失去多时段要求。",
+   "protagonist_visible": true,
+   "props": [
+    "tool_wall"
+   ]
+  },
+  {
+   "page": 6,
+   "lines": [
+    "先说清会记录什么，",
+    "再请大家自愿自记。"
+   ],
+   "scene_id": "B",
+   "scene": "维修角说明区：赭黄卫衣主角向两个使用者摊手说明，旁边小桌上放一叠空白自记卡和一个投卡盒，使用者点头。恰好三个人、一张小桌、一叠空白卡、一个投卡盒、无文字无数字。",
+   "reader_gain": "中段增量：知情同意与自愿自记，非侵入性记录的伦理做法。",
+   "next_reason": "自记卡能拼出什么？",
+   "deletion_cost": "删掉失去知情同意环节。",
+   "protagonist_visible": true,
+   "props": [
+    "partner_a",
+    "partner_b",
+    "self_cards",
+    "card_box"
+   ]
+  },
+  {
+   "page": 7,
+   "lines": [
+    "不同时段的自记卡，",
+    "慢慢拼出日常样子。"
+   ],
+   "scene_id": "B",
+   "scene": "赭黄卫衣主角坐在小桌前双手把三张带太阳云朵月亮小图标的自记卡并排摆开，卡面只有抽象圆点，桌边投卡盒。恰好一个人、一张桌子、三张卡、一个投卡盒、无文字无数字。",
+   "reader_gain": "中段增量：多时段自记对照，日常样子与检查时不同。",
+   "next_reason": "这和原著有什么关系？",
+   "deletion_cost": "删掉失去日常证据的形成。",
+   "protagonist_visible": true,
+   "props": [
+    "self_cards",
+    "card_box"
+   ]
+  },
+  {
+   "page": 8,
+   "lines": [
+    "读《实践论》：一次所见",
+    "只是片面，要多看活动。"
+   ],
+   "scene_id": "A",
+   "scene": "维修角：赭黄卫衣主角双手捧无字深青书向一个使用者讲述，使用者倾听，背景工具墙有几格空缺。恰好两个人、一本书、一面工具墙、无文字无数字。",
+   "reader_gain": "来源页：《实践论》感性认识片面表面、材料须丰富合实际的意译。",
+   "next_reason": "结论该怎样写才诚实？",
+   "deletion_cost": "删掉失去来源锚点。",
+   "protagonist_visible": true,
+   "props": [
+    "partner_a",
+    "tool_wall",
+    "source_book"
+   ]
+  },
+  {
+   "page": 9,
+   "lines": [
+    "结论这样写才诚实：",
+    "谁在场、提示过、看何时。"
+   ],
+   "scene_id": "B",
+   "scene": "赭黄卫衣主角站在小桌旁，一手指向桌上三张无字标记卡，卡面分别画小人、空白对话气泡、时钟小图标。恰好一个人、一张桌子、三张标记卡、无文字无数字。",
+   "reader_gain": "中段增量：可迁移方法，记录谁在场、提示、时段三项观察条件。",
+   "next_reason": "下次再站到旁边呢？",
+   "deletion_cost": "删掉失去可执行的方法。",
+   "protagonist_visible": true,
+   "props": [
+    "mark_cards"
+   ]
+  },
+  {
+   "page": 10,
+   "lines": [
+    "下次站到旁边，",
+    "先把自己也写进记录。"
+   ],
+   "scene_id": "A",
+   "scene": "维修角：赭黄卫衣主角站在工具墙旁低头在夹板上写，夹板抽象圆点间有一个小人图标，工具墙有满格也有空缺的真实样子。恰好一个人、一块夹板、一面工具墙、无文字无数字。",
+   "reader_gain": "末页兑现：把观察者自己写进记录，不把被观察状态当日常。",
+   "next_reason": "末页收束，读者带走把自己写进记录的行动。",
+   "deletion_cost": "删掉失去兑现与行动收束。",
+   "protagonist_visible": true,
+   "props": [
+    "tool_wall",
+    "clipboard"
+   ]
+  }
+ ],
+ "story_review": {
+  "status": "passed",
+  "manual_read": true,
+  "hook_candidates": [
+   {
+    "id": "A",
+    "lines": [
+     "我一站到旁边，",
+     "工具全都归位了。"
+    ],
+    "why": "反常事件型：在场与全归位同屏，读者立刻想问平时是否也这样，不剧透机制。"
+   },
+   {
+    "id": "B",
+    "lines": [
+     "检查那天人人归位，",
+     "平时却找不到锤子。"
+    ],
+    "why": "对照完整但首图就说破日常差异，第2页对照被剧透。"
+   },
+   {
+    "id": "C",
+    "lines": [
+     "他站在旁边，",
+     "本来就是一个新条件。"
+    ],
+    "why": "判断先行贴题，但没有具体工具与事件，像口号。"
+   }
+  ],
+  "selected_hook_id": "A",
+  "beats": [
+   {
+    "page": 1,
+    "reader_gain": "钩子：主角在场与工具全归位同屏，读者想知道平时是否也这样。",
+    "next_reason": "平时也这么整齐吗？",
+    "deletion_cost": "删掉失去具体问题与钩子。"
+   },
+   {
+    "page": 2,
+    "reader_gain": "前3页收获一：日常状态与检查时对照，锤子不在原位。",
+    "next_reason": "为什么一有人看就全归位？",
+    "deletion_cost": "删掉失去日常与被观察的对照。"
+   },
+   {
+    "page": 3,
+    "reader_gain": "前3页收获二：机制点明，观察者在场本身改变了行为条件。",
+    "next_reason": "那检查时看到的能说明什么？",
+    "deletion_cost": "删掉失去观察者介入的机制。"
+   },
+   {
+    "page": 4,
+    "reader_gain": "中段增量：结论范围收窄，被观察表现不能扩成日常结论。",
+    "next_reason": "想知道通常怎样，该怎么办？",
+    "deletion_cost": "删掉失去结论边界。"
+   },
+   {
+    "page": 5,
+    "reader_gain": "中段增量：需要多时段资料，一次检查覆盖不足。",
+    "next_reason": "多时段又不能偷偷盯着，怎么办？",
+    "deletion_cost": "删掉失去多时段要求。"
+   },
+   {
+    "page": 6,
+    "reader_gain": "中段增量：知情同意与自愿自记，非侵入性记录的伦理做法。",
+    "next_reason": "自记卡能拼出什么？",
+    "deletion_cost": "删掉失去知情同意环节。"
+   },
+   {
+    "page": 7,
+    "reader_gain": "中段增量：多时段自记对照，日常样子与检查时不同。",
+    "next_reason": "这和原著有什么关系？",
+    "deletion_cost": "删掉失去日常证据的形成。"
+   },
+   {
+    "page": 8,
+    "reader_gain": "来源页：《实践论》感性认识片面表面、材料须丰富合实际的意译。",
+    "next_reason": "结论该怎样写才诚实？",
+    "deletion_cost": "删掉失去来源锚点。"
+   },
+   {
+    "page": 9,
+    "reader_gain": "中段增量：可迁移方法，记录谁在场、提示、时段三项观察条件。",
+    "next_reason": "下次再站到旁边呢？",
+    "deletion_cost": "删掉失去可执行的方法。"
+   },
+   {
+    "page": 10,
+    "reader_gain": "末页兑现：把观察者自己写进记录，不把被观察状态当日常。",
+    "next_reason": "末页收束，读者带走把自己写进记录的行动。",
+    "deletion_cost": "删掉失去兑现与行动收束。"
+   }
+  ],
+  "depth_review": {
+   "default_belief": "检查时看到整齐，就以为平时也整齐；观察只是站在旁边看，不改变被看的事。",
+   "mechanism": "观察者在场是新条件：被看着时使用者主动归位，日常无人注意时锤子不在原位。一次受关注状态的材料片面且带条件，扩成日常结论就错位。知情自记加多时段对照，并把谁在场、提示、时段写进结论，范围才诚实。",
+   "evidence_chain": [
+    {
+     "pages": [
+      1,
+      2,
+      3
+     ],
+     "observation": "在场时满墙归位；平时锤子格空着要翻箱；主角点明自己成了新条件。",
+     "inference": "差异来自观察条件改变，不是人突然变勤快。"
+    },
+    {
+     "pages": [
+      4,
+      5,
+      6,
+      7,
+      9
+     ],
+     "observation": "结论收窄到被看着时；多时段标记；知情自记；三时段卡对照；三项记录条件。",
+     "inference": "附条件、多时段、非侵入记录才能接近通常状态。"
+    }
+   ],
+   "transfer_test": {
+    "different_context": "课堂听课、门店巡查、家庭作业陪看等有人在场就变样的场合。",
+    "application": "下结论前写谁在场、提示过什么、覆盖何时；要日常样子就用知情自记与多时段资料。"
+   },
+   "boundary": "自记有偏差不等于绝对真相；不偷偷监控；不贴懒惰标签；观察者效应为现代应用说法。"
+  },
+  "page_budget": {
+   "page_count": 10,
+   "why_this_length": "钩子、日常对照、机制、结论收窄、多时段、知情自记、自记证据、来源、三项条件、兑现各需一页，10页闭合。",
+   "merge_check": "说清记录与自愿自记合并一页；三项条件合并一页，不拆页。",
+   "expansion_check": "再加页只能重复挂工具动作，无新增认识，故不扩。"
+  },
+  "visual_world_note": "街区共享维修角工具墙（洞洞板轮廓格、工具箱、自记卡投卡盒），避开最近5期060图书漂流亭、061租物访谈区、062陶艺取坯架、063自习室汇总长桌、064小剧场双入口门厅；无水面。"
+ },
+ "published": false,
+ "visual_world": {
+  "world_key": "neighborhood_shared_repair_corner_pegboard_tool_wall_silhouette_slots",
+  "event_key": "observer_present_tools_all_returned_usual_hammer_missing_consent_self_log_multi_timeslot",
+  "primary_setting": "街区共享维修角：主角抱夹板站旁边时工具全归位满墙，平时锤子轮廓格空着翻工具箱；点明观察者在场是新条件，知情自记多时段卡拼日常，结论附谁在场提示过看何时",
+  "core_props": [
+   "浅木洞洞板工具墙轮廓格",
+   "锤子扳手螺丝刀",
+   "敞口深青工具箱",
+   "无字夹板",
+   "自记卡与投卡盒",
+   "三张标记卡"
+  ],
+  "composition_signatures": [
+   "抱夹板站旁两人挂工具满墙",
+   "蹲工具箱翻找空轮廓格",
+   "指自己身后两人归位",
+   "捧夹板站整齐工具墙前",
+   "指太阳云朵月亮时段标记",
+   "摊手说明桌上自记卡投卡盒",
+   "坐桌前并排三张时段卡",
+   "捧深青书向使用者讲述",
+   "指小人气泡时钟标记卡",
+   "低头夹板写小人图标"
+  ]
+ },
+ "series_id": "HXM-MAO-CARTOON-V1",
+ "character_id": "CHAR-XIAOHE-CARTOON-V1",
+ "narrative_mode": "multi_scene_explanatory_visual_metaphors",
+ "primary_source": {
+  "id": "S02",
+  "title": "实践论",
+  "url": "https://www.marxists.org/chinese/maozedong/marxist.org-chinese-mao-193707.htm",
+  "volume": 1,
+  "date": "1937-07",
+  "locator": "认识来源于具体活动：感性认识片面表面、感觉材料须丰富合实际、认识随实践深化（总账概括为实践与认识：认识来源于具体活动；意译概括，非逐字引文）"
+ }
+}

@@ -1,0 +1,117 @@
+{
+  "status": "passed",
+  "manifest_sha256": "1926e7f62161ed025e09fcd8f53b9210e7f539b93dbc3f161cca5b5558812345",
+  "scope": "Actual observations only; not generated from prompts.",
+  "pages": [
+    {
+      "page": 1,
+      "sha256": "3f4af6dfd81f6bb952d7e88bc826d5d629dc9b8393c965c5871a8f4367ec2d35",
+      "head_neck": "头低向夹板，颈部协调",
+      "shoulders_arms": "双手捧夹板于胸前",
+      "torso_pelvis": "躯干朝右骨盆正对前方",
+      "knees_feet": "双膝伸直双脚朝前",
+      "ground_support": "双脚平贴干地面有阴影",
+      "hand_object_contact": "双手扶住夹板两侧，实看无误",
+      "gaze_object_orientation": "视线落夹板网格，纸面朝主角"
+    },
+    {
+      "page": 2,
+      "sha256": "28df7e04933c0a9497d098a5739ce8ec452ae9af5d373fc0bf15375c4b6da96c",
+      "head_neck": "头转向管理员，实看无误",
+      "shoulders_arms": "双手扶桌沿，实看无误",
+      "torso_pelvis": "躯干朝左骨盆正对前方",
+      "knees_feet": "双膝伸直双脚朝前",
+      "ground_support": "双脚平贴干地面有阴影",
+      "hand_object_contact": "手掌压桌沿，实看无误",
+      "gaze_object_orientation": "视线落管理员，实看无误"
+    },
+    {
+      "page": 3,
+      "sha256": "516b131023b7d41f477efaffd8fd25c050de82836c2f7b1bf124c16ee4675c6b",
+      "head_neck": "头转向空白卡，实看无误",
+      "shoulders_arms": "一手捏卡举起一手扶托盘",
+      "torso_pelvis": "躯干朝右骨盆正对前方",
+      "knees_feet": "双膝伸直双脚朝前",
+      "ground_support": "双脚平贴干地面有阴影",
+      "hand_object_contact": "手指捏卡、掌扶托盘边",
+      "gaze_object_orientation": "视线落空白卡，卡面朝主角"
+    },
+    {
+      "page": 4,
+      "sha256": "b902088b17a97e3eda8d65bb50d0501b382bc2464e31a765412e32ee44d25aa4",
+      "head_neck": "头正对前方微偏，实看无误",
+      "shoulders_arms": "双手分举两卡于身体两侧",
+      "torso_pelvis": "躯干骨盆正对前方",
+      "knees_feet": "双膝伸直双脚朝前",
+      "ground_support": "双脚平贴干地面有阴影",
+      "hand_object_contact": "两手各捏一卡，实看无误",
+      "gaze_object_orientation": "视线在两卡之间，卡面朝观众"
+    },
+    {
+      "page": 5,
+      "sha256": "f6349af77df690fb64e36aadd24b1901d5bce7b9f2078212b65a084de7f8340b",
+      "head_neck": "头转向管理员与空白卡",
+      "shoulders_arms": "一手抬起示意等一等一手垂放",
+      "torso_pelvis": "躯干朝左骨盆正对前方",
+      "knees_feet": "双膝伸直双脚朝前",
+      "ground_support": "双脚平贴干地面有阴影",
+      "hand_object_contact": "抬手未触物，垂手自然",
+      "gaze_object_orientation": "视线落桌上空白卡与圆环"
+    },
+    {
+      "page": 6,
+      "sha256": "6c3dd53345c34b619212c711132a1d453d10e6603c75ccc6cfa840c9a31c6826",
+      "head_neck": "头低向三托盘，实看无误",
+      "shoulders_arms": "一手放空白卡一手捏圆点卡",
+      "torso_pelvis": "躯干朝前骨盆正对前方",
+      "knees_feet": "双膝伸直双脚朝前",
+      "ground_support": "双脚平贴干地面有阴影",
+      "hand_object_contact": "手指捏卡放入托盘，实看无误",
+      "gaze_object_orientation": "视线落中间托盘，实看无误"
+    },
+    {
+      "page": 7,
+      "sha256": "af4061a3e8d44597e20629a166e207450f50cd5639a61c95fdc44f291e8e8e03",
+      "head_neck": "头转向管理员，实看无误",
+      "shoulders_arms": "一手扶夹板一手朝托盘示意",
+      "torso_pelvis": "躯干朝右骨盆正对前方",
+      "knees_feet": "双膝伸直双脚朝前",
+      "ground_support": "双脚平贴干地面有阴影",
+      "hand_object_contact": "手扶夹板边缘，实看无误",
+      "gaze_object_orientation": "视线落管理员与托盘"
+    },
+    {
+      "page": 8,
+      "sha256": "185ceb4aaaa1e81684423e57c6068d20cb3411a1980b9cd871ae5aaa39f8fd61",
+      "head_neck": "头转向管理员，实看无误",
+      "shoulders_arms": "双手捧深青书于胸前",
+      "torso_pelvis": "躯干朝右骨盆正对前方",
+      "knees_feet": "双膝伸直双脚朝前",
+      "ground_support": "双脚平贴干地面有阴影",
+      "hand_object_contact": "双手捧书稳定，实看无误",
+      "gaze_object_orientation": "视线落管理员，书无字"
+    },
+    {
+      "page": 9,
+      "sha256": "db078ae5178efb903ba2fd98561b9cb4b79b3aaccbb4f7ff0e3780a11da3c088",
+      "head_neck": "头转向圆点卡，实看无误",
+      "shoulders_arms": "一手捏卡一手扶投递箱",
+      "torso_pelvis": "躯干朝右骨盆正对前方",
+      "knees_feet": "双膝伸直双脚朝前",
+      "ground_support": "双脚平贴干地面有阴影",
+      "hand_object_contact": "捏卡与扶箱接触真实",
+      "gaze_object_orientation": "视线落圆点卡，排班板朝观众"
+    },
+    {
+      "page": 10,
+      "sha256": "98f527e854f2f9f090f589dfe7eac4b677bfd184c864b78a495a46a8a8d4e178",
+      "head_neck": "头正对前方微偏，实看无误",
+      "shoulders_arms": "双手捧夹板于胸前",
+      "torso_pelvis": "躯干朝前骨盆正对前方",
+      "knees_feet": "双膝伸直双脚朝前",
+      "ground_support": "双脚平贴干地面有阴影",
+      "hand_object_contact": "双手扶夹板两侧，实看无误",
+      "gaze_object_orientation": "视线朝观众，夹板网格朝观众"
+    }
+  ]
+}

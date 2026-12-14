@@ -1,0 +1,155 @@
+{
+  "status": "passed",
+  "actual_images_viewed": true,
+  "plan_sha256": "bac52e2402a8d8750528c435b317a9ae9e2941bc7f3744539c6caa0837864d3f",
+  "pages": [
+    {
+      "page": 1,
+      "sha256": "d58ebc83d8cef9d9a81a05fbaf2b1a406245a772dc4513e0c849daccd9de22c7",
+      "observation": "台阶左、乐器柜右、花架占通道一半、主角双手扶空轮椅停窄缝前、同伴扶花架摊手，两人困惑，钩子成立。",
+      "physical_evidence": "主角双手握推把双脚落木地板；同伴一手扶花架边框一手摊开，轮椅四轮落地无人乘坐。"
+    },
+    {
+      "page": 2,
+      "sha256": "de4b2fa1232ff746c7945364066c1321d0a6dd84df25a38a2252c0bd5940e4fa",
+      "observation": "同伴扶宽花架指花解释背景、主角站空轮椅旁指向通道，两边诉求同屏。",
+      "physical_evidence": "同伴一手扶边框一手指花；主角一手近花架一手指向轮椅侧，双脚支撑，胶带线标通道。"
+    },
+    {
+      "page": 3,
+      "sha256": "a54635bc1cdac1adf1bb7e252181b78d658d5c7052fd7c0b00989ed7f12f07a0",
+      "observation": "空轮椅正对花架被挡住、主角扶推把皱眉、同伴低头相握，一半通道不可用证据明确。",
+      "physical_evidence": "主角双手握推把、双脚分开承重；同伴双手相握低头，轮椅与花架脚轮均落地。"
+    },
+    {
+      "page": 4,
+      "sha256": "45e0969e88eff13654985e45e7996f46ecaa28221199b5acb9bd4acc7caf42c6",
+      "observation": "主角一手指地面胶带通道一手指花架提问、同伴托腮思考，底线与可换项之问落地。",
+      "physical_evidence": "主角双臂分指两侧、双脚朝前；同伴一手托腮一手垂下，空轮椅停身侧。"
+    },
+    {
+      "page": 5,
+      "sha256": "055ff38147913a711f718f4a66f68e36900eda883552a8cecd3281eb305ccde5",
+      "observation": "主角站两条胶带线间展开双臂比划净宽、同伴扶空轮椅认同、花架局部在边缘，底线命名。",
+      "physical_evidence": "主角双臂水平展开双脚落线内；同伴双手握推把，一脚被轮椅遮挡但站姿稳定。"
+    },
+    {
+      "page": 6,
+      "sha256": "1b914b28107327c47ddb653f88fbb3b686c66a6d4847ba69705da2337be281fc",
+      "observation": "两人分站宽花架两侧双手扶边框一起推向台阶侧凹位，步伐一致，换位动作成立。",
+      "physical_evidence": "两人双手接触边框、身体朝凹位、双脚一前一后承重，花架脚轮落地。"
+    },
+    {
+      "page": 7,
+      "sha256": "f99730c57a2399958e36c52991a5d63c458d147240b91283b9e3cd5b5c472b7d",
+      "observation": "花架靠侧墙台阶旁、同伴挥手、主角推空轮椅穿过全开通道，功能成立。",
+      "physical_evidence": "主角双手握推把迈步、双脚交替承重；同伴一手挥起一手垂下，通道胶带线间无遮挡。"
+    },
+    {
+      "page": 8,
+      "sha256": "10b23b17585ac8dfddcd5a0d41c9f5eb3c394e82c8187096b5838c68bd68bdb6",
+      "observation": "主角坐长凳捧合上深青书讲述、同伴相握倾听、矩形三层花架背景，来源意译页。",
+      "physical_evidence": "坐姿臀落凳面双脚平贴地板；双手捧书，视线对同伴。"
+    },
+    {
+      "page": 9,
+      "sha256": "dd0b3300ccb9425e414ba84ad3fe40dab1561c3e9bf4d0d0cdf7331ccf72aa6f",
+      "observation": "通道全开、主角指通道摊手提问、同伴扶花架竖拇指、空轮椅停出口侧，边界兑现。",
+      "physical_evidence": "主角一手指通道一手摊开双脚朝前；同伴一手扶边框一手竖拇指，胶带线间无遮挡。"
+    }
+  ],
+  "transitions": [
+    {
+      "from": 1,
+      "to": 2,
+      "observation": "对半失败转两边诉求交代，花架轮椅同物延续。"
+    },
+    {
+      "from": 2,
+      "to": 3,
+      "observation": "诉求转一半通道不可用近景，情绪转困惑低头。"
+    },
+    {
+      "from": 3,
+      "to": 4,
+      "observation": "不可用证据转分底线与可换项提问。"
+    },
+    {
+      "from": 4,
+      "to": 5,
+      "observation": "提问转胶带线间比宽命名底线。"
+    },
+    {
+      "from": 5,
+      "to": 6,
+      "observation": "底线命名转两人推花架换位。"
+    },
+    {
+      "from": 6,
+      "to": 7,
+      "observation": "换位转花架靠墙通道全开轮椅通过。"
+    },
+    {
+      "from": 7,
+      "to": 8,
+      "observation": "结果转坐凳捧书讲述来源。"
+    },
+    {
+      "from": 8,
+      "to": 9,
+      "observation": "来源判断转通道全开边界兑现。"
+    }
+  ],
+  "criteria": {
+    "depth": {
+      "status": "passed",
+      "evidence": "第2页两边诉求、第3页一半通道不可用、第4-5页分底线与可换项、第6-7页移动非约束项后通道全开，机制由画面证据支撑。"
+    },
+    "hook": {
+      "status": "passed",
+      "evidence": "首图各退一半中间还是过不去与空轮椅停窄缝同屏，前3页交付诉求与不可用判断。"
+    },
+    "payoff": {
+      "status": "passed",
+      "evidence": "末页安全权利底线不能各退一半、准备折中先问中间方案真的可用吗，兑现首图问题。"
+    },
+    "anatomy": {
+      "status": "passed",
+      "evidence": "逐页头胸骨盆膝脚方向协调，推轮椅、推花架、坐凳、展开双臂姿态合理，无多肢扭身。"
+    },
+    "physical": {
+      "status": "passed",
+      "evidence": "双脚或凳面支撑真实，手与推把/花架边框/书接触，轮椅四轮与花架脚轮落地，真人不钻窄缝。"
+    },
+    "continuity": {
+      "status": "passed",
+      "evidence": "宽花架矩形三层每层两盆、空轮椅、台阶、乐器柜、胶带线跨页一致；返修已消除窄花架与拱形花架。"
+    },
+    "typography": {
+      "status": "passed",
+      "evidence": "排字与plan逐页一致，字号层级统一，图内无文字数字，无内部人物名。"
+    },
+    "novelty": {
+      "status": "passed",
+      "evidence": "合唱排练厅通道载体避开最近5期取件驿站、小食堂岛台模型、文艺分区、市集模型展、苗圃育苗。"
+    }
+  },
+  "defects": [
+    {
+      "status": "closed",
+      "resolution": "第2/4页R001花架变窄与首图不一致，R002改宽花架每层两盆采用，淘汰件留runs。"
+    },
+    {
+      "status": "closed",
+      "resolution": "第3页R001乐谱伪文字且窄缝不成立，R002侧面横截面空轮椅被花架挡住采用。"
+    },
+    {
+      "status": "closed",
+      "resolution": "第8页R001花架拱形顶层数不一致，R002矩形平顶三层采用。"
+    }
+  ],
+  "platform_preview": "pending",
+  "music_audition": "pending",
+  "published": false,
+  "manifest_sha256": "966ee881e740fc3316f37ab075e126b8bb479db1fed10d18bf8f755048e0e360"
+}

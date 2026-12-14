@@ -1,0 +1,145 @@
+{
+  "status": "passed",
+  "actual_images_viewed": true,
+  "reviewed_at_utc": "2026-12-13T07:37:23Z",
+  "plan_sha256": "674e5879581265d07892efbc5a1c5734f6e6f599dc730251d0e3a6c04e6c7a2e",
+  "manifest_sha256": "6e16acc008837040812b3321366a516679ed0e031944989ab627c6762e70c6f4",
+  "pages": [
+    {
+      "page": 1,
+      "sha256": "e4f3809e8a069b11815980d3f6825b7b9221c7a357fedf40a462cc8a24662d85",
+      "observation": "赭黄上衣青年站圆桌旁双手撑桌，桌上红惊叹稿与留白稿，黄台灯亮，眉下压嘴紧闭，双脚平贴地毯，珊瑚阅读角全景无伪字。",
+      "physical_evidence": "赭黄上衣青年站圆桌旁双手撑桌，桌上红惊叹稿与留白稿，黄台灯亮，眉下压嘴紧闭，双脚平贴地毯，珊瑚阅读角全景无伪字。"
+    },
+    {
+      "page": 2,
+      "sha256": "aca2df94ec02cb2a6a018b91569812ff019c68eb5e782f9e175682df85f4f2a8",
+      "observation": "两人隔圆桌而坐，朋友举手委屈、青年摆手制止，惊叹稿在桌中，椅腿双脚落地，视线相对。",
+      "physical_evidence": "两人隔圆桌而坐，朋友举手委屈、青年摆手制止，惊叹稿在桌中，椅腿双脚落地，视线相对。"
+    },
+    {
+      "page": 3,
+      "sha256": "5a20dac66b4198b402a77530ffa8a4db51a389ab537438738fc84da4ccb88794",
+      "observation": "俯拍珊瑚桌面无人物，问号对折卡半翻空白面朝上，眼睛事实卡与黄箭头推断卡分开平放。",
+      "physical_evidence": "俯拍珊瑚桌面无人物，问号对折卡半翻空白面朝上，眼睛事实卡与黄箭头推断卡分开平放。"
+    },
+    {
+      "page": 4,
+      "sha256": "d141b48dd912adb4eee3b90912d941f0e08576f9dd601bb129a84a761d6c4435",
+      "observation": "俯拍珊瑚桌面无人物，简笔眼睛卡左、深绿箭头卡右、细线连接，星形承诺卡推至右下边缘。",
+      "physical_evidence": "俯拍珊瑚桌面无人物，简笔眼睛卡左、深绿箭头卡右、细线连接，星形承诺卡推至右下边缘。"
+    },
+    {
+      "page": 5,
+      "sha256": "ee835ab9147161892d4ef1f7999db9de431d9f32d2f72ffbfb4b162f7dfc0e37",
+      "observation": "青年坐椅双手持撕开的星形卡两半投向桌边回收盒，释然微笑，黄台灯亮，椅腿双脚落地。",
+      "physical_evidence": "青年坐椅双手持撕开的星形卡两半投向桌边回收盒，释然微笑，黄台灯亮，椅腿双脚落地。"
+    },
+    {
+      "page": 6,
+      "sha256": "6cf9e1966a17f58de462192739d97f2baaf011699f8708ac9065e95cf565dc15",
+      "observation": "青年站直单手轻按翻面空白稿纸，眉平闭口微笑，朋友在旁微笑，双脚平贴地毯。",
+      "physical_evidence": "青年站直单手轻按翻面空白稿纸，眉平闭口微笑，朋友在旁微笑，双脚平贴地毯。"
+    },
+    {
+      "page": 7,
+      "sha256": "49de02b56448909368cbe8e5d6c55c007fdf01b007f67e22aef44ff0231f8466",
+      "observation": "两人并排坐圆桌旁，青年手指点向眼睛事实卡，朋友持放大镜低头看卡，黄台灯亮。",
+      "physical_evidence": "两人并排坐圆桌旁，青年手指点向眼睛事实卡，朋友持放大镜低头看卡，黄台灯亮。"
+    },
+    {
+      "page": 8,
+      "sha256": "62660ab3a7988dc375dfa6de8d68df5dcfc8b3874016dc4de3cbdece3bdbb98a",
+      "observation": "杏色阅读台青年坐圆凳双手扶摊开无字素册，视线朝前略茫然，凳腿桌腿双脚落地。",
+      "physical_evidence": "杏色阅读台青年坐圆凳双手扶摊开无字素册，视线朝前略茫然，凳腿桌腿双脚落地。"
+    },
+    {
+      "page": 9,
+      "sha256": "c224c73a94891c6a150ff96b2a97de4e11375db2964346f2b707e488c0aaac23",
+      "observation": "返场圆桌，青年站桌旁手指轻按眼睛事实卡压在稿纸上，朋友竖大拇指，黄台灯亮，双脚平贴。",
+      "physical_evidence": "返场圆桌，青年站桌旁手指轻按眼睛事实卡压在稿纸上，朋友竖大拇指，黄台灯亮，双脚平贴。"
+    }
+  ],
+  "transitions": [
+    {
+      "from": 1,
+      "to": 2,
+      "observation": "改狠封口，朋友提问被制止"
+    },
+    {
+      "from": 2,
+      "to": 3,
+      "observation": "疑问被当罪名，转而改写成可回答问题"
+    },
+    {
+      "from": 3,
+      "to": 4,
+      "observation": "问号卡翻面后，事实推断分卡"
+    },
+    {
+      "from": 4,
+      "to": 5,
+      "observation": "分层后星形承诺卡被推到边缘待删"
+    },
+    {
+      "from": 5,
+      "to": 6,
+      "observation": "撕掉承诺后态度反而平静坚定"
+    },
+    {
+      "from": 6,
+      "to": 7,
+      "observation": "坚定之后邀请质疑落在论据"
+    },
+    {
+      "from": 7,
+      "to": 8,
+      "observation": "一起核对后回到原著核意译"
+    },
+    {
+      "from": 8,
+      "to": 9,
+      "observation": "原著核对后返场事实卡压稿纸兑现"
+    }
+  ],
+  "criteria": {
+    "depth": {
+      "status": "passed",
+      "evidence": "语气强度与证据量之分推进到事实推断分层、删承诺、邀质疑，机制完整。"
+    },
+    "hook": {
+      "status": "passed",
+      "evidence": "首图惊叹稿与强硬表情同框，改狠与理由没多反差成立。"
+    },
+    "payoff": {
+      "status": "passed",
+      "evidence": "末页返场事实卡压稿纸、朋友竖拇指，兑现语气服从证据。"
+    },
+    "anatomy": {
+      "status": "passed",
+      "evidence": "逐页核赭黄上衣短身青年与朋友坐站手部，无主系列人物。"
+    },
+    "physical": {
+      "status": "passed",
+      "evidence": "双脚椅腿桌腿落地，手与稿纸卡片接触成立，卡片平贴桌面。"
+    },
+    "continuity": {
+      "status": "passed",
+      "evidence": "同一珊瑚阅读角圆桌台灯；惊叹稿到翻面，星卡从边缘到撕毁，眼睛卡贯穿。"
+    },
+    "typography": {
+      "status": "passed",
+      "evidence": "9页final文字逐字核对与plan一致，图内无伪字数字水印。"
+    },
+    "novelty": {
+      "status": "passed",
+      "evidence": "以惊叹稿与三类证据卡区分语气与证据，不同于删改纸带与二分标签载体。"
+    }
+  },
+  "defects": [],
+  "douyin_preview": "pending",
+  "phone_feed_check": "pending",
+  "audio_listening_and_license": "pending",
+  "ai_label_check": "pending",
+  "published": false
+}

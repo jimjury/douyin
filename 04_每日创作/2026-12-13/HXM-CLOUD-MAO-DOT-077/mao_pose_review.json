@@ -1,0 +1,106 @@
+{
+  "status": "passed",
+  "manifest_sha256": "fc62f541a746ba4d953435e5a3412c0eef530887434818a43f6f201b963f7085",
+  "pages": [
+    {
+      "page": 1,
+      "sha256": "288e4811812b7d7f2c71c1cf2084a3bb74505dcda4d79ad35160fda774246711",
+      "head_neck": "头转向同伴，颈部随转头自然",
+      "shoulders_arms": "一臂抱抄纸框一臂掌心向外摆手",
+      "torso_pelvis": "躯干直立朝同伴，骨盆朝前",
+      "knees_feet": "双膝伸直，双脚朝前分开",
+      "ground_support": "双脚平贴地面承重",
+      "hand_object_contact": "一手握抄纸框，同伴双手托文件夹",
+      "gaze_object_orientation": "视线对同伴，同伴视线落主角"
+    },
+    {
+      "page": 2,
+      "sha256": "bfcaabfba23e4dc4443d39ecd05c07fb58601d0896b99ee946e0410f6b7a58b0",
+      "head_neck": "头低向裂纸样，眉头皱起",
+      "shoulders_arms": "双臂前屈各捏半张纸样",
+      "torso_pelvis": "躯干直立微倾，骨盆朝前",
+      "knees_feet": "双膝伸直，双脚分开",
+      "ground_support": "双脚平贴地面承重",
+      "hand_object_contact": "双手捏两半裂纸样",
+      "gaze_object_orientation": "视线落裂纸，同伴看主角"
+    },
+    {
+      "page": 3,
+      "sha256": "e49744adf69bac70982e591973a9812da258eb5bf9dcb1871e70f82ad41e5da5",
+      "head_neck": "头抬向同伴惊讶，颈部自然",
+      "shoulders_arms": "一臂按页边一臂举裂纸样",
+      "torso_pelvis": "躯干微前倾朝档案桌，骨盆朝前",
+      "knees_feet": "双膝伸直，双脚朝前",
+      "ground_support": "双脚平贴地面承重",
+      "hand_object_contact": "一手按文件夹页边，一手捏两半纸样",
+      "gaze_object_orientation": "视线对同伴与裂样片之间，同伴指记录裂口"
+    },
+    {
+      "page": 4,
+      "sha256": "88be5ccdde773364f26be48ab0c7c8f0c03c377b0aa06f9f3255a28b6ec8a8df",
+      "head_neck": "头转向同伴讲述，颈部自然",
+      "shoulders_arms": "一臂扶记录一臂指向纤维图样",
+      "torso_pelvis": "躯干直立朝档案桌，骨盆朝前",
+      "knees_feet": "双膝伸直，双脚分开",
+      "ground_support": "双脚平贴地面承重",
+      "hand_object_contact": "手指纤维图样，同伴托纤维束",
+      "gaze_object_orientation": "视线对同伴，同伴看记录"
+    },
+    {
+      "page": 5,
+      "sha256": "b4b88f4334615721230ac8e1da0485cebf22f372e7e019681ff4b9a2aa065ef7",
+      "head_neck": "头转向同伴讲述，颈部自然",
+      "shoulders_arms": "双臂分别按住两册文件夹",
+      "torso_pelvis": "躯干直立朝档案桌，骨盆朝前",
+      "knees_feet": "双膝伸直，双脚朝前",
+      "ground_support": "双脚平贴地面承重",
+      "hand_object_contact": "双手分别接触浅灰与深青文件夹",
+      "gaze_object_orientation": "视线对同伴，同伴看深青文件夹"
+    },
+    {
+      "page": 6,
+      "sha256": "625ceacde30e2f05f1cd6a08bb3789d2a0e029b9d042dd9cee18034c2e6dc814",
+      "head_neck": "头低向抄纸框专注",
+      "shoulders_arms": "双臂端框悬水槽上方",
+      "torso_pelvis": "躯干直立微倾朝水槽，骨盆朝前",
+      "knees_feet": "双膝伸直，双脚分开",
+      "ground_support": "双脚平贴地面承重",
+      "hand_object_contact": "双手握抄纸框两侧，同伴捧记录",
+      "gaze_object_orientation": "视线落框面，同伴看框面"
+    },
+    {
+      "page": 7,
+      "sha256": "df774d578eb03f3545f43773b93469679d6dec06542c8bfe62305f5defcad385",
+      "head_neck": "头抬向小样讲述，颈部自然",
+      "shoulders_arms": "一臂扶架杆一臂指向小样",
+      "torso_pelvis": "躯干直立朝晾架，骨盆朝前",
+      "knees_feet": "双膝伸直，双脚朝前",
+      "ground_support": "双脚平贴地面承重",
+      "hand_object_contact": "一手扶架杆，指向三张小样",
+      "gaze_object_orientation": "视线落小样，同伴同看小样"
+    },
+    {
+      "page": 8,
+      "sha256": "f373accbd34578ab67aa355a05129c1e0ea0daf8a3181b98f37c1d28d4cee29d",
+      "head_neck": "头转向同伴讲述，颈部自然",
+      "shoulders_arms": "一臂扶架杆一臂摊开指向小样",
+      "torso_pelvis": "躯干直立朝对照架，骨盆朝前",
+      "knees_feet": "双膝伸直，双脚分开",
+      "ground_support": "双脚平贴地面承重",
+      "hand_object_contact": "一手扶架杆，同伴竖拇指",
+      "gaze_object_orientation": "视线对同伴与小样之间"
+    },
+    {
+      "page": 9,
+      "sha256": "9ce1f40911a1fc8c2a3bd42082d96230e9ce9a34d31c1533746471273e0649e9",
+      "head_neck": "头转向档案架与同伴，颈部自然",
+      "shoulders_arms": "一臂扶架框一臂推记录卡入位",
+      "torso_pelvis": "躯干直立朝档案架，骨盆朝前",
+      "knees_feet": "双膝伸直，双脚朝前",
+      "ground_support": "双脚鞋底完整贴地承重",
+      "hand_object_contact": "一手扶架框一手推卡，同伴双手捧书",
+      "gaze_object_orientation": "视线落记录卡与同伴之间"
+    }
+  ],
+  "scope": "Actual observations only; not generated from prompts."
+}

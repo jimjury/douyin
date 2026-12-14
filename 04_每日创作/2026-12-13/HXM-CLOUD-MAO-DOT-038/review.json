@@ -1,0 +1,154 @@
+{
+  "status": "passed",
+  "actual_images_viewed": true,
+  "reviewed_at_utc": "2026-12-13T08:46:35Z",
+  "plan_sha256": "03a2876bcbfa8e450e08b0edb9f9abae5da7b9aa38c841e0b68cee406e392815",
+  "manifest_sha256": "26488dafd2dbe60c100ffce3be8de1e8986f4d0ec2f28950480c5c9ab109c298",
+  "pages": [
+    {
+      "page": 1,
+      "sha256": "6f31c0f3c37f3fffd7c8db4b868fffb6573744e0d12473a2251fe6f5e045e13e",
+      "observation": "青年双手抱巨大无字红标签为难，左女志愿者托腮沮丧、右男志愿者挠头、排队女子摊手，桌上饼干盒找零盘空托盘，全员双脚平贴，无可读伪字。",
+      "physical_evidence": "青年双手抱巨大无字红标签为难，左女志愿者托腮沮丧、右男志愿者挠头、排队女子摊手，桌上饼干盒找零盘空托盘，全员双脚平贴，无可读伪字。"
+    },
+    {
+      "page": 2,
+      "sha256": "3fc270ac9d0f27f9c1c4f1607d2171ed6aee15cda2fe3789c15d40e4123921a2",
+      "observation": "青年抱记录夹板指向少标签饼干盒，桌上小标签叠、找零盘硬币、空托盘，排队女子摊手，两人双脚平贴。",
+      "physical_evidence": "青年抱记录夹板指向少标签饼干盒，桌上小标签叠、找零盘硬币、空托盘，排队女子摊手，两人双脚平贴。"
+    },
+    {
+      "page": 3,
+      "sha256": "117e0240cbbdf160f6880222e7632f34f0779b9854fca770621bc1b67f6594d0",
+      "observation": "女志愿者摊开双手茫然，青年拿圆形小标签示范贴盒，饼干盒与卡片在桌上，两人双脚平贴。",
+      "physical_evidence": "女志愿者摊开双手茫然，青年拿圆形小标签示范贴盒，饼干盒与卡片在桌上，两人双脚平贴。"
+    },
+    {
+      "page": 4,
+      "sha256": "ea80e51b6aea74b81acdf4e1b2b012d16283dc6231250d4b7b1d6ced9fb2c0e8",
+      "observation": "青年低头手指点数找零盘硬币，顾客女孩伸手等找零，志愿者举手招呼，全员双脚平贴。",
+      "physical_evidence": "青年低头手指点数找零盘硬币，顾客女孩伸手等找零，志愿者举手招呼，全员双脚平贴。"
+    },
+    {
+      "page": 5,
+      "sha256": "8da8771892b837465bfc8a559e8c9daeb2fe2cb99d1f85d448f0011744e70c18",
+      "observation": "蓝外套男志愿者弯腰把饼干盒塞进桌下纸箱心虚，青年抱夹板严肃看，排队女子空手等待，全员双脚平贴。",
+      "physical_evidence": "蓝外套男志愿者弯腰把饼干盒塞进桌下纸箱心虚，青年抱夹板严肃看，排队女子空手等待，全员双脚平贴。"
+    },
+    {
+      "page": 6,
+      "sha256": "a81a15888ee573619724907c6b5ef220c7ff9d29d2f49d8734b54d936b31d39e",
+      "observation": "青年双手捧记录夹板横线勾选图形，蓝外套者低头看，桌上交接卡叠、约定卡与找零盘，两人双脚平贴。",
+      "physical_evidence": "青年双手捧记录夹板横线勾选图形，蓝外套者低头看，桌上交接卡叠、约定卡与找零盘，两人双脚平贴。"
+    },
+    {
+      "page": 7,
+      "sha256": "f12dbe6f103bafbaea3e62e0382541cba2054e313fe401617436cd81ade3f39d",
+      "observation": "女志愿者贴小标签、青年递硬币、蓝外套者双手递回饼干盒、排队女子伸手接，全员双脚平贴手物接触真实。",
+      "physical_evidence": "女志愿者贴小标签、青年递硬币、蓝外套者双手递回饼干盒、排队女子伸手接，全员双脚平贴手物接触真实。"
+    },
+    {
+      "page": 8,
+      "sha256": "2e0020c6bf79c1895edf2906d8714bbf0b1a732c330de0fd512b0f1583ddb11e",
+      "observation": "蓝外套者双手交叠低头致歉，排队女子缓和点头，青年扶贴标签饼干盒竖大拇指，全员双脚平贴。",
+      "physical_evidence": "蓝外套者双手交叠低头致歉，排队女子缓和点头，青年扶贴标签饼干盒竖大拇指，全员双脚平贴。"
+    },
+    {
+      "page": 9,
+      "sha256": "a06ee233ba9919bc803cd175805b048dabe4b338cfaaa97deb261e05c74f9762",
+      "observation": "青年坐折叠椅捧无字书阅读书页朝自己，桌上贴标签盒子与找零盘，坐姿承重双脚平贴。",
+      "physical_evidence": "青年坐折叠椅捧无字书阅读书页朝自己，桌上贴标签盒子与找零盘，坐姿承重双脚平贴。"
+    },
+    {
+      "page": 10,
+      "sha256": "3d424f99c214b9bdb1af17f6fcf358064066349a53f35f370efbe285ad229a0a",
+      "observation": "贴标签饼干盒整齐排桌，排队女子捧盒微笑离开，青年桌后扶夹板挥手，两位志愿者并肩点头，桌前人物双脚平贴、青年下身被长桌自然遮挡。",
+      "physical_evidence": "贴标签饼干盒整齐排桌，排队女子捧盒微笑离开，青年桌后扶夹板挥手，两位志愿者并肩点头，桌前人物双脚平贴、青年下身被长桌自然遮挡。"
+    }
+  ],
+  "transitions": [
+    {
+      "from": 1,
+      "to": 2,
+      "observation": "一签装三错后列事实，相邻页论证衔接清楚"
+    },
+    {
+      "from": 2,
+      "to": 3,
+      "observation": "事实后分不知，相邻页论证衔接清楚"
+    },
+    {
+      "from": 3,
+      "to": 4,
+      "observation": "不知后疏漏，相邻页论证衔接清楚"
+    },
+    {
+      "from": 4,
+      "to": 5,
+      "observation": "疏漏后明知藏盒，相邻页论证衔接清楚"
+    },
+    {
+      "from": 5,
+      "to": 6,
+      "observation": "明知后看记录判断，相邻页论证衔接清楚"
+    },
+    {
+      "from": 6,
+      "to": 7,
+      "observation": "记录后对应补救，相邻页论证衔接清楚"
+    },
+    {
+      "from": 7,
+      "to": 8,
+      "observation": "补救后边界承担，相邻页论证衔接清楚"
+    },
+    {
+      "from": 8,
+      "to": 9,
+      "observation": "边界后读原著意译，相邻页论证衔接清楚"
+    },
+    {
+      "from": 9,
+      "to": 10,
+      "observation": "来源后返场捧盒离开兑现，相邻页论证衔接清楚"
+    }
+  ],
+  "criteria": {
+    "depth": {
+      "status": "passed",
+      "evidence": "第2页列事实、第3-5页不知/疏漏/明知三分、第6页记录判断、第7页对应补救，机制链完整。"
+    },
+    "hook": {
+      "status": "passed",
+      "evidence": "首图大红标签与三处物证、众人沮丧同屏，具体可见。"
+    },
+    "payoff": {
+      "status": "passed",
+      "evidence": "末页整齐标签盒、捧盒离开与挥手，兑现先看清再对准处理。"
+    },
+    "anatomy": {
+      "status": "passed",
+      "evidence": "逐页七项身体观察见mao_pose_review，头胸髋膝鞋方向一致。"
+    },
+    "physical": {
+      "status": "passed",
+      "evidence": "双脚平贴、坐姿有椅面承重、手物真实接触，无悬浮人物；末页青年下身被长桌自然遮挡。"
+    },
+    "continuity": {
+      "status": "passed",
+      "evidence": "饼干盒小标签、找零盘、记录夹板、蓝外套者贯穿分类与补救，配角发型下装有页间变化但不影响论证识别。"
+    },
+    "typography": {
+      "status": "passed",
+      "evidence": "Yozai大字两至三行，黑字青绿强调，细框与画小漫落款统一，无溢出。"
+    },
+    "novelty": {
+      "status": "passed",
+      "evidence": "载体社区义卖烘焙摊三错对照，避开近5期033工具屋034展览志愿班035菜园036剧团037羽毛球记分台。"
+    }
+  },
+  "defects": [],
+  "platform_preview": "pending",
+  "music_audition": "pending",
+  "published": false
+}

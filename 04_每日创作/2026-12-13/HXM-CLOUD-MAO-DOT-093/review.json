@@ -1,0 +1,189 @@
+{
+ "status": "passed",
+ "actual_images_viewed": true,
+ "plan_sha256": "8ea735041b54d920259d872236a5b38389a7275866a8c4e10b7553756120cbcb",
+ "pages": [
+  {
+   "page": 1,
+   "sha256": "0b76201a0bbc562ecc9dbb02f77b967ae73d22e72f383dc1e313705e78cc31f0",
+   "observation": "主角握门把手，整排操作台台端顶住只开一条透光缝的浅木门，黄色卷尺未打开放在台面，抢先锁死同图，无伪文字。",
+   "physical_evidence": "站立双脚落地，一手握门把手一手扶台面，视线朝门。"
+  },
+  {
+   "page": 2,
+   "sha256": "f9469e6f7a74a6937e01491ae5aff9964cabb284e756b35122b2083bccea21a0",
+   "observation": "主角扶下翻烤箱门，门板斜顶到操作台侧面，另一手指向台面水槽，窄过道里站立，未核三项同图。",
+   "physical_evidence": "站立双脚落地，一手扶烤箱门上沿一手指水槽，视线朝水槽。"
+  },
+  {
+   "page": 3,
+   "sha256": "df57ea7c36a356f0d0bec3bc42f12b5238037e81b5c5357e88b330a35c44f18c",
+   "observation": "整排操作台横贯画面、台端顶住全高浅木门下半部，两条胶带路线在前景中断，主角扶台摊手。",
+   "physical_evidence": "站立双脚落地，一手扶台面一手摊开，视线朝右上。"
+  },
+  {
+   "page": 4,
+   "sha256": "80f1ca28c82293a7132f8dca1d570f694ebb56e37da5d2a4664e8e2985d4c872",
+   "observation": "清空重来，主角蹲在水槽柜与深青烤箱之间拉黄色卷尺，地面胶带弧线标门扇范围。",
+   "physical_evidence": "蹲姿双脚平落地面，一手按卷尺端一手握卷尺盒，视线朝卷尺。"
+  },
+  {
+   "page": 5,
+   "sha256": "e3dbf1857360a67413df4a6e564ad62123705a8be367021f553d2f5cdcbecfaa",
+   "observation": "主角双手推浅木台面深青框架带轮小台进地面胶带矩形，空烤盘在台面，水槽烤箱在背景两侧。",
+   "physical_evidence": "站立前倾双脚落地，双手扶小台台面，视线朝右上。"
+  },
+  {
+   "page": 6,
+   "sha256": "11ea9bd9e4e210649f69cf541fcb144308ffb2230d015c77c87361a550c03bf2",
+   "observation": "烤箱下翻门完全平放，主角端四个圆面包的烤盘走过宽过道，带轮小台在右、门敞开在背景。",
+   "physical_evidence": "行走姿态双脚一前一后落地，手托烤盘底，视线朝前方。"
+  },
+  {
+   "page": 7,
+   "sha256": "de5cd82252c995029974d5078ac634bc1eba7971e12dc49f30093f924ecc1b1f",
+   "observation": "无数字圆钟下，主角弯腰一手扳带轮小台侧面锁定件、一手扶台面，小台在胶带矩形内，烤盘面粉袋在台面。",
+   "physical_evidence": "弯腰站立双脚落地，一手接触锁定件一手扶台面，视线朝小台。"
+  },
+  {
+   "page": 8,
+   "sha256": "fd33ba654281489e0e4613f120e71092d782b596d09fcf673b88188b732c0118",
+   "observation": "主角双手捧无字深青书阅读，带轮小台在旁，烤箱门半开、浅木门敞开在背景。",
+   "physical_evidence": "站立双脚落地，双手捧书两侧，视线朝书页方向。"
+  },
+  {
+   "page": 9,
+   "sha256": "47245c679dd2709c49eea5d599e69f3f5d65906f6f34868b6e15a9ae21c8cc99",
+   "observation": "浅木门完全敞开，主角一手扶带轮小台、一手指地面两个并排胶带矩形，烤箱水槽各就其位。",
+   "physical_evidence": "站立双脚落地，一手扶台面一手指胶带矩形，视线朝右上。"
+  }
+ ],
+ "transitions": [
+  {
+   "from": 1,
+   "to": 2,
+   "observation": "操作台抵门转烤箱门被台侧挡住，锁死证据从门扩到烤箱与水槽。"
+  },
+  {
+   "from": 2,
+   "to": 3,
+   "observation": "未核三项转操作台横贯抵门与胶带路线中断，立主动判断。"
+  },
+  {
+   "from": 3,
+   "to": 4,
+   "observation": "锁死版转清空重来蹲地量尺，顺序纠正开始。"
+  },
+  {
+   "from": 4,
+   "to": 5,
+   "observation": "量场地标弧线转带轮小台推入胶带矩形试摆。"
+  },
+  {
+   "from": 5,
+   "to": 6,
+   "observation": "试摆转烤箱门全开端盘过宽过道，余地验证。"
+  },
+  {
+   "from": 6,
+   "to": 7,
+   "observation": "余地验证转圆钟下锁定小台，期限边界独立成页。"
+  },
+  {
+   "from": 7,
+   "to": 8,
+   "observation": "按已核条件行动转捧无字深青书，原著落点。"
+  },
+  {
+   "from": 8,
+   "to": 9,
+   "observation": "原著落点转敞开门与两个可选摆位，末页问法兑现。"
+  }
+ ],
+ "criteria": {
+  "depth": {
+   "status": "passed",
+   "evidence": "第2页水槽烤箱过道没核、第4页量场地标弧线、第5页带轮试摆、第6页烤箱门开过道留出，非口号。"
+  },
+  "hook": {
+   "status": "passed",
+   "evidence": "第1页整排操作台顶住门缝、未打开卷尺在台面，选中钩子A与封面一致。"
+  },
+  "payoff": {
+   "status": "passed",
+   "evidence": "第9页敞开门、扶带轮小台指两个可选摆位，问新增还是关掉选择，兑现第1页锁死。"
+  },
+  "anatomy": {
+   "status": "passed",
+   "evidence": "逐页头颈肩臂躯干骨盆膝脚朝向协调，蹲、推、端盘行走、弯腰锁定均无肢体扭曲或多余肢体。"
+  },
+  "physical": {
+   "status": "passed",
+   "evidence": "双脚落地、握门把手、扶烤箱门、蹲地拉卷尺、推带轮小台、端烤盘、扳锁定件、捧书等手物接触逐页实看成立；脚轮落地。"
+  },
+  "continuity": {
+   "status": "passed",
+   "evidence": "赭黄短身主角、浅木门、深青烤箱、水槽、黄色卷尺、浅青胶带、浅木台面深青框架带轮小台跨页延续；锁死版到灵活版时序清楚。"
+  },
+  "typography": {
+   "status": "passed",
+   "evidence": "9页三行文案字号框线统一，末行青绿强调，图内无伪文字数字，公开图无内部人物名。"
+  },
+  "novelty": {
+   "status": "passed",
+   "evidence": "社区共享烘焙厨房固定操作台与带轮小台试摆区别于最近5期小剧场布景、阅读展廊、展品借还、航海模型试水槽、拼布定位夹具。"
+  }
+ },
+ "defects": [
+  {
+   "page": 1,
+   "status": "closed",
+   "resolution": "操作台偏长凳感、主角站在台后，台端顶门与透光门缝清楚，保留。"
+  },
+  {
+   "page": 2,
+   "status": "closed",
+   "resolution": "水槽嵌在操作台面而非远处、烤箱门板在双腿前方，门顶台侧与指水槽清楚，保留。"
+  },
+  {
+   "page": 3,
+   "status": "closed",
+   "resolution": "摊手朝向与门相反、表情偏明快，操作台抵门与胶带中断清楚，保留。"
+  },
+  {
+   "page": 4,
+   "status": "closed",
+   "resolution": "水槽柜为白色柜体与他页不锈钢略漂移，量尺与弧线清楚，保留。"
+  },
+  {
+   "page": 5,
+   "status": "closed",
+   "resolution": "视线抬向右上未看小台，双手推台与脚轮入矩形清楚，保留。"
+  },
+  {
+   "page": 6,
+   "status": "closed",
+   "resolution": "一手托盘可见、另一手被烤盘遮挡，四个圆面包与宽过道清楚，保留。"
+  },
+  {
+   "page": 7,
+   "status": "closed",
+   "resolution": "小台下部成实心柜体、锁定件在侧面而非脚轮踏板，圆钟胶带矩形与固定动作清楚，保留。"
+  },
+  {
+   "page": 8,
+   "status": "closed",
+   "resolution": "烤箱内额外一盘小面团、书封朝外，捧书与敞开门清楚，保留。"
+  },
+  {
+   "page": 9,
+   "status": "closed",
+   "resolution": "带轮小台只见两只脚轮、水槽柜木台面，两个可选摆位与敞开门清楚，保留。"
+  }
+ ],
+ "platform_preview": "pending",
+ "music_audition": "pending",
+ "ai_label": "pending",
+ "published": false,
+ "manifest_sha256": "2c38905ee90b3f67201e07f356546b7ef947354d4d1db0b5e7f4ac1986be6511"
+}

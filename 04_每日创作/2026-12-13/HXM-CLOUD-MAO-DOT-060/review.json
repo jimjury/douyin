@@ -1,0 +1,159 @@
+{
+ "status": "passed",
+ "actual_images_viewed": true,
+ "reviewed_at_utc": "2026-12-13T10:20:36.522489+00:00",
+ "plan_sha256": "82b857ffa6b12170ca6c41af2f76c147ae9ea827a9cbd5ae2102bc9deaa0c615",
+ "manifest_sha256": "258d1766609054da8c0c7e7c58b498a815c0cdd1ba393549e091113bf2ab39dc",
+ "pages": [
+  {
+   "page": 1,
+   "sha256": "f30faacf81ccb0d26853418cd60e4d0390a449854d7dda5d3cdb4cb9b3e38b17",
+   "observation": "漂流亭短牌只贴一条纸条，伙伴抱三本、顶本红点贴纸离开，主角指牌吃惊。",
+   "physical_evidence": "主角头颈转向伙伴右手指牌左手垂落，伙伴双臂托三本书，两人双脚平贴干地面。"
+  },
+  {
+   "page": 2,
+   "sha256": "cde6724e9ff35991585dbc6969c3cd1ee75eb8ed46e43c591eef0f0a6832c872",
+   "observation": "长说明牌多条灰纸条中三条青绿赭黄陶土红，主角指彩条；架上青绿书签书与红点书可见。",
+   "physical_evidence": "主角身体朝观众偏右、头转向牌子，右手指彩条左手垂落，双脚平贴石地。"
+  },
+  {
+   "page": 3,
+   "sha256": "b1bd7d97b4e713494c1a0832b8900ff04329d187d549bbfe21d117a12aea8978",
+   "observation": "桌上青绿书签书、沙漏与右侧空归还格三物并排，主角掌心向上介绍。",
+   "physical_evidence": "主角朝观众，右手掌心向上左手扶桌沿，桌后双腿伸直双脚落地，沙漏书落桌面。"
+  },
+  {
+   "page": 4,
+   "sha256": "332fe553ea08ec3f8e14744e2d4b91c3593c01fb7cd34e6c5ea49966c6f4a60a",
+   "observation": "说明牌只剩一条纸条，主角把陶土红条放向纸篓，篓中青绿赭黄条混灰条。",
+   "physical_evidence": "主角身体朝桌头低向纸篓，右手捏红条左手扶牌沿，双脚平贴地面。"
+  },
+  {
+   "page": 5,
+   "sha256": "6a3df6ded27ddb3d0b50cca5c62f8704dd370523ecfac38b7873b7f6de989b40",
+   "observation": "短牌下伙伴抱三本红点书，主角双手摊开无奈，书架缺口可见。",
+   "physical_evidence": "主角双手掌心向上、头转向伙伴，伙伴双手托书迈步，两人双脚落地。"
+  },
+  {
+   "page": 6,
+   "sha256": "88b5ab6323debc24b1dfb00dc7ec99c53372159fdd291f6b06a31837b69f1c2c",
+   "observation": "三条彩条钉软木板，桌面灰条散置纸篓在旁，主角指彩条；桌后有椅背、双腿桌下伸直站立。",
+   "physical_evidence": "主角头转向彩条右手指认左手触灰条，双脚平贴地面，彩条图钉固定。"
+  },
+  {
+   "page": 7,
+   "sha256": "fbb4055c6f6695947265b445bde2421a7b2f19cb004c88639fdbd42a6c930283",
+   "observation": "平放说明牌三彩条图钉钉住、灰条卷边，主角一手压红条一手捏灰条。",
+   "physical_evidence": "主角身体朝牌头低向牌面，双手分工明确，双脚平贴地面，纸篓落地面。"
+  },
+  {
+   "page": 8,
+   "sha256": "0b5fee42aef4ca8883f9ddc8827638c9717df1de0bf5f4e2cc1a25edf94cc6c1",
+   "observation": "新短牌三彩条挂亭侧，伙伴把一本放回中层书架、左臂只夹青绿书签书，主角竖拇指；放回位置非下层归还格为小偏差。",
+   "physical_evidence": "两人双脚平贴干地面，伙伴右手触书左臂夹书，主角右手拇指朝上左手垂落。"
+  },
+  {
+   "page": 9,
+   "sha256": "2b4f620a2a95848a03ec284dc9a2cc5eb83d771f97fa92a3d8ec911eb30ad42c",
+   "observation": "主角双手捧深青无字书看三彩条说明牌，纸篓只有灰纸团。",
+   "physical_evidence": "主角身体朝观众偏右头转向牌子，双手捧书真实接触，双脚平贴地面。"
+  },
+  {
+   "page": 10,
+   "sha256": "aef2f071d69bb0f8dc344c76360acf070a65db36538762d1dd2347fa2109c500",
+   "observation": "三彩条短牌前主角灰条悬纸篓上方停住指彩条思索，伙伴夹青绿书签书指牌在读。",
+   "physical_evidence": "两人头颈转向说明牌，双脚平贴干地面，手与纸条书真实接触，纸篓落地面。"
+  }
+ ],
+ "transitions": [
+  {
+   "from": 1,
+   "to": 2,
+   "observation": "第1页短牌抱走三本→第2页回看原长牌三彩条，后果追溯成因。"
+  },
+  {
+   "from": 2,
+   "to": 3,
+   "observation": "第2页原牌三件事→第3页书沙漏归还格三物具体化三格。"
+  },
+  {
+   "from": 3,
+   "to": 4,
+   "observation": "第3页三格判断→第4页删改现场彩条进纸篓，重要条件怎样被删。"
+  },
+  {
+   "from": 4,
+   "to": 5,
+   "observation": "第4页条件被删→第5页伙伴抱三本主角摊手，误读后果显形。"
+  },
+  {
+   "from": 5,
+   "to": 6,
+   "observation": "第5页理解变多→第6页灰条与彩条分堆，判别标准落地。"
+  },
+  {
+   "from": 6,
+   "to": 7,
+   "observation": "第6页分堆标准→第7页先钉三格再揭灰条，操作顺序。"
+  },
+  {
+   "from": 7,
+   "to": 8,
+   "observation": "第7页先标后删→第8页新短牌下伙伴只夹一本，效果验证。"
+  },
+  {
+   "from": 8,
+   "to": 9,
+   "observation": "第8页新牌仍短→第9页捧书看牌，来源意译归属。"
+  },
+  {
+   "from": 9,
+   "to": 10,
+   "observation": "第9页原著简明→第10页灰条悬篓自问，兑现首图。"
+  }
+ ],
+ "criteria": {
+  "depth": {
+   "status": "passed",
+   "evidence": "第2页长牌三彩条、第4页彩条进纸篓、第6页灰条彩条分堆，证据链支撑删掉后行动变不变的判别。"
+  },
+  "hook": {
+   "status": "passed",
+   "evidence": "首图短牌与伙伴抱三本红点书同屏，文案说明牌改成随便拿他一次抱走了三本与选中钩子A逐字一致。"
+  },
+  "payoff": {
+   "status": "passed",
+   "evidence": "第10页灰条悬纸篓上方停住兑现删一句话之前先问删掉它行动会变吗，回答首图误读问题。"
+  },
+  "anatomy": {
+   "status": "passed",
+   "evidence": "逐页大图核头颈肩臂躯干髋膝脚朝向协调，无扭曲；第6页桌后站立双腿桌下伸直、椅背在后。"
+  },
+  "physical": {
+   "status": "passed",
+   "evidence": "双脚平贴干地面无水面，手与书纸条牌沿真实接触，纸篓沙漏落桌面地面，无悬浮。"
+  },
+  "continuity": {
+   "status": "passed",
+   "evidence": "伙伴深棕短卷发陶土红上衣全篇一致；青绿书签书、红点贴纸书、三彩条与灰条跨页一致，漂流亭木构一致。"
+  },
+  "typography": {
+   "status": "passed",
+   "evidence": "final逐页大图核文案与plan逐字一致，两行末行青绿，图内无文字数字水印。"
+  },
+  "novelty": {
+   "status": "passed",
+   "evidence": "载体社区图书漂流亭说明牌删改，避开051共享伞站与近5期画展搭建纸飞机投影棚纸影剧导览径；去道具后先标三格再删判断仍成立。"
+  }
+ },
+ "defects": [
+  {
+   "status": "closed",
+   "resolution": "无返修。小偏差如实记录：第6页桌后有椅背但双腿伸直站立可读；第8页伙伴把书放回中层书架而非下层归还格，不改变只夹一本的行动结论；第4页桌体右端出画。均非硬伤。"
+  }
+ ],
+ "platform_preview": "pending",
+ "music_audition": "pending",
+ "published": false
+}

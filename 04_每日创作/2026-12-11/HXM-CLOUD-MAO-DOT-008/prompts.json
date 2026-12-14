@@ -1,0 +1,217 @@
+{
+  "format": "adopted_native_imagegen_calls",
+  "pages": [
+    {
+      "page": 1,
+      "attempt": "R001",
+      "tool": "image_gen.imagegen",
+      "prompt": "One new square 1:1 full-bleed colored-pencil reading-page illustration, warm paper grain, absolutely no text. Match the 23-year-old stylized adult character's attached identity (3 to 3.5 heads, dark round eyes, black C-shaped forelock, ochre round-neck no-pocket hoodless sweatshirt, cream inner collar, deep teal cuffed trousers, low-top cream shoes with teal toe). He sits securely at front edge of low pine-green couch, at left foreground of a short ash-wood table. BOTH shoes completely visible on dry gray floor, knees and torso lean naturally toward the table; he anxiously looks at the one blank page he is flipping up with his right hand from the final slim dark-blue paper folder on right side. His left palm rests on near desk edge. Tabletop has exactly four slim folders arranged in one neat row in this exact order: rust, pale amber, muted sage, dark blue. The small pale lavender oval blank timer stays at back right, behind the four but not hiding paper. Gray mustard grid wall, different scene from previous workshop, clean hand and article contact, no person besides him, no extra props or letters, no borders, logo, or signature.",
+      "input_refs": [
+        {
+          "path": "09_系列/毛选解读_卡通青年/02_资产/人物/CHAR-XIAOHE-CARTOON-V1/reference.png",
+          "sha256": "ef04419f6c26081269bc72eb954b0fd40f24e4783cbc42e46c7b3e7d9794381f"
+        }
+      ],
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "called_at_utc": "2026-12-12T03:03:56.963Z",
+      "adopted": true,
+      "result": "output_received",
+      "output_path": "runs/R001/01-output.png",
+      "output_sha256": "04ebb430f3c0687db4027882776cf41c9719bc5a6bf238da7be3d471d3919bf5",
+      "output_pixel_size": [
+        1254,
+        1254
+      ],
+      "first_preview_observation": "四夹整齐，青年翻最右的深蓝夹，右捏页角，坐垫和两鞋同时可辨。"
+    },
+    {
+      "page": 2,
+      "attempt": "R001",
+      "tool": "image_gen.imagegen",
+      "prompt": "A NEW single square 1:1 full-bleed editorial color-pencil illustration, warm tactile grain, strong soft contours and believable shadows, no readable text, names, numerals, border or logo. Overhead square still life of the same ash wood short table. Same four folders in tidy untouched left-to-right row: rust, pale amber, sage, deep blue. One warm buff single task card with just a small triangle shape lies before the row. Keep same lavender oval timer with a completely blank ecru face and little feet at rear right. Nobody visible, no hands, no extra documents. Folder and task slip contact table. No fake time.",
+      "input_refs": [
+        {
+          "path": "04_每日创作/2026-12-11/HXM-CLOUD-MAO-DOT-008/runs/R001/01-output.png",
+          "sha256": "04ebb430f3c0687db4027882776cf41c9719bc5a6bf238da7be3d471d3919bf5"
+        }
+      ],
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "called_at_utc": "2026-12-12T03:05:15.263Z",
+      "adopted": true,
+      "result": "output_received",
+      "output_path": "runs/R001/02-output.png",
+      "output_sha256": "0ebfa32aeda195c5303478348b202cb033962d7a44df78669f29cb1fff8b2e37",
+      "output_pixel_size": [
+        1254,
+        1254
+      ],
+      "first_preview_observation": "四夹刚好从红到蓝，同小丁香壳和一张三角题卡，无秒数。"
+    },
+    {
+      "page": 3,
+      "attempt": "R002",
+      "tool": "image_gen.imagegen",
+      "prompt": "Small edit to FIRST square two-frame colored-pencil drawing (same table, all hands, grid wall, lighting, exact order 4 folders and blank lavender timer per frame; do not change any horizontal crops or color). Add ONE small ivory task slip with a single tiny orange triangle printed on it in EACH horizontal frame. Use the triangle task card from SECOND reference only. Put it flat on the bare tabletop just behind pale yellow folder toward center of the table, not overlapping folder edges, not held. The two distinct selected wrong folders remain exactly as shown: rust one with zigzag inside in top frame, sage one with circle inside in lower frame. All stances, grip, shapes, symmetry, props fixed. No characters, letters, labels or extra papers beyond these two small triangle slips (one each).",
+      "input_refs": [
+        {
+          "path": "04_每日创作/2026-12-11/HXM-CLOUD-MAO-DOT-008/runs/R001/03-output.png",
+          "sha256": "e859c47fbc4a37408287c9edf89534161906927f7ba6a9f060172e892710f49f"
+        },
+        {
+          "path": "04_每日创作/2026-12-11/HXM-CLOUD-MAO-DOT-008/runs/R001/02-output.png",
+          "sha256": "0ebfa32aeda195c5303478348b202cb033962d7a44df78669f29cb1fff8b2e37"
+        }
+      ],
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "called_at_utc": "2026-12-12T03:07:35.252Z",
+      "adopted": true,
+      "result": "output_received",
+      "output_path": "runs/R002/03-output.png",
+      "output_sha256": "59e4b589862e9bb100770b3e4a02e01566688217e6c7bffcd54b752196677100",
+      "output_pixel_size": [
+        1254,
+        1254
+      ],
+      "first_preview_observation": "上下分隔两次试找，题卡同三角，两人分别先翻红夹折线与灰绿夹圆形。"
+    },
+    {
+      "page": 4,
+      "attempt": "R001",
+      "tool": "image_gen.imagegen",
+      "prompt": "A NEW single square 1:1 full-bleed editorial color-pencil illustration, warm tactile grain, strong soft contours and believable shadows, no readable text, names, numerals, border or logo. Overhead near still life same ash tabletop and four thin folders with a single narrow beige divider lying mid-table. Left cluster has rust and sage folder, three-sided small icon printed on each tab; right cluster pale amber and dark blue folders, identical small circle icon for each tab. One folder in each group slightly offset to deliberately lose the former spotless color alignment. Preserve lavender blank-display timer at rear right. No people, hands or other objects; grounded divider. Readable image at phone size.",
+      "input_refs": [
+        {
+          "path": "04_每日创作/2026-12-11/HXM-CLOUD-MAO-DOT-008/runs/R001/01-output.png",
+          "sha256": "04ebb430f3c0687db4027882776cf41c9719bc5a6bf238da7be3d471d3919bf5"
+        }
+      ],
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "called_at_utc": "2026-12-12T03:05:15.264Z",
+      "adopted": true,
+      "result": "output_received",
+      "output_path": "runs/R001/04-output.png",
+      "output_sha256": "5bed14daef9ea08122481ba9da3af4b0f878c5c5d295c1e731666443663d3a58",
+      "output_pixel_size": [
+        1254,
+        1254
+      ],
+      "first_preview_observation": "两夹两夹分组，三角在锈红和灰绿的两标签，圆形分配淡黄和深蓝。"
+    },
+    {
+      "page": 5,
+      "attempt": "R002",
+      "tool": "image_gen.imagegen",
+      "prompt": "One square colored-pencil image. Camera slight overhead and a little farther back than image 2. Use EXACT arrangement of image 1: same four tabbed folders in two clusters, rust plus sage on LEFT with their two distinct triangle-marked tabs clearly visible; amber plus dark blue on RIGHT, both with circle tabs; same tan divider and lavender oval timer behind, same wood. Add precisely TWO new ivory comparison note cards beside each other in the bare front tabletop zone. Left comparison card has a single little zigzag and a small rust color square side by side (before observation); right has a single little triangle and one small sage color square side by side (after observation); neither note card is a target label for the drawers themselves. No other cards, hands, letters, numbers, text, symbols, logos or people. Evidence of improvement is what people found, no stopwatch output. Do not let the two note cards cover any of the four folders' type tabs.",
+      "input_refs": [
+        {
+          "path": "04_每日创作/2026-12-11/HXM-CLOUD-MAO-DOT-008/runs/R001/04-output.png",
+          "sha256": "5bed14daef9ea08122481ba9da3af4b0f878c5c5d295c1e731666443663d3a58"
+        },
+        {
+          "path": "04_每日创作/2026-12-11/HXM-CLOUD-MAO-DOT-008/runs/R001/05-output.png",
+          "sha256": "cca5ec0cccf9446f7529d3b0c6f8716d8089b66b3e697f552f5eca59ec3096d7"
+        }
+      ],
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "called_at_utc": "2026-12-12T03:08:19.459Z",
+      "adopted": true,
+      "result": "output_received",
+      "output_path": "runs/R002/05-output.png",
+      "output_sha256": "1e563a31a3a1482ee6f74ffa7163db5a125c92881935e50eb07420b2e6edd92c",
+      "output_pixel_size": [
+        1254,
+        1254
+      ],
+      "first_preview_observation": "回合记录区别清楚，旧一缩例为折线/红色，新一缩例为三角/灰绿，隔板和四标签保持。"
+    },
+    {
+      "page": 6,
+      "attempt": "R001",
+      "tool": "image_gen.imagegen",
+      "prompt": "A NEW single square 1:1 full-bleed editorial color-pencil illustration, warm tactile grain, strong soft contours and believable shadows, no readable text, names, numerals, border or logo. Hand close-up with two distinctly separated hands and same ochre ribbed cuffs from first reference. Ash table from second reference. On left sits one closed flat neutral original record folder with just a circle stamp; left palm gently holds its near left corner down while card face remains wholly visible. At right a fully separate muted lavender closed envelope is held at right edge by right hand with a believable thumb and supporting fingertips, very near the tabletop. No other hand or visible face, no timer, no readable text. Both objects fully visible, no overlap. Grounding contact and modest shadows.",
+      "input_refs": [
+        {
+          "path": "09_系列/毛选解读_卡通青年/02_资产/人物/CHAR-XIAOHE-CARTOON-V1/reference.png",
+          "sha256": "ef04419f6c26081269bc72eb954b0fd40f24e4783cbc42e46c7b3e7d9794381f"
+        },
+        {
+          "path": "04_每日创作/2026-12-11/HXM-CLOUD-MAO-DOT-008/runs/R001/01-output.png",
+          "sha256": "04ebb430f3c0687db4027882776cf41c9719bc5a6bf238da7be3d471d3919bf5"
+        }
+      ],
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "called_at_utc": "2026-12-12T03:05:15.264Z",
+      "adopted": true,
+      "result": "output_received",
+      "output_path": "runs/R001/06-output.png",
+      "output_sha256": "292511944409b9dbf99565e4adc54658ecfe18a6493a55f94b91d376dc27dd55",
+      "output_pixel_size": [
+        1254,
+        1254
+      ],
+      "first_preview_observation": "左旧封套平置右手托新封套，两个目标分开，无重叠。"
+    },
+    {
+      "page": 7,
+      "attempt": "R001",
+      "tool": "image_gen.imagegen",
+      "prompt": "A NEW single square 1:1 full-bleed editorial color-pencil illustration, warm tactile grain, strong soft contours and believable shadows, no readable text, names, numerals, border or logo. Sparse no-people source illustration. A small sand colored unprinted stitched booklet lies shallow and slightly open on an ash-gray bookcase shelf in an alcove with gentle fog-grey green light, supported by shelf. Book viewed from beside at shallow angle with no other booklet, no readable text, library stamps or archive artifacts. Use reference just for grain, avoid timber table or colored folders.",
+      "input_refs": [
+        {
+          "path": "04_每日创作/2026-12-11/HXM-CLOUD-MAO-DOT-008/runs/R001/01-output.png",
+          "sha256": "04ebb430f3c0687db4027882776cf41c9719bc5a6bf238da7be3d471d3919bf5"
+        }
+      ],
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "called_at_utc": "2026-12-12T03:05:15.264Z",
+      "adopted": true,
+      "result": "output_received",
+      "output_path": "runs/R001/07-output.png",
+      "output_sha256": "87a6eae908b2a5745d0ef89722c311496b583b9cc2ee7325daaa9d21ff9f421f",
+      "output_pixel_size": [
+        1254,
+        1254
+      ],
+      "first_preview_observation": "书架层上浅沙色小册页边微分，无字无章不当成原著扫描。"
+    },
+    {
+      "page": 8,
+      "attempt": "R001",
+      "tool": "image_gen.imagegen",
+      "prompt": "A NEW single square 1:1 full-bleed editorial color-pencil illustration, warm tactile grain, strong soft contours and believable shadows, no readable text, names, numerals, border or logo. New fog-gray design studio still life, mild light from right, solid ivory worktop supporting two independent menu mockups: left comprises three neat visible category blocks with small simple food pictograms (cup, bowl, leaf); right has one large appealing unlettered color drawing of a ceramic bowl with garnish. Page edges are flat on table and both sheets fully separated. No writing, logos, prices, characters, school folders, timer, or room in the reference. More grey graphite and blue paper colors, pencil texture, clear visual contrast.",
+      "input_refs": [
+        {
+          "path": "04_每日创作/2026-12-11/HXM-CLOUD-MAO-DOT-008/runs/R001/01-output.png",
+          "sha256": "04ebb430f3c0687db4027882776cf41c9719bc5a6bf238da7be3d471d3919bf5"
+        }
+      ],
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "called_at_utc": "2026-12-12T03:05:15.264Z",
+      "adopted": true,
+      "result": "output_received",
+      "output_path": "runs/R001/08-output.png",
+      "output_sha256": "56b888d894aaec72f6cbe85c3e81fdf782010f18061cefea650989aa6b478303",
+      "output_pixel_size": [
+        1254,
+        1254
+      ],
+      "first_preview_observation": "左菜单按类别分三处，右独立封面展示菜品画面，两纸样桌面分离。"
+    }
+  ]
+}

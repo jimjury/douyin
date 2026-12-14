@@ -1,0 +1,404 @@
+{
+  "id": "HXM-CLOUD-MAO-DOT-037",
+  "title": "自我检查可以诚实，也不必变成一场表态竞赛",
+  "source_topic_id": "MAO-DOT-037",
+  "status": "draft",
+  "editorial": {
+    "topic_key": "MAO-DOT-037",
+    "reader_problem": "把检讨说得重误当作反思最深",
+    "central_claim": "以具体事实、责任与实际改法评价反思，而非羞辱程度",
+    "mechanism": "检讨说得越重，听众越只接收到情绪强度，事实、影响、责任范围与改法反而被挤掉，旁人还被迫跟着表态加码。诚实的自我检查换一种评价标准：把人格句换回具体行为，说清影响与自己负责的范围，允许拿记录核对，再把补救写成可观察的动作并在下一轮复评；不强迫当众公开私人经历，也不用一句没事掩盖真实影响。",
+    "transfer": "家里聚餐漏订座位时，不轮流自责谁更没用，而是说清漏订的是哪一桌、影响几个人、谁负责补订与提前确认，下次看是否再漏。",
+    "boundary": "不替当事人强迫公开私人经历，不用温和措辞掩盖真实伤害",
+    "content_positioning": {
+      "primary_pillar": "阅读与经典启发",
+      "secondary_pillars": [
+        "协作方法",
+        "独立思考"
+      ],
+      "growth_problem": "把检讨说得重误当作反思最深。",
+      "reader_change": "从比谁自责更狠，转到以具体事实、责任与实际改法评价反思。",
+      "positive_value_evidence": "第2页换回事实，第4页记录核对，第5页认责任范围，第7页新办法实测对上。"
+    },
+    "tag_selection": [
+      {
+        "tag": "毛选",
+        "evidence": "第8页篇名意译"
+      },
+      {
+        "tag": "自我反思",
+        "evidence": "全篇检讨方式转换"
+      },
+      {
+        "tag": "协作方法",
+        "evidence": "第4-7页核对与改法"
+      }
+    ]
+  },
+  "scenes": [
+    {
+      "id": "A",
+      "types": "社区体育馆记分台",
+      "world": "木地板、记分小桌、翻页记分牌。"
+    },
+    {
+      "id": "B",
+      "types": "羽毛球场球网",
+      "world": "球网支柱、木地板、球手隔网。"
+    },
+    {
+      "id": "C",
+      "types": "场边长椅",
+      "world": "长椅、球拍羽毛球、球网一角。"
+    }
+  ],
+  "props": [
+    {
+      "id": "scoreboard",
+      "identity": "立在小桌上的翻页记分牌，无字卡片，半翻卡片后整齐落位"
+    },
+    {
+      "id": "tally",
+      "identity": "夹无字横线记录纸的夹板，带勾选图形"
+    },
+    {
+      "id": "shuttlecock",
+      "identity": "白色羽毛球"
+    },
+    {
+      "id": "racket",
+      "identity": "羽毛球拍"
+    },
+    {
+      "id": "net",
+      "identity": "羽毛球网与支柱"
+    },
+    {
+      "id": "card",
+      "identity": "志愿者手写小卡片，无字"
+    },
+    {
+      "id": "book",
+      "identity": "无字封面书"
+    }
+  ],
+  "pages": [
+    {
+      "page": 1,
+      "lines": [
+        "我骂自己越狠，",
+        "越没人知道漏了哪一分。"
+      ],
+      "scene_id": "A",
+      "scene": "社区体育馆羽毛球场边记分台。赭黄卫衣青年站在翻页记分牌旁，双手抱头、满脸懊恼自责；记分牌上一张卡片半翻未落。两位球手一左一右摊手看向记分牌，神情困惑；一颗羽毛球落在木地板上。全员双脚平贴地面。",
+      "reader_gain": "自责升级与事实缺席同屏，问题具体成立。",
+      "next_reason": "到底漏了哪一分，发生了什么？",
+      "deletion_cost": "删掉失去具体问题与钩子。",
+      "protagonist_visible": true,
+      "props": [
+        "scoreboard",
+        "shuttlecock"
+      ]
+    },
+    {
+      "page": 2,
+      "lines": [
+        "先把“我没用”换回事实：",
+        "第三局，我漏翻了一分。"
+      ],
+      "scene_id": "A",
+      "scene": "记分台近景。赭黄卫衣青年神情平静下来，右手食指指向翻页记分牌上半翻的那张卡片，左手抱着一块夹着无字记录纸的夹板；一位蓝衣女球手站在旁低头看向那张卡片。记分牌立在小桌上，两人双脚平贴木地板。",
+      "reader_gain": "人格句被换回可核对的具体行为。",
+      "next_reason": "这一分漏了，造成什么影响？",
+      "deletion_cost": "删掉核心转换，只剩情绪。",
+      "protagonist_visible": true,
+      "props": [
+        "scoreboard",
+        "tally"
+      ]
+    },
+    {
+      "page": 3,
+      "lines": [
+        "影响也要说清：",
+        "比分差一分，",
+        "只能重打一球确认。"
+      ],
+      "scene_id": "B",
+      "scene": "羽毛球场球网两侧。两位球手隔网重新开球，一人挥拍击球、羽毛球在网的上方，另一人举拍准备接球；赭黄卫衣青年站在场边记分台后抱着记录夹板认真看着。全员双脚平贴木地板，球网支柱稳固。",
+      "reader_gain": "影响落到实处：多打一球确认，不含糊带过。",
+      "next_reason": "真是漏翻吗，会不会记错了人？",
+      "deletion_cost": "删掉影响，反思变空话。",
+      "protagonist_visible": true,
+      "props": [
+        "net",
+        "shuttlecock",
+        "tally"
+      ]
+    },
+    {
+      "page": 4,
+      "lines": [
+        "队友拿记录纸核对：",
+        "是漏翻，不是记错了人。"
+      ],
+      "scene_id": "A",
+      "scene": "记分台边近景。蓝衣女球手双手捧着记录夹板，纸上只有无字横线与勾选图形；赭黄卫衣青年站在她身侧，右手食指点着其中一行，左手扶着翻页记分牌的边框，两人一起低头核对。",
+      "reader_gain": "允许对事实提出核对，结论来自记录而非情绪。",
+      "next_reason": "核对完了，责任到底算谁的？",
+      "deletion_cost": "删掉事实核对，判断无依据。",
+      "protagonist_visible": true,
+      "props": [
+        "tally",
+        "scoreboard"
+      ]
+    },
+    {
+      "page": 5,
+      "lines": [
+        "该我认的认：漏翻一分，",
+        "没喊停核对也是我的。"
+      ],
+      "scene_id": "A",
+      "scene": "记分台前。赭黄卫衣青年站直，一手按在自己胸口、一手掌心向外做暂停手势，神情诚恳；蓝衣女球手抱着球拍站在对面点头，翻页记分牌在两人之间的小桌上。两人双脚平贴木地板。",
+      "reader_gain": "责任范围说清：漏翻与未喊停都归自己，不扩大也不推卸。",
+      "next_reason": "认了之后，怎样改才算数？",
+      "deletion_cost": "删掉责任落点，诚实无着落。",
+      "protagonist_visible": true,
+      "props": [
+        "scoreboard",
+        "racket"
+      ]
+    },
+    {
+      "page": 6,
+      "lines": [
+        "不必轮流自责表态，",
+        "也不能一句“没事”带过。"
+      ],
+      "scene_id": "C",
+      "scene": "场边长椅。另一位志愿者安静坐在长椅上低头在一张小卡片上写字，不被催促；赭黄卫衣青年站在记分台旁认真逐张检查翻页卡片，神情专注。长椅与记分台都在木地板上，两人姿态自然。",
+      "reader_gain": "边界成立：不强迫当众表态，也不掩盖已造成的影响。",
+      "next_reason": "那改法具体是什么，管用吗？",
+      "deletion_cost": "删掉边界，判断变绝对。",
+      "protagonist_visible": true,
+      "props": [
+        "card",
+        "scoreboard"
+      ]
+    },
+    {
+      "page": 7,
+      "lines": [
+        "下一场照新办法：",
+        "喊分、复述、再翻牌，",
+        "比分对上了。"
+      ],
+      "scene_id": "B",
+      "scene": "羽毛球场边。蓝衣女球手站在球网边一手拢在嘴边喊分，赭黄卫衣青年坐在记分台后，一手翻动记分牌卡片、一手在记录夹板上打勾图形，抬头与她对视确认；球网另一侧球手举拍等待。",
+      "reader_gain": "改法写成可观察动作并在下一场实测对上。",
+      "next_reason": "这和原著有什么关系？",
+      "deletion_cost": "删掉改法与复评，反思停在表态。",
+      "protagonist_visible": true,
+      "props": [
+        "scoreboard",
+        "tally",
+        "net"
+      ]
+    },
+    {
+      "page": 8,
+      "lines": [
+        "读《整顿党的作风》：",
+        "分析错误要认真，",
+        "目的是改正，不是整人。"
+      ],
+      "scene_id": "C",
+      "scene": "场边长椅。赭黄卫衣青年坐在长椅上低头读一本无字封面的书，双手捧书、书页朝自己，双脚平贴木地板；长椅旁放着一支羽毛球拍和一颗羽毛球，背景是球网一角。",
+      "reader_gain": "原著意译归属与界线说清。",
+      "next_reason": "回到球场怎样收尾？",
+      "deletion_cost": "删掉失去来源界线说明。",
+      "protagonist_visible": true,
+      "props": [
+        "book",
+        "racket",
+        "shuttlecock"
+      ]
+    },
+    {
+      "page": 9,
+      "lines": [
+        "反思不比谁骂自己狠，",
+        "比谁把事实和改法说清。"
+      ],
+      "scene_id": "B",
+      "scene": "羽毛球场全景，气氛轻松。两位球手隔网握手，赭黄卫衣青年站在记分台旁微笑，一手扶着整齐的翻页记分牌、一手抱着记录夹板；蓝衣女球手向他竖起大拇指。全员双脚平贴木地板。",
+      "reader_gain": "末页兑现标题判断：看事实与改法，不比自责程度。",
+      "next_reason": "下次出错，先骂自己，还是先说清事实？",
+      "deletion_cost": "没有返场问题未闭合。",
+      "protagonist_visible": true,
+      "props": [
+        "scoreboard",
+        "tally",
+        "net"
+      ]
+    }
+  ],
+  "story_review": {
+    "status": "passed",
+    "manual_read": true,
+    "hook_candidates": [
+      {
+        "id": "A",
+        "lines": [
+          "我骂自己越狠，",
+          "越没人知道漏了哪一分。"
+        ],
+        "why": "自责与漏分同屏，读者立刻看到表态挤掉事实。"
+      },
+      {
+        "id": "B",
+        "lines": [
+          "检讨说得越重，",
+          "反思就越深吗？"
+        ],
+        "why": "提问直接但无现场载体。"
+      },
+      {
+        "id": "C",
+        "lines": [
+          "诚实不用靠",
+          "把自己说得更差。"
+        ],
+        "why": "判断先行少过程与人物。"
+      }
+    ],
+    "selected_hook_id": "A",
+    "beats": [
+      {
+        "page": 1,
+        "reader_gain": "自责升级与事实缺席同屏，问题具体成立。",
+        "next_reason": "到底漏了哪一分，发生了什么？",
+        "deletion_cost": "删掉失去具体问题与钩子。"
+      },
+      {
+        "page": 2,
+        "reader_gain": "人格句被换回可核对的具体行为。",
+        "next_reason": "这一分漏了，造成什么影响？",
+        "deletion_cost": "删掉核心转换，只剩情绪。"
+      },
+      {
+        "page": 3,
+        "reader_gain": "影响落到实处：多打一球确认，不含糊带过。",
+        "next_reason": "真是漏翻吗，会不会记错了人？",
+        "deletion_cost": "删掉影响，反思变空话。"
+      },
+      {
+        "page": 4,
+        "reader_gain": "允许对事实提出核对，结论来自记录而非情绪。",
+        "next_reason": "核对完了，责任到底算谁的？",
+        "deletion_cost": "删掉事实核对，判断无依据。"
+      },
+      {
+        "page": 5,
+        "reader_gain": "责任范围说清：漏翻与未喊停都归自己，不扩大也不推卸。",
+        "next_reason": "认了之后，怎样改才算数？",
+        "deletion_cost": "删掉责任落点，诚实无着落。"
+      },
+      {
+        "page": 6,
+        "reader_gain": "边界成立：不强迫当众表态，也不掩盖已造成的影响。",
+        "next_reason": "那改法具体是什么，管用吗？",
+        "deletion_cost": "删掉边界，判断变绝对。"
+      },
+      {
+        "page": 7,
+        "reader_gain": "改法写成可观察动作并在下一场实测对上。",
+        "next_reason": "这和原著有什么关系？",
+        "deletion_cost": "删掉改法与复评，反思停在表态。"
+      },
+      {
+        "page": 8,
+        "reader_gain": "原著意译归属与界线说清。",
+        "next_reason": "回到球场怎样收尾？",
+        "deletion_cost": "删掉失去来源界线说明。"
+      },
+      {
+        "page": 9,
+        "reader_gain": "末页兑现标题判断：看事实与改法，不比自责程度。",
+        "next_reason": "下次出错，先骂自己，还是先说清事实？",
+        "deletion_cost": "没有返场问题未闭合。"
+      }
+    ],
+    "depth_review": {
+      "default_belief": "检讨说得越重、把自己骂得越狠，反思就越深越诚实。",
+      "mechanism": "检讨说得越重，听众越只接收到情绪强度，事实、影响、责任范围与改法反而被挤掉，旁人还被迫跟着表态加码。诚实的自我检查换一种评价标准：把人格句换回具体行为，说清影响与自己负责的范围，允许拿记录核对，再把补救写成可观察的动作并在下一轮复评；不强迫当众公开私人经历，也不用一句没事掩盖真实影响。",
+      "evidence_chain": [
+        {
+          "pages": [
+            1,
+            2,
+            4
+          ],
+          "observation": "抱头自责时球手仍困惑漏了哪一分；指向半翻卡片说清第三局漏翻；记录纸核对确认是漏翻不是记错人。",
+          "inference": "情绪强度不提供事实，换回具体行为并核对才可判断。"
+        },
+        {
+          "pages": [
+            5,
+            6,
+            7
+          ],
+          "observation": "认下漏翻与未喊停；志愿者安静写卡不被催、记分牌逐张检查；下一场喊分复述翻牌比分对上。",
+          "inference": "以责任范围、边界与实测改法评价反思，而非羞辱程度。"
+        }
+      ],
+      "transfer_test": {
+        "different_context": "家里聚餐漏订座位。",
+        "application": "家里聚餐漏订座位时，不轮流自责谁更没用，而是说清漏订的是哪一桌、影响几个人、谁负责补订与提前确认，下次看是否再漏。"
+      },
+      "boundary": "不替当事人强迫公开私人经历，不用温和措辞掩盖真实伤害；组织整风语境不等于处理任何私人人际关系的直接命令。"
+    },
+    "page_budget": {
+      "page_count": 9,
+      "why_this_length": "自责挤掉事实、换回事实、影响、核对、责任范围、边界、改法实测、来源、返场兑现九页各承担一步。",
+      "merge_check": "影响与核对相邻但一个说后果、一个验事实，合并会混淆，保留。",
+      "expansion_check": "保留下一场实测页，避免反思只停在表态。"
+    }
+  },
+  "published": false,
+  "visual_world": {
+    "world_key": "community_badminton_scoreboard_missed_point",
+    "event_key": "self_blame_contest_vs_facts_and_fix",
+    "primary_setting": "社区体育馆羽毛球友谊赛记分台，翻页记分牌漏翻一分",
+    "core_props": [
+      "无字翻页记分牌半翻卡片",
+      "记录夹板无字横线勾选图形",
+      "羽毛球与球拍",
+      "球网",
+      "手写小卡片"
+    ],
+    "composition_signatures": [
+      "抱头自责球手困惑",
+      "指半翻卡片说事实",
+      "隔网重打一球",
+      "捧夹板核对记录",
+      "按胸口认责任",
+      "长椅安静写卡",
+      "喊分复述翻牌",
+      "长椅读书",
+      "隔网握手兑现"
+    ]
+  },
+  "series_id": "HXM-MAO-CARTOON-V1",
+  "character_id": "CHAR-XIAOHE-CARTOON-V1",
+  "narrative_mode": "multi_scene_explanatory_visual_metaphors",
+  "primary_source": {
+    "id": "S09",
+    "title": "整顿党的作风",
+    "url": "https://www.marxists.org/chinese/maozedong/marxist.org-chinese-mao-19420201.htm",
+    "volume": 3,
+    "date": "1942-02-01",
+    "locator": "反对错误与帮助改正的宗旨"
+  }
+}

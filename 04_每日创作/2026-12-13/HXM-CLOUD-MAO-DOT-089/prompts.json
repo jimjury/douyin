@@ -1,0 +1,195 @@
+{
+  "scope": "每页采用图真实提示词与参考记录；9页R001一次采用，无淘汰件。每次生图真实传入赭黄短身参考图。工具未返回 model/seed/task_id，留 null。",
+  "pages": [
+    {
+      "page": 1,
+      "tool": "media.image_gen",
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "prompt": "近方形构图，暖白纸底，细腻彩铅手绘插画，柔和纸纹。第一张参考图是主角人物身份与画风参考：同一位约3到3.5头身的短身青年，C形额卷黑色短发、圆眼、圆脸带腮红，穿赭黄色无帽无口袋卫衣和米白内领、深青色卷边长裤、米白低帮帆布鞋带深青鞋头；严格保持脸、发型、比例和服装，不要变成高个子或儿童，不要背包。人物全身入镜、双脚真实支撑地面、柔和落地阴影，手与物体真实接触，无悬浮物。画面中绝对不要出现任何文字、字母、数字、水印或联系方式，书本笔记本卡片上只有空白横线或简单图形。虚构公开阅读展廊长桌前：赭黄卫衣主角站着一手扶一本摊开的无字旧书、一手拿铅笔在笔记本上自信书写，头顶一个云朵形想象泡，泡里是三张现代办公椅围着一张小圆桌的简单图形（无人物）；桌上有三张图标卡。恰好一个主角、一本旧书、一本笔记本、三张图标卡，无文字无数字。",
+      "input_refs": [
+        {
+          "path": "09_系列/毛选解读_卡通青年/02_资产/人物/CHAR-XIAOHE-CARTOON-V1/reference.png",
+          "sha256": "ef04419f6c26081269bc72eb954b0fd40f24e4783cbc42e46c7b3e7d9794381f"
+        }
+      ],
+      "output_path": "raw/01.png",
+      "output_sha256": "d4772a5bc141554b6da37b40cebac59837052703f7f2c53816895a1bfca1b5d7",
+      "time": null,
+      "attempt": "R001",
+      "adopted": true,
+      "runs_file": "runs/R001-page01.webp",
+      "original_return_filename": "media-generation-3-3-5-c-0-cc313eb9-780a-47fa-8dd3-47a5ebd306de.webp"
+    },
+    {
+      "page": 2,
+      "tool": "media.image_gen",
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "prompt": "近方形构图，暖白纸底，细腻彩铅手绘插画，柔和纸纹。第一张参考图是主角人物身份与画风参考：同一位约3到3.5头身的短身青年，C形额卷黑色短发、圆眼、圆脸带腮红，穿赭黄色无帽无口袋卫衣和米白内领、深青色卷边长裤、米白低帮帆布鞋带深青鞋头；严格保持脸、发型、比例和服装，不要变成高个子或儿童，不要背包。人物全身入镜、双脚真实支撑地面、柔和落地阴影，手与物体真实接触，无悬浮物。画面中绝对不要出现任何文字、字母、数字、水印或联系方式，书本笔记本卡片上只有空白横线或简单图形。同一阅读长桌：主角停笔低头恍然，一手摊开；桌上两张同样形状的空白标签卡并排，左卡下方画现代办公椅小圆桌图标，右卡下方画三座分开的小山图标，两组图标明显不同。旧书与笔记本仍在桌上。恰好一个主角、两张标签卡、一本旧书、一本笔记本，无文字无数字。",
+      "input_refs": [
+        {
+          "path": "09_系列/毛选解读_卡通青年/02_资产/人物/CHAR-XIAOHE-CARTOON-V1/reference.png",
+          "sha256": "ef04419f6c26081269bc72eb954b0fd40f24e4783cbc42e46c7b3e7d9794381f"
+        }
+      ],
+      "output_path": "raw/02.png",
+      "output_sha256": "c2d2ecff10f8b7851b1b51333eeeeec6f82e2ecc39433f49c20a46c0c5af55fd",
+      "time": null,
+      "attempt": "R001",
+      "adopted": true,
+      "runs_file": "runs/R001-page02.webp",
+      "original_return_filename": "media-generation-3-3-5-c-0-4fedb2af-c574-47e7-b7a2-8b9966898169.webp"
+    },
+    {
+      "page": 3,
+      "tool": "media.image_gen",
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "prompt": "近方形构图，暖白纸底，细腻彩铅手绘插画，柔和纸纹。第一张参考图是主角人物身份与画风参考：同一位约3到3.5头身的短身青年，C形额卷黑色短发、圆眼、圆脸带腮红，穿赭黄色无帽无口袋卫衣和米白内领、深青色卷边长裤、米白低帮帆布鞋带深青鞋头；严格保持脸、发型、比例和服装，不要变成高个子或儿童，不要背包。人物全身入镜、双脚真实支撑地面、柔和落地阴影，手与物体真实接触，无悬浮物。画面中绝对不要出现任何文字、字母、数字、水印或联系方式，书本笔记本卡片上只有空白横线或简单图形。阅读展廊语境墙前：主角站着右手指向墙上一条横向时间轴线，轴上三个空白圆点各连一张图标卡，分别是太阳与月亮、山地地图、几个人形剪影图形；左手抱着笔记本。恰好一个主角、一条时间轴、三张图标卡、一本笔记本，无文字无数字。",
+      "input_refs": [
+        {
+          "path": "09_系列/毛选解读_卡通青年/02_资产/人物/CHAR-XIAOHE-CARTOON-V1/reference.png",
+          "sha256": "ef04419f6c26081269bc72eb954b0fd40f24e4783cbc42e46c7b3e7d9794381f"
+        }
+      ],
+      "output_path": "raw/03.png",
+      "output_sha256": "504fea13009c4646afe2fd074cbd678352db9f9e06d040078164d913efca2487",
+      "time": null,
+      "attempt": "R001",
+      "adopted": true,
+      "runs_file": "runs/R001-page03.webp",
+      "original_return_filename": "media-generation-3-3-5-c-0-ccdf350b-9964-46d5-a7dd-8952e83ca293.webp"
+    },
+    {
+      "page": 4,
+      "tool": "media.image_gen",
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "prompt": "近方形构图，暖白纸底，细腻彩铅手绘插画，柔和纸纹。第一张参考图是主角人物身份与画风参考：同一位约3到3.5头身的短身青年，C形额卷黑色短发、圆眼、圆脸带腮红，穿赭黄色无帽无口袋卫衣和米白内领、深青色卷边长裤、米白低帮帆布鞋带深青鞋头；严格保持脸、发型、比例和服装，不要变成高个子或儿童，不要背包。人物全身入镜、双脚真实支撑地面、柔和落地阴影，手与物体真实接触，无悬浮物。画面中绝对不要出现任何文字、字母、数字、水印或联系方式，书本笔记本卡片上只有空白横线或简单图形。山地沙盘模型桌旁：主角站着双手轻轻摆手摇头，面前沙盘上有三座分开的绿色小山模型；左上方一个小想象泡里现代办公椅围小圆桌的图形被一条斜线划掉。恰好一个主角、三座小山模型、一张沙盘桌，无文字无数字。",
+      "input_refs": [
+        {
+          "path": "09_系列/毛选解读_卡通青年/02_资产/人物/CHAR-XIAOHE-CARTOON-V1/reference.png",
+          "sha256": "ef04419f6c26081269bc72eb954b0fd40f24e4783cbc42e46c7b3e7d9794381f"
+        }
+      ],
+      "output_path": "raw/04.png",
+      "output_sha256": "0ea033d022d59f0b49f979775d1a227ac5f5930777ad4564cc308bae06f49c90",
+      "time": null,
+      "attempt": "R001",
+      "adopted": true,
+      "runs_file": "runs/R001-page04.webp",
+      "original_return_filename": "media-generation-3-3-5-c-0-0408fa33-cded-4ee3-a14e-e054b810788a.webp"
+    },
+    {
+      "page": 5,
+      "tool": "media.image_gen",
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "prompt": "近方形构图，暖白纸底，细腻彩铅手绘插画，柔和纸纹。第一张参考图是主角人物身份与画风参考：同一位约3到3.5头身的短身青年，C形额卷黑色短发、圆眼、圆脸带腮红，穿赭黄色无帽无口袋卫衣和米白内领、深青色卷边长裤、米白低帮帆布鞋带深青鞋头；严格保持脸、发型、比例和服装，不要变成高个子或儿童，不要背包。人物全身入镜、双脚真实支撑地面、柔和落地阴影，手与物体真实接触，无悬浮物。画面中绝对不要出现任何文字、字母、数字、水印或联系方式，书本笔记本卡片上只有空白横线或简单图形。同一山地沙盘近景：三座绿色小山模型被蓝色小河与弯路隔开，每座山顶有一面小旗，山与山之间是断开的虚线；主角站在沙盘桌旁，一手扶桌边、一手指向断开的虚线，表情认真。恰好一个主角、三座小山模型、三面小旗、一张沙盘桌，无文字无数字。",
+      "input_refs": [
+        {
+          "path": "09_系列/毛选解读_卡通青年/02_资产/人物/CHAR-XIAOHE-CARTOON-V1/reference.png",
+          "sha256": "ef04419f6c26081269bc72eb954b0fd40f24e4783cbc42e46c7b3e7d9794381f"
+        }
+      ],
+      "output_path": "raw/05.png",
+      "output_sha256": "c2151a1f02e8ef80b87a1ec4e42485cf6739451c96bc938fed3dca6fb3900972",
+      "time": null,
+      "attempt": "R001",
+      "adopted": true,
+      "runs_file": "runs/R001-page05.webp",
+      "original_return_filename": "media-generation-3-3-5-c-0-2b87ceda-a9f5-40d9-9ae5-2b2985073b5c.webp"
+    },
+    {
+      "page": 6,
+      "tool": "media.image_gen",
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "prompt": "近方形构图，暖白纸底，细腻彩铅手绘插画，柔和纸纹。第一张参考图是主角人物身份与画风参考：同一位约3到3.5头身的短身青年，C形额卷黑色短发、圆眼、圆脸带腮红，穿赭黄色无帽无口袋卫衣和米白内领、深青色卷边长裤、米白低帮帆布鞋带深青鞋头；严格保持脸、发型、比例和服装，不要变成高个子或儿童，不要背包。人物全身入镜、双脚真实支撑地面、柔和落地阴影，手与物体真实接触，无悬浮物。画面中绝对不要出现任何文字、字母、数字、水印或联系方式，书本笔记本卡片上只有空白横线或简单图形。语境墙前：主角站着双手依次指向墙上三张并排图标卡，第一张是弯曲脚印小路、第二张是山地地图定位针、第三张是扳手与书本图形；脚边放着笔记本。恰好一个主角、三张图标卡、一本笔记本，无文字无数字。",
+      "input_refs": [
+        {
+          "path": "09_系列/毛选解读_卡通青年/02_资产/人物/CHAR-XIAOHE-CARTOON-V1/reference.png",
+          "sha256": "ef04419f6c26081269bc72eb954b0fd40f24e4783cbc42e46c7b3e7d9794381f"
+        }
+      ],
+      "output_path": "raw/06.png",
+      "output_sha256": "4826f05fc385073f1fe012ff1672bfcb7bd42dcc3e0910a0fe02a5f6d092323a",
+      "time": null,
+      "attempt": "R001",
+      "adopted": true,
+      "runs_file": "runs/R001-page06.webp",
+      "original_return_filename": "media-generation-3-3-5-c-0-1a681047-8318-4249-9b90-90f81faa541b.webp"
+    },
+    {
+      "page": 7,
+      "tool": "media.image_gen",
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "prompt": "近方形构图，暖白纸底，细腻彩铅手绘插画，柔和纸纹。第一张参考图是主角人物身份与画风参考：同一位约3到3.5头身的短身青年，C形额卷黑色短发、圆眼、圆脸带腮红，穿赭黄色无帽无口袋卫衣和米白内领、深青色卷边长裤、米白低帮帆布鞋带深青鞋头；严格保持脸、发型、比例和服装，不要变成高个子或儿童，不要背包。人物全身入镜、双脚真实支撑地面、柔和落地阴影，手与物体真实接触，无悬浮物。画面中绝对不要出现任何文字、字母、数字、水印或联系方式，书本笔记本卡片上只有空白横线或简单图形。阅读长桌上并排两个独立相框式小窗：左窗里三座分开的小山模型图形，右窗里两张现代办公桌图形，中间立着一块竖直隔板；主角站在桌后一手扶隔板、一手摊开示意分开看。恰好一个主角、两个小窗、一块隔板、一张长桌，无文字无数字。",
+      "input_refs": [
+        {
+          "path": "09_系列/毛选解读_卡通青年/02_资产/人物/CHAR-XIAOHE-CARTOON-V1/reference.png",
+          "sha256": "ef04419f6c26081269bc72eb954b0fd40f24e4783cbc42e46c7b3e7d9794381f"
+        }
+      ],
+      "output_path": "raw/07.png",
+      "output_sha256": "3b9d21bf893b89cbcb6d61c5c5dcf2cfdc363b479e99ba90119880c48e789a1d",
+      "time": null,
+      "attempt": "R001",
+      "adopted": true,
+      "runs_file": "runs/R001-page07.webp",
+      "original_return_filename": "media-generation-3-3-5-c-0-26edb466-9ae9-4d3a-8b9d-f72c9a3dc3da.webp"
+    },
+    {
+      "page": 8,
+      "tool": "media.image_gen",
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "prompt": "近方形构图，暖白纸底，细腻彩铅手绘插画，柔和纸纹。第一张参考图是主角人物身份与画风参考：同一位约3到3.5头身的短身青年，C形额卷黑色短发、圆眼、圆脸带腮红，穿赭黄色无帽无口袋卫衣和米白内领、深青色卷边长裤、米白低帮帆布鞋带深青鞋头；严格保持脸、发型、比例和服装，不要变成高个子或儿童，不要背包。人物全身入镜、双脚真实支撑地面、柔和落地阴影，手与物体真实接触，无悬浮物。画面中绝对不要出现任何文字、字母、数字、水印或联系方式，书本笔记本卡片上只有空白横线或简单图形。另一人物为约3到3.5头身短身卡通，与主角明显不同：现代同事深蓝色短发、米白色毛衣、灰色长裤，坐姿双脚落地。现代应用小窗场景：两张办公桌隔着一条走道，主角站在走道里侧身朝向对面一位坐着的短身同事（深蓝短发、米白毛衣），一手摊开作询问手势，头顶一个空白对话泡里只有一个问号形图形；同事抬头回应。恰好两个人、两张办公桌、两把椅子，无文字无数字。",
+      "input_refs": [
+        {
+          "path": "09_系列/毛选解读_卡通青年/02_资产/人物/CHAR-XIAOHE-CARTOON-V1/reference.png",
+          "sha256": "ef04419f6c26081269bc72eb954b0fd40f24e4783cbc42e46c7b3e7d9794381f"
+        }
+      ],
+      "output_path": "raw/08.png",
+      "output_sha256": "17a068e00100b5d4b689dcafb5c52eaefed44eb6b21615730e5c570c56e65908",
+      "time": null,
+      "attempt": "R001",
+      "adopted": true,
+      "runs_file": "runs/R001-page08.webp",
+      "original_return_filename": "media-generation-3-3-5-c-3-3-5-0-e64e943f-93d3-4b19-9cc6-9a7b40f24219.webp"
+    },
+    {
+      "page": 9,
+      "tool": "media.image_gen",
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "prompt": "近方形构图，暖白纸底，细腻彩铅手绘插画，柔和纸纹。第一张参考图是主角人物身份与画风参考：同一位约3到3.5头身的短身青年，C形额卷黑色短发、圆眼、圆脸带腮红，穿赭黄色无帽无口袋卫衣和米白内领、深青色卷边长裤、米白低帮帆布鞋带深青鞋头；严格保持脸、发型、比例和服装，不要变成高个子或儿童，不要背包。人物全身入镜、双脚真实支撑地面、柔和落地阴影，手与物体真实接触，无悬浮物。画面中绝对不要出现任何文字、字母、数字、水印或联系方式，书本笔记本卡片上只有空白横线或简单图形。回到阅读展廊长桌：主角站着一手拿铅笔停在摊开的笔记本页边、另一手竖起大拇指微笑，笔记本页面分成左右两栏，左栏画三座小山图标、右栏画两张办公桌图标，中间一条竖线；旧书合放在旁，三张图标卡整齐排在桌边。恰好一个主角、一本笔记本、一本旧书、三张图标卡，无文字无数字。",
+      "input_refs": [
+        {
+          "path": "09_系列/毛选解读_卡通青年/02_资产/人物/CHAR-XIAOHE-CARTOON-V1/reference.png",
+          "sha256": "ef04419f6c26081269bc72eb954b0fd40f24e4783cbc42e46c7b3e7d9794381f"
+        }
+      ],
+      "output_path": "raw/09.png",
+      "output_sha256": "274a62c80259f7f32ef5d0f165864afbe074dc861be15e7f07cfc8f8deb73484",
+      "time": null,
+      "attempt": "R001",
+      "adopted": true,
+      "runs_file": "runs/R001-page09.webp",
+      "original_return_filename": "media-generation-3-3-5-c-0-15a1dab3-85ae-41fc-a795-d7b3af20e676.webp"
+    }
+  ],
+  "rejected": []
+}

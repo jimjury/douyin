@@ -1,0 +1,215 @@
+{
+  "scope": "每页采用raw对应一条；runs图片用短标准名R001-pageXX.webp，original_return_filename记录工具原始返回长文件名对应关系；本期10页首版全部采用，无淘汰件。",
+  "pages": [
+    {
+      "page": 1,
+      "tool": "media.image_gen",
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "prompt": "近方形构图，暖白纸底，细腻彩铅手绘插画，柔和纸纹。第一张参考图是主角人物身份与画风参考：同一位约3到3.5头身的短身青年，C形额卷黑色短发、圆眼、圆脸带腮红，穿赭黄色无帽无口袋卫衣和米白内领、深绿色卷边长裤、白色低帮鞋带青绿色鞋头；严格保持他的脸、发型、身材比例和服装配色，不要变成高个子或儿童，不要背包。所有人物身体完整入镜、双脚平贴地面，带柔和落地阴影；手与物体真实接触；不要悬浮物。画面中绝对不要出现任何文字、字母、数字、伪文字、水印、标志；纸面卡片全部无字，只有简单图形色块。\n\n场景：小区自行车互助维修棚前，遮阳棚和工作长桌。赭黄卫衣青年抱着记录夹板站在中央，表情为难；左边女志愿者竖大拇指庆祝，右边男志愿者双手抱头沮丧；身后一排修好的自行车，右侧一辆蓝色自行车单独停着。全员双脚完整平贴地面。",
+      "input_refs": [
+        {
+          "path": "09_系列/毛选解读_卡通青年/02_资产/人物/CHAR-XIAOHE-CARTOON-V1/reference.png",
+          "sha256": "ef04419f6c26081269bc72eb954b0fd40f24e4783cbc42e46c7b3e7d9794381f"
+        }
+      ],
+      "output_path": "raw/01.png",
+      "output_sha256": "af4799bb36990040f36248bf156495451d0cf6cb71b664994ec998c19f12064c",
+      "runs_file": "runs/R001-page01.webp",
+      "original_return_filename": "media-generation-3-3-5-c-0-cab3e91e-6e20-459b-be02-63262b5e749e.webp",
+      "time": null,
+      "attempt": "R001",
+      "adopted": true
+    },
+    {
+      "page": 2,
+      "tool": "media.image_gen",
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "prompt": "近方形构图，暖白纸底，细腻彩铅手绘插画，柔和纸纹。第一张参考图是主角人物身份与画风参考：同一位约3到3.5头身的短身青年，C形额卷黑色短发、圆眼、圆脸带腮红，穿赭黄色无帽无口袋卫衣和米白内领、深绿色卷边长裤、白色低帮鞋带青绿色鞋头；严格保持他的脸、发型、身材比例和服装配色，不要变成高个子或儿童，不要背包。所有人物身体完整入镜、双脚平贴地面，带柔和落地阴影；手与物体真实接触；不要悬浮物。画面中绝对不要出现任何文字、字母、数字、伪文字、水印、标志；纸面卡片全部无字，只有简单图形色块。\n\n场景：小区自行车维修棚前，工作长桌横在中间。左边女志愿者双手高举一张只画着简单笑脸图形的无字大牌，右边男志愿者低头双手举着一张只画着简单哭脸图形的无字大牌，两人隔桌对峙；赭黄卫衣青年站在中间抬起双手劝停；桌上有无字彩色记录卡片和红色零件盒，背景停着自行车。全员双脚完整平贴地面。",
+      "input_refs": [
+        {
+          "path": "09_系列/毛选解读_卡通青年/02_资产/人物/CHAR-XIAOHE-CARTOON-V1/reference.png",
+          "sha256": "ef04419f6c26081269bc72eb954b0fd40f24e4783cbc42e46c7b3e7d9794381f"
+        }
+      ],
+      "output_path": "raw/02.png",
+      "output_sha256": "e8fb56cba54607c45db43ce35c20ce9468aae15c961cfd8057e618d76bd96a58",
+      "runs_file": "runs/R001-page02.webp",
+      "original_return_filename": "media-generation-3-3-5-c-0-a3c63b0b-9717-43f1-ae28-f0f2bc13be2b.webp",
+      "time": null,
+      "attempt": "R001",
+      "adopted": true
+    },
+    {
+      "page": 3,
+      "tool": "media.image_gen",
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "prompt": "近方形构图，暖白纸底，细腻彩铅手绘插画，柔和纸纹。第一张参考图是主角人物身份与画风参考：同一位约3到3.5头身的短身青年，C形额卷黑色短发、圆眼、圆脸带腮红，穿赭黄色无帽无口袋卫衣和米白内领、深绿色卷边长裤、白色低帮鞋带青绿色鞋头；严格保持他的脸、发型、身材比例和服装配色，不要变成高个子或儿童，不要背包。所有人物身体完整入镜、双脚平贴地面，带柔和落地阴影；手与物体真实接触；不要悬浮物。画面中绝对不要出现任何文字、字母、数字、伪文字、水印、标志；纸面卡片全部无字，只有简单图形色块。\n\n场景：维修棚工作长桌边，略俯视。赭黄卫衣青年站在长桌后，把无字彩色记录卡片在桌面上分成三堆摆开，右手正放下一张卡片，左手扶着桌沿，低头专注；一男一女两位志愿者站在桌两侧俯身看卡片；桌角放着红色零件盒和记录夹板，背景有自行车。三人双脚完整平贴地面。",
+      "input_refs": [
+        {
+          "path": "09_系列/毛选解读_卡通青年/02_资产/人物/CHAR-XIAOHE-CARTOON-V1/reference.png",
+          "sha256": "ef04419f6c26081269bc72eb954b0fd40f24e4783cbc42e46c7b3e7d9794381f"
+        }
+      ],
+      "output_path": "raw/03.png",
+      "output_sha256": "c07a0c7cc4f51d5ee58ff36c8fbbe50b6aa33563006681dc4b70f90eddba51b6",
+      "runs_file": "runs/R001-page03.webp",
+      "original_return_filename": "media-generation-3-3-5-c-0-abaf3261-f806-4fe0-b267-2cdb276f9e8f.webp",
+      "time": null,
+      "attempt": "R001",
+      "adopted": true
+    },
+    {
+      "page": 4,
+      "tool": "media.image_gen",
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "prompt": "近方形构图，暖白纸底，细腻彩铅手绘插画，柔和纸纹。第一张参考图是主角人物身份与画风参考：同一位约3到3.5头身的短身青年，C形额卷黑色短发、圆眼、圆脸带腮红，穿赭黄色无帽无口袋卫衣和米白内领、深绿色卷边长裤、白色低帮鞋带青绿色鞋头；严格保持他的脸、发型、身材比例和服装配色，不要变成高个子或儿童，不要背包。所有人物身体完整入镜、带柔和落地阴影；手与物体真实接触；不要悬浮物。画面中绝对不要出现任何文字、字母、数字、伪文字、水印、标志；纸面卡片全部无字，只有简单图形色块。\n\n场景：维修棚内教学区。赭黄卫衣青年蹲在一辆倒置的自行车旁，双脚掌落地，双手拿着补胎工具示范修补轮胎；一位居民蹲在旁边双手扶膝认真学；另一位居民站在右侧推着修好的自行车微笑准备离开，双脚平贴地面；背景停着几辆修好的自行车。",
+      "input_refs": [
+        {
+          "path": "09_系列/毛选解读_卡通青年/02_资产/人物/CHAR-XIAOHE-CARTOON-V1/reference.png",
+          "sha256": "ef04419f6c26081269bc72eb954b0fd40f24e4783cbc42e46c7b3e7d9794381f"
+        }
+      ],
+      "output_path": "raw/04.png",
+      "output_sha256": "081e2ebb4185470fee6e4fc49374bf5784566399c2795b8d39b0d36a75b78da3",
+      "runs_file": "runs/R001-page04.webp",
+      "original_return_filename": "media-generation-3-3-5-c-0-630ed029-9c1d-4b29-bb5f-0e7c9e2df43d.webp",
+      "time": null,
+      "attempt": "R001",
+      "adopted": true
+    },
+    {
+      "page": 5,
+      "tool": "media.image_gen",
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "prompt": "近方形构图，暖白纸底，细腻彩铅手绘插画，柔和纸纹。第一张参考图是主角人物身份与画风参考：同一位约3到3.5头身的短身青年，C形额卷黑色短发、圆眼、圆脸带腮红，穿赭黄色无帽无口袋卫衣和米白内领、深绿色卷边长裤、白色低帮鞋带青绿色鞋头；严格保持他的脸、发型、身材比例和服装配色，不要变成高个子或儿童，不要背包。所有人物身体完整入镜、双脚平贴地面，带柔和落地阴影；手与物体真实接触；不要悬浮物。画面中绝对不要出现任何文字、字母、数字、伪文字、水印、标志；纸面卡片全部无字，只有简单图形色块。\n\n场景：小区自行车维修棚前。赭黄卫衣青年双手捧着一个空了的红色零件盒，盒里只剩一两颗小螺丝，神情歉意地看着前方；一位居民双手推着一辆蓝色自行车转身离开，侧脸失望；另一位居民站在旁边摊开双手。蓝色自行车两轮落地，全员双脚完整平贴地面。",
+      "input_refs": [
+        {
+          "path": "09_系列/毛选解读_卡通青年/02_资产/人物/CHAR-XIAOHE-CARTOON-V1/reference.png",
+          "sha256": "ef04419f6c26081269bc72eb954b0fd40f24e4783cbc42e46c7b3e7d9794381f"
+        }
+      ],
+      "output_path": "raw/05.png",
+      "output_sha256": "cae7b0bfa44f6258bb9abe36abed9c564329f4bc69fa55811658894e2a5edada",
+      "runs_file": "runs/R001-page05.webp",
+      "original_return_filename": "media-generation-3-3-5-c-0-64cd41b7-fde0-426b-93e4-06d7a008c862.webp",
+      "time": null,
+      "attempt": "R001",
+      "adopted": true
+    },
+    {
+      "page": 6,
+      "tool": "media.image_gen",
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "prompt": "近方形构图，暖白纸底，细腻彩铅手绘插画，柔和纸纹。第一张参考图是主角人物身份与画风参考：同一位约3到3.5头身的短身青年，C形额卷黑色短发、圆眼、圆脸带腮红，穿赭黄色无帽无口袋卫衣和米白内领、深绿色卷边长裤、白色低帮鞋带青绿色鞋头；严格保持他的脸、发型、身材比例和服装配色，不要变成高个子或儿童，不要背包。所有人物身体完整入镜、双脚平贴地面，带柔和落地阴影；手与物体真实接触；不要悬浮物。画面中绝对不要出现任何文字、字母、数字、伪文字、水印、标志；纸面卡片全部无字，只有简单图形色块。\n\n场景：维修棚工作长桌后立着一块大板，板上无字彩色卡片整齐分左右两列。赭黄卫衣青年站在板前，右手正把一张卡片贴到右列，左手拿着另一张卡片，抬头看板；女志愿者站在旁边双手递来一张卡片；桌上有工具和无字圆形牌子。两人双脚完整平贴地面。",
+      "input_refs": [
+        {
+          "path": "09_系列/毛选解读_卡通青年/02_资产/人物/CHAR-XIAOHE-CARTOON-V1/reference.png",
+          "sha256": "ef04419f6c26081269bc72eb954b0fd40f24e4783cbc42e46c7b3e7d9794381f"
+        }
+      ],
+      "output_path": "raw/06.png",
+      "output_sha256": "c354d7e5129e760eb4a90a091c67112c069a10aab73485136439d983e2e97193",
+      "runs_file": "runs/R001-page06.webp",
+      "original_return_filename": "media-generation-3-3-5-c-0-867ad465-6f43-47da-be2b-cc70bcb73724.webp",
+      "time": null,
+      "attempt": "R001",
+      "adopted": true
+    },
+    {
+      "page": 7,
+      "tool": "media.image_gen",
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "prompt": "近方形构图，暖白纸底，细腻彩铅手绘插画，柔和纸纹。第一张参考图是主角人物身份与画风参考：同一位约3到3.5头身的短身青年，C形额卷黑色短发、圆眼、圆脸带腮红，穿赭黄色无帽无口袋卫衣和米白内领、深绿色卷边长裤、白色低帮鞋带青绿色鞋头；严格保持他的脸、发型、身材比例和服装配色，不要变成高个子或儿童，不要背包。所有人物身体完整入镜、双脚平贴地面，带柔和落地阴影；手与物体真实接触；不要悬浮物。画面中绝对不要出现任何文字、字母、数字、伪文字、水印、标志；纸面卡片全部无字，只有简单图形色块。\n\n场景：小区自行车维修棚前。赭黄卫衣青年神情认真，右手把一张无字彩色卡片递给一位居民，左手扶着居民身边的蓝色自行车车把；居民双手接过卡片，神情缓和；身后一排修好的自行车。两人双脚完整平贴地面，蓝色自行车两轮落地。",
+      "input_refs": [
+        {
+          "path": "09_系列/毛选解读_卡通青年/02_资产/人物/CHAR-XIAOHE-CARTOON-V1/reference.png",
+          "sha256": "ef04419f6c26081269bc72eb954b0fd40f24e4783cbc42e46c7b3e7d9794381f"
+        }
+      ],
+      "output_path": "raw/07.png",
+      "output_sha256": "d9f9cb18dbaa635c11095da4ee6abb23962cab73babb6d22f7d21149f2dcdce2",
+      "runs_file": "runs/R001-page07.webp",
+      "original_return_filename": "media-generation-3-3-5-c-0-c08a7a7b-46f7-4eba-a27f-d6d8b9e4fcab.webp",
+      "time": null,
+      "attempt": "R001",
+      "adopted": true
+    },
+    {
+      "page": 8,
+      "tool": "media.image_gen",
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "prompt": "近方形构图，暖白纸底，细腻彩铅手绘插画，柔和纸纹。第一张参考图是主角人物身份与画风参考：同一位约3到3.5头身的短身青年，C形额卷黑色短发、圆眼、圆脸带腮红，穿赭黄色无帽无口袋卫衣和米白内领、深绿色卷边长裤、白色低帮鞋带青绿色鞋头；严格保持他的脸、发型、身材比例和服装配色，不要变成高个子或儿童，不要背包。所有人物身体完整入镜、双脚平贴地面，带柔和落地阴影；手与物体真实接触；不要悬浮物。画面中绝对不要出现任何文字、字母、数字、伪文字、水印、标志；纸面卡片全部无字，只有简单图形色块。\n\n场景：维修棚工作长桌边准备下一次活动。桌上红色零件盒装满小零件，一串无字圆形牌子整齐排开；赭黄卫衣青年站在桌后，左手抱记录夹板，右手拿笔在纸上勾选；女志愿者把无字彩色卡片放进盒子，男志愿者双手捧着一摞圆形牌子。三人双脚完整平贴地面，背景停着自行车。",
+      "input_refs": [
+        {
+          "path": "09_系列/毛选解读_卡通青年/02_资产/人物/CHAR-XIAOHE-CARTOON-V1/reference.png",
+          "sha256": "ef04419f6c26081269bc72eb954b0fd40f24e4783cbc42e46c7b3e7d9794381f"
+        }
+      ],
+      "output_path": "raw/08.png",
+      "output_sha256": "eb47c1d46c4646b32dd31a97894ab079e618bb630a659f84b4da37cbc51da952",
+      "runs_file": "runs/R001-page08.webp",
+      "original_return_filename": "media-generation-3-3-5-c-0-bdce6cba-f5ef-4692-aa9c-b2caf3cefcf8.webp",
+      "time": null,
+      "attempt": "R001",
+      "adopted": true
+    },
+    {
+      "page": 9,
+      "tool": "media.image_gen",
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "prompt": "近方形构图，暖白纸底，细腻彩铅手绘插画，柔和纸纹。第一张参考图是主角人物身份与画风参考：同一位约3到3.5头身的短身青年，C形额卷黑色短发、圆眼、圆脸带腮红，穿赭黄色无帽无口袋卫衣和米白内领、深绿色卷边长裤、白色低帮鞋带青绿色鞋头；严格保持他的脸、发型、身材比例和服装配色，不要变成高个子或儿童，不要背包。人物身体完整入镜、带柔和落地阴影；手与物体真实接触；不要悬浮物。画面中绝对不要出现任何文字、字母、数字、伪文字、水印、标志；书页和卡片全部无字，只有简单图形色块。\n\n场景：维修棚边安静角。赭黄卫衣青年坐在一张折叠椅上，椅面承重、双脚平贴地面，双手捧着一本无字封面书低头阅读，书页朝向他自己；身旁立着一块贴有左右两列无字彩色卡片的板，一辆蓝色自行车停在另一边。",
+      "input_refs": [
+        {
+          "path": "09_系列/毛选解读_卡通青年/02_资产/人物/CHAR-XIAOHE-CARTOON-V1/reference.png",
+          "sha256": "ef04419f6c26081269bc72eb954b0fd40f24e4783cbc42e46c7b3e7d9794381f"
+        }
+      ],
+      "output_path": "raw/09.png",
+      "output_sha256": "f00ad0cdd0722d924e5b0fcb69184b44e54c0758d1157357217e4ce2e30eaee4",
+      "runs_file": "runs/R001-page09.webp",
+      "original_return_filename": "media-generation-3-3-5-c-0-d44b3da3-1fb9-49a2-a93a-5cf0c8fc825b.webp",
+      "time": null,
+      "attempt": "R001",
+      "adopted": true
+    },
+    {
+      "page": 10,
+      "tool": "media.image_gen",
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "prompt": "近方形构图，暖白纸底，细腻彩铅手绘插画，柔和纸纹。第一张参考图是主角人物身份与画风参考：同一位约3到3.5头身的短身青年，C形额卷黑色短发、圆眼、圆脸带腮红，穿赭黄色无帽无口袋卫衣和米白内领、深绿色卷边长裤、白色低帮鞋带青绿色鞋头；严格保持他的脸、发型、身材比例和服装配色，不要变成高个子或儿童，不要背包。所有人物身体完整入镜、带柔和落地阴影；手与物体真实接触；不要悬浮物。画面中绝对不要出现任何文字、字母、数字、伪文字、水印、标志；纸面卡片全部无字，只有简单图形色块。\n\n场景：下一次自行车维修日，小区维修棚前气氛明亮。一位居民骑在一辆修好的蓝色自行车上，双手扶车把、双脚踩脚踏，微笑回头挥手；赭黄卫衣青年站在工作长桌边挥手回应，双脚平贴地面；桌上立着贴有两列无字彩色卡片的板，摆着无字圆形牌子和装满零件的红色零件盒；背景几位居民推着自行车有序排队。",
+      "input_refs": [
+        {
+          "path": "09_系列/毛选解读_卡通青年/02_资产/人物/CHAR-XIAOHE-CARTOON-V1/reference.png",
+          "sha256": "ef04419f6c26081269bc72eb954b0fd40f24e4783cbc42e46c7b3e7d9794381f"
+        }
+      ],
+      "output_path": "raw/10.png",
+      "output_sha256": "636b1fc44c8ab35b5072fa398de9fe40f32b05f6c971dcb1f4a02baef4555900",
+      "runs_file": "runs/R001-page10.webp",
+      "original_return_filename": "media-generation-3-3-5-c-0-b7eed1ca-f2b8-412a-8b92-30ad73ebc3a0.webp",
+      "time": null,
+      "attempt": "R001",
+      "adopted": true
+    }
+  ]
+}

@@ -1,0 +1,208 @@
+{
+  "note": "MAO-DOT-024 第1-4页 raw 生图，每页1次共4次 media.image_gen；工具返回 webp 原件保留在 runs/，采用图转 PNG 存 raw/01.png..04.png；逐张实看，偏差如实记录未返修。 续：第5-8页 raw 生图，每页1次共4次 media.image_gen，每次真实传入人物参考 reference.png 与 raw/01.png 连续性参考；工具返回 webp 原件保留在 runs/，采用图转 PNG 存 raw/05.png..08.png；逐张实看，偏差如实记录未返修。 续：第9页 raw 生图，1次 media.image_gen，真实传入人物参考 reference.png 与 raw/01.png 连续性参考；工具返回 webp 原件保留在 runs/（media-generation-warm-white-paper-background-co-0-665ae27b-e7d7-4c7a-b56a-0bff476e180d.webp），采用图转 PNG 存 raw/09.png；逐张实看，偏差如实记录未返修。",
+  "pages": [
+    {
+      "page": 1,
+      "attempt": "R001",
+      "adopted": true,
+      "tool": "media.image_gen",
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "prompt": "Warm white paper background, colored-pencil texture, near-square composition, no text, no letters, no numbers, no pseudo-writing, no watermark. Graphic symbols such as exclamation marks, question marks, eyes, arrows and stars are allowed, but do not write any words.\n\nUse the first attached image as the exact character identity and art-style reference: a short chibi cartoon young man, 3 to 3.5 heads tall, wearing an ochre-yellow hoodie, dark green cuffed pants, white shoes with teal toe caps. Keep his face, hairstyle and outfit exactly consistent with the reference. Do not use any teal-green outer-shirt character from another series.\n\nPage 1, wide establishing shot in a coral-colored reading corner: the young man stands beside a round table, both feet flat on the floor. On the table is a proposal draft paper covered only with many red exclamation-mark graphic symbols, no writing. He leans with both hands pressed on the table, expression firm and stubborn: eyebrows pressed down, mouth tightly closed. A lit yellow desk lamp glows on the table, and beside it lies another blank proposal draft with empty white space, no marks. Coral reading corner, round table, warm cozy light. Hands anatomically correct with five fingers each, no extra fingers, no deformity, nothing floating.",
+      "input_refs": [
+        {
+          "path": "09_系列/毛选解读_卡通青年/02_资产/人物/CHAR-XIAOHE-CARTOON-V1/reference.png",
+          "sha256": "ef04419f6c26081269bc72eb954b0fd40f24e4783cbc42e46c7b3e7d9794381f"
+        }
+      ],
+      "output_path": "raw/01.png",
+      "output_sha256": "57f7bbf004bb84e3c827fa7b3e382788ff4db1207e7707d05842dad4b1ff4c82",
+      "observation": "实看：赭黄卫衣、深绿卷边裤、白鞋青鞋头短身青年站圆桌旁，双手撑桌、眉下压嘴紧闭表情强硬，双脚平贴地面；桌上稿纸满红色惊叹图形、另一份留白稿在旁、黄色台灯亮、珊瑚色阅读角全景。无文字/伪字/水印，未见多指畸形悬空。偏差：无明显偏差；背景书架书脊为色块无字。"
+    },
+    {
+      "page": 2,
+      "attempt": "R001",
+      "adopted": true,
+      "tool": "media.image_gen",
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "prompt": "Warm white paper background, colored-pencil texture, near-square composition, no text, no letters, no numbers, no pseudo-writing, no watermark. Graphic symbols such as exclamation marks, question marks, eyes, arrows and stars are allowed, but do not write any words.\n\nUse the first attached image as the exact character identity and art-style reference for the main young man: a short chibi cartoon young man, 3 to 3.5 heads tall, wearing an ochre-yellow hoodie, dark green cuffed pants, white shoes with teal toe caps. Keep his face, hairstyle and outfit exactly consistent. Do not use any teal-green outer-shirt character from another series. Use the second attached image only as scene continuity reference for the same coral-colored reading corner, round table, lit yellow desk lamp and proposal drafts.\n\nPage 2: the same coral reading corner with round table and yellow desk lamp. A friend with short brown hair, teal-green sweater and grey pants sits on a chair on the opposite side of the table, raising one hand as if wanting to ask a question, with a hurt, aggrieved expression. The main young man in the ochre-yellow hoodie turns toward the friend and waves one hand in a stopping gesture. The proposal draft paper with red exclamation-mark graphic symbols lies in the middle of the table, no writing on it. Both characters' chair legs and both feet rest firmly on the floor, nothing floating. Their eyes meet each other. Hands anatomically correct with five fingers each, no extra fingers, no deformity.",
+      "input_refs": [
+        {
+          "path": "09_系列/毛选解读_卡通青年/02_资产/人物/CHAR-XIAOHE-CARTOON-V1/reference.png",
+          "sha256": "ef04419f6c26081269bc72eb954b0fd40f24e4783cbc42e46c7b3e7d9794381f"
+        },
+        {
+          "path": "04_每日创作/2026-12-13/HXM-CLOUD-MAO-DOT-024/raw/01.png",
+          "sha256": "57f7bbf004bb84e3c827fa7b3e382788ff4db1207e7707d05842dad4b1ff4c82"
+        }
+      ],
+      "output_path": "raw/02.png",
+      "output_sha256": "0c724d3927f557559ebe9339e3e47ce2b8593955afebd347f52af85fab95baa3",
+      "observation": "实看：朋友棕色短发青绿毛衣灰裤坐桌对面举手、表情委屈，主角赭黄卫衣转身摆手制止，两人视线相对，稿纸在桌中带红色惊叹图形，台灯亮。无文字/伪字，未见多指畸形。偏差：主角为站立而非坐椅（其双脚平贴地面、朋友椅腿落地、朋友双脚基本落地但一脚部分被桌椅遮挡）；桌上另有一份留白稿。"
+    },
+    {
+      "page": 3,
+      "attempt": "R001",
+      "adopted": true,
+      "tool": "media.image_gen",
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "prompt": "Warm white paper background, colored-pencil texture, near-square composition, no text, no letters, no numbers, no pseudo-writing, no watermark. Graphic symbols such as exclamation marks, question marks, eyes, arrows and stars are allowed, but do not write any words.\n\nUse the first attached image only as art-style reference for colored-pencil texture and palette; do NOT draw any person or character in this image. Use the second attached image only as scene continuity reference for the coral-colored reading corner table; do NOT draw any person or character.\n\nPage 3, top-down overhead view of a tabletop only, no people, no hands, no characters: on a coral-colored table surface / tablecloth, a card with a large question-mark graphic symbol lies beside two separate cards: one fact card with a large eye graphic symbol, and one inference card with a large arrow graphic symbol. The eye card and arrow card are clearly separated from each other with a gap. The question-mark card is half-flipped over, its blank back side facing up on one half, no marks on the back. Only these three graphic-symbol cards on the coral tabletop, clean composition, nothing floating, soft shadows under cards.",
+      "input_refs": [
+        {
+          "path": "09_系列/毛选解读_卡通青年/02_资产/人物/CHAR-XIAOHE-CARTOON-V1/reference.png",
+          "sha256": "ef04419f6c26081269bc72eb954b0fd40f24e4783cbc42e46c7b3e7d9794381f"
+        },
+        {
+          "path": "04_每日创作/2026-12-13/HXM-CLOUD-MAO-DOT-024/raw/01.png",
+          "sha256": "57f7bbf004bb84e3c827fa7b3e382788ff4db1207e7707d05842dad4b1ff4c82"
+        }
+      ],
+      "output_path": "raw/03.png",
+      "output_sha256": "a8a47f1c5884a39a6e0ee543bb064af7719c66c1b97d001f2f13740837483815",
+      "observation": "实看：俯拍珊瑚色桌面无人物无手；问号卡在上、半翻折且上半空白背面朝上，眼睛事实卡左下与箭头推断卡右下分开有间距。无文字/伪字/水印，无悬空。偏差：问号卡呈对折卡形态而非单卡半翻，眼睛较写实带睫毛，与第4页简笔眼睛风格略不一致。"
+    },
+    {
+      "page": 4,
+      "attempt": "R001",
+      "adopted": true,
+      "tool": "media.image_gen",
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "prompt": "Warm white paper background, colored-pencil texture, near-square composition, no text, no letters, no numbers, no pseudo-writing, no watermark. Graphic symbols such as exclamation marks, question marks, eyes, arrows and stars are allowed, but do not write any words.\n\nUse the first attached image only as art-style reference for colored-pencil texture and palette; do NOT draw any person or character in this image. Use the second attached image only as scene continuity reference for the coral-colored reading corner table; do NOT draw any person or character.\n\nPage 4, top-down overhead view of a tabletop only, no people, no hands, no characters: on a coral-colored table surface, a fact card with a large eye graphic symbol on the left, an inference card with a large arrow graphic symbol on the right, and one thin straight line connecting the two cards in the middle between them. A separate promise card with a large star graphic symbol has been pushed to the very edge of the frame, partly near the border, away from the center. Only these three graphic-symbol cards and the thin connecting line on the coral tabletop, clean composition, nothing floating, soft shadows under cards.",
+      "input_refs": [
+        {
+          "path": "09_系列/毛选解读_卡通青年/02_资产/人物/CHAR-XIAOHE-CARTOON-V1/reference.png",
+          "sha256": "ef04419f6c26081269bc72eb954b0fd40f24e4783cbc42e46c7b3e7d9794381f"
+        },
+        {
+          "path": "04_每日创作/2026-12-13/HXM-CLOUD-MAO-DOT-024/raw/01.png",
+          "sha256": "57f7bbf004bb84e3c827fa7b3e382788ff4db1207e7707d05842dad4b1ff4c82"
+        }
+      ],
+      "output_path": "raw/04.png",
+      "output_sha256": "d1ff6ea590e9a030bcbc5ed1b768ca0fefb78928d0ceceb34574e3604d915f32",
+      "observation": "实看：俯拍珊瑚色桌面无人物无手；眼睛事实卡左、箭头推断卡右、中间细线连接，星形承诺卡被推到右下画面边缘且部分贴边。无文字/伪字/水印，无悬空。偏差：眼睛/箭头为简笔风格，与第3页写实眼睛/黄色斜箭头颜色方向不一致（本页箭头为深绿右向）；星卡未被裁切出画、完整可见于边缘。"
+    },
+    {
+      "page": 5,
+      "attempt": "R001",
+      "adopted": true,
+      "tool": "media.image_gen",
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "prompt": "Warm white paper background, colored-pencil texture, near-square composition, no text, no letters, no numbers, no pseudo-writing, no watermark. Graphic symbols such as stars, eyes and arrows are allowed, but do not write any words.\n\nUse the first attached image as the exact character identity and art-style reference for the main young man: a short chibi cartoon young man, 3 to 3.5 heads tall, wearing an ochre-yellow hoodie, dark green cuffed pants, white shoes with teal toe caps. Keep his face, hairstyle and outfit exactly consistent. Do not use any teal-green outer-shirt character from another series. Use the second attached image only as scene continuity reference for the same coral-colored reading corner, round table and lit yellow desk lamp.\n\nPage 5: in the same coral reading corner, the young man sits on a chair in front of the round table, chair legs and both feet resting flat on the floor. With both hands he has just torn a promise card bearing a large star graphic symbol into two separate halves, and he is lowering the two torn halves into a plain recycling box standing on the floor beside the table. The torn edge and the star symbol split across the two halves are clearly visible. His expression is relieved and at ease, eyebrows relaxed, gentle closed-mouth smile. The lit yellow desk lamp glows on the round table. Hands anatomically correct with five fingers each, no extra fingers, no deformity, nothing floating, all furniture legs touching the floor.",
+      "input_refs": [
+        {
+          "path": "09_系列/毛选解读_卡通青年/02_资产/人物/CHAR-XIAOHE-CARTOON-V1/reference.png",
+          "sha256": "ef04419f6c26081269bc72eb954b0fd40f24e4783cbc42e46c7b3e7d9794381f"
+        },
+        {
+          "path": "04_每日创作/2026-12-13/HXM-CLOUD-MAO-DOT-024/raw/01.png",
+          "sha256": "57f7bbf004bb84e3c827fa7b3e382788ff4db1207e7707d05842dad4b1ff4c82"
+        }
+      ],
+      "output_path": "raw/05.png",
+      "output_sha256": "8d6c66c58f5d3069d1bab648f5ea4b6026cb7e085bb871a06773b731b10d1a61",
+      "observation": "实看：赭黄上衣、深绿卷边裤、白鞋青鞋头短身青年坐圆桌旁椅上，椅腿与双脚落地，双手各持撕开的星形承诺卡一半、正悬于桌边回收盒上方投放，表情释然微笑，黄台灯亮，珊瑚阅读角。无文字/伪字/水印，未见多指畸形。偏差：卫衣帽兜不明显、上衣更像圆领毛衣；两半卡面各见近完整星形而非一颗星被撕分两半；回收盒带绿色回收图形标志，背景另有笔筒、书堆与星纹抱枕等道具。"
+    },
+    {
+      "page": 6,
+      "attempt": "R001",
+      "adopted": true,
+      "tool": "media.image_gen",
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "prompt": "Warm white paper background, colored-pencil texture, near-square composition, no text, no letters, no numbers, no pseudo-writing, no watermark. Graphic symbols such as stars, eyes and arrows are allowed, but do not write any words.\n\nUse the first attached image as the exact character identity and art-style reference for the main young man: a short chibi cartoon young man, 3 to 3.5 heads tall, wearing an ochre-yellow hoodie, dark green cuffed pants, white shoes with teal toe caps. Keep his face, hairstyle and outfit exactly consistent. Do not use any teal-green outer-shirt character from another series. Use the second attached image only as scene continuity reference for the same coral-colored reading corner, round table and lit yellow desk lamp.\n\nPage 6: in the same coral reading corner beside the round table, the main young man stands up straight, both feet flat on the floor, one hand resting lightly and calmly on a sheet of draft paper on the tabletop. His expression is calm and resolute: eyebrows level and relaxed, gentle closed-mouth smile. The draft paper has been flipped over so its completely blank side faces up, with no marks visible on it. Beside him stands his friend with short brown hair, a teal-green sweater and grey pants, both feet flat on the floor, nodding in agreement with a warm approving expression, looking at the young man. The lit yellow desk lamp glows on the table. Hands anatomically correct with five fingers each, no extra fingers, no deformity, nothing floating, all furniture legs touching the floor.",
+      "input_refs": [
+        {
+          "path": "09_系列/毛选解读_卡通青年/02_资产/人物/CHAR-XIAOHE-CARTOON-V1/reference.png",
+          "sha256": "ef04419f6c26081269bc72eb954b0fd40f24e4783cbc42e46c7b3e7d9794381f"
+        },
+        {
+          "path": "04_每日创作/2026-12-13/HXM-CLOUD-MAO-DOT-024/raw/01.png",
+          "sha256": "57f7bbf004bb84e3c827fa7b3e382788ff4db1207e7707d05842dad4b1ff4c82"
+        }
+      ],
+      "output_path": "raw/06.png",
+      "output_sha256": "691b1e498c6007d46b05b71b5807083e6f2a5b3b3db4d69bbde25abb692bfb4c",
+      "observation": "实看：青年站直、单手轻按桌面已翻面空白朝上的稿纸，眉平、闭口微笑神情平静，双脚平贴；朋友棕色短发青绿毛衣灰裤在旁微笑看向青年、双手搭桌边、双脚落地；黄台灯亮、珊瑚阅读角。无文字/伪字/水印，未见多指畸形。偏差：朋友仅头部微倾微笑，点头动作不明确；卫衣帽兜不明显、上衣更像圆领毛衣；背景另有笔筒与书堆。"
+    },
+    {
+      "page": 7,
+      "attempt": "R001",
+      "adopted": true,
+      "tool": "media.image_gen",
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "prompt": "Warm white paper background, colored-pencil texture, near-square composition, no text, no letters, no numbers, no pseudo-writing, no watermark. Graphic symbols such as stars, eyes and arrows are allowed, but do not write any words.\n\nUse the first attached image as the exact character identity and art-style reference for the main young man: a short chibi cartoon young man, 3 to 3.5 heads tall, wearing an ochre-yellow hoodie, dark green cuffed pants, white shoes with teal toe caps. Keep his face, hairstyle and outfit exactly consistent. Do not use any teal-green outer-shirt character from another series. Use the second attached image only as scene continuity reference for the same coral-colored reading corner, round table and lit yellow desk lamp.\n\nPage 7: in the same coral reading corner, the main young man and his friend sit side by side on chairs beside the round table, chair legs and both of each person's feet resting flat on the floor. On the table in front of them lies one fact card bearing a large eye graphic symbol. The young man gently points one fingertip at the surface of the eye card, and his friend with short brown hair, a teal-green sweater and grey pants holds a magnifying glass over the same card, looking through it at the card. Both of their gazes fall on the eye card, cooperative and focused atmosphere, gentle expressions. The lit yellow desk lamp glows on the table. Hands anatomically correct with five fingers each, no extra fingers, no deformity, nothing floating, all furniture legs touching the floor.",
+      "input_refs": [
+        {
+          "path": "09_系列/毛选解读_卡通青年/02_资产/人物/CHAR-XIAOHE-CARTOON-V1/reference.png",
+          "sha256": "ef04419f6c26081269bc72eb954b0fd40f24e4783cbc42e46c7b3e7d9794381f"
+        },
+        {
+          "path": "04_每日创作/2026-12-13/HXM-CLOUD-MAO-DOT-024/raw/01.png",
+          "sha256": "57f7bbf004bb84e3c827fa7b3e382788ff4db1207e7707d05842dad4b1ff4c82"
+        }
+      ],
+      "output_path": "raw/07.png",
+      "output_sha256": "03fe6d1abd8c83b815ec1e7d613a9f184714f377bdb50dcf858f5bb7728ff9b4",
+      "observation": "实看：青年与朋友并排坐圆桌旁，桌上眼睛事实卡，青年手指点向卡面边缘，朋友持放大镜低头看卡，合作气氛，黄台灯亮、珊瑚阅读角。无文字/伪字/水印，未见多指畸形。偏差：青年视线偏向朋友/画面方向、未明确落在卡上；放大镜举在朋友脸前而非罩在卡面上方；青年一脚被桌腿遮挡、朋友椅子大部分被遮挡，双脚/椅腿落地不能全部核实；桌上另有一张小空白纸；卫衣帽兜不明显。"
+    },
+    {
+      "page": 8,
+      "attempt": "R001",
+      "adopted": true,
+      "tool": "media.image_gen",
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "prompt": "Warm white paper background, colored-pencil texture, near-square composition, no text, no letters, no numbers, no pseudo-writing, no watermark. Graphic symbols such as stars, eyes and arrows are allowed, but do not write any words.\n\nUse the first attached image as the exact character identity and art-style reference for the main young man: a short chibi cartoon young man, 3 to 3.5 heads tall, wearing an ochre-yellow hoodie, dark green cuffed pants, white shoes with teal toe caps. Keep his face, hairstyle and outfit exactly consistent. Do not use any teal-green outer-shirt character from another series. Use the second attached image only as character and colored-pencil art-style continuity reference; this is a new, quieter scene, so do not copy its coral corner, lamp or cards.\n\nPage 8: a calm apricot-colored reading desk scene. The young man sits on a round stool in front of a simple apricot reading desk, both feet flat on the floor, stool legs and desk legs firmly touching the floor. With both hands he holds open a plain wordless booklet lying on the desk, its pages completely blank with no marks, and he reads it attentively with a focused, thoughtful expression, gaze down on the pages. Simple quiet composition, no other props competing for attention, no lamp, no cards, no extra objects. Hands anatomically correct with five fingers each, no extra fingers, no deformity, nothing floating.",
+      "input_refs": [
+        {
+          "path": "09_系列/毛选解读_卡通青年/02_资产/人物/CHAR-XIAOHE-CARTOON-V1/reference.png",
+          "sha256": "ef04419f6c26081269bc72eb954b0fd40f24e4783cbc42e46c7b3e7d9794381f"
+        },
+        {
+          "path": "04_每日创作/2026-12-13/HXM-CLOUD-MAO-DOT-024/raw/01.png",
+          "sha256": "57f7bbf004bb84e3c827fa7b3e382788ff4db1207e7707d05842dad4b1ff4c82"
+        }
+      ],
+      "output_path": "raw/08.png",
+      "output_sha256": "73972bc96539d08783a7a0d3a076d3a62da46bdd1b8d2d9fd460002860562368",
+      "observation": "实看：杏色阅读台前青年坐圆凳，双手扶摊开的无字素册，脚平放地面，凳腿落地，无其他道具抢戏，暖白纸底彩铅。无文字/伪字/水印，未见多指畸形。偏差：青年视线朝画面前方而非低头落在册页上，阅读感弱、表情略茫然；阅读台为椭圆桌面，后侧一桌腿末端高于地面阴影线、落地不明确（透视含糊）；卫衣帽兜不明显、上衣更像圆领毛衣。"
+    },
+    {
+      "page": 9,
+      "attempt": "R001",
+      "adopted": true,
+      "tool": "media.image_gen",
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "prompt": "Warm white paper background, colored-pencil texture, near-square composition, no text, no letters, no numbers, no pseudo-writing, no watermark. Graphic symbols such as stars, eyes and arrows are allowed, but do not write any words.\n\nUse the first attached image as the exact character identity and art-style reference for the main young man: a short chibi cartoon young man, 3 to 3.5 heads tall, wearing an ochre-yellow hoodie, dark green cuffed pants, white shoes with teal toe caps. Keep his face, hairstyle and outfit exactly consistent. Do not use any teal-green outer-shirt character from another series. Use the second attached image only as scene continuity reference for the same coral-colored reading corner, round table and lit yellow desk lamp.\n\nPage 9, return to the same coral reading corner with the round table and the lit yellow desk lamp glowing on it. The main young man stands beside the round table, both feet flat on the floor, with a calm, resolute expression: eyebrows level and relaxed, gentle closed-mouth smile. With one hand he places a fact card bearing a large eye graphic symbol on top of a sheet of draft paper on the table, the card lying above the draft paper with his fingertips lightly pressing on the card's surface; his other hand hangs relaxed at his side. Beside him stands his friend with short brown hair, a teal-green sweater and grey pants, both feet flat on the floor, giving a clear thumbs-up gesture with one hand and a warm approving expression. Hands anatomically correct with five fingers each, no extra fingers, no deformity, nothing floating, all furniture legs touching the floor.",
+      "input_refs": [
+        {
+          "path": "09_系列/毛选解读_卡通青年/02_资产/人物/CHAR-XIAOHE-CARTOON-V1/reference.png",
+          "sha256": "ef04419f6c26081269bc72eb954b0fd40f24e4783cbc42e46c7b3e7d9794381f"
+        },
+        {
+          "path": "04_每日创作/2026-12-13/HXM-CLOUD-MAO-DOT-024/raw/01.png",
+          "sha256": "57f7bbf004bb84e3c827fa7b3e382788ff4db1207e7707d05842dad4b1ff4c82"
+        }
+      ],
+      "output_path": "raw/09.png",
+      "output_sha256": "3273267415c67da91327cf3120f0ef13ce5e9708a5ce767e37230c138b4bf7c4",
+      "observation": "实看：返场珊瑚阅读角圆桌、黄台灯亮；赭黄上衣深绿卷边裤白鞋青鞋头短身青年站桌旁双脚平贴地面，眉平闭口微笑神情平静，一手手指轻按眼睛事实卡、卡压在稿纸左上部之上（卡与稿纸部分重叠），棕色短发青绿毛衣朋友在旁竖大拇指微笑。无明确文字/水印，未见多指畸形悬空。偏差：青年另一手未垂放身侧、半藏于按卡手后靠近桌沿；朋友下半身被圆桌遮挡、双脚落地不能核实；卫衣帽兜不明显、上衣更像圆领毛衣；桌上另有一张空白纸，背景另有笔筒、书堆、盆栽与太阳墙饰等道具，书脊有浅色色块痕迹。"
+    }
+  ]
+}

@@ -1,0 +1,174 @@
+{
+  "status": "passed",
+  "actual_images_viewed": true,
+  "plan_sha256": "0984e84a560e6ff9ed71e42e0c169e9350a67996ee7599386cc2a426748c6e9f",
+  "pages": [
+    {
+      "page": 1,
+      "sha256": "1d860e2685826b6f42362f00446dc0f6372c9fa9cf9fcafafd4e5aef84aa10df",
+      "observation": "主角扶无字旧书持笔写笔记本，想象泡里三张办公椅围小圆桌，桌上三张图标卡，写错对象成立，无伪文字。",
+      "physical_evidence": "站立双脚落地，一手扶书一手持笔触笔记本，视线朝想象泡。"
+    },
+    {
+      "page": 2,
+      "sha256": "62cf96abbeb20f5476b8a44b9de7748ad490627fbedecb288ed1d9c5f88705ac",
+      "observation": "坐桌前停笔摊手，两张标签卡分别为办公椅圆桌与三山图标，旧书合放旁，意思沾边对象对不上成立。",
+      "physical_evidence": "坐姿双脚落地，一手持笔停在笔记本上、一手摊开，视线朝卡片方向。"
+    },
+    {
+      "page": 3,
+      "sha256": "b1fc24595723b958833ae05fc1e27580dc1cb1126e2e5fb3179d424ddcbef8cf",
+      "observation": "指时间轴三张图标卡太阳月亮、山地地图、人形剪影，抱笔记本，先问当时问题成立。",
+      "physical_evidence": "站立双脚落地，一臂指向时间轴、一臂抱笔记本，头颈朝卡片。"
+    },
+    {
+      "page": 4,
+      "sha256": "7d5ddd977ae2bc13b906d9b4206496ac700619eee984a10ee66ad1b3b27658e5",
+      "observation": "双手摆手，想象泡办公椅圆桌被红斜线划掉，沙盘三座小山，不是更亲成立。",
+      "physical_evidence": "站立双脚落地，双臂抬起摆手，视线朝前方。"
+    },
+    {
+      "page": 5,
+      "sha256": "dacbb6e4459e654563ab2520ec3819d89504f7f73299d1ea02afeda6c9d1504c",
+      "observation": "扶沙盘桌边指断开虚线，三山三旗小河隔开，分开太久不了解成立。",
+      "physical_evidence": "站立双脚落地，一手扶桌边一手指虚线，低头看沙盘。"
+    },
+    {
+      "page": 6,
+      "sha256": "66418eeec356207323ddb501ab13bd7739fd7a14c235886cc038f43d2ec6e571",
+      "observation": "双手指向三张图标卡脚印小路、地图定位针、扳手书本，笔记本在脚边，三项不同成立。",
+      "physical_evidence": "站立双脚落地，双臂指向图标卡，头颈朝墙面。"
+    },
+    {
+      "page": 7,
+      "sha256": "d3b3f284bd8e9a57fc0d98446fcf9ff55394aad2ba50f1e5e9596b3b1b2b2ee1",
+      "observation": "扶隔板分开左三山右两办公桌两窗，一手摊开，先查对象再谈像不像成立。",
+      "physical_evidence": "站在桌后双脚落地可见，一手扶隔板一手摊开，躯干下部被相框遮挡但支撑可读。"
+    },
+    {
+      "page": 8,
+      "sha256": "511b63e4c69c1b68d1bb80029396f7b27d330ee3f0a33138ae4d7313e9571e17",
+      "observation": "站走道摊手询问问号对话泡，深蓝发同事坐办公桌前抬头回应，别靠猜成立。",
+      "physical_evidence": "主角站立双脚落地一手摊开；同事坐椅双脚落地双手交叠桌边，视线相对。"
+    },
+    {
+      "page": 9,
+      "sha256": "bbef4c30cc005c98ee4d81432c2e236b018e62797df4c5829b6b0ab2c2e8923f",
+      "observation": "两栏笔记本左三山右两办公桌图标，持笔竖拇指，旧书与三张图标卡在桌上，兑现成立。",
+      "physical_evidence": "站立双脚落地，一手持笔触页边一手竖拇指，视线朝前方微笑。"
+    }
+  ],
+  "transitions": [
+    {
+      "from": 1,
+      "to": 2,
+      "observation": "写错对象转意思沾边对不上，同一长桌旧书笔记本延续。"
+    },
+    {
+      "from": 2,
+      "to": 3,
+      "observation": "对不上转先问当时问题，长桌转时间轴墙。"
+    },
+    {
+      "from": 3,
+      "to": 4,
+      "observation": "查法转排除谁跟谁更亲，时间轴转沙盘。"
+    },
+    {
+      "from": 4,
+      "to": 5,
+      "observation": "排除粗读转分开太久不了解，同一沙盘三山延续。"
+    },
+    {
+      "from": 5,
+      "to": 6,
+      "observation": "具体所指转三项不同成因，沙盘转图标卡墙。"
+    },
+    {
+      "from": 6,
+      "to": 7,
+      "observation": "成因转先查对象再比较，图标卡转两窗隔板。"
+    },
+    {
+      "from": 7,
+      "to": 8,
+      "observation": "比较顺序转现代办公桌询问，两窗办公桌放大为真实场景。"
+    },
+    {
+      "from": 8,
+      "to": 9,
+      "observation": "现代应用转回长桌两栏笔记兑现。"
+    }
+  ],
+  "criteria": {
+    "depth": {
+      "status": "passed",
+      "evidence": "第2页对象对不上、第5页分开太久、第6页三项不同，非口号。"
+    },
+    "hook": {
+      "status": "passed",
+      "evidence": "第1页这个词我认识笔记却写错对象，选中钩子A与封面一致。"
+    },
+    "payoff": {
+      "status": "passed",
+      "evidence": "第9页两栏笔记本当时指什么今天不能替什么，兑现第1页。"
+    },
+    "anatomy": {
+      "status": "passed",
+      "evidence": "逐页头颈肩臂躯干骨盆膝脚朝向协调，无肢体扭曲或多余肢体；第7页躯干下部被相框遮挡已记defects。"
+    },
+    "physical": {
+      "status": "passed",
+      "evidence": "双脚落地、扶书持笔、指时间轴、扶沙盘、扶隔板、坐椅询问等手物接触逐页实看成立。"
+    },
+    "continuity": {
+      "status": "passed",
+      "evidence": "赭黄主角、旧书笔记本图标卡、三座小山、办公桌图标跨页延续；长桌到时间轴、沙盘、两窗、现代桌、回长桌时序清楚。"
+    },
+    "typography": {
+      "status": "passed",
+      "evidence": "9页三行文案字号框线统一，末行青绿强调，图内无伪文字数字，公开图无内部人物名。"
+    },
+    "novelty": {
+      "status": "passed",
+      "evidence": "公开阅读展廊加山地沙盘区别于最近5期羽毛球晨练、星空观测、翻页机、花房盆栽、小剧场布景。"
+    }
+  },
+  "defects": [
+    {
+      "page": 1,
+      "status": "closed",
+      "resolution": "图标卡图案为幼苗灯泡爱心而非语境图标，不影响写错对象对照，保留并如实记录。"
+    },
+    {
+      "page": 2,
+      "status": "closed",
+      "resolution": "主角为坐姿而非站姿，椅背与双脚可见，停笔摊手仍清楚，保留。"
+    },
+    {
+      "page": 3,
+      "status": "closed",
+      "resolution": "左侧多出盆栽与两本叠放书，时间轴三卡仍清楚，保留。"
+    },
+    {
+      "page": 6,
+      "status": "closed",
+      "resolution": "笔记本放在脚边地面，封面有山形线条图案无文字，三卡指向仍成立，保留。"
+    },
+    {
+      "page": 7,
+      "status": "closed",
+      "resolution": "主角躯干下部与骨盆被相框小窗遮挡，双脚与上身朝向可见，支撑可读，保留。"
+    },
+    {
+      "page": 8,
+      "status": "closed",
+      "resolution": "办公桌多出笔记本电脑水杯盆栽等现代物件，同事穿平底鞋，询问动作仍成立，保留。"
+    }
+  ],
+  "platform_preview": "pending",
+  "music_audition": "pending",
+  "ai_label": "pending",
+  "published": false,
+  "manifest_sha256": "18706cf6825b9d4eea51ff5fd659186d4c1c69a0ca1ae4c38a5646a0e7f1106e"
+}

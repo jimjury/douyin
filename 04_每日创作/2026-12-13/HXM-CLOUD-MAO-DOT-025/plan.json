@@ -1,0 +1,373 @@
+{
+  "id": "HXM-CLOUD-MAO-DOT-025",
+  "title": "标题分了八段，思考却可能还是一团",
+  "source_topic_id": "MAO-DOT-025",
+  "status": "draft",
+  "editorial": {
+    "topic_key": "MAO-DOT-025",
+    "reader_problem": "有整齐编号就误以为已经分析完整",
+    "central_claim": "先确定问题之间的关系，再决定段落与顺序",
+    "mechanism": "编号与标题只是形式：先去掉形式检验内容差异，合并同义重复，找出前提证据选择结果的关系，再决定段落与顺序。",
+    "transfer": "写方案前先把要点写成卡片，去编号合并重复，按前提证据选择结果连线后再定标题。",
+    "boundary": "不否定条列形式，只拒绝拿形式冒充论证",
+    "content_positioning": {
+      "primary_pillar": "阅读与经典启发",
+      "secondary_pillars": [
+        "独立思考"
+      ],
+      "growth_problem": "有整齐编号就误以为已经分析完整。",
+      "reader_change": "先确定问题之间的关系，再决定段落与顺序。",
+      "positive_value_evidence": "第2页去编号检验，第5页按关系重排。"
+    },
+    "tag_selection": [
+      {
+        "tag": "毛选",
+        "evidence": "第8页篇名意译"
+      },
+      {
+        "tag": "独立思考",
+        "evidence": "第2-5页去形式找关系"
+      },
+      {
+        "tag": "表达方法",
+        "evidence": "第6-7页补论据定页数"
+      }
+    ]
+  },
+  "scenes": [
+    {
+      "id": "A",
+      "types": "卡片墙与返场",
+      "world": "奶油黄卡片墙，八张无编号论点卡，青绿毛线。"
+    },
+    {
+      "id": "B",
+      "types": "关系图说明",
+      "world": "俯拍论点卡与毛线连线。"
+    },
+    {
+      "id": "C",
+      "types": "原著阅读",
+      "world": "杏色阅读台素册。"
+    }
+  ],
+  "props": [
+    {
+      "id": "cards",
+      "identity": "八张论点卡，同图腾火焰图形表努力"
+    },
+    {
+      "id": "yarn",
+      "identity": "青绿毛线一团"
+    }
+  ],
+  "pages": [
+    {
+      "page": 1,
+      "lines": [
+        "八个小标题排整齐，",
+        "说的却都是努力。",
+        "思考还是一团。"
+      ],
+      "scene_id": "A",
+      "scene": "青年站奶油黄卡片墙前，墙上八张卡片每张都是同样的火焰图形，他抱臂得意又困惑，双脚平贴地面。",
+      "reader_gain": "问题成立：形式整齐内容重复。",
+      "next_reason": "去掉编号还剩什么不同？",
+      "deletion_cost": "删掉失去具体误操作。",
+      "protagonist_visible": true,
+      "props": [
+        "cards"
+      ]
+    },
+    {
+      "page": 2,
+      "lines": [
+        "把编号拿掉，",
+        "再读一遍内容：",
+        "八段其实一句话。"
+      ],
+      "scene_id": "A",
+      "scene": "青年踮脚摘下卡片上的小圆点贴纸，朋友在旁摇头，八张火焰卡依然相同。",
+      "reader_gain": "去形式检验内容差异。",
+      "next_reason": "重复的怎样处理？",
+      "deletion_cost": "没有检验，整齐仍冒充分析。",
+      "protagonist_visible": true,
+      "props": [
+        "cards"
+      ]
+    },
+    {
+      "page": 3,
+      "lines": [
+        "同义的合并，",
+        "八张变三张，",
+        "问题才露出来。"
+      ],
+      "scene_id": "B",
+      "scene": "俯拍八张火焰卡叠成三摞，旁边空出桌面，青绿毛线团在角落。",
+      "reader_gain": "合并同义重复，这是本页给读者的新增理解。",
+      "next_reason": "三张之间是什么关系？",
+      "deletion_cost": "删掉合并，关系无从谈起。",
+      "protagonist_visible": false,
+      "props": [
+        "cards",
+        "yarn"
+      ]
+    },
+    {
+      "page": 4,
+      "lines": [
+        "找出前提、证据，",
+        "还有选择与结果，",
+        "关系先于段落。"
+      ],
+      "scene_id": "B",
+      "scene": "俯拍三张不同图形卡：地基、眼睛、岔路，青绿毛线依次连接，箭头图形卡在末端。",
+      "reader_gain": "前提证据选择结果被标出。",
+      "next_reason": "按关系怎样重排？",
+      "deletion_cost": "没有关系图，顺序仍靠编号。",
+      "protagonist_visible": false,
+      "props": [
+        "cards",
+        "yarn"
+      ]
+    },
+    {
+      "page": 5,
+      "lines": [
+        "按实际关系重排，",
+        "先因后果，",
+        "读者不用猜。"
+      ],
+      "scene_id": "A",
+      "scene": "青年把三张卡重新钉上卡片墙，毛线连成一条线，朋友点头，双脚落地。",
+      "reader_gain": "按关系决定顺序。",
+      "next_reason": "缺论据的地方怎么办？",
+      "deletion_cost": "删掉重排，方法只剩批评。",
+      "protagonist_visible": true,
+      "props": [
+        "cards",
+        "yarn"
+      ]
+    },
+    {
+      "page": 6,
+      "lines": [
+        "缺论据就补事实，",
+        "不再加一个标题，",
+        "标题不生产证据。"
+      ],
+      "scene_id": "A",
+      "scene": "青年把眼睛图形事实卡钉在毛线中间，桌上多余的空白标题卡被推到一边。",
+      "reader_gain": "缺口补事实而非形式。",
+      "next_reason": "段落数最后怎样定？",
+      "deletion_cost": "删掉会误以为加标题能补证据。",
+      "protagonist_visible": true,
+      "props": [
+        "cards"
+      ]
+    },
+    {
+      "page": 7,
+      "lines": [
+        "段落最后再定，",
+        "几段由内容决定，",
+        "不由模板决定。"
+      ],
+      "scene_id": "B",
+      "scene": "俯拍三张卡与毛线关系图完整，旁边一摞空白卡未用，剪刀放在一旁。",
+      "reader_gain": "形式服从内容关系。",
+      "next_reason": "原著怎样看机械形式？",
+      "deletion_cost": "删掉形式决定仍含糊。",
+      "protagonist_visible": false,
+      "props": [
+        "cards",
+        "yarn"
+      ]
+    },
+    {
+      "page": 8,
+      "lines": [
+        "读《反对党八股》，",
+        "我学到形式要服从内容，",
+        "不拿条条框框装样子。"
+      ],
+      "scene_id": "C",
+      "scene": "阅读台青年坐凳扶素册，认真阅读，脚平放。",
+      "reader_gain": "原著意译的归属与界线说清楚。",
+      "next_reason": "回到卡片墙怎样收尾？",
+      "deletion_cost": "删掉会失去来源界线说明。",
+      "protagonist_visible": true,
+      "props": []
+    },
+    {
+      "page": 9,
+      "lines": [
+        "结构是思考的结果，",
+        "不是思考的替身。",
+        "先想通，再分段。"
+      ],
+      "scene_id": "A",
+      "scene": "返场卡片墙，三张卡毛线连线整齐，青年与朋友并肩看墙微笑，双脚平贴。",
+      "reader_gain": "末页兑现结构服从思考。",
+      "next_reason": "下次分段前先连关系。",
+      "deletion_cost": "没有返场问题未闭合。",
+      "protagonist_visible": true,
+      "props": [
+        "cards",
+        "yarn"
+      ]
+    }
+  ],
+  "story_review": {
+    "status": "passed",
+    "manual_read": true,
+    "hook_candidates": [
+      {
+        "id": "A",
+        "lines": [
+          "八个小标题排整齐，",
+          "说的却都是努力。",
+          "思考还是一团。"
+        ],
+        "why": "整齐形式与内容重复同屏。"
+      },
+      {
+        "id": "B",
+        "lines": [
+          "分了八段以后，",
+          "想清楚了吗？"
+        ],
+        "why": "提问无现场。"
+      },
+      {
+        "id": "C",
+        "lines": [
+          "结构是思考的结果，",
+          "不是思考的替身。"
+        ],
+        "why": "判断先行。"
+      }
+    ],
+    "selected_hook_id": "A",
+    "beats": [
+      {
+        "page": 1,
+        "reader_gain": "问题成立：形式整齐内容重复。",
+        "next_reason": "去掉编号还剩什么不同？",
+        "deletion_cost": "删掉失去具体误操作。"
+      },
+      {
+        "page": 2,
+        "reader_gain": "去形式检验内容差异。",
+        "next_reason": "重复的怎样处理？",
+        "deletion_cost": "没有检验，整齐仍冒充分析。"
+      },
+      {
+        "page": 3,
+        "reader_gain": "合并同义重复，这是本页给读者的新增理解。",
+        "next_reason": "三张之间是什么关系？",
+        "deletion_cost": "删掉合并，关系无从谈起。"
+      },
+      {
+        "page": 4,
+        "reader_gain": "前提证据选择结果被标出。",
+        "next_reason": "按关系怎样重排？",
+        "deletion_cost": "没有关系图，顺序仍靠编号。"
+      },
+      {
+        "page": 5,
+        "reader_gain": "按关系决定顺序。",
+        "next_reason": "缺论据的地方怎么办？",
+        "deletion_cost": "删掉重排，方法只剩批评。"
+      },
+      {
+        "page": 6,
+        "reader_gain": "缺口补事实而非形式。",
+        "next_reason": "段落数最后怎样定？",
+        "deletion_cost": "删掉会误以为加标题能补证据。"
+      },
+      {
+        "page": 7,
+        "reader_gain": "形式服从内容关系。",
+        "next_reason": "原著怎样看机械形式？",
+        "deletion_cost": "删掉形式决定仍含糊。"
+      },
+      {
+        "page": 8,
+        "reader_gain": "原著意译的归属与界线说清楚。",
+        "next_reason": "回到卡片墙怎样收尾？",
+        "deletion_cost": "删掉会失去来源界线说明。"
+      },
+      {
+        "page": 9,
+        "reader_gain": "末页兑现结构服从思考。",
+        "next_reason": "下次分段前先连关系。",
+        "deletion_cost": "没有返场问题未闭合。"
+      }
+    ],
+    "depth_review": {
+      "default_belief": "标题编号整齐就是分析完整。",
+      "mechanism": "编号与标题只是形式：先去掉形式检验内容差异，合并同义重复，找出前提证据选择结果的关系，再决定段落与顺序。",
+      "evidence_chain": [
+        {
+          "pages": [
+            2,
+            3,
+            4
+          ],
+          "observation": "去编号后八段同义，合并后找出前提证据选择结果。",
+          "inference": "形式掩盖了内容重复与关系缺失。"
+        },
+        {
+          "pages": [
+            5,
+            6,
+            7
+          ],
+          "observation": "按关系重排、缺口补事实、段落最后定。",
+          "inference": "结构由思考关系生成。"
+        }
+      ],
+      "transfer_test": {
+        "different_context": "写方案先卡片连线再定标题。",
+        "application": "写方案前先把要点写成卡片，去编号合并重复，按前提证据选择结果连线后再定标题。"
+      },
+      "boundary": "不否定条列形式，只拒绝拿形式冒充论证。"
+    },
+    "page_budget": {
+      "page_count": 9,
+      "why_this_length": "八卡、去编号、合并、关系、重排、补事实、定段落、来源、兑现九页。",
+      "merge_check": "关系标出与重排相邻但功能不同，保留。",
+      "expansion_check": "保留定段落一页回应形式问题。"
+    }
+  },
+  "published": false,
+  "visual_world": {
+    "world_key": "cream_yellow_card_wall_yarn",
+    "event_key": "numbering_replaced_by_relations",
+    "primary_setting": "奶油黄卡片墙八卡毛线",
+    "core_props": [
+      "论点卡",
+      "青绿毛线"
+    ],
+    "composition_signatures": [
+      "八卡齐墙",
+      "去编号",
+      "合并重复",
+      "毛线连关系",
+      "返场关系图"
+    ]
+  },
+  "series_id": "HXM-MAO-CARTOON-V1",
+  "character_id": "CHAR-XIAOHE-CARTOON-V1",
+  "narrative_mode": "multi_scene_explanatory_visual_metaphors",
+  "primary_source": {
+    "id": "S05",
+    "title": "反对党八股",
+    "url": "https://www.marxists.org/chinese/maozedong/marxist.org-chinese-mao-19420208.htm",
+    "volume": 3,
+    "date": "1942-02-08",
+    "locator": "反对机械形式替代内容组织"
+  }
+}

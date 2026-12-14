@@ -1,0 +1,331 @@
+{
+  "id": "HXM-CLOUD-MAO-DOT-011",
+  "title": "同一场风，为什么吹不动同样的结果",
+  "source_topic_id": "MAO-DOT-011",
+  "status": "draft",
+  "editorial": {
+    "topic_key": "MAO-DOT-011",
+    "reader_problem": "两件接到同一个外部条件却表现不同，只想到再加一点外力。",
+    "central_claim": "看到相同条件下不同的表现，既要查条件，也要看它通过什么环节起作用。",
+    "mechanism": "交换两位置后杏玩具仍慢，纸边接触使内阻不同。放开擦边而来风不变，再关窗验证缺来风两者都慢，避免把外部条件或单一内部因素当作万能解释。",
+    "transfer": "准备报名时分别查眼下名额和课程所需基础；没有名额先看下一期，不会用更刻苦来解释两种完全不同的条件。",
+    "boundary": "这是两个纸风车的虚构类比，不是机器设计试验。不用于责备人的处境；报名名额等约束不能仅靠调整自己的基础。",
+    "content_positioning": {
+      "primary_pillar": "阅读与经典启发",
+      "growth_problem": "一扇开窗，两只相邻玩具呈现不同的转动。",
+      "reader_change": "看到相同条件下不同的表现，既要查条件，也要看它通过什么环节起作用。",
+      "positive_value_evidence": "关窗后两只都慢，外面条件依然必要。"
+    },
+    "tag_selection": [
+      {
+        "tag": "毛选",
+        "evidence": "第7页交代历史文本和比方的界线。"
+      },
+      {
+        "tag": "做事方法",
+        "evidence": "换位置和关窗分别检查不同条件。"
+      }
+    ]
+  },
+  "scenes": [
+    {
+      "id": "A",
+      "world": "粉蓝窗凹，淡木矮窗台，两色小纸风车与独立灰底座；窗开度前四页完全相同。"
+    },
+    {
+      "id": "B",
+      "world": "单一纸风车线条、风与阻力两张示意标签的暖灰台面。"
+    },
+    {
+      "id": "C",
+      "world": "一册书在石蓝布上，独立出处。"
+    },
+    {
+      "id": "D",
+      "world": "浅丁香报名桌角，练习册和日历各自有支撑。"
+    }
+  ],
+  "props": [
+    {
+      "id": "green",
+      "identity": "浅绿四叶纸风车及灰台座"
+    },
+    {
+      "id": "apricot",
+      "identity": "杏色四叶纸风车及灰台座"
+    },
+    {
+      "id": "window",
+      "identity": "浅木窗前开后来关，室内干地"
+    },
+    {
+      "id": "diagram",
+      "identity": "单张印线条纸与两张淡色观察签"
+    },
+    {
+      "id": "course",
+      "identity": "旧练习本和新课日历各一件"
+    }
+  ],
+  "pages": [
+    {
+      "page": 1,
+      "lines": [
+        "同一扇窗吹进来一阵风。",
+        "左边在转，",
+        "右边却几乎没动。"
+      ],
+      "scene_id": "A",
+      "scene": "全景，双玩具各插在一只重纸座，人物低头、双手不碰，双脚落地。",
+      "protagonist_visible": true,
+      "reader_gain": "一扇开窗，两只相邻玩具呈现不同的转动。",
+      "next_reason": "先交换看看差异会不会跟位置走。",
+      "deletion_cost": "主题只剩内外抽象解释。"
+    },
+    {
+      "page": 2,
+      "lines": [
+        "我先换了两只的位置。",
+        "右边那只移到左边，",
+        "还是转得慢。"
+      ],
+      "scene_id": "A",
+      "scene": "交换后只给两位置对照，浅绿杏身份不变。",
+      "protagonist_visible": false,
+      "reader_gain": "换位置以后原来右边杏色仍慢，位置不是唯一解释。",
+      "next_reason": "查同样结构里具体哪儿不同。",
+      "deletion_cost": "漏掉最先可排除的外在条件。"
+    },
+    {
+      "page": 3,
+      "lines": [
+        "我对照两只纸轴。",
+        "杏色那只的纸叶，",
+        "正擦着它后面的支杆。"
+      ],
+      "scene_id": "A",
+      "scene": "微距，纸轴托住叶片，不添第三只。",
+      "protagonist_visible": false,
+      "reader_gain": "一只纸叶边擦到支杆，另一只有小空隙。",
+      "next_reason": "移开局部阻力，保持原窗开度。",
+      "deletion_cost": "无法知道同一来风怎样得到不同结果。"
+    },
+    {
+      "page": 4,
+      "lines": [
+        "我把碰到的纸边理开。",
+        "杏色那只这才转起来。",
+        "窗仍开在原来的位置。"
+      ],
+      "scene_id": "A",
+      "scene": "近景，画真实接触消失，不展示工程规格。",
+      "protagonist_visible": true,
+      "reader_gain": "移开碰触后恢复转动，没加大窗。",
+      "next_reason": "再试拿掉原有的外部条件。",
+      "deletion_cost": "没有检验机制改变会不会改结果。"
+    },
+    {
+      "page": 5,
+      "lines": [
+        "反过来，窗一关，",
+        "两只都慢下来。",
+        "里面顺了，也还要有风。"
+      ],
+      "scene_id": "A",
+      "scene": "回原窗台，窗扇关闭且两座位置如 P2。",
+      "protagonist_visible": false,
+      "reader_gain": "关窗后两只都慢，外面条件依然必要。",
+      "next_reason": "归纳哪些条件让同样可用的风到叶片处。",
+      "deletion_cost": "读者误以为只看内部、外面不重要。"
+    },
+    {
+      "page": 6,
+      "lines": [
+        "我不再只问风够不够。",
+        "还问这阵风，",
+        "经过了哪一道阻力。"
+      ],
+      "scene_id": "B",
+      "scene": "风扇不可新增；以一只轴的纸轮廓连接两条观察记录。",
+      "protagonist_visible": false,
+      "reader_gain": "把风和阻力分开，不只问外面够不够。",
+      "next_reason": "说明这是原著讨论的生活类比。",
+      "deletion_cost": "容易重复操作但没有回答为什么。"
+    },
+    {
+      "page": 7,
+      "lines": [
+        "《矛盾论》谈内外条件。",
+        "纸风车只是个比方，",
+        "不拿它给人的处境定责。"
+      ],
+      "scene_id": "C",
+      "scene": "原著出处页只呈开本抽象。",
+      "protagonist_visible": false,
+      "reader_gain": "讲原著内外关联，同时不拿比喻让人对处境负责。",
+      "next_reason": "换成年轻人实际会遇到的课。",
+      "deletion_cost": "没区分哲学启发与虚构设定。"
+    },
+    {
+      "page": 8,
+      "lines": [
+        "换成报名一门课，",
+        "名额和练习基础都要看。",
+        "缺哪样，就查哪样。"
+      ],
+      "scene_id": "D",
+      "scene": "课程独立角，小型日历与旧练习册分别落桌。",
+      "protagonist_visible": false,
+      "reader_gain": "课程名额与练习基础各查其缺，不归因只靠性格。",
+      "next_reason": "呼应首屏观察一个条件还不够。",
+      "deletion_cost": "读者没有下一件能自己找的事。"
+    }
+  ],
+  "story_review": {
+    "status": "passed",
+    "manual_read": true,
+    "hook_candidates": [
+      {
+        "id": "A",
+        "lines": [
+          "同一扇窗吹进来一阵风。",
+          "左边在转，",
+          "右边却几乎没动。"
+        ],
+        "why": "一扇窗、两状态物证都能用正反画面看。"
+      },
+      {
+        "id": "B",
+        "lines": [
+          "窗一开，两只都迎着风，",
+          "转的只有一只。"
+        ],
+        "why": "小句较利落，但未说清哪只和位置，不利后续交换。"
+      },
+      {
+        "id": "C",
+        "lines": [
+          "风一样，哪里不一样？",
+          "我先看了两只纸轴。"
+        ],
+        "why": "对机制已给提示，弱化第一眼疑问。"
+      }
+    ],
+    "selected_hook_id": "A",
+    "beats": [
+      {
+        "page": 1,
+        "reader_gain": "一扇开窗，两只相邻玩具呈现不同的转动。",
+        "next_reason": "先交换看看差异会不会跟位置走。",
+        "deletion_cost": "主题只剩内外抽象解释。"
+      },
+      {
+        "page": 2,
+        "reader_gain": "换位置以后原来右边杏色仍慢，位置不是唯一解释。",
+        "next_reason": "查同样结构里具体哪儿不同。",
+        "deletion_cost": "漏掉最先可排除的外在条件。"
+      },
+      {
+        "page": 3,
+        "reader_gain": "一只纸叶边擦到支杆，另一只有小空隙。",
+        "next_reason": "移开局部阻力，保持原窗开度。",
+        "deletion_cost": "无法知道同一来风怎样得到不同结果。"
+      },
+      {
+        "page": 4,
+        "reader_gain": "移开碰触后恢复转动，没加大窗。",
+        "next_reason": "再试拿掉原有的外部条件。",
+        "deletion_cost": "没有检验机制改变会不会改结果。"
+      },
+      {
+        "page": 5,
+        "reader_gain": "关窗后两只都慢，外面条件依然必要。",
+        "next_reason": "归纳哪些条件让同样可用的风到叶片处。",
+        "deletion_cost": "读者误以为只看内部、外面不重要。"
+      },
+      {
+        "page": 6,
+        "reader_gain": "把风和阻力分开，不只问外面够不够。",
+        "next_reason": "说明这是原著讨论的生活类比。",
+        "deletion_cost": "容易重复操作但没有回答为什么。"
+      },
+      {
+        "page": 7,
+        "reader_gain": "讲原著内外关联，同时不拿比喻让人对处境负责。",
+        "next_reason": "换成年轻人实际会遇到的课。",
+        "deletion_cost": "没区分哲学启发与虚构设定。"
+      },
+      {
+        "page": 8,
+        "reader_gain": "课程名额与练习基础各查其缺，不归因只靠性格。",
+        "next_reason": "呼应首屏观察一个条件还不够。",
+        "deletion_cost": "读者没有下一件能自己找的事。"
+      }
+    ],
+    "depth_review": {
+      "default_belief": "受同一阵风理应同表现，遇差别只要让风更大。",
+      "mechanism": "交换两位置后杏玩具仍慢，纸边接触使内阻不同。放开擦边而来风不变，再关窗验证缺来风两者都慢，避免把外部条件或单一内部因素当作万能解释。",
+      "evidence_chain": [
+        {
+          "pages": [
+            2,
+            3,
+            4
+          ],
+          "observation": "交换位置不改变慢风车，接触纸边清楚，理开后杏风车恢复。",
+          "inference": "当前差异能从一个有形条件解释，不是随意给不同表现贴内因标签。"
+        },
+        {
+          "pages": [
+            5,
+            6
+          ],
+          "observation": "窗关后两只都慢，比较记录留风和纸轴两件。",
+          "inference": "先分条件作用，再问哪个环节仍缺，不以例代证明。"
+        }
+      ],
+      "transfer_test": {
+        "different_context": "报名新课前分别核对名额和练习基础",
+        "application": "准备报名时分别查眼下名额和课程所需基础；没有名额先看下一期，不会用更刻苦来解释两种完全不同的条件。"
+      },
+      "boundary": "这是两个纸风车的虚构类比，不是机器设计试验。不用于责备人的处境；报名名额等约束不能仅靠调整自己的基础。"
+    },
+    "page_budget": {
+      "page_count": 8,
+      "why_this_length": "开窗、交换、核阻力、整理恢复、关窗、两方归纳、来源、生活迁移共八步。",
+      "merge_check": "原来和互换后的位置可在相邻页对应，不额外增加交换过程。",
+      "expansion_check": "不展开风车手工教程，不连着拆拍纸轴。"
+    }
+  },
+  "published": false,
+  "visual_world": {
+    "world_key": "POWDER_BLUE_WINDOW_TWO_PAPER_PINWHEELS",
+    "event_key": "SAME_OUTSIDE_CONDITION_DIFFERENT_INTERNAL_FRICTION",
+    "primary_setting": "粉蓝窗凹，淡木矮窗台，两色小纸风车与独立灰底座；窗开度前四页完全相同。",
+    "core_props": [
+      "浅绿四叶纸风车及灰台座",
+      "杏色四叶纸风车及灰台座",
+      "浅木窗前开后来关，室内干地"
+    ],
+    "composition_signatures": [
+      "原开窗两轮",
+      "同台换位置",
+      "双纸轴近看",
+      "局部整理",
+      "关窗对照",
+      "复盘图解",
+      "来源与报名"
+    ]
+  },
+  "series_id": "HXM-MAO-CARTOON-V1",
+  "character_id": "CHAR-XIAOHE-CARTOON-V1",
+  "narrative_mode": "multi_scene_explanatory_visual_metaphors",
+  "primary_source": {
+    "id": "S03",
+    "title": "矛盾论",
+    "url": "https://www.marxists.org/chinese/maozedong/marxist.org-chinese-mao-193708.htm",
+    "volume": 1,
+    "date": "1937-08",
+    "locator": "内外条件的关系"
+  }
+}

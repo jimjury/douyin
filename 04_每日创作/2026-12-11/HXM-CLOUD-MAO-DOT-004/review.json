@@ -1,0 +1,152 @@
+{
+  "status": "passed",
+  "actual_images_viewed": true,
+  "reviewed_at_utc": "2026-12-11T07:44:19.379952+00:00",
+  "plan_sha256": "0be2dd9305069fa8b35ca1f3663acc85d2c8a66ff983b2061c675feba6678b96",
+  "manifest_sha256": "2fe549298e0561eb02abc40f5f608fb7ace9e261b6983c6f98ce7cb0abe54651",
+  "pages": [
+    {
+      "page": 1,
+      "sha256": "e31483f242964a63bc53382780333d3e2352cddc165b39a9cce9adfd4bd7b14c",
+      "observation": "三行首屏留足；窗光、杏三角、紫方垫把相反感受具体落在同一房间。",
+      "physical_evidence": "骨盆随胸微向右，双手在身侧，两只鞋完整落砖缝之间，桌脚落地。"
+    },
+    {
+      "page": 2,
+      "sha256": "0fa55319afebcb8fafdee50295689c5e3e144b43ac5a3027e2105974ad90e010",
+      "observation": "本页解释为什么想挑好看的记录，黄色提起但右侧紫色没有被丢掉。",
+      "physical_evidence": "椅背承接坐姿，头下俯；画面右方握黄角是人物左手，右手伏灰毡，两个接触点明确。膝脚被桌遮，未声称审到。"
+    },
+    {
+      "page": 3,
+      "sha256": "88b8dea96c78cf763a0c1ada79bde91b0e882b40555118320726fa04978fed04",
+      "observation": "同条灰毡上两卡颜色不互换；半圆窗与三竖木条把位置拆开，真实九点/三点由正文给出。",
+      "physical_evidence": "完全无人；铅笔和两卡贴灰毡落影，圆形不装成带数值的时钟。"
+    },
+    {
+      "page": 4,
+      "sha256": "d4dec0675a6a53ab99b2701748d02e5669dc74f4b846b43d809058a2b74d8bd9",
+      "observation": "空镜回到暗梅半圆窗，杏三角和深紫方垫位置同 P1；两枚同样白卡图示是换位的并读。",
+      "physical_evidence": "完全无人；白卡贴桌垫，桌脚和光落点合理。图示不把照明好坏当数值。"
+    },
+    {
+      "page": 5,
+      "sha256": "4e2beb667ac98e5044705b51238eaa5ccbe9612142dd8f2bd073bf3942b1611d",
+      "observation": "两行都画成同一个窗标；同一云提示与下行异样痕迹让原表的残余矛盾可见。",
+      "physical_evidence": "无人；纸镇压在雾紫纸卡上边的阴影，纸角压住，未被当作第二卡。"
+    },
+    {
+      "page": 6,
+      "sha256": "0847ff26a318fd4949c8c2303b14d76d9a902a57977c1297ca3a1741c3eb3c56",
+      "observation": "画面白边之内才有紫方垫、木竖条和浅木桌；两处特征回扣实际位置，不从照片推亮度。",
+      "physical_evidence": "参考赭黄袖口均露出，左右手各夹近端一角，拇指在正面、其余手指经边缘向后，手没有吞掉照片内容。"
+    },
+    {
+      "page": 7,
+      "sha256": "740ef677cb982c771779681fef5dc534b1766b7ca95e43166c9c0da8daf6ab9f",
+      "observation": "两卡不裁边，青灰条在雾紫旁，原纪录和更正的存在各自可见。",
+      "physical_evidence": "无人；三个纸面边缘有遮蔽关系，略错开但无互相覆盖脏改，纸影落灰毡。"
+    },
+    {
+      "page": 8,
+      "sha256": "e34d5594e40baed7c59720b8f550005c7a3ae9fbd0d6b848c18f6cae927c7b6b",
+      "observation": "《农村调查》的序言与现代例子的说明分成三行，书页整洁空白、无假引文。",
+      "physical_evidence": "无人；书脊落布，两页的重量由封面托住，木铅笔独立平放。玫瑰布光连续。"
+    },
+    {
+      "page": 9,
+      "sha256": "abb0460710b2e41ab0ad868dd69a2d58587c7741443a6563b36fe21e3d13b781",
+      "observation": "侧开的门和琴谱架各有一个无数字圆表提示；看两个计时起点，不认作同一间阅览室。",
+      "physical_evidence": "脚底落木地板，膝髋胸微向右，头抬起；双手空放，长凳和谱架都着地。"
+    }
+  ],
+  "transitions": [
+    {
+      "from": 1,
+      "to": 2,
+      "observation": "由窗与里墙同框进入有偏好的择卡，颜色和分歧继续，核稿角不同不误当测试间。"
+    },
+    {
+      "from": 2,
+      "to": 3,
+      "observation": "由犹豫提梨黄卡到把梨黄与雾紫并排看，右卡仍完整。"
+    },
+    {
+      "from": 3,
+      "to": 4,
+      "observation": "对照时间/位置后，回同一空间换位检验；双垫与 P1 位置一致。"
+    },
+    {
+      "from": 4,
+      "to": 5,
+      "observation": "条件差只能解释一部分，切回雾紫表看两个相同窗标，新增残余反例。"
+    },
+    {
+      "from": 5,
+      "to": 6,
+      "observation": "从下栏异常追到同条附照片，画内紫方垫及木线解开位置错填。"
+    },
+    {
+      "from": 6,
+      "to": 7,
+      "observation": "手中物证切归档，紫色识别保持，新增的青条不覆盖原资料。"
+    },
+    {
+      "from": 7,
+      "to": 8,
+      "observation": "由现代勘误退回原著来源；只呈空白书与正文标注，不把图当原著扫描。"
+    },
+    {
+      "from": 8,
+      "to": 9,
+      "observation": "由出处去独立排练厅，圆表提示时间起点；与照片方垫不混，末页仍给真实错误留核查。"
+    }
+  ],
+  "criteria": {
+    "depth": {
+      "status": "passed",
+      "evidence": "P3、P4解释条件差；P5与P6用当次独立物证识别错误，不以当下小试替代旧事实。"
+    },
+    "hook": {
+      "status": "passed",
+      "evidence": "P1具体冲突，P2承认只挑一张，P3马上给到时段与位置证据。"
+    },
+    "payoff": {
+      "status": "passed",
+      "evidence": "P7保留两份原件及旁注，P9在排练计时的另一场景明确同口径后仍可查错。"
+    },
+    "anatomy": {
+      "status": "passed",
+      "evidence": "P1、2、6、9实际见图。站姿受力、坐姿可见范围与照片夹持逐项单列。"
+    },
+    "physical": {
+      "status": "passed",
+      "evidence": "两桌站位、左右垫、阴天表、印片内外的数量和支持界面均横查。"
+    },
+    "continuity": {
+      "status": "passed",
+      "evidence": "P1/4/6 同室或同室照片；P2/3/5/7 同灰毡核稿层；P8/9境界明确。"
+    },
+    "typography": {
+      "status": "passed",
+      "evidence": "全部三行、边框、留白和正文笔划可读；重排后的 P8 单幅与前后关系复核。"
+    },
+    "novelty": {
+      "status": "passed",
+      "evidence": "暗梅半圆窗+两种位置桌垫与陶艺、展廊、钴蓝收货架不是换皮；数字计时转用只出现在结尾。"
+    }
+  },
+  "defects": [
+    {
+      "status": "closed",
+      "page": 8,
+      "problem": "初稿无输入参考且留出多余内框。",
+      "resolution": "以该原图作真实输入重新生成，不假填来源。新版去内框并单张、相邻复审；其余成图哈希不变。"
+    }
+  ],
+  "douyin_preview": "pending",
+  "phone_feed_check": "pending",
+  "audio_listening_and_license": "pending",
+  "ai_label_check": "pending",
+  "published": false
+}

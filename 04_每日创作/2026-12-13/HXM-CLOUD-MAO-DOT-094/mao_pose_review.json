@@ -1,0 +1,106 @@
+{
+  "status": "passed",
+  "manifest_sha256": "99ce196ae212782e40c84e052a5a82ef21173c1fdcc06990738af8de61db375b",
+  "pages": [
+    {
+      "page": 1,
+      "sha256": "300c0c0caf63b99de2c9cfa7c44dd4c696ac3393051bea6dd8d6fde789c43cb4",
+      "head_neck": "头颈朝右上，实看成立，实看成立",
+      "shoulders_arms": "双臂向前握泵柄，实看成立",
+      "torso_pelvis": "躯干骨盆朝右站立，实看成立",
+      "knees_feet": "双膝伸直双脚落地，实看成立",
+      "ground_support": "双脚平落地面有阴影，实看成立",
+      "hand_object_contact": "双手握泵柄，实看成立",
+      "gaze_object_orientation": "视线朝右上，实看成立，实看成立"
+    },
+    {
+      "page": 2,
+      "sha256": "b5180633572f5bcc3be0355b94fb22c56dd04137cd673fe8a345e2638fb77b2e",
+      "head_neck": "头颈朝空盒，实看成立，实看成立",
+      "shoulders_arms": "一臂举空盒一臂向下捏软管",
+      "torso_pelvis": "躯干前倾骨盆蹲姿，实看成立",
+      "knees_feet": "双膝弯曲双脚平落地面，实看成立",
+      "ground_support": "蹲姿双脚支撑有阴影，实看成立",
+      "hand_object_contact": "手举空盒、手捏软管，实看成立",
+      "gaze_object_orientation": "视线朝空盒，实看成立，实看成立"
+    },
+    {
+      "page": 3,
+      "sha256": "763a9b84d89e27a5d91b6b0e47412e7fed70f98847633ffd2482300a33f58ac8",
+      "head_neck": "头颈朝右上，实看成立，实看成立",
+      "shoulders_arms": "一臂摊开一臂扶泵柄，实看成立",
+      "torso_pelvis": "躯干骨盆朝右站立，实看成立",
+      "knees_feet": "双膝伸直双脚落地，实看成立",
+      "ground_support": "双脚平落地面有阴影，实看成立",
+      "hand_object_contact": "手扶泵柄、另一手摊开，实看成立",
+      "gaze_object_orientation": "视线朝右上，实看成立，实看成立"
+    },
+    {
+      "page": 4,
+      "sha256": "5f56eec0cb3177cec91b4cee9a8250db41b7f9eb2df0aaa9932fbf5ab0460841",
+      "head_neck": "头颈朝右上，实看成立，实看成立",
+      "shoulders_arms": "一臂握清单板一臂指向物品",
+      "torso_pelvis": "躯干骨盆朝右站立，实看成立",
+      "knees_feet": "双膝伸直双脚落地，实看成立",
+      "ground_support": "双脚平落地面有阴影，实看成立",
+      "hand_object_contact": "手握清单板、手指物品，实看成立",
+      "gaze_object_orientation": "视线朝右上，实看成立，实看成立"
+    },
+    {
+      "page": 5,
+      "sha256": "c810242966f5a621b1eba24159f4feb01a6941d29b4970166d0d4b33c07fcdd5",
+      "head_neck": "头颈朝轮值表，实看成立，实看成立",
+      "shoulders_arms": "一臂上伸按磁贴一臂扶架，实看成立",
+      "torso_pelvis": "躯干骨盆朝右站立，实看成立",
+      "knees_feet": "双膝伸直踮脚一脚跟抬起，实看成立",
+      "ground_support": "双脚前掌支撑有阴影，实看成立",
+      "hand_object_contact": "手按磁贴、手扶浅木架，实看成立",
+      "gaze_object_orientation": "视线朝轮值表，实看成立，实看成立"
+    },
+    {
+      "page": 6,
+      "sha256": "4b63b40b2042183e9ea8e70e5ebdafbefda7ab76cbfae44fc10239e9f67fe7d1",
+      "head_neck": "头颈朝右上，实看成立，实看成立",
+      "shoulders_arms": "双臂向前托补给箱，实看成立",
+      "torso_pelvis": "躯干骨盆朝右站立，实看成立",
+      "knees_feet": "双膝伸直双脚落地，实看成立",
+      "ground_support": "双脚平落地面有阴影，实看成立",
+      "hand_object_contact": "双手接触补给箱，实看成立",
+      "gaze_object_orientation": "视线朝右上，实看成立，实看成立"
+    },
+    {
+      "page": 7,
+      "sha256": "000548cac1d4c8ba4ad74cee618b4b89dbbb687cc34a7e01bad51eb8d91c4d0b",
+      "head_neck": "头颈朝泵柄，实看成立，实看成立",
+      "shoulders_arms": "一臂上伸挂牌一臂握备用管",
+      "torso_pelvis": "躯干前倾骨盆蹲姿，实看成立",
+      "knees_feet": "双膝弯曲双脚平落地面，实看成立",
+      "ground_support": "蹲姿双脚支撑有阴影，实看成立",
+      "hand_object_contact": "手挂停用牌、手握备用管，实看成立",
+      "gaze_object_orientation": "视线朝泵柄，实看成立，实看成立"
+    },
+    {
+      "page": 8,
+      "sha256": "a4f71aa406aec9aca5ece5d78ed1087a9d70c57182c47a0c58f8e3af6ba35583",
+      "head_neck": "头颈低头朝书，实看成立，实看成立",
+      "shoulders_arms": "双臂向前捧书，实看成立",
+      "torso_pelvis": "躯干骨盆朝右站立，实看成立",
+      "knees_feet": "双膝伸直双脚落地，实看成立",
+      "ground_support": "双脚平落地面有阴影，实看成立",
+      "hand_object_contact": "双手捧书两侧，实看成立",
+      "gaze_object_orientation": "视线朝书页，实看成立，实看成立"
+    },
+    {
+      "page": 9,
+      "sha256": "95b624772e5a2c76b041dba4752f9af5d5e08926e484dd3cddfec8cfadd6dcb6",
+      "head_neck": "头颈朝右上，实看成立，实看成立",
+      "shoulders_arms": "一臂扶泵柄一臂摊开，实看成立",
+      "torso_pelvis": "躯干骨盆朝右站立，实看成立",
+      "knees_feet": "双膝伸直双脚落地，实看成立",
+      "ground_support": "双脚平落地面有阴影，实看成立",
+      "hand_object_contact": "手扶泵柄、另一手摊开，实看成立",
+      "gaze_object_orientation": "视线朝右上，实看成立，实看成立"
+    }
+  ],
+  "scope": "Actual observations only; not generated from prompts."
+}

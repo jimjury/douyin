@@ -1,0 +1,143 @@
+{
+  "status": "passed",
+  "actual_images_viewed": true,
+  "reviewed_at_utc": "2026-12-13T08:42:44Z",
+  "plan_sha256": "1cc2f451ec453947dde5074d38bbee47535460c61195cc47016dee70501088ca",
+  "manifest_sha256": "6e998514c0848a8812815cea4f30398029485d715ac7eeeb48898aa4bb8c7534",
+  "pages": [
+    {
+      "page": 1,
+      "sha256": "6b3c5f2f3f4e285988ffd6d2c7dcecf7fa2d033e2a778253da4b25c981849b5f",
+      "observation": "青年记分牌旁双手抱头自责，两位球手摊手困惑，半翻卡片与地上羽毛球可见，全员双脚平贴木地板，无可读伪字。",
+      "physical_evidence": "青年记分牌旁双手抱头自责，两位球手摊手困惑，半翻卡片与地上羽毛球可见，全员双脚平贴木地板，无可读伪字。"
+    },
+    {
+      "page": 2,
+      "sha256": "03dcb649756a5d1c07becf7fe73a074caeff3baf1c909a36c4377835c90c81f1",
+      "observation": "青年抱记录夹板指向记分牌卡片，蓝衣女球手低头看牌，墙面球拍羽毛球为装饰图案，两人双脚平贴。",
+      "physical_evidence": "青年抱记录夹板指向记分牌卡片，蓝衣女球手低头看牌，墙面球拍羽毛球为装饰图案，两人双脚平贴。"
+    },
+    {
+      "page": 3,
+      "sha256": "e36cbb386711a7bc6473f42947a97c6a1b32bf2b854b9ec162f5a719c253ba99",
+      "observation": "蓝衣女球手挥拍击球过网、对手举拍接球，青年场边抱夹板观看，球网支柱与木地板关系合理。",
+      "physical_evidence": "蓝衣女球手挥拍击球过网、对手举拍接球，青年场边抱夹板观看，球网支柱与木地板关系合理。"
+    },
+    {
+      "page": 4,
+      "sha256": "8c29afed285ea043f5ffea958e60457ffe28ccc5d7a467c97425c64336ee24af",
+      "observation": "女球手捧记录夹板横线勾选图形，青年一手指记分牌一手扶牌顶共同核对，两人双脚平贴，背景篮球为体育馆杂物。",
+      "physical_evidence": "女球手捧记录夹板横线勾选图形，青年一手指记分牌一手扶牌顶共同核对，两人双脚平贴，背景篮球为体育馆杂物。"
+    },
+    {
+      "page": 5,
+      "sha256": "760a46a7765cac1b1ec009c5dde69969a093550e1df5938e5d6f4c111800f26a",
+      "observation": "青年一手按胸口一手暂停手势认责任，女球手抱拍点头，记分牌在小桌上，两人双脚平贴。",
+      "physical_evidence": "青年一手按胸口一手暂停手势认责任，女球手抱拍点头，记分牌在小桌上，两人双脚平贴。"
+    },
+    {
+      "page": 6,
+      "sha256": "12c985c88871fba50ca2e4642bfa8f3bbba811c9f11ada2459eae8089e2e064d",
+      "observation": "志愿者长椅安静写小卡，青年桌旁逐张检查记分卡片，坐姿有长椅承重双脚平贴，背景篮球网与篮球为体育馆环境。",
+      "physical_evidence": "志愿者长椅安静写小卡，青年桌旁逐张检查记分卡片，坐姿有长椅承重双脚平贴，背景篮球网与篮球为体育馆环境。"
+    },
+    {
+      "page": 7,
+      "sha256": "07fa516a30569b3346d77559f61596937c800ce8cc306fde59eabf656ca76774",
+      "observation": "女球手拢手喊分，青年坐椅翻记分卡并在夹板打勾抬头确认，网后球手举拍等待，坐姿承重清楚。",
+      "physical_evidence": "女球手拢手喊分，青年坐椅翻记分卡并在夹板打勾抬头确认，网后球手举拍等待，坐姿承重清楚。"
+    },
+    {
+      "page": 8,
+      "sha256": "34be858c24f995a1bcb69d07e1c5eb14281e5ba7e201ad7233a91f3749c95abc",
+      "observation": "青年长椅捧书阅读书页朝自己，球拍靠长椅羽毛球在地，双脚平贴，球网在背景。",
+      "physical_evidence": "青年长椅捧书阅读书页朝自己，球拍靠长椅羽毛球在地，双脚平贴，球网在背景。"
+    },
+    {
+      "page": 9,
+      "sha256": "c8cef8640384de60491e38a1882e1aceb0a26f4b11d0d1547b00bcb65796bb0f",
+      "observation": "球手隔网握手，青年扶整齐记分牌抱夹板，蓝衣球手竖大拇指握拍，全员双脚平贴木地板。",
+      "physical_evidence": "球手隔网握手，青年扶整齐记分牌抱夹板，蓝衣球手竖大拇指握拍，全员双脚平贴木地板。"
+    }
+  ],
+  "transitions": [
+    {
+      "from": 1,
+      "to": 2,
+      "observation": "自责后换回漏翻事实"
+    },
+    {
+      "from": 2,
+      "to": 3,
+      "observation": "说清事实后重打一球确认影响"
+    },
+    {
+      "from": 3,
+      "to": 4,
+      "observation": "重打后拿记录纸核对"
+    },
+    {
+      "from": 4,
+      "to": 5,
+      "observation": "核对后认责任范围"
+    },
+    {
+      "from": 5,
+      "to": 6,
+      "observation": "认责任后守边界不表态不带过"
+    },
+    {
+      "from": 6,
+      "to": 7,
+      "observation": "边界后下一场新办法实测"
+    },
+    {
+      "from": 7,
+      "to": 8,
+      "observation": "实测后读原著意译"
+    },
+    {
+      "from": 8,
+      "to": 9,
+      "observation": "来源后返场握手兑现"
+    }
+  ],
+  "criteria": {
+    "depth": {
+      "status": "passed",
+      "evidence": "第2页换回事实、第3页影响、第4页核对、第5页责任范围、第7页改法实测，机制链完整。"
+    },
+    "hook": {
+      "status": "passed",
+      "evidence": "首图抱头自责与球手困惑、半翻记分牌同屏，具体可见。"
+    },
+    "payoff": {
+      "status": "passed",
+      "evidence": "末页隔网握手、整齐记分牌与大拇指，兑现比事实和改法说清。"
+    },
+    "anatomy": {
+      "status": "passed",
+      "evidence": "逐页七项身体观察见mao_pose_review，头胸髋膝鞋方向一致。"
+    },
+    "physical": {
+      "status": "passed",
+      "evidence": "双脚平贴、坐姿有椅面长椅承重、手物真实接触，无悬浮人物；背景篮球等为体育馆环境杂物。"
+    },
+    "continuity": {
+      "status": "passed",
+      "evidence": "翻页记分牌半翻到整齐、记录夹板贯穿核对与实测、蓝衣球手身份延续，配角下装发型有页间变化但不影响论证识别。"
+    },
+    "typography": {
+      "status": "passed",
+      "evidence": "Yozai大字两至三行，黑字青绿强调，细框与画小漫落款统一，无溢出。"
+    },
+    "novelty": {
+      "status": "passed",
+      "evidence": "载体社区体育馆羽毛球记分台漏翻一分，避开近5期032食堂033工具屋034展览志愿班035菜园036剧团排练。"
+    }
+  },
+  "defects": [],
+  "platform_preview": "pending",
+  "music_audition": "pending",
+  "published": false
+}

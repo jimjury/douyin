@@ -1,0 +1,148 @@
+{
+  "status": "passed",
+  "actual_images_viewed": true,
+  "plan_sha256": "aca3ec96519b61cd06b224c7d1d522aa27ac269727cf2fdbcea43b0d0c8efe4d",
+  "manifest_sha256": "2867070473bc21f211b969a8811c6e23c052b5ea6aa968ebc4c67d6007010bec",
+  "pages": [
+    {
+      "page": 1,
+      "sha256": "39601a810e0cf4a634352fd475c53770ec1914eba1f50c1386c59f92f8e8688e",
+      "observation": "首图以钢琴旁停顿配合具体的第九小节。",
+      "physical_evidence": "侧面遮挡合理，手触键、谱本靠实、三踏板和落地双足。"
+    },
+    {
+      "page": 2,
+      "sha256": "80b47b75aa628844574ee3949d897c38f68cb02ec1232f9335d97790c5fc316d",
+      "observation": "以同机位拍出返回开头的双手中区位置。",
+      "physical_evidence": "双手沿各自袖口接上，五指轮廓自然，黑键以两键、三键交替；三踏板正对琴体。"
+    },
+    {
+      "page": 3,
+      "sha256": "7bbffaf9b9be4292769afc704aba7cea3af512c0c5d4e841d36810dd0745a743",
+      "observation": "只动右手，到右半区独奏第九小节。",
+      "physical_evidence": "同样的琴键组和琴凳，弯曲的腕指与实际白键相接，没有独立悬空前臂。"
+    },
+    {
+      "page": 4,
+      "sha256": "6ccb7b37183ca552bdfa28a44d72fbf2fac967e4c9a51a0f60bc5bfc17f0ad95",
+      "observation": "特写回到前一小节手位，右侧空键在图中清楚可辨。",
+      "physical_evidence": "五指和一只右腕，卷袖连续，黑键依旧按同节律排列；座凳不在此构图。"
+    },
+    {
+      "page": 5,
+      "sha256": "2054303732af6c3a7e1de68d9ef579f6e29a83a90780c56e9cd56fa2e43fc1de",
+      "observation": "斜看换位后落下的单个高音键，图文不假画动作轨迹。",
+      "physical_evidence": "黑键两、三、两、三；右手五指，食指靠实键缘，前臂进画方向合理。"
+    },
+    {
+      "page": 6,
+      "sha256": "ada1e49a29306be6c37aed43ff63fb8679140f4c3c864aec8821ff08d727c51f",
+      "observation": "后机位把手位验证接回实际弹奏的一小段。",
+      "physical_evidence": "左右手各连肩肘腕，两足旁开着地；黑凳支持身体，米色谱本在琴架上。"
+    },
+    {
+      "page": 7,
+      "sha256": "5c2c190da12b66d95fbe2ac8c5019107dae34bbe72cb4e40fa6e7b625cc7f483",
+      "observation": "废纸上的直角和正在切的小段为迁移例。",
+      "physical_evidence": "左手按纸在刀口远侧，右手扣剪柄，两刃在纸口处接触，纸在木台平面受托。"
+    },
+    {
+      "page": 8,
+      "sha256": "ac9c0650f77c4a6e54e37d6ff7397b75255c57459884f143f638cbbd492c2957",
+      "observation": "双手离键，收尾限定慢弹完成，未保证演出。",
+      "physical_evidence": "双手落在膝、双脚踩地、身体在琴凳上，暗梅琴、米谱与三踏板未变。"
+    }
+  ],
+  "transitions": [
+    {
+      "from": 1,
+      "to": 2,
+      "observation": "侧视切到双手俯视，琴凳、白鞋黄后跟、三黄铜踏板和暗梅琴边吻合。"
+    },
+    {
+      "from": 2,
+      "to": 3,
+      "observation": "同一键床比较双手开头和单手高区；键盘不反转。"
+    },
+    {
+      "from": 3,
+      "to": 4,
+      "observation": "复看第八小节的中部右手，空出来的高音区提供直接方向对比。"
+    },
+    {
+      "from": 4,
+      "to": 5,
+      "observation": "由上方看起点切到斜视落键，仍是同色琴沿和向右选高音，不画第二只右手。"
+    },
+    {
+      "from": 5,
+      "to": 6,
+      "observation": "单动作放回短段，换后机位交代双手与实际坐姿，谱本未成为其他物件。"
+    },
+    {
+      "from": 6,
+      "to": 7,
+      "observation": "独立剪纸迁移：只沿用同一人物卷袖，不把画面当作琴台。"
+    },
+    {
+      "from": 7,
+      "to": 8,
+      "observation": "回到原琴房，双足和三踏板存在，完成一遍后双手不再触琴。"
+    }
+  ],
+  "criteria": {
+    "depth": {
+      "status": "passed",
+      "evidence": "P02–P04 对比熟段重复、摆好手的单段、从上段换位三种条件；P05–P06 分开局部练法与短段验证。"
+    },
+    "hook": {
+      "status": "passed",
+      "evidence": "首图在缩放下可读具体停止位置，前三页交付开始和连接不同的信息。"
+    },
+    "payoff": {
+      "status": "passed",
+      "evidence": "P08回到第一张图的同一琴，已从到第九就退回变成慢速完成；未许诺原速或演出。"
+    },
+    "anatomy": {
+      "status": "passed",
+      "evidence": "放大核对 P02–P05 的右手拇指位置、腕臂连接和手足可见状态。人物母图双眼下方比原角色；定稿侧面只能看见近眼，下方干净，不把遮挡处记作看见。"
+    },
+    "physical": {
+      "status": "passed",
+      "evidence": "两三黑键循环在各作证页一致，琴凳支撑、三踏板、双足落地和右手持剪接纸逐页实看。"
+    },
+    "continuity": {
+      "status": "passed",
+      "evidence": "暗梅色琴边、靛色声毡、浅橡木地面、近黑方腿凳及单一米色谱本跨页检查。"
+    },
+    "typography": {
+      "status": "passed",
+      "evidence": "1086×1448 大图与348像素手机宽度预览读字；Yozai 72、青绿强调与单细框一致；不是平台真机预览。"
+    },
+    "novelty": {
+      "status": "passed",
+      "evidence": "检查过去五篇代表页和策划核对；坐姿与多次局部琴键对照，没有移用独立发布的壁画廊或演讲台。"
+    }
+  },
+  "defects": [
+    {
+      "status": "closed",
+      "resolution": "P01用R003侧视重画，保留琴、三踏板、宾主位置和地面支撑。"
+    },
+    {
+      "status": "closed",
+      "resolution": "P03、P04、P05改用已核键床，去掉错手、孤臂或错误键组；采用R007、R012、R014复核方向与接触。"
+    },
+    {
+      "status": "closed",
+      "resolution": "P07去掉不相关的琴房分镜，采用R017单幅实看剪口与双手。"
+    }
+  ],
+  "publication_checks": {
+    "actual_douyin_mobile_preview": "pending",
+    "ai_disclosure": "pending",
+    "music_license": "pending",
+    "music_audition": "pending",
+    "published": false
+  }
+}

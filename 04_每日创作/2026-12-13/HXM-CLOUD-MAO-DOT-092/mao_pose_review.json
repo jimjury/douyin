@@ -1,0 +1,106 @@
+{
+  "status": "passed",
+  "manifest_sha256": "98d21e7fa0ba9b9eb1f5e85caf65774833294e81c55c8b75ab77cd277bd0a7e1",
+  "pages": [
+    {
+      "page": 1,
+      "sha256": "f73addb0a889b40d8305897710a903dc94ca25885786200c1410b7fff1ce8555",
+      "head_neck": "头颈朝右上看季节卡",
+      "shoulders_arms": "一臂指向季节卡一臂扶桌沿",
+      "torso_pelvis": "躯干骨盆朝桌站立，实看成立",
+      "knees_feet": "双膝伸直双脚落地，实看成立",
+      "ground_support": "双脚平落地面有阴影，实看成立",
+      "hand_object_contact": "手指季节卡、手扶桌沿",
+      "gaze_object_orientation": "视线朝季节卡，实看成立"
+    },
+    {
+      "page": 2,
+      "sha256": "c39f2b99c6c6d384e0321477dfe5c4ba010c8f8bc46a907ecb2db68c75790f59",
+      "head_neck": "头颈低头朝坐垫，实看成立",
+      "shoulders_arms": "一臂扶坐垫一臂拉拆线",
+      "torso_pelvis": "躯干前倾骨盆朝桌，实看成立",
+      "knees_feet": "双膝伸直双脚落地，实看成立",
+      "ground_support": "双脚平落地面有阴影，实看成立",
+      "hand_object_contact": "手扶坐垫、手指捏拆线",
+      "gaze_object_orientation": "视线朝坐垫，实看成立"
+    },
+    {
+      "page": 3,
+      "sha256": "6d24aef80b0185db7ac19eb1a68abd5b8f56eae5330a1d7e546c671f4915cbec",
+      "head_neck": "头颈朝右看坐垫方向",
+      "shoulders_arms": "一臂按雪花卡一臂摊向坐垫",
+      "torso_pelvis": "躯干骨盆朝桌站立，实看成立",
+      "knees_feet": "双脚落地一脚近桌腿，实看成立",
+      "ground_support": "双脚平落地面有阴影，实看成立",
+      "hand_object_contact": "手按雪花卡、另一手摊开",
+      "gaze_object_orientation": "视线朝坐垫方向，实看成立"
+    },
+    {
+      "page": 4,
+      "sha256": "8c0df0cf7d0f83551be5e793873bbaa5c6971d51e21de8e2f9c961bea24ec3f8",
+      "head_neck": "头颈低头朝工具盒",
+      "shoulders_arms": "双臂扶工具盒与盒盖",
+      "torso_pelvis": "躯干骨盆朝桌站立，实看成立",
+      "knees_feet": "双膝伸直双脚落地，实看成立",
+      "ground_support": "双脚平落地面有阴影，实看成立",
+      "hand_object_contact": "双手接触工具盒与盒盖",
+      "gaze_object_orientation": "视线朝盒内线团，实看成立"
+    },
+    {
+      "page": 5,
+      "sha256": "78424316d3c42681fbddc2984b18c7688f758fb2cecac460b16bc618064b6dae",
+      "head_neck": "头颈低头朝布片，实看成立",
+      "shoulders_arms": "双臂向前按两块布片",
+      "torso_pelvis": "躯干骨盆朝桌站立，实看成立",
+      "knees_feet": "桌后双脚落地，实看成立",
+      "ground_support": "双脚平落地面有阴影，实看成立",
+      "hand_object_contact": "双手分别按赭黄与青绿布片",
+      "gaze_object_orientation": "视线朝布片，实看成立"
+    },
+    {
+      "page": 6,
+      "sha256": "63b47c6b56867e2bed6ebe8d2b8f240b7ae65335d431c46436c0bfe1a7cd0761",
+      "head_neck": "头颈朝右下看夹具框",
+      "shoulders_arms": "一臂扶框边一臂触定位销",
+      "torso_pelvis": "躯干骨盆朝桌站立，实看成立",
+      "knees_feet": "双膝伸直双脚落地，实看成立",
+      "ground_support": "双脚平落地面有阴影，实看成立",
+      "hand_object_contact": "手扶框边、手指触定位销",
+      "gaze_object_orientation": "视线朝夹具框，实看成立"
+    },
+    {
+      "page": 7,
+      "sha256": "582217fe230b7be3315ca957c97fb98b0b8ec1dbbec307ed50316808f5057270",
+      "head_neck": "头颈略抬朝右上，实看成立",
+      "shoulders_arms": "双臂扶定位框两边",
+      "torso_pelvis": "躯干骨盆朝桌站立，实看成立",
+      "knees_feet": "双膝伸直双脚落地，实看成立",
+      "ground_support": "双脚平落地面有阴影，实看成立",
+      "hand_object_contact": "双手接触定位框边",
+      "gaze_object_orientation": "视线略抬与身体协调，实看成立"
+    },
+    {
+      "page": 8,
+      "sha256": "47c18045a339343ff9337250ee7af84758ac90e76cffee3f0e500a071daffba7",
+      "head_neck": "头颈朝右上平静休息",
+      "shoulders_arms": "双臂垂放双手交叠扶手腕",
+      "torso_pelvis": "躯干骨盆坐椅面，实看成立",
+      "knees_feet": "双膝弯曲双脚平落地面，实看成立",
+      "ground_support": "臀部坐椅面双脚落地，实看成立",
+      "hand_object_contact": "双手交叠在腿上扶手腕",
+      "gaze_object_orientation": "视线朝右上，实看成立"
+    },
+    {
+      "page": 9,
+      "sha256": "249c04934c2c29b673740b74aea92dd7f3c8cfc255fb2f4f50690802ba5e7c70",
+      "head_neck": "头颈朝右上看定位框",
+      "shoulders_arms": "一臂指向定位框一臂扶椅背",
+      "torso_pelvis": "躯干骨盆朝工具架站立，实看成立",
+      "knees_feet": "双膝伸直双脚落地，实看成立",
+      "ground_support": "双脚平落地面有阴影，实看成立",
+      "hand_object_contact": "手指定位框、手扶椅背",
+      "gaze_object_orientation": "视线朝定位框，实看成立"
+    }
+  ],
+  "scope": "逐页final大图实看七项身体观察，绑定每页PNG与当前manifest；人物为赭黄短身卡通青年。"
+}

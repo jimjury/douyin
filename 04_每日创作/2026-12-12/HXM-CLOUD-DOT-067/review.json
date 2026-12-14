@@ -1,0 +1,144 @@
+{
+  "status": "passed",
+  "actual_images_viewed": true,
+  "plan_sha256": "80a859e9b076ade45b63a059d5c7f76a2ef3288d75ad80440e84a5c0cee7e90d",
+  "manifest_sha256": "aba99d49211ca64f41f4555c3c8ce06b835ab00ffe3413e57afe6db6d2e0a720",
+  "pages": [
+    {
+      "page": 1,
+      "sha256": "ffc4d21d508768a17914774e2c398f416d1a322cdc0d082047d05fa2582eff45",
+      "observation": "走着看攻略而没停下来决定自己看什么。",
+      "physical_evidence": "砖拱步行区，原人双手支三折蓝灰攻略，三枝折线/页片内容只插图，伙伴同行未催。"
+    },
+    {
+      "page": 2,
+      "sha256": "37d72ae5340b8525cec07b88c82c18aefe679aa9953410967133c1b0c178f847",
+      "observation": "走完只记得下一步，不知想停哪。",
+      "physical_evidence": "原拱区两人停脚，攻略已合，伙伴空手张开询问。"
+    },
+    {
+      "page": 3,
+      "sha256": "41a03a83d414a6db608a3c3d9a063e222945c7b0a6ee9ed30c7e5b306b699f34",
+      "observation": "对两个地方不熟时先问基本展示内容。",
+      "physical_evidence": "哑绿廊双立牌各有独立木托，左粉塔、右蓝灰双窗，双方问答而没展示一张路线表。"
+    },
+    {
+      "page": 4,
+      "sha256": "c78fc07c62560f36c043126c4ea1306d8c9a763cc4d4a23961b1fe3a51cb04e6",
+      "observation": "用自己的理由写一个暂选。",
+      "physical_evidence": "近景有且一纸茶色便笺，笔尖接第二行；折起的灰蓝原攻略在桌侧而不在手里。"
+    },
+    {
+      "page": 5,
+      "sha256": "f672c1a29080dca48f1f70b3856fc02fb74c522f773d7e215c6a3a291d2ccfd1",
+      "observation": "别人的建议具体补充了能实际看到的内容。",
+      "physical_evidence": "塔厅示意真有一件小模型摆在左侧，塔和双窗两张旧卡仍在，茄紫衣指看模型。"
+    },
+    {
+      "page": 6,
+      "sha256": "34002b1af7eb6717b9379049b682612cb0093798777e9a908ebc874ed1d67a5f",
+      "observation": "基于同一个理由修改暂定地点，并不否定旧选择。",
+      "physical_evidence": "茶便笺放在蓝窗卡跟前，粉塔卡在左不动，原攻略仍可再看。"
+    },
+    {
+      "page": 7,
+      "sha256": "2da825b6a80018b9ea57f86a104816ae465d801ca117ddfa834230b031fa9b8a",
+      "observation": "不同任务也能先说出自选标准。",
+      "physical_evidence": "独立看书角有两本书与志愿馆员听具体篇幅，主角拿小札开口，不照抄推荐路径。"
+    },
+    {
+      "page": 8,
+      "sha256": "a5afcfc9c583fabeadeadaf975c62b058a1fc0c7f148175cf8fadb4b40ca8ed6",
+      "observation": "最后不是赶完路线，而是在合自己理由的地方停留。",
+      "physical_evidence": "旧织造房两扇蓝灰窗、木凳与光斑在平整屋内，人物停脚只托原形茶便笺，没展开大攻略。"
+    }
+  ],
+  "transitions": [
+    {
+      "from": 1,
+      "to": 2,
+      "observation": "三折从边走边看转为停下来折上，向同伴说发现缺自己的倾向。"
+    },
+    {
+      "from": 2,
+      "to": 3,
+      "observation": "从已有行程体验转到了解两候选的基础情况，信息不全可以先问。"
+    },
+    {
+      "from": 3,
+      "to": 4,
+      "observation": "听清对象后自己落笔选择一处和一条理由，并未照抄全套顺序。"
+    },
+    {
+      "from": 4,
+      "to": 5,
+      "observation": "有光这一理由后，听志愿者补具体研究模型/现场观察的差异，得到比较证据。"
+    },
+    {
+      "from": 5,
+      "to": 6,
+      "observation": "双立牌保留在各自位置，只把自己的便笺移到真正想看窗光那项。"
+    },
+    {
+      "from": 6,
+      "to": 7,
+      "observation": "把‘想看什么再问人’换到独立读书任务，人物和书原样没有代选。"
+    },
+    {
+      "from": 7,
+      "to": 8,
+      "observation": "去实际虚构现场停在窗光处，便笺随身，首图的赶和尾图的停成为实际对照。"
+    }
+  ],
+  "criteria": {
+    "depth": {
+      "status": "passed",
+      "evidence": "基本介绍、独立暂选、外来证据、按同理由修订分开，不制造拒绝建议和自主的假二选一。"
+    },
+    "hook": {
+      "status": "passed",
+      "evidence": "有三折预约全路线但没人说得出最想看哪项，首两帧以不同手势停问。"
+    },
+    "payoff": {
+      "status": "passed",
+      "evidence": "一张自己写的理由卡从桌上选项旁到现场可见，真的看见光而不再赶。"
+    },
+    "anatomy": {
+      "status": "passed",
+      "evidence": "首近双侧下眼按参照，P02 与咨询口 P03 比对；原尾页夹攻略产生近似多手，调整后一手握卡一手垂下。"
+    },
+    "physical": {
+      "status": "passed",
+      "evidence": "砖拱仅步行，展示牌都开楔形座承托，模型不承重，茶便笺与三折纸有正确方向和支撑；窗光是故事视觉，不作建筑真实性承诺。"
+    },
+    "continuity": {
+      "status": "passed",
+      "evidence": "铅灰三折、茶便签、茄紫灰鬓伙伴、两枚展项对应稳定。板上窗为概括双窗图，不冒充精确图纸，现场仍有匹配色调双窗。"
+    },
+    "typography": {
+      "status": "passed",
+      "evidence": "八页最终版和348px接触表串读，P06 改短以不超990，字体和边界一致，无画内可辨机构名。"
+    },
+    "novelty": {
+      "status": "passed",
+      "evidence": "锈红拱廊、旧木窗斜光斑及两候选草图，与近期咨询训练、模型任务和借用画面都不重用。"
+    }
+  },
+  "defects": [
+    {
+      "status": "closed",
+      "resolution": "R008 最后一幕续拿展开折页且卡片下有可疑多手，R009 改单手只持自己便笺，双臂清楚，保留周围光斑。"
+    },
+    {
+      "status": "closed",
+      "resolution": "P06 原长行超990像素，缩为‘可我今天想看光照进屋’后重排。"
+    }
+  ],
+  "publication_checks": {
+    "actual_douyin_mobile_preview": "pending",
+    "ai_disclosure": "pending",
+    "music_license": "pending",
+    "music_audition": "pending",
+    "published": false
+  }
+}

@@ -1,0 +1,164 @@
+{
+  "status": "passed",
+  "actual_images_viewed": true,
+  "reviewed_at_utc": "2026-12-12T03:22:13.559406+00:00",
+  "plan_sha256": "a710146e2f99b0da08bb8bde823b6a100c2545fe624f86299778314c09b5e442",
+  "manifest_sha256": "2ee875c2fffbd14da4d3d577147b0edb75086931d3d9c39274ade91f6b17e894",
+  "pages": [
+    {
+      "page": 1,
+      "sha256": "179aa1fa37ccb108eb757bbebf2fcd207ff0680c7cc60ff0c5b68bfb550c4914",
+      "observation": "倒下确实发生；纸几乎全平，单夹在同灰板右，但没有夹纸。重排字幕把漏掉的名目明确为一步。",
+      "physical_evidence": "人物胯被圆酒红凳托住，两手在腿上，两鞋和桌腿分开接地。"
+    },
+    {
+      "page": 2,
+      "sha256": "23b908302d928dd3aa746846cb007d639df26dc47d647fca247ebe8481b49cf9",
+      "observation": "上下两格对折位置和夹子下边一致，先完成原方案的一步，再表现牌立起。",
+      "physical_evidence": "灰板连接台面，夹与纸底部实际接触，右侧单环有落影。"
+    },
+    {
+      "page": 3,
+      "sha256": "537afb2c447dc591d6f90b2da1905cdfe23b9520a05ce1056799202dfc71ea61",
+      "observation": "留存故障照片内折牌铺平、夹在右却不连纸，清楚支持漏执行。",
+      "physical_evidence": "双手由左右各拇指和指背夹照片外框，无腕扭曲；照片背景之外无实体牌。"
+    },
+    {
+      "page": 4,
+      "sha256": "a5c55d7972c989352bc992bfe7bcdd294eff3c9c057f25ff73953fb3916e4da7",
+      "observation": "左为已发生的未夹版本；右虚线只说明还没试到的夹边方案。",
+      "physical_evidence": "确实存在的一块灰板和一只红夹在左侧，右边不作为第二次实物结果。"
+    },
+    {
+      "page": 5,
+      "sha256": "d24b862fe881c97c6d8d5c8f97f302c034631d8241dbed8c5be9b5d4dd863a0a",
+      "observation": "只补一步，红夹到低右折边，一手稳纸一手操作金属环。",
+      "physical_evidence": "两手无重叠穿透，灰板有沿底阴影，夹和纸实际相触。"
+    },
+    {
+      "page": 6,
+      "sha256": "b2fb6442c04a3fe59219f89e5cce2639407a0869340b00de11828ffff50a4b75",
+      "observation": "离手后的牌独立立起来，唯一红夹在第5页同右低边；文字留完整执行还失败就改的条件。",
+      "physical_evidence": "板被桌面托，纸牌底边落板，银环平向右侧，桌脚接地。"
+    },
+    {
+      "page": 7,
+      "sha256": "ce571abce14d242869dc09a9972cb061f10af7f8886ff244f3c16d6ce074ae3f",
+      "observation": "独立保留两次模拟记录。修订后的右照片单一红夹块和银环，和第6页低右角一致。",
+      "physical_evidence": "两张照片纸彼此不重叠，暗灰压物落紫桌，两夹只在照片内部。"
+    },
+    {
+      "page": 8,
+      "sha256": "dacde1d49e5f858350c40689bc3ccff227937503e150ed3ac2596dc1bdd56a16",
+      "observation": "淡青布上空白书独立作为出处，正文明确古典启发与这次任务的差别。",
+      "physical_evidence": "书封落布，布在圆台且自然垂落，页以中脊连接。"
+    },
+    {
+      "page": 9,
+      "sha256": "50f2aa30e31fce7377ff556acd656e5ad2e36855f606416040252765d0eb31b8",
+      "observation": "卷入另一个读书讨论问题：材料有没有提前发，不预设讨论效果。",
+      "physical_evidence": "三张椅有独立桌脚、桌托封册及三点草图，画面无参与者或私人资料。"
+    }
+  ],
+  "transitions": [
+    {
+      "from": 1,
+      "to": 2,
+      "observation": "从倒下和空夹切去按计划的两步说明；同一灰板但夹位置由离纸到夹折边。"
+    },
+    {
+      "from": 2,
+      "to": 3,
+      "observation": "说明图回到原照片，原照片的夹并没在纸边，纸也没立起来。"
+    },
+    {
+      "from": 3,
+      "to": 4,
+      "observation": "照内灰板、平折纸、游离夹在左分格仍同身份；右保留虚线。"
+    },
+    {
+      "from": 4,
+      "to": 5,
+      "observation": "虚线所指差异进入实际重做，赭黄手只需放上独一红夹。"
+    },
+    {
+      "from": 5,
+      "to": 6,
+      "observation": "两手放开，夹位置仍在低右折边，竖起不靠人工支住。"
+    },
+    {
+      "from": 6,
+      "to": 7,
+      "observation": "复试画面和第一次照片并存，右下照能找到同低右夹。"
+    },
+    {
+      "from": 7,
+      "to": 8,
+      "observation": "从模拟照片进来源空书，没有捏造史料画面，也不把本作规则原著化。"
+    },
+    {
+      "from": 8,
+      "to": 9,
+      "observation": "出处转空椅和可见的待发册，真实要核哪一步由最后三行说清。"
+    }
+  ],
+  "criteria": {
+    "depth": {
+      "status": "passed",
+      "evidence": "原计划、现场实际与补步骤再试不是一回事；第6页说明不能永远拿步骤做借口。"
+    },
+    "hook": {
+      "status": "passed",
+      "evidence": "坏结果和漏做矛盾开场，第2页已说原动作，第3页交代照片证据。"
+    },
+    "payoff": {
+      "status": "passed",
+      "evidence": "把同一检查迁移到讨论准备，给出材料是否提前发这一具体行动。"
+    },
+    "anatomy": {
+      "status": "passed",
+      "evidence": "青年圆凳坐姿、抓照片和夹边两页手部逐一检查，软接触与脚底状态清楚。"
+    },
+    "physical": {
+      "status": "passed",
+      "evidence": "牌、桌、底板、手和夹都看清；补后的单夹落在低处纸折边，闭合不靠人体。"
+    },
+    "continuity": {
+      "status": "passed",
+      "evidence": "灰板、唯一深红夹和米白折牌各页明确；夹没有被从高到低随意挪，留档照对应真实出现状态。"
+    },
+    "typography": {
+      "status": "passed",
+      "evidence": "1086×1448九页三行，字号统一。重排仅P1、P7变化，其余哈希未动，实际复看新页。"
+    },
+    "novelty": {
+      "status": "passed",
+      "evidence": "浅紫课堂打样角比区别上一题展放讲义与七题纸桥，大主场是红夹和独立两照。"
+    }
+  },
+  "defects": [
+    {
+      "page": 1,
+      "status": "closed",
+      "problem": "初版纸仍有三角支撑，夹落在板外；首屏旧文字也容易误以为少了物件。",
+      "resolution": "R002改真正平折及板上游离夹，末行用‘有一步没做’，重新实看。"
+    },
+    {
+      "page": 6,
+      "status": "closed",
+      "problem": "初版夹在高处，与放夹时的低处位置不一致。",
+      "resolution": "R002将唯一红夹移到低右折边，离手且仍稳。"
+    },
+    {
+      "page": 7,
+      "status": "closed",
+      "problem": "R001右照片夹体像红块叠放，R002则保留过高夹点。",
+      "resolution": "R003与P6的同低右夹具比较，印片内只有一个连体夹块和一个清晰银环，重排后核通过。"
+    }
+  ],
+  "douyin_preview": "pending",
+  "phone_feed_check": "pending",
+  "audio_listening_and_license": "pending",
+  "ai_label_check": "pending",
+  "published": false
+}

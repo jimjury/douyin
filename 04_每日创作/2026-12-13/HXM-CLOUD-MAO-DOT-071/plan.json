@@ -1,0 +1,459 @@
+{
+  "id": "HXM-CLOUD-MAO-DOT-071",
+  "title": "意见有冲突，就一定要把对方变成对手吗",
+  "source_topic_id": "MAO-DOT-071",
+  "status": "draft",
+  "editorial": {
+    "topic_key": "MAO-DOT-071",
+    "reader_problem": "把所有不同意见都处理成人与人的敌对",
+    "central_claim": "先辨冲突性质与可协商条件，不把解决分歧自动升级为消灭对方声音",
+    "mechanism": "社区文艺活动室里一人静读、一人练唱，同地同刻互相干扰；把冲突定位为时段与空间条件重叠而非两人天生敌对，说清两种需求后错时预约、移动隔断分区，两种需求仍可并存。解决形式随冲突性质而定，能协商的先协商条件，越界伤人侵权则不要求忍受。",
+    "transfer": "争执时先问争的是资源、解释还是基本权利：资源看时段空间规则能否调整，解释看事实与依据，权利越界则制止并走正当渠道，不把对方自动变成对手。",
+    "boundary": "不要求忍受暴力或侵权；哲学概念不直接等同私人冲突，现代活动室案例是原创类比；错时分区需双方同意与场地规则支持，不保证一切分歧都能协商解决。",
+    "content_positioning": {
+      "primary_pillar": "阅读与经典启发",
+      "secondary_pillars": [
+        "沟通协商",
+        "工作方法"
+      ],
+      "growth_problem": "把所有不同意见都处理成人与人的敌对。",
+      "reader_change": "从一有冲突就分敌我，转到先辨冲突性质与可协商条件，再选解决形式。",
+      "positive_value_evidence": "第1页同室冲突、第2页定位时段空间、第4页说清需求、第5页错时、第6页分区并存、第8页协商条件、第9页权利边界、第10页三问兑现。"
+    },
+    "tag_selection": [
+      {
+        "tag": "毛选",
+        "evidence": "第7页《矛盾论》第六部分意译"
+      },
+      {
+        "tag": "沟通协商",
+        "evidence": "说清需求协商时段空间全篇"
+      },
+      {
+        "tag": "矛盾论",
+        "evidence": "对抗只是斗争一种形式"
+      }
+    ]
+  },
+  "scenes": [
+    {
+      "id": "A",
+      "types": "社区文艺活动室无隔断区",
+      "world": "暖白墙、浅木小桌、无数字圆钟、地毯、窗与门。"
+    },
+    {
+      "id": "B",
+      "types": "活动室预约墙",
+      "world": "墙上两排无字时段格，太阳与月亮图样块，靠墙小桌。"
+    },
+    {
+      "id": "C",
+      "types": "活动室窗边静读角",
+      "world": "上午窗光、窗边小桌、预约时段块。"
+    },
+    {
+      "id": "D",
+      "types": "活动室隔断分区",
+      "world": "浅木移动隔断屏风分左右，左静读右排练。"
+    },
+    {
+      "id": "E",
+      "types": "活动室靠墙小桌",
+      "world": "浅木小桌、需求卡、深青书。"
+    }
+  ],
+  "props": [
+    {
+      "id": "partner",
+      "identity": "同伴：栗色低马尾、浅灰蓝衬衫、深灰长裤，短身卡通，练唱者"
+    },
+    {
+      "id": "read_book",
+      "identity": "无字浅青色阅读书"
+    },
+    {
+      "id": "music_stand",
+      "identity": "黑色三脚谱架，架上无字谱页"
+    },
+    {
+      "id": "clock",
+      "identity": "无数字圆钟，只有指针"
+    },
+    {
+      "id": "lyric_folder",
+      "identity": "无字深灰歌词夹"
+    },
+    {
+      "id": "booking_wall",
+      "identity": "预约墙：两排无字时段格与太阳、月亮图样块"
+    },
+    {
+      "id": "need_cards",
+      "identity": "两张无字需求卡：张口歌唱图样、翻书图样"
+    },
+    {
+      "id": "partition",
+      "identity": "浅木色移动隔断屏风，带小脚轮"
+    },
+    {
+      "id": "source_book",
+      "identity": "无字深青色书"
+    },
+    {
+      "id": "shield_card",
+      "identity": "带盾形图样的无字边界卡"
+    }
+  ],
+  "pages": [
+    {
+      "page": 1,
+      "lines": [
+        "同一间活动室里，",
+        "排练声撞上了静读。"
+      ],
+      "scene_id": "A",
+      "scene": "社区文艺活动室：赭黄卫衣主角坐小桌前双手捧一本无字浅青书皱眉抬头，同伴栗色低马尾站在黑色谱架后张口练唱、一手扶谱架。两人同处一间无隔断的房间，窗与门敞亮。恰好两个人、一本书、一个谱架、无文字无数字无音符。",
+      "reader_gain": "钩子：一人要静读一人要排练，同地同刻的冲突同屏可见。",
+      "next_reason": "他们天生不能共处吗？",
+      "deletion_cost": "删掉失去具体问题与钩子。",
+      "protagonist_visible": true,
+      "props": [
+        "partner",
+        "read_book",
+        "music_stand"
+      ]
+    },
+    {
+      "page": 2,
+      "lines": [
+        "撞上的不是两个人，",
+        "是同一时段、同一空间。"
+      ],
+      "scene_id": "A",
+      "scene": "活动室墙前：主角一手指向墙上无数字圆钟、一手指向脚下同一块地毯区域，向同伴讲述；同伴抱着无字歌词夹点头倾听。恰好两个人、一面圆钟、一个歌词夹、无文字无数字。",
+      "reader_gain": "前3页收获一：冲突定位在时段与空间条件重叠，不是两人天生敌对。",
+      "next_reason": "时段空间条件能调整吗？",
+      "deletion_cost": "删掉失去性质辨认的第一步。",
+      "protagonist_visible": true,
+      "props": [
+        "partner",
+        "clock",
+        "lyric_folder"
+      ]
+    },
+    {
+      "page": 3,
+      "lines": [
+        "先别急着分输赢，",
+        "看条件能不能调整。"
+      ],
+      "scene_id": "B",
+      "scene": "活动室预约墙前：墙上两排无字时段块（太阳图样块与月亮图样块），主角一手扶一块时段块、一手向同伴示意，同伴一手托腮思考。恰好两个人、预约墙时段块、无文字无数字。",
+      "reader_gain": "前3页收获二：先查时段、空间与共同规则是否可调，不急于分输赢。",
+      "next_reason": "两人到底各需要什么？",
+      "deletion_cost": "删掉失去判断转向。",
+      "protagonist_visible": true,
+      "props": [
+        "partner",
+        "booking_wall"
+      ]
+    },
+    {
+      "page": 4,
+      "lines": [
+        "把需求说清：",
+        "一个要出声，一个要安静。"
+      ],
+      "scene_id": "B",
+      "scene": "预约墙前小桌：桌上两张无字需求卡，一张只有张口歌唱图样、一张只有翻书图样；主角一手扶翻书卡讲述，同伴一手扶歌唱卡点头。恰好两个人、两张需求卡、无文字无数字。",
+      "reader_gain": "中段增量：把对人的不满转成可核对的两种具体需求。",
+      "next_reason": "需求能同时满足吗？",
+      "deletion_cost": "删掉失去需求拆解页。",
+      "protagonist_visible": true,
+      "props": [
+        "partner",
+        "need_cards"
+      ]
+    },
+    {
+      "page": 5,
+      "lines": [
+        "错开时段试试：",
+        "上午静读，下午排练。"
+      ],
+      "scene_id": "C",
+      "scene": "活动室窗边上午光线：主角坐窗边小桌前安静翻书微笑，同伴不在场；墙上预约块太阳图样朝外。恰好一个人、一本书、预约时段块、无文字无数字。",
+      "reader_gain": "中段增量：错时后静读需求完整保留，不必赶走排练者。",
+      "next_reason": "排练的需求怎么办？",
+      "deletion_cost": "删掉失去错时证据的一半。",
+      "protagonist_visible": true,
+      "props": [
+        "read_book",
+        "booking_wall"
+      ]
+    },
+    {
+      "page": 6,
+      "lines": [
+        "分开空间试试：",
+        "隔断这边读，那边练。"
+      ],
+      "scene_id": "D",
+      "scene": "活动室中一道浅木移动隔断屏风：左侧主角坐小桌前翻书微笑，右侧同伴站在谱架后张口练唱，两人互不打扰、表情放松。恰好两个人、一道隔断、一本书、一个谱架、无文字无数字无音符。",
+      "reader_gain": "中段增量：分区后两种需求同刻并存，证明冲突在条件不在人。",
+      "next_reason": "这和原著有什么关系？",
+      "deletion_cost": "删掉失去分区并存证据。",
+      "protagonist_visible": true,
+      "props": [
+        "partner",
+        "partition",
+        "read_book",
+        "music_stand"
+      ]
+    },
+    {
+      "page": 7,
+      "lines": [
+        "读《矛盾论》才懂：",
+        "有矛盾，不等于只能对抗。"
+      ],
+      "scene_id": "E",
+      "scene": "活动室靠墙小桌旁：主角双手捧一本无字深青书向同伴讲述，同伴双手相握倾听点头，桌上两张需求卡一角入镜。恰好两个人、一本书、两张需求卡、无文字无数字。",
+      "reader_gain": "来源页：《矛盾论》第六部分对抗只是矛盾斗争一种形式的意译。",
+      "next_reason": "那该用什么办法解决？",
+      "deletion_cost": "删掉失去来源锚定。",
+      "protagonist_visible": true,
+      "props": [
+        "partner",
+        "source_book",
+        "need_cards"
+      ]
+    },
+    {
+      "page": 8,
+      "lines": [
+        "解决办法要配性质：",
+        "能协商的，先协商条件。"
+      ],
+      "scene_id": "B",
+      "scene": "预约墙前：主角与同伴各用一手把太阳块与月亮块分别放到上下两排时段格里，另一手相视微笑，达成共同规则。恰好两个人、预约墙时段块、无文字无数字。",
+      "reader_gain": "中段增量：解决形式随冲突性质而定，可协商的先谈时段空间规则。",
+      "next_reason": "什么情况不能只协商？",
+      "deletion_cost": "删掉失去方法与性质匹配页。",
+      "protagonist_visible": true,
+      "props": [
+        "partner",
+        "booking_wall"
+      ]
+    },
+    {
+      "page": 9,
+      "lines": [
+        "但若越界伤人侵权，",
+        "就不能只叫大家忍一忍。"
+      ],
+      "scene_id": "E",
+      "scene": "活动室小桌旁：主角一手举带盾形图样的无字边界卡、一手掌心朝外作停止手势，表情坚定；同伴站在一旁认真点头。恰好两个人、一张盾形卡、无文字无数字。",
+      "reader_gain": "边界：暴力侵权不属于可协商条件，不要求忍受，需制止并走正当渠道。",
+      "next_reason": "下次争执先问什么？",
+      "deletion_cost": "删掉失去权利边界。",
+      "protagonist_visible": true,
+      "props": [
+        "partner",
+        "shield_card"
+      ]
+    },
+    {
+      "page": 10,
+      "lines": [
+        "争执时先问一句：",
+        "争资源、解释，还是权利？"
+      ],
+      "scene_id": "D",
+      "scene": "活动室隔断旁全景：左侧主角合上书微笑，右侧同伴扶谱架微笑，两人隔着隔断相视点头，预约墙在背景。恰好两个人、一道隔断、一本书、一个谱架、无文字无数字。",
+      "reader_gain": "末页兑现：先辨争的是资源、解释还是基本权利，再选解决方式。",
+      "next_reason": "回扣首图：冲突不必变对手。",
+      "deletion_cost": "删掉失去结尾兑现。",
+      "protagonist_visible": true,
+      "props": [
+        "partner",
+        "partition",
+        "read_book",
+        "music_stand",
+        "booking_wall"
+      ]
+    }
+  ],
+  "story_review": {
+    "status": "passed",
+    "manual_read": true,
+    "hook_candidates": [
+      {
+        "id": "A",
+        "lines": [
+          "同一间活动室里，",
+          "排练声撞上了静读。"
+        ],
+        "why": "事件型：同室排练声撞上静读，冲突同屏可见，不剧透错时分区解法。"
+      },
+      {
+        "id": "B",
+        "lines": [
+          "意见有冲突，",
+          "就一定要把对方变成对手吗？"
+        ],
+        "why": "标题问题句抽象，没有具体场景与代价。"
+      },
+      {
+        "id": "C",
+        "lines": [
+          "有矛盾，",
+          "不等于只能对抗。"
+        ],
+        "why": "结论先行，是来源页判断，首图无事件张力。"
+      }
+    ],
+    "selected_hook_id": "A",
+    "beats": [
+      {
+        "page": 1,
+        "reader_gain": "钩子：一人要静读一人要排练，同地同刻的冲突同屏可见。",
+        "next_reason": "他们天生不能共处吗？",
+        "deletion_cost": "删掉失去具体问题与钩子。"
+      },
+      {
+        "page": 2,
+        "reader_gain": "前3页收获一：冲突定位在时段与空间条件重叠，不是两人天生敌对。",
+        "next_reason": "时段空间条件能调整吗？",
+        "deletion_cost": "删掉失去性质辨认的第一步。"
+      },
+      {
+        "page": 3,
+        "reader_gain": "前3页收获二：先查时段、空间与共同规则是否可调，不急于分输赢。",
+        "next_reason": "两人到底各需要什么？",
+        "deletion_cost": "删掉失去判断转向。"
+      },
+      {
+        "page": 4,
+        "reader_gain": "中段增量：把对人的不满转成可核对的两种具体需求。",
+        "next_reason": "需求能同时满足吗？",
+        "deletion_cost": "删掉失去需求拆解页。"
+      },
+      {
+        "page": 5,
+        "reader_gain": "中段增量：错时后静读需求完整保留，不必赶走排练者。",
+        "next_reason": "排练的需求怎么办？",
+        "deletion_cost": "删掉失去错时证据的一半。"
+      },
+      {
+        "page": 6,
+        "reader_gain": "中段增量：分区后两种需求同刻并存，证明冲突在条件不在人。",
+        "next_reason": "这和原著有什么关系？",
+        "deletion_cost": "删掉失去分区并存证据。"
+      },
+      {
+        "page": 7,
+        "reader_gain": "来源页：《矛盾论》第六部分对抗只是矛盾斗争一种形式的意译。",
+        "next_reason": "那该用什么办法解决？",
+        "deletion_cost": "删掉失去来源锚定。"
+      },
+      {
+        "page": 8,
+        "reader_gain": "中段增量：解决形式随冲突性质而定，可协商的先谈时段空间规则。",
+        "next_reason": "什么情况不能只协商？",
+        "deletion_cost": "删掉失去方法与性质匹配页。"
+      },
+      {
+        "page": 9,
+        "reader_gain": "边界：暴力侵权不属于可协商条件，不要求忍受，需制止并走正当渠道。",
+        "next_reason": "下次争执先问什么？",
+        "deletion_cost": "删掉失去权利边界。"
+      },
+      {
+        "page": 10,
+        "reader_gain": "末页兑现：先辨争的是资源、解释还是基本权利，再选解决方式。",
+        "next_reason": "回扣首图：冲突不必变对手。",
+        "deletion_cost": "删掉失去结尾兑现。"
+      }
+    ],
+    "depth_review": {
+      "default_belief": "一有不同意见就是人与人的敌对，解决分歧就是分输赢、让一方消失。",
+      "mechanism": "静读与练唱本身不互斥，互斥的是同一时段同一空间这一条件组合；条件可调时冲突可由错时、分区、共同规则化解，需求双方都不必被消灭。把条件冲突误读成人格敌对，才会把解决方式自动升级为对抗。",
+      "evidence_chain": [
+        {
+          "pages": [
+            1,
+            2
+          ],
+          "observation": "同室同刻排练声干扰静读；圆钟与同一地毯指出重叠在时段与空间。",
+          "inference": "冲突的载体是条件组合，不是两个人天生不能共处。"
+        },
+        {
+          "pages": [
+            5,
+            6
+          ],
+          "observation": "错时后上午静读完整保留；隔断分区后左右同时读与练互不打扰。",
+          "inference": "调整条件后两种需求并存，证明不必消灭任何一方声音。"
+        },
+        {
+          "pages": [
+            8,
+            9
+          ],
+          "observation": "双方共同排预约块达成规则；盾形卡划出越界伤人侵权不忍让。",
+          "inference": "能协商的协商条件，权利越界则换解决形式，方法须配性质。"
+        }
+      ],
+      "transfer_test": {
+        "different_context": "合租室友一人夜里开会、一人早睡。",
+        "application": "先辨争的是作息资源、噪音解释还是休息权利，再谈时段、房间与共同规则，而非先把室友定性为对手。"
+      },
+      "boundary": "暴力侵权不要求忍受；哲学概念不直接等同私人冲突；协商需双方同意与规则支持，不保证一切分歧都能谈拢。"
+    },
+    "page_budget": {
+      "page_count": 10,
+      "why_this_length": "钩子、定位条件、转向、说清需求、错时、分区、来源、协商、权利边界、兑现各一页，共10页。",
+      "merge_check": "并第5、6页会混错时与分区两种条件调整证据；并第8、9页会混协商与权利边界。",
+      "expansion_check": "再扩会重复预约或排练场景，不增加新认识。"
+    }
+  },
+  "published": false,
+  "visual_world": {
+    "world_key": "community_arts_room_reading_vs_singing_rehearsal_partition_booking_wall",
+    "event_key": "same_room_same_time_reading_singing_conflict_stagger_partition_coexist",
+    "primary_setting": "社区文艺活动室静读与练唱同地同刻冲突：定位时段空间重叠，说清出声与安静两种需求，错时预约与移动隔断分区后并存，协商条件并划权利边界",
+    "core_props": [
+      "无字浅青阅读书",
+      "黑色谱架",
+      "无数字圆钟",
+      "预约墙太阳月亮时段块",
+      "两张需求卡",
+      "浅木移动隔断屏风",
+      "盾形边界卡"
+    ],
+    "composition_signatures": [
+      "坐桌捧书皱眉同伴谱架练唱",
+      "指圆钟指地毯讲述同伴抱歌词夹",
+      "扶时段块示意同伴托腮",
+      "扶需求卡对谈",
+      "窗边独坐翻书微笑",
+      "隔断左右读与练",
+      "捧深青书讲述同伴倾听",
+      "两人各放时段块相视笑",
+      "举盾形卡停止手势",
+      "隔断旁合书与扶谱架相视点头"
+    ]
+  },
+  "series_id": "HXM-MAO-CARTOON-V1",
+  "character_id": "CHAR-XIAOHE-CARTOON-V1",
+  "narrative_mode": "multi_scene_explanatory_visual_metaphors",
+  "primary_source": {
+    "id": "S03",
+    "title": "矛盾论",
+    "url": "https://www.marxists.org/chinese/maozedong/marxist.org-chinese-mao-193708.htm",
+    "volume": 1,
+    "date": "1937-08",
+    "locator": "第六部分：对抗在矛盾中的地位"
+  }
+}

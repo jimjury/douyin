@@ -1,0 +1,15 @@
+{
+  "status": "passed",
+  "manual_read": true,
+  "plan_sha256": "3bc99d08d6957b481194681816b17cbc51e2de3a01c5cd45123c5be748d96b6e",
+  "primary_source_id": "S02",
+  "source_url": "https://www.marxists.org/chinese/maozedong/marxist.org-chinese-mao-193707.htm",
+  "edition_check_url": "https://www2.scut.edu.cn/party_org/2012/1229/c3210a67040/page.htm",
+  "source_locator": "《毛泽东选集》第1卷《实践论》（1937年7月），从认识到实际行动并看能否实现预想结果、主观认识随实际变化部分。",
+  "original_context_note": "文章在当时组织及社会实践背景中批评主观主义，谈方案适应实际条件的变化；不是报务或活动张贴规范。",
+  "paraphrase_note": "形成新认识还需把它放入行动，观察真实产出并在实践中如何修正。",
+  "modern_application_note": "虚构活动入口、打样、领用和快捷答复是现代情境应用，与原文历史例子和主题分开。",
+  "limits_note": "两个走练、入口及纸上图符都是原创虚构或无字示意；真实路线先核场地许可，观察结果不推广为所有人都会找对，也不提供实际门禁或安全指引。",
+  "quote_mode": "no_direct_quotes",
+  "direct_quotes": []
+}

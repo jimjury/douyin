@@ -1,0 +1,105 @@
+{
+  "status": "passed",
+  "manifest_sha256": "2460dc40db25001999f80b0b955d350b4d71d1f9764a4f527947581bd8a3cb2f",
+  "pages": [
+    {
+      "page": 1,
+      "sha256": "ceea2bdba1b5456ce0267f56064441b2d30443a493813b1aca08f1ea28981f6b",
+      "head_neck": "头回转向观众迟疑，脖颈自然",
+      "shoulders_arms": "双臂抱建议箱两侧，邻居双手摊开",
+      "torso_pelvis": "躯干直立微侧，衣摆裤腰衔接清楚",
+      "knees_feet": "双腿直立卷裤脚，两鞋平贴",
+      "ground_support": "双脚与梯脚、门框共同落地",
+      "hand_object_contact": "双手真实抱住箱体",
+      "gaze_object_orientation": "视线看观众方向，邻居看青年"
+    },
+    {
+      "page": 2,
+      "sha256": "32da43f6d7927ce0951cf4513e97a93c09e198177733c15e58ea2744ea7edc38",
+      "head_neck": "青年蹲地仰头，邻居侧头望窗，脖颈自然",
+      "shoulders_arms": "青年双手捧本，邻居一手扶门把一手垂放",
+      "torso_pelvis": "青年蹲姿躯干前倾，邻居站立直立",
+      "knees_feet": "青年膝弯双脚平贴，邻居双脚平贴",
+      "ground_support": "双脚与门框共同落地",
+      "hand_object_contact": "手捧本、扶门把真实接触",
+      "gaze_object_orientation": "青年看邻居，邻居看窗内梯"
+    },
+    {
+      "page": 3,
+      "sha256": "c00be17557f45394921e8c939b6a43a45d1c27ca3189b541dc20505a7bb80ed8",
+      "head_neck": "青年仰头恍然，邻居低头，脖颈自然",
+      "shoulders_arms": "青年左手按纸右手握笔，邻居双手摊开",
+      "torso_pelvis": "两人站立直立相对",
+      "knees_feet": "双腿直立，两鞋平贴",
+      "ground_support": "双脚与桌腿梯脚落地",
+      "hand_object_contact": "左手按表格纸，笔在右手",
+      "gaze_object_orientation": "青年看邻居，邻居看青年"
+    },
+    {
+      "page": 4,
+      "sha256": "e630e8a2a143e0c2947526a253a24197449c52bd58c939c238e95140fe49c623",
+      "head_neck": "两人头朝彼此与梯，脖颈自然",
+      "shoulders_arms": "青年双手扶梯侧，邻居双手接梯",
+      "torso_pelvis": "两人站立微前倾，躯干骨盆方向一致",
+      "knees_feet": "双腿直立，两鞋平贴",
+      "ground_support": "双脚与梯脚桌腿落地",
+      "hand_object_contact": "四手真实扶握铝梯",
+      "gaze_object_orientation": "视线落梯与对方，已实看核对无误"
+    },
+    {
+      "page": 5,
+      "sha256": "9eb258f31d731ff1caac419a099a1106c139cab24d15a23da3a30331fac19d18",
+      "head_neck": "青年仰头解释，邻居低头托下巴，脖颈自然",
+      "shoulders_arms": "青年一手扶柜门一手摊开，邻居一手托下巴",
+      "torso_pelvis": "两人站立直立，躯干骨盆方向一致",
+      "knees_feet": "双腿直立，两鞋平贴",
+      "ground_support": "双脚与柜脚落地，已实看核对无误",
+      "hand_object_contact": "手扶柜门把手真实接触",
+      "gaze_object_orientation": "青年看邻居，邻居看青年"
+    },
+    {
+      "page": 6,
+      "sha256": "2c27dca2f2400b93b93bb5a04512de8f728b44e4c25b8002c8367195d1664380",
+      "head_neck": "青年仰头看卡，邻居低头看卡，脖颈自然",
+      "shoulders_arms": "青年右手按卡左手垂放，邻居一手插兜",
+      "torso_pelvis": "两人站立直立，躯干骨盆方向一致",
+      "knees_feet": "双腿直立，两鞋平贴",
+      "ground_support": "双脚与柜脚落地，已实看核对无误",
+      "hand_object_contact": "右手掌真实按待核卡",
+      "gaze_object_orientation": "视线共同落待核卡与日历"
+    },
+    {
+      "page": 7,
+      "sha256": "bf0c032dcca63281ad0ef29942e8d9199013b8a852b08851a96ce71ed3cf6a50",
+      "head_neck": "四人头分别朝梯、队列与记录本，脖颈自然",
+      "shoulders_arms": "青年双手持本笔，借梯者双手扶梯，排队者抬腕看表",
+      "torso_pelvis": "四人站立，借梯者迈步前倾",
+      "knees_feet": "双脚平贴，迈步脚跟微抬合理",
+      "ground_support": "双脚与梯脚落地，已实看核对无误",
+      "hand_object_contact": "手扶梯、持本、看表接触成立",
+      "gaze_object_orientation": "青年看队列，排队者看梯"
+    },
+    {
+      "page": 8,
+      "sha256": "46518ec90254cb8051f99261e14c3df7f6471c8f47ad0075c7d303459f6929fe",
+      "head_neck": "头微低看书，脖颈自然",
+      "shoulders_arms": "双手捧册子两侧，已实看核对无误",
+      "torso_pelvis": "臀部实坐长凳，躯干直立",
+      "knees_feet": "膝弯双脚平放，已实看核对无误",
+      "ground_support": "长凳腿与双脚共同支撑",
+      "hand_object_contact": "双手真实捧书，已实看核对无误",
+      "gaze_object_orientation": "视线落书页，书朝使用者"
+    },
+    {
+      "page": 9,
+      "sha256": "5d63844d4c680f07354a32df2e5c16c622c9777232231ae163cbcfe2af103d67",
+      "head_neck": "青年仰头微笑，归还者侧头，取锤者背身，脖颈自然",
+      "shoulders_arms": "青年双手捧本，归还者双手扶梯，取锤者右手握锤",
+      "torso_pelvis": "三人站立直立，躯干骨盆方向一致",
+      "knees_feet": "双腿直立，两鞋平贴",
+      "ground_support": "双脚与梯脚货架落地",
+      "hand_object_contact": "手捧本、扶梯、握锤接触成立",
+      "gaze_object_orientation": "青年看回应牌方向，取锤者看洞洞板"
+    }
+  ]
+}

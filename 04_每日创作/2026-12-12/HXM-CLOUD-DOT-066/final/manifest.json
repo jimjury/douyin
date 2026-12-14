@@ -1,0 +1,108 @@
+{
+  "plan_sha256": "3a2f69be7167f3479a3b2e867012c4566119a97fe3ef2c3685979c79e18410fd",
+  "files": [
+    {
+      "page": 1,
+      "file": "01.png",
+      "sha256": "8ed4d815b9aad2b55481e8b33eea6b8877526f2b0687c966394b91a8c087c6fb",
+      "raw_sha256": "0e0b0c1bb11aae9f11d3222400688896d2804cf4b46699d2d30747e7c39e8784",
+      "artwork_bounds": [
+        36,
+        446,
+        1014,
+        760
+      ]
+    },
+    {
+      "page": 2,
+      "file": "02.png",
+      "sha256": "4175db8307597c884015b2a1f66d8746ce010075a02e5764cd56b0851b891e2c",
+      "raw_sha256": "ad864fc4b49ed9ebb4c5d5ea92514acac6cb64a0a77d62e35c6154ccb828e4f4",
+      "artwork_bounds": [
+        36,
+        446,
+        1014,
+        760
+      ]
+    },
+    {
+      "page": 3,
+      "file": "03.png",
+      "sha256": "f0d17cff46bc8cd7e4cd944488eab8d90058ee52843923088d3b1505a294363c",
+      "raw_sha256": "155f3cf6913fe2ba583b9f1b221b4afba4b0fefe0e5a21d0743d40a60c1ae2a8",
+      "artwork_bounds": [
+        36,
+        446,
+        1014,
+        760
+      ]
+    },
+    {
+      "page": 4,
+      "file": "04.png",
+      "sha256": "e8067737b1f27e8e0694f2f1883e38cb89f12f867a0e79aa8f799b2f8eac6e6f",
+      "raw_sha256": "8802b51da18cf2320d0bfed6d477542e153212d7ad9a20219b4600eee182a008",
+      "artwork_bounds": [
+        36,
+        446,
+        1014,
+        760
+      ]
+    },
+    {
+      "page": 5,
+      "file": "05.png",
+      "sha256": "2fd1020973e23e662be4c417b5ba1c7b4a09740b9a922bba377d0da3e87ed87c",
+      "raw_sha256": "afa4862622e507f296122d51d03d5a7b0a32a540e4593fa1a1afc0fe896bc672",
+      "artwork_bounds": [
+        36,
+        446,
+        1014,
+        760
+      ]
+    },
+    {
+      "page": 6,
+      "file": "06.png",
+      "sha256": "f8327a08caf0e14493e41507d9778966690df8657f3604d5d30c19998893edfc",
+      "raw_sha256": "7d412dd2d8da066eedfeeb21c6194d0d14153b7f877df8ef8d99377058df05c2",
+      "artwork_bounds": [
+        36,
+        446,
+        1014,
+        760
+      ]
+    },
+    {
+      "page": 7,
+      "file": "07.png",
+      "sha256": "cd53bfb61ba698c390678330de64ffdcfad5a8236db659a03f45f08c5446d54f",
+      "raw_sha256": "a65dde4637f85dae220287517332f6050e8bfb35d7af82ad858152aca59c10e2",
+      "artwork_bounds": [
+        36,
+        446,
+        1014,
+        760
+      ]
+    },
+    {
+      "page": 8,
+      "file": "08.png",
+      "sha256": "998351241ce7cbd6faa47da4b5ee5430ba70342849d63a8df2a4f79bb354da5d",
+      "raw_sha256": "9ecd62f1909450b4d24275c6d778d12c5be2c021c519a04a5ad8389292652171",
+      "artwork_bounds": [
+        36,
+        446,
+        1014,
+        760
+      ]
+    }
+  ],
+  "layout": {
+    "font_size": 72,
+    "line_step": 92,
+    "frame": 12,
+    "strategy": "fit uncropped landscape artwork; balance the caption and image as a group"
+  },
+  "scope": "Layout/file records, not visual approval."
+}

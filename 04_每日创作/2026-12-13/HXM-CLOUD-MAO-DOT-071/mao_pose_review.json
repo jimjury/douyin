@@ -1,0 +1,117 @@
+{
+  "status": "passed",
+  "manifest_sha256": "9b226bd25d67bc35a73dbfda9f695ca4ed9eca17e8c7a7e2e5843d1aaf3c46e0",
+  "pages": [
+    {
+      "page": 1,
+      "sha256": "c4c0e7d914d5911b4cbf4bdc719fef692e1bc645bd1524276a395fe60062dc8a",
+      "head_neck": "头抬看同伴皱眉，实看无误",
+      "shoulders_arms": "双手捧书于桌前，实看无误",
+      "torso_pelvis": "躯干坐姿微前倾骨盆正向",
+      "knees_feet": "双膝弯曲双脚朝前",
+      "ground_support": "坐姿双脚平贴地面，实看无误",
+      "hand_object_contact": "双手捧浅青书，实看无误",
+      "gaze_object_orientation": "视线落同伴与谱架"
+    },
+    {
+      "page": 2,
+      "sha256": "881d44a985d8f206193770227c9d5d82238d049b1803ad4e4c5805ae8ca10554",
+      "head_neck": "头转向同伴讲述，实看无误",
+      "shoulders_arms": "一手指钟一手指地毯",
+      "torso_pelvis": "躯干直立骨盆正向",
+      "knees_feet": "双膝伸直双脚朝前",
+      "ground_support": "双脚平贴地毯，实看无误",
+      "hand_object_contact": "双手指向无接触物",
+      "gaze_object_orientation": "视线落圆钟与同伴"
+    },
+    {
+      "page": 3,
+      "sha256": "79ce99bc7992ac66c6e97066b3a421dc67381703562b8c08ceae0c62349335ba",
+      "head_neck": "头转向同伴讲述，实看无误",
+      "shoulders_arms": "双手示意太阳时段块",
+      "torso_pelvis": "躯干直立骨盆正向",
+      "knees_feet": "双膝伸直双脚朝前",
+      "ground_support": "双脚平贴地面，实看无误",
+      "hand_object_contact": "手触太阳时段块，实看无误",
+      "gaze_object_orientation": "视线落同伴与预约墙"
+    },
+    {
+      "page": 4,
+      "sha256": "a785d405130cf2319486d2298343db1f700ff5cabd1d5d647c68fe9c77c41414",
+      "head_neck": "头转向同伴讲述，实看无误",
+      "shoulders_arms": "一手按翻书卡一手垂放",
+      "torso_pelvis": "躯干微前倾骨盆正向",
+      "knees_feet": "双膝伸直双脚朝前",
+      "ground_support": "双脚平贴地面，实看无误",
+      "hand_object_contact": "手按需求卡面，实看无误",
+      "gaze_object_orientation": "视线落同伴，实看无误"
+    },
+    {
+      "page": 5,
+      "sha256": "ae11149e701cd1ee64fe3311a8f751d3ced2934b203727e524240fc66dd685e6",
+      "head_neck": "头低看书微笑，实看无误",
+      "shoulders_arms": "双手捧书，实看无误",
+      "torso_pelvis": "躯干坐姿直立骨盆正向",
+      "knees_feet": "双膝弯曲双脚朝前",
+      "ground_support": "坐姿双脚平贴地面，实看无误",
+      "hand_object_contact": "双手捧浅青书，实看无误",
+      "gaze_object_orientation": "视线落书页，实看无误"
+    },
+    {
+      "page": 6,
+      "sha256": "b62e1a949862e596a30feb66054d1d4a472e9716ed7699e296521a4addc57c33",
+      "head_neck": "头正向微笑看书，实看无误",
+      "shoulders_arms": "双手捧书于桌前，实看无误",
+      "torso_pelvis": "躯干坐姿直立骨盆正向",
+      "knees_feet": "双膝弯曲双脚朝前",
+      "ground_support": "坐姿双脚平贴地面，实看无误",
+      "hand_object_contact": "双手捧浅青书，实看无误",
+      "gaze_object_orientation": "视线落书与前方，实看无误"
+    },
+    {
+      "page": 7,
+      "sha256": "b44b85fd6f79d93b386f2f2df36dd7192eadadafdaa11634fe84f5155f180ff1",
+      "head_neck": "头转向同伴讲述，实看无误",
+      "shoulders_arms": "双手捧深青书，实看无误",
+      "torso_pelvis": "躯干直立骨盆正向",
+      "knees_feet": "双膝伸直双脚朝前",
+      "ground_support": "双脚平贴地面，实看无误",
+      "hand_object_contact": "双手捧深青书，实看无误",
+      "gaze_object_orientation": "视线落同伴，实看无误"
+    },
+    {
+      "page": 8,
+      "sha256": "e6456000c7f38d2d5c2106e3917eed48900c74a1c9783081704b49304cd72f4d",
+      "head_neck": "头仰看太阳块微笑，实看无误",
+      "shoulders_arms": "一手举太阳块一手垂放",
+      "torso_pelvis": "躯干直立骨盆正向",
+      "knees_feet": "双膝伸直双脚朝前",
+      "ground_support": "双脚平贴地面，实看无误",
+      "hand_object_contact": "手持太阳时段块，实看无误",
+      "gaze_object_orientation": "视线落太阳块与同伴"
+    },
+    {
+      "page": 9,
+      "sha256": "589aa950beb058fabc6095315bd2210ac12abf466a83517b55dbbff1273bc827",
+      "head_neck": "头转向同伴讲述，实看无误",
+      "shoulders_arms": "一手举盾形卡一手停止手势",
+      "torso_pelvis": "躯干直立骨盆正向",
+      "knees_feet": "双膝伸直双脚朝前",
+      "ground_support": "双脚平贴地面，实看无误",
+      "hand_object_contact": "手持盾形卡，实看无误",
+      "gaze_object_orientation": "视线落同伴，实看无误"
+    },
+    {
+      "page": 10,
+      "sha256": "0fdf24fb8b387cf441ed6c349806e084d38cacd9f7487e9d68e3df004a53f6db",
+      "head_neck": "头转看同伴微笑，实看无误",
+      "shoulders_arms": "双手扶合上的书，实看无误",
+      "torso_pelvis": "躯干坐姿直立骨盆正向",
+      "knees_feet": "双膝弯曲双脚朝前",
+      "ground_support": "坐姿双脚平贴地面，实看无误",
+      "hand_object_contact": "手扶浅青书，实看无误",
+      "gaze_object_orientation": "视线落同伴与谱架"
+    }
+  ],
+  "scope": "Actual observations only; not generated from prompts."
+}

@@ -1,0 +1,117 @@
+{
+  "status": "passed",
+  "manifest_sha256": "394b45a111c2d9b59696f3678176a6f41a69148ee00662f26ab4d6485012871b",
+  "scope": "Actual observations only; not generated from prompts.",
+  "pages": [
+    {
+      "page": 1,
+      "sha256": "99783c895c3017e2014468097fb134f527ef994d65d8c1042900a710ddf971ea",
+      "head_neck": "头朝右男志愿者脖颈自然",
+      "shoulders_arms": "双臂前抱夹板，女志愿者竖拇指男志愿者抱头",
+      "torso_pelvis": "躯干直立骨盆朝向与双腿一致",
+      "knees_feet": "双腿直立卷裤脚两鞋平贴",
+      "ground_support": "全员双脚平贴地面承重",
+      "hand_object_contact": "双手真实抱住记录夹板",
+      "gaze_object_orientation": "视线看向抱头志愿者"
+    },
+    {
+      "page": 2,
+      "sha256": "012f1a88f9a155a6cf7598dd26e8235b30bde4d67c1a2bf980fff4c8a6ee8628",
+      "head_neck": "头朝哭脸牌一侧脖颈自然",
+      "shoulders_arms": "双臂抬起掌心向前劝停，两人双手举牌",
+      "torso_pelvis": "躯干直立骨盆朝向与双腿一致",
+      "knees_feet": "双腿直立两鞋平贴",
+      "ground_support": "全员双脚平贴地面",
+      "hand_object_contact": "双手未悬空持物，举牌者握牌柄",
+      "gaze_object_orientation": "视线在笑脸哭脸两牌之间"
+    },
+    {
+      "page": 3,
+      "sha256": "3bb411fd0ca1a40aa2a51cca5ab826c41967003d26300b97a3ccd5ee364b7ed5",
+      "head_neck": "头低下看卡片脖颈自然",
+      "shoulders_arms": "右手放卡左手扶桌沿，两位志愿者双手扶桌",
+      "torso_pelvis": "躯干微前倾骨盆正",
+      "knees_feet": "双腿直立两鞋平贴，桌后下身自然遮挡",
+      "ground_support": "三人双脚落地承重",
+      "hand_object_contact": "右手指真实触卡片",
+      "gaze_object_orientation": "视线落在桌面三堆卡片上"
+    },
+    {
+      "page": 4,
+      "sha256": "414bc5b86e959710352c68866cbec1da2a0fe00cb5dd228b6d09366588da6d88",
+      "head_neck": "头抬向学习居民脖颈自然",
+      "shoulders_arms": "双手持工具扶轮胎，居民双手交握蹲看",
+      "torso_pelvis": "蹲姿躯干前倾骨盆与双腿一致",
+      "knees_feet": "双膝弯曲脚掌落地",
+      "ground_support": "蹲姿脚掌与倒置车架共同支撑",
+      "hand_object_contact": "手真实接触工具与轮胎",
+      "gaze_object_orientation": "视线看向学习居民"
+    },
+    {
+      "page": 5,
+      "sha256": "82edb62ea7efdfd46dfd4016828600b2188d4ca84713760967536ff498207ae3",
+      "head_neck": "头朝离开居民脖颈自然",
+      "shoulders_arms": "双手捧红零件盒，居民双手推车把另一人摊手",
+      "torso_pelvis": "躯干直立骨盆朝向与双腿一致",
+      "knees_feet": "双腿直立两鞋平贴",
+      "ground_support": "全员双脚平贴地面",
+      "hand_object_contact": "双手真实托盒底与盒沿",
+      "gaze_object_orientation": "视线看向推蓝车居民"
+    },
+    {
+      "page": 6,
+      "sha256": "0cebbd4d037c7a48534bc2b9086dd3e4a52466cf9cac214b48af12167e93d1be",
+      "head_neck": "头抬向卡片板脖颈自然",
+      "shoulders_arms": "右臂上举贴卡左手持卡，女志愿者双手递卡",
+      "torso_pelvis": "躯干直立微侧骨盆正",
+      "knees_feet": "双腿直立两鞋平贴",
+      "ground_support": "两人双脚平贴地面",
+      "hand_object_contact": "手指真实触碰板上卡片",
+      "gaze_object_orientation": "视线看向板上卡片"
+    },
+    {
+      "page": 7,
+      "sha256": "ce7a6cf4b6c74ecd09c990e79189cef28ed0278b8ad6e26052db2559ea6fa3ee",
+      "head_neck": "头抬向居民脖颈自然",
+      "shoulders_arms": "右臂伸出递卡左手扶车把，居民双手接卡",
+      "torso_pelvis": "躯干直立骨盆朝向与双腿一致",
+      "knees_feet": "双腿直立两鞋平贴",
+      "ground_support": "两人双脚平贴地面",
+      "hand_object_contact": "手真实递接卡片并扶把",
+      "gaze_object_orientation": "视线与接卡居民相对"
+    },
+    {
+      "page": 8,
+      "sha256": "4febc17b6675fd2f6cdd6b39511cbe69e9fc70c15364a906e926e2eef65512b6",
+      "head_neck": "头朝男志愿者脖颈自然",
+      "shoulders_arms": "左手抱夹板右手持笔勾选，两人各持卡片与圆牌",
+      "torso_pelvis": "躯干直立骨盆朝向与双腿一致",
+      "knees_feet": "双腿直立两鞋平贴",
+      "ground_support": "三人双脚平贴地面",
+      "hand_object_contact": "手真实持夹板笔与牌",
+      "gaze_object_orientation": "视线看向男志愿者"
+    },
+    {
+      "page": 9,
+      "sha256": "b24b44adeb2eb772dc1607fec334acc2a3d85cfecda1e599db96b0b6e4c13e86",
+      "head_neck": "头低下看书脖颈自然",
+      "shoulders_arms": "双臂弯曲双手捧书",
+      "torso_pelvis": "坐姿躯干直立骨盆落椅面",
+      "knees_feet": "双膝弯曲卷裤脚两鞋平贴",
+      "ground_support": "椅面承重双脚平贴地面",
+      "hand_object_contact": "双手真实捧书两侧",
+      "gaze_object_orientation": "视线落书页，书朝使用者"
+    },
+    {
+      "page": 10,
+      "sha256": "01ffcb565aa77347fbee603920a031eccfebffe7f99169faf593f49450452db4",
+      "head_neck": "头朝骑车居民脖颈自然",
+      "shoulders_arms": "右臂上举挥手左手扶桌沿，骑车者一手扶把一手挥手",
+      "torso_pelvis": "躯干直立骨盆正，骑车者坐姿落车座",
+      "knees_feet": "双腿直立两鞋平贴，骑车者脚踩脚踏",
+      "ground_support": "青年双脚平贴，蓝车两轮落地",
+      "hand_object_contact": "左手真实扶桌沿，骑车者手扶车把",
+      "gaze_object_orientation": "视线与骑车居民相对"
+    }
+  ]
+}

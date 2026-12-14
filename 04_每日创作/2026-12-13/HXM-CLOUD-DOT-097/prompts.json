@@ -1,0 +1,192 @@
+{
+  "scope": "每页当前采用raw对应一条，原始返回webp留runs/。每页真实传入人物参考；第5/6/8/9页另真实传入第1页作配角形象参考。第8页R001黄衫同伴双槌头、第9页R001同伴神情惊讶，均留runs/未采用，R002采用。",
+  "pages": [
+    {
+      "page": 1,
+      "tool": "media.image_gen",
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "prompt": "Use the first image as the exact character reference for the protagonist: same 24-year-old Chinese young man, round youthful face, short fluffy black hair with uneven bangs and small upward tuft, no glasses, no beard, muted teal-green open overshirt with rolled sleeves over cream T-shirt, dark indigo jeans, white sneakers. Show him exactly once, exactly two arms and two hands. Hand-drawn colored-pencil comic illustration, fine pencil outlines, visible paper grain, warm muted colors, square composition, no text, no letters, no labels, no watermark, correct anatomy, hands and support. Exactly three musicians total standing in a semicircle on a round woven rug over a wooden floor in a bright rehearsal room: the protagonist in the center, one 27-year-old Chinese woman with chin-length black bob hair, purple short-sleeve top, beige trousers, white sneakers, no glasses, and one 30-year-old Chinese man with short black hair, mustard-yellow short-sleeve T-shirt, dark gray trousers, white sneakers, no glasses. Each person holds exactly one round frame hand drum in the left hand with the drumhead facing up and exactly one short wooden mallet in the right hand; exactly three drums and three mallets in total, mallets never cross or pierce bodies or drums. All feet firmly on the rug. Scene: the protagonist has struck his drumhead one beat too early, mallet tip touching his own drumhead, startled expression; both companions hold their mallets frozen in mid-air above their own drums, looking at him in surprise. Their rhythm has collided.",
+      "input_refs": [
+        {
+          "path": "02_资产库/01_人物/CHAR-XIAOYAN-YOUNG-V2/reference.png",
+          "sha256": "1364375cdd9fc646b51b48e05d0726728d47313ea0c7afa97ffa01b7c8252931"
+        }
+      ],
+      "output_path": "raw/01.png",
+      "output_sha256": "447e684625c769758876bdada8dbe5b303037bb8a29c657f0d707fdd6f375b6a",
+      "time": "2026-12-13",
+      "attempt": "R001",
+      "adopted": true
+    },
+    {
+      "page": 2,
+      "tool": "media.image_gen",
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "prompt": "Use the first image as the exact character reference for the protagonist: same 24-year-old Chinese young man, round youthful face, short fluffy black hair with uneven bangs and small upward tuft, no glasses, no beard, muted teal-green open overshirt with rolled sleeves over cream T-shirt, dark indigo jeans, white sneakers. Show him exactly once, exactly two arms and two hands. Hand-drawn colored-pencil comic illustration, fine pencil outlines, visible paper grain, warm muted colors, square composition, no text, no letters, no labels, no watermark, correct anatomy, hands and support. Exactly one person only. He holds exactly one round frame hand drum in his left hand with the drumhead facing up and exactly one short wooden mallet in his right hand. Scene: early morning beside a large bright window at home, standing, eyes gently closed in concentration, mallet tip just touching the center of his drumhead, playing his own part perfectly. A simple metronome with a swinging pendulum rod sits on the windowsill. Calm and fluent.",
+      "input_refs": [
+        {
+          "path": "02_资产库/01_人物/CHAR-XIAOYAN-YOUNG-V2/reference.png",
+          "sha256": "1364375cdd9fc646b51b48e05d0726728d47313ea0c7afa97ffa01b7c8252931"
+        }
+      ],
+      "output_path": "raw/02.png",
+      "output_sha256": "b15e235d4fc971aaea627be81c8c3cb74a01f61fc0321927de7d93a4585e62bb",
+      "time": "2026-12-13",
+      "attempt": "R001",
+      "adopted": true
+    },
+    {
+      "page": 3,
+      "tool": "media.image_gen",
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "prompt": "Use the first image as the exact character reference for the protagonist: same 24-year-old Chinese young man, round youthful face, short fluffy black hair with uneven bangs and small upward tuft, no glasses, no beard, muted teal-green open overshirt with rolled sleeves over cream T-shirt, dark indigo jeans, white sneakers. Show him exactly once, exactly two arms and two hands. Hand-drawn colored-pencil comic illustration, fine pencil outlines, visible paper grain, warm muted colors, square composition, no text, no letters, no labels, no watermark, correct anatomy, hands and support. Exactly three musicians total standing in a semicircle on a round woven rug over a wooden floor in a bright rehearsal room: the protagonist in the center, one 27-year-old Chinese woman with chin-length black bob hair, purple short-sleeve top, beige trousers, white sneakers, no glasses, and one 30-year-old Chinese man with short black hair, mustard-yellow short-sleeve T-shirt, dark gray trousers, white sneakers, no glasses. Each person holds exactly one round frame hand drum in the left hand with the drumhead facing up and exactly one short wooden mallet in the right hand; exactly three drums and three mallets in total, mallets never cross or pierce bodies or drums. All feet firmly on the rug. Scene: the protagonist's mallet has already landed on his drumhead while both companions are only now raising their mallets to enter; he turns his head toward the woman with a furrowed brow, realizing he never practiced waiting, entering, or starting and stopping together.",
+      "input_refs": [
+        {
+          "path": "02_资产库/01_人物/CHAR-XIAOYAN-YOUNG-V2/reference.png",
+          "sha256": "1364375cdd9fc646b51b48e05d0726728d47313ea0c7afa97ffa01b7c8252931"
+        }
+      ],
+      "output_path": "raw/03.png",
+      "output_sha256": "aabba158646220c59cb80779bae7f55f08356b8580e129da6a4c6b2538620d11",
+      "time": "2026-12-13",
+      "attempt": "R001",
+      "adopted": true
+    },
+    {
+      "page": 4,
+      "tool": "media.image_gen",
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "prompt": "Use the first image as the exact character reference for the protagonist: same 24-year-old Chinese young man, round youthful face, short fluffy black hair with uneven bangs and small upward tuft, no glasses, no beard, muted teal-green open overshirt with rolled sleeves over cream T-shirt, dark indigo jeans, white sneakers. Show him exactly once, exactly two arms and two hands. Hand-drawn colored-pencil comic illustration, fine pencil outlines, visible paper grain, warm muted colors, square composition, no text, no letters, no labels, no watermark, correct anatomy, hands and support. Exactly three musicians total standing in a semicircle on a round woven rug over a wooden floor in a bright rehearsal room: the protagonist in the center, one 27-year-old Chinese woman with chin-length black bob hair, purple short-sleeve top, beige trousers, white sneakers, no glasses, and one 30-year-old Chinese man with short black hair, mustard-yellow short-sleeve T-shirt, dark gray trousers, white sneakers, no glasses. Each person holds exactly one round frame hand drum in the left hand with the drumhead facing up and exactly one short wooden mallet in the right hand; exactly three drums and three mallets in total, mallets never cross or pierce bodies or drums. All feet firmly on the rug. Closer view of the three musicians. Scene: the woman raises her mallet high as a clear entry signal, her drum held low; the protagonist holds his mallet still in mid-air and watches her mallet tip intently, waiting to enter; the man also holds his mallet still and watches the signal. No mallet touches any drumhead yet.",
+      "input_refs": [
+        {
+          "path": "02_资产库/01_人物/CHAR-XIAOYAN-YOUNG-V2/reference.png",
+          "sha256": "1364375cdd9fc646b51b48e05d0726728d47313ea0c7afa97ffa01b7c8252931"
+        }
+      ],
+      "output_path": "raw/04.png",
+      "output_sha256": "39f5e4f0c727bebd3faac610f1bd8c40151988ec429463967771c5d239decb26",
+      "time": "2026-12-13",
+      "attempt": "R001",
+      "adopted": true
+    },
+    {
+      "page": 5,
+      "tool": "media.image_gen",
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "prompt": "Use the first image as the exact character reference for the protagonist: same 24-year-old Chinese young man, round youthful face, short fluffy black hair with uneven bangs and small upward tuft, no glasses, no beard, muted teal-green open overshirt with rolled sleeves over cream T-shirt, dark indigo jeans, white sneakers. Use the second image only as the exact reference for the two companions' faces, hairstyles and outfits. Show the protagonist exactly once, exactly two arms and two hands. Hand-drawn colored-pencil comic illustration, fine pencil outlines, visible paper grain, warm muted colors, square composition, no text, no letters, no labels, no watermark, correct anatomy, hands and support. Exactly three musicians total standing in a semicircle on a round woven rug over a wooden floor in a bright rehearsal room: the protagonist in the center, one 27-year-old Chinese woman with chin-length black bob hair, purple short-sleeve top, beige trousers, white sneakers, no glasses, and one 30-year-old Chinese man with short black hair, mustard-yellow short-sleeve T-shirt, dark gray trousers, white sneakers, no glasses. Each person holds exactly one round frame hand drum in the left hand with the drumhead facing up and exactly one short wooden mallet in the right hand; exactly three drums and three mallets in total, mallets never cross or pierce bodies or drums. All feet firmly on the rug. Scene: slow rehearsal, relaxed postures. The woman's mallet tip has just gently touched her drumhead; the protagonist and the man hold their mallets in mid-air waiting for the next beat, nodding to each other. They are practicing only the handover beat, unhurried.",
+      "input_refs": [
+        {
+          "path": "02_资产库/01_人物/CHAR-XIAOYAN-YOUNG-V2/reference.png",
+          "sha256": "1364375cdd9fc646b51b48e05d0726728d47313ea0c7afa97ffa01b7c8252931"
+        },
+        {
+          "path": "04_每日创作/2026-12-13/HXM-CLOUD-DOT-097/runs/R001-page01.webp",
+          "sha256": "51ab44e2008e33d2b56f52269b39115a704d9feb239ea2aa4f121a3f0d5b82e6"
+        }
+      ],
+      "output_path": "raw/05.png",
+      "output_sha256": "5bb180be5b7c63292a702cadcc12a9b905debc51af27230464615f6d71b04712",
+      "time": "2026-12-13",
+      "attempt": "R001",
+      "adopted": true
+    },
+    {
+      "page": 6,
+      "tool": "media.image_gen",
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "prompt": "Use the first image as the exact character reference for the protagonist: same 24-year-old Chinese young man, round youthful face, short fluffy black hair with uneven bangs and small upward tuft, no glasses, no beard, muted teal-green open overshirt with rolled sleeves over cream T-shirt, dark indigo jeans, white sneakers. Use the second image only as the exact reference for the two companions' faces, hairstyles and outfits. Show the protagonist exactly once, exactly two arms and two hands. Hand-drawn colored-pencil comic illustration, fine pencil outlines, visible paper grain, warm muted colors, square composition, no text, no letters, no labels, no watermark, correct anatomy, hands and support. Exactly three musicians total standing in a semicircle on a round woven rug over a wooden floor in a bright rehearsal room: the protagonist in the center, one 27-year-old Chinese woman with chin-length black bob hair, purple short-sleeve top, beige trousers, white sneakers, no glasses, and one 30-year-old Chinese man with short black hair, mustard-yellow short-sleeve T-shirt, dark gray trousers, white sneakers, no glasses. Each person holds exactly one round frame hand drum in the left hand with the drumhead facing up and exactly one short wooden mallet in the right hand; exactly three drums and three mallets in total, mallets never cross or pierce bodies or drums. All feet firmly on the rug. Scene: the protagonist has missed a beat, his mallet held still in mid-air, tense but not rushing to strike; the woman raises her mallet again as the next signal; the man keeps his mallet tip resting lightly on his own drumhead holding the rhythm. The protagonist looks at the woman's signal mallet, waiting to re-enter.",
+      "input_refs": [
+        {
+          "path": "02_资产库/01_人物/CHAR-XIAOYAN-YOUNG-V2/reference.png",
+          "sha256": "1364375cdd9fc646b51b48e05d0726728d47313ea0c7afa97ffa01b7c8252931"
+        },
+        {
+          "path": "04_每日创作/2026-12-13/HXM-CLOUD-DOT-097/runs/R001-page01.webp",
+          "sha256": "51ab44e2008e33d2b56f52269b39115a704d9feb239ea2aa4f121a3f0d5b82e6"
+        }
+      ],
+      "output_path": "raw/06.png",
+      "output_sha256": "b5f0cd8c03d08c8b024a38110bb9e12b502807b5147b1c9e8e22252e6abcf27b",
+      "time": "2026-12-13",
+      "attempt": "R001",
+      "adopted": true
+    },
+    {
+      "page": 7,
+      "tool": "media.image_gen",
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "prompt": "Use the first image as the exact character reference for the protagonist: same 24-year-old Chinese young man, round youthful face, short fluffy black hair with uneven bangs and small upward tuft, no glasses, no beard, muted teal-green open overshirt with rolled sleeves over cream T-shirt, dark indigo jeans, white sneakers. Show him exactly once, exactly two arms and two hands. Hand-drawn colored-pencil comic illustration, fine pencil outlines, visible paper grain, warm muted colors, square composition, no text, no letters, no labels, no watermark, correct anatomy, hands and support. Exactly one person only. He holds exactly one round frame hand drum in his left hand with the drumhead facing up and exactly one short wooden mallet in his right hand. Scene: beside the same large bright window at home, standing calmly, mallet tip touching the center of his drumhead as he repeats a basic stroke; the metronome sits on the windowsill. Quiet solo practice of fundamentals.",
+      "input_refs": [
+        {
+          "path": "02_资产库/01_人物/CHAR-XIAOYAN-YOUNG-V2/reference.png",
+          "sha256": "1364375cdd9fc646b51b48e05d0726728d47313ea0c7afa97ffa01b7c8252931"
+        }
+      ],
+      "output_path": "raw/07.png",
+      "output_sha256": "ce5200328aa11760840e07caefb8417ff8351893e1e1a17f240cbc2e998359a4",
+      "time": "2026-12-13",
+      "attempt": "R001",
+      "adopted": true
+    },
+    {
+      "page": 8,
+      "tool": "media.image_gen",
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "prompt": "Use the first image as the exact character reference for the protagonist: same 24-year-old Chinese young man, round youthful face, short fluffy black hair with uneven bangs and small upward tuft, no glasses, no beard, muted teal-green open overshirt with rolled sleeves over cream T-shirt, dark indigo jeans, white sneakers. Use the second image only as the exact reference for the two companions' faces, hairstyles and outfits. Show the protagonist exactly once, exactly two arms and two hands. Hand-drawn colored-pencil comic illustration, fine pencil outlines, visible paper grain, warm muted colors, square composition, no text, no letters, no labels, no watermark, correct anatomy, hands and support. Exactly three musicians total standing in a semicircle on a round woven rug over a wooden floor in a bright rehearsal room: the protagonist in the center, one 27-year-old Chinese woman with chin-length black bob hair, purple short-sleeve top, beige trousers, white sneakers, no glasses, and one 30-year-old Chinese man with short black hair, mustard-yellow short-sleeve T-shirt, dark gray trousers, white sneakers, no glasses. Each person holds exactly one round frame hand drum in the left hand with the drumhead facing up and exactly one short wooden mallet in the right hand; each mallet has exactly one round head at its far end and a plain handle end in the fist; exactly three drums and three single-headed mallets in total, mallets never cross or pierce bodies or drums. All feet firmly on the rug. Scene: a full run-through, all three mallet heads touching their own drumheads at the same moment, the three musicians smiling at each other, starts and stops aligned, rhythm shared.",
+      "input_refs": [
+        {
+          "path": "02_资产库/01_人物/CHAR-XIAOYAN-YOUNG-V2/reference.png",
+          "sha256": "1364375cdd9fc646b51b48e05d0726728d47313ea0c7afa97ffa01b7c8252931"
+        },
+        {
+          "path": "04_每日创作/2026-12-13/HXM-CLOUD-DOT-097/runs/R001-page01.webp",
+          "sha256": "51ab44e2008e33d2b56f52269b39115a704d9feb239ea2aa4f121a3f0d5b82e6"
+        }
+      ],
+      "output_path": "raw/08.png",
+      "output_sha256": "9044169fe382bfbee4b7c4940d4828437996681967a22126c6fc6d57fc96a117",
+      "time": "2026-12-13",
+      "attempt": "R002",
+      "adopted": true
+    },
+    {
+      "page": 9,
+      "tool": "media.image_gen",
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "prompt": "Use the first image as the exact character reference for the protagonist: same 24-year-old Chinese young man, round youthful face, short fluffy black hair with uneven bangs and small upward tuft, no glasses, no beard, muted teal-green open overshirt with rolled sleeves over cream T-shirt, dark indigo jeans, white sneakers. Use the second image only as the exact reference for the two companions' faces, hairstyles and outfits. Show the protagonist exactly once, exactly two arms and two hands. Hand-drawn colored-pencil comic illustration, fine pencil outlines, visible paper grain, warm muted colors, square composition, no text, no letters, no labels, no watermark, correct anatomy, hands and support. Exactly three musicians on a low outdoor stage in warm evening light, standing side by side, all three smiling warmly and relaxed, enjoying playing together in perfect sync: the protagonist in the center, one 27-year-old Chinese woman with chin-length black bob hair, purple short-sleeve top, beige trousers, white sneakers, and one 30-year-old Chinese man with short black hair, mustard-yellow short-sleeve T-shirt, dark gray trousers, white sneakers. Each holds exactly one round frame hand drum in the left hand, drumhead up, and exactly one short wooden mallet in the right hand, all three mallet tips touching their own drumheads together; exactly three drums and three mallets, no crossing or piercing. In the foreground only the dark silhouettes of audience heads and shoulders seen from behind. All feet firmly on the stage.",
+      "input_refs": [
+        {
+          "path": "02_资产库/01_人物/CHAR-XIAOYAN-YOUNG-V2/reference.png",
+          "sha256": "1364375cdd9fc646b51b48e05d0726728d47313ea0c7afa97ffa01b7c8252931"
+        },
+        {
+          "path": "04_每日创作/2026-12-13/HXM-CLOUD-DOT-097/runs/R001-page01.webp",
+          "sha256": "51ab44e2008e33d2b56f52269b39115a704d9feb239ea2aa4f121a3f0d5b82e6"
+        }
+      ],
+      "output_path": "raw/09.png",
+      "output_sha256": "1657634eea5b745adcdb4c31291e135ce166472a1cab5982198e37e5be918d13",
+      "time": "2026-12-13",
+      "attempt": "R002",
+      "adopted": true
+    }
+  ]
+}

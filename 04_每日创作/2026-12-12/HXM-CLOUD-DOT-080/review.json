@@ -1,0 +1,152 @@
+{
+  "status": "passed",
+  "actual_images_viewed": true,
+  "plan_sha256": "031cb29547d1bcaa29b0eb7f975787691a5b22c87f718e339721979bf4af7e7a",
+  "manifest_sha256": "f961e02777cc8a12c2eb468cf7090dd3ea6af02f484c3de615ac8106e0b4580e",
+  "pages": [
+    {
+      "page": 1,
+      "sha256": "b6549743952991ed4b2dc5058305b50cb6191cedcabad1f455dcb8319f0ded37",
+      "observation": "小严先认领折页，栗衣试读者手里还拿着折页与墨绿归还袋，口头只剩赞许。",
+      "physical_evidence": "人物稳定分开，主角眼下干净，深蓝衣格与铜边服务台可辨，袋子没有已归还。"
+    },
+    {
+      "page": 2,
+      "sha256": "36d4611c7fe9328b4065f0f880ffbe3b8cec9c5a34f8b3e26a7636158cafd8fb",
+      "observation": "回到先前，试读者仍在问左右，眼睛朝负责试读的灰衣人。",
+      "physical_evidence": "同一栗色衣、折页的抽象波纹与唯一深绿任务袋连续，其他人只是站在一边。"
+    },
+    {
+      "page": 3,
+      "sha256": "ff4f6aa494ee06d80e29e6a6cd2bbea81eeb25f14bb622971b30cee5f55d989d",
+      "observation": "说挺好后，折页仍打开，他拿着袋朝亮铜服务台停过去。",
+      "physical_evidence": "三折页两手分开，皮鞋在室内石砖上正常行走，袋带由手持。"
+    },
+    {
+      "page": 4,
+      "sha256": "4201c2f4854e5715e883665f67fd4b2d6a25585bf72bd6396aa512562a3c7472",
+      "observation": "到台边后把同一纸重新展开检查，袋没到归还点。",
+      "physical_evidence": "特写的折页与绿袋在铜面有确定的接点；未用附加铃铛或错误归还设备。"
+    },
+    {
+      "page": 5,
+      "sha256": "9c89c46a85810b04b8f4b4679791bd6fea8fbb34b4c18a149d9eefe0d843a0ab",
+      "observation": "开始另一轮，灰衣主持给新浅蓝衣试读者交待任务，作者已经转身离开。",
+      "physical_evidence": "同式折页由两人同时托住，绿色物品暂在牢固层板，与匿名盒分开。"
+    },
+    {
+      "page": 6,
+      "sha256": "9de392829ba4f2995abcd09ba33842a7ff98972ba7c98a6b8cc452bc01e59f7c",
+      "observation": "浅蓝试读者也先到了服务台，主持只把这个看见的停顿记下。",
+      "physical_evidence": "作者与前一个栗衣人已从镜头移除，留下两位，折页和袋仍在参与者手边，无录像设备。"
+    },
+    {
+      "page": 7,
+      "sha256": "f29b7d62d848755e04ba356db00df59910c06c9ceec44ceff2bd79394d402485",
+      "observation": "匿名意见是可选，浅蓝袖只把一张无字面薄纸投到单独盒里。",
+      "physical_evidence": "米白盒整个落在橙色壁龛，正面水平口和前景角度吻合，没出现读者脸或作者。"
+    },
+    {
+      "page": 8,
+      "sha256": "8b7b9431384d8d20cbe6fb26d66f78a9496d8c22a58c68cb052da7a8251175c7",
+      "observation": "作者在隔着大厅另一张桌比对折页和汇总记录，只收到两次停在服务台这一线索。",
+      "physical_evidence": "桌面没有单人反馈卡，作者持较大无字汇总纸；背景才有远处同一个匿名盒。"
+    }
+  ],
+  "transitions": [
+    {
+      "from": 1,
+      "to": 2,
+      "observation": "先展示署名后礼貌答复，再回溯同一人在不知道作者前实际问的问题。"
+    },
+    {
+      "from": 2,
+      "to": 3,
+      "observation": "从发问的态度转到点头称好但实际仍走向服务台，栗衣和绿袋同一。"
+    },
+    {
+      "from": 3,
+      "to": 4,
+      "observation": "脚步到达服务台后给出袋和折页面特写，明确为何没有完成任务。"
+    },
+    {
+      "from": 4,
+      "to": 5,
+      "observation": "同人第一次的失误后进入下一轮，参与者需愿意，先说目标不要求给作者评价。"
+    },
+    {
+      "from": 5,
+      "to": 6,
+      "observation": "作者离开后观察新参与者同样停在服务台，记录动作而不是代答。"
+    },
+    {
+      "from": 6,
+      "to": 7,
+      "observation": "从同意的现场观察到另留不署名可选择的纸条，作者与盒有实际空间隔离。"
+    },
+    {
+      "from": 7,
+      "to": 8,
+      "observation": "匿名盒原卡没有出现在作者桌上，复盘只给汇总和原折页以便回查。"
+    }
+  ],
+  "criteria": {
+    "depth": {
+      "status": "passed",
+      "evidence": "礼貌反馈变化与真实完成状态至少是两种证据，观察同一任务并降低面对作者的负担。"
+    },
+    "hook": {
+      "status": "passed",
+      "evidence": "直接从作者认领后第三个问题消失起，再给回首轮没有完成的实物证据。"
+    },
+    "payoff": {
+      "status": "passed",
+      "evidence": "作者拿到的是两次具体停顿，确定重查哪处，不将两次或匿名当绝对客观。"
+    },
+    "anatomy": {
+      "status": "passed",
+      "evidence": "首个脸部与双脚落点、托折页及投信动作逐页看过，手和纸未穿透。"
+    },
+    "physical": {
+      "status": "passed",
+      "evidence": "铜台、层架、信箱、折页与软袋都有可见支撑，不允许把意见盒错当物品归还。"
+    },
+    "continuity": {
+      "status": "passed",
+      "evidence": "栗衣第一位和浅蓝第二位明确区隔，同一三折波浪样式和墨绿测试袋，作者第二轮不在观察页。"
+    },
+    "typography": {
+      "status": "passed",
+      "evidence": "逐页实际确认手机尺寸三行准确，第二位代词已改对，纸面图案不形成可识别真实信息。"
+    },
+    "novelty": {
+      "status": "passed",
+      "evidence": "不是调整移动端阅读版式，也不是单纯收集反馈；重点是认识作者时的公开态度与实际走法仍可错位。"
+    }
+  },
+  "defects": [
+    {
+      "status": "closed",
+      "resolution": "P04 换台面近景，消除重复铃与首图构图；未归还证据增加。"
+    },
+    {
+      "status": "closed",
+      "resolution": "P06 移除作者与第一位试读者，符合作者不盯人的下一轮。"
+    },
+    {
+      "status": "closed",
+      "resolution": "P07 不用拼贴稿，使用同盒正面水平槽的独立近摄。"
+    },
+    {
+      "status": "closed",
+      "resolution": "P08 删除可能像私密意见条的小纸，保留汇总纸；P06 第三行改成正确代词和不抢答。"
+    }
+  ],
+  "publication_checks": {
+    "platform_preview": "pending",
+    "ai_disclosure": "pending",
+    "music_license": "pending",
+    "music_audition": "pending"
+  },
+  "published": false
+}

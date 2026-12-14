@@ -1,0 +1,163 @@
+{
+ "status": "passed",
+ "actual_images_viewed": true,
+ "reviewed_at_utc": "2026-12-13T10:47:40.854372+00:00",
+ "plan_sha256": "c3f29948d53c79c4e671d9c786dbaf4f2830924b504f22b55f7f8361d34b915c",
+ "manifest_sha256": "448fa131ba30a4d735f81a991c95618e4cc6a60cffabc648a3061fe4b67002ff",
+ "pages": [
+  {
+   "page": 1,
+   "sha256": "2da8278681a6f76b78a0342976c8fdda2138c95f509eabb79515f8e142acf556",
+   "observation": "主角高举圆形宣布牌宣布，同伴双手捏半圆卡迟疑。",
+   "physical_evidence": "两人双脚平贴地面，手握牌杆与卡片真实接触。"
+  },
+  {
+   "page": 2,
+   "sha256": "34e2fd389365884878f9dff9b97611aee6c49c4162a7f8ff5dfc34924fe773bd",
+   "observation": "主角站绳圈空草坪与空器材垫中间，双臂分指两边。",
+   "physical_evidence": "双脚落地草坪，双臂伸展指向两侧空位。"
+  },
+  {
+   "page": 3,
+   "sha256": "20eaae65758b87cf9f8f4df634f7e1c5bed483b4190b3ae4751563af54c993f9",
+   "observation": "主角举兔子人偶贴影幕，影幕空白无影，望向空垫。",
+   "physical_evidence": "双脚落地，手握细杆，人偶贴近影幕无悬浮。"
+  },
+  {
+   "page": 4,
+   "sha256": "240279ed55fc7c6fe9c6c8a43f3ea59062e3d82c1982fea7a34f25915223c7d6",
+   "observation": "主角桌后排开三张条件卡，一手按卡一手指卡。",
+   "physical_evidence": "站立桌后双脚落地，手掌与桌面卡片接触。"
+  },
+  {
+   "page": 5,
+   "sha256": "3f1b9a9584086ab0785a65071034354697631f1a2bb7a7ecc382ff226d39f47a",
+   "observation": "同伴递实心圆卡，主角接卡另一手仍捏半圆卡。",
+   "physical_evidence": "两人双脚落地草坪，递卡双手真实接触。"
+  },
+  {
+   "page": 6,
+   "sha256": "32239c27165c6db4b034e1ea3ed6dc0306af35197f40895d485d6ab144c813cf",
+   "observation": "主角蹲空器材垫旁摊手，望向小路，人偶箱合盖。",
+   "physical_evidence": "蹲姿双脚平贴地面，一手扶膝。"
+  },
+  {
+   "page": 7,
+   "sha256": "cca5b8ed06e0d41176a3088459a61c46a1bd3eed09fb1c5c8d6879bf5c4e3f37",
+   "observation": "主角双手捧深青书向同伴讲述，影幕人偶箱在后。",
+   "physical_evidence": "两人双脚落地，双手捧书真实接触。"
+  },
+  {
+   "page": 8,
+   "sha256": "1d666716d96b7991cbc55dfcc6a889501fdef638f31eee1f24d6cd8fd858fbf1",
+   "observation": "主角指桌面三张条件卡发问，同伴低头看卡。",
+   "physical_evidence": "两人站立双脚落地，手扶桌沿指卡。"
+  },
+  {
+   "page": 9,
+   "sha256": "d9b7f992fbdbb9d9f99dcf19af2b3ee9a57cf5ffe6f65face28bb183907ab087",
+   "observation": "影幕灯亮，兔子人偶影子清晰，主角持杆微笑。",
+   "physical_evidence": "双脚落地，手握细杆，器材箱置地。"
+  },
+  {
+   "page": 10,
+   "sha256": "6f3401edbe4afc52a0a1ea709487391c76acb46c87a0dcce0eb21ca668fd409e",
+   "observation": "主角双举深青实心圆卡，同伴鼓掌，影幕有兔影。",
+   "physical_evidence": "两人双脚落地，双手捏卡真实接触。"
+  }
+ ],
+ "transitions": [
+  {
+   "from": 1,
+   "to": 2,
+   "observation": "宣布确定→两边同时成立，问题立住。"
+  },
+  {
+   "from": 2,
+   "to": 3,
+   "observation": "同时成立→影幕无影，一处阻断显形。"
+  },
+  {
+   "from": 3,
+   "to": 4,
+   "observation": "无影→三卡分开，方法启动。"
+  },
+  {
+   "from": 4,
+   "to": 5,
+   "observation": "分开核→场地卡实心圆，单项落地。"
+  },
+  {
+   "from": 5,
+   "to": 6,
+   "observation": "场地确认→器材垫仍空，未确认项保留。"
+  },
+  {
+   "from": 6,
+   "to": 7,
+   "observation": "器材未到→来源页，判断从实际材料来。"
+  },
+  {
+   "from": 7,
+   "to": 8,
+   "observation": "来源→逐项问哪项没确认，方法落地。"
+  },
+  {
+   "from": 8,
+   "to": 9,
+   "observation": "逐项问→灯亮影现，条件齐备。"
+  },
+  {
+   "from": 9,
+   "to": 10,
+   "observation": "影现→双举实心圆卡，末页兑现。"
+  }
+ ],
+ "criteria": {
+  "depth": {
+   "status": "passed",
+   "evidence": "大概宣布、同时成立、无影阻断、分开核、单项确认、器材未到、逐项问、影现层层推进，非口号。"
+  },
+  "hook": {
+   "status": "passed",
+   "evidence": "首图宣布牌与两张半圆卡同屏，选定钩子与plan一致。"
+  },
+  "payoff": {
+   "status": "passed",
+   "evidence": "末页双举深青实心圆卡站影幕旁，最确定的替不了整件事兑现。"
+  },
+  "anatomy": {
+   "status": "passed",
+   "evidence": "逐页头颈肩臂躯干骨盆膝脚朝向协调，无扭曲肢体。"
+  },
+  "physical": {
+   "status": "passed",
+   "evidence": "双脚落地、手物真实接触、无悬浮无水面，蹲姿有支撑，未到器材不凭空出现。"
+  },
+  "continuity": {
+   "status": "passed",
+   "evidence": "宣布牌、半圆/实心圆卡、影幕、人偶箱、器材垫跨页身份基本一致，小偏差见defects。"
+  },
+  "typography": {
+   "status": "passed",
+   "evidence": "final逐页文案与plan逐字一致，无错字溢出，图内无文字数字。"
+  },
+  "novelty": {
+   "status": "passed",
+   "evidence": "巡回纸影展集结棚载体避开最近5期，核心机制与近义题已区分。"
+  }
+ },
+ "defects": [
+  {
+   "status": "closed",
+   "resolution": "第10页R001两张确认卡圆点为红色、与第5页深青实心圆不一致，返修R002指定深青圆点并实看通过，失败件保留runs/R001-page10.webp。"
+  },
+  {
+   "status": "closed",
+   "resolution": "无其他返修。小偏差如实记录：第1页主角一手挠头非双手举牌、背景影幕框已有人偶图案；第2页人偶为彩色小人形；第6页表情偏笑、棚形偏三角帐；第7页人偶箱带摇柄；第8页多盆栽布袋与吊灯；第9页器材箱内多两只人偶。均非硬伤。"
+  }
+ ],
+ "platform_preview": "pending",
+ "music_audition": "pending",
+ "published": false
+}

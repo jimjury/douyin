@@ -1,0 +1,204 @@
+{
+  "scope": "每页当前采用raw对应一条，原始返回webp留runs/。每页真实传入人物参考；第3-6、8、9页另真实传入第1页作场景/配角形象参考（第3页R001背景窗外有人影且托盘无试样小包、第4页R001指认位置与青绿圆点归属不清，均未采用留runs/，R002采用）；第7页另传入第6页作新队友形象参考。未返回的模型/种子/任务ID留null。",
+  "pages": [
+    {
+      "page": 1,
+      "tool": "media.image_gen",
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "prompt": "Use the first image as the exact character reference for the protagonist: same 24-year-old Chinese young man, round youthful face, short fluffy black hair with uneven bangs and small upward tuft, no glasses, no beard, muted teal-green open overshirt with rolled sleeves over cream T-shirt, dark indigo jeans, white sneakers. Hand-drawn colored-pencil comic illustration, fine pencil outlines, visible paper grain, warm muted colors, square composition, no text, no letters, no labels, no watermark, correct anatomy, hands and support. Exactly three people, each exactly two arms and two hands. Scene: a handmade-craft exhibition reception area, warm white wall. On the left a wooden shelf holding exactly three finished fabric pouches in a row: terracotta red, mustard yellow, dusty blue, neat stitching. The protagonist stands beside the shelf, right hand gesturing toward the three pouches, left hand relaxed at his side. In the middle, a visitor: a 32-year-old Chinese woman with shoulder-length straight dark brown hair, rust-red knitted cardigan, beige trousers, smiling and nodding at the pouches. On the right, a new teammate: a 23-year-old Chinese woman with short black hair and round glasses, mustard-yellow apron over white T-shirt and light blue jeans, holding one plain undyed fabric square with both hands, looking nervous. All feet on the floor.",
+      "input_refs": [
+        {
+          "path": "02_资产库/01_人物/CHAR-XIAOYAN-YOUNG-V2/reference.png",
+          "sha256": "1364375cdd9fc646b51b48e05d0726728d47313ea0c7afa97ffa01b7c8252931"
+        }
+      ],
+      "output_path": "raw/01.png",
+      "output_sha256": "0cee1f8ffdcc22fc653bf025fdb908a41ca526b700489108f750e65f49bbe866",
+      "time": "2026-12-13",
+      "attempt": "R001",
+      "adopted": true
+    },
+    {
+      "page": 2,
+      "tool": "media.image_gen",
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "prompt": "Use the first image as the exact character reference for the protagonist: same 24-year-old Chinese young man, round youthful face, short fluffy black hair with uneven bangs and small upward tuft, no glasses, no beard, muted teal-green open overshirt with rolled sleeves over cream T-shirt, dark indigo jeans, white sneakers. Hand-drawn colored-pencil comic illustration, fine pencil outlines, visible paper grain, warm muted colors, square composition, no text, no letters, no labels, no watermark, correct anatomy, hands and support. Exactly three people, each exactly two arms and two hands. Scene: a handmade-craft exhibition reception area, warm white wall. On the left a wooden shelf holding exactly three finished fabric pouches in a row: terracotta red, mustard yellow, dusty blue. The protagonist has lowered his gesturing hand, turning his head to look from the pouches toward the new teammate, serious thoughtful expression, one hand half-raised in a pausing gesture. The visitor: a 32-year-old Chinese woman with shoulder-length straight dark brown hair, rust-red knitted cardigan, beige trousers, has stopped smiling and tilts her head listening. The new teammate: a 23-year-old Chinese woman with short black hair and round glasses, mustard-yellow apron over white T-shirt and light blue jeans, stands at the right hugging one plain undyed fabric square to her chest, looking down shyly. All feet on the floor.",
+      "input_refs": [
+        {
+          "path": "02_资产库/01_人物/CHAR-XIAOYAN-YOUNG-V2/reference.png",
+          "sha256": "1364375cdd9fc646b51b48e05d0726728d47313ea0c7afa97ffa01b7c8252931"
+        }
+      ],
+      "output_path": "raw/02.png",
+      "output_sha256": "74a805e6817f6301e6b9aae4ab67b8cc1a11fdb6da8377cfc01f0eecdd641827",
+      "time": "2026-12-13",
+      "attempt": "R001",
+      "adopted": true
+    },
+    {
+      "page": 3,
+      "tool": "media.image_gen",
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "prompt": "Use the first image as the exact character reference for the protagonist: same 24-year-old Chinese young man, round youthful face, short fluffy black hair with uneven bangs and small upward tuft, no glasses, no beard, muted teal-green open overshirt with rolled sleeves over cream T-shirt, dark indigo jeans, white sneakers. Use the second image as scene and supporting-character reference: same reception area, same three finished fabric pouches (terracotta red, mustard yellow, dusty blue), same new teammate woman with short black hair, round glasses, mustard-yellow apron over white T-shirt and light blue jeans. Hand-drawn colored-pencil comic illustration, fine pencil outlines, visible paper grain, warm muted colors, square composition, no text, no letters, no labels, no watermark, correct anatomy, hands and support. Exactly two people in the whole image, no background people, no window crowd, plain warm white wall behind. Scene: long light-wood counter; on its left end a small wooden shelf holds the three finished pouches in a row. The protagonist stands behind the counter pushing one shallow light-wood tray with both hands toward the right end, clearly separated from the shelf by empty counter space; the tray holds plain undyed fabric squares and one small unfinished plain sample pouch. The new teammate stands beside the tray watching his hands. Tray flat on counter, all feet on floor.",
+      "input_refs": [
+        {
+          "path": "02_资产库/01_人物/CHAR-XIAOYAN-YOUNG-V2/reference.png",
+          "sha256": "1364375cdd9fc646b51b48e05d0726728d47313ea0c7afa97ffa01b7c8252931"
+        },
+        {
+          "path": "04_每日创作/2026-12-13/HXM-CLOUD-DOT-100/raw/01.png",
+          "sha256": "0cee1f8ffdcc22fc653bf025fdb908a41ca526b700489108f750e65f49bbe866"
+        }
+      ],
+      "output_path": "raw/03.png",
+      "output_sha256": "2bc91c974c0f036adb08228c6b4793721547d2745a38aed716a335d0b247d6ab",
+      "time": "2026-12-13",
+      "attempt": "R002",
+      "adopted": true
+    },
+    {
+      "page": 4,
+      "tool": "media.image_gen",
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "prompt": "Use the first image as the exact character reference for the protagonist: same 24-year-old Chinese young man, round youthful face, short fluffy black hair with uneven bangs and small upward tuft, no glasses, no beard, muted teal-green open overshirt with rolled sleeves over cream T-shirt, dark indigo jeans, white sneakers. Use the second image as scene and supporting-character reference: same reception area, same visitor woman with shoulder-length dark brown hair, rust-red knitted cardigan and beige trousers, same three finished fabric pouches (terracotta red, mustard yellow, dusty blue). Hand-drawn colored-pencil comic illustration, fine pencil outlines, visible paper grain, warm muted colors, square composition, no text, no letters, no labels, no watermark, correct anatomy, hands and support. Exactly two people. Scene: wooden shelf on warm white wall holding exactly three finished fabric pouches in a row: terracotta red left, mustard yellow middle, dusty blue right; directly in front of the middle mustard pouch on the shelf sits one small teal-green round dot marker. The protagonist stands close beside the shelf, right index finger clearly pointing at the middle mustard pouch above the teal dot, left hand open gesturing toward the other two pouches, explaining honestly. The visitor stands facing him listening attentively, hands loosely clasped. All feet on floor.",
+      "input_refs": [
+        {
+          "path": "02_资产库/01_人物/CHAR-XIAOYAN-YOUNG-V2/reference.png",
+          "sha256": "1364375cdd9fc646b51b48e05d0726728d47313ea0c7afa97ffa01b7c8252931"
+        },
+        {
+          "path": "04_每日创作/2026-12-13/HXM-CLOUD-DOT-100/raw/01.png",
+          "sha256": "0cee1f8ffdcc22fc653bf025fdb908a41ca526b700489108f750e65f49bbe866"
+        }
+      ],
+      "output_path": "raw/04.png",
+      "output_sha256": "287545c0bbcc7fa33cb17adf3c2b5a94d66c6fdb84c70d642feba1bf8e77e200",
+      "time": "2026-12-13",
+      "attempt": "R002",
+      "adopted": true
+    },
+    {
+      "page": 5,
+      "tool": "media.image_gen",
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "prompt": "Use the first image as the exact character reference for the protagonist: same 24-year-old Chinese young man, round youthful face, short fluffy black hair with uneven bangs and small upward tuft, no glasses, no beard, muted teal-green open overshirt with rolled sleeves over cream T-shirt, dark indigo jeans, white sneakers. Use the second image as supporting-character reference: same new teammate woman with short black hair, round glasses, mustard-yellow apron over white T-shirt and light blue jeans. Hand-drawn colored-pencil comic illustration, fine pencil outlines, visible paper grain, warm muted colors, square composition, no text, no letters, no labels, no watermark, correct anatomy, hands and support. Exactly two people, no background people. Scene: a sample-making workstation, light-wood work table against warm white wall. On the table: plain undyed fabric squares, exactly four small wooden clips, one small sewing box with thread spools. The new teammate sits on a round stool at the table, both hands carefully aligning the edges of two plain fabric squares held together by wooden clips, concentrating. The protagonist stands behind her to the side, both hands clasped behind his back, watching without touching her work. Stool supports her, her feet on the floor, his feet on the floor.",
+      "input_refs": [
+        {
+          "path": "02_资产库/01_人物/CHAR-XIAOYAN-YOUNG-V2/reference.png",
+          "sha256": "1364375cdd9fc646b51b48e05d0726728d47313ea0c7afa97ffa01b7c8252931"
+        },
+        {
+          "path": "04_每日创作/2026-12-13/HXM-CLOUD-DOT-100/raw/01.png",
+          "sha256": "0cee1f8ffdcc22fc653bf025fdb908a41ca526b700489108f750e65f49bbe866"
+        }
+      ],
+      "output_path": "raw/05.png",
+      "output_sha256": "80417049e80ba6dccf9ed82ba8394f51e8aae254f0d4511dd1d7a1cba364c880",
+      "time": "2026-12-13",
+      "attempt": "R001",
+      "adopted": true
+    },
+    {
+      "page": 6,
+      "tool": "media.image_gen",
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "prompt": "Use the first image as the exact character reference for the protagonist: same 24-year-old Chinese young man, round youthful face, short fluffy black hair with uneven bangs and small upward tuft, no glasses, no beard, muted teal-green open overshirt with rolled sleeves over cream T-shirt, dark indigo jeans, white sneakers. Use the second image as supporting-character reference: same new teammate woman with short black hair, round glasses, mustard-yellow apron over white T-shirt and light blue jeans. Hand-drawn colored-pencil comic illustration, fine pencil outlines, visible paper grain, warm muted colors, square composition, no text, no letters, no labels, no watermark, correct anatomy, hands and support. Exactly two people, no background people. Scene: closer view at the sample workstation, light-wood table with plain fabric squares and wooden clips. The new teammate stands holding up one small plain undyed sample pouch with both hands at chest height; its front seam stitching is visibly slightly wavy and uneven, honestly imperfect. The protagonist leans in slightly to look at the pouch, nodding with an encouraging smile, right hand giving a thumbs-up, left hand relaxed. Both feet on the floor, pouch clearly supported by her two hands.",
+      "input_refs": [
+        {
+          "path": "02_资产库/01_人物/CHAR-XIAOYAN-YOUNG-V2/reference.png",
+          "sha256": "1364375cdd9fc646b51b48e05d0726728d47313ea0c7afa97ffa01b7c8252931"
+        },
+        {
+          "path": "04_每日创作/2026-12-13/HXM-CLOUD-DOT-100/raw/01.png",
+          "sha256": "0cee1f8ffdcc22fc653bf025fdb908a41ca526b700489108f750e65f49bbe866"
+        }
+      ],
+      "output_path": "raw/06.png",
+      "output_sha256": "fb09e7181934ec7a38fe3e3e66cd9c09bf1797b5e3939789abf6f1edd05592e9",
+      "time": "2026-12-13",
+      "attempt": "R001",
+      "adopted": true
+    },
+    {
+      "page": 7,
+      "tool": "media.image_gen",
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "prompt": "Use the first image as the exact character reference for the protagonist: same 24-year-old Chinese young man, round youthful face, short fluffy black hair with uneven bangs and small upward tuft, no glasses, no beard, muted teal-green open overshirt with rolled sleeves over cream T-shirt, dark indigo jeans, white sneakers. Use the second image as supporting-character reference: same new teammate woman with short black hair, round glasses, mustard-yellow apron over white T-shirt and light blue jeans. Hand-drawn colored-pencil comic illustration, fine pencil outlines, visible paper grain, warm muted colors, square composition, no text, no letters, no labels, no watermark, correct anatomy, hands and support. Exactly two people, no background people. Scene: a scope-confirmation wall: a large cork board on a warm white wall with three vertical columns of blank cream cards pinned in rows, each card marked only with one small colored dot (teal, mustard, terracotta), absolutely no writing. The protagonist stands at the left, right hand pinning one blank card with a teal dot into the lower part of the middle column, left hand resting on the board edge. The new teammate stands at the right, right index finger pointing at that newly pinned card, left hand relaxed, expression hopeful. All feet on the floor.",
+      "input_refs": [
+        {
+          "path": "02_资产库/01_人物/CHAR-XIAOYAN-YOUNG-V2/reference.png",
+          "sha256": "1364375cdd9fc646b51b48e05d0726728d47313ea0c7afa97ffa01b7c8252931"
+        },
+        {
+          "path": "04_每日创作/2026-12-13/HXM-CLOUD-DOT-100/raw/06.png",
+          "sha256": "fb09e7181934ec7a38fe3e3e66cd9c09bf1797b5e3939789abf6f1edd05592e9"
+        }
+      ],
+      "output_path": "raw/07.png",
+      "output_sha256": "06dd98a6001b4cc280e78e7fd59a0cdb176d7b97708746a1e693fe9f0e94f8eb",
+      "time": "2026-12-13",
+      "attempt": "R001",
+      "adopted": true
+    },
+    {
+      "page": 8,
+      "tool": "media.image_gen",
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "prompt": "Use the first image as the exact character reference for the protagonist: same 24-year-old Chinese young man, round youthful face, short fluffy black hair with uneven bangs and small upward tuft, no glasses, no beard, muted teal-green open overshirt with rolled sleeves over cream T-shirt, dark indigo jeans, white sneakers. Use the second image as supporting-character reference: same visitor woman with shoulder-length dark brown hair, rust-red knitted cardigan and beige trousers, and same new teammate woman with short black hair, round glasses, mustard-yellow apron over white T-shirt and light blue jeans. Hand-drawn colored-pencil comic illustration, fine pencil outlines, visible paper grain, warm muted colors, square composition, no text, no letters, no labels, no watermark, correct anatomy, hands and support. Exactly three people, no background people. Scene: in front of a cork board scope wall with three vertical columns of blank cream cards marked only with small colored dots, no writing. The protagonist at the left holds one small blank cream card with a teal dot in his right hand, showing it toward the visitor, left hand open in explanation. The new teammate stands in the middle holding one small plain undyed sample pouch with slightly wavy stitching in both hands. The visitor at the right smiles relaxed and nods, hands loosely clasped. All feet on the floor.",
+      "input_refs": [
+        {
+          "path": "02_资产库/01_人物/CHAR-XIAOYAN-YOUNG-V2/reference.png",
+          "sha256": "1364375cdd9fc646b51b48e05d0726728d47313ea0c7afa97ffa01b7c8252931"
+        },
+        {
+          "path": "04_每日创作/2026-12-13/HXM-CLOUD-DOT-100/raw/01.png",
+          "sha256": "0cee1f8ffdcc22fc653bf025fdb908a41ca526b700489108f750e65f49bbe866"
+        }
+      ],
+      "output_path": "raw/08.png",
+      "output_sha256": "397268ef9997c7aff44aa772053ecb80194456773b94a1c9df07275066c0164e",
+      "time": "2026-12-13",
+      "attempt": "R001",
+      "adopted": true
+    },
+    {
+      "page": 9,
+      "tool": "media.image_gen",
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "prompt": "Use the first image as the exact character reference for the protagonist: same 24-year-old Chinese young man, round youthful face, short fluffy black hair with uneven bangs and small upward tuft, no glasses, no beard, muted teal-green open overshirt with rolled sleeves over cream T-shirt, dark indigo jeans, white sneakers. Use the second image as scene and supporting-character reference: same reception area, same visitor woman with shoulder-length dark brown hair, rust-red knitted cardigan and beige trousers, same new teammate woman with short black hair, round glasses, mustard-yellow apron, same three finished fabric pouches (terracotta red, mustard yellow, dusty blue). Hand-drawn colored-pencil comic illustration, fine pencil outlines, visible paper grain, warm muted colors, square composition, no text, no letters, no labels, no watermark, correct anatomy, hands and support. Exactly three people, no background people. Scene: long light-wood counter; on its left a small wooden shelf holds exactly three finished fabric pouches in a row (terracotta red, mustard yellow, dusty blue); on its right, clearly separated, one shallow light-wood tray holds one small plain undyed sample pouch with slightly wavy stitching. Behind the counter stand the protagonist, the new teammate and the visitor side by side, all smiling warmly; the new teammate rests both hands lightly on the counter beside the tray, the visitor gives a gentle approving nod toward the sample pouch, the protagonist has one hand relaxed on the counter. All feet on the floor, tray flat on counter.",
+      "input_refs": [
+        {
+          "path": "02_资产库/01_人物/CHAR-XIAOYAN-YOUNG-V2/reference.png",
+          "sha256": "1364375cdd9fc646b51b48e05d0726728d47313ea0c7afa97ffa01b7c8252931"
+        },
+        {
+          "path": "04_每日创作/2026-12-13/HXM-CLOUD-DOT-100/raw/01.png",
+          "sha256": "0cee1f8ffdcc22fc653bf025fdb908a41ca526b700489108f750e65f49bbe866"
+        }
+      ],
+      "output_path": "raw/09.png",
+      "output_sha256": "5b3f4cefb7380b450c83c813f7dce22bbf612ad80ec27f44931c138f8a655752",
+      "time": "2026-12-13",
+      "attempt": "R001",
+      "adopted": true
+    }
+  ]
+}

@@ -1,0 +1,117 @@
+{
+  "status": "passed",
+  "manifest_sha256": "2597e92284f172b57b8d673e05f34535ca046703e0507f5a587f2e91967ec040",
+  "pages": [
+    {
+      "page": 1,
+      "sha256": "c409d1bc76ec629c880573203ec119bd774b7044dfb110605940315dd3524dc4",
+      "head_neck": "头转向同伴得意，颈部自然",
+      "shoulders_arms": "双臂前举持卡，姿态自然协调",
+      "torso_pelvis": "躯干直立朝同伴，骨盆朝前",
+      "knees_feet": "双膝伸直，双脚分开，姿态自然协调",
+      "ground_support": "双脚平贴石径承重，姿态自然协调",
+      "hand_object_contact": "双手持服务卡，同伴一手摊开",
+      "gaze_object_orientation": "视线对同伴，同伴看主角"
+    },
+    {
+      "page": 2,
+      "sha256": "e1ebca4a33c456a03ad47fb6146d255aacdb2dfe765fd911b1b0148ebf083e77",
+      "head_neck": "头低向卡面困惑，颈部自然",
+      "shoulders_arms": "一臂抬起挠头一臂指向卡面",
+      "torso_pelvis": "躯干微前倾朝长桌，骨盆朝前",
+      "knees_feet": "双膝伸直，双脚分开，姿态自然协调",
+      "ground_support": "双脚平贴地面承重，姿态自然协调",
+      "hand_object_contact": "一手指卡，同伴双手扶桌沿",
+      "gaze_object_orientation": "视线落卡面，同伴看卡"
+    },
+    {
+      "page": 3,
+      "sha256": "f61f8f69089bdbd28674bf14dc7dd193e1d23f0925366f20e84f997dbf285f74",
+      "head_neck": "头转向左窗讲述，颈部自然",
+      "shoulders_arms": "双臂向两侧伸展指向两窗",
+      "torso_pelvis": "躯干直立，骨盆朝前，姿态自然协调",
+      "knees_feet": "双膝伸直，双脚朝前，姿态自然协调",
+      "ground_support": "双脚平贴地面承重，姿态自然协调",
+      "hand_object_contact": "双手指向回忆小窗，同伴双手交叠",
+      "gaze_object_orientation": "视线对同伴方向，同伴看主角"
+    },
+    {
+      "page": 4,
+      "sha256": "b83dfe23387f2d4e3a0f67358b72a657bdad89e39e3d2d13262c904dc24f61bd",
+      "head_neck": "头转向同伴方向，颈部自然",
+      "shoulders_arms": "双臂下垂提桶，姿态自然协调",
+      "torso_pelvis": "躯干直立，骨盆朝前，姿态自然协调",
+      "knees_feet": "双膝伸直，双脚分开，姿态自然协调",
+      "ground_support": "双脚平贴石径承重，姿态自然协调",
+      "hand_object_contact": "双手提水桶把手，同伴双手提桶",
+      "gaze_object_orientation": "视线向前等待，同伴看前方"
+    },
+    {
+      "page": 5,
+      "sha256": "f193962d00740db36274070de3aca28e73f6b8e0035f239af38c843dcc55dce4",
+      "head_neck": "头低向灌木，颈部自然",
+      "shoulders_arms": "双臂前屈扶水管喷头，姿态自然协调",
+      "torso_pelvis": "躯干微前倾朝灌木，骨盆朝前",
+      "knees_feet": "双膝微屈，双脚分开，姿态自然协调",
+      "ground_support": "双脚平贴草地承重，姿态自然协调",
+      "hand_object_contact": "双手握水管，同伴双手提桶倾倒",
+      "gaze_object_orientation": "视线落灌木根部，同伴看自己区灌木"
+    },
+    {
+      "page": 6,
+      "sha256": "abb45238daee124bec2d1df5fb63c801ee3d03ff5df330906e21f24ddaf5165c",
+      "head_neck": "头转向同伴讲述，颈部自然",
+      "shoulders_arms": "一臂指向地面一臂摊开",
+      "torso_pelvis": "躯干直立朝同伴，骨盆朝前",
+      "knees_feet": "双膝伸直，双脚分开，姿态自然协调",
+      "ground_support": "双脚平贴地面承重，姿态自然协调",
+      "hand_object_contact": "双手未抓物，同伴双手交叠",
+      "gaze_object_orientation": "视线对同伴，同伴看主角"
+    },
+    {
+      "page": 7,
+      "sha256": "20b0922a4c7eee4b25942a49d342602ade553b765f78832995b4ad7c2c5ab6d5",
+      "head_neck": "头转向边角灌木观察，颈部自然",
+      "shoulders_arms": "双臂前屈扶水管，姿态自然协调",
+      "torso_pelvis": "躯干微前倾，骨盆朝灌木",
+      "knees_feet": "双膝微屈，双脚分开，姿态自然协调",
+      "ground_support": "双脚平贴草地承重，姿态自然协调",
+      "hand_object_contact": "双手握水管，同伴双手持勾选板",
+      "gaze_object_orientation": "视线落边角灌木，同伴看勾选板与主角"
+    },
+    {
+      "page": 8,
+      "sha256": "1ce0ad0b7020269c2f1f11028b035c5421819da8debbb1f91f52f055465fc9ef",
+      "head_neck": "头转向三卡与同伴，颈部自然",
+      "shoulders_arms": "双臂前举持三卡，姿态自然协调",
+      "torso_pelvis": "躯干直立，骨盆朝前，姿态自然协调",
+      "knees_feet": "双膝伸直，双脚分开，姿态自然协调",
+      "ground_support": "双脚平贴地面承重，姿态自然协调",
+      "hand_object_contact": "双手持三张卡，同伴一手指问号卡",
+      "gaze_object_orientation": "视线对同伴，同伴看三卡"
+    },
+    {
+      "page": 9,
+      "sha256": "4343c460e31594c57418487febfe7eb25189781effa8b72d77f013aacb3bfee1",
+      "head_neck": "头仰起闭眼迎光，颈部自然",
+      "shoulders_arms": "双臂下撑石阶面，姿态自然协调",
+      "torso_pelvis": "躯干坐直，骨盆落石阶",
+      "knees_feet": "双膝弯曲，双脚平贴地面",
+      "ground_support": "臀部落石阶面、双脚落地承重",
+      "hand_object_contact": "双手撑石阶，同伴双手扶膝",
+      "gaze_object_orientation": "闭眼迎光，同伴看主角"
+    },
+    {
+      "page": 10,
+      "sha256": "207d1ae0cd922a43143144f4d123801368ec8db250f493968178cccc40b0d6ca",
+      "head_neck": "头转向同伴讲述，颈部自然",
+      "shoulders_arms": "双臂前屈捧书，姿态自然协调",
+      "torso_pelvis": "躯干直立朝同伴，骨盆朝前",
+      "knees_feet": "双膝伸直，双脚分开，姿态自然协调",
+      "ground_support": "双脚平贴石径承重，姿态自然协调",
+      "hand_object_contact": "双手捧无字深青书，同伴双手交叠",
+      "gaze_object_orientation": "视线对同伴，同伴看主角"
+    }
+  ],
+  "scope": "Actual observations only; not generated from prompts."
+}

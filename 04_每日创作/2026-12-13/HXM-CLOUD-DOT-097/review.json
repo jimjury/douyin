@@ -1,0 +1,171 @@
+{
+  "status": "passed",
+  "actual_images_viewed": true,
+  "plan_sha256": "80d89551697a8c3e3b1ad609933a0245c22213517f5d5e7a6839e9b42e51a6e8",
+  "manifest_sha256": "6ab7ebdbedd4c9c2bf834bef96e444a279e4d0d305f989ec9370011d0758c077",
+  "pages": [
+    {
+      "page": 1,
+      "sha256": "fd7d67cabc7a71aae02d1b2d199f5c3383746bf507828e87dd7c80c95dc0b856",
+      "observation": "圆场三人各持手鼓短槌，青年槌已落鼓面、两位同伴槌停半空错愕，合奏撞在一起可见。",
+      "physical_evidence": "三人双脚踩圆毯，左手托鼓右手握槌，槌不交叉不穿模，恰好三鼓三槌。"
+    },
+    {
+      "page": 2,
+      "sha256": "41569bbc013134086e11e103771f9c7789c46e4c25bc03653729ce51a3f53b0d",
+      "observation": "窗边独练一人闭眼稳敲，槌尖触鼓面，节拍器在窗台，个人一拍不差可见。",
+      "physical_evidence": "双脚落地，左手托鼓右手握槌，节拍器立于窗台。"
+    },
+    {
+      "page": 3,
+      "sha256": "eae0cb47973e7594f6e2a0574d9a0236560d25b456cee9abd8fafc2338feff24",
+      "observation": "青年槌已落下、同伴正抬槌进入，青年转头皱眉，等待接入未测可见。",
+      "physical_evidence": "三人站圆毯，鼓面朝上，槌尖各在自己鼓上方，无穿模。"
+    },
+    {
+      "page": 4,
+      "sha256": "94226edfad015414d085d865cc102ebae099502e442d0c28339988981a4ce7e9",
+      "observation": "紫衫同伴高举槌给信号，青年与黄衫同伴停槌注视等待，谁给信号何时接入可见。",
+      "physical_evidence": "三槌均停半空未触鼓面，视线指向信号槌，双脚踩毯。"
+    },
+    {
+      "page": 5,
+      "sha256": "37350f3badd5d9c6af63310187aa567729f517bd513496a27ca972f2827cde7c",
+      "observation": "紫衫同伴槌尖轻触鼓面，青年与黄衫同伴槌停半空等待，放慢只练交接一拍可见。",
+      "physical_evidence": "三人姿态舒展，托鼓握槌分工清楚，槌不交叉。"
+    },
+    {
+      "page": 6,
+      "sha256": "bb09133f8a46eb2675b469af11a8b047cde72a349601c97e7dceccf5c583b7f7",
+      "observation": "青年槌停半空神情紧但不抢敲，紫衫同伴再举槌给信号，黄衫同伴槌尖稳住鼓面。",
+      "physical_evidence": "三鼓三槌数量固定，信号槌高举、等待槌悬停，支撑正常。"
+    },
+    {
+      "page": 7,
+      "sha256": "7354ac789665a366695ed36ad5ad45252c6d60db0ffee3d5793fe84a7b9a6408",
+      "observation": "窗边独练返场，青年平静敲击基本功，节拍器在窗台，独练仍要留可见。",
+      "physical_evidence": "一人一鼓一槌，双脚落地，槌尖触鼓面中心。"
+    },
+    {
+      "page": 8,
+      "sha256": "65662e2e90d2476ebf6ee330e0cbe684405a41551ce3767bd69f11d51eed881f",
+      "observation": "整组再合一遍三人相视而笑，青年槌落鼓面、同伴槌同相位抬起，起停对上节奏有了彼此。",
+      "physical_evidence": "三支单头槌数量正确，无双槌头，无穿模，双脚踩圆毯。"
+    },
+    {
+      "page": 9,
+      "sha256": "799cd365f46d409ceef283630647cdafcedaccd2547549df735ce3f0c53451f0",
+      "observation": "露天舞台三人笑着同敲，台下观众背影，听见彼此再上台兑现。",
+      "physical_evidence": "台上恰好三人三鼓三槌，双脚踩舞台，观众仅背影轮廓。"
+    }
+  ],
+  "transitions": [
+    {
+      "from": 1,
+      "to": 2,
+      "observation": "撞奏转独练完整：排除个人不熟练。 相邻页人物与鼓槌数量延续一致。"
+    },
+    {
+      "from": 2,
+      "to": 3,
+      "observation": "独练转圆场抢拍：初步判断接口未测。 相邻页人物与鼓槌数量延续一致。"
+    },
+    {
+      "from": 3,
+      "to": 4,
+      "observation": "判断转对信号：举槌信号与停槌等待。 相邻页人物与鼓槌数量延续一致。"
+    },
+    {
+      "from": 4,
+      "to": 5,
+      "observation": "信号转放慢交接：只练交接那一拍。 相邻页人物与鼓槌数量延续一致。"
+    },
+    {
+      "from": 5,
+      "to": 6,
+      "observation": "交接转错拍恢复：不抢补等下一个信号。 相邻页人物与鼓槌数量延续一致。"
+    },
+    {
+      "from": 6,
+      "to": 7,
+      "observation": "合练转独练边界：基本功仍要留。 相邻页人物与鼓槌数量延续一致。"
+    },
+    {
+      "from": 7,
+      "to": 8,
+      "observation": "边界转整组对齐：起停对上相视而笑。 相邻页人物与鼓槌数量延续一致。"
+    },
+    {
+      "from": 8,
+      "to": 9,
+      "observation": "圆场转舞台兑现：真实接口演练后上台。 相邻页人物与鼓槌数量延续一致。"
+    }
+  ],
+  "criteria": {
+    "depth": {
+      "status": "passed",
+      "evidence": "独练完整、接口未测、对信号、放慢交接、错拍等信号、独练边界在正文和画面均可见。"
+    },
+    "hook": {
+      "status": "passed",
+      "evidence": "首图圆场抢拍三人错愕，每人都会自己段落合奏却撞在一起矛盾具体。"
+    },
+    "payoff": {
+      "status": "passed",
+      "evidence": "末页舞台三人笑着同敲，合作前留一轮真实接口演练由第4-6页证据支撑。"
+    },
+    "anatomy": {
+      "status": "passed",
+      "evidence": "逐页脸手正常，无多手多指，站姿承重与视线指向合理。"
+    },
+    "physical": {
+      "status": "passed",
+      "evidence": "鼓槌托握接触合理，槌不穿模不交叉，圆毯窗台舞台支撑正常。"
+    },
+    "continuity": {
+      "status": "passed",
+      "evidence": "青绿开襟青年、紫衫短发女同伴、黄衫男同伴全篇一致，合奏恰好三人三鼓三槌，独练一人。"
+    },
+    "typography": {
+      "status": "passed",
+      "evidence": "9页文案逐字无误，横图整幅适配未裁切关键物，无内部人物名。"
+    },
+    "novelty": {
+      "status": "passed",
+      "evidence": "手鼓合奏圆场、窗边独练节拍器、举槌信号接入与露天舞台载体与最近5期不同。"
+    }
+  },
+  "defects": [
+    {
+      "id": "D1",
+      "page": 8,
+      "description": "R001黄衫同伴出现双槌头。",
+      "status": "closed",
+      "resolution": "未采用，R002重生单头槌实看通过，R001留runs/。"
+    },
+    {
+      "id": "D2",
+      "page": 9,
+      "description": "R001同伴神情惊讶与兑现不符。",
+      "status": "closed",
+      "resolution": "未采用，R002三人放松笑着同敲实看通过，R001留runs/。"
+    },
+    {
+      "id": "D3",
+      "page": 1,
+      "description": "背景谱架有乐谱状纹理、吉他等排练室物品较多。",
+      "status": "closed",
+      "resolution": "实看为排练室背景、落地合理且不干扰三人撞奏主线，保留并记录。"
+    },
+    {
+      "id": "D4",
+      "page": 8,
+      "description": "仅青年槌落鼓面、同伴槌同相位抬起。",
+      "status": "closed",
+      "resolution": "读作同一拍的起落相位，配合相视而笑起停对上语义成立，定性非硬伤。"
+    }
+  ],
+  "platform_preview": "pending",
+  "music_audition": "pending",
+  "published": false
+}

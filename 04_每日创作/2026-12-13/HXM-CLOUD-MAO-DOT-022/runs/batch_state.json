@@ -1,0 +1,333 @@
+{
+  "note": "MAO-DOT-022 image generation complete: pages 1-9 adopted (page 3 R002, page 6 R002, page 9 R002; R001 of pages 3/6/9 superseded, kept in runs/). Final prompts.json assembled from this batch state.",
+  "pages": [
+    {
+      "adopted": true,
+      "attempt": "R001",
+      "called_at_utc": "2026-12-13T07:20:15Z",
+      "first_preview_observation": "实看大图采用：青年居两立牌之间，左金太阳右灰乌云各一块，双手分别扶内侧边，双脚平贴干地，雾蓝公告板在后，得意侧视，无文字伪字，人物赭黄卫衣深青卷边裤与参考一致。",
+      "input_refs": [
+        {
+          "path": "09_系列/毛选解读_卡通青年/02_资产/人物/CHAR-XIAOHE-CARTOON-V1/reference.png",
+          "sha256": "ef04419f6c26081269bc72eb954b0fd40f24e4783cbc42e46c7b3e7d9794381f"
+        }
+      ],
+      "model": null,
+      "output_path": "raw/01.png",
+      "output_pixel_size": [
+        1600,
+        1600
+      ],
+      "output_sha256": "741bbf4080f03882584b6e29cced77de325dccc7af15a44a8959ecd6466a339b",
+      "page": 1,
+      "prompt": "Near-square composition, warm off-white paper background, colored-pencil texture, thin black ink outlines, soft muted colors. Absolutely no text, no letters, no numbers, no pseudo-writing, no watermark anywhere; all boards and cards show only simple pictures or stay blank. The first reference image shows the exact same short cartoon young man to reuse: about 3 to 3.5 heads tall, large round head, messy black short hair with a C-shaped forehead curl, round black eyes, rosy cheeks, ochre-yellow crew-neck sweatshirt with cream inner collar, no hood, no pocket, dark teal cuffed trousers, cream low-top canvas shoes with dark teal toe caps. Keep his face, hair, proportions and outfit identical; only pose and expression change. Exactly one person, exactly two arms and two legs, correct simple hands. Wide shot in a community noticeboard rewriting corner: a mist-blue blank noticeboard behind, warm grey dry ground. Exactly two tall standing placards flank him: the left placard has one large golden sun picture, the right placard has one large grey rain-cloud picture, no other placards or cards. He stands upright between them facing the viewer, both feet flat on the ground with contact shadows, his left hand resting on the inner edge of the left placard and his right hand resting on the inner edge of the right placard, arms naturally extended sideways. Expression smug yet slightly guilty, eyebrows raised, small sideways glance.",
+      "result": "runs/media-generation-near-square-composition-warm-o-0-b64b30e9-dd46-49ef-8e42-6fb9c2e0cb3e.webp",
+      "seed": null,
+      "task_id": null,
+      "tool": "media.image_gen"
+    },
+    {
+      "adopted": true,
+      "attempt": "R001",
+      "called_at_utc": "2026-12-13T07:20:15Z",
+      "first_preview_observation": "实看大图采用：蹲姿双脚平贴、左手撑左膝、右手悬空犹豫，身后太阳/乌云两立牌，面前地面恰三卡时钟/红色工具箱/台阶，困惑表情，无伪文字。",
+      "input_refs": [
+        {
+          "path": "09_系列/毛选解读_卡通青年/02_资产/人物/CHAR-XIAOHE-CARTOON-V1/reference.png",
+          "sha256": "ef04419f6c26081269bc72eb954b0fd40f24e4783cbc42e46c7b3e7d9794381f"
+        }
+      ],
+      "model": null,
+      "output_path": "raw/02.png",
+      "output_pixel_size": [
+        1600,
+        1600
+      ],
+      "output_sha256": "4bf6052fc7a640a500bcbcb97e716139460f35522533631deeee9e969e59136b",
+      "page": 2,
+      "prompt": "Near-square composition, warm off-white paper background, colored-pencil texture, thin black ink outlines, soft muted colors. Absolutely no text, no letters, no numbers, no pseudo-writing, no watermark anywhere; all boards and cards show only simple pictures or stay blank. The first reference image shows the exact same short cartoon young man to reuse: about 3 to 3.5 heads tall, large round head, messy black short hair with a C-shaped forehead curl, round black eyes, rosy cheeks, ochre-yellow crew-neck sweatshirt with cream inner collar, no hood, no pocket, dark teal cuffed trousers, cream low-top canvas shoes with dark teal toe caps. Keep his face, hair, proportions and outfit identical; only pose and expression change. Exactly one person, exactly two arms and two legs, correct simple hands. Medium shot in the same community noticeboard corner, mist-blue blank noticeboard behind, warm grey dry ground. Behind him stand exactly two tall placards: left one large golden sun picture, right one large grey rain-cloud picture. He squats in front of them facing slightly toward the viewer, both shoe soles flat on the ground, knees bent wide, body balanced. On the ground directly in front of him lie exactly three small flat cards in a row, each with one simple picture only: a clock, a toolbox, and three steps; no extra cards. His left hand rests on his left knee for support. His right hand hovers hesitantly in the air between the two placards, touching nothing. He looks down at the three small cards with a puzzled, undecided expression.",
+      "result": "runs/media-generation-near-square-composition-warm-o-0-a62d5ea6-f7cc-4d22-9199-1b29f418f5d9.webp",
+      "seed": null,
+      "task_id": null,
+      "tool": "media.image_gen"
+    },
+    {
+      "adopted": true,
+      "attempt": "R002",
+      "called_at_utc": "2026-12-13T07:24:58Z",
+      "first_preview_observation": "实看大图采用（R002返修）：浅木桌俯拍恰三卡，左上时钟、右上红色工具箱、下方中央台阶，中央虚线空白格完整为空；人物参考仅作画风，画面无人物无手无文字伪字，卡平贴桌面有触影，暖白彩铅与原构图一致。",
+      "input_refs": [
+        {
+          "path": "09_系列/毛选解读_卡通青年/02_资产/人物/CHAR-XIAOHE-CARTOON-V1/reference.png",
+          "role": "style_reference_only_no_person_in_frame",
+          "sha256": "ef04419f6c26081269bc72eb954b0fd40f24e4783cbc42e46c7b3e7d9794381f"
+        },
+        {
+          "path": "04_每日创作/2026-12-13/HXM-CLOUD-MAO-DOT-022/runs/page03_R001_raw.png",
+          "role": "composition_reference_only",
+          "sha256": "3237f42fb13c7e88fe5e2454deddb381df2760ce2cbbaee547d3272be85b71aa"
+        }
+      ],
+      "model": null,
+      "output_path": "raw/03.png",
+      "output_pixel_size": [
+        1600,
+        1600
+      ],
+      "output_sha256": "e0c07f17c2155025926916612de83ce799e7319e7d6ae1293ac1db27fd5a9623",
+      "page": 3,
+      "prompt": "Near-square composition, warm off-white paper background, colored-pencil texture, thin black ink outlines, soft muted colors. Absolutely no text, no letters, no numbers, no pseudo-writing, no watermark anywhere; cards show only simple pictures or stay blank. The first reference image is ONLY a style reference for the warm colored-pencil linework, paper texture and muted palette: do NOT draw the person from it, do not draw any character, face, body, hands or body parts at all. The second reference image is the composition reference to recreate closely. No people, no hands, no body parts. Direct top-down flat-lay view of a pale wooden tabletop filling the whole frame, light wood grain. Exactly three separate small rectangular cream cards lie flat against the wood with soft contact shadows, spaced apart: upper left, slightly tilted, one card with a simple round clock picture with tick marks only and no numerals; upper right, slightly tilted, one card with a simple red toolbox picture with a handle; lower center, one card with a simple light-brown three-step staircase picture. In the exact center between the three cards is one clearly empty blank rectangular space outlined only by a faint dashed border, containing nothing. No other cards, papers, objects or decorations on the table.",
+      "result": "runs/media-generation-near-square-composition-warm-o-0-9565997f-50ae-471f-b65e-2f54525650df.webp",
+      "seed": null,
+      "task_id": null,
+      "tool": "media.image_gen"
+    },
+    {
+      "adopted": true,
+      "attempt": "R001",
+      "called_at_utc": "2026-12-13T07:20:15Z",
+      "first_preview_observation": "实看大图采用：两立牌间单根细绳明显下垂，右手捏绳、左手叉腰，双脚分开平贴，皱眉看绳，无小卡无伪文字。",
+      "input_refs": [
+        {
+          "path": "09_系列/毛选解读_卡通青年/02_资产/人物/CHAR-XIAOHE-CARTOON-V1/reference.png",
+          "sha256": "ef04419f6c26081269bc72eb954b0fd40f24e4783cbc42e46c7b3e7d9794381f"
+        }
+      ],
+      "model": null,
+      "output_path": "raw/04.png",
+      "output_pixel_size": [
+        1600,
+        1600
+      ],
+      "output_sha256": "e23bc039cb4e2c869ea4961aba2cdc62145b3e7469bab8f7662be0f6c42388e4",
+      "page": 4,
+      "prompt": "Near-square composition, warm off-white paper background, colored-pencil texture, thin black ink outlines, soft muted colors. Absolutely no text, no letters, no numbers, no pseudo-writing, no watermark anywhere; all boards and cards show only simple pictures or stay blank. The first reference image shows the exact same short cartoon young man to reuse: about 3 to 3.5 heads tall, large round head, messy black short hair with a C-shaped forehead curl, round black eyes, rosy cheeks, ochre-yellow crew-neck sweatshirt with cream inner collar, no hood, no pocket, dark teal cuffed trousers, cream low-top canvas shoes with dark teal toe caps. Keep his face, hair, proportions and outfit identical; only pose and expression change. Exactly one person, exactly two arms and two legs, correct simple hands. Same community noticeboard corner, mist-blue blank noticeboard behind, warm grey dry ground. Exactly two tall standing placards: left one large golden sun picture, right one large grey rain-cloud picture. One single thin rope is tied loosely between the two placards at his waist height and sags noticeably in a deep curve in the middle. He stands in front of the rope facing the viewer, feet apart and both flat on the ground, his right hand pinching the sagging rope at its lowest point, his left hand on his left hip with elbow out. He frowns and looks down at the rope, questioning it. No small cards, no extra objects.",
+      "result": "runs/media-generation-near-square-composition-warm-o-0-801daaf4-5ba1-4090-a050-a2552aadac06.webp",
+      "seed": null,
+      "task_id": null,
+      "tool": "media.image_gen"
+    },
+    {
+      "adopted": true,
+      "attempt": "R001",
+      "called_at_utc": "2026-12-13T07:21:47Z",
+      "first_preview_observation": "实看大图采用：双手分别捏起已撕下的金黄/灰色卷曲标签条，改稿纸平放桌面留两块不规则撕痕白边，桌边恰三卡时钟/红色工具箱/台阶，雾蓝公告板在后，赭黄卫衣人物与参考一致，无文字伪字。",
+      "input_refs": [
+        {
+          "path": "09_系列/毛选解读_卡通青年/02_资产/人物/CHAR-XIAOHE-CARTOON-V1/reference.png",
+          "sha256": "ef04419f6c26081269bc72eb954b0fd40f24e4783cbc42e46c7b3e7d9794381f"
+        },
+        {
+          "path": "04_每日创作/2026-12-13/HXM-CLOUD-MAO-DOT-022/raw/01.png",
+          "role": "scene_style_continuity_only",
+          "sha256": "741bbf4080f03882584b6e29cced77de325dccc7af15a44a8959ecd6466a339b"
+        }
+      ],
+      "model": null,
+      "output_path": "raw/05.png",
+      "output_pixel_size": [
+        1600,
+        1600
+      ],
+      "output_sha256": "629503ee1474d86ee30e6cb09ce9ccbc77d7b363e813d01491a2637b0e4de47a",
+      "page": 5,
+      "prompt": "Near-square composition, warm off-white paper background, colored-pencil texture, thin black ink outlines, soft muted colors. Absolutely no text, no letters, no numbers, no pseudo-writing, no watermark anywhere; all boards, papers and cards show only simple pictures, plain color blocks, or stay blank. The first reference image shows the exact same short cartoon young man to reuse: about 3 to 3.5 heads tall, large round head, messy black short hair with a C-shaped forehead curl, round black eyes, rosy cheeks, ochre-yellow crew-neck sweatshirt with cream inner collar, no hood, no pocket, dark teal cuffed trousers, cream low-top canvas shoes with dark teal toe caps. Keep his face, hair, proportions and outfit identical; only pose and expression change. The second reference image is only for the same colored-pencil style and mist-blue noticeboard setting; do not copy its pose or its two standing placards. Exactly one person, exactly two arms and two legs, correct simple hands with clear fingers gripping. Close medium shot: he stands behind a pale wooden table in front of a blank mist-blue noticeboard, leaning slightly forward and looking down with focused relief. One large white draft sheet lies completely flat on the tabletop in the foreground with soft contact shadow. He is peeling two large plain color-block label stickers off that sheet at the same time: his left hand lifts one curled golden-yellow label strip away from the left side of the sheet, his right hand lifts one curled grey label strip away from the right side of the sheet, both labels clearly detached and held between fingers, leaving two irregular pale torn white patches on the sheet where they were removed. Along the near edge of the table lie exactly three small flat cards in a neat row, each with one simple picture only: a clock, a red toolbox, and three steps. No placards, no extra cards, no extra papers, no other objects.",
+      "result": "runs/media-generation-near-square-composition-warm-o-0-55be0d8f-c7aa-4029-b6c3-0730bf84a3b5.webp",
+      "seed": null,
+      "task_id": null,
+      "tool": "media.image_gen"
+    },
+    {
+      "adopted": true,
+      "attempt": "R002",
+      "called_at_utc": "2026-12-13T07:24:58Z",
+      "first_preview_observation": "实看大图采用（R002返修）：俯拍改稿纸居中，金黄块左上、雾蓝块右中、红色横条居下，两下角撕痕完整；上方红色工具箱卡、左时钟卡、右台阶卡恰三卡围合；人物参考仅作画风，画面无人物无手无文字伪字，卡纸平贴桌面有触影，暖白彩铅与原构图一致。",
+      "input_refs": [
+        {
+          "path": "09_系列/毛选解读_卡通青年/02_资产/人物/CHAR-XIAOHE-CARTOON-V1/reference.png",
+          "role": "style_reference_only_no_person_in_frame",
+          "sha256": "ef04419f6c26081269bc72eb954b0fd40f24e4783cbc42e46c7b3e7d9794381f"
+        },
+        {
+          "path": "04_每日创作/2026-12-13/HXM-CLOUD-MAO-DOT-022/runs/page06_R001_raw.png",
+          "role": "composition_reference_only",
+          "sha256": "094c3bb387d41506330a7449f7b5ccba65bcd9fc2909a8b931bbd9b36fdcea2a"
+        }
+      ],
+      "model": null,
+      "output_path": "raw/06.png",
+      "output_pixel_size": [
+        1600,
+        1600
+      ],
+      "output_sha256": "db859ec4ab4c40c31a06742e6f3a6c25fe3eb7bb41539d15aeb431a7bd80825c",
+      "page": 6,
+      "prompt": "Near-square composition, warm off-white paper background, colored-pencil texture, thin black ink outlines, soft muted colors. Absolutely no text, no letters, no numbers, no pseudo-writing, no handwriting-like strokes, no watermark anywhere; cards show only simple pictures and the paper shows only plain abstract color blocks. The first reference image is ONLY a style reference for the warm colored-pencil linework, paper texture and muted palette: do NOT draw the person from it, do not draw any character, face, body, hands or body parts at all. The second reference image is the composition reference to recreate closely. No people, no hands, no body parts. Direct top-down flat-lay view of a pale wooden tabletop filling the whole frame, light wood grain. In the exact center lies one large vertical white draft sheet flat against the wood with a soft contact shadow; on it are only three plain abstract shapes: one golden-yellow rounded rectangle block upper left, one mist-blue rounded rectangle block middle right, and one short thick muted-red horizontal bar below them, with two irregular pale torn patches at its lower left and lower right corners. Around the sheet lie exactly three small flat cream cards with soft contact shadows enclosing it: centered above the sheet one horizontal card with a simple red toolbox picture, on the left side one vertical card with a simple round clock picture with tick marks only and no numerals, on the right side one vertical card with a simple light-brown three-step staircase picture. No other cards, papers, labels, objects or decorations on the table.",
+      "result": "runs/media-generation-near-square-composition-warm-o-0-52ee6153-bf7d-456d-8f48-dae9dfc075e5.webp",
+      "seed": null,
+      "task_id": null,
+      "tool": "media.image_gen"
+    },
+    {
+      "adopted": true,
+      "attempt": "R001",
+      "called_at_utc": "2026-12-13T07:21:47Z",
+      "first_preview_observation": "实看大图采用并放大核查图钉：单枚红色图钉侧面圆头加柱身被右手按在空白卡上角，卡贴雾蓝公告板，太阳/乌云两立牌在左侧靠墙斜放，青年站直看向观众、双脚平贴、左手垂放，无文字伪字。",
+      "input_refs": [
+        {
+          "path": "09_系列/毛选解读_卡通青年/02_资产/人物/CHAR-XIAOHE-CARTOON-V1/reference.png",
+          "sha256": "ef04419f6c26081269bc72eb954b0fd40f24e4783cbc42e46c7b3e7d9794381f"
+        },
+        {
+          "path": "04_每日创作/2026-12-13/HXM-CLOUD-MAO-DOT-022/raw/01.png",
+          "role": "scene_style_continuity_only",
+          "sha256": "741bbf4080f03882584b6e29cced77de325dccc7af15a44a8959ecd6466a339b"
+        }
+      ],
+      "model": null,
+      "output_path": "raw/07.png",
+      "output_pixel_size": [
+        1600,
+        1600
+      ],
+      "output_sha256": "cc16081566cf3e1833ba3dfb7501666c2b5a243665cf04fee3a66e37a8cfd6a6",
+      "page": 7,
+      "prompt": "Near-square composition, warm off-white paper background, colored-pencil texture, thin black ink outlines, soft muted colors. Absolutely no text, no letters, no numbers, no pseudo-writing, no watermark anywhere; all boards and cards show only simple pictures or stay blank. The first reference image shows the exact same short cartoon young man to reuse: about 3 to 3.5 heads tall, large round head, messy black short hair with a C-shaped forehead curl, round black eyes, rosy cheeks, ochre-yellow crew-neck sweatshirt with cream inner collar, no hood, no pocket, dark teal cuffed trousers, cream low-top canvas shoes with dark teal toe caps. Keep his face, hair, proportions and outfit identical; only pose and expression change. The second reference image is only for the same colored-pencil style, mist-blue noticeboard, and the identity of the two placards; do not copy its pose. Exactly one person, exactly two arms and two legs, correct simple hands. He stands upright on warm grey dry ground in front of a large blank mist-blue noticeboard, both feet apart and flat on the ground with contact shadows, body and face turned toward the viewer with a firm serious expression, looking at the viewer. On the noticeboard to his right at shoulder height is exactly one blank white rectangular card flat against the board; his raised right hand reaches sideways to that card and his thumb and index finger firmly press one single round red pushpin into the top corner of the card, the pin head clearly touching the card surface. His left arm hangs relaxed at his side. At the far left, the same two tall placards from the second reference lean together against the wall at a slight tilt, resting on the ground: one with a large golden sun picture, one with a large grey rain-cloud picture. No other cards, papers, pins or objects.",
+      "result": "runs/media-generation-near-square-composition-warm-o-0-b5a8a71a-6c5c-48bb-93e9-da95f3c3a631.webp",
+      "seed": null,
+      "task_id": null,
+      "tool": "media.image_gen"
+    },
+    {
+      "adopted": true,
+      "attempt": "R001",
+      "called_at_utc": "2026-12-13T07:21:47Z",
+      "first_preview_observation": "实看大图采用：杏色墙阅读台，青年坐凳双手扶打开素册两边，书页全空白朝向自己，双脚平放地面，赭黄卫衣深青卷边裤与参考一致，无历史人物无文字伪字。",
+      "input_refs": [
+        {
+          "path": "09_系列/毛选解读_卡通青年/02_资产/人物/CHAR-XIAOHE-CARTOON-V1/reference.png",
+          "sha256": "ef04419f6c26081269bc72eb954b0fd40f24e4783cbc42e46c7b3e7d9794381f"
+        },
+        {
+          "path": "04_每日创作/2026-12-13/HXM-CLOUD-MAO-DOT-022/raw/01.png",
+          "role": "scene_style_continuity_only",
+          "sha256": "741bbf4080f03882584b6e29cced77de325dccc7af15a44a8959ecd6466a339b"
+        }
+      ],
+      "model": null,
+      "output_path": "raw/08.png",
+      "output_pixel_size": [
+        1600,
+        1600
+      ],
+      "output_sha256": "06f23c057e286412e09f16adc3624cbb7e5ae27c099ed23e016a5571d94ccc6d",
+      "page": 8,
+      "prompt": "Near-square composition, warm off-white paper background, colored-pencil texture, thin black ink outlines, soft muted colors. Absolutely no text, no letters, no numbers, no pseudo-writing, no watermark anywhere; the book pages are completely blank cream with no lines and no pictures. The first reference image shows the exact same short cartoon young man to reuse: about 3 to 3.5 heads tall, large round head, messy black short hair with a C-shaped forehead curl, round black eyes, rosy cheeks, ochre-yellow crew-neck sweatshirt with cream inner collar, no hood, no pocket, dark teal cuffed trousers, cream low-top canvas shoes with dark teal toe caps. Keep his face, hair, proportions and outfit identical; only pose and expression change. The second reference image is only for the same colored-pencil illustration style; do not copy its pose, placards or noticeboard. Exactly one person, exactly two arms and two legs, correct simple hands. Quiet reading corner with a plain warm apricot-colored wall behind and warm grey floor. He sits upright on a simple wooden stool behind a low pale wooden reading table, hips supported by the stool seat, knees bent naturally, both feet flat on the floor with contact shadows. On the table directly in front of him lies exactly one open plain book with a muted red-brown cover, its two blank cream pages angled up toward him so he can read them, spine resting on the tabletop. His left hand rests on the left outer edge of the open book and his right hand rests on the right outer edge, holding it open without covering the pages. He looks down at the book with a serious thoughtful expression. No portrait, no historical person, no placards, no cards, no other books or objects.",
+      "result": "runs/media-generation-near-square-composition-warm-o-0-a7e3d4bf-ac92-46af-98a6-a81895b8bcb0.webp",
+      "seed": null,
+      "task_id": null,
+      "tool": "media.image_gen"
+    },
+    {
+      "adopted": true,
+      "attempt": "R002",
+      "called_at_utc": "2026-12-13T07:23:11Z",
+      "first_preview_observation": "实看大图采用：返场全景恰三立牌，左金色太阳、中间完全空白、右灰色乌云，立牌脚落地；青年站在中间空白立牌旁，单手轻扶中间立牌右缘，另一手垂放腰前，神情放松微笑，双脚平贴干地，雾蓝公告板在后、浅木长桌在左前景，赭黄卫衣深青卷边裤与参考一致，无文字伪字。",
+      "input_refs": [
+        {
+          "path": "09_系列/毛选解读_卡通青年/02_资产/人物/CHAR-XIAOHE-CARTOON-V1/reference.png",
+          "sha256": "ef04419f6c26081269bc72eb954b0fd40f24e4783cbc42e46c7b3e7d9794381f"
+        },
+        {
+          "path": "04_每日创作/2026-12-13/HXM-CLOUD-MAO-DOT-022/raw/01.png",
+          "role": "scene_style_continuity_only",
+          "sha256": "741bbf4080f03882584b6e29cced77de325dccc7af15a44a8959ecd6466a339b"
+        }
+      ],
+      "model": null,
+      "output_path": "raw/09.png",
+      "output_pixel_size": [
+        1600,
+        1600
+      ],
+      "output_sha256": "7a0cff3169c9ebe344d79975928881c944ed20ce7dc65b7a739ebb3e0c933547",
+      "page": 9,
+      "prompt": "Near-square composition, warm off-white paper background, colored-pencil texture, thin black ink outlines, soft muted colors. Absolutely no text, no letters, no numbers, no pseudo-writing, no watermark anywhere; all boards and placards show only simple pictures or stay completely blank. The first reference image shows the exact same short cartoon young man to reuse: about 3 to 3.5 heads tall, large round head, messy black short hair with a C-shaped forehead curl, round black eyes, rosy cheeks, ochre-yellow crew-neck sweatshirt with cream inner collar, no hood, no pocket, dark teal cuffed trousers, cream low-top canvas shoes with dark teal toe caps. Keep his face, hair, proportions and outfit identical; only pose and expression change. The second reference image is only for the same colored-pencil style, mist-blue noticeboard setting, and the identity of the sun and rain-cloud placards; do not copy its two-placard pose. Exactly one person, exactly two arms and two legs, correct simple hands. Returning wide shot in the same community noticeboard rewriting corner: a large blank mist-blue noticeboard behind, warm grey dry ground. Exactly three tall upright standing placards in a row in front of the noticeboard, with clear gaps between them, bases resting on the ground with contact shadows: the left placard has one large golden sun picture, the center placard is completely blank plain cream with no picture at all, the right placard has one large grey rain-cloud picture and stands far to the right with a wide empty gap beside it. No other placards or cards. At the far left foreground, one complete empty low pale wooden long table is fully inside the frame, its whole tabletop and legs visible, clear of the placards and not hiding his feet. The young man stands in the foreground immediately to the right of the center blank placard, close to it and far from the rain-cloud placard, facing the viewer, both feet flat on the ground with contact shadows. His left arm reaches leftward and his left hand rests flat, palm and fingers clearly visible, on the front surface of the center blank placard near its right edge; this hand touches only the blank center placard, never the rain-cloud placard. His right arm hangs relaxed at his side, touching nothing. Relaxed gentle smile, calm satisfied expression, looking at the viewer.",
+      "result": "runs/media-generation-near-square-composition-warm-o-0-1007d2f9-d674-4376-a1a9-9cb4e9e7aebb.webp",
+      "seed": null,
+      "task_id": null,
+      "tool": "media.image_gen"
+    }
+  ],
+  "superseded_attempts": [
+    {
+      "adopted": false,
+      "attempt": "R001",
+      "called_at_utc": "2026-12-13T07:22:52Z",
+      "input_refs": [
+        {
+          "path": "09_系列/毛选解读_卡通青年/02_资产/人物/CHAR-XIAOHE-CARTOON-V1/reference.png",
+          "sha256": "ef04419f6c26081269bc72eb954b0fd40f24e4783cbc42e46c7b3e7d9794381f"
+        },
+        {
+          "path": "04_每日创作/2026-12-13/HXM-CLOUD-MAO-DOT-022/raw/01.png",
+          "role": "scene_style_continuity_only",
+          "sha256": "741bbf4080f03882584b6e29cced77de325dccc7af15a44a8959ecd6466a339b"
+        }
+      ],
+      "model": null,
+      "page": 9,
+      "prompt": "Near-square composition, warm off-white paper background, colored-pencil texture, thin black ink outlines, soft muted colors. Absolutely no text, no letters, no numbers, no pseudo-writing, no watermark anywhere; all boards and placards show only simple pictures or stay completely blank. The first reference image shows the exact same short cartoon young man to reuse: about 3 to 3.5 heads tall, large round head, messy black short hair with a C-shaped forehead curl, round black eyes, rosy cheeks, ochre-yellow crew-neck sweatshirt with cream inner collar, no hood, no pocket, dark teal cuffed trousers, cream low-top canvas shoes with dark teal toe caps. Keep his face, hair, proportions and outfit identical; only pose and expression change. The second reference image is only for the same colored-pencil style, mist-blue noticeboard setting, and the identity of the sun and rain-cloud placards; do not copy its two-placard pose. Exactly one person, exactly two arms and two legs, correct simple hands. Returning wide shot in the same community noticeboard rewriting corner: a large blank mist-blue noticeboard behind, warm grey dry ground, and one empty low pale wooden long table along the far left side of the frame, clear of the placards and not hiding his feet. Exactly three tall upright standing placards in a row in front of the noticeboard, evenly spaced, bases resting on the ground with contact shadows: the left placard has one large golden sun picture, the center placard is completely blank plain cream with no picture at all, the right placard has one large grey rain-cloud picture. No other placards or cards. The young man stands in the foreground beside the center blank placard, slightly to its right and clear of the rain-cloud placard, facing the viewer, both feet flat on the ground with contact shadows. His left hand rests lightly on the right edge of the center blank placard; his right arm hangs relaxed at his side. Relaxed gentle smile, calm satisfied expression, looking at the viewer.",
+      "rejection_observation": "实看大图返修：三立牌左太阳/中空白/右乌云与人物、公告板均成立，但单手扶的是右侧乌云立牌而非中间空白立牌，中间格未被呈现；浅木长桌只剩左缘残片。失败件留 runs/，不采用。",
+      "result": "runs/media-generation-near-square-composition-warm-o-0-a3dbc19f-6411-4394-afb7-60f9d9cb91d6.webp",
+      "result_pixel_size": [
+        1600,
+        1600
+      ],
+      "result_sha256": "30122bfc9fad5e4601d6803bd48cebb6c36355c09947b4bd85d6e6da4ac0938e",
+      "seed": null,
+      "task_id": null,
+      "tool": "media.image_gen"
+    },
+    {
+      "adopted": false,
+      "attempt": "R001",
+      "called_at_utc": "2026-12-13T07:20:15Z",
+      "input_refs": [],
+      "model": null,
+      "page": 3,
+      "preserved_raw_path": "runs/page03_R001_raw.png",
+      "prompt": "Near-square composition, warm off-white paper background, colored-pencil texture, thin black ink outlines, soft muted colors. Absolutely no text, no letters, no numbers, no pseudo-writing, no watermark anywhere; cards show only simple pictures or stay blank. No people, no hands, no body parts. Direct top-down flat-lay view of a pale wooden long table filling most of the frame. On the tabletop lie exactly three separate small rectangular cards, flat against the wood with soft contact shadows, spaced apart in a loose triangle: one card with a simple clock picture, one card with a simple toolbox picture, and one card with a simple three-step staircase picture. In the exact center between the three cards is one clearly empty blank rectangular space outlined only by a faint dashed border, containing nothing. No other cards, papers, objects or decorations on the table.",
+      "rejection_observation": "R001未真实传入人物参考，过不了校验，已被R002取代；旧raw移至 runs/page03_R001_raw.png 保留，不采用。",
+      "result": "runs/media-generation-near-square-composition-warm-o-0-872c4e35-2b25-429b-8380-586cbf5d2c55.webp",
+      "result_pixel_size": [
+        1600,
+        1600
+      ],
+      "result_sha256": "3237f42fb13c7e88fe5e2454deddb381df2760ce2cbbaee547d3272be85b71aa",
+      "seed": null,
+      "task_id": null,
+      "tool": "media.image_gen"
+    },
+    {
+      "adopted": false,
+      "attempt": "R001",
+      "called_at_utc": "2026-12-13T07:21:47Z",
+      "input_refs": [],
+      "model": null,
+      "page": 6,
+      "preserved_raw_path": "runs/page06_R001_raw.png",
+      "prompt": "Near-square composition, warm off-white paper background, colored-pencil texture, thin black ink outlines, soft muted colors. Absolutely no text, no letters, no numbers, no pseudo-writing, no handwriting-like strokes, no watermark anywhere; cards show only simple pictures and the paper shows only plain abstract color blocks. No people, no hands, no body parts. Direct top-down flat-lay view of a pale wooden long table filling most of the frame, matching a warm colored-pencil illustration style. In the exact center lies one large white draft sheet flat against the wood with a soft contact shadow; on it are only three plain abstract shapes: one golden-yellow rounded rectangle block, one mist-blue rounded rectangle block, and one short thick muted-red horizontal bar, with two irregular pale torn patches near its lower corners. Around the sheet lie exactly three small flat rectangular cards with soft contact shadows: on the left side of the sheet one card with a simple clock picture, on the right side one card with a simple three-step staircase picture, and centered above the sheet one card with a simple red toolbox picture. No other cards, papers, labels, objects or decorations on the table.",
+      "rejection_observation": "R001未真实传入人物参考，过不了校验，已被R002取代；旧raw移至 runs/page06_R001_raw.png 保留，不采用。",
+      "result": "runs/media-generation-near-square-composition-warm-o-0-5f89ec7a-413b-4f46-9627-361c35172168.webp",
+      "result_pixel_size": [
+        1600,
+        1600
+      ],
+      "result_sha256": "094c3bb387d41506330a7449f7b5ccba65bcd9fc2909a8b931bbd9b36fdcea2a",
+      "seed": null,
+      "task_id": null,
+      "tool": "media.image_gen"
+    }
+  ]
+}

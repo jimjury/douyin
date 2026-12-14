@@ -1,0 +1,117 @@
+{
+  "status": "passed",
+  "manifest_sha256": "31a63d8eb17327e8f4d576410d05ec0f3a6114fdcf2d2135af72b93132523d36",
+  "scope": "Actual observations only; not generated from prompts.",
+  "pages": [
+    {
+      "page": 1,
+      "sha256": "deff1e942974e2ef81f19d92996fa8ad8fc4efe0e68d8402f5b6599acff3243a",
+      "head_neck": "头颈转向右侧分工表，眉毛皱起，与躯干协调。",
+      "shoulders_arms": "双肩自然，一臂摊向表墙、一臂指向桌边，无多肢。",
+      "torso_pelvis": "躯干与骨盆同向朝观众，重心在双脚之间。",
+      "knees_feet": "双膝自然伸直、双脚平贴地面，鞋头朝前。",
+      "ground_support": "双脚完整落地承重，纸偶立桌上支架、分工表贴墙。",
+      "hand_object_contact": "摊开与指向的手未抓物，无穿模。",
+      "gaze_object_orientation": "视线落分工表，表上只有图形色块无字。"
+    },
+    {
+      "page": 2,
+      "sha256": "5dd36476dfbb877d69873e9bc1357e67ea476eed99a04f7c746fbdb992f2999d",
+      "head_neck": "头颈抬向分工表，与躯干协调。",
+      "shoulders_arms": "一臂伸出食指点色块、一臂垂落，无多肢。",
+      "torso_pelvis": "躯干骨盆朝观众偏左，重心在双脚之间。",
+      "knees_feet": "双膝伸直、双脚平贴地面。",
+      "ground_support": "双脚落地，纸偶木棍立桌上。",
+      "hand_object_contact": "食指指向表上色块，未穿模。",
+      "gaze_object_orientation": "视线落指尖所指色块。"
+    },
+    {
+      "page": 3,
+      "sha256": "8ba4240cf6e510b0f215b50f95e7123403a5690e94fc8b61d352012eed10664c",
+      "head_neck": "头颈微歪朝观众，眉毛皱起，与躯干协调。",
+      "shoulders_arms": "双臂向两侧摊开耸肩，无多肢。",
+      "torso_pelvis": "躯干骨盆朝观众，重心居中。",
+      "knees_feet": "双膝伸直、双脚平贴地面。",
+      "ground_support": "双脚落地，接收架与空纸箱落地。",
+      "hand_object_contact": "双手摊开未抓物，无融合。",
+      "gaze_object_orientation": "视线朝观众偏右，空层板清楚。"
+    },
+    {
+      "page": 4,
+      "sha256": "69c1849976816396821651270dad5644bf7c4b6aa0c049493d73394712ea9550",
+      "head_neck": "头颈转向右侧空架，与躯干协调。",
+      "shoulders_arms": "一臂伸出食指指空层板、一手扶额，无多肢。",
+      "torso_pelvis": "躯干骨盆朝空架偏侧，重心居中。",
+      "knees_feet": "双膝伸直、双脚平贴地面。",
+      "ground_support": "双脚落地，空架与空纸箱落地。",
+      "hand_object_contact": "扶额手真实贴额头，指认手未穿模。",
+      "gaze_object_orientation": "视线落空层板，空位清楚无材料。"
+    },
+    {
+      "page": 5,
+      "sha256": "9b1b3ed5891dbf4836cf79b0b51836b8b4e34d5cfde40045c4ef4abac430f3c6",
+      "head_neck": "头颈抬向高举的手，与躯干协调。",
+      "shoulders_arms": "一臂高举挂牌、一臂提两牌，无多肢。",
+      "torso_pelvis": "躯干骨盆朝布景架偏侧，重心居中。",
+      "knees_feet": "双膝伸直、双脚平贴地面。",
+      "ground_support": "双脚落地，布景架落地、节点牌悬绳。",
+      "hand_object_contact": "手指捏住牌环，另一手提住两牌环。",
+      "gaze_object_orientation": "视线落青绿节点牌。"
+    },
+    {
+      "page": 6,
+      "sha256": "feab82ac6c2fa51d59d781639d5547b9487dfbd226c0df7287ec027216355675",
+      "head_neck": "头颈低向纸偶，与躯干协调。",
+      "shoulders_arms": "一臂伸出食指点数、一臂摊开，无多肢。",
+      "torso_pelvis": "躯干骨盆朝长桌偏侧，重心居中。",
+      "knees_feet": "双膝伸直、双脚平贴地面。",
+      "ground_support": "双脚落地，纸偶与空框立桌面。",
+      "hand_object_contact": "食指指向纸偶，未穿模。",
+      "gaze_object_orientation": "视线落指尖所指纸偶，空框无海浪板。"
+    },
+    {
+      "page": 7,
+      "sha256": "0f809537dc3e63bfb27c9ffad3177dedef3c91cb553d83d42a4627b5daa546a3",
+      "head_neck": "头颈转向波浪带，与躯干协调。",
+      "shoulders_arms": "双臂向前双手扶挂布带，无多肢。",
+      "torso_pelvis": "躯干骨盆朝布景架偏侧，重心居中。",
+      "knees_feet": "双膝伸直、双脚平贴地面。",
+      "ground_support": "双脚落地，布景架落地、波浪带垂挂。",
+      "hand_object_contact": "双手真实扶住两条波浪带上端。",
+      "gaze_object_orientation": "视线落双手与布带接触处。"
+    },
+    {
+      "page": 8,
+      "sha256": "158f88c00ff4bd0a2c5e9075be5c61c4c55985d484a5ebdefd1394cdbe51fbf1",
+      "head_neck": "头颈朝观众，与躯干协调。",
+      "shoulders_arms": "一手掌心朝外停一停、一手垂落，无多肢。",
+      "torso_pelvis": "躯干骨盆朝观众，重心居中。",
+      "knees_feet": "双膝伸直、双脚平贴地面。",
+      "ground_support": "双脚落地，道具桌与纸偶在身后。",
+      "hand_object_contact": "掌心朝外未抓物，无穿模。",
+      "gaze_object_orientation": "视线朝观众，分工表只有图形色块。"
+    },
+    {
+      "page": 9,
+      "sha256": "e90bd82d50fd16ed220d1ded0eaaf0eb784eb07f2461e00f99e1b8943aba2c36",
+      "head_neck": "头颈低向书页，与躯干协调。",
+      "shoulders_arms": "双臂向前双手捧书，无多肢。",
+      "torso_pelvis": "躯干骨盆朝观众，臀部落凳面。",
+      "knees_feet": "双膝弯曲、双脚平贴地面。",
+      "ground_support": "凳面承重臀部、双脚落地，纸偶立桌上。",
+      "hand_object_contact": "双手真实捧住书两侧。",
+      "gaze_object_orientation": "视线落书页，书朝使用者且无字。"
+    },
+    {
+      "page": 10,
+      "sha256": "d7d5a6b2592fabe877bba75037fa70a1d1e103290467e4c6c8f827a6dfc0d880",
+      "head_neck": "头颈转向节点牌，与躯干协调。",
+      "shoulders_arms": "一臂伸出食指指节点牌、一手摊向道具，无多肢。",
+      "torso_pelvis": "躯干骨盆朝观众偏右，重心居中。",
+      "knees_feet": "双膝伸直、双脚平贴地面。",
+      "ground_support": "双脚落地，节点牌悬绳、波浪带挂架、纸偶立桌。",
+      "hand_object_contact": "指向与摊开的手未抓物，无穿模。",
+      "gaze_object_orientation": "视线落节点牌，道具齐备。"
+    }
+  ]
+}

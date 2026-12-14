@@ -1,0 +1,148 @@
+{
+  "status": "passed",
+  "actual_images_viewed": true,
+  "plan_sha256": "a2be2250ec503d58b68f79e67d7bebf1cba55e9d0ac08c5d099489726e0d703e",
+  "manifest_sha256": "bffbfc13ea6b75a750c664a5da8d3c5a2d85325333e9e2d8ecee1d6b16cbf466",
+  "pages": [
+    {
+      "page": 1,
+      "sha256": "1c40603be6b97452e8142e6faa6738d92b4c20e39623ed6c5898f417fda2c5d4",
+      "observation": "六版平展色料整齐两排，人物发问后没变成明确反馈。",
+      "physical_evidence": "窗台承托六片，双袖与手关联明确，访客另一手扣住一把收伞黑钩。"
+    },
+    {
+      "page": 2,
+      "sha256": "9f01eb8f935bd67e995fd00476cd3648bab1ce881e1bb6c4a84191aa37c3b329",
+      "observation": "越肩看颜色而不是使用方式，原两排色序保留。",
+      "physical_evidence": "主角左手朝小样，右手落台；六样都平放。对照原参考两眼下方均无孤立污点。"
+    },
+    {
+      "page": 3,
+      "sha256": "cefa2d63638d6532babe9d41f7606f501cdbac44d30f456dd6608ecc1f3ce8eb",
+      "observation": "两个袋，只有短袋先装一只盒，绿袋现在空着。",
+      "physical_evidence": "短柄有纸料刚性，长带由单手提住，两个袋底都在实台上，米票靠外缘不浮。"
+    },
+    {
+      "page": 4,
+      "sha256": "bf2248b500dfca4e482bd3814a9bf48060a6e725845680cd28323d6688a6aadf",
+      "observation": "访客右手伞、左手袋；一张票留在台面。",
+      "physical_evidence": "两手各握一处；短带张力连袋内同一米盒，未画试提时掉票。"
+    },
+    {
+      "page": 5,
+      "sha256": "09d2837f185b260764b0216ae16fd331740db2e71010b6df5bbe0fb66efa5ee0",
+      "observation": "左肘托绿袋，左手指已拿起票，右手伞没换。",
+      "physical_evidence": "米带绕左肘把重量向下传，左腕能自由起票；袋口里的米盒仍在，台面不再复制票。"
+    },
+    {
+      "page": 6,
+      "sha256": "89308742278a3e1303615adc71ab795347af9d469cf31bef0d34d75e10509454",
+      "observation": "主角只留可挂的长提手，带子与织纹颜色一致。",
+      "physical_evidence": "本色长带由一只手执，另一臂下方自然遮挡；灰绿袋由台面承托，无第三手。"
+    },
+    {
+      "page": 7,
+      "sha256": "2e135b0f79f6762df81749d857514e5ed928f5ad1a282b0ca7e990631941192e",
+      "observation": "未封米纸盒和灰绿布样停在备料阶段，未画成交易已发生。",
+      "physical_evidence": "盒身、盖和软布均落在木台，边界与先前手部动作无矛盾。"
+    },
+    {
+      "page": 8,
+      "sha256": "6a2b20773e86088f163672412609c152b68ab069bdbaa780836fc2e32bbcc096",
+      "observation": "柜内主角与访客同框；交付后访客左手空着可以挥手。",
+      "physical_evidence": "一只绿袋挂实左臂，右手一支伞且伞尖朝地，访客双脚着地；钴蓝砖和布棚位置未倒。"
+    }
+  ],
+  "transitions": [
+    {
+      "from": 1,
+      "to": 2,
+      "observation": "从全景切到肩后，不改色片顺序或伞持法；P02指出问题并未问到动作需求。"
+    },
+    {
+      "from": 2,
+      "to": 3,
+      "observation": "撤颜色样改两款可提样；柜台、布棚相同，加入用于试提后的米票。"
+    },
+    {
+      "from": 3,
+      "to": 4,
+      "observation": "从两个样品展示转到短袋先提，米盒在短袋、同一票在柜面，灰袋不在机位中。"
+    },
+    {
+      "from": 4,
+      "to": 5,
+      "observation": "短袋退下，米盒换到绿袋；右手伞相同，台面票进入左手且非复制。"
+    },
+    {
+      "from": 5,
+      "to": 6,
+      "observation": "长带样品回窗台检查，米盒保持同色外形；访客及已取票不在当前镜头。"
+    },
+    {
+      "from": 6,
+      "to": 7,
+      "observation": "插入未封盒与折布的低风险做法，比付费同意更容易撤回，不等同后一天交易。"
+    },
+    {
+      "from": 7,
+      "to": 8,
+      "observation": "回到交付后，两位人物身份与衣着保持，米色盒和唯一长柄灰绿袋在正确手肘。"
+    }
+  ],
+  "criteria": {
+    "depth": {
+      "status": "passed",
+      "evidence": "P01–03区别口头偏好与具体选择，P04–05用同一纸盒、伞与票核实实际动作，P07说明默认边界。"
+    },
+    "hook": {
+      "status": "passed",
+      "evidence": "六片小样在P01手机缩放仍可数两排，P02点出问法，P03兑现先做两种样。"
+    },
+    "payoff": {
+      "status": "passed",
+      "evidence": "P08是唯一正式长带袋，左手确实空着，直接落回不再反复做第七版。"
+    },
+    "anatomy": {
+      "status": "passed",
+      "evidence": "P02大近景复对参考两眼下方干净；P04、P05看双手和两臂，P06已去掉游离手指。"
+    },
+    "physical": {
+      "status": "passed",
+      "evidence": "袋底台面接触、纸短带握持、布长带在肘上的负荷及票据边缘的捏握均逐页放大核验。"
+    },
+    "continuity": {
+      "status": "passed",
+      "evidence": "对照每页的蓝砖、窗、棚，纸盒单一；P04/P05伞同在右手，测试与下一天同一灰绿长带结构。"
+    },
+    "typography": {
+      "status": "passed",
+      "evidence": "Yozai 72、暖白、青绿与细框；手机宽度看了全部八页，米票不被字压，未核抖音客户端。"
+    },
+    "novelty": {
+      "status": "passed",
+      "evidence": "和048–052参照页比较完：蓝砖街边窗台、伞与票取代练习台和画板，跨期词项具体见策划核对。"
+    }
+  },
+  "defects": [
+    {
+      "status": "closed",
+      "resolution": "R003无持带且画了两盒；R004保留左袋的一只盒子，添加一只有可靠接触的卷袖手托长带。"
+    },
+    {
+      "status": "closed",
+      "resolution": "R006为试绿袋时把伞换手；R007与试短袋对齐，右手仍拿伞。"
+    },
+    {
+      "status": "closed",
+      "resolution": "R008袋右缘出现与前臂不连贯的手指，R009删掉，复核实际身体、提带、米盒与柜台。"
+    }
+  ],
+  "publication_checks": {
+    "actual_douyin_mobile_preview": "pending",
+    "ai_disclosure": "pending",
+    "music_license": "pending",
+    "music_audition": "pending",
+    "published": false
+  }
+}

@@ -1,0 +1,369 @@
+{
+  "id": "HXM-CLOUD-MAO-DOT-027",
+  "title": "人都到了，问题却还没有准备好",
+  "source_topic_id": "MAO-DOT-027",
+  "status": "draft",
+  "editorial": {
+    "topic_key": "MAO-DOT-027",
+    "reader_problem": "以开过会替代讨论所需材料与问题准备",
+    "central_claim": "先明确要解决的事项和所需信息，让参与者有条件思考",
+    "mechanism": "会议质量取决于事前准备：先给出要决定的事项与必要资料，让参与者带疑问方案来，缺关键条件标待核，已定未定分别记。",
+    "transfer": "开筹备会前先发决定事项与资料清单，会上只讨论未定项，缺条件标待核不硬定。",
+    "boundary": "真正紧急情况另按责任机制处理，不因准备不完美无限拖延",
+    "content_positioning": {
+      "primary_pillar": "阅读与经典启发",
+      "secondary_pillars": [
+        "协作方法"
+      ],
+      "growth_problem": "以开过会替代讨论所需材料与问题准备。",
+      "reader_change": "先明确要解决事项和所需信息，让参与者有条件思考。",
+      "positive_value_evidence": "第3页决定事项先行，第5页带疑问方案。"
+    },
+    "tag_selection": [
+      {
+        "tag": "毛选",
+        "evidence": "第8页篇名意译"
+      },
+      {
+        "tag": "协作方法",
+        "evidence": "第3-7页准备与记录"
+      },
+      {
+        "tag": "独立思考",
+        "evidence": "第6页缺条件标待核"
+      }
+    ]
+  },
+  "scenes": [
+    {
+      "id": "A",
+      "types": "圆形讨论区与返场",
+      "world": "青瓷绿圆形讨论区，准备卡与资料架。"
+    },
+    {
+      "id": "B",
+      "types": "准备说明",
+      "world": "俯拍准备卡与资料卡。"
+    },
+    {
+      "id": "C",
+      "types": "原著阅读",
+      "world": "杏色阅读台素册。"
+    }
+  ],
+  "props": [
+    {
+      "id": "cards",
+      "identity": "准备卡：问号时钟资料图形"
+    },
+    {
+      "id": "shelf",
+      "identity": "事前资料架小模型"
+    }
+  ],
+  "pages": [
+    {
+      "page": 1,
+      "lines": [
+        "人都到齐了，",
+        "问题还没准备好。",
+        "会开了，等于没开。"
+      ],
+      "scene_id": "A",
+      "scene": "青瓷绿圆形讨论区三人围坐，中间圆桌空空，只有一张问号卡，众人面面相觑。",
+      "reader_gain": "问题成立：人到问题没到。",
+      "next_reason": "通知了时间，算说明问题吗？",
+      "deletion_cost": "删掉失去具体现场。",
+      "protagonist_visible": true,
+      "props": [
+        "cards"
+      ]
+    },
+    {
+      "page": 2,
+      "lines": [
+        "通知了时间地点，",
+        "不等于说明了问题。",
+        "大家只能现场猜。"
+      ],
+      "scene_id": "A",
+      "scene": "青年指墙上时钟图形卡，朋友摊手，问号卡仍在桌中，气氛尴尬。",
+      "reader_gain": "通知与说明问题被区分。",
+      "next_reason": "会前先给出什么？",
+      "deletion_cost": "没有区分，准备仍含糊。",
+      "protagonist_visible": true,
+      "props": [
+        "cards"
+      ]
+    },
+    {
+      "page": 3,
+      "lines": [
+        "会前先给出：",
+        "这次要决定什么，",
+        "不决定什么。"
+      ],
+      "scene_id": "B",
+      "scene": "俯拍决定卡在中央，勾选图形与叉号图形分列两侧，准备卡围在旁。",
+      "reader_gain": "决定事项先行明确。",
+      "next_reason": "还要提前给什么？",
+      "deletion_cost": "删掉决定事项，讨论无靶心。",
+      "protagonist_visible": false,
+      "props": [
+        "cards"
+      ]
+    },
+    {
+      "page": 4,
+      "lines": [
+        "必要资料提前放好，",
+        "想看的人先看，",
+        "不用会上现读。"
+      ],
+      "scene_id": "A",
+      "scene": "青年把资料卡放上事前资料架，朋友取下一张翻看，圆桌在旁。",
+      "reader_gain": "资料可提前查看。",
+      "next_reason": "参与者带什么来？",
+      "deletion_cost": "没有资料，思考无依据。",
+      "protagonist_visible": true,
+      "props": [
+        "cards",
+        "shelf"
+      ]
+    },
+    {
+      "page": 5,
+      "lines": [
+        "带着真疑问来，",
+        "也带着初步方案，",
+        "讨论才有材料。"
+      ],
+      "scene_id": "A",
+      "scene": "三人围圆桌各举一张卡：问号、灯泡、箭头图形，青年记录，气氛活跃。",
+      "reader_gain": "疑问方案成为讨论材料。",
+      "next_reason": "缺关键条件怎么办？",
+      "deletion_cost": "删掉参与准备，会议仍是听讲。",
+      "protagonist_visible": true,
+      "props": [
+        "cards"
+      ]
+    },
+    {
+      "page": 6,
+      "lines": [
+        "缺关键条件，",
+        "就标成待核，",
+        "不硬凑一个决定。"
+      ],
+      "scene_id": "B",
+      "scene": "俯拍一张卡被贴上小旗待核标记，与已决定卡分开摆放。",
+      "reader_gain": "缺口处理方式明确。",
+      "next_reason": "记录怎样区分这是下一页要回答的问题？",
+      "deletion_cost": "删掉待核会硬凑决定。",
+      "protagonist_visible": false,
+      "props": [
+        "cards"
+      ]
+    },
+    {
+      "page": 7,
+      "lines": [
+        "已定的记一栏，",
+        "未定的记一栏，",
+        "散会不靠记忆。"
+      ],
+      "scene_id": "A",
+      "scene": "青年在低位记录板两栏贴卡，左栏勾选右栏问号，朋友核对。",
+      "reader_gain": "已定未定分别记录。",
+      "next_reason": "原著怎样提醒准备？",
+      "deletion_cost": "没有记录，结论会走样。",
+      "protagonist_visible": true,
+      "props": [
+        "cards"
+      ]
+    },
+    {
+      "page": 8,
+      "lines": [
+        "读《党委会的工作方法》，",
+        "我学到开会先有准备，",
+        "问题才讨论得清。"
+      ],
+      "scene_id": "C",
+      "scene": "阅读台青年坐凳扶素册，认真阅读，脚平放。",
+      "reader_gain": "原著意译的归属与界线说清楚。",
+      "next_reason": "回到讨论区怎样收尾？",
+      "deletion_cost": "删掉会失去来源界线说明。",
+      "protagonist_visible": true,
+      "props": []
+    },
+    {
+      "page": 9,
+      "lines": [
+        "会议的起点，",
+        "是问题准备好，",
+        "不只是人坐下。"
+      ],
+      "scene_id": "A",
+      "scene": "返场圆形讨论区，圆桌上准备卡整齐，三人微笑击掌姿势克制。",
+      "reader_gain": "末页兑现准备先行。",
+      "next_reason": "下次开会先发决定事项。",
+      "deletion_cost": "没有返场问题未闭合。",
+      "protagonist_visible": true,
+      "props": [
+        "cards"
+      ]
+    }
+  ],
+  "story_review": {
+    "status": "passed",
+    "manual_read": true,
+    "hook_candidates": [
+      {
+        "id": "A",
+        "lines": [
+          "人都到齐了，",
+          "问题还没准备好。",
+          "会开了，等于没开。"
+        ],
+        "why": "人齐与问题缺席同屏。"
+      },
+      {
+        "id": "B",
+        "lines": [
+          "开会之前，",
+          "先准备什么？"
+        ],
+        "why": "提问无现场。"
+      },
+      {
+        "id": "C",
+        "lines": [
+          "会议的起点，",
+          "不只是所有人坐下。"
+        ],
+        "why": "判断先行。"
+      }
+    ],
+    "selected_hook_id": "A",
+    "beats": [
+      {
+        "page": 1,
+        "reader_gain": "问题成立：人到问题没到。",
+        "next_reason": "通知了时间，算说明问题吗？",
+        "deletion_cost": "删掉失去具体现场。"
+      },
+      {
+        "page": 2,
+        "reader_gain": "通知与说明问题被区分。",
+        "next_reason": "会前先给出什么？",
+        "deletion_cost": "没有区分，准备仍含糊。"
+      },
+      {
+        "page": 3,
+        "reader_gain": "决定事项先行明确。",
+        "next_reason": "还要提前给什么？",
+        "deletion_cost": "删掉决定事项，讨论无靶心。"
+      },
+      {
+        "page": 4,
+        "reader_gain": "资料可提前查看。",
+        "next_reason": "参与者带什么来？",
+        "deletion_cost": "没有资料，思考无依据。"
+      },
+      {
+        "page": 5,
+        "reader_gain": "疑问方案成为讨论材料。",
+        "next_reason": "缺关键条件怎么办？",
+        "deletion_cost": "删掉参与准备，会议仍是听讲。"
+      },
+      {
+        "page": 6,
+        "reader_gain": "缺口处理方式明确。",
+        "next_reason": "记录怎样区分这是下一页要回答的问题？",
+        "deletion_cost": "删掉待核会硬凑决定。"
+      },
+      {
+        "page": 7,
+        "reader_gain": "已定未定分别记录。",
+        "next_reason": "原著怎样提醒准备？",
+        "deletion_cost": "没有记录，结论会走样。"
+      },
+      {
+        "page": 8,
+        "reader_gain": "原著意译的归属与界线说清楚。",
+        "next_reason": "回到讨论区怎样收尾？",
+        "deletion_cost": "删掉会失去来源界线说明。"
+      },
+      {
+        "page": 9,
+        "reader_gain": "末页兑现准备先行。",
+        "next_reason": "下次开会先发决定事项。",
+        "deletion_cost": "没有返场问题未闭合。"
+      }
+    ],
+    "depth_review": {
+      "default_belief": "人到齐开过会就是讨论过了。",
+      "mechanism": "会议质量取决于事前准备：先给出要决定的事项与必要资料，让参与者带疑问方案来，缺关键条件标待核，已定未定分别记。",
+      "evidence_chain": [
+        {
+          "pages": [
+            2,
+            3,
+            4
+          ],
+          "observation": "通知不等于说明问题，决定事项与资料提前给出。",
+          "inference": "准备让参与者有条件思考。"
+        },
+        {
+          "pages": [
+            5,
+            6,
+            7
+          ],
+          "observation": "带疑问方案、缺条件标待核、已定未定分记。",
+          "inference": "讨论质量来自事前与记录。"
+        }
+      ],
+      "transfer_test": {
+        "different_context": "筹备会先发决定事项资料。",
+        "application": "开筹备会前先发决定事项与资料清单，会上只讨论未定项，缺条件标待核不硬定。"
+      },
+      "boundary": "真正紧急情况另按责任机制处理，不因准备不完美无限拖延。"
+    },
+    "page_budget": {
+      "page_count": 9,
+      "why_this_length": "人齐、区分通知、决定事项、资料、带疑问、待核、记录、来源、兑现九页。",
+      "merge_check": "决定事项与资料相邻但功能不同，保留。",
+      "expansion_check": "保留待核一页防硬凑决定。"
+    }
+  },
+  "published": false,
+  "visual_world": {
+    "world_key": "celadon_round_discussion_area",
+    "event_key": "meeting_prepared_before_people_arrive",
+    "primary_setting": "青瓷绿圆形讨论区资料架",
+    "core_props": [
+      "准备卡",
+      "资料架"
+    ],
+    "composition_signatures": [
+      "人都到问题没到",
+      "决定事项先行",
+      "资料提前看",
+      "带疑问来",
+      "返场已定未定"
+    ]
+  },
+  "series_id": "HXM-MAO-CARTOON-V1",
+  "character_id": "CHAR-XIAOHE-CARTOON-V1",
+  "narrative_mode": "multi_scene_explanatory_visual_metaphors",
+  "primary_source": {
+    "id": "S06",
+    "title": "党委会的工作方法",
+    "url": "https://www.marxists.org/chinese/maozedong/marxist.org-chinese-mao-19490313.htm",
+    "volume": 4,
+    "date": "1949-03-13",
+    "locator": "会议的事先准备"
+  }
+}

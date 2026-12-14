@@ -1,0 +1,145 @@
+{
+  "status": "passed",
+  "actual_images_viewed": true,
+  "reviewed_at_utc": "2026-12-13T07:44:20Z",
+  "plan_sha256": "99c690f21bd6c900036f8017c05fffeed025c4419b216c3d4d133346bec432e7",
+  "manifest_sha256": "f040362310222ec193498ef379c9687da1bc745ae89d1e7207532052925106ec",
+  "pages": [
+    {
+      "page": 1,
+      "sha256": "31f9f62d276a6631231ad3a0121305d403c31d0889e8d63f6a53956fd9ab18d4",
+      "observation": "奶油黄卡片墙八张火焰卡两行整齐，下排一张被头部遮挡可见七焰，青年抱臂站墙前双脚平贴，毛线团在地面右下。",
+      "physical_evidence": "奶油黄卡片墙八张火焰卡两行整齐，下排一张被头部遮挡可见七焰，青年抱臂站墙前双脚平贴，毛线团在地面右下。"
+    },
+    {
+      "page": 2,
+      "sha256": "3e553a1c597169f656eaef2410e1685f66658c1a722fa6dfdbcc73849bd2a621",
+      "observation": "青年站小木凳上摘下圆点贴纸粘在指尖，八张火焰卡在墙，朋友站旁摇头摊手，凳腿双脚落地。",
+      "physical_evidence": "青年站小木凳上摘下圆点贴纸粘在指尖，八张火焰卡在墙，朋友站旁摇头摊手，凳腿双脚落地。"
+    },
+    {
+      "page": 3,
+      "sha256": "b8872686995133feb2b7c6182c0421e92298f975e38b2ee54b744c1f95ea1774",
+      "observation": "俯拍奶油黄桌面三摞火焰卡3加3加2，顶卡同款火焰，毛线团右下角，无人物无伪字。",
+      "physical_evidence": "俯拍奶油黄桌面三摞火焰卡3加3加2，顶卡同款火焰，毛线团右下角，无人物无伪字。"
+    },
+    {
+      "page": 4,
+      "sha256": "60ce870e1a345b71a524e6793c269a73666705e4b71bde23fdefe3f91b34dbf9",
+      "observation": "俯拍四卡横排地基眼睛岔路箭头，卡下一根完整青绿毛线横贯两端小结，毛线团右下连线头。",
+      "physical_evidence": "俯拍四卡横排地基眼睛岔路箭头，卡下一根完整青绿毛线横贯两端小结，毛线团右下连线头。"
+    },
+    {
+      "page": 5,
+      "sha256": "752dfe9c41fdc4218fda99593364f140ccefc0af297edd96422d3b3336da9576",
+      "observation": "墙上三张大卡地基眼睛岔路横排，卡下毛线横贯被头遮挡段同高对齐，两人站墙前青年指卡朋友微笑仰头，双脚平贴。",
+      "physical_evidence": "墙上三张大卡地基眼睛岔路横排，卡下毛线横贯被头遮挡段同高对齐，两人站墙前青年指卡朋友微笑仰头，双脚平贴。"
+    },
+    {
+      "page": 6,
+      "sha256": "ab52a151e35c527fc8a491a136be8f19fec4400e8c27b8670c42595c2248bd77",
+      "observation": "墙上只有三卡横排地基眼睛岔路，青年站地面伸手轻触中间眼睛卡下缘，小桌空白卡一摞桌腿落地，毛线横贯。",
+      "physical_evidence": "墙上只有三卡横排地基眼睛岔路，青年站地面伸手轻触中间眼睛卡下缘，小桌空白卡一摞桌腿落地，毛线横贯。"
+    },
+    {
+      "page": 7,
+      "sha256": "7594914f79d8acfb779cad809925d30efe9db29b35f09c88b6f7ede86631bd8c",
+      "observation": "俯拍三卡横排地基眼睛岔路，卡下一根完整毛线横贯全宽，左下空白卡一摞，右上剪刀，右下毛线团。",
+      "physical_evidence": "俯拍三卡横排地基眼睛岔路，卡下一根完整毛线横贯全宽，左下空白卡一摞，右上剪刀，右下毛线团。"
+    },
+    {
+      "page": 8,
+      "sha256": "18651288f5dd8befa63f418c1c34a0a8a2b947e691077e713398f09f51926ff4",
+      "observation": "杏色阅读台青年坐圆凳双手扶摊开无字素册，桌上毛线团，凳腿桌腿双脚落地，视线略朝前。",
+      "physical_evidence": "杏色阅读台青年坐圆凳双手扶摊开无字素册，桌上毛线团，凳腿桌腿双脚落地，视线略朝前。"
+    },
+    {
+      "page": 9,
+      "sha256": "b723de0f13e57ca6400a5959b3c6b553ef664540b7a665a6d4de0544fdeecd28",
+      "observation": "返场卡片墙三卡横排毛线完整横贯，两人并肩站墙前青年指眼睛卡朋友竖拇指，双脚平贴地面。",
+      "physical_evidence": "返场卡片墙三卡横排毛线完整横贯，两人并肩站墙前青年指眼睛卡朋友竖拇指，双脚平贴地面。"
+    }
+  ],
+  "transitions": [
+    {
+      "from": 1,
+      "to": 2,
+      "observation": "八卡整齐，去编号检验内容"
+    },
+    {
+      "from": 2,
+      "to": 3,
+      "observation": "去编号后同义，合并成三摞"
+    },
+    {
+      "from": 3,
+      "to": 4,
+      "observation": "合并后找出前提证据选择结果"
+    },
+    {
+      "from": 4,
+      "to": 5,
+      "observation": "关系标出后按关系重排上墙"
+    },
+    {
+      "from": 5,
+      "to": 6,
+      "observation": "重排后缺论据补眼睛事实卡"
+    },
+    {
+      "from": 6,
+      "to": 7,
+      "observation": "补事实后段落最后再定"
+    },
+    {
+      "from": 7,
+      "to": 8,
+      "observation": "定段落后回原著核意译"
+    },
+    {
+      "from": 8,
+      "to": 9,
+      "observation": "原著核对后返场三卡毛线兑现"
+    }
+  ],
+  "criteria": {
+    "depth": {
+      "status": "passed",
+      "evidence": "编号形式与内容重复之分推进到关系标出、补事实、段落后定，机制完整。"
+    },
+    "hook": {
+      "status": "passed",
+      "evidence": "首图八张同款火焰卡整齐排墙，形式与重复反差成立。"
+    },
+    "payoff": {
+      "status": "passed",
+      "evidence": "末页返场三卡毛线横贯朋友竖拇指，兑现先想通再分段。"
+    },
+    "anatomy": {
+      "status": "passed",
+      "evidence": "逐页核赭黄上衣短身青年与朋友站坐手部，无主系列人物。"
+    },
+    "physical": {
+      "status": "passed",
+      "evidence": "双脚凳腿桌腿落地，手与卡片贴纸接触成立，毛线完整横贯。"
+    },
+    "continuity": {
+      "status": "passed",
+      "evidence": "同一奶油黄卡片墙与青绿毛线；八火焰卡合并为三关系卡，状态可追踪。"
+    },
+    "typography": {
+      "status": "passed",
+      "evidence": "9页final文字逐字核对与plan一致，图内无伪字数字水印。"
+    },
+    "novelty": {
+      "status": "passed",
+      "evidence": "以火焰卡与毛线关系图区分形式与思考，不同于纸带删改与证据卡载体。"
+    }
+  },
+  "defects": [],
+  "douyin_preview": "pending",
+  "phone_feed_check": "pending",
+  "audio_listening_and_license": "pending",
+  "ai_label_check": "pending",
+  "published": false
+}

@@ -1,0 +1,144 @@
+{
+  "status": "passed",
+  "actual_images_viewed": true,
+  "plan_sha256": "da2d3a02ed9bd5a1dc39a9b77eb919d4c62f57774cebfe4e9dcf3f4841099335",
+  "manifest_sha256": "bbe2e35d81becf25df6afc82e219ecf4560cde219423fff35a1c43d02a126dbd",
+  "pages": [
+    {
+      "page": 1,
+      "sha256": "9c1335e8d5e4f76329902261f9b019ba02df47f0c3ae9fbf2e0db63b7f85816b",
+      "observation": "小严只想印一张，看到一整只浅木收藏箱和架上的成样。",
+      "physical_evidence": "箱有锁扣和内分格，稳在承重台，软印板与纸独立，首张两眼下干净。"
+    },
+    {
+      "page": 2,
+      "sha256": "c55d87f810dc36264c37b8d8aaf82755ebbe2bd3815824320edffebca2b56d8a",
+      "observation": "从上看出木格的收藏用途，实际打印纸用不同的位置及材料。",
+      "physical_evidence": "收纳箱、钝圆软版、纸和滚筒都落在蓝紫垫，各为一份，无刀具。"
+    },
+    {
+      "page": 3,
+      "sha256": "862a4575f025324bb2455b1f9ed7497b787e9b6fd01b808379529fe0cad0f64b",
+      "observation": "一度以为只剩全买或离开，小严先空手往门厅方向挪。",
+      "physical_evidence": "工作人员仍在原处，浅箱、画架和纸托都有支撑，空手、步态自然。"
+    },
+    {
+      "page": 4,
+      "sha256": "0b048d9c4a0ae253e1e2dc9110e8852cff969e0b3445f552f5289bca49c7760b",
+      "observation": "小严问只试印一次的选项，工作人员指向有共用品的墨绿柜。",
+      "physical_evidence": "盒实留在柜面，紫衣指向远处不碰人物，近处圆软版与样纸保持。"
+    },
+    {
+      "page": 5,
+      "sha256": "b0d18b3ec2ca6a7a6cca9305de9b2586a4d464e35687594a65db2f3bb315b56b",
+      "observation": "确认必要部分：指导、纸和软版，未把允许不用买等同于不需要用。",
+      "physical_evidence": "独立小台上只见圆版、滚筒和一张纸，双方手贴边，收藏箱不进入此画。"
+    },
+    {
+      "page": 6,
+      "sha256": "720767bac28dc646171a8701fdbff78c701cccb6b3560cf8c02de20d03a025a2",
+      "observation": "完成一张淡拱形练习印件，提起来看，没有买箱。",
+      "physical_evidence": "纸以自然轻手扶起，桌上共用软版与滚筒仍在，箱只在后方陈列区。"
+    },
+    {
+      "page": 7,
+      "sha256": "cb46917879813e1091c12ce6aa89ece320dcc5adf0061d36ace0485d8d7f4f13",
+      "observation": "主持说明别的套餐未必能拆。",
+      "physical_evidence": "浅箱完整合盖，没有撕拆、硬闯或替其他机构确定规则。"
+    },
+    {
+      "page": 8,
+      "sha256": "ffcda48ce3ecaaf922e5736fc970afd85d970a56e06cfac8633a43dd8c25dc69",
+      "observation": "出门时只拿一张装在薄纸夹的练习印件，原箱仍在店内。",
+      "physical_evidence": "作品有手和夹托着，箱、纸摞和工具仍落柜面，人物走干地。"
+    }
+  ],
+  "transitions": [
+    {
+      "from": 1,
+      "to": 2,
+      "observation": "首图把需求和大物件同场，中景改为俯视分别确认盒内外用途。"
+    },
+    {
+      "from": 2,
+      "to": 3,
+      "observation": "看完实物区分才出现主角误以为全买或离开的想法，仍用同一藏盒。"
+    },
+    {
+      "from": 3,
+      "to": 4,
+      "observation": "从差点走到向有权限的店员问，橘墙、演示品和柜子保持。"
+    },
+    {
+      "from": 4,
+      "to": 5,
+      "observation": "单独体验并不删除使用材料及须听说明，近镜不再放收藏箱。"
+    },
+    {
+      "from": 5,
+      "to": 6,
+      "observation": "独立桌不少必须材料，下一页定格出真正一张印件。"
+    },
+    {
+      "from": 6,
+      "to": 7,
+      "observation": "做过一个可拆选项再说明不保证别处可拆，木箱还完整。"
+    },
+    {
+      "from": 7,
+      "to": 8,
+      "observation": "回到原木箱旁的离开路线，以一张实际印出的纸兑现。"
+    }
+  ],
+  "criteria": {
+    "depth": {
+      "status": "passed",
+      "evidence": "参与活动、必须用的设施和额外可购买附件不等同；先问可行选项再选择。"
+    },
+    "hook": {
+      "status": "passed",
+      "evidence": "一张印样与一整只箱子在首图形成了读者可一眼识别的量差。"
+    },
+    "payoff": {
+      "status": "passed",
+      "evidence": "原来想离开，最后如愿只体验一张，而且没有把箱带回家。"
+    },
+    "anatomy": {
+      "status": "passed",
+      "evidence": "检查了清晰下眼区域、可承重站姿；手与软板、纸形自然，未接近锐具。"
+    },
+    "physical": {
+      "status": "passed",
+      "evidence": "箱、软版、纸和钝滚筒都在桌面稳置，没不合理的悬置和实操刀具。"
+    },
+    "continuity": {
+      "status": "passed",
+      "evidence": "橘红墙、琥珀窗、墨绿柜、蓝紫垫、同木盒及淡拱形样式固定。"
+    },
+    "typography": {
+      "status": "passed",
+      "evidence": "实际手机缩图逐页确认三行可读，样纸无商标、真实价格或生成文字。"
+    },
+    "novelty": {
+      "status": "passed",
+      "evidence": "从机构既有方案确认能否拆，而不是由个人偏好决定何为最好，也不把请求等同权利。"
+    }
+  },
+  "defects": [
+    {
+      "status": "closed",
+      "resolution": "第二页改用俯视实物分类，避免与首图说同一句话。"
+    },
+    {
+      "status": "closed",
+      "resolution": "第五页去除不属于独立体验位的收藏箱，仅保留实际必要物；第六页确认是没有买箱，避免绑定具体陈列台位。"
+    }
+  ],
+  "publication_checks": {
+    "platform_preview": "pending",
+    "ai_disclosure": "pending",
+    "music_license": "pending",
+    "music_audition": "pending"
+  },
+  "published": false
+}

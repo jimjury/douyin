@@ -1,0 +1,148 @@
+{
+  "status": "passed",
+  "actual_images_viewed": true,
+  "plan_sha256": "7235058b214a3e59bfff08353f0c62e9fe4b487f37b099d7381d75f60a749d7e",
+  "manifest_sha256": "ad8053b827ab43941d61dca712a36ee63c34f7dc9ccfdeb54072e74880f28851",
+  "pages": [
+    {
+      "page": 1,
+      "sha256": "8e2cc070410fb635f80f582085ec8c1323a788e568b99681f27c81c67845d48c",
+      "observation": "只为了打拍却把最多三件当必须三件。",
+      "physical_evidence": "底蓝、中黄、顶豆沙三只有扣，手掌和前臂托稳，出门是去排练。"
+    },
+    {
+      "page": 2,
+      "sha256": "69809124ca906fb6ed1fcd69f125067cc724c8420117024bd3863ad9865c8a58",
+      "observation": "打拍子实际上只打开蓝盒。",
+      "physical_evidence": "掌中一个木蛋摇器，蓝色上盖开且有形槽，另两个闭盖闭扣在同长凳。"
+    },
+    {
+      "page": 3,
+      "sha256": "62b771d8cf0309f20b387a43d586534baf579247a3bf776909adf5d409dd2297",
+      "observation": "三个全还，听到最多不是必须。",
+      "physical_evidence": "同顺序三个在归还台，原两人出现，学员两手空。"
+    },
+    {
+      "page": 4,
+      "sha256": "f41411c823f42d40b36522a444cad71a940bafd39239aff055ae35e701a6abe1",
+      "observation": "同样规定只借一件。",
+      "physical_evidence": "触扶的仅一只蓝盒，仍由桌承托；另外黄和粉分别留于毡格。"
+    },
+    {
+      "page": 5,
+      "sha256": "087e6e2699ed895b206832811d30e8198f4558fb8e33a2aa38368a1f9afc811a",
+      "observation": "下限意味着不能比两个更少。",
+      "physical_evidence": "一个绿夹已在左，共两只，主角把右夹扣在纸与板共同边缘。"
+    },
+    {
+      "page": 6,
+      "sha256": "22eb75513f5ea08b09afb0fc102472f359b5dcb03ee5180de5a1336d93b37edf",
+      "observation": "两人各一张是固定数量。",
+      "physical_evidence": "仅两张纸卡，左蓝右珊瑚，来自不同方向的两只手互不抓同一张。"
+    },
+    {
+      "page": 7,
+      "sha256": "a5eabbbc1b04456b49e3c6026bc89b8df923a026b67aca4d54f853dea4251c83",
+      "observation": "同时有上下条件时，不必挨着上限。",
+      "physical_evidence": "一张竖稿分成两组线，每组一标签，只有两枚黄标，手按其一。"
+    },
+    {
+      "page": 8,
+      "sha256": "9e6764955a55612a0d321c3511b2891b6856b8616c89b69945d0e756518a8f40",
+      "observation": "实际归还与第二次单件借出对应。",
+      "physical_evidence": "蓝盒一只在退件台，另外两件仍原格，主角一手离开台，终点没有额外负担。"
+    }
+  ],
+  "transitions": [
+    {
+      "from": 1,
+      "to": 2,
+      "observation": "先见抱足从哪来，切到试奏位实际只开一件。"
+    },
+    {
+      "from": 2,
+      "to": 3,
+      "observation": "三个原件一同退，规则显示的是上限而非目标。"
+    },
+    {
+      "from": 3,
+      "to": 4,
+      "observation": "相同空间与册件颜色，下一次柜台只交蓝盒，其他两个位置分明。"
+    },
+    {
+      "from": 4,
+      "to": 5,
+      "observation": "从允许少借转到不能少夹，在平板上看另一个限制方向。"
+    },
+    {
+      "from": 5,
+      "to": 6,
+      "observation": "从至少两处的比较转到左右一人一张恰好，显示数值相同文字方向不同。"
+    },
+    {
+      "from": 6,
+      "to": 7,
+      "observation": "另纸稿把上下限合着检查，两枚并未因见三而加到三。"
+    },
+    {
+      "from": 7,
+      "to": 8,
+      "observation": "新时点只归还蓝盒回原借用廊，确认两次借还的数量都没漏。"
+    }
+  ],
+  "criteria": {
+    "depth": {
+      "status": "passed",
+      "evidence": "把数量方向作为边界，把用途作为选量行为；恰好、上限、下限不可从单个数字推出。"
+    },
+    "hook": {
+      "status": "passed",
+      "evidence": "首屏三只带扣盒和一项实际需求冲突，抱起时动作与限制语句同来。"
+    },
+    "payoff": {
+      "status": "passed",
+      "evidence": "P03 实际归还三只，P04 规则不变只收一只，P08 同一蓝盒归还。"
+    },
+    "anatomy": {
+      "status": "passed",
+      "evidence": "P01 可见下眼斑点已局部清理，P02 首处双眼下看角色本体及成品，P04 交接手均由台承托，P05 单握右夹，不重复肢体。"
+    },
+    "physical": {
+      "status": "passed",
+      "evidence": "盒底以手或柜托起；夹住纸和板自己的边缘，没有承重或机械指导；卡与贴纸都平实。"
+    },
+    "continuity": {
+      "status": "passed",
+      "evidence": "两次使用同三色、每盒一扣，原管理员低发髻和蓝围裙，后两件始终同独立格；无四号盒。"
+    },
+    "typography": {
+      "status": "passed",
+      "evidence": "最终 PNG 与手机尺寸接触表核对，中文引号与最多/至少/恰好字样完整，图内无文字。"
+    },
+    "novelty": {
+      "status": "passed",
+      "evidence": "薄荷马赛克、粉毡乐器廊、三层便携盒与双夹双卡的数量证据，区别于前几篇的公用料、微缩桥、纸偶台。"
+    }
+  },
+  "defects": [
+    {
+      "status": "closed",
+      "resolution": "R004 管理员原发髻偏高，R009 匹配归还场同一低髻。"
+    },
+    {
+      "status": "closed",
+      "resolution": "R005 只夹到纸边未扣住板，R010 调整板纸重边，两绿夹真夹到。"
+    },
+    {
+      "status": "closed",
+      "resolution": "R001 可见近眼下有可疑汗滴小点，R011 初修未移除，R012 保留三盒与姿势只收拾可见脸侧。"
+    }
+  ],
+  "publication_checks": {
+    "actual_douyin_mobile_preview": "pending",
+    "ai_disclosure": "pending",
+    "music_license": "pending",
+    "music_audition": "pending",
+    "published": false
+  }
+}

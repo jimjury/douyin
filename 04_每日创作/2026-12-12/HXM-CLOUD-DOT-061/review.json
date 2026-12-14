@@ -1,0 +1,152 @@
+{
+  "status": "passed",
+  "actual_images_viewed": true,
+  "plan_sha256": "ca9cdeae1d7e2f1faba566f065474e372b13c7bff7384ac041b97bc88dcec7ac",
+  "manifest_sha256": "8ff26e0a5c25414dbae2c81c5dd6d850180bc481c40f150e4fbac7dd34b3e711",
+  "pages": [
+    {
+      "page": 1,
+      "sha256": "8867de5080a95ea5c87c2a3706b8a51c47f4fe39fc86d2853297fa665c02e5cc",
+      "observation": "老师离手，纸偶就在槽前停。",
+      "physical_evidence": "教师手与小彦手不接触；同一黄狐薄片及绿槽，两卡初始可见。"
+    },
+    {
+      "page": 2,
+      "sha256": "2e1c23943f540fa27fddc83274d0ff8e0b5f9220d829a310bf146c8b3808ee59",
+      "observation": "两张卡也撤掉，主角无从开始。",
+      "physical_evidence": "夹架上两枚空夹，黄色长片和槽有间隔，原纸台保持同一左右折脚。"
+    },
+    {
+      "page": 3,
+      "sha256": "e9c447524f4099e72da0a8ebd1f5647b24cc02f0252b89f59fa98a2577bccb81",
+      "observation": "目标和核看卡恢复，教师不接手原任务。",
+      "physical_evidence": "她的手在第二张卡的单夹，纸狐狸已伏在垫上，学生仍能自己取。"
+    },
+    {
+      "page": 4,
+      "sha256": "814d2706b369865b4388854073ae8339571be9c4f4913126f3052f2f98b6fdd6",
+      "observation": "他知道要摆正，却没确定拉片角度。",
+      "physical_evidence": "放大的黄狐与底槽正面之间有可见空隙，指腹捏端部，两卡仍在左。"
+    },
+    {
+      "page": 5,
+      "sha256": "fa79d14cae7eb4353ba216e69ff07285903d63bb6717afdb7f2f33d4b95e40eb",
+      "observation": "请求看具体动作，示范不占用他的原作。",
+      "physical_evidence": "老师左侧的手持样只是绿小条与黄平片，完整台、狐狸与学员手仍在右。"
+    },
+    {
+      "page": 6,
+      "sha256": "959d487f86a7cf50520eea2adad1dee9d9b1a615e3fe9e5d448b30d55d5937de",
+      "observation": "本人这次能独立试推。",
+      "physical_evidence": "唯一握持手来自右侧，细黄条与黑槽平齐，左位狐狸脚连原薄片，底座双脚坐实。"
+    },
+    {
+      "page": 7,
+      "sha256": "e88dd645bfaad923264017e3d893ffc219cd7c02d6a6382e609d8d5c386e6d49",
+      "observation": "看口述时保留提纲而不代念。",
+      "physical_evidence": "换矿灰墙与棕圆桌，两组短线的卡在桌上，主角说而教师嘴闭听。"
+    },
+    {
+      "page": 8,
+      "sha256": "2ef78ae7493352ee53cd5e5ba45d8cf7bff26f5ae4a70e9de1716f6e83bfd4ff",
+      "observation": "回到纸偶仍给目标与检查。",
+      "physical_evidence": "老师退回椅子两手不触，台仅一只狐狸，卡夹仍两张，狐狸在槽右段。"
+    }
+  ],
+  "transitions": [
+    {
+      "from": 1,
+      "to": 2,
+      "observation": "老师撤手后卡也撤走，留同一台来区分这些帮助，并令纸偶离开槽。"
+    },
+    {
+      "from": 2,
+      "to": 3,
+      "observation": "恢复两张卡不是恢复他人代推；原件平放，下一步归给小彦。"
+    },
+    {
+      "from": 3,
+      "to": 4,
+      "observation": "由重新知道自己要尝试什么，走到只剩一个需要解释的槽口角度判断。"
+    },
+    {
+      "from": 4,
+      "to": 5,
+      "observation": "教师只用自己的小样还原局部动作，不把主角右侧的同一份作品拿过来。"
+    },
+    {
+      "from": 5,
+      "to": 6,
+      "observation": "小样示范之后的独立手与入槽近景实际发生，行为变化可见，而非旁白说会了。"
+    },
+    {
+      "from": 6,
+      "to": 7,
+      "observation": "暂时留下检查提示在另一任务仍有对应，不把动作制作当口述。"
+    },
+    {
+      "from": 7,
+      "to": 8,
+      "observation": "回到暗紫桌和两张原卡，老师不帮拉片，未把一次成功扩为永远不需要帮助。"
+    }
+  ],
+  "criteria": {
+    "depth": {
+      "status": "passed",
+      "evidence": "保留目标和检查点，与撤全程代做或恢复一项示范是不同变量；用可见表现调整帮助，不据一次决定。"
+    },
+    "hook": {
+      "status": "passed",
+      "evidence": "老师的手和停在纸槽前的动作同屏，前两页把撤手与全撤区分。"
+    },
+    "payoff": {
+      "status": "passed",
+      "evidence": "右移的黄狐和仍固定的两张卡实拍于最终画，回应谁在推、留了什么。"
+    },
+    "anatomy": {
+      "status": "passed",
+      "evidence": "首处两侧眼下与角色参照对照，P02 正侧脸在排版后再放大，无异常脏斑；P04、P06 仅单只握持手与台接触位置明确。"
+    },
+    "physical": {
+      "status": "passed",
+      "evidence": "台面、两个折脚、薄片、槽口、金属夹均有支持和接触，P03 压低伏纸，P05 小示范非第二成品，非承重工艺。"
+    },
+    "continuity": {
+      "status": "passed",
+      "evidence": "同一绿台高空窗和低水平槽、左朝狐和右端条、两卡编号由构图辨识，不凭图内字符；独立场景分开。"
+    },
+    "typography": {
+      "status": "passed",
+      "evidence": "8页最终 PNG 的尺寸、三行字和阅读缩略串看；P06 裁成较低特写，高度变化有意让槽口更可见，画内无字。"
+    },
+    "novelty": {
+      "status": "passed",
+      "evidence": "暗紫纸偶馆、一个半遮的空窗与活动纸条，相对之前拓染、展签、温室、维修和裁布场景不同。"
+    }
+  },
+  "defects": [
+    {
+      "status": "closed",
+      "resolution": "R003 无手扶的纸狐近似竖起，R012 让纸片平伏于垫。"
+    },
+    {
+      "status": "closed",
+      "resolution": "R004 未会时已几乎齐槽，R009 提起并留下明确间隔。"
+    },
+    {
+      "status": "closed",
+      "resolution": "R006 原构图太像开篇且老师手太近，R010 提取只有本人手的自在推拉近景。"
+    },
+    {
+      "status": "closed",
+      "resolution": "R007 迁移仍有同一纸偶，R011 换到矿灰口述角、焦点只在一张两组提示线便条。"
+    }
+  ],
+  "publication_checks": {
+    "actual_douyin_mobile_preview": "pending",
+    "ai_disclosure": "pending",
+    "music_license": "pending",
+    "music_audition": "pending",
+    "published": false
+  }
+}

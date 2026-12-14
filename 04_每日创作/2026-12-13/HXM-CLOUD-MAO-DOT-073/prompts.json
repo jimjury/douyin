@@ -1,0 +1,203 @@
+{
+  "scope": "每页采用图真实提示词与参考记录；9页均R001首轮采用，无淘汰件。工具未返回 model/seed/task_id，留 null。",
+  "pages": [
+    {
+      "page": 1,
+      "tool": "media.image_gen",
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "prompt": "近方形构图，暖白纸底，细腻彩铅手绘插画，柔和纸纹。第一张参考图是主角人物身份与画风参考：同一位约3到3.5头身的短身青年，C形额卷黑色短发、圆眼、圆脸带腮红，穿赭黄色无帽无口袋卫衣和米白内领、深青色卷边长裤、米白低帮帆布鞋带深青鞋头；严格保持脸、发型、比例和服装，不要变成高个子或儿童，不要背包。同伴是黑色短发、浅蓝衬衫、深灰长裤的短身卡通人物，与主角明显不同。人物全身入镜、双脚真实支撑地面、柔和落地阴影，手与物体真实接触，无悬浮物。画面中绝对不要出现任何文字、字母、数字或水印。社区苗圃大棚入口外：浅青色透明大棚的门紧闭，门边挂一块无字空白挂牌；赭黄卫衣主角站在门前，一手摊开故作轻松地微笑、另一手垂下；同伴站在浅木长桌旁，双手抱着一盘嫩绿芽苗的浅灰育苗盘，低头眼圈发红、嘴角下垂很难过。桌上有一袋米色无字土袋，泥土小径地面，背景绿苗圃。恰好两个人、一盘芽苗、一袋土、无文字无数字。",
+      "input_refs": [
+        {
+          "path": "09_系列/毛选解读_卡通青年/02_资产/人物/CHAR-XIAOHE-CARTOON-V1/reference.png",
+          "sha256": "ef04419f6c26081269bc72eb954b0fd40f24e4783cbc42e46c7b3e7d9794381f"
+        }
+      ],
+      "time": null,
+      "attempt": "R001",
+      "adopted": true,
+      "runs_file": "runs/R001-page01.webp",
+      "original_return_filename": "media-generation-3-3-5-c-0-b1ea2a66-9208-46d0-ae5c-b2612732a741.webp",
+      "protagonist_visible": true,
+      "output_path": "raw/01.png",
+      "output_sha256": "4a26e69a7bf239bd9df99b83a44c7c312359fb556e50aa0c906bf96bfed1a5b6"
+    },
+    {
+      "page": 2,
+      "tool": "media.image_gen",
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "prompt": "近方形构图，暖白纸底，细腻彩铅手绘插画，柔和纸纹。第一张参考图是主角人物身份与画风参考：同一位约3到3.5头身的短身青年，C形额卷黑色短发、圆眼、圆脸带腮红，穿赭黄色无帽无口袋卫衣和米白内领、深青色卷边长裤、米白低帮帆布鞋带深青鞋头；严格保持脸、发型、比例和服装，不要变成高个子或儿童，不要背包。同伴是黑色短发、浅蓝衬衫、深灰长裤的短身卡通人物，与主角明显不同。人物全身入镜、双脚真实支撑地面、柔和落地阴影，手与物体真实接触，无悬浮物。画面中绝对不要出现任何文字、字母、数字或水印。社区苗圃大棚紧闭的门外、浅木长桌前：赭黄卫衣主角俯身站在桌边，双手扶着桌上一盘已冒出嫩绿芽尖的浅灰育苗盘两侧，收起笑容神情认真地看着芽苗；同伴站在桌子另一侧，一手扶着一袋米色无字土袋、另一手垂下，低头难过地望着育苗盘。泥土小径地面。恰好两个人、一盘芽苗、一袋土、无文字无数字。",
+      "input_refs": [
+        {
+          "path": "09_系列/毛选解读_卡通青年/02_资产/人物/CHAR-XIAOHE-CARTOON-V1/reference.png",
+          "sha256": "ef04419f6c26081269bc72eb954b0fd40f24e4783cbc42e46c7b3e7d9794381f"
+        }
+      ],
+      "time": null,
+      "attempt": "R001",
+      "adopted": true,
+      "runs_file": "runs/R001-page02.webp",
+      "original_return_filename": "media-generation-3-3-5-c-0-8d9ebee3-d76d-4164-a76c-5532a9ad22db.webp",
+      "protagonist_visible": true,
+      "output_path": "raw/02.png",
+      "output_sha256": "572767114ce327e31eae96f084bb5f01a59c7a3116d3730af0a8ea8c2c8ec0fe"
+    },
+    {
+      "page": 3,
+      "tool": "media.image_gen",
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "prompt": "近方形构图，暖白纸底，细腻彩铅手绘插画，柔和纸纹。第一张参考图是主角人物身份与画风参考：同一位约3到3.5头身的短身青年，C形额卷黑色短发、圆眼、圆脸带腮红，穿赭黄色无帽无口袋卫衣和米白内领、深青色卷边长裤、米白低帮帆布鞋带深青鞋头；严格保持脸、发型、比例和服装，不要变成高个子或儿童，不要背包。同伴是黑色短发、浅蓝衬衫、深灰长裤的短身卡通人物，与主角明显不同。人物全身入镜、双脚真实支撑地面、柔和落地阴影，手与物体真实接触，无悬浮物。画面中绝对不要出现任何文字、字母、数字或水印。苗圃暂存育苗架区：赭黄卫衣主角蹲在浅木三层暂存架前，双脚平贴地面，一手扶着架层边缘、一手指向架中层并排的两盘浅灰育苗盘（一盘嫩绿芽苗挺立、一盘枯黄芽苗低垂），抬头对同伴认真说话；同伴站在旁边双手相握、低头倾听，神情缓和。干土地面，背景绿苗圃。恰好两个人、两盘芽苗、一个暂存架、无文字无数字。",
+      "input_refs": [
+        {
+          "path": "09_系列/毛选解读_卡通青年/02_资产/人物/CHAR-XIAOHE-CARTOON-V1/reference.png",
+          "sha256": "ef04419f6c26081269bc72eb954b0fd40f24e4783cbc42e46c7b3e7d9794381f"
+        }
+      ],
+      "time": null,
+      "attempt": "R001",
+      "adopted": true,
+      "runs_file": "runs/R001-page03.webp",
+      "original_return_filename": "media-generation-3-3-5-c-0-7153a991-5f66-46fb-922f-851c6a8f8dd7.webp",
+      "protagonist_visible": true,
+      "output_path": "raw/03.png",
+      "output_sha256": "5ef04e30da5870dad7c1eca776aa13da9e187295aa490ebcc144dab9384f2508"
+    },
+    {
+      "page": 4,
+      "tool": "media.image_gen",
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "prompt": "近方形构图，暖白纸底，细腻彩铅手绘插画，柔和纸纹。第一张参考图是主角人物身份与画风参考：同一位约3到3.5头身的短身青年，C形额卷黑色短发、圆眼、圆脸带腮红，穿赭黄色无帽无口袋卫衣和米白内领、深青色卷边长裤、米白低帮帆布鞋带深青鞋头；严格保持脸、发型、比例和服装，不要变成高个子或儿童，不要背包。同伴是黑色短发、浅蓝衬衫、深灰长裤的短身卡通人物，与主角明显不同。人物全身入镜、双脚真实支撑地面、柔和落地阴影，手与物体真实接触，无悬浮物。画面中绝对不要出现任何文字、字母、数字或水印。苗圃浅木三层暂存架前：赭黄卫衣主角站立，双手端着一盘嫩绿芽苗的浅灰育苗盘，正稳稳把它放上暂存架中层，低头看盘；同伴双手端着一盘枯黄低垂芽苗的浅灰育苗盘，站在棕色堆肥桶旁低头难过。深青浇水壶放在架边地面上。干土地面。恰好两个人、两盘芽苗、一个浇水壶、一个堆肥桶、无文字无数字。",
+      "input_refs": [
+        {
+          "path": "09_系列/毛选解读_卡通青年/02_资产/人物/CHAR-XIAOHE-CARTOON-V1/reference.png",
+          "sha256": "ef04419f6c26081269bc72eb954b0fd40f24e4783cbc42e46c7b3e7d9794381f"
+        }
+      ],
+      "time": null,
+      "attempt": "R001",
+      "adopted": true,
+      "runs_file": "runs/R001-page04.webp",
+      "original_return_filename": "media-generation-3-3-5-c-0-750e31b0-cc9b-45f1-b00b-1899fc82c0c0.webp",
+      "protagonist_visible": true,
+      "output_path": "raw/04.png",
+      "output_sha256": "a794991f673e0181852955562051267191d546ed2fd1d4c234da97f97ffaf322"
+    },
+    {
+      "page": 5,
+      "tool": "media.image_gen",
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "prompt": "近方形构图，暖白纸底，细腻彩铅手绘插画，柔和纸纹。第一张参考图是主角人物身份与画风参考：同一位约3到3.5头身的短身青年，C形额卷黑色短发、圆眼、圆脸带腮红，穿赭黄色无帽无口袋卫衣和米白内领、深青色卷边长裤、米白低帮帆布鞋带深青鞋头；严格保持脸、发型、比例和服装，不要变成高个子或儿童，不要背包。同伴是黑色短发、浅蓝衬衫、深灰长裤的短身卡通人物，与主角明显不同。人物全身入镜、双脚真实支撑地面、柔和落地阴影，手与物体真实接触，无悬浮物。画面中绝对不要出现任何文字、字母、数字或水印。苗圃遮阴棚外空地、浅木小桌旁：赭黄卫衣主角站立，双手各举一张无字米白方案卡，左手卡上画一座大棚的简单图样、右手卡上画一张小桌的简单图样，摊手询问地看向同伴；同伴站在对面，一手托腮思考、另一手伸出食指指向小桌图样卡，微微点头。小桌上放一盘嫩绿芽苗的浅灰育苗盘。干土地面，背景绿苗圃。恰好两个人、两张卡、一盘芽苗、无文字无数字。",
+      "input_refs": [
+        {
+          "path": "09_系列/毛选解读_卡通青年/02_资产/人物/CHAR-XIAOHE-CARTOON-V1/reference.png",
+          "sha256": "ef04419f6c26081269bc72eb954b0fd40f24e4783cbc42e46c7b3e7d9794381f"
+        }
+      ],
+      "time": null,
+      "attempt": "R001",
+      "adopted": true,
+      "runs_file": "runs/R001-page05.webp",
+      "original_return_filename": "media-generation-3-3-5-c-0-7c594b3e-276d-4ecd-97c2-da231641d8bc.webp",
+      "protagonist_visible": true,
+      "output_path": "raw/05.png",
+      "output_sha256": "905ca7a1a0f2921f1db4ff08a21ef46d105382f7dbe655ccc2df057b0865e7d4"
+    },
+    {
+      "page": 6,
+      "tool": "media.image_gen",
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "prompt": "近方形构图，暖白纸底，细腻彩铅手绘插画，柔和纸纹。第一张参考图是主角人物身份与画风参考：同一位约3到3.5头身的短身青年，C形额卷黑色短发、圆眼、圆脸带腮红，穿赭黄色无帽无口袋卫衣和米白内领、深青色卷边长裤、米白低帮帆布鞋带深青鞋头；严格保持脸、发型、比例和服装，不要变成高个子或儿童，不要背包。同伴是黑色短发、浅蓝衬衫、深灰长裤的短身卡通人物，与主角明显不同。人物全身入镜、双脚真实支撑地面、柔和落地阴影，手与物体真实接触，无悬浮物。画面中绝对不要出现任何文字、字母、数字或水印。苗圃遮阴棚入口，浅木棚柱与米白遮阳布：赭黄卫衣主角一手扶着棚柱、一手举一张中央有深青实心圆的无字米白许可卡，微笑看向同伴；同伴站在棚下浅木小桌旁，双手抱着一根细长的白色育苗灯条，桌上叠放两只空的浅灰育苗盘。干土地面。恰好两个人、一张许可卡、一根灯条、两只空盘、无文字无数字。",
+      "input_refs": [
+        {
+          "path": "09_系列/毛选解读_卡通青年/02_资产/人物/CHAR-XIAOHE-CARTOON-V1/reference.png",
+          "sha256": "ef04419f6c26081269bc72eb954b0fd40f24e4783cbc42e46c7b3e7d9794381f"
+        }
+      ],
+      "time": null,
+      "attempt": "R001",
+      "adopted": true,
+      "runs_file": "runs/R001-page06.webp",
+      "original_return_filename": "media-generation-3-3-5-c-0-338b7c9c-9ad4-41ba-bb1d-f29061cce541.webp",
+      "protagonist_visible": true,
+      "output_path": "raw/06.png",
+      "output_sha256": "081ee83e11478fba1ae1010e55dbfb9236bcaed5fabbed339bf50b0c5e570cbc"
+    },
+    {
+      "page": 7,
+      "tool": "media.image_gen",
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "prompt": "近方形构图，暖白纸底，细腻彩铅手绘插画，柔和纸纹。第一张参考图是主角人物身份与画风参考：同一位约3到3.5头身的短身青年，C形额卷黑色短发、圆眼、圆脸带腮红，穿赭黄色无帽无口袋卫衣和米白内领、深青色卷边长裤、米白低帮帆布鞋带深青鞋头；严格保持脸、发型、比例和服装，不要变成高个子或儿童，不要背包。同伴是黑色短发、浅蓝衬衫、深灰长裤的短身卡通人物，与主角明显不同。人物全身入镜、双脚真实支撑地面、柔和落地阴影，手与物体真实接触，无悬浮物。画面中绝对不要出现任何文字、字母、数字或水印。遮阴棚下浅木小桌，棚顶挂一根白色育苗灯条：赭黄卫衣主角与同伴分站小桌两侧，各自双手扶着桌上一盘长高一截的嫩绿芽苗浅灰育苗盘，低头微笑查看芽苗；桌角立一本无字翻页日历，页面上只有太阳图样。干土地面，背景绿苗圃。恰好两个人、两盘芽苗、一本日历、一根灯条、无文字无数字。",
+      "input_refs": [
+        {
+          "path": "09_系列/毛选解读_卡通青年/02_资产/人物/CHAR-XIAOHE-CARTOON-V1/reference.png",
+          "sha256": "ef04419f6c26081269bc72eb954b0fd40f24e4783cbc42e46c7b3e7d9794381f"
+        }
+      ],
+      "time": null,
+      "attempt": "R001",
+      "adopted": true,
+      "runs_file": "runs/R001-page07.webp",
+      "original_return_filename": "media-generation-3-3-5-c-0-b77bd570-0093-47bb-8408-2c939cb4282d.webp",
+      "protagonist_visible": true,
+      "output_path": "raw/07.png",
+      "output_sha256": "1277eef0a584328fbb80b9a51d67a39255348ff4667120dd6bea9ae8ffcba2b4"
+    },
+    {
+      "page": 8,
+      "tool": "media.image_gen",
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "prompt": "近方形构图，暖白纸底，细腻彩铅手绘插画，柔和纸纹。第一张参考图是主角人物身份与画风参考：同一位约3到3.5头身的短身青年，C形额卷黑色短发、圆眼、圆脸带腮红，穿赭黄色无帽无口袋卫衣和米白内领、深青色卷边长裤、米白低帮帆布鞋带深青鞋头；严格保持脸、发型、比例和服装，不要变成高个子或儿童，不要背包。同伴是黑色短发、浅蓝衬衫、深灰长裤的短身卡通人物，与主角明显不同。人物全身入镜、双脚真实支撑地面、柔和落地阴影，手与物体真实接触，无悬浮物。画面中绝对不要出现任何文字、字母、数字或水印。苗圃浅木暂存架旁空地：赭黄卫衣主角坐在浅木木箱上，双脚平贴地面，双手捧一本无字深青色书向同伴认真讲述；同伴站在对面双手相握倾听、微微点头。背景是浅木暂存架，架上放一盘长高嫩绿芽苗的浅灰育苗盘。干土地面。恰好两个人、一本书、一盘芽苗、无文字无数字。",
+      "input_refs": [
+        {
+          "path": "09_系列/毛选解读_卡通青年/02_资产/人物/CHAR-XIAOHE-CARTOON-V1/reference.png",
+          "sha256": "ef04419f6c26081269bc72eb954b0fd40f24e4783cbc42e46c7b3e7d9794381f"
+        }
+      ],
+      "time": null,
+      "attempt": "R001",
+      "adopted": true,
+      "runs_file": "runs/R001-page08.webp",
+      "original_return_filename": "media-generation-3-3-5-c-0-22f4b219-0471-440b-99b6-baddf70bf570.webp",
+      "protagonist_visible": true,
+      "output_path": "raw/08.png",
+      "output_sha256": "da503cc40fb4c618740942e55a9d31927be09eea501ffcd643925dd64650612c"
+    },
+    {
+      "page": 9,
+      "tool": "media.image_gen",
+      "model": null,
+      "seed": null,
+      "task_id": null,
+      "prompt": "近方形构图，暖白纸底，细腻彩铅手绘插画，柔和纸纹。第一张参考图是主角人物身份与画风参考：同一位约3到3.5头身的短身青年，C形额卷黑色短发、圆眼、圆脸带腮红，穿赭黄色无帽无口袋卫衣和米白内领、深青色卷边长裤、米白低帮帆布鞋带深青鞋头；严格保持脸、发型、比例和服装，不要变成高个子或儿童，不要背包。同伴是黑色短发、浅蓝衬衫、深灰长裤的短身卡通人物，与主角明显不同。人物全身入镜、双脚真实支撑地面、柔和落地阴影，手与物体真实接触，无悬浮物。画面中绝对不要出现任何文字、字母、数字或水印。苗圃浅木暂存架前：赭黄卫衣主角双手端着一盘长高嫩绿芽苗的浅灰育苗盘，温和微笑看向同伴；同伴双手端着一盘枯黄低垂芽苗的浅灰育苗盘，站在棕色堆肥桶旁，神情平静释然地回望主角。背景暂存架上留一个空位。干土地面。恰好两个人、两盘芽苗、一个堆肥桶、无文字无数字。",
+      "input_refs": [
+        {
+          "path": "09_系列/毛选解读_卡通青年/02_资产/人物/CHAR-XIAOHE-CARTOON-V1/reference.png",
+          "sha256": "ef04419f6c26081269bc72eb954b0fd40f24e4783cbc42e46c7b3e7d9794381f"
+        }
+      ],
+      "time": null,
+      "attempt": "R001",
+      "adopted": true,
+      "runs_file": "runs/R001-page09.webp",
+      "original_return_filename": "media-generation-3-3-5-c-0-c1deac4c-5fef-4cee-98d4-178f393a2429.webp",
+      "protagonist_visible": true,
+      "output_path": "raw/09.png",
+      "output_sha256": "e2e472002dd82220cf6c21c2ba490252bbd18b1ed99359fe6b43fe6ca03c1dad"
+    }
+  ]
+}

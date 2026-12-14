@@ -1,0 +1,25 @@
+{
+  "page": 8,
+  "attempt": "R006",
+  "tool": "image_gen.imagegen",
+  "prompt": "Create one square wordless editorial illustration on off-white paper for a Chinese narrative carousel. Hand-drawn broad colored-pencil texture, dark thin contours, restrained desaturated mint blue, mineral indigo and sandy neutrals, quiet warm accents, subtle paper grain. No text, letters, numbers, labels, or borders in the artwork. Compact cartoon young ADULT for a present-day reading series, fixed 3–3.5 head proportions, visual design precisely from attached character reference, never generic or full-size: black short wavy C forelock, black oval eye with pinpoint light, peach cheeks, ochre ribbed round crew sweatshirt with narrow cream collar, no pocket/hood, deep teal cuff straight pants, cream lace shoes with matching deep teal caps. Only show him where specifically requested. Visible bodies must have natural shoulder and knee geometry, plausible contact shadows, no crop of held or support limbs. One coherent scene.\n\nObject-only distinct study-desk metaphor. No person at all (reference stylistic only). New muted BLUE-GRAY desktop not the sage notice board. A single distinct teal-edged pale square representing an original course notice toward the front-center, with subtle tiny abstract open-notebook icon but no writing, unit, stamp or date. Exactly THREE small sand tinted note cutouts arranged as a quiet Z, all lying flat with small edge-touch shadows, simple arrows or straight analyst lines printed onto the background trace those three smaller reports back to that one teal-edged notice. Composition like an overhead editorial ending, spacious, strongest object that true source. Not copying P3's exact branch shape, replace original exhibit folded corner sign with a course-note prop. Absolutely no fourth slip, people, text, hands or realistic brand. Use a fine warm pencil texture, just a few orderly marks. Keep it legible as reading toward ONE notice at phone size.",
+  "input_refs": [
+    {
+      "path": "09_系列/毛选解读_卡通青年/02_资产/人物/CHAR-XIAOHE-CARTOON-V1/reference.png",
+      "sha256": "ef04419f6c26081269bc72eb954b0fd40f24e4783cbc42e46c7b3e7d9794381f"
+    }
+  ],
+  "model": null,
+  "seed": null,
+  "task_id": null,
+  "called_at_utc": "2026-12-11T06:48:12.298Z",
+  "result": "output_received",
+  "output_path": "runs/R006/08-output.png",
+  "output_sha256": "e05b2a86a780bfaf801875bdc0e35661f34b033e24bb60d2690bc2c97be6d941",
+  "output_pixel_size": [
+    1254,
+    1254
+  ],
+  "adopted": true,
+  "first_preview_observation": "三张沙色独立线索指向唯一青边通知；蓝灰桌面的图示明显另一个情境，少量背景文具远离三箭头，没有第四条消息。"
+}

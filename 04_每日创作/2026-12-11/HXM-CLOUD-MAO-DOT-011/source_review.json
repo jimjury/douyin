@@ -1,0 +1,14 @@
+{
+  "status": "passed",
+  "manual_read": true,
+  "plan_sha256": "18f08ab06ee6881bca43d7ddfe81291f6a231726dbb995b32126f5f5396e1932",
+  "primary_source_id": "S03",
+  "source_url": "https://www.marxists.org/chinese/maozedong/marxist.org-chinese-mao-193708.htm",
+  "source_locator": "《毛泽东选集》第1卷《矛盾论》（1937年8月），第一节：两种宇宙观，中段讨论内外因联系。",
+  "original_context_note": "唯物辩证法的哲学文本，第一节反对将变化单纯归因于外部，并未排掉外在条件；文本涉及其历史、政治和社会背景，本篇不复写任何战事例子。",
+  "paraphrase_note": "原著将内部关系视为发展根据，并认为外在条件仍通过内部情况发挥作用。",
+  "modern_application_note": "本作两纸玩具、交换、移开擦边、关窗与报名的条件讨论均为原创虚构，并不是原著例子。",
+  "limits_note": "这是两个纸风车的虚构类比，不是机器设计试验。不用于责备人的处境；报名名额等约束不能仅靠调整自己的基础。",
+  "quote_mode": "no_direct_quotes",
+  "direct_quotes": []
+}

@@ -1,0 +1,19 @@
+{
+  "status": "passed",
+  "manual_read": true,
+  "plan_sha256": "5651102a56c292fc35a00d249003eaa77aa10174428eeaba124f8c7fbb77d7b7",
+  "primary_source_id": "S06",
+  "source_url": "https://www.marxists.org/chinese/maozedong/marxist.org-chinese-mao-19490313.htm",
+  "source_locator": "会议的事先准备与议题通知",
+  "original_context_note": "实读全文，1949年党委工作方法，强调开会事先有准备、通知议题。",
+  "paraphrase_note": "开会先有准备为意译；准备卡步骤为现代应用。",
+  "modern_application_note": "圆形讨论区为原创虚构现代类比。",
+  "limits_note": "原著未规定现代会议模板；紧急情况另行处理。",
+  "quote_mode": "no_direct_quotes",
+  "direct_quotes": [],
+  "checked_sections": [
+    "一、党委书记要善于当“班长”相关准备段落",
+    "九、胸中有“数”"
+  ],
+  "checked_date": "2026-12-13"
+}

@@ -1,0 +1,171 @@
+{
+  "status": "passed",
+  "actual_images_viewed": true,
+  "plan_sha256": "d1b9362640fc435192a5a5a33c11cb7f49ad7a53d9c42f759bbffdf6a04b043c",
+  "manifest_sha256": "87ee73f3dfc4c99ef6652bcce805ca2ca45c9215197a85ea61caac9ae5e2693a",
+  "pages": [
+    {
+      "page": 1,
+      "sha256": "aa0219af291082366d919db4182cc5f4c0b7c5b4f0d5fca69c58aed5f2cef80f",
+      "observation": "低木台上张臂念借来的结尾，金色幕布在身后，锈红衬衫朋友抱臂歪头困惑，借句像喊口号可见。",
+      "physical_evidence": "双脚踩稳木台、双臂展开手指正常，朋友双脚落地抱臂，幕布双杆立于草地。"
+    },
+    {
+      "page": 2,
+      "sha256": "c077032695a867a4004f7bbe221f612f78709ae1cf7a257655404540b7a4cb3d",
+      "observation": "朋友举手发问，青年在木台上手半举停住，两块踏石之间隔着大段空草地，中间缺失可见。",
+      "physical_evidence": "两人双脚分别踩木台与草地，举手与垂手分工清楚，踏石平放草地。"
+    },
+    {
+      "page": 3,
+      "sha256": "6c1dcd5720ee60931e65ab2ba515803a59f7434ca549f00a1c249e36dc81448f",
+      "observation": "青年蹲在空草地边望向空缺，朋友伸手指向两块踏石之间的空处，缺选择与代价落点清楚。",
+      "physical_evidence": "蹲姿双脚落地、双手垂在膝前，朋友站姿前倾指空缺，双脚承重正常。"
+    },
+    {
+      "page": 4,
+      "sha256": "0959736c1badf05e8379b660eb64f7a4687029edc0e8d884db1543186e590050",
+      "observation": "画面墙四幅无字画面依次岔路、两扇门、负重上坡、开窗日出，青年站矮梯凳给第三幅贴青绿胶带标记作用。",
+      "physical_evidence": "双脚踩稳梯凳，一手贴胶带一手扶墙，梯凳腿落地，四幅画面在墙面平整。"
+    },
+    {
+      "page": 5,
+      "sha256": "08ef901ba1703cd3092e30acda8d659df1a086076ade835ef017918a836e8ced",
+      "observation": "青年弯腰双手把岔路踏块放进踏石小径中间，朋友抱着另一块踏块等待，金色幕布与木台在背景。",
+      "physical_evidence": "弯腰双手触踏块、双脚落地，朋友双手抱踏块站稳，踏石逐块平放草地。"
+    },
+    {
+      "page": 6,
+      "sha256": "1f752459a6db76b23e23ec7c2f69538b62ed5b70165c2b8ed80223b641c5d2f5",
+      "observation": "空白翻页架旁青年抱厚讲稿站着讲，朋友与马尾听众坐矮凳低头沉默，冷场可见。",
+      "physical_evidence": "翻页架三腿落地，青年双手抱讲稿，两位听众坐面与双脚支撑正常。"
+    },
+    {
+      "page": 7,
+      "sha256": "8cc1b794ab2ecdcb3ed9d33ef3ad474113d3a3208a1949fe1ae1a10555a23cd9",
+      "observation": "青年坐到同高矮凳上倾听，讲稿放在脚边草地，朋友双手张开讲述，马尾听众转头倾听。",
+      "physical_evidence": "三人矮凳腿与双脚落地，手势与视线指向讲述者，讲稿平放草地。"
+    },
+    {
+      "page": 8,
+      "sha256": "6c92ca8c9c2c160d71048dcd47a8cef252b6bab36b459b56504c76ddcf7b7d62",
+      "observation": "长椅上深蓝书合着，青年双手把金色书签带放回书封，朋友在旁看着，归还借句与边界可见。",
+      "physical_evidence": "长椅四腿落地、书平放椅面，双手捏书签带两端，两人双脚踩草地。"
+    },
+    {
+      "page": 9,
+      "sha256": "d8e315924ab4d84ff50d888d234c9333468ffd5017d851859f9fccad44f0383b",
+      "observation": "独立小台上青年一手轻抬平静讲述自己的结尾，朋友与马尾听众坐矮凳抬头倾听，踏石连成完整一串通向小台。",
+      "physical_evidence": "双脚踩稳小台，听众坐面与双脚支撑正常，踏石逐块平放无空缺。"
+    }
+  ],
+  "transitions": [
+    {
+      "from": 1,
+      "to": 2,
+      "observation": "借句失效转被追问：从张臂念结尾到朋友举手问中间，踏石空缺显形。"
+    },
+    {
+      "from": 2,
+      "to": 3,
+      "observation": "追问转初步判断：蹲看空草地，缺的不是金句而是选择与代价。"
+    },
+    {
+      "from": 3,
+      "to": 4,
+      "observation": "判断转拆结构：从踏石空缺到画面墙逐段贴胶带标记作用。"
+    },
+    {
+      "from": 4,
+      "to": 5,
+      "observation": "拆结构转补中间：岔路踏块被放进小径，困惑选择结尾关系可见。"
+    },
+    {
+      "from": 5,
+      "to": 6,
+      "observation": "结构转自己的证据：回到分享圈满屏道理换来冷场。"
+    },
+    {
+      "from": 6,
+      "to": 7,
+      "observation": "冷场转改问法：放下讲稿坐同高，朋友开始讲述。"
+    },
+    {
+      "from": 7,
+      "to": 8,
+      "observation": "自己的过程转借鉴边界：金色书签带归还深蓝书，不抄独特表达。"
+    },
+    {
+      "from": 8,
+      "to": 9,
+      "observation": "边界转自有结尾：小台平静讲述，踏石连串，中间不再空缺。"
+    }
+  ],
+  "criteria": {
+    "depth": {
+      "status": "passed",
+      "evidence": "借句失效、拆每段作用、自己冷场与改问法证据、归还借句边界在正文和画面均可见。"
+    },
+    "hook": {
+      "status": "passed",
+      "evidence": "首图低木台张臂念借句与朋友抱臂困惑同框，漂亮结尾像喊口号矛盾具体。"
+    },
+    "payoff": {
+      "status": "passed",
+      "evidence": "末页自己的结尾安静不是没话说、是问题问太大了，由第6-7页证据支撑，踏石连串兑现中间补齐。"
+    },
+    "anatomy": {
+      "status": "passed",
+      "evidence": "逐页脸手正常，无多手多指，头胸骨盆膝脚方向一致，蹲坐站支撑合理。"
+    },
+    "physical": {
+      "status": "passed",
+      "evidence": "木台、踏石、梯凳、翻页架、矮凳、长椅与书的支撑接触均合理，无悬空穿模。"
+    },
+    "continuity": {
+      "status": "passed",
+      "evidence": "青绿开襟青年全篇一致，锈红朋友与浅蓝马尾听众形象一致，踏石由空缺到连串、金色幕布与深蓝书贯穿借还线。"
+    },
+    "typography": {
+      "status": "passed",
+      "evidence": "9页文案逐字无误，横图整幅适配未裁切关键物，无内部人物名，底图无伪字。"
+    },
+    "novelty": {
+      "status": "passed",
+      "evidence": "露天排演区低木台踏石、画面墙贴胶带、分享圈冷场与独立小台载体与最近5期不同。"
+    }
+  },
+  "defects": [
+    {
+      "id": "D1",
+      "page": 2,
+      "description": "木台边出现背包与一摞书、背景有长椅折椅。",
+      "status": "closed",
+      "resolution": "实看为排演区背景物品、落地合理且不干扰踏石空缺主线，保留并记录。"
+    },
+    {
+      "id": "D2",
+      "page": 5,
+      "description": "岔路图案一端带餐叉状分叉。",
+      "status": "closed",
+      "resolution": "实看为踏块上一致的岔路符号母题、分叉方向仍可读，非物理错误，保留并记录。"
+    },
+    {
+      "id": "D3",
+      "page": 8,
+      "description": "金色书签带动作也可读作从书封上拿起。",
+      "status": "closed",
+      "resolution": "双手捏带、带尾落在书封，配合文案归还借句语义成立，定性非硬伤。"
+    },
+    {
+      "id": "D4",
+      "page": 1,
+      "description": "横图整幅适配上下留白较多。",
+      "status": "closed",
+      "resolution": "人物木台幕布完整未裁切，定性非硬伤。"
+    }
+  ],
+  "platform_preview": "pending",
+  "music_audition": "pending",
+  "published": false
+}

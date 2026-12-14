@@ -1,0 +1,422 @@
+{
+  "id": "HXM-CLOUD-MAO-DOT-072",
+  "title": "同一个优点，为什么换个任务就成了阻力",
+  "source_topic_id": "MAO-DOT-072",
+  "status": "draft",
+  "editorial": {
+    "topic_key": "MAO-DOT-072",
+    "reader_problem": "把性格与做法一概标为优点，忽略任务条件",
+    "central_claim": "优缺点应放回具体目标与关系判断，不用固定标签指导所有场合",
+    "mechanism": "同一份精细在两个任务里作用相反：帆船模型展陈要人停下来看，精细打磨是价值；市集开场前临时导向牌要在岔路口一眼指清方向，继续描花边挤占可读与立牌时间。特质本身没变，变的是任务目标、使用关系与先后次序；先大箭头恢复可用、推稳测试守住安全，正式牌换上后精细回到它的位置。",
+    "transfer": "夸人细致、果断、谨慎或批评人太慢、太冲时，先补任务与条件：这个特质在当前目标下帮了什么、挡了什么、排在什么后面，再决定保留、调序还是换做法。",
+    "boundary": "涉及安全绝不以赶时间为由降低必要标准：临时牌可以先不精致，但支架必须稳、不挡通道并经推稳测试；精细也不是缺点，正式件与展陈件仍需要它。",
+    "content_positioning": {
+      "primary_pillar": "阅读与经典启发",
+      "secondary_pillars": [
+        "工作方法",
+        "自我认识"
+      ],
+      "growth_problem": "把性格与做法一概标为优点，忽略任务条件。",
+      "reader_change": "从给特质贴固定标签，转到放回具体任务与条件判断其作用与次序。",
+      "positive_value_evidence": "第2页展陈精细有价值、第3页临时牌可读失败、第4页调序、第6页岔路验证、第7页安全边界、第9页正式牌与补条件兑现。"
+    },
+    "tag_selection": [
+      {
+        "tag": "毛选",
+        "evidence": "第8页《矛盾论》第三部分意译"
+      },
+      {
+        "tag": "矛盾论",
+        "evidence": "具体分析具体关系"
+      },
+      {
+        "tag": "工作方法",
+        "evidence": "临时标识先可读、正式件再精修"
+      }
+    ]
+  },
+  "scenes": [
+    {
+      "id": "A",
+      "types": "露天手作市集岔路口导向区",
+      "world": "草地与浅色碎石岔路，路口一侧木工作台，远处米白市集棚顶，干地面无水面。"
+    },
+    {
+      "id": "B",
+      "types": "帆船模型展陈棚",
+      "world": "米白棚下浅木展台，木质帆船模型立在木支架上，背景整齐展架。"
+    },
+    {
+      "id": "C",
+      "types": "岔路口户外工作台",
+      "world": "浅木工作台、笔筒、浅木导向牌，背景草地与棚顶一角。"
+    }
+  ],
+  "props": [
+    {
+      "id": "partner",
+      "identity": "同伴：黑色短发、浅蓝衬衫、深灰长裤，短身卡通"
+    },
+    {
+      "id": "boat_model",
+      "identity": "木质帆船模型：棕色船身、米白三角帆、浅木支架"
+    },
+    {
+      "id": "temp_sign",
+      "identity": "浅木临时导向牌：繁复花边、中央小深青箭头"
+    },
+    {
+      "id": "big_sign",
+      "identity": "浅木临时导向牌：无花边、中央粗大深青右箭头、木桩支架"
+    },
+    {
+      "id": "formal_sign",
+      "identity": "浅木正式导向牌：整齐细边框、中央粗大深青右箭头、木桩支架"
+    },
+    {
+      "id": "fine_brush",
+      "identity": "细描笔"
+    },
+    {
+      "id": "thick_marker",
+      "identity": "粗头深青记号笔"
+    },
+    {
+      "id": "stake",
+      "identity": "浅木木桩"
+    },
+    {
+      "id": "source_book",
+      "identity": "无字深青色书"
+    }
+  ],
+  "pages": [
+    {
+      "page": 1,
+      "lines": [
+        "市集马上开场，",
+        "我还在给临时牌描花边。"
+      ],
+      "scene_id": "A",
+      "scene": "露天手作市集岔路口：赭黄卫衣主角站在浅木工作台前俯身用细描笔给浅木临时导向牌描繁复花边，牌面中央只有一个小深青箭头；同伴黑色短发浅蓝衬衫站在台侧双手扶着一根浅木木桩，扭头望向碎石岔路与远处米白棚顶，表情着急。恰好两个人、一块牌、一支细描笔、一根木桩、无文字无数字。",
+      "reader_gain": "钩子：开场在即却还在描花边，具体代价同屏可见。",
+      "next_reason": "这份精细不是一直被夸吗？",
+      "deletion_cost": "删掉失去具体问题与钩子。",
+      "protagonist_visible": true,
+      "props": [
+        "partner",
+        "temp_sign",
+        "fine_brush",
+        "stake"
+      ]
+    },
+    {
+      "page": 2,
+      "lines": [
+        "做展示模型时，",
+        "精细让人愿意停下来看。"
+      ],
+      "scene_id": "B",
+      "scene": "帆船模型展陈棚内：赭黄卫衣主角站在浅木展台前，一手扶住木质帆船模型的浅木支架、一手拿软布擦拭棕色船身，米白三角帆完整；同伴站在展台另一侧竖起大拇指微笑看着模型。恰好两个人、一艘帆船模型、一块软布、无文字无数字。",
+      "reader_gain": "实质收获一：精细在展陈任务里真实有价值，不是假优点。",
+      "next_reason": "换到临时导向牌还成立吗？",
+      "deletion_cost": "删掉会把精细误写成纯缺点，失去翻转前提。",
+      "protagonist_visible": true,
+      "props": [
+        "partner",
+        "boat_model"
+      ]
+    },
+    {
+      "page": 3,
+      "lines": [
+        "可临时导向牌先要的，",
+        "是一眼看清往哪走。"
+      ],
+      "scene_id": "A",
+      "scene": "市集碎石岔路口：赭黄卫衣主角双手举着描满花边、中央小深青箭头的浅木临时导向牌站在路口一侧；同伴站在几步外的岔路中间眯眼摊手，仍分不清方向。恰好两个人、一块临时牌、无文字无数字。",
+      "reader_gain": "实质收获二：临时标识的首要标准是远距离可读，花边小箭头当场失效。",
+      "next_reason": "那精细就该被丢掉吗？",
+      "deletion_cost": "删掉失去任务条件改变的证据。",
+      "protagonist_visible": true,
+      "props": [
+        "partner",
+        "temp_sign"
+      ]
+    },
+    {
+      "page": 4,
+      "lines": [
+        "精细没有消失，",
+        "只是排在了可读后面。"
+      ],
+      "scene_id": "C",
+      "scene": "岔路口户外工作台前：赭黄卫衣主角一手把细描笔放回笔筒、一手拿起粗头深青记号笔，花边临时牌平放在台面上；同伴站在一旁点头。恰好两个人、一块临时牌、一支细描笔、一支粗记号笔、一个笔筒、无文字无数字。",
+      "reader_gain": "中段转折：不否定特质，只按任务调先后次序。",
+      "next_reason": "调序之后先做什么？",
+      "deletion_cost": "删掉失去核心判断的形成一步。",
+      "protagonist_visible": true,
+      "props": [
+        "partner",
+        "temp_sign",
+        "fine_brush",
+        "thick_marker"
+      ]
+    },
+    {
+      "page": 5,
+      "lines": [
+        "先把箭头做大，",
+        "把方向说清。"
+      ],
+      "scene_id": "C",
+      "scene": "户外工作台前近景：赭黄卫衣主角俯身用粗头深青记号笔在无花边浅木牌中央画一个粗大深青右箭头，另一手按住牌角；同伴双手扶住牌的另一边保持稳定。恰好两个人、一块牌、一支粗记号笔、无文字无数字。",
+      "reader_gain": "给出可执行做法：大箭头粗线条先恢复可用。",
+      "next_reason": "立到岔路口真的管用吗？",
+      "deletion_cost": "删掉失去从判断到行动的落地。",
+      "protagonist_visible": true,
+      "props": [
+        "partner",
+        "big_sign",
+        "thick_marker"
+      ]
+    },
+    {
+      "page": 6,
+      "lines": [
+        "退到岔路口再看，",
+        "方向一眼就对上了。"
+      ],
+      "scene_id": "A",
+      "scene": "市集碎石岔路口全景：粗大深青右箭头的浅木导向牌已立在木桩上位于路口右侧草地边；同伴沿右侧小路走出几步回头竖大拇指，赭黄卫衣主角站在牌旁望向同伴微笑。恰好两个人、一块导向牌、一根木桩、无文字无数字。",
+      "reader_gain": "现场验证：退到使用者位置，方向一眼可读。",
+      "next_reason": "赶时间是不是什么都能省？",
+      "deletion_cost": "删掉失去做法有效的证据。",
+      "protagonist_visible": true,
+      "props": [
+        "partner",
+        "big_sign",
+        "stake"
+      ]
+    },
+    {
+      "page": 7,
+      "lines": [
+        "赶时间也不能省的，",
+        "是牌子稳不稳、挡不挡路。"
+      ],
+      "scene_id": "A",
+      "scene": "岔路口导向牌旁：赭黄卫衣主角双脚分开站稳、双手扶住导向牌上沿轻轻推测稳定性，牌立在草地边不挡碎石路；同伴蹲在木桩旁一手扶桩基检查。恰好两个人、一块导向牌、一根木桩、无文字无数字。",
+      "reader_gain": "边界：可省装饰不可省安全，支架稳与不挡通道必须核。",
+      "next_reason": "那精细以后还用不用？",
+      "deletion_cost": "删掉会把先可用误读成降低必要标准。",
+      "protagonist_visible": true,
+      "props": [
+        "partner",
+        "big_sign",
+        "stake"
+      ]
+    },
+    {
+      "page": 8,
+      "lines": [
+        "《矛盾论》提醒我：",
+        "先看具体关系，再下判断。"
+      ],
+      "scene_id": "C",
+      "scene": "户外工作台旁：赭黄卫衣主角坐在浅木木箱上双手捧一本无字深青色书向同伴讲述，同伴站在对面倾听点头，背景是已立好的大箭头导向牌一角与草地。恰好两个人、一本书、一块导向牌、无文字无数字。",
+      "reader_gain": "来源意译：具体分析具体关系，不给特质下脱离条件的判决。",
+      "next_reason": "正式牌换上后精细去哪？",
+      "deletion_cost": "删掉失去原著依据与意译定位。",
+      "protagonist_visible": true,
+      "props": [
+        "partner",
+        "source_book",
+        "big_sign"
+      ]
+    },
+    {
+      "page": 9,
+      "lines": [
+        "正式牌换上，精细回来了。",
+        "夸特质时补一句：",
+        "在什么任务、什么条件下。"
+      ],
+      "scene_id": "A",
+      "scene": "市集岔路口：整齐细边框、粗大深青右箭头的浅木正式导向牌立在木桩上，赭黄卫衣主角一手扶牌边微笑看向同伴；同伴把描满花边的旧临时牌抱在身侧，远处米白市集棚顶与草地。恰好两个人、一块正式牌、一块旧临时牌、无文字无数字。",
+      "reader_gain": "兑现：精细回到正式件位置，并给出可带走的补条件句式。",
+      "next_reason": "末页使用价值：评价特质先补任务与条件。",
+      "deletion_cost": "删掉失去结尾兑现与迁移句。",
+      "protagonist_visible": true,
+      "props": [
+        "partner",
+        "formal_sign",
+        "temp_sign"
+      ]
+    }
+  ],
+  "story_review": {
+    "status": "passed",
+    "manual_read": true,
+    "hook_candidates": [
+      {
+        "id": "A",
+        "lines": [
+          "市集马上开场，",
+          "我还在给临时牌描花边。"
+        ],
+        "why": "事件型：开场在即还在描花边，代价与动作同屏，不剧透调序解法。"
+      },
+      {
+        "id": "B",
+        "lines": [
+          "最被夸的精细，",
+          "今天差点耽误了指路。"
+        ],
+        "why": "反常型：有张力但先给结论，首图事件不如A具体。"
+      },
+      {
+        "id": "C",
+        "lines": [
+          "优点也要看任务，",
+          "临时牌先要一眼看清。"
+        ],
+        "why": "判断先行：可用但把答案说完，后续证据张力弱。"
+      }
+    ],
+    "selected_hook_id": "A",
+    "beats": [
+      {
+        "page": 1,
+        "reader_gain": "钩子：开场在即却还在描花边，具体代价同屏可见。",
+        "next_reason": "这份精细不是一直被夸吗？",
+        "deletion_cost": "删掉失去具体问题与钩子。"
+      },
+      {
+        "page": 2,
+        "reader_gain": "实质收获一：精细在展陈任务里真实有价值，不是假优点。",
+        "next_reason": "换到临时导向牌还成立吗？",
+        "deletion_cost": "删掉会把精细误写成纯缺点，失去翻转前提。"
+      },
+      {
+        "page": 3,
+        "reader_gain": "实质收获二：临时标识的首要标准是远距离可读，花边小箭头当场失效。",
+        "next_reason": "那精细就该被丢掉吗？",
+        "deletion_cost": "删掉失去任务条件改变的证据。"
+      },
+      {
+        "page": 4,
+        "reader_gain": "中段转折：不否定特质，只按任务调先后次序。",
+        "next_reason": "调序之后先做什么？",
+        "deletion_cost": "删掉失去核心判断的形成一步。"
+      },
+      {
+        "page": 5,
+        "reader_gain": "给出可执行做法：大箭头粗线条先恢复可用。",
+        "next_reason": "立到岔路口真的管用吗？",
+        "deletion_cost": "删掉失去从判断到行动的落地。"
+      },
+      {
+        "page": 6,
+        "reader_gain": "现场验证：退到使用者位置，方向一眼可读。",
+        "next_reason": "赶时间是不是什么都能省？",
+        "deletion_cost": "删掉失去做法有效的证据。"
+      },
+      {
+        "page": 7,
+        "reader_gain": "边界：可省装饰不可省安全，支架稳与不挡通道必须核。",
+        "next_reason": "那精细以后还用不用？",
+        "deletion_cost": "删掉会把先可用误读成降低必要标准。"
+      },
+      {
+        "page": 8,
+        "reader_gain": "来源意译：具体分析具体关系，不给特质下脱离条件的判决。",
+        "next_reason": "正式牌换上后精细去哪？",
+        "deletion_cost": "删掉失去原著依据与意译定位。"
+      },
+      {
+        "page": 9,
+        "reader_gain": "兑现：精细回到正式件位置，并给出可带走的补条件句式。",
+        "next_reason": "末页使用价值：评价特质先补任务与条件。",
+        "deletion_cost": "删掉失去结尾兑现与迁移句。"
+      }
+    ],
+    "depth_review": {
+      "default_belief": "一种性格或做法被标为优点，就在所有任务里都该多用；出问题时又反过来把它整体否定。",
+      "mechanism": "特质的作用取决于它与任务目标、使用关系和先后次序的组合：展陈要停留观看，精细增值；临时导向要远距离一眼可读，继续精修挤占可读与立牌时间。判断对象应是特质在具体关系中的作用，不是特质标签本身。",
+      "evidence_chain": [
+        {
+          "pages": [
+            2,
+            3
+          ],
+          "observation": "帆船模型精细打磨引人停留；同一份精细做成花边小箭头临时牌，同伴在岔路口眯眼摊手分不清方向。",
+          "inference": "特质未变，任务目标与使用距离变了，作用随之翻转。"
+        },
+        {
+          "pages": [
+            5,
+            6
+          ],
+          "observation": "改粗大箭头立牌后，同伴退到岔路口沿右路走并回头确认。",
+          "inference": "把可读排在装饰前面，临时标识先恢复可用。"
+        },
+        {
+          "pages": [
+            7,
+            9
+          ],
+          "observation": "推稳测试与不挡路未省；正式牌换上后整齐边框与大箭头并存。",
+          "inference": "调序不等于降安全标准，精细在正式件中重新成为价值。"
+        }
+      ],
+      "transfer_test": {
+        "different_context": "夸同事果断或批评同事太慢。",
+        "application": "先补任务与条件：抢窗口期果断帮了什么、需要核对风险时又挡了什么，再决定保留、调序还是换做法。"
+      },
+      "boundary": "安全必要标准不因赶时间降低；精细本身不是缺点；临时方案须标明临时性并在正式件替换时补回质量。"
+    },
+    "page_budget": {
+      "page_count": 9,
+      "why_this_length": "钩子、展陈价值、可读失败、调序、做大箭头、岔路验证、安全边界、来源、正式牌兑现各一页，共9页讲透。",
+      "merge_check": "并第5、6页会混做法与验证证据；并第7页入第6页会弱化安全边界；第9页合并正式牌回归与补条件句式，未再拆第10页。",
+      "expansion_check": "再扩只会重复描花边或立牌动作，不增加新认识。"
+    }
+  },
+  "published": false,
+  "visual_world": {
+    "world_key": "outdoor_handcraft_market_sailboat_model_booth_fork_temporary_wayfinding_signs",
+    "event_key": "meticulous_polish_valued_in_exhibit_blocks_temporary_sign_readability_reorder_big_arrow_safety_test_formal_sign",
+    "primary_setting": "露天手作市集：帆船模型展陈棚里精细打磨引人停留，岔路口临时导向牌却因花边小箭头看不清；放下细描笔改粗大箭头、退远验证、推稳测试，正式牌换上后精细回归",
+    "core_props": [
+      "木质帆船模型",
+      "花边小箭头临时牌",
+      "粗大深青箭头导向牌",
+      "木桩",
+      "细描笔与粗记号笔",
+      "整齐边框正式牌"
+    ],
+    "composition_signatures": [
+      "工作台前描花边同伴扶桩望岔路",
+      "展台擦船身同伴竖拇指",
+      "举花边牌同伴岔路眯眼摊手",
+      "放回细笔拿起粗笔",
+      "俯身画粗大箭头同伴扶牌",
+      "立牌后同伴沿右路回头确认",
+      "双手推测牌稳同伴蹲查桩基",
+      "坐木箱捧深青书讲述",
+      "扶正式牌同伴抱旧临时牌"
+    ]
+  },
+  "series_id": "HXM-MAO-CARTOON-V1",
+  "character_id": "CHAR-XIAOHE-CARTOON-V1",
+  "narrative_mode": "multi_scene_explanatory_visual_metaphors",
+  "primary_source": {
+    "id": "S03",
+    "title": "矛盾论",
+    "url": "https://www.marxists.org/chinese/maozedong/marxist.org-chinese-mao-193708.htm",
+    "volume": 1,
+    "date": "1937-08",
+    "locator": "第三部分：矛盾的特殊关系"
+  }
+}

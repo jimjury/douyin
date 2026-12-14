@@ -1,0 +1,106 @@
+{
+  "status": "passed",
+  "manifest_sha256": "2ee875c2fffbd14da4d3d577147b0edb75086931d3d9c39274ade91f6b17e894",
+  "pages": [
+    {
+      "page": 1,
+      "sha256": "179aa1fa37ccb108eb757bbebf2fcd207ff0680c7cc60ff0c5b68bfb550c4914",
+      "head_neck": "头和颈随胸对着桌面微低。",
+      "shoulders_arms": "双肩自然前倾，左右手腕落各自膝。",
+      "torso_pelvis": "髋坐软垫，躯干俯向打样台与腿同向。",
+      "knees_feet": "两膝正常弯曲，两鞋头略分开。",
+      "ground_support": "凳脚、桌腿、两鞋都有地面关系。",
+      "hand_object_contact": "不扶纸、不碰夹，两掌放自膝。",
+      "gaze_object_orientation": "视线向压平的纸牌和灰板而非镜头。"
+    },
+    {
+      "page": 2,
+      "sha256": "23b908302d928dd3aa746846cb007d639df26dc47d647fca247ebe8481b49cf9",
+      "head_neck": "静物或说明图没有人体，该项不适用。",
+      "shoulders_arms": "静物或说明图没有人体，该项不适用。",
+      "torso_pelvis": "静物或说明图没有人体，该项不适用。",
+      "knees_feet": "静物或说明图没有人体，该项不适用。",
+      "ground_support": "两格各自有同一托板和圆桌支持。",
+      "hand_object_contact": "无人手；每格各只有一只红夹。",
+      "gaze_object_orientation": "说明格上下顺序，不把它当第一次运行。"
+    },
+    {
+      "page": 3,
+      "sha256": "537afb2c447dc591d6f90b2da1905cdfe23b9520a05ce1056799202dfc71ea61",
+      "head_neck": "仅有局部手腕特写，此处不入画。",
+      "shoulders_arms": "左右赭黄袖在照片边外入镜，腕指方向对应。",
+      "torso_pelvis": "仅有局部手腕特写，此处不入画。",
+      "knees_feet": "仅有局部手腕特写，此处不入画。",
+      "ground_support": "照片由两边手持，没有透入桌或飘。",
+      "hand_object_contact": "双拇指各压各自白边，没盖住照片的红夹。",
+      "gaze_object_orientation": "灰板、折纸、夹都在照片内部并可分辨。"
+    },
+    {
+      "page": 4,
+      "sha256": "a5c55d7972c989352bc992bfe7bcdd294eff3c9c057f25ff73953fb3916e4da7",
+      "head_neck": "静物或说明图没有人体，该项不适用。",
+      "shoulders_arms": "静物或说明图没有人体，该项不适用。",
+      "torso_pelvis": "静物或说明图没有人体，该项不适用。",
+      "knees_feet": "静物或说明图没有人体，该项不适用。",
+      "ground_support": "左折纸和红夹压住灰板，右边虚线不要求实体。",
+      "hand_object_contact": "无手，实际夹子未接触纸牌。",
+      "gaze_object_orientation": "右侧用不同画法表示待核而不是已演成。"
+    },
+    {
+      "page": 5,
+      "sha256": "d24b862fe881c97c6d8d5c8f97f302c034631d8241dbed8c5be9b5d4dd863a0a",
+      "head_neck": "仅有局部手腕特写，此处不入画。",
+      "shoulders_arms": "腕一左一下，一右上按拿法接袖。",
+      "torso_pelvis": "仅有局部手腕特写，此处不入画。",
+      "knees_feet": "仅有局部手腕特写，此处不入画。",
+      "ground_support": "灰板落圆桌，手不是纸牌唯一垫脚。",
+      "hand_object_contact": "左掌稳纸缘，右捏银环，红夹咬住单个折边。",
+      "gaze_object_orientation": "动作目标是接触处，而非凭空夹住。"
+    },
+    {
+      "page": 6,
+      "sha256": "b2fb6442c04a3fe59219f89e5cce2639407a0869340b00de11828ffff50a4b75",
+      "head_neck": "静物或说明图没有人体，该项不适用。",
+      "shoulders_arms": "静物或说明图没有人体，该项不适用。",
+      "torso_pelvis": "静物或说明图没有人体，该项不适用。",
+      "knees_feet": "静物或说明图没有人体，该项不适用。",
+      "ground_support": "桌三支柱接地，板、牌和夹分别有相邻接触。",
+      "hand_object_contact": "无人手或支杆暗撑，单夹只咬纸。",
+      "gaze_object_orientation": "从前侧可辨立面、侧面和低折口。"
+    },
+    {
+      "page": 7,
+      "sha256": "ce571abce14d242869dc09a9972cb061f10af7f8886ff244f3c16d6ce074ae3f",
+      "head_neck": "静物或说明图没有人体，该项不适用。",
+      "shoulders_arms": "静物或说明图没有人体，该项不适用。",
+      "torso_pelvis": "静物或说明图没有人体，该项不适用。",
+      "knees_feet": "静物或说明图没有人体，该项不适用。",
+      "ground_support": "纸边与圆镇的接触影说明都在桌上。",
+      "hand_object_contact": "无人手；右下照片单夹、不误读多只。",
+      "gaze_object_orientation": "左上是平纸与没接触的夹，右下是已夹立形。"
+    },
+    {
+      "page": 8,
+      "sha256": "dacde1d49e5f858350c40689bc3ccff227937503e150ed3ac2596dc1bdd56a16",
+      "head_neck": "静物或说明图没有人体，该项不适用。",
+      "shoulders_arms": "静物或说明图没有人体，该项不适用。",
+      "torso_pelvis": "静物或说明图没有人体，该项不适用。",
+      "knees_feet": "静物或说明图没有人体，该项不适用。",
+      "ground_support": "布与台下垂处有受托段，书底贴布。",
+      "hand_object_contact": "无手、印章、红夹和可读伪原文。",
+      "gaze_object_orientation": "画面不像现实文献扫描。"
+    },
+    {
+      "page": 9,
+      "sha256": "50f2aa30e31fce7377ff556acd656e5ad2e36855f606416040252765d0eb31b8",
+      "head_neck": "静物或说明图没有人体，该项不适用。",
+      "shoulders_arms": "静物或说明图没有人体，该项不适用。",
+      "torso_pelvis": "静物或说明图没有人体，该项不适用。",
+      "knees_feet": "静物或说明图没有人体，该项不适用。",
+      "ground_support": "三椅和小圆台脚各自着地。",
+      "hand_object_contact": "两资料都平放未发，无手。",
+      "gaze_object_orientation": "三空椅分组与唯一现存资料对应新场景。"
+    }
+  ],
+  "scope": "按当前最终PNG实际逐张查验；局部和静物明确标注。"
+}

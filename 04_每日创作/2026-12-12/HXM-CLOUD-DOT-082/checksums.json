@@ -1,0 +1,316 @@
+{
+  "status": "file_and_record_checks_passed",
+  "scope": "Evidence structure and hashes only; not automatic semantic/visual proof, platform or music approval",
+  "plan_sha256": "7c3bd8498c8cbe7741087a0f46d84e6ade33b8990752ca0e7bb3b006d5a66d7c",
+  "manifest_sha256": "7a3a1bed16523b15a7228394df5f764a375c20f4a22511fdda9e4b515f226d39",
+  "pages": [
+    {
+      "page": 1,
+      "file": "01.png",
+      "sha256": "6abd69cbee315782d790da38e1a41e9eb88115a2f667146d23756395f67ce8d6",
+      "raw_sha256": "fe980d0fa40e0308545abc6a03f94601c531d2e60feb53b9b9200494dbb0b711",
+      "artwork_bounds": [
+        95,
+        359,
+        896,
+        672
+      ],
+      "diagram": {
+        "title": "长度对照（厘米）",
+        "unit": "cm",
+        "shared_zero_px": 226,
+        "pixels_per_cm": 6,
+        "rows": [
+          {
+            "label": "原长",
+            "segments_cm": [
+              100
+            ]
+          },
+          {
+            "label": "最后",
+            "segments_cm": [
+              50,
+              25
+            ]
+          }
+        ]
+      },
+      "diagram_bounds": [
+        36,
+        1051,
+        1014,
+        270
+      ]
+    },
+    {
+      "page": 2,
+      "file": "02.png",
+      "sha256": "4820f1972bdb5a8abe6ed7bb71d9b4e968e44367346a3ef8494075c1f24fddc9",
+      "raw_sha256": "cd7b28e61e7888abf536de1b49cdd9b3900bc57803a942a6817b35821c6c6dec",
+      "artwork_bounds": [
+        95,
+        359,
+        896,
+        672
+      ],
+      "diagram": {
+        "title": "第一次从 100 开始",
+        "unit": "cm",
+        "shared_zero_px": 226,
+        "pixels_per_cm": 6,
+        "rows": [
+          {
+            "label": "原长",
+            "segments_cm": [
+              100
+            ]
+          },
+          {
+            "label": "减掉",
+            "segments_cm": [
+              50
+            ]
+          }
+        ]
+      },
+      "diagram_bounds": [
+        36,
+        1051,
+        1014,
+        270
+      ]
+    },
+    {
+      "page": 3,
+      "file": "03.png",
+      "sha256": "a10b3055c5047f9ac4be9c1b0ea54673b9d76351aa360d4b3be6731b6e080b7d",
+      "raw_sha256": "aefbf037a056e2cdeade8272072a0e918fa740c732cd1f34989cda7ab942c4b7",
+      "artwork_bounds": [
+        95,
+        359,
+        896,
+        672
+      ],
+      "diagram": {
+        "title": "减完，剩下的长度",
+        "unit": "cm",
+        "shared_zero_px": 226,
+        "pixels_per_cm": 6,
+        "rows": [
+          {
+            "label": "原长",
+            "segments_cm": [
+              100
+            ]
+          },
+          {
+            "label": "剩下",
+            "segments_cm": [
+              50
+            ]
+          }
+        ]
+      },
+      "diagram_bounds": [
+        36,
+        1051,
+        1014,
+        270
+      ]
+    },
+    {
+      "page": 4,
+      "file": "04.png",
+      "sha256": "1cc23c29130d99f3ba8cea17ceb1d587e8bbf0220b32311353316b0f414e13ae",
+      "raw_sha256": "4f3b353054537456a1ded6c8ccfb61a3d442bc523f3fcf838422963fd58a3654",
+      "artwork_bounds": [
+        95,
+        359,
+        896,
+        672
+      ],
+      "diagram": {
+        "title": "第二次从 50 开始",
+        "unit": "cm",
+        "shared_zero_px": 226,
+        "pixels_per_cm": 6,
+        "rows": [
+          {
+            "label": "现在",
+            "segments_cm": [
+              50
+            ]
+          },
+          {
+            "label": "加上",
+            "segments_cm": [
+              25
+            ]
+          }
+        ]
+      },
+      "diagram_bounds": [
+        36,
+        1051,
+        1014,
+        270
+      ]
+    },
+    {
+      "page": 5,
+      "file": "05.png",
+      "sha256": "2b8dd4f0922a6f5a0f10ef924b2bf1bfead142704e88a1ca5cbbc9dadbef5c3a",
+      "raw_sha256": "7324364f8a0143057cd30a038ff8d817eb56bc1ef59159ae9d889d8143ca0b92",
+      "artwork_bounds": [
+        95,
+        359,
+        896,
+        672
+      ],
+      "diagram": {
+        "title": "两条绳，从同一端比较",
+        "unit": "cm",
+        "shared_zero_px": 226,
+        "pixels_per_cm": 6,
+        "rows": [
+          {
+            "label": "原长",
+            "segments_cm": [
+              100
+            ]
+          },
+          {
+            "label": "最后",
+            "segments_cm": [
+              50,
+              25
+            ]
+          }
+        ]
+      },
+      "diagram_bounds": [
+        36,
+        1051,
+        1014,
+        270
+      ]
+    },
+    {
+      "page": 6,
+      "file": "06.png",
+      "sha256": "509f6fc3fc3435abe0ff52caa34416f27928bcf1cc417154047fd2b9e1bed774",
+      "raw_sha256": "1185a50f3e13c7ccb65f17407674f8be2056a560a70ec6a8b223e62045745e42",
+      "artwork_bounds": [
+        95,
+        359,
+        896,
+        672
+      ],
+      "diagram": {
+        "title": "从 50 加回 50",
+        "unit": "cm",
+        "shared_zero_px": 226,
+        "pixels_per_cm": 6,
+        "rows": [
+          {
+            "label": "现在",
+            "segments_cm": [
+              50
+            ]
+          },
+          {
+            "label": "回到",
+            "segments_cm": [
+              50,
+              50
+            ]
+          }
+        ]
+      },
+      "diagram_bounds": [
+        36,
+        1051,
+        1014,
+        270
+      ]
+    },
+    {
+      "page": 7,
+      "file": "07.png",
+      "sha256": "f69a1796b12bb8691950dcba8df95019a62656011eb5e9457e087fef95527c4a",
+      "raw_sha256": "65ef026c343ec30e3f7ed16ce04d1dc29ed5d4c20ec2dd9bdf790c0d85af97e7",
+      "artwork_bounds": [
+        95,
+        359,
+        896,
+        672
+      ],
+      "diagram": {
+        "title": "每一步，换一个起点",
+        "unit": "cm",
+        "shared_zero_px": 226,
+        "pixels_per_cm": 6,
+        "rows": [
+          {
+            "label": "先从",
+            "segments_cm": [
+              100
+            ]
+          },
+          {
+            "label": "再从",
+            "segments_cm": [
+              50
+            ]
+          }
+        ]
+      },
+      "diagram_bounds": [
+        36,
+        1051,
+        1014,
+        270
+      ]
+    },
+    {
+      "page": 8,
+      "file": "08.png",
+      "sha256": "bc07e715209c6d06896e8b0d41f812f427bb88cba3339ad7e78c48c41d3026d8",
+      "raw_sha256": "2d908e1cd5eb6d12b427de9af26352cf751b6f589f81f1fbb08cc15eb62d8805",
+      "artwork_bounds": [
+        95,
+        359,
+        896,
+        672
+      ],
+      "diagram": {
+        "title": "第二次的一半比第一次短",
+        "unit": "cm",
+        "shared_zero_px": 226,
+        "pixels_per_cm": 6,
+        "rows": [
+          {
+            "label": "一半",
+            "segments_cm": [
+              50
+            ]
+          },
+          {
+            "label": "一半",
+            "segments_cm": [
+              25
+            ]
+          }
+        ]
+      },
+      "diagram_bounds": [
+        36,
+        1051,
+        1014,
+        270
+      ]
+    }
+  ],
+  "published": false
+}

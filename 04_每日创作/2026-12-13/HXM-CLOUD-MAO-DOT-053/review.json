@@ -1,0 +1,154 @@
+{
+  "status": "passed",
+  "actual_images_viewed": true,
+  "reviewed_at_utc": "2026-12-13T09:51:47Z",
+  "plan_sha256": "c8f61240dece02a213010d2dfc1a60bcd81963d6ddadaf0f7dc2054e5c7a6115",
+  "manifest_sha256": "cd8085efef59995bb35413ee0de40c3067dba53b1577717f398f9f4c3d4b33c6",
+  "pages": [
+    {
+      "page": 1,
+      "sha256": "29d05c3a6f0c96c9e9decafe96e9cb54c2a338b74116d0df9b1e4be965fc2278",
+      "observation": "告示板一张无字通知纸、三只空折叠凳、折叠画架靠柱，皱眉发愁，无可读伪字；右侧材料架被画幅裁切只露四格、格内有一小盒一小杯。",
+      "physical_evidence": "头颈转向左侧空凳，一手轻触通知纸边、一手垂落，躯干骨盆朝观众，双脚平贴地面，视线落空凳方向。"
+    },
+    {
+      "page": 2,
+      "sha256": "95baa8dfecd6e81340d8b5d1deb13b1f15fa09215b3e3b3f474ddf7d567e5115",
+      "observation": "一手指告示板通知纸、一手摊向六格全空材料架，皱眉无奈；通知纸上有太阳波浪图形与横线色块，无可读文字。",
+      "physical_evidence": "头颈转向右侧通知纸，双手分工指认与摊开，躯干骨盆朝观众，双脚平贴地面，视线落通知纸。"
+    },
+    {
+      "page": 3,
+      "sha256": "c968766f7e59076d17f900b4a4f5c64cc35bafd26bf9d1bacc8b1dfdccbe335e",
+      "observation": "六格材料架上排一格空白画板、下排一格颜料盒配水杯、余四格空，手扶画板边，表情发愁。",
+      "physical_evidence": "头颈转向材料架，一手扶画板边缘、一手摊开，躯干朝观众偏右，双脚平贴地面，视线落画板。"
+    },
+    {
+      "page": 4,
+      "sha256": "469f70cc4c7a31b9715c48c2440db5950a33d86b98bab7bc27c3bcf92a9f7d05",
+      "observation": "三只空折叠凳排成一排、折叠画架靠棚柱未支起，低头失落，绝不微笑。",
+      "physical_evidence": "头颈微低转向空凳，双手垂落，躯干骨盆朝观众，双脚平贴地面，视线落空凳。"
+    },
+    {
+      "page": 5,
+      "sha256": "8d9b4fe6c3a9ea58a6644368de7930f1618e9458639b7e55decf751e979c534a",
+      "observation": "三块扁平踏石排向集结棚，一手指踏石、一手摊开，表情恍然；远处牌面只有三角形图形。",
+      "physical_evidence": "头颈转向右侧踏石，双臂分工指认与摊开，躯干骨盆朝观众，双脚平贴踏石旁草地，视线落踏石方向。"
+    },
+    {
+      "page": 6,
+      "sha256": "a43f348c0a0274f780fe9c9f786d5b62705993ef277daaacfcccf67d83b52b93",
+      "observation": "双手捧青绿盖颜料盒欲放入材料架，三块画板靠在架顶、下排一格颜料盒配水杯；架体只露下排三格，画板未入上格。",
+      "physical_evidence": "头颈低下看颜料盒，双手捧盒，躯干朝观众偏左，双脚平贴地面，视线落手中颜料盒。"
+    },
+    {
+      "page": 7,
+      "sha256": "16fe97e98e0910a8ad78902334441680afcf355d47a5746743ebe8bd5d13d7f5",
+      "observation": "六格全满：上排三画板、下排三颜料盒配水杯，一手持水杯欲放入、一手扶架边，微笑安心。",
+      "physical_evidence": "头颈转向材料架，一手持杯一手扶边，躯干朝观众，双脚平贴地面，视线落材料架。"
+    },
+    {
+      "page": 8,
+      "sha256": "4b9b64249299d37608878b88e4208e882078c7f456af6b97787a312e349019c6",
+      "observation": "细雨中一手撑深青雨伞、一手摊开，脚边敞口备用箱内一块画板与一只颜料盒，地面无积水。",
+      "physical_evidence": "头颈抬向雨幕，左手握伞柄、右手摊开，躯干骨盆朝观众，双脚平贴草地，视线落右上方雨幕。"
+    },
+    {
+      "page": 9,
+      "sha256": "0d8ae73162b13eca70cd7c32a71eb3e7815c038089b39bb114b7cd9d3e96b90a",
+      "observation": "坐圆凳双手捧无字深青书，书封朝观众、书页朝上向自己，身后告示板图形色块无可读字，背景杂物较多。",
+      "physical_evidence": "头颈微低看书，双手捧书两侧，躯干骨盆朝观众偏右，臀部落凳面、双脚平贴地面，视线落书页。"
+    },
+    {
+      "page": 10,
+      "sha256": "2fe8b42bbe1d6540550aaed16f19fde0eab1b4fa96a5b6ccca69ab7b2042574f",
+      "observation": "清晨草地三副画架夹画板、三只折叠凳就位，一手挥手一手提颜料盒，集结棚远景，明朗微笑。",
+      "physical_evidence": "头颈朝观众，右手高举挥手、左手提盒，躯干骨盆朝观众，双脚平贴草地，视线朝观众。"
+    }
+  ],
+  "transitions": [
+    {
+      "from": 1,
+      "to": 2,
+      "observation": "今晚贴通知转通知与空格同屏，发送不等于备齐。"
+    },
+    {
+      "from": 2,
+      "to": 3,
+      "observation": "空格转准备格零星材料，准备是一串事。"
+    },
+    {
+      "from": 3,
+      "to": 4,
+      "observation": "准备清单转空凳未支画架，只剩一晚有人放弃。"
+    },
+    {
+      "from": 4,
+      "to": 5,
+      "observation": "放弃代价转指踏石倒看，判断标准换成准备时长。"
+    },
+    {
+      "from": 5,
+      "to": 6,
+      "observation": "倒看转捧颜料盒入格，先列清单再定通知。"
+    },
+    {
+      "from": 6,
+      "to": 7,
+      "observation": "入格转六格备齐，提前告知有效。"
+    },
+    {
+      "from": 7,
+      "to": 8,
+      "observation": "备齐转雨中撑伞护备用箱，紧急变化边界。"
+    },
+    {
+      "from": 8,
+      "to": 9,
+      "observation": "边界转坐凳读书，来源归属。"
+    },
+    {
+      "from": 9,
+      "to": 10,
+      "observation": "意译转清晨集结远景，兑现首图。"
+    }
+  ],
+  "criteria": {
+    "depth": {
+      "status": "passed",
+      "evidence": "第2页通知与空格、第3页准备清单、第4页空凳、第5页倒看准备时间、第6至7页材料入格备齐、第8页紧急边界，证据支撑机制。"
+    },
+    "hook": {
+      "status": "passed",
+      "evidence": "第1页明早九点集合写生通知今晚才贴出来，前3页交付发送不等于备齐与准备清单。"
+    },
+    "payoff": {
+      "status": "passed",
+      "evidence": "第10页来不来得及先看对方要备多久，清晨按时集结兑现首图。"
+    },
+    "anatomy": {
+      "status": "passed",
+      "evidence": "逐页七项身体观察见mao_pose_review，无多肢扭身；第3页四格与调色盘、第4页四只凳已返修。"
+    },
+    "physical": {
+      "status": "passed",
+      "evidence": "双脚/凳面承重、手物接触、空格空凳、雨天无积水逐页实看，无悬浮穿模。"
+    },
+    "continuity": {
+      "status": "passed",
+      "evidence": "折叠凳第1、4、10页三只；六格材料架第2、3、7页一致（第1页裁切露四格、第6页只露下排三格画板靠架顶，为记录小偏差）；画板颜料盒水杯第3、6、7页延续；踏石第5、8页延续。"
+    },
+    "typography": {
+      "status": "passed",
+      "evidence": "final逐页文案与plan逐字一致，图内无可读伪字（通知纸图形横线色块）。"
+    },
+    "novelty": {
+      "status": "passed",
+      "evidence": "户外写生集结棚材料准备格载体避开近5期048至052，topic_review全库去重，与027、DOT-059机制区分。"
+    }
+  },
+  "defects": [],
+  "platform_preview": "pending",
+  "music_audition": "pending",
+  "published": false
+}

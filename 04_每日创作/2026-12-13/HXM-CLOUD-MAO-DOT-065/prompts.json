@@ -1,0 +1,250 @@
+{
+ "scope": "每页采用raw对应一条；runs图片用短标准名R001-pageXX.webp（第2页返修采用R002），original_return_filename记录工具原始返回长文件名对应关系。工具未返回model/seed/task_id/time，均记null。每页生图均真实传入毛选赭黄短身参考图。先关键样图1/2/6/10实看，第2页锤子挂墙与文案矛盾返修R002通过，再3/4/5与7/8/9；每批不超过4次。",
+ "pages": [
+  {
+   "page": 1,
+   "tool": "media.image_gen",
+   "model": null,
+   "seed": null,
+   "task_id": null,
+   "prompt": "近方形构图，暖白纸底，细腻彩铅手绘插画，柔和纸纹。第一张参考图是主角人物身份与画风参考：同一位约3到3.5头身的短身青年，C形额卷黑色短发、圆眼、圆脸带腮红，穿赭黄色无帽无口袋卫衣和米白内领、深青色卷边长裤、米白低帮帆布鞋带深青鞋头；严格保持脸、发型、比例和服装，不要变成高个子或儿童，不要背包。使用者甲是栗色低马尾、浅灰蓝衬衫、深灰长裤的短身卡通人物；使用者乙是黑色短卷发、米白上衣、深蓝长裤的短身卡通人物，两人与主角明显不同。人物全身入镜、双脚平贴地面、柔和落地阴影，手与物体真实接触，无悬浮物。画面中绝对不要出现任何文字、字母、数字、问号或水印，夹板全部无字，只有抽象圆点横线。街区共享维修角：赭黄卫衣主角抱无字夹板站在浅木洞洞板工具墙旁，两个使用者正把锤子和扳手挂回墙上对应轮廓格，工具墙整齐满格，两人偷瞄主角。恰好三个人、一面工具墙、锤子扳手各一、无文字无数字。",
+   "input_refs": [
+    {
+     "path": "09_系列/毛选解读_卡通青年/02_资产/人物/CHAR-XIAOHE-CARTOON-V1/reference.png",
+     "sha256": "ef04419f6c26081269bc72eb954b0fd40f24e4783cbc42e46c7b3e7d9794381f"
+    }
+   ],
+   "output_path": "raw/01.png",
+   "output_sha256": "0f23b7434ed550151268037c1d87a5c7b9385610aaeceb34f6d08ea820e1672d",
+   "time": null,
+   "attempt": "R001",
+   "adopted": true,
+   "runs_file": "runs/R001-page01.webp",
+   "original_return_filename": "media-generation-3-3-5-c-0-db5bfc58-8094-4b47-8e57-34cd883db956.webp",
+   "protagonist_visible": true
+  },
+  {
+   "page": 2,
+   "tool": "media.image_gen",
+   "model": null,
+   "seed": null,
+   "task_id": null,
+   "prompt": "近方形构图，暖白纸底，细腻彩铅手绘插画，柔和纸纹。第一张参考图是主角人物身份与画风参考：同一位约3到3.5头身的短身青年，C形额卷黑色短发、圆眼、圆脸带腮红，穿赭黄色无帽无口袋卫衣和米白内领、深青色卷边长裤、米白低帮帆布鞋带深青鞋头；严格保持脸、发型、比例和服装，不要变成高个子或儿童，不要背包。人物全身入镜、双脚真实支撑地面、柔和落地阴影，手与物体真实接触，无悬浮物。画面中绝对不要出现任何文字、字母、数字、问号或水印。维修角浅木洞洞板工具墙：墙上有一个醒目的空锤子轮廓描线格，格子里什么都没有，整个画面里绝对不要出现任何锤子；墙上只有扳手和螺丝刀几件工具、多个空挂钩。赭黄卫衣主角蹲在敞口深青工具箱旁一手扶箱沿一手翻找，表情困惑，箱里只有螺丝刀和扳手。恰好一个人、一面工具墙、一个工具箱、无锤子、无文字无数字。",
+   "input_refs": [
+    {
+     "path": "09_系列/毛选解读_卡通青年/02_资产/人物/CHAR-XIAOHE-CARTOON-V1/reference.png",
+     "sha256": "ef04419f6c26081269bc72eb954b0fd40f24e4783cbc42e46c7b3e7d9794381f"
+    }
+   ],
+   "output_path": "raw/02.png",
+   "output_sha256": "4c0781c29839159d41458a4f7e6a962dac3bd66e0aa6128a945068c688bc9c83",
+   "time": null,
+   "attempt": "R002",
+   "adopted": true,
+   "runs_file": "runs/R002-page02.webp",
+   "original_return_filename": "media-generation-3-3-5-c-0-e2d2bfff-ab10-4192-b557-7de5101a2fa6.webp",
+   "protagonist_visible": true
+  },
+  {
+   "page": 3,
+   "tool": "media.image_gen",
+   "model": null,
+   "seed": null,
+   "task_id": null,
+   "prompt": "近方形构图，暖白纸底，细腻彩铅手绘插画，柔和纸纹。第一张参考图是主角人物身份与画风参考：同一位约3到3.5头身的短身青年，C形额卷黑色短发、圆眼、圆脸带腮红，穿赭黄色无帽无口袋卫衣和米白内领、深青色卷边长裤、米白低帮帆布鞋带深青鞋头；严格保持脸、发型、比例和服装，不要变成高个子或儿童，不要背包。使用者甲是栗色低马尾、浅灰蓝衬衫、深灰长裤的短身卡通人物；使用者乙是黑色短卷发、米白上衣、深蓝长裤的短身卡通人物。人物全身入镜、双脚平贴地面、柔和落地阴影，手与物体真实接触，无悬浮物。画面中绝对不要出现任何文字、字母、数字、问号或水印。维修角：赭黄卫衣主角站在浅木洞洞板工具墙前，一手指向自己的胸口、一手示意身后两个正认真把扳手和螺丝刀挂回墙的使用者。恰好三个人、一面工具墙、无文字无数字。",
+   "input_refs": [
+    {
+     "path": "09_系列/毛选解读_卡通青年/02_资产/人物/CHAR-XIAOHE-CARTOON-V1/reference.png",
+     "sha256": "ef04419f6c26081269bc72eb954b0fd40f24e4783cbc42e46c7b3e7d9794381f"
+    }
+   ],
+   "output_path": "raw/03.png",
+   "output_sha256": "e3558608d21f509baf2500d545f9e8bc993703493095b087f028426893922867",
+   "time": null,
+   "attempt": "R001",
+   "adopted": true,
+   "runs_file": "runs/R001-page03.webp",
+   "original_return_filename": "media-generation-3-3-5-c-0-7c12c1d9-d66b-442f-87b8-155fef386036.webp",
+   "protagonist_visible": true
+  },
+  {
+   "page": 4,
+   "tool": "media.image_gen",
+   "model": null,
+   "seed": null,
+   "task_id": null,
+   "prompt": "近方形构图，暖白纸底，细腻彩铅手绘插画，柔和纸纹。第一张参考图是主角人物身份与画风参考：同一位约3到3.5头身的短身青年，C形额卷黑色短发、圆眼、圆脸带腮红，穿赭黄色无帽无口袋卫衣和米白内领、深青色卷边长裤、米白低帮帆布鞋带深青鞋头；严格保持脸、发型、比例和服装，不要变成高个子或儿童，不要背包。人物全身入镜、双脚平贴地面、柔和落地阴影，手与物体真实接触，无悬浮物。画面中绝对不要出现任何文字、字母、数字、问号或水印，夹板无字只有抽象圆点横线。赭黄卫衣主角双手捧无字夹板站在整齐满格的浅木洞洞板工具墙前，表情认真看向观众，墙上锤子扳手螺丝刀都挂在轮廓格里。恰好一个人、一块夹板、一面工具墙、无文字无数字。",
+   "input_refs": [
+    {
+     "path": "09_系列/毛选解读_卡通青年/02_资产/人物/CHAR-XIAOHE-CARTOON-V1/reference.png",
+     "sha256": "ef04419f6c26081269bc72eb954b0fd40f24e4783cbc42e46c7b3e7d9794381f"
+    }
+   ],
+   "output_path": "raw/04.png",
+   "output_sha256": "4ed2afd0d82099e26d113f7f799594378d0b63b65b82384c215513458cc0c5da",
+   "time": null,
+   "attempt": "R001",
+   "adopted": true,
+   "runs_file": "runs/R001-page04.webp",
+   "original_return_filename": "media-generation-3-3-5-c-0-a29e0828-0805-4a3e-82e2-0c9ffa4aea45.webp",
+   "protagonist_visible": true
+  },
+  {
+   "page": 5,
+   "tool": "media.image_gen",
+   "model": null,
+   "seed": null,
+   "task_id": null,
+   "prompt": "近方形构图，暖白纸底，细腻彩铅手绘插画，柔和纸纹。第一张参考图是主角人物身份与画风参考：同一位约3到3.5头身的短身青年，C形额卷黑色短发、圆眼、圆脸带腮红，穿赭黄色无帽无口袋卫衣和米白内领、深青色卷边长裤、米白低帮帆布鞋带深青鞋头；严格保持脸、发型、比例和服装，不要变成高个子或儿童，不要背包。人物全身入镜、双脚平贴地面、柔和落地阴影，手与物体真实接触，无悬浮物。画面中绝对不要出现任何文字、字母、数字、问号或水印。赭黄卫衣主角站在浅木洞洞板工具墙旁，一手向上指向墙上方并排挂着的三个无字圆形标记牌，牌面分别画太阳、云朵、月亮小图标。恰好一个人、三个圆形标记牌、一面工具墙、无文字无数字。",
+   "input_refs": [
+    {
+     "path": "09_系列/毛选解读_卡通青年/02_资产/人物/CHAR-XIAOHE-CARTOON-V1/reference.png",
+     "sha256": "ef04419f6c26081269bc72eb954b0fd40f24e4783cbc42e46c7b3e7d9794381f"
+    }
+   ],
+   "output_path": "raw/05.png",
+   "output_sha256": "de3d3a188effad24032bea0454bff2604547029a57e703964ec924e353a35a85",
+   "time": null,
+   "attempt": "R001",
+   "adopted": true,
+   "runs_file": "runs/R001-page05.webp",
+   "original_return_filename": "media-generation-3-3-5-c-0-6fd1b3d4-5adf-4cd8-a30b-357fd489cef5.webp",
+   "protagonist_visible": true
+  },
+  {
+   "page": 6,
+   "tool": "media.image_gen",
+   "model": null,
+   "seed": null,
+   "task_id": null,
+   "prompt": "近方形构图，暖白纸底，细腻彩铅手绘插画，柔和纸纹。第一张参考图是主角人物身份与画风参考：同一位约3到3.5头身的短身青年，C形额卷黑色短发、圆眼、圆脸带腮红，穿赭黄色无帽无口袋卫衣和米白内领、深青色卷边长裤、米白低帮帆布鞋带深青鞋头；严格保持脸、发型、比例和服装，不要变成高个子或儿童，不要背包。使用者甲是栗色低马尾、浅灰蓝衬衫、深灰长裤的短身卡通人物；使用者乙是黑色短卷发、米白上衣、深蓝长裤的短身卡通人物，两人与主角明显不同。人物全身入镜、双脚平贴地面、柔和落地阴影，手与物体真实接触，无悬浮物。画面中绝对不要出现任何文字、字母、数字、问号或水印，卡片全部空白无字。维修角说明区：赭黄卫衣主角向两个使用者摊手说明，旁边小桌上放一叠空白自记卡和一个木质投卡盒，使用者点头，背景是工具墙。恰好三个人、一张小桌、一叠空白卡、一个投卡盒、无文字无数字。",
+   "input_refs": [
+    {
+     "path": "09_系列/毛选解读_卡通青年/02_资产/人物/CHAR-XIAOHE-CARTOON-V1/reference.png",
+     "sha256": "ef04419f6c26081269bc72eb954b0fd40f24e4783cbc42e46c7b3e7d9794381f"
+    }
+   ],
+   "output_path": "raw/06.png",
+   "output_sha256": "95218dbc4d436bb3136fce5a15293dd14ef1778079601e194b2fc777d3939c98",
+   "time": null,
+   "attempt": "R001",
+   "adopted": true,
+   "runs_file": "runs/R001-page06.webp",
+   "original_return_filename": "media-generation-3-3-5-c-0-f211a9fb-a2f5-4c0d-b5ab-319fffc30587.webp",
+   "protagonist_visible": true
+  },
+  {
+   "page": 7,
+   "tool": "media.image_gen",
+   "model": null,
+   "seed": null,
+   "task_id": null,
+   "prompt": "近方形构图，暖白纸底，细腻彩铅手绘插画，柔和纸纹。第一张参考图是主角人物身份与画风参考：同一位约3到3.5头身的短身青年，C形额卷黑色短发、圆眼、圆脸带腮红，穿赭黄色无帽无口袋卫衣和米白内领、深青色卷边长裤、米白低帮帆布鞋带深青鞋头；严格保持脸、发型、比例和服装，不要变成高个子或儿童，不要背包。人物坐在有靠背的椅子上、双脚平贴地面、柔和落地阴影，手与物体真实接触，无悬浮物。画面中绝对不要出现任何文字、字母、数字、问号或水印，卡面只有小图标和抽象圆点。赭黄卫衣主角坐在小桌前的椅子上，双手把三张自记卡并排摆在桌面，卡面分别画太阳、云朵、月亮小图标和抽象圆点，桌边一个木质投卡盒，背景工具墙。恰好一个人、一把椅子、一张桌子、三张卡、一个投卡盒、无文字无数字。",
+   "input_refs": [
+    {
+     "path": "09_系列/毛选解读_卡通青年/02_资产/人物/CHAR-XIAOHE-CARTOON-V1/reference.png",
+     "sha256": "ef04419f6c26081269bc72eb954b0fd40f24e4783cbc42e46c7b3e7d9794381f"
+    }
+   ],
+   "output_path": "raw/07.png",
+   "output_sha256": "290d66603840f78512533b198277940ca34a4b2d66928b397602d70937845679",
+   "time": null,
+   "attempt": "R001",
+   "adopted": true,
+   "runs_file": "runs/R001-page07.webp",
+   "original_return_filename": "media-generation-3-3-5-c-0-1ee91de8-759c-4603-825d-24d3cf1a251f.webp",
+   "protagonist_visible": true
+  },
+  {
+   "page": 8,
+   "tool": "media.image_gen",
+   "model": null,
+   "seed": null,
+   "task_id": null,
+   "prompt": "近方形构图，暖白纸底，细腻彩铅手绘插画，柔和纸纹。第一张参考图是主角人物身份与画风参考：同一位约3到3.5头身的短身青年，C形额卷黑色短发、圆眼、圆脸带腮红，穿赭黄色无帽无口袋卫衣和米白内领、深青色卷边长裤、米白低帮帆布鞋带深青鞋头；严格保持脸、发型、比例和服装，不要变成高个子或儿童，不要背包。使用者甲是栗色低马尾、浅灰蓝衬衫、深灰长裤的短身卡通人物。人物全身入镜、双脚平贴地面、柔和落地阴影，手与物体真实接触，无悬浮物。画面中绝对不要出现任何文字、字母、数字、问号或水印，书本全部无字。维修角：赭黄卫衣主角双手捧无字深青书向使用者甲讲述，使用者倾听点头，背景浅木洞洞板工具墙有几格空缺。恰好两个人、一本书、一面工具墙、无文字无数字。",
+   "input_refs": [
+    {
+     "path": "09_系列/毛选解读_卡通青年/02_资产/人物/CHAR-XIAOHE-CARTOON-V1/reference.png",
+     "sha256": "ef04419f6c26081269bc72eb954b0fd40f24e4783cbc42e46c7b3e7d9794381f"
+    }
+   ],
+   "output_path": "raw/08.png",
+   "output_sha256": "704ff22ab1b83232cc0b9c87081e14c0d36aba61f7d3cafd40e96e050ec021f2",
+   "time": null,
+   "attempt": "R001",
+   "adopted": true,
+   "runs_file": "runs/R001-page08.webp",
+   "original_return_filename": "media-generation-3-3-5-c-0-648462f0-ff11-49c6-a2d1-3f62ae0cf526.webp",
+   "protagonist_visible": true
+  },
+  {
+   "page": 9,
+   "tool": "media.image_gen",
+   "model": null,
+   "seed": null,
+   "task_id": null,
+   "prompt": "近方形构图，暖白纸底，细腻彩铅手绘插画，柔和纸纹。第一张参考图是主角人物身份与画风参考：同一位约3到3.5头身的短身青年，C形额卷黑色短发、圆眼、圆脸带腮红，穿赭黄色无帽无口袋卫衣和米白内领、深青色卷边长裤、米白低帮帆布鞋带深青鞋头；严格保持脸、发型、比例和服装，不要变成高个子或儿童，不要背包。人物全身入镜、双脚平贴地面、柔和落地阴影，手与物体真实接触，无悬浮物。画面中绝对不要出现任何文字、字母、数字、问号或水印，卡面只有小图标。赭黄卫衣主角站在小桌旁，一手指向桌面并排的三张无字标记卡，卡面分别画小人图标、空白对话气泡、时钟图标，背景工具墙。恰好一个人、一张桌子、三张标记卡、无文字无数字。",
+   "input_refs": [
+    {
+     "path": "09_系列/毛选解读_卡通青年/02_资产/人物/CHAR-XIAOHE-CARTOON-V1/reference.png",
+     "sha256": "ef04419f6c26081269bc72eb954b0fd40f24e4783cbc42e46c7b3e7d9794381f"
+    }
+   ],
+   "output_path": "raw/09.png",
+   "output_sha256": "7de75163afff9ddd0cb796273a5005d5a9021fcbcc0b8dc932fa95969808deea",
+   "time": null,
+   "attempt": "R001",
+   "adopted": true,
+   "runs_file": "runs/R001-page09.webp",
+   "original_return_filename": "media-generation-3-3-5-c-0-27821e57-3559-4ba9-9824-da97e860a3c7.webp",
+   "protagonist_visible": true
+  },
+  {
+   "page": 10,
+   "tool": "media.image_gen",
+   "model": null,
+   "seed": null,
+   "task_id": null,
+   "prompt": "近方形构图，暖白纸底，细腻彩铅手绘插画，柔和纸纹。第一张参考图是主角人物身份与画风参考：同一位约3到3.5头身的短身青年，C形额卷黑色短发、圆眼、圆脸带腮红，穿赭黄色无帽无口袋卫衣和米白内领、深青色卷边长裤、米白低帮帆布鞋带深青鞋头；严格保持脸、发型、比例和服装，不要变成高个子或儿童，不要背包。人物全身入镜、双脚平贴地面、柔和落地阴影，手与物体真实接触，无悬浮物。画面中绝对不要出现任何文字、字母、数字、问号或水印，夹板无字，只有抽象圆点和一个小人图标。维修角：赭黄卫衣主角站在浅木洞洞板工具墙旁低头在夹板上写，夹板抽象圆点间有一个小人图标，工具墙有满格也有空缺的真实样子。恰好一个人、一块夹板、一面工具墙、无文字无数字。",
+   "input_refs": [
+    {
+     "path": "09_系列/毛选解读_卡通青年/02_资产/人物/CHAR-XIAOHE-CARTOON-V1/reference.png",
+     "sha256": "ef04419f6c26081269bc72eb954b0fd40f24e4783cbc42e46c7b3e7d9794381f"
+    }
+   ],
+   "output_path": "raw/10.png",
+   "output_sha256": "50e5a248a90f80d40d8dd2058009d9cd0d5f27f31c98ad8486b3069b0e1b7544",
+   "time": null,
+   "attempt": "R001",
+   "adopted": true,
+   "runs_file": "runs/R001-page10.webp",
+   "original_return_filename": "media-generation-3-3-5-c-0-ae5327ad-0b04-4858-833f-79c7694fcfc9.webp",
+   "protagonist_visible": true
+  }
+ ],
+ "failed_attempts": [
+  {
+   "page": 2,
+   "tool": "media.image_gen",
+   "model": null,
+   "seed": null,
+   "task_id": null,
+   "prompt": "近方形构图，暖白纸底，细腻彩铅手绘插画，柔和纸纹。第一张参考图是主角人物身份与画风参考：同一位约3到3.5头身的短身青年，C形额卷黑色短发、圆眼、圆脸带腮红，穿赭黄色无帽无口袋卫衣和米白内领、深青色卷边长裤、米白低帮帆布鞋带深青鞋头；严格保持脸、发型、比例和服装，不要变成高个子或儿童，不要背包。人物全身入镜、双脚或膝盖真实支撑地面、柔和落地阴影，手与物体真实接触，无悬浮物。画面中绝对不要出现任何文字、字母、数字、问号或水印。同一维修角浅木洞洞板工具墙：锤子轮廓格空着，赭黄卫衣主角蹲在敞口深青工具箱旁一手扶箱沿一手翻找，表情困惑，墙上几格空缺、一把螺丝刀斜靠在箱边。恰好一个人、一面工具墙、一个工具箱、无文字无数字。",
+   "input_refs": [
+    {
+     "path": "09_系列/毛选解读_卡通青年/02_资产/人物/CHAR-XIAOHE-CARTOON-V1/reference.png",
+     "sha256": "ef04419f6c26081269bc72eb954b0fd40f24e4783cbc42e46c7b3e7d9794381f"
+    }
+   ],
+   "output_path": null,
+   "output_sha256": "82024b925c8d7d4e8dc1dc1f5c250c7491c03299756fcae1c6502ab809ea3f03",
+   "time": null,
+   "attempt": "R001",
+   "adopted": false,
+   "runs_file": "runs/R001-page02.webp",
+   "original_return_filename": "media-generation-3-3-5-c-0-8cf3018a-d527-4551-b4bb-03db337b4d41.webp",
+   "protagonist_visible": true,
+   "failure_reason": "锤子实际挂在墙上，与文案锤子不在原位矛盾，返修。"
+  }
+ ]
+}
